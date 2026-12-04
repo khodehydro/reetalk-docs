@@ -30,10 +30,10 @@
     {
       "id": "t01",
       "speakerId": "nadia",
-      "text": "Merhaba, sanırım bizim yeni komşumuzsınız.",
+      "text": "Merhaba, sanırım bizim yeni komşumuzsunuz.",
       "translation": {
-        "fa": "سلام، فکر می‌کنم همسایهٔ جدید ما هستید. [پسوند در منبع غلط است]",
-        "en": "Hello, I think you're our new neighbor. [The source suffix is faulty.]"
+        "fa": "سلام، فکر می‌کنم همسایهٔ جدید ما هستید.",
+        "en": "Hello, I think you're our new neighbor."
       },
       "tokens": [
         {
@@ -65,10 +65,10 @@
           }
         },
         {
-          "surface": "komşumuzsınız.",
+          "surface": "komşumuzsunuz.",
           "gloss": {
-            "fa": "همسایهٔ ما هستید؛ صورت معیوب [صورت نامعیار منبع؛ معیار در این بافت: komşumuzsunuz]",
-            "en": "you are our neighbor; malformed [Nonstandard source form; use in this context: komşumuzsunuz]"
+            "fa": "همسایهٔ ما هستید",
+            "en": "you are our neighbor"
           }
         }
       ]
@@ -122,7 +122,7 @@
     {
       "id": "t03",
       "speakerId": "nadia",
-      "text": "Ben Nadia'ım, binaya hoş geldiniz, şimdiye kadar nasıl buldunuz?",
+      "text": "Ben Nadia'yım, binaya hoş geldiniz. Şimdiye kadar burayı nasıl buldunuz?",
       "translation": {
         "fa": "من نادیا هستم؛ به ساختمان خوش آمدید. تا الان اینجا را چطور دیده‌اید؟",
         "en": "I'm Nadia; welcome to the building. How have you found it so far?"
@@ -136,10 +136,10 @@
           }
         },
         {
-          "surface": "Nadia'ım,",
+          "surface": "Nadia'yım,",
           "gloss": {
-            "fa": "نادیا هستم؛ پسوند منبع نادرست است [صورت نامعیار منبع؛ معیار در این بافت: Nadia'yım]",
-            "en": "I am Nadia; faulty source suffix [Nonstandard source form; use in this context: Nadia'yım]"
+            "fa": "نادیا هستم",
+            "en": "I am Nadia"
           }
         },
         {
@@ -157,14 +157,14 @@
           }
         },
         {
-          "surface": "geldiniz,",
+          "surface": "geldiniz.",
           "gloss": {
             "fa": "آمدید؛ با hoş: خوش آمدید",
             "en": "you came; with hoş: welcome"
           }
         },
         {
-          "surface": "şimdiye",
+          "surface": "Şimdiye",
           "gloss": {
             "fa": "تا اکنون؛ همراه kadar",
             "en": "up to now (with kadar)"
@@ -173,8 +173,15 @@
         {
           "surface": "kadar",
           "gloss": {
-            "fa": "تا؛ به اندازهٔ",
-            "en": "up to; as much as"
+            "fa": "تا؛ در ne kadar: چقدر",
+            "en": "up to; with ne: how much or how long"
+          }
+        },
+        {
+          "surface": "burayı",
+          "gloss": {
+            "fa": "اینجا را",
+            "en": "this place (object)"
           }
         },
         {
@@ -196,7 +203,7 @@
     {
       "id": "t04",
       "speakerId": "farhad",
-      "text": "Daire güzel, ama kutular hala her yerde.",
+      "text": "Daire güzel, ama kutular hâlâ her yerde.",
       "translation": {
         "fa": "آپارتمان خوب است، اما جعبه‌ها هنوز همه‌جا هستند.",
         "en": "The apartment is nice, but the boxes are still everywhere."
@@ -231,10 +238,10 @@
           }
         },
         {
-          "surface": "hala",
+          "surface": "hâlâ",
           "gloss": {
-            "fa": "هنوز؛ اینجا املای بدون کلاهکِ hâlâ",
-            "en": "still; here a missing-circumflex spelling of hâlâ"
+            "fa": "هنوز",
+            "en": "still"
           }
         },
         {
@@ -256,24 +263,31 @@
     {
       "id": "t05",
       "speakerId": "nadia",
-      "text": "Eşyalarınızla ilgili yardım lazım mı, yardım edebilirim.",
+      "text": "Eşyalarınızı taşımak için yardım lazım mı? Yardım edebilirim.",
       "translation": {
-        "fa": "برای وسایلتان کمک لازم دارید؟ می‌توانم کمک کنم.",
-        "en": "Do you need help with your belongings? I can help."
+        "fa": "برای جابه‌جاکردن وسایلتان کمک لازم دارید؟ می‌توانم کمک کنم.",
+        "en": "Do you need help moving your belongings? I can help."
       },
       "tokens": [
         {
-          "surface": "Eşyalarınızla",
+          "surface": "Eşyalarınızı",
           "gloss": {
-            "fa": "با وسایلتان؛ دربارهٔ وسایلتان",
-            "en": "with your belongings"
+            "fa": "وسایلتان را",
+            "en": "your belongings (object)"
           }
         },
         {
-          "surface": "ilgili",
+          "surface": "taşımak",
           "gloss": {
-            "fa": "مرتبط؛ دربارهٔ",
-            "en": "related; concerning"
+            "fa": "حمل‌کردن؛ جابه‌جاکردن",
+            "en": "to move; to carry"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
           }
         },
         {
@@ -291,14 +305,14 @@
           }
         },
         {
-          "surface": "mı,",
+          "surface": "mı?",
           "gloss": {
             "fa": "آیا؛ جزء پرسشی",
             "en": "question particle"
           }
         },
         {
-          "surface": "yardım",
+          "surface": "Yardım",
           "gloss": {
             "fa": "کمک",
             "en": "help"
@@ -316,9 +330,9 @@
     {
       "id": "t06",
       "speakerId": "farhad",
-      "text": "Çok iyi olur, bu nazikliğinizden dolayı teşekkür ederim.",
+      "text": "Çok iyi olur, nazikliğiniz için teşekkür ederim.",
       "translation": {
-        "fa": "خیلی خوب می‌شود؛ بابت این لطفتان متشکرم.",
+        "fa": "خیلی خوب می‌شود؛ بابت لطفتان متشکرم.",
         "en": "That would be very nice; thank you for your kindness."
       },
       "tokens": [
@@ -344,24 +358,17 @@
           }
         },
         {
-          "surface": "bu",
+          "surface": "nazikliğiniz",
           "gloss": {
-            "fa": "این",
-            "en": "this"
+            "fa": "لطف شما",
+            "en": "your kindness"
           }
         },
         {
-          "surface": "nazikliğinizden",
+          "surface": "için",
           "gloss": {
-            "fa": "به‌خاطر لطفتان",
-            "en": "for your kindness"
-          }
-        },
-        {
-          "surface": "dolayı",
-          "gloss": {
-            "fa": "به‌خاطر",
-            "en": "because of"
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
           }
         },
         {
@@ -383,17 +390,17 @@
     {
       "id": "t07",
       "speakerId": "nadia",
-      "text": "Zaten sorun değil, çay veya kahve içmek ister misiniz?",
+      "text": "Hiç sorun değil, çay veya kahve içmek ister misiniz?",
       "translation": {
         "fa": "اصلاً مشکلی نیست؛ چای یا قهوه میل دارید؟",
         "en": "It's no trouble; would you like tea or coffee?"
       },
       "tokens": [
         {
-          "surface": "Zaten",
+          "surface": "Hiç",
           "gloss": {
-            "fa": "همین حالا هم؛ اصلاً در رفع نگرانی",
-            "en": "already; anyway in reassurance"
+            "fa": "اصلاً؛ در رفع نگرانی",
+            "en": "at all; in reassurance"
           }
         },
         {
@@ -457,10 +464,10 @@
     {
       "id": "t08",
       "speakerId": "farhad",
-      "text": "Bir bardak çay harika olur, hâlâ boşaltmaya vakit bulamadım.",
+      "text": "Bir bardak çay harika olur, hâlâ kutuları boşaltmaya vakit bulamadım.",
       "translation": {
-        "fa": "یک لیوان چای عالی می‌شود؛ هنوز وقت نکرده‌ام وسایل را باز کنم.",
-        "en": "A glass of tea would be great; I still haven't found time to unpack."
+        "fa": "یک لیوان چای عالی می‌شود؛ هنوز وقت نکرده‌ام جعبه‌ها را خالی کنم.",
+        "en": "A glass of tea would be great; I still haven't found time to unpack the boxes."
       },
       "tokens": [
         {
@@ -503,6 +510,13 @@
           "gloss": {
             "fa": "هنوز",
             "en": "still"
+          }
+        },
+        {
+          "surface": "kutuları",
+          "gloss": {
+            "fa": "جعبه‌ها را",
+            "en": "the boxes (object)"
           }
         },
         {
@@ -605,10 +619,10 @@
     {
       "id": "t10",
       "speakerId": "farhad",
-      "text": "Yardımınızı gerçekten takdir ediyorum, harika bir komşusuunuz.",
+      "text": "Yardımınızı gerçekten takdir ediyorum, harika bir komşusunuz.",
       "translation": {
-        "fa": "واقعاً قدردان کمکتان هستم؛ همسایهٔ فوق‌العاده‌ای هستید. [املای منبع غلط است]",
-        "en": "I really appreciate your help; you're a wonderful neighbor. [The source spelling is faulty.]"
+        "fa": "واقعاً قدردان کمکتان هستم؛ همسایهٔ فوق‌العاده‌ای هستید.",
+        "en": "I really appreciate your help; you're a wonderful neighbor."
       },
       "tokens": [
         {
@@ -654,10 +668,10 @@
           }
         },
         {
-          "surface": "komşusuunuz.",
+          "surface": "komşusunuz.",
           "gloss": {
-            "fa": "همسایه هستید؛ صورت معیوب [صورت نامعیار منبع؛ معیار در این بافت: komşusunuz]",
-            "en": "you are a neighbor; malformed [Nonstandard source form; use in this context: komşusunuz]"
+            "fa": "همسایه هستید",
+            "en": "you are a neighbor"
           }
         }
       ]
@@ -677,10 +691,10 @@
           "en": "hello"
         },
         "example": {
-          "text": "Merhaba, sanırım bizim yeni komşumuzsınız.",
+          "text": "Merhaba, sanırım bizim yeni komşumuzsunuz.",
           "translation": {
-            "fa": "سلام، فکر می‌کنم همسایهٔ جدید ما هستید. [پسوند در منبع غلط است]",
-            "en": "Hello, I think you're our new neighbor. [The source suffix is faulty.]"
+            "fa": "سلام، فکر می‌کنم همسایهٔ جدید ما هستید.",
+            "en": "Hello, I think you're our new neighbor."
           }
         }
       },
@@ -696,10 +710,10 @@
           "en": "I think"
         },
         "example": {
-          "text": "Merhaba, sanırım bizim yeni komşumuzsınız.",
+          "text": "Merhaba, sanırım bizim yeni komşumuzsunuz.",
           "translation": {
-            "fa": "سلام، فکر می‌کنم همسایهٔ جدید ما هستید. [پسوند در منبع غلط است]",
-            "en": "Hello, I think you're our new neighbor. [The source suffix is faulty.]"
+            "fa": "سلام، فکر می‌کنم همسایهٔ جدید ما هستید.",
+            "en": "Hello, I think you're our new neighbor."
           }
         }
       },
@@ -715,10 +729,10 @@
           "en": "our"
         },
         "example": {
-          "text": "Merhaba, sanırım bizim yeni komşumuzsınız.",
+          "text": "Merhaba, sanırım bizim yeni komşumuzsunuz.",
           "translation": {
-            "fa": "سلام، فکر می‌کنم همسایهٔ جدید ما هستید. [پسوند در منبع غلط است]",
-            "en": "Hello, I think you're our new neighbor. [The source suffix is faulty.]"
+            "fa": "سلام، فکر می‌کنم همسایهٔ جدید ما هستید.",
+            "en": "Hello, I think you're our new neighbor."
           }
         }
       },
@@ -734,29 +748,29 @@
           "en": "new"
         },
         "example": {
-          "text": "Merhaba, sanırım bizim yeni komşumuzsınız.",
+          "text": "Merhaba, sanırım bizim yeni komşumuzsunuz.",
           "translation": {
-            "fa": "سلام، فکر می‌کنم همسایهٔ جدید ما هستید. [پسوند در منبع غلط است]",
-            "en": "Hello, I think you're our new neighbor. [The source suffix is faulty.]"
+            "fa": "سلام، فکر می‌کنم همسایهٔ جدید ما هستید.",
+            "en": "Hello, I think you're our new neighbor."
           }
         }
       },
       {
         "id": "w005",
-        "text": "komşumuzsınız",
+        "text": "komşumuzsunuz",
         "pronunciation": {
-          "faReading": "کُمشوموزساِناِز",
-          "ipa": "/komʃumuzsɯnɯz/"
+          "faReading": "کُمشوموزسونوز",
+          "ipa": "/komʃumuzsunuz/"
         },
         "meaning": {
-          "fa": "همسایهٔ ما هستید؛ صورت معیوب [صورت نامعیار منبع؛ معیار در این بافت: komşumuzsunuz]",
-          "en": "you are our neighbor; malformed [Nonstandard source form; use in this context: komşumuzsunuz]"
+          "fa": "همسایهٔ ما هستید",
+          "en": "you are our neighbor"
         },
         "example": {
-          "text": "Merhaba, sanırım bizim yeni komşumuzsınız.",
+          "text": "Merhaba, sanırım bizim yeni komşumuzsunuz.",
           "translation": {
-            "fa": "سلام، فکر می‌کنم همسایهٔ جدید ما هستید. [پسوند در منبع غلط است]",
-            "en": "Hello, I think you're our new neighbor. [The source suffix is faulty.]"
+            "fa": "سلام، فکر می‌کنم همسایهٔ جدید ما هستید.",
+            "en": "Hello, I think you're our new neighbor."
           }
         }
       },
@@ -867,7 +881,7 @@
           "en": "I"
         },
         "example": {
-          "text": "Ben Nadia'ım, binaya hoş geldiniz, şimdiye kadar nasıl buldunuz?",
+          "text": "Ben Nadia'yım, binaya hoş geldiniz. Şimdiye kadar burayı nasıl buldunuz?",
           "translation": {
             "fa": "من نادیا هستم؛ به ساختمان خوش آمدید. تا الان اینجا را چطور دیده‌اید؟",
             "en": "I'm Nadia; welcome to the building. How have you found it so far?"
@@ -876,17 +890,17 @@
       },
       {
         "id": "w012",
-        "text": "nadia'ım",
+        "text": "nadia'yım",
         "pronunciation": {
-          "faReading": "نادیااِم",
-          "ipa": "/nadiaɯm/"
+          "faReading": "نادیایاِم",
+          "ipa": "/nadiajɯm/"
         },
         "meaning": {
-          "fa": "نادیا هستم؛ پسوند منبع نادرست است [صورت نامعیار منبع؛ معیار در این بافت: Nadia'yım]",
-          "en": "I am Nadia; faulty source suffix [Nonstandard source form; use in this context: Nadia'yım]"
+          "fa": "نادیا هستم",
+          "en": "I am Nadia"
         },
         "example": {
-          "text": "Ben Nadia'ım, binaya hoş geldiniz, şimdiye kadar nasıl buldunuz?",
+          "text": "Ben Nadia'yım, binaya hoş geldiniz. Şimdiye kadar burayı nasıl buldunuz?",
           "translation": {
             "fa": "من نادیا هستم؛ به ساختمان خوش آمدید. تا الان اینجا را چطور دیده‌اید؟",
             "en": "I'm Nadia; welcome to the building. How have you found it so far?"
@@ -905,7 +919,7 @@
           "en": "to the building"
         },
         "example": {
-          "text": "Ben Nadia'ım, binaya hoş geldiniz, şimdiye kadar nasıl buldunuz?",
+          "text": "Ben Nadia'yım, binaya hoş geldiniz. Şimdiye kadar burayı nasıl buldunuz?",
           "translation": {
             "fa": "من نادیا هستم؛ به ساختمان خوش آمدید. تا الان اینجا را چطور دیده‌اید؟",
             "en": "I'm Nadia; welcome to the building. How have you found it so far?"
@@ -924,7 +938,7 @@
           "en": "pleasant (in welcoming)"
         },
         "example": {
-          "text": "Ben Nadia'ım, binaya hoş geldiniz, şimdiye kadar nasıl buldunuz?",
+          "text": "Ben Nadia'yım, binaya hoş geldiniz. Şimdiye kadar burayı nasıl buldunuz?",
           "translation": {
             "fa": "من نادیا هستم؛ به ساختمان خوش آمدید. تا الان اینجا را چطور دیده‌اید؟",
             "en": "I'm Nadia; welcome to the building. How have you found it so far?"
@@ -943,7 +957,7 @@
           "en": "you came; with hoş: welcome"
         },
         "example": {
-          "text": "Ben Nadia'ım, binaya hoş geldiniz, şimdiye kadar nasıl buldunuz?",
+          "text": "Ben Nadia'yım, binaya hoş geldiniz. Şimdiye kadar burayı nasıl buldunuz?",
           "translation": {
             "fa": "من نادیا هستم؛ به ساختمان خوش آمدید. تا الان اینجا را چطور دیده‌اید؟",
             "en": "I'm Nadia; welcome to the building. How have you found it so far?"
@@ -962,7 +976,7 @@
           "en": "up to now (with kadar)"
         },
         "example": {
-          "text": "Ben Nadia'ım, binaya hoş geldiniz, şimdiye kadar nasıl buldunuz?",
+          "text": "Ben Nadia'yım, binaya hoş geldiniz. Şimdiye kadar burayı nasıl buldunuz?",
           "translation": {
             "fa": "من نادیا هستم؛ به ساختمان خوش آمدید. تا الان اینجا را چطور دیده‌اید؟",
             "en": "I'm Nadia; welcome to the building. How have you found it so far?"
@@ -977,11 +991,11 @@
           "ipa": "/kadaɾ/"
         },
         "meaning": {
-          "fa": "تا؛ به اندازهٔ",
-          "en": "up to; as much as"
+          "fa": "تا؛ در ne kadar: چقدر",
+          "en": "up to; with ne: how much or how long"
         },
         "example": {
-          "text": "Ben Nadia'ım, binaya hoş geldiniz, şimdiye kadar nasıl buldunuz?",
+          "text": "Ben Nadia'yım, binaya hoş geldiniz. Şimdiye kadar burayı nasıl buldunuz?",
           "translation": {
             "fa": "من نادیا هستم؛ به ساختمان خوش آمدید. تا الان اینجا را چطور دیده‌اید؟",
             "en": "I'm Nadia; welcome to the building. How have you found it so far?"
@@ -990,6 +1004,25 @@
       },
       {
         "id": "w018",
+        "text": "burayı",
+        "pronunciation": {
+          "faReading": "بورایاِ",
+          "ipa": "/buɾajɯ/"
+        },
+        "meaning": {
+          "fa": "اینجا را",
+          "en": "this place (object)"
+        },
+        "example": {
+          "text": "Ben Nadia'yım, binaya hoş geldiniz. Şimdiye kadar burayı nasıl buldunuz?",
+          "translation": {
+            "fa": "من نادیا هستم؛ به ساختمان خوش آمدید. تا الان اینجا را چطور دیده‌اید؟",
+            "en": "I'm Nadia; welcome to the building. How have you found it so far?"
+          }
+        }
+      },
+      {
+        "id": "w019",
         "text": "nasıl",
         "pronunciation": {
           "faReading": "ناساِل",
@@ -1000,7 +1033,7 @@
           "en": "how"
         },
         "example": {
-          "text": "Ben Nadia'ım, binaya hoş geldiniz, şimdiye kadar nasıl buldunuz?",
+          "text": "Ben Nadia'yım, binaya hoş geldiniz. Şimdiye kadar burayı nasıl buldunuz?",
           "translation": {
             "fa": "من نادیا هستم؛ به ساختمان خوش آمدید. تا الان اینجا را چطور دیده‌اید؟",
             "en": "I'm Nadia; welcome to the building. How have you found it so far?"
@@ -1008,7 +1041,7 @@
         }
       },
       {
-        "id": "w019",
+        "id": "w020",
         "text": "buldunuz",
         "pronunciation": {
           "faReading": "بولدونوز",
@@ -1019,7 +1052,7 @@
           "en": "you found"
         },
         "example": {
-          "text": "Ben Nadia'ım, binaya hoş geldiniz, şimdiye kadar nasıl buldunuz?",
+          "text": "Ben Nadia'yım, binaya hoş geldiniz. Şimdiye kadar burayı nasıl buldunuz?",
           "translation": {
             "fa": "من نادیا هستم؛ به ساختمان خوش آمدید. تا الان اینجا را چطور دیده‌اید؟",
             "en": "I'm Nadia; welcome to the building. How have you found it so far?"
@@ -1027,7 +1060,7 @@
         }
       },
       {
-        "id": "w020",
+        "id": "w021",
         "text": "daire",
         "pronunciation": {
           "faReading": "دایرِ",
@@ -1038,7 +1071,7 @@
           "en": "apartment"
         },
         "example": {
-          "text": "Daire güzel, ama kutular hala her yerde.",
+          "text": "Daire güzel, ama kutular hâlâ her yerde.",
           "translation": {
             "fa": "آپارتمان خوب است، اما جعبه‌ها هنوز همه‌جا هستند.",
             "en": "The apartment is nice, but the boxes are still everywhere."
@@ -1046,7 +1079,7 @@
         }
       },
       {
-        "id": "w021",
+        "id": "w022",
         "text": "güzel",
         "pronunciation": {
           "faReading": "گوْزِل",
@@ -1057,7 +1090,7 @@
           "en": "nice; beautiful"
         },
         "example": {
-          "text": "Daire güzel, ama kutular hala her yerde.",
+          "text": "Daire güzel, ama kutular hâlâ her yerde.",
           "translation": {
             "fa": "آپارتمان خوب است، اما جعبه‌ها هنوز همه‌جا هستند.",
             "en": "The apartment is nice, but the boxes are still everywhere."
@@ -1065,7 +1098,7 @@
         }
       },
       {
-        "id": "w022",
+        "id": "w023",
         "text": "ama",
         "pronunciation": {
           "faReading": "اما",
@@ -1076,7 +1109,7 @@
           "en": "but"
         },
         "example": {
-          "text": "Daire güzel, ama kutular hala her yerde.",
+          "text": "Daire güzel, ama kutular hâlâ her yerde.",
           "translation": {
             "fa": "آپارتمان خوب است، اما جعبه‌ها هنوز همه‌جا هستند.",
             "en": "The apartment is nice, but the boxes are still everywhere."
@@ -1084,7 +1117,7 @@
         }
       },
       {
-        "id": "w023",
+        "id": "w024",
         "text": "kutular",
         "pronunciation": {
           "faReading": "کوتولار",
@@ -1095,26 +1128,7 @@
           "en": "boxes"
         },
         "example": {
-          "text": "Daire güzel, ama kutular hala her yerde.",
-          "translation": {
-            "fa": "آپارتمان خوب است، اما جعبه‌ها هنوز همه‌جا هستند.",
-            "en": "The apartment is nice, but the boxes are still everywhere."
-          }
-        }
-      },
-      {
-        "id": "w024",
-        "text": "hala",
-        "pronunciation": {
-          "faReading": "هالا [مقصود: هاآلاآ]",
-          "ipa": "/hala/"
-        },
-        "meaning": {
-          "fa": "هنوز؛ اینجا املای بدون کلاهکِ hâlâ",
-          "en": "still; here a missing-circumflex spelling of hâlâ"
-        },
-        "example": {
-          "text": "Daire güzel, ama kutular hala her yerde.",
+          "text": "Daire güzel, ama kutular hâlâ her yerde.",
           "translation": {
             "fa": "آپارتمان خوب است، اما جعبه‌ها هنوز همه‌جا هستند.",
             "en": "The apartment is nice, but the boxes are still everywhere."
@@ -1123,6 +1137,25 @@
       },
       {
         "id": "w025",
+        "text": "hâlâ",
+        "pronunciation": {
+          "faReading": "هاآلاآ",
+          "ipa": "/haːlaː/"
+        },
+        "meaning": {
+          "fa": "هنوز",
+          "en": "still"
+        },
+        "example": {
+          "text": "Daire güzel, ama kutular hâlâ her yerde.",
+          "translation": {
+            "fa": "آپارتمان خوب است، اما جعبه‌ها هنوز همه‌جا هستند.",
+            "en": "The apartment is nice, but the boxes are still everywhere."
+          }
+        }
+      },
+      {
+        "id": "w026",
         "text": "her",
         "pronunciation": {
           "faReading": "هِر",
@@ -1133,7 +1166,7 @@
           "en": "every"
         },
         "example": {
-          "text": "Daire güzel, ama kutular hala her yerde.",
+          "text": "Daire güzel, ama kutular hâlâ her yerde.",
           "translation": {
             "fa": "آپارتمان خوب است، اما جعبه‌ها هنوز همه‌جا هستند.",
             "en": "The apartment is nice, but the boxes are still everywhere."
@@ -1141,7 +1174,7 @@
         }
       },
       {
-        "id": "w026",
+        "id": "w027",
         "text": "yerde",
         "pronunciation": {
           "faReading": "یِردِ",
@@ -1152,7 +1185,7 @@
           "en": "in a place; with her: everywhere"
         },
         "example": {
-          "text": "Daire güzel, ama kutular hala her yerde.",
+          "text": "Daire güzel, ama kutular hâlâ her yerde.",
           "translation": {
             "fa": "آپارتمان خوب است، اما جعبه‌ها هنوز همه‌جا هستند.",
             "en": "The apartment is nice, but the boxes are still everywhere."
@@ -1160,45 +1193,64 @@
         }
       },
       {
-        "id": "w027",
-        "text": "eşyalarınızla",
-        "pronunciation": {
-          "faReading": "اِشیالاراِناِزلا",
-          "ipa": "/eʃjalaɾɯnɯzla/"
-        },
-        "meaning": {
-          "fa": "با وسایلتان؛ دربارهٔ وسایلتان",
-          "en": "with your belongings"
-        },
-        "example": {
-          "text": "Eşyalarınızla ilgili yardım lazım mı, yardım edebilirim.",
-          "translation": {
-            "fa": "برای وسایلتان کمک لازم دارید؟ می‌توانم کمک کنم.",
-            "en": "Do you need help with your belongings? I can help."
-          }
-        }
-      },
-      {
         "id": "w028",
-        "text": "ilgili",
+        "text": "eşyalarınızı",
         "pronunciation": {
-          "faReading": "یلگیلی",
-          "ipa": "/ilɡili/"
+          "faReading": "اِشیالاراِناِزاِ",
+          "ipa": "/eʃjalaɾɯnɯzɯ/"
         },
         "meaning": {
-          "fa": "مرتبط؛ دربارهٔ",
-          "en": "related; concerning"
+          "fa": "وسایلتان را",
+          "en": "your belongings (object)"
         },
         "example": {
-          "text": "Eşyalarınızla ilgili yardım lazım mı, yardım edebilirim.",
+          "text": "Eşyalarınızı taşımak için yardım lazım mı? Yardım edebilirim.",
           "translation": {
-            "fa": "برای وسایلتان کمک لازم دارید؟ می‌توانم کمک کنم.",
-            "en": "Do you need help with your belongings? I can help."
+            "fa": "برای جابه‌جاکردن وسایلتان کمک لازم دارید؟ می‌توانم کمک کنم.",
+            "en": "Do you need help moving your belongings? I can help."
           }
         }
       },
       {
         "id": "w029",
+        "text": "taşımak",
+        "pronunciation": {
+          "faReading": "تاشاِماک",
+          "ipa": "/taʃɯmak/"
+        },
+        "meaning": {
+          "fa": "حمل‌کردن؛ جابه‌جاکردن",
+          "en": "to move; to carry"
+        },
+        "example": {
+          "text": "Eşyalarınızı taşımak için yardım lazım mı? Yardım edebilirim.",
+          "translation": {
+            "fa": "برای جابه‌جاکردن وسایلتان کمک لازم دارید؟ می‌توانم کمک کنم.",
+            "en": "Do you need help moving your belongings? I can help."
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "için",
+        "pronunciation": {
+          "faReading": "یچین",
+          "ipa": "/itʃin/"
+        },
+        "meaning": {
+          "fa": "برای؛ به‌خاطر",
+          "en": "for; because of"
+        },
+        "example": {
+          "text": "Eşyalarınızı taşımak için yardım lazım mı? Yardım edebilirim.",
+          "translation": {
+            "fa": "برای جابه‌جاکردن وسایلتان کمک لازم دارید؟ می‌توانم کمک کنم.",
+            "en": "Do you need help moving your belongings? I can help."
+          }
+        }
+      },
+      {
+        "id": "w031",
         "text": "yardım",
         "pronunciation": {
           "faReading": "یارداِم",
@@ -1209,15 +1261,15 @@
           "en": "help"
         },
         "example": {
-          "text": "Eşyalarınızla ilgili yardım lazım mı, yardım edebilirim.",
+          "text": "Eşyalarınızı taşımak için yardım lazım mı? Yardım edebilirim.",
           "translation": {
-            "fa": "برای وسایلتان کمک لازم دارید؟ می‌توانم کمک کنم.",
-            "en": "Do you need help with your belongings? I can help."
+            "fa": "برای جابه‌جاکردن وسایلتان کمک لازم دارید؟ می‌توانم کمک کنم.",
+            "en": "Do you need help moving your belongings? I can help."
           }
         }
       },
       {
-        "id": "w030",
+        "id": "w032",
         "text": "lazım",
         "pronunciation": {
           "faReading": "لازاِم",
@@ -1228,15 +1280,15 @@
           "en": "needed"
         },
         "example": {
-          "text": "Eşyalarınızla ilgili yardım lazım mı, yardım edebilirim.",
+          "text": "Eşyalarınızı taşımak için yardım lazım mı? Yardım edebilirim.",
           "translation": {
-            "fa": "برای وسایلتان کمک لازم دارید؟ می‌توانم کمک کنم.",
-            "en": "Do you need help with your belongings? I can help."
+            "fa": "برای جابه‌جاکردن وسایلتان کمک لازم دارید؟ می‌توانم کمک کنم.",
+            "en": "Do you need help moving your belongings? I can help."
           }
         }
       },
       {
-        "id": "w031",
+        "id": "w033",
         "text": "mı",
         "pronunciation": {
           "faReading": "ماِ",
@@ -1247,15 +1299,15 @@
           "en": "question particle"
         },
         "example": {
-          "text": "Eşyalarınızla ilgili yardım lazım mı, yardım edebilirim.",
+          "text": "Eşyalarınızı taşımak için yardım lazım mı? Yardım edebilirim.",
           "translation": {
-            "fa": "برای وسایلتان کمک لازم دارید؟ می‌توانم کمک کنم.",
-            "en": "Do you need help with your belongings? I can help."
+            "fa": "برای جابه‌جاکردن وسایلتان کمک لازم دارید؟ می‌توانم کمک کنم.",
+            "en": "Do you need help moving your belongings? I can help."
           }
         }
       },
       {
-        "id": "w032",
+        "id": "w034",
         "text": "edebilirim",
         "pronunciation": {
           "faReading": "اِدِبیلیریم",
@@ -1266,15 +1318,15 @@
           "en": "I can do (as part of helping)"
         },
         "example": {
-          "text": "Eşyalarınızla ilgili yardım lazım mı, yardım edebilirim.",
+          "text": "Eşyalarınızı taşımak için yardım lazım mı? Yardım edebilirim.",
           "translation": {
-            "fa": "برای وسایلتان کمک لازم دارید؟ می‌توانم کمک کنم.",
-            "en": "Do you need help with your belongings? I can help."
+            "fa": "برای جابه‌جاکردن وسایلتان کمک لازم دارید؟ می‌توانم کمک کنم.",
+            "en": "Do you need help moving your belongings? I can help."
           }
         }
       },
       {
-        "id": "w033",
+        "id": "w035",
         "text": "çok",
         "pronunciation": {
           "faReading": "چُک",
@@ -1285,15 +1337,15 @@
           "en": "very; much"
         },
         "example": {
-          "text": "Çok iyi olur, bu nazikliğinizden dolayı teşekkür ederim.",
+          "text": "Çok iyi olur, nazikliğiniz için teşekkür ederim.",
           "translation": {
-            "fa": "خیلی خوب می‌شود؛ بابت این لطفتان متشکرم.",
+            "fa": "خیلی خوب می‌شود؛ بابت لطفتان متشکرم.",
             "en": "That would be very nice; thank you for your kindness."
           }
         }
       },
       {
-        "id": "w034",
+        "id": "w036",
         "text": "iyi",
         "pronunciation": {
           "faReading": "ای‌یی",
@@ -1304,15 +1356,15 @@
           "en": "good"
         },
         "example": {
-          "text": "Çok iyi olur, bu nazikliğinizden dolayı teşekkür ederim.",
+          "text": "Çok iyi olur, nazikliğiniz için teşekkür ederim.",
           "translation": {
-            "fa": "خیلی خوب می‌شود؛ بابت این لطفتان متشکرم.",
+            "fa": "خیلی خوب می‌شود؛ بابت لطفتان متشکرم.",
             "en": "That would be very nice; thank you for your kindness."
           }
         }
       },
       {
-        "id": "w035",
+        "id": "w037",
         "text": "olur",
         "pronunciation": {
           "faReading": "اُلور",
@@ -1323,66 +1375,28 @@
           "en": "would be; will be"
         },
         "example": {
-          "text": "Çok iyi olur, bu nazikliğinizden dolayı teşekkür ederim.",
+          "text": "Çok iyi olur, nazikliğiniz için teşekkür ederim.",
           "translation": {
-            "fa": "خیلی خوب می‌شود؛ بابت این لطفتان متشکرم.",
-            "en": "That would be very nice; thank you for your kindness."
-          }
-        }
-      },
-      {
-        "id": "w036",
-        "text": "bu",
-        "pronunciation": {
-          "faReading": "بو",
-          "ipa": "/bu/"
-        },
-        "meaning": {
-          "fa": "این",
-          "en": "this"
-        },
-        "example": {
-          "text": "Çok iyi olur, bu nazikliğinizden dolayı teşekkür ederim.",
-          "translation": {
-            "fa": "خیلی خوب می‌شود؛ بابت این لطفتان متشکرم.",
-            "en": "That would be very nice; thank you for your kindness."
-          }
-        }
-      },
-      {
-        "id": "w037",
-        "text": "nazikliğinizden",
-        "pronunciation": {
-          "faReading": "نازیکلیینیزدِن",
-          "ipa": "/nazikliinizden/"
-        },
-        "meaning": {
-          "fa": "به‌خاطر لطفتان",
-          "en": "for your kindness"
-        },
-        "example": {
-          "text": "Çok iyi olur, bu nazikliğinizden dolayı teşekkür ederim.",
-          "translation": {
-            "fa": "خیلی خوب می‌شود؛ بابت این لطفتان متشکرم.",
+            "fa": "خیلی خوب می‌شود؛ بابت لطفتان متشکرم.",
             "en": "That would be very nice; thank you for your kindness."
           }
         }
       },
       {
         "id": "w038",
-        "text": "dolayı",
+        "text": "nazikliğiniz",
         "pronunciation": {
-          "faReading": "دُلایاِ",
-          "ipa": "/dolajɯ/"
+          "faReading": "نازیکلیینیز",
+          "ipa": "/nazikliiniz/"
         },
         "meaning": {
-          "fa": "به‌خاطر",
-          "en": "because of"
+          "fa": "لطف شما",
+          "en": "your kindness"
         },
         "example": {
-          "text": "Çok iyi olur, bu nazikliğinizden dolayı teşekkür ederim.",
+          "text": "Çok iyi olur, nazikliğiniz için teşekkür ederim.",
           "translation": {
-            "fa": "خیلی خوب می‌شود؛ بابت این لطفتان متشکرم.",
+            "fa": "خیلی خوب می‌شود؛ بابت لطفتان متشکرم.",
             "en": "That would be very nice; thank you for your kindness."
           }
         }
@@ -1399,9 +1413,9 @@
           "en": "thanks (with etmek)"
         },
         "example": {
-          "text": "Çok iyi olur, bu nazikliğinizden dolayı teşekkür ederim.",
+          "text": "Çok iyi olur, nazikliğiniz için teşekkür ederim.",
           "translation": {
-            "fa": "خیلی خوب می‌شود؛ بابت این لطفتان متشکرم.",
+            "fa": "خیلی خوب می‌شود؛ بابت لطفتان متشکرم.",
             "en": "That would be very nice; thank you for your kindness."
           }
         }
@@ -1418,26 +1432,26 @@
           "en": "I do (in thanking or responding)"
         },
         "example": {
-          "text": "Çok iyi olur, bu nazikliğinizden dolayı teşekkür ederim.",
+          "text": "Çok iyi olur, nazikliğiniz için teşekkür ederim.",
           "translation": {
-            "fa": "خیلی خوب می‌شود؛ بابت این لطفتان متشکرم.",
+            "fa": "خیلی خوب می‌شود؛ بابت لطفتان متشکرم.",
             "en": "That would be very nice; thank you for your kindness."
           }
         }
       },
       {
         "id": "w041",
-        "text": "zaten",
+        "text": "hiç",
         "pronunciation": {
-          "faReading": "زاتِن",
-          "ipa": "/zaten/"
+          "faReading": "هیچ",
+          "ipa": "/hitʃ/"
         },
         "meaning": {
-          "fa": "همین حالا هم؛ اصلاً در رفع نگرانی",
-          "en": "already; anyway in reassurance"
+          "fa": "اصلاً؛ در رفع نگرانی",
+          "en": "at all; in reassurance"
         },
         "example": {
-          "text": "Zaten sorun değil, çay veya kahve içmek ister misiniz?",
+          "text": "Hiç sorun değil, çay veya kahve içmek ister misiniz?",
           "translation": {
             "fa": "اصلاً مشکلی نیست؛ چای یا قهوه میل دارید؟",
             "en": "It's no trouble; would you like tea or coffee?"
@@ -1456,7 +1470,7 @@
           "en": "problem"
         },
         "example": {
-          "text": "Zaten sorun değil, çay veya kahve içmek ister misiniz?",
+          "text": "Hiç sorun değil, çay veya kahve içmek ister misiniz?",
           "translation": {
             "fa": "اصلاً مشکلی نیست؛ چای یا قهوه میل دارید؟",
             "en": "It's no trouble; would you like tea or coffee?"
@@ -1475,7 +1489,7 @@
           "en": "not"
         },
         "example": {
-          "text": "Zaten sorun değil, çay veya kahve içmek ister misiniz?",
+          "text": "Hiç sorun değil, çay veya kahve içmek ister misiniz?",
           "translation": {
             "fa": "اصلاً مشکلی نیست؛ چای یا قهوه میل دارید؟",
             "en": "It's no trouble; would you like tea or coffee?"
@@ -1494,7 +1508,7 @@
           "en": "tea"
         },
         "example": {
-          "text": "Zaten sorun değil, çay veya kahve içmek ister misiniz?",
+          "text": "Hiç sorun değil, çay veya kahve içmek ister misiniz?",
           "translation": {
             "fa": "اصلاً مشکلی نیست؛ چای یا قهوه میل دارید؟",
             "en": "It's no trouble; would you like tea or coffee?"
@@ -1513,7 +1527,7 @@
           "en": "or"
         },
         "example": {
-          "text": "Zaten sorun değil, çay veya kahve içmek ister misiniz?",
+          "text": "Hiç sorun değil, çay veya kahve içmek ister misiniz?",
           "translation": {
             "fa": "اصلاً مشکلی نیست؛ چای یا قهوه میل دارید؟",
             "en": "It's no trouble; would you like tea or coffee?"
@@ -1532,7 +1546,7 @@
           "en": "coffee"
         },
         "example": {
-          "text": "Zaten sorun değil, çay veya kahve içmek ister misiniz?",
+          "text": "Hiç sorun değil, çay veya kahve içmek ister misiniz?",
           "translation": {
             "fa": "اصلاً مشکلی نیست؛ چای یا قهوه میل دارید؟",
             "en": "It's no trouble; would you like tea or coffee?"
@@ -1551,7 +1565,7 @@
           "en": "to drink"
         },
         "example": {
-          "text": "Zaten sorun değil, çay veya kahve içmek ister misiniz?",
+          "text": "Hiç sorun değil, çay veya kahve içmek ister misiniz?",
           "translation": {
             "fa": "اصلاً مشکلی نیست؛ چای یا قهوه میل دارید؟",
             "en": "It's no trouble; would you like tea or coffee?"
@@ -1570,7 +1584,7 @@
           "en": "wants; with misiniz: would you like?"
         },
         "example": {
-          "text": "Zaten sorun değil, çay veya kahve içmek ister misiniz?",
+          "text": "Hiç sorun değil, çay veya kahve içmek ister misiniz?",
           "translation": {
             "fa": "اصلاً مشکلی نیست؛ چای یا قهوه میل دارید؟",
             "en": "It's no trouble; would you like tea or coffee?"
@@ -1589,7 +1603,7 @@
           "en": "polite or plural question ending"
         },
         "example": {
-          "text": "Zaten sorun değil, çay veya kahve içmek ister misiniz?",
+          "text": "Hiç sorun değil, çay veya kahve içmek ister misiniz?",
           "translation": {
             "fa": "اصلاً مشکلی نیست؛ چای یا قهوه میل دارید؟",
             "en": "It's no trouble; would you like tea or coffee?"
@@ -1608,10 +1622,10 @@
           "en": "a; one"
         },
         "example": {
-          "text": "Bir bardak çay harika olur, hâlâ boşaltmaya vakit bulamadım.",
+          "text": "Bir bardak çay harika olur, hâlâ kutuları boşaltmaya vakit bulamadım.",
           "translation": {
-            "fa": "یک لیوان چای عالی می‌شود؛ هنوز وقت نکرده‌ام وسایل را باز کنم.",
-            "en": "A glass of tea would be great; I still haven't found time to unpack."
+            "fa": "یک لیوان چای عالی می‌شود؛ هنوز وقت نکرده‌ام جعبه‌ها را خالی کنم.",
+            "en": "A glass of tea would be great; I still haven't found time to unpack the boxes."
           }
         }
       },
@@ -1627,10 +1641,10 @@
           "en": "glass"
         },
         "example": {
-          "text": "Bir bardak çay harika olur, hâlâ boşaltmaya vakit bulamadım.",
+          "text": "Bir bardak çay harika olur, hâlâ kutuları boşaltmaya vakit bulamadım.",
           "translation": {
-            "fa": "یک لیوان چای عالی می‌شود؛ هنوز وقت نکرده‌ام وسایل را باز کنم.",
-            "en": "A glass of tea would be great; I still haven't found time to unpack."
+            "fa": "یک لیوان چای عالی می‌شود؛ هنوز وقت نکرده‌ام جعبه‌ها را خالی کنم.",
+            "en": "A glass of tea would be great; I still haven't found time to unpack the boxes."
           }
         }
       },
@@ -1646,29 +1660,29 @@
           "en": "great"
         },
         "example": {
-          "text": "Bir bardak çay harika olur, hâlâ boşaltmaya vakit bulamadım.",
+          "text": "Bir bardak çay harika olur, hâlâ kutuları boşaltmaya vakit bulamadım.",
           "translation": {
-            "fa": "یک لیوان چای عالی می‌شود؛ هنوز وقت نکرده‌ام وسایل را باز کنم.",
-            "en": "A glass of tea would be great; I still haven't found time to unpack."
+            "fa": "یک لیوان چای عالی می‌شود؛ هنوز وقت نکرده‌ام جعبه‌ها را خالی کنم.",
+            "en": "A glass of tea would be great; I still haven't found time to unpack the boxes."
           }
         }
       },
       {
         "id": "w053",
-        "text": "hâlâ",
+        "text": "kutuları",
         "pronunciation": {
-          "faReading": "هاآلاآ",
-          "ipa": "/haːlaː/"
+          "faReading": "کوتولاراِ",
+          "ipa": "/kutulaɾɯ/"
         },
         "meaning": {
-          "fa": "هنوز",
-          "en": "still"
+          "fa": "جعبه‌ها را",
+          "en": "the boxes (object)"
         },
         "example": {
-          "text": "Bir bardak çay harika olur, hâlâ boşaltmaya vakit bulamadım.",
+          "text": "Bir bardak çay harika olur, hâlâ kutuları boşaltmaya vakit bulamadım.",
           "translation": {
-            "fa": "یک لیوان چای عالی می‌شود؛ هنوز وقت نکرده‌ام وسایل را باز کنم.",
-            "en": "A glass of tea would be great; I still haven't found time to unpack."
+            "fa": "یک لیوان چای عالی می‌شود؛ هنوز وقت نکرده‌ام جعبه‌ها را خالی کنم.",
+            "en": "A glass of tea would be great; I still haven't found time to unpack the boxes."
           }
         }
       },
@@ -1684,10 +1698,10 @@
           "en": "to unpack; to empty"
         },
         "example": {
-          "text": "Bir bardak çay harika olur, hâlâ boşaltmaya vakit bulamadım.",
+          "text": "Bir bardak çay harika olur, hâlâ kutuları boşaltmaya vakit bulamadım.",
           "translation": {
-            "fa": "یک لیوان چای عالی می‌شود؛ هنوز وقت نکرده‌ام وسایل را باز کنم.",
-            "en": "A glass of tea would be great; I still haven't found time to unpack."
+            "fa": "یک لیوان چای عالی می‌شود؛ هنوز وقت نکرده‌ام جعبه‌ها را خالی کنم.",
+            "en": "A glass of tea would be great; I still haven't found time to unpack the boxes."
           }
         }
       },
@@ -1703,10 +1717,10 @@
           "en": "time"
         },
         "example": {
-          "text": "Bir bardak çay harika olur, hâlâ boşaltmaya vakit bulamadım.",
+          "text": "Bir bardak çay harika olur, hâlâ kutuları boşaltmaya vakit bulamadım.",
           "translation": {
-            "fa": "یک لیوان چای عالی می‌شود؛ هنوز وقت نکرده‌ام وسایل را باز کنم.",
-            "en": "A glass of tea would be great; I still haven't found time to unpack."
+            "fa": "یک لیوان چای عالی می‌شود؛ هنوز وقت نکرده‌ام جعبه‌ها را خالی کنم.",
+            "en": "A glass of tea would be great; I still haven't found time to unpack the boxes."
           }
         }
       },
@@ -1722,10 +1736,10 @@
           "en": "I could not find"
         },
         "example": {
-          "text": "Bir bardak çay harika olur, hâlâ boşaltmaya vakit bulamadım.",
+          "text": "Bir bardak çay harika olur, hâlâ kutuları boşaltmaya vakit bulamadım.",
           "translation": {
-            "fa": "یک لیوان چای عالی می‌شود؛ هنوز وقت نکرده‌ام وسایل را باز کنم.",
-            "en": "A glass of tea would be great; I still haven't found time to unpack."
+            "fa": "یک لیوان چای عالی می‌شود؛ هنوز وقت نکرده‌ام جعبه‌ها را خالی کنم.",
+            "en": "A glass of tea would be great; I still haven't found time to unpack the boxes."
           }
         }
       },
@@ -1788,25 +1802,6 @@
       },
       {
         "id": "w060",
-        "text": "için",
-        "pronunciation": {
-          "faReading": "یچین",
-          "ipa": "/itʃin/"
-        },
-        "meaning": {
-          "fa": "برای؛ به‌خاطر",
-          "en": "for; because of"
-        },
-        "example": {
-          "text": "Bir dakikada getiririm, ağır kutular için de yardım edebilirim.",
-          "translation": {
-            "fa": "یک‌دقیقه‌ای می‌آورم؛ برای جعبه‌های سنگین هم می‌توانم کمک کنم.",
-            "en": "I'll bring it in a minute; I can help with the heavy boxes too."
-          }
-        }
-      },
-      {
-        "id": "w061",
         "text": "de",
         "pronunciation": {
           "faReading": "دِ",
@@ -1825,7 +1820,7 @@
         }
       },
       {
-        "id": "w062",
+        "id": "w061",
         "text": "yardımınızı",
         "pronunciation": {
           "faReading": "یارداِماِناِزاِ",
@@ -1836,15 +1831,15 @@
           "en": "your help (object)"
         },
         "example": {
-          "text": "Yardımınızı gerçekten takdir ediyorum, harika bir komşusuunuz.",
+          "text": "Yardımınızı gerçekten takdir ediyorum, harika bir komşusunuz.",
           "translation": {
-            "fa": "واقعاً قدردان کمکتان هستم؛ همسایهٔ فوق‌العاده‌ای هستید. [املای منبع غلط است]",
-            "en": "I really appreciate your help; you're a wonderful neighbor. [The source spelling is faulty.]"
+            "fa": "واقعاً قدردان کمکتان هستم؛ همسایهٔ فوق‌العاده‌ای هستید.",
+            "en": "I really appreciate your help; you're a wonderful neighbor."
           }
         }
       },
       {
-        "id": "w063",
+        "id": "w062",
         "text": "gerçekten",
         "pronunciation": {
           "faReading": "گِرچِکتِن",
@@ -1855,15 +1850,15 @@
           "en": "really"
         },
         "example": {
-          "text": "Yardımınızı gerçekten takdir ediyorum, harika bir komşusuunuz.",
+          "text": "Yardımınızı gerçekten takdir ediyorum, harika bir komşusunuz.",
           "translation": {
-            "fa": "واقعاً قدردان کمکتان هستم؛ همسایهٔ فوق‌العاده‌ای هستید. [املای منبع غلط است]",
-            "en": "I really appreciate your help; you're a wonderful neighbor. [The source spelling is faulty.]"
+            "fa": "واقعاً قدردان کمکتان هستم؛ همسایهٔ فوق‌العاده‌ای هستید.",
+            "en": "I really appreciate your help; you're a wonderful neighbor."
           }
         }
       },
       {
-        "id": "w064",
+        "id": "w063",
         "text": "takdir",
         "pronunciation": {
           "faReading": "تاکدیر",
@@ -1874,15 +1869,15 @@
           "en": "appreciation (with etmek)"
         },
         "example": {
-          "text": "Yardımınızı gerçekten takdir ediyorum, harika bir komşusuunuz.",
+          "text": "Yardımınızı gerçekten takdir ediyorum, harika bir komşusunuz.",
           "translation": {
-            "fa": "واقعاً قدردان کمکتان هستم؛ همسایهٔ فوق‌العاده‌ای هستید. [املای منبع غلط است]",
-            "en": "I really appreciate your help; you're a wonderful neighbor. [The source spelling is faulty.]"
+            "fa": "واقعاً قدردان کمکتان هستم؛ همسایهٔ فوق‌العاده‌ای هستید.",
+            "en": "I really appreciate your help; you're a wonderful neighbor."
           }
         }
       },
       {
-        "id": "w065",
+        "id": "w064",
         "text": "ediyorum",
         "pronunciation": {
           "faReading": "اِدییُروم",
@@ -1893,29 +1888,29 @@
           "en": "I am doing; with takdir: I appreciate"
         },
         "example": {
-          "text": "Yardımınızı gerçekten takdir ediyorum, harika bir komşusuunuz.",
+          "text": "Yardımınızı gerçekten takdir ediyorum, harika bir komşusunuz.",
           "translation": {
-            "fa": "واقعاً قدردان کمکتان هستم؛ همسایهٔ فوق‌العاده‌ای هستید. [املای منبع غلط است]",
-            "en": "I really appreciate your help; you're a wonderful neighbor. [The source spelling is faulty.]"
+            "fa": "واقعاً قدردان کمکتان هستم؛ همسایهٔ فوق‌العاده‌ای هستید.",
+            "en": "I really appreciate your help; you're a wonderful neighbor."
           }
         }
       },
       {
-        "id": "w066",
-        "text": "komşusuunuz",
+        "id": "w065",
+        "text": "komşusunuz",
         "pronunciation": {
-          "faReading": "کُمشوسوونوز",
-          "ipa": "/komʃusuunuz/"
+          "faReading": "کُمشوسونوز",
+          "ipa": "/komʃusunuz/"
         },
         "meaning": {
-          "fa": "همسایه هستید؛ صورت معیوب [صورت نامعیار منبع؛ معیار در این بافت: komşusunuz]",
-          "en": "you are a neighbor; malformed [Nonstandard source form; use in this context: komşusunuz]"
+          "fa": "همسایه هستید",
+          "en": "you are a neighbor"
         },
         "example": {
-          "text": "Yardımınızı gerçekten takdir ediyorum, harika bir komşusuunuz.",
+          "text": "Yardımınızı gerçekten takdir ediyorum, harika bir komşusunuz.",
           "translation": {
-            "fa": "واقعاً قدردان کمکتان هستم؛ همسایهٔ فوق‌العاده‌ای هستید. [املای منبع غلط است]",
-            "en": "I really appreciate your help; you're a wonderful neighbor. [The source spelling is faulty.]"
+            "fa": "واقعاً قدردان کمکتان هستم؛ همسایهٔ فوق‌العاده‌ای هستید.",
+            "en": "I really appreciate your help; you're a wonderful neighbor."
           }
         }
       }
@@ -1925,22 +1920,22 @@
         "id": "g01",
         "title": {
           "fa": "حدس دربارهٔ همسایه",
-          "en": "Recognizing a new neighbor"
+          "en": "Guessing who the neighbor is"
         },
         "explanation": {
-          "fa": "sanırım حدس گوینده را نشان می‌دهد. صورت komşumuzsınız در منبع هماهنگی واکه ندارد؛ komşumuzsunuz درست است. در Nadia هم پسوند معرفی پس از واکه به y نیاز دارد.",
-          "en": "Sanırım marks a guess. Source komşumuzsınız has a vowel-harmony error; use komşumuzsunuz. Introducing vowel-final Nadia also requires linking y."
+          "fa": "sanırım حدس مؤدبانه را نشان می‌دهد. در komşumuzsunuz، -umuz مالک «ما» و -sunuz خطاب «شما» است؛ این دو نقش با هم فرق دارند.",
+          "en": "Sanırım marks a polite guess. In komşumuzsunuz, -umuz marks our and -sunuz addresses you; ownership and person have different roles."
         },
         "example": {
-          "text": "Merhaba, sanırım bizim yeni komşumuzsınız.",
+          "text": "Merhaba, sanırım bizim yeni komşumuzsunuz.",
           "translation": {
-            "fa": "سلام، فکر می‌کنم همسایهٔ جدید ما هستید. [پسوند در منبع غلط است]",
-            "en": "Hello, I think you're our new neighbor. [The source suffix is faulty.]"
+            "fa": "سلام، فکر می‌کنم همسایهٔ جدید ما هستید.",
+            "en": "Hello, I think you're our new neighbor."
           }
         },
         "takeaway": {
-          "fa": "الگوی کاربردی: Sanırım yeni komşumuzsunuz.",
-          "en": "Use: Sanırım yeni komşumuzsunuz."
+          "fa": "الگوی کاربردی: Sanırım bizim yeni komşumuzsunuz.",
+          "en": "Use: Sanırım bizim yeni komşumuzsunuz."
         },
         "tables": [
           {
@@ -1965,26 +1960,14 @@
             "rows": [
               [
                 {
-                  "text": "komşumuzsınız"
+                  "text": "bizim yeni komşumuzsunuz"
                 },
                 {
-                  "text": "Sanırım yeni komşumuzsunuz."
+                  "text": "Sanırım bizim yeni komşumuzsunuz."
                 },
                 {
                   "fa": "فکر می‌کنم همسایهٔ جدید ما هستید.",
                   "en": "I think you are our new neighbor."
-                }
-              ],
-              [
-                {
-                  "text": "Nadia'ım"
-                },
-                {
-                  "text": "Nadia'yım."
-                },
-                {
-                  "fa": "من نادیا هستم.",
-                  "en": "I am Nadia."
                 }
               ]
             ]
@@ -1994,12 +1977,12 @@
       {
         "id": "g02",
         "title": {
-          "fa": "دیروز اسباب‌کشی کردم",
-          "en": "A completed move yesterday"
+          "fa": "جابه‌جایی گذشته و اسم من",
+          "en": "A past move and my name"
         },
         "explanation": {
-          "fa": "taşındım از taşınmak است و با dün یک جابه‌جایی تمام‌شده را نشان می‌دهد. adım یعنی اسم من؛ آن را با نامی که بعدش می‌آید کامل کن.",
-          "en": "Taşındım comes from taşınmak and, with dün, describes a completed move. Adım means my name; add the name after it."
+          "fa": "dün با taşındım رویدادی تمام‌شده در دیروز می‌سازد. adım از ad و مالک اول‌شخص ساخته می‌شود؛ نام پس از آن می‌آید.",
+          "en": "Dün with taşındım dates a completed move yesterday. Adım combines ad and first-person ownership; the name follows."
         },
         "example": {
           "text": "Evet, dün taşındım, adım Farhad.",
@@ -2052,23 +2035,23 @@
       {
         "id": "g03",
         "title": {
-          "fa": "تا اینجا نظرتان چیست؟",
-          "en": "Asking for an impression so far"
+          "fa": "نظر تا اینجا",
+          "en": "An impression so far"
         },
         "explanation": {
-          "fa": "şimdiye kadar بازهٔ «تا الان» را می‌سازد. nasıl buldunuz اینجا به معنی «نظرتان چه بود؟» است، نه اینکه چطور چیزی گم‌شده را پیدا کردید.",
-          "en": "Şimdiye kadar means so far. Nasıl buldunuz asks for an impression here, not how someone located a lost object."
+          "fa": "şimdiye kadar بازهٔ تا الان را می‌سازد. burayı مفعولِ «اینجا» و nasıl buldunuz پرسشِ برداشت و نظر است، نه پیداکردن یک شیء گم‌شده.",
+          "en": "Şimdiye kadar means so far. Burayı is this place as an object; nasıl buldunuz asks for an impression, not how a lost object was located."
         },
         "example": {
-          "text": "Ben Nadia'ım, binaya hoş geldiniz, şimdiye kadar nasıl buldunuz?",
+          "text": "Ben Nadia'yım, binaya hoş geldiniz. Şimdiye kadar burayı nasıl buldunuz?",
           "translation": {
             "fa": "من نادیا هستم؛ به ساختمان خوش آمدید. تا الان اینجا را چطور دیده‌اید؟",
             "en": "I'm Nadia; welcome to the building. How have you found it so far?"
           }
         },
         "takeaway": {
-          "fa": "الگوی کاربردی: Şimdiye kadar nasıl buldunuz?",
-          "en": "Use: Şimdiye kadar nasıl buldunuz?"
+          "fa": "الگوی کاربردی: Şimdiye kadar burayı nasıl buldunuz?",
+          "en": "Use: Şimdiye kadar burayı nasıl buldunuz?"
         },
         "tables": [
           {
@@ -2093,14 +2076,14 @@
             "rows": [
               [
                 {
-                  "text": "şimdiye kadar nasıl buldunuz"
+                  "text": "burayı nasıl buldunuz"
                 },
                 {
-                  "text": "Şimdiye kadar nasıl buldunuz?"
+                  "text": "Şimdiye kadar burayı nasıl buldunuz?"
                 },
                 {
-                  "fa": "تا الان نظرتان چیست؟",
-                  "en": "How have you found it so far?"
+                  "fa": "تا الان نظرتان دربارهٔ اینجا چیست؟",
+                  "en": "How have you found this place so far?"
                 }
               ]
             ]
@@ -2110,23 +2093,23 @@
       {
         "id": "g04",
         "title": {
-          "fa": "پیشنهاد کمک",
-          "en": "Offering help"
+          "fa": "هدف کمک و توانایی",
+          "en": "The purpose of help and ability"
         },
         "explanation": {
-          "fa": "lazım mı نیاز را می‌پرسد. yardım edebilirim با -ebil توانایی و آمادگی کمک را نشان می‌دهد. eşyalarınızla ilgili یعنی دربارهٔ وسایل شما.",
-          "en": "Lazım mı asks whether help is needed. Yardım edebilirim uses -ebil to offer ability and willingness. Eşyalarınızla ilgili means concerning your belongings."
+          "fa": "eşyalarınızı taşımak için هدف را جابه‌جاکردن وسایل شما بیان می‌کند. lazım mı نیاز را می‌پرسد و edebilirim آمادگی و توانایی کمک است.",
+          "en": "Eşyalarınızı taşımak için gives the purpose as moving your belongings. Lazım mı asks about need; edebilirim offers willingness and ability."
         },
         "example": {
-          "text": "Eşyalarınızla ilgili yardım lazım mı, yardım edebilirim.",
+          "text": "Eşyalarınızı taşımak için yardım lazım mı? Yardım edebilirim.",
           "translation": {
-            "fa": "برای وسایلتان کمک لازم دارید؟ می‌توانم کمک کنم.",
-            "en": "Do you need help with your belongings? I can help."
+            "fa": "برای جابه‌جاکردن وسایلتان کمک لازم دارید؟ می‌توانم کمک کنم.",
+            "en": "Do you need help moving your belongings? I can help."
           }
         },
         "takeaway": {
-          "fa": "الگوی کاربردی: Yardım lazım mı? Yardım edebilirim.",
-          "en": "Use: Yardım lazım mı? Yardım edebilirim."
+          "fa": "الگوی کاربردی: Yardım edebilirim.",
+          "en": "Use: Yardım edebilirim."
         },
         "tables": [
           {
@@ -2151,14 +2134,14 @@
             "rows": [
               [
                 {
-                  "text": "yardım lazım mı, yardım edebilirim"
+                  "text": "Yardım edebilirim"
                 },
                 {
-                  "text": "Yardım lazım mı? Yardım edebilirim."
+                  "text": "Yardım edebilirim."
                 },
                 {
-                  "fa": "کمک لازم دارید؟ می‌توانم کمک کنم.",
-                  "en": "Do you need help? I can help."
+                  "fa": "می‌توانم کمک کنم.",
+                  "en": "I can help."
                 }
               ]
             ]
@@ -2168,23 +2151,23 @@
       {
         "id": "g05",
         "title": {
-          "fa": "هنوز وقت نکرده‌ام",
-          "en": "Not finding time yet"
+          "fa": "هنوز فرصت نشده",
+          "en": "Not having found time yet"
         },
         "explanation": {
-          "fa": "در hâlâ boşaltmaya vakit bulamadım، -amadım یعنی «نتوانستم» و boşaltmaya فعالیت موردنظر را مشخص می‌کند. hala در نوبت چهارم هم منظورش hâlâ است؛ hala بدون کلاهک در معیار معنی «عمه» دارد.",
-          "en": "In hâlâ boşaltmaya vakit bulamadım, -amadım means could not and boşaltmaya names the activity. Source hala in turn four intends hâlâ; standard hala without circumflex means paternal aunt."
+          "fa": "hâlâ یعنی هنوز؛ boşaltmaya فعالیت موردنظر و vakit bulamadım ناتوانی در پیداکردن وقت تا این مرحله است. kutuları نشان می‌دهد چه چیزی باید خالی شود.",
+          "en": "Hâlâ means still; boşaltmaya names the activity and vakit bulamadım says no time has been found so far. Kutuları identifies the boxes to unpack."
         },
         "example": {
-          "text": "Bir bardak çay harika olur, hâlâ boşaltmaya vakit bulamadım.",
+          "text": "Bir bardak çay harika olur, hâlâ kutuları boşaltmaya vakit bulamadım.",
           "translation": {
-            "fa": "یک لیوان چای عالی می‌شود؛ هنوز وقت نکرده‌ام وسایل را باز کنم.",
-            "en": "A glass of tea would be great; I still haven't found time to unpack."
+            "fa": "یک لیوان چای عالی می‌شود؛ هنوز وقت نکرده‌ام جعبه‌ها را خالی کنم.",
+            "en": "A glass of tea would be great; I still haven't found time to unpack the boxes."
           }
         },
         "takeaway": {
-          "fa": "الگوی کاربردی: Hâlâ boşaltmaya vakit bulamadım.",
-          "en": "Use: Hâlâ boşaltmaya vakit bulamadım."
+          "fa": "الگوی کاربردی: Hâlâ kutuları boşaltmaya vakit bulamadım.",
+          "en": "Use: Hâlâ kutuları boşaltmaya vakit bulamadım."
         },
         "tables": [
           {
@@ -2209,14 +2192,14 @@
             "rows": [
               [
                 {
-                  "text": "hâlâ boşaltmaya vakit bulamadım"
+                  "text": "hâlâ kutuları boşaltmaya vakit bulamadım"
                 },
                 {
-                  "text": "Hâlâ boşaltmaya vakit bulamadım."
+                  "text": "Hâlâ kutuları boşaltmaya vakit bulamadım."
                 },
                 {
-                  "fa": "هنوز وقت بازکردن وسایل را پیدا نکرده‌ام.",
-                  "en": "I still have not found time to unpack."
+                  "fa": "هنوز فرصت خالی‌کردن جعبه‌ها را پیدا نکرده‌ام.",
+                  "en": "I still have not found time to unpack the boxes."
                 }
               ]
             ]
@@ -2226,23 +2209,23 @@
       {
         "id": "g06",
         "title": {
-          "fa": "تشکر و تعریف درست",
-          "en": "Thanking and complimenting correctly"
+          "fa": "قدردانی مشخص از کمک",
+          "en": "Explicit appreciation of help"
         },
         "explanation": {
-          "fa": "Yardımınızı takdir ediyorum یعنی قدردان کمک شما هستم؛ -ınızı نشانهٔ «کمک شما را» است. komşusuunuz در منبع غلط تایپی است؛ komşusunuz درست است.",
-          "en": "Yardımınızı takdir ediyorum means I appreciate your help; -ınızı marks your help as the object. Source komşusuunuz is misspelled; use komşusunuz."
+          "fa": "yardımınızı کمک شما را به‌عنوان مفعول مشخص می‌کند. takdir ediyorum ترکیب قدردانی است و gerçekten شدتِ صادقانهٔ آن را می‌رساند.",
+          "en": "Yardımınızı marks your help as the definite object. Takdir ediyorum expresses appreciation and gerçekten reinforces its sincerity."
         },
         "example": {
-          "text": "Yardımınızı gerçekten takdir ediyorum, harika bir komşusuunuz.",
+          "text": "Yardımınızı gerçekten takdir ediyorum, harika bir komşusunuz.",
           "translation": {
-            "fa": "واقعاً قدردان کمکتان هستم؛ همسایهٔ فوق‌العاده‌ای هستید. [املای منبع غلط است]",
-            "en": "I really appreciate your help; you're a wonderful neighbor. [The source spelling is faulty.]"
+            "fa": "واقعاً قدردان کمکتان هستم؛ همسایهٔ فوق‌العاده‌ای هستید.",
+            "en": "I really appreciate your help; you're a wonderful neighbor."
           }
         },
         "takeaway": {
-          "fa": "الگوی کاربردی: Harika bir komşusunuz.",
-          "en": "Use: Harika bir komşusunuz."
+          "fa": "الگوی کاربردی: Yardımınızı gerçekten takdir ediyorum.",
+          "en": "Use: Yardımınızı gerçekten takdir ediyorum."
         },
         "tables": [
           {
@@ -2267,7 +2250,19 @@
             "rows": [
               [
                 {
-                  "text": "harika bir komşusuunuz"
+                  "text": "Yardımınızı gerçekten takdir ediyorum"
+                },
+                {
+                  "text": "Yardımınızı gerçekten takdir ediyorum."
+                },
+                {
+                  "fa": "واقعاً قدردان کمکتان هستم.",
+                  "en": "I really appreciate your help."
+                }
+              ],
+              [
+                {
+                  "text": "harika bir komşusunuz"
                 },
                 {
                   "text": "Harika bir komşusunuz."
@@ -2308,21 +2303,21 @@
       },
       {
         "id": "p02",
-        "text": "şimdiye kadar nasıl buldunuz?",
+        "text": "Şimdiye kadar burayı nasıl buldunuz?",
         "pronunciation": {
-          "faReading": "شیمدییِ کادار ناساِل بولدونوز",
-          "ipa": "/ʃimdije kadaɾ nasɯl buldunuz/"
+          "faReading": "شیمدییِ کادار بورایاِ ناساِل بولدونوز",
+          "ipa": "/ʃimdije kadaɾ buɾajɯ nasɯl buldunuz/"
         },
         "meaning": {
-          "fa": "تا الان نظرتان چیست؟",
-          "en": "How have you found it so far?"
+          "fa": "تا الان نظرتان دربارهٔ اینجا چیست؟",
+          "en": "How have you found this place so far?"
         },
         "context": {
-          "fa": "گرفتن برداشت اولیه از محل تازه.",
-          "en": "Asking for an initial impression of a new place."
+          "fa": "پرسش دربارهٔ برداشت اولیه از ساختمان تازه.",
+          "en": "Asks for an initial impression of the new building."
         },
         "example": {
-          "text": "Ben Nadia'ım, binaya hoş geldiniz, şimdiye kadar nasıl buldunuz?",
+          "text": "Ben Nadia'yım, binaya hoş geldiniz. Şimdiye kadar burayı nasıl buldunuz?",
           "translation": {
             "fa": "من نادیا هستم؛ به ساختمان خوش آمدید. تا الان اینجا را چطور دیده‌اید؟",
             "en": "I'm Nadia; welcome to the building. How have you found it so far?"
@@ -2345,16 +2340,16 @@
           "en": "Offering assistance with moving."
         },
         "example": {
-          "text": "Eşyalarınızla ilgili yardım lazım mı, yardım edebilirim.",
+          "text": "Eşyalarınızı taşımak için yardım lazım mı? Yardım edebilirim.",
           "translation": {
-            "fa": "برای وسایلتان کمک لازم دارید؟ می‌توانم کمک کنم.",
-            "en": "Do you need help with your belongings? I can help."
+            "fa": "برای جابه‌جاکردن وسایلتان کمک لازم دارید؟ می‌توانم کمک کنم.",
+            "en": "Do you need help moving your belongings? I can help."
           }
         }
       },
       {
         "id": "p04",
-        "text": "yardım edebilirim",
+        "text": "Yardım edebilirim",
         "pronunciation": {
           "faReading": "یارداِم اِدِبیلیریم",
           "ipa": "/jaɾdɯm edebiliɾim/"
@@ -2364,14 +2359,14 @@
           "en": "I can help"
         },
         "context": {
-          "fa": "اعلام آمادگی برای کمک، نه تضمین تمام‌کردن کار.",
-          "en": "Offering willingness and ability, not guaranteeing completion."
+          "fa": "اعلام آمادگی برای کمک؛ نه تضمین تمام‌کردن کار.",
+          "en": "An offer of assistance, not a guarantee of completion."
         },
         "example": {
-          "text": "Eşyalarınızla ilgili yardım lazım mı, yardım edebilirim.",
+          "text": "Eşyalarınızı taşımak için yardım lazım mı? Yardım edebilirim.",
           "translation": {
-            "fa": "برای وسایلتان کمک لازم دارید؟ می‌توانم کمک کنم.",
-            "en": "Do you need help with your belongings? I can help."
+            "fa": "برای جابه‌جاکردن وسایلتان کمک لازم دارید؟ می‌توانم کمک کنم.",
+            "en": "Do you need help moving your belongings? I can help."
           }
         }
       },
@@ -2391,7 +2386,7 @@
           "en": "A polite drink offer with two choices."
         },
         "example": {
-          "text": "Zaten sorun değil, çay veya kahve içmek ister misiniz?",
+          "text": "Hiç sorun değil, çay veya kahve içmek ister misiniz?",
           "translation": {
             "fa": "اصلاً مشکلی نیست؛ چای یا قهوه میل دارید؟",
             "en": "It's no trouble; would you like tea or coffee?"
@@ -2414,10 +2409,10 @@
           "en": "Explicit appreciation of the other person’s help."
         },
         "example": {
-          "text": "Yardımınızı gerçekten takdir ediyorum, harika bir komşusuunuz.",
+          "text": "Yardımınızı gerçekten takdir ediyorum, harika bir komşusunuz.",
           "translation": {
-            "fa": "واقعاً قدردان کمکتان هستم؛ همسایهٔ فوق‌العاده‌ای هستید. [املای منبع غلط است]",
-            "en": "I really appreciate your help; you're a wonderful neighbor. [The source spelling is faulty.]"
+            "fa": "واقعاً قدردان کمکتان هستم؛ همسایهٔ فوق‌العاده‌ای هستید.",
+            "en": "I really appreciate your help; you're a wonderful neighbor."
           }
         }
       }

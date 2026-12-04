@@ -30,10 +30,10 @@
     {
       "id": "t01",
       "speakerId": "reza",
-      "text": "Selam Sam, arkadaşım Leila'yı tanımak istiyorsun.",
+      "text": "Selam Sam, seni arkadaşım Leila ile tanıştırmak istiyorum.",
       "translation": {
-        "fa": "سلام سم؛ می‌خواهی با دوستم لیلا آشنا شوی.",
-        "en": "Hi Sam; you want to meet my friend Leila."
+        "fa": "سلام سم، می‌خواهم تو را با دوستم لیلا آشنا کنم.",
+        "en": "Hi Sam, I want to introduce you to my friend Leila."
       },
       "tokens": [
         {
@@ -51,6 +51,13 @@
           }
         },
         {
+          "surface": "seni",
+          "gloss": {
+            "fa": "تو را",
+            "en": "you (informal object)"
+          }
+        },
+        {
           "surface": "arkadaşım",
           "gloss": {
             "fa": "دوستم",
@@ -58,24 +65,31 @@
           }
         },
         {
-          "surface": "Leila'yı",
+          "surface": "Leila",
           "gloss": {
-            "fa": "لیلا را",
-            "en": "Leila (object)"
+            "fa": "لیلا",
+            "en": "Leila (name)"
           }
         },
         {
-          "surface": "tanımak",
+          "surface": "ile",
           "gloss": {
-            "fa": "شناختن؛ آشناشدن با",
-            "en": "to know; to meet"
+            "fa": "با",
+            "en": "with"
           }
         },
         {
-          "surface": "istiyorsun.",
+          "surface": "tanıştırmak",
           "gloss": {
-            "fa": "می‌خواهی",
-            "en": "you want"
+            "fa": "آشناکردن؛ معرفی‌کردن",
+            "en": "to introduce"
+          }
+        },
+        {
+          "surface": "istiyorum.",
+          "gloss": {
+            "fa": "می‌خواهم",
+            "en": "I want"
           }
         }
       ]
@@ -83,7 +97,7 @@
     {
       "id": "t02",
       "speakerId": "sam",
-      "text": "Merhaba Leila, tanışmaktan çok memnun oldum.",
+      "text": "Merhaba Leila, tanıştığıma çok memnun oldum.",
       "translation": {
         "fa": "سلام لیلا، از آشنایی با تو خیلی خوشوقت شدم.",
         "en": "Hello Leila, I'm very pleased to meet you."
@@ -104,10 +118,10 @@
           }
         },
         {
-          "surface": "tanışmaktan",
+          "surface": "tanıştığıma",
           "gloss": {
-            "fa": "از آشناشدن",
-            "en": "from meeting"
+            "fa": "از آشنایی من",
+            "en": "that I met you"
           }
         },
         {
@@ -136,7 +150,7 @@
     {
       "id": "t03",
       "speakerId": "reza",
-      "text": "Leila bir grafik tasarımcısı ve henüz kendi stüdyosunu açtı.",
+      "text": "Leila bir grafik tasarımcısı ve kendi stüdyosunu yeni açtı.",
       "translation": {
         "fa": "لیلا طراح گرافیک است و به‌تازگی استودیوی خودش را باز کرده است.",
         "en": "Leila is a graphic designer and has just opened her own studio."
@@ -178,13 +192,6 @@
           }
         },
         {
-          "surface": "henüz",
-          "gloss": {
-            "fa": "تازه؛ به‌تازگی در این بافت",
-            "en": "just; recently in this context"
-          }
-        },
-        {
           "surface": "kendi",
           "gloss": {
             "fa": "خودش",
@@ -199,6 +206,13 @@
           }
         },
         {
+          "surface": "yeni",
+          "gloss": {
+            "fa": "جدید",
+            "en": "new"
+          }
+        },
+        {
           "surface": "açtı.",
           "gloss": {
             "fa": "باز کرد",
@@ -210,17 +224,17 @@
     {
       "id": "t04",
       "speakerId": "sam",
-      "text": "Bu etkileyici duruyor, ne kadardır birbirinizi tanıyorsunuz?",
+      "text": "Kulağa etkileyici geliyor, ne zamandır birbirinizi tanıyorsunuz?",
       "translation": {
         "fa": "تأثیرگذار به نظر می‌رسد؛ چه مدت است همدیگر را می‌شناسید؟",
         "en": "That sounds impressive; how long have you known each other?"
       },
       "tokens": [
         {
-          "surface": "Bu",
+          "surface": "Kulağa",
           "gloss": {
-            "fa": "این",
-            "en": "this"
+            "fa": "به گوش؛ با geliyor: به نظر می‌رسد",
+            "en": "to the ear; with geliyor: sounds"
           }
         },
         {
@@ -231,10 +245,10 @@
           }
         },
         {
-          "surface": "duruyor,",
+          "surface": "geliyor,",
           "gloss": {
-            "fa": "به نظر می‌رسد",
-            "en": "seems; looks"
+            "fa": "می‌آید؛ با kulağa: به گوش می‌رسد",
+            "en": "comes; with kulağa: sounds"
           }
         },
         {
@@ -245,10 +259,10 @@
           }
         },
         {
-          "surface": "kadardır",
+          "surface": "zamandır",
           "gloss": {
-            "fa": "چه مدت است؛ همراه ne",
-            "en": "for how long (with ne)"
+            "fa": "مدت است؛ همراه ne: چه مدت است",
+            "en": "for some time; with ne: for how long"
           }
         },
         {
@@ -316,21 +330,14 @@
     {
       "id": "t06",
       "speakerId": "sam",
-      "text": "Bu sağlam bir dostluk, onunla senin vasıtalanarak tanışmaktan mutluyum.",
+      "text": "Sağlam bir dostluğunuz var, onunla senin sayende tanışmaktan mutluyum.",
       "translation": {
-        "fa": "این دوستی محکمی است؛ خوشحالم که از طریق تو با او آشنا می‌شوم. [مقصود واژهٔ معیوب منبع]",
-        "en": "That's a strong friendship; I'm happy to meet her through you. [Intended meaning of a malformed source word.]"
+        "fa": "دوستی محکمی دارید؛ خوشحالم که به لطف تو با او آشنا می‌شوم.",
+        "en": "You have a strong friendship; I'm happy to meet her thanks to you."
       },
       "tokens": [
         {
-          "surface": "Bu",
-          "gloss": {
-            "fa": "این",
-            "en": "this"
-          }
-        },
-        {
-          "surface": "sağlam",
+          "surface": "Sağlam",
           "gloss": {
             "fa": "محکم؛ استوار",
             "en": "strong; solid"
@@ -344,10 +351,17 @@
           }
         },
         {
-          "surface": "dostluk,",
+          "surface": "dostluğunuz",
           "gloss": {
-            "fa": "دوستی",
-            "en": "friendship"
+            "fa": "دوستی شما",
+            "en": "your friendship"
+          }
+        },
+        {
+          "surface": "var,",
+          "gloss": {
+            "fa": "هست؛ وجود دارد",
+            "en": "there is; have"
           }
         },
         {
@@ -365,10 +379,10 @@
           }
         },
         {
-          "surface": "vasıtalanarak",
+          "surface": "sayende",
           "gloss": {
-            "fa": "صورت معیوبِ «از طریق» [صورت نامعیار منبع؛ معیار در این بافت: vasıtanla (in this context)]",
-            "en": "malformed form intended as through [Nonstandard source form; use in this context: vasıtanla (in this context)]"
+            "fa": "به لطف تو",
+            "en": "thanks to you"
           }
         },
         {
@@ -390,7 +404,7 @@
     {
       "id": "t07",
       "speakerId": "reza",
-      "text": "Çok dostcanlıdır, ikinizin anlaşacağına eminim.",
+      "text": "Çok dost canlısıdır, ikinizin iyi anlaşacağına eminim.",
       "translation": {
         "fa": "خیلی خوش‌برخورد است؛ مطمئنم شما دو نفر با هم کنار می‌آیید.",
         "en": "She's very friendly; I'm sure you two will get along."
@@ -404,10 +418,17 @@
           }
         },
         {
-          "surface": "dostcanlıdır,",
+          "surface": "dost",
           "gloss": {
-            "fa": "خوش‌برخورد است؛ املای معیار: dost canlısıdır",
-            "en": "is friendly; standard spelling: dost canlısıdır"
+            "fa": "دوست؛ در dost canlısı: خوش‌برخورد",
+            "en": "friend; in dost canlısı: friendly"
+          }
+        },
+        {
+          "surface": "canlısıdır,",
+          "gloss": {
+            "fa": "صمیمی و خوش‌برخورد است؛ همراه dost",
+            "en": "is friendly (with dost)"
           }
         },
         {
@@ -415,6 +436,13 @@
           "gloss": {
             "fa": "شما دو نفر؛ ملکی",
             "en": "of the two of you"
+          }
+        },
+        {
+          "surface": "iyi",
+          "gloss": {
+            "fa": "خوب",
+            "en": "good"
           }
         },
         {
@@ -436,14 +464,28 @@
     {
       "id": "t08",
       "speakerId": "sam",
-      "text": "Eminim, belki üçümüz önümüzdeki hafta kahve içebiliriz.",
+      "text": "Ben de eminim, belki üçümüz önümüzdeki hafta kahve içebiliriz.",
       "translation": {
-        "fa": "مطمئنم؛ شاید هفتهٔ آینده هر سه با هم قهوه بخوریم.",
-        "en": "I'm sure; perhaps the three of us can have coffee next week."
+        "fa": "من هم مطمئنم؛ شاید هفتهٔ آینده هر سه با هم قهوه بخوریم.",
+        "en": "I'm sure too; perhaps the three of us can have coffee next week."
       },
       "tokens": [
         {
-          "surface": "Eminim,",
+          "surface": "Ben",
+          "gloss": {
+            "fa": "من",
+            "en": "I"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "eminim,",
           "gloss": {
             "fa": "مطمئنم",
             "en": "I am sure"
@@ -496,21 +538,14 @@
     {
       "id": "t09",
       "speakerId": "reza",
-      "text": "Bu harika bir fikir, Leila'ya sorar ve düzenleriz.",
+      "text": "Harika bir fikir, Leila'ya sorar ve bir buluşma ayarlarız.",
       "translation": {
-        "fa": "فکر خیلی خوبی است؛ از لیلا می‌پرسیم و هماهنگ می‌کنیم.",
-        "en": "That's a great idea; we'll ask Leila and arrange it."
+        "fa": "فکر عالی‌ای است؛ از لیلا می‌پرسیم و یک دیدار هماهنگ می‌کنیم.",
+        "en": "Great idea; we'll ask Leila and arrange a meeting."
       },
       "tokens": [
         {
-          "surface": "Bu",
-          "gloss": {
-            "fa": "این",
-            "en": "this"
-          }
-        },
-        {
-          "surface": "harika",
+          "surface": "Harika",
           "gloss": {
             "fa": "عالی",
             "en": "great"
@@ -540,8 +575,8 @@
         {
           "surface": "sorar",
           "gloss": {
-            "fa": "می‌پرسد؛ اینجا همراه düzenleriz: می‌پرسیم",
-            "en": "asks; here coordinated as we will ask"
+            "fa": "می‌پرسیم؛ در پیوند با ayarlarız",
+            "en": "we will ask; coordinated with ayarlarız"
           }
         },
         {
@@ -552,7 +587,21 @@
           }
         },
         {
-          "surface": "düzenleriz.",
+          "surface": "bir",
+          "gloss": {
+            "fa": "یک",
+            "en": "a; one"
+          }
+        },
+        {
+          "surface": "buluşma",
+          "gloss": {
+            "fa": "دیدار؛ قرار ملاقات",
+            "en": "meeting; get-together"
+          }
+        },
+        {
+          "surface": "ayarlarız.",
           "gloss": {
             "fa": "هماهنگ می‌کنیم",
             "en": "we will arrange"
@@ -563,24 +612,24 @@
     {
       "id": "t10",
       "speakerId": "sam",
-      "text": "Önemli değil, bunu gerçekten sabırsızlıkla bekliyorum.",
+      "text": "Çok güzel, bunu gerçekten sabırsızlıkla bekliyorum.",
       "translation": {
-        "fa": "مهم نیست؛ واقعاً بی‌صبرانه منتظرش هستم.",
-        "en": "It doesn't matter; I'm really looking forward to it."
+        "fa": "خیلی خوب است؛ واقعاً بی‌صبرانه منتظرش هستم.",
+        "en": "Very nice; I'm really looking forward to it."
       },
       "tokens": [
         {
-          "surface": "Önemli",
+          "surface": "Çok",
           "gloss": {
-            "fa": "مهم",
-            "en": "important"
+            "fa": "خیلی",
+            "en": "very; much"
           }
         },
         {
-          "surface": "değil,",
+          "surface": "güzel,",
           "gloss": {
-            "fa": "نیست",
-            "en": "not"
+            "fa": "خوب؛ زیبا",
+            "en": "nice; beautiful"
           }
         },
         {
@@ -620,18 +669,18 @@
         "id": "w001",
         "text": "selam",
         "pronunciation": {
-          "faReading": "سِلام",
-          "ipa": "/selam/"
+          "faReading": "سِلاآم",
+          "ipa": "/selaːm/"
         },
         "meaning": {
           "fa": "سلامِ خودمانی",
           "en": "hi"
         },
         "example": {
-          "text": "Selam Sam, arkadaşım Leila'yı tanımak istiyorsun.",
+          "text": "Selam Sam, seni arkadaşım Leila ile tanıştırmak istiyorum.",
           "translation": {
-            "fa": "سلام سم؛ می‌خواهی با دوستم لیلا آشنا شوی.",
-            "en": "Hi Sam; you want to meet my friend Leila."
+            "fa": "سلام سم، می‌خواهم تو را با دوستم لیلا آشنا کنم.",
+            "en": "Hi Sam, I want to introduce you to my friend Leila."
           }
         }
       },
@@ -647,15 +696,34 @@
           "en": "Sam (name)"
         },
         "example": {
-          "text": "Selam Sam, arkadaşım Leila'yı tanımak istiyorsun.",
+          "text": "Selam Sam, seni arkadaşım Leila ile tanıştırmak istiyorum.",
           "translation": {
-            "fa": "سلام سم؛ می‌خواهی با دوستم لیلا آشنا شوی.",
-            "en": "Hi Sam; you want to meet my friend Leila."
+            "fa": "سلام سم، می‌خواهم تو را با دوستم لیلا آشنا کنم.",
+            "en": "Hi Sam, I want to introduce you to my friend Leila."
           }
         }
       },
       {
         "id": "w003",
+        "text": "seni",
+        "pronunciation": {
+          "faReading": "سِنی",
+          "ipa": "/seni/"
+        },
+        "meaning": {
+          "fa": "تو را",
+          "en": "you (informal object)"
+        },
+        "example": {
+          "text": "Selam Sam, seni arkadaşım Leila ile tanıştırmak istiyorum.",
+          "translation": {
+            "fa": "سلام سم، می‌خواهم تو را با دوستم لیلا آشنا کنم.",
+            "en": "Hi Sam, I want to introduce you to my friend Leila."
+          }
+        }
+      },
+      {
+        "id": "w004",
         "text": "arkadaşım",
         "pronunciation": {
           "faReading": "ارکاداشاِم",
@@ -666,91 +734,15 @@
           "en": "my friend"
         },
         "example": {
-          "text": "Selam Sam, arkadaşım Leila'yı tanımak istiyorsun.",
+          "text": "Selam Sam, seni arkadaşım Leila ile tanıştırmak istiyorum.",
           "translation": {
-            "fa": "سلام سم؛ می‌خواهی با دوستم لیلا آشنا شوی.",
-            "en": "Hi Sam; you want to meet my friend Leila."
-          }
-        }
-      },
-      {
-        "id": "w004",
-        "text": "leila'yı",
-        "pronunciation": {
-          "faReading": "لِیلایاِ",
-          "ipa": "/leilajɯ/"
-        },
-        "meaning": {
-          "fa": "لیلا را",
-          "en": "Leila (object)"
-        },
-        "example": {
-          "text": "Selam Sam, arkadaşım Leila'yı tanımak istiyorsun.",
-          "translation": {
-            "fa": "سلام سم؛ می‌خواهی با دوستم لیلا آشنا شوی.",
-            "en": "Hi Sam; you want to meet my friend Leila."
+            "fa": "سلام سم، می‌خواهم تو را با دوستم لیلا آشنا کنم.",
+            "en": "Hi Sam, I want to introduce you to my friend Leila."
           }
         }
       },
       {
         "id": "w005",
-        "text": "tanımak",
-        "pronunciation": {
-          "faReading": "تاناِماک",
-          "ipa": "/tanɯmak/"
-        },
-        "meaning": {
-          "fa": "شناختن؛ آشناشدن با",
-          "en": "to know; to meet"
-        },
-        "example": {
-          "text": "Selam Sam, arkadaşım Leila'yı tanımak istiyorsun.",
-          "translation": {
-            "fa": "سلام سم؛ می‌خواهی با دوستم لیلا آشنا شوی.",
-            "en": "Hi Sam; you want to meet my friend Leila."
-          }
-        }
-      },
-      {
-        "id": "w006",
-        "text": "istiyorsun",
-        "pronunciation": {
-          "faReading": "یستییُرسون",
-          "ipa": "/istijoɾsun/"
-        },
-        "meaning": {
-          "fa": "می‌خواهی",
-          "en": "you want"
-        },
-        "example": {
-          "text": "Selam Sam, arkadaşım Leila'yı tanımak istiyorsun.",
-          "translation": {
-            "fa": "سلام سم؛ می‌خواهی با دوستم لیلا آشنا شوی.",
-            "en": "Hi Sam; you want to meet my friend Leila."
-          }
-        }
-      },
-      {
-        "id": "w007",
-        "text": "merhaba",
-        "pronunciation": {
-          "faReading": "مِرحابا",
-          "ipa": "/meɾhaba/"
-        },
-        "meaning": {
-          "fa": "سلام",
-          "en": "hello"
-        },
-        "example": {
-          "text": "Merhaba Leila, tanışmaktan çok memnun oldum.",
-          "translation": {
-            "fa": "سلام لیلا، از آشنایی با تو خیلی خوشوقت شدم.",
-            "en": "Hello Leila, I'm very pleased to meet you."
-          }
-        }
-      },
-      {
-        "id": "w008",
         "text": "leila",
         "pronunciation": {
           "faReading": "لِیلا",
@@ -761,26 +753,83 @@
           "en": "Leila (name)"
         },
         "example": {
-          "text": "Merhaba Leila, tanışmaktan çok memnun oldum.",
+          "text": "Selam Sam, seni arkadaşım Leila ile tanıştırmak istiyorum.",
           "translation": {
-            "fa": "سلام لیلا، از آشنایی با تو خیلی خوشوقت شدم.",
-            "en": "Hello Leila, I'm very pleased to meet you."
+            "fa": "سلام سم، می‌خواهم تو را با دوستم لیلا آشنا کنم.",
+            "en": "Hi Sam, I want to introduce you to my friend Leila."
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "ile",
+        "pronunciation": {
+          "faReading": "یلِ",
+          "ipa": "/ile/"
+        },
+        "meaning": {
+          "fa": "با",
+          "en": "with"
+        },
+        "example": {
+          "text": "Selam Sam, seni arkadaşım Leila ile tanıştırmak istiyorum.",
+          "translation": {
+            "fa": "سلام سم، می‌خواهم تو را با دوستم لیلا آشنا کنم.",
+            "en": "Hi Sam, I want to introduce you to my friend Leila."
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "tanıştırmak",
+        "pronunciation": {
+          "faReading": "تاناِشتاِرماک",
+          "ipa": "/tanɯʃtɯɾmak/"
+        },
+        "meaning": {
+          "fa": "آشناکردن؛ معرفی‌کردن",
+          "en": "to introduce"
+        },
+        "example": {
+          "text": "Selam Sam, seni arkadaşım Leila ile tanıştırmak istiyorum.",
+          "translation": {
+            "fa": "سلام سم، می‌خواهم تو را با دوستم لیلا آشنا کنم.",
+            "en": "Hi Sam, I want to introduce you to my friend Leila."
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "istiyorum",
+        "pronunciation": {
+          "faReading": "یستییُروم",
+          "ipa": "/istijoɾum/"
+        },
+        "meaning": {
+          "fa": "می‌خواهم",
+          "en": "I want"
+        },
+        "example": {
+          "text": "Selam Sam, seni arkadaşım Leila ile tanıştırmak istiyorum.",
+          "translation": {
+            "fa": "سلام سم، می‌خواهم تو را با دوستم لیلا آشنا کنم.",
+            "en": "Hi Sam, I want to introduce you to my friend Leila."
           }
         }
       },
       {
         "id": "w009",
-        "text": "tanışmaktan",
+        "text": "merhaba",
         "pronunciation": {
-          "faReading": "تاناِشماکتان",
-          "ipa": "/tanɯʃmaktan/"
+          "faReading": "مِرحابا",
+          "ipa": "/meɾhaba/"
         },
         "meaning": {
-          "fa": "از آشناشدن",
-          "en": "from meeting"
+          "fa": "سلام",
+          "en": "hello"
         },
         "example": {
-          "text": "Merhaba Leila, tanışmaktan çok memnun oldum.",
+          "text": "Merhaba Leila, tanıştığıma çok memnun oldum.",
           "translation": {
             "fa": "سلام لیلا، از آشنایی با تو خیلی خوشوقت شدم.",
             "en": "Hello Leila, I'm very pleased to meet you."
@@ -789,6 +838,25 @@
       },
       {
         "id": "w010",
+        "text": "tanıştığıma",
+        "pronunciation": {
+          "faReading": "تاناِشتاِ:ما",
+          "ipa": "/tanɯʃtɯːma/"
+        },
+        "meaning": {
+          "fa": "از آشنایی من",
+          "en": "that I met you"
+        },
+        "example": {
+          "text": "Merhaba Leila, tanıştığıma çok memnun oldum.",
+          "translation": {
+            "fa": "سلام لیلا، از آشنایی با تو خیلی خوشوقت شدم.",
+            "en": "Hello Leila, I'm very pleased to meet you."
+          }
+        }
+      },
+      {
+        "id": "w011",
         "text": "çok",
         "pronunciation": {
           "faReading": "چُک",
@@ -799,7 +867,7 @@
           "en": "very; much"
         },
         "example": {
-          "text": "Merhaba Leila, tanışmaktan çok memnun oldum.",
+          "text": "Merhaba Leila, tanıştığıma çok memnun oldum.",
           "translation": {
             "fa": "سلام لیلا، از آشنایی با تو خیلی خوشوقت شدم.",
             "en": "Hello Leila, I'm very pleased to meet you."
@@ -807,7 +875,7 @@
         }
       },
       {
-        "id": "w011",
+        "id": "w012",
         "text": "memnun",
         "pronunciation": {
           "faReading": "مِمنون",
@@ -818,7 +886,7 @@
           "en": "pleased"
         },
         "example": {
-          "text": "Merhaba Leila, tanışmaktan çok memnun oldum.",
+          "text": "Merhaba Leila, tanıştığıma çok memnun oldum.",
           "translation": {
             "fa": "سلام لیلا، از آشنایی با تو خیلی خوشوقت شدم.",
             "en": "Hello Leila, I'm very pleased to meet you."
@@ -826,7 +894,7 @@
         }
       },
       {
-        "id": "w012",
+        "id": "w013",
         "text": "oldum",
         "pronunciation": {
           "faReading": "اُلدوم",
@@ -837,7 +905,7 @@
           "en": "I became; in pleased to meet you"
         },
         "example": {
-          "text": "Merhaba Leila, tanışmaktan çok memnun oldum.",
+          "text": "Merhaba Leila, tanıştığıma çok memnun oldum.",
           "translation": {
             "fa": "سلام لیلا، از آشنایی با تو خیلی خوشوقت شدم.",
             "en": "Hello Leila, I'm very pleased to meet you."
@@ -845,7 +913,7 @@
         }
       },
       {
-        "id": "w013",
+        "id": "w014",
         "text": "bir",
         "pronunciation": {
           "faReading": "بیر",
@@ -856,7 +924,7 @@
           "en": "a; one"
         },
         "example": {
-          "text": "Leila bir grafik tasarımcısı ve henüz kendi stüdyosunu açtı.",
+          "text": "Leila bir grafik tasarımcısı ve kendi stüdyosunu yeni açtı.",
           "translation": {
             "fa": "لیلا طراح گرافیک است و به‌تازگی استودیوی خودش را باز کرده است.",
             "en": "Leila is a graphic designer and has just opened her own studio."
@@ -864,7 +932,7 @@
         }
       },
       {
-        "id": "w014",
+        "id": "w015",
         "text": "grafik",
         "pronunciation": {
           "faReading": "گرافیک",
@@ -875,7 +943,7 @@
           "en": "graphic"
         },
         "example": {
-          "text": "Leila bir grafik tasarımcısı ve henüz kendi stüdyosunu açtı.",
+          "text": "Leila bir grafik tasarımcısı ve kendi stüdyosunu yeni açtı.",
           "translation": {
             "fa": "لیلا طراح گرافیک است و به‌تازگی استودیوی خودش را باز کرده است.",
             "en": "Leila is a graphic designer and has just opened her own studio."
@@ -883,7 +951,7 @@
         }
       },
       {
-        "id": "w015",
+        "id": "w016",
         "text": "tasarımcısı",
         "pronunciation": {
           "faReading": "تاساراِمجاِساِ",
@@ -894,7 +962,7 @@
           "en": "designer (compound form)"
         },
         "example": {
-          "text": "Leila bir grafik tasarımcısı ve henüz kendi stüdyosunu açtı.",
+          "text": "Leila bir grafik tasarımcısı ve kendi stüdyosunu yeni açtı.",
           "translation": {
             "fa": "لیلا طراح گرافیک است و به‌تازگی استودیوی خودش را باز کرده است.",
             "en": "Leila is a graphic designer and has just opened her own studio."
@@ -902,7 +970,7 @@
         }
       },
       {
-        "id": "w016",
+        "id": "w017",
         "text": "ve",
         "pronunciation": {
           "faReading": "وِ",
@@ -913,26 +981,7 @@
           "en": "and"
         },
         "example": {
-          "text": "Leila bir grafik tasarımcısı ve henüz kendi stüdyosunu açtı.",
-          "translation": {
-            "fa": "لیلا طراح گرافیک است و به‌تازگی استودیوی خودش را باز کرده است.",
-            "en": "Leila is a graphic designer and has just opened her own studio."
-          }
-        }
-      },
-      {
-        "id": "w017",
-        "text": "henüz",
-        "pronunciation": {
-          "faReading": "هِنوْز",
-          "ipa": "/henyz/"
-        },
-        "meaning": {
-          "fa": "تازه؛ به‌تازگی در این بافت",
-          "en": "just; recently in this context"
-        },
-        "example": {
-          "text": "Leila bir grafik tasarımcısı ve henüz kendi stüdyosunu açtı.",
+          "text": "Leila bir grafik tasarımcısı ve kendi stüdyosunu yeni açtı.",
           "translation": {
             "fa": "لیلا طراح گرافیک است و به‌تازگی استودیوی خودش را باز کرده است.",
             "en": "Leila is a graphic designer and has just opened her own studio."
@@ -951,7 +1000,7 @@
           "en": "own"
         },
         "example": {
-          "text": "Leila bir grafik tasarımcısı ve henüz kendi stüdyosunu açtı.",
+          "text": "Leila bir grafik tasarımcısı ve kendi stüdyosunu yeni açtı.",
           "translation": {
             "fa": "لیلا طراح گرافیک است و به‌تازگی استودیوی خودش را باز کرده است.",
             "en": "Leila is a graphic designer and has just opened her own studio."
@@ -970,7 +1019,7 @@
           "en": "her studio (object)"
         },
         "example": {
-          "text": "Leila bir grafik tasarımcısı ve henüz kendi stüdyosunu açtı.",
+          "text": "Leila bir grafik tasarımcısı ve kendi stüdyosunu yeni açtı.",
           "translation": {
             "fa": "لیلا طراح گرافیک است و به‌تازگی استودیوی خودش را باز کرده است.",
             "en": "Leila is a graphic designer and has just opened her own studio."
@@ -979,6 +1028,25 @@
       },
       {
         "id": "w020",
+        "text": "yeni",
+        "pronunciation": {
+          "faReading": "یِنی",
+          "ipa": "/jeni/"
+        },
+        "meaning": {
+          "fa": "جدید",
+          "en": "new"
+        },
+        "example": {
+          "text": "Leila bir grafik tasarımcısı ve kendi stüdyosunu yeni açtı.",
+          "translation": {
+            "fa": "لیلا طراح گرافیک است و به‌تازگی استودیوی خودش را باز کرده است.",
+            "en": "Leila is a graphic designer and has just opened her own studio."
+          }
+        }
+      },
+      {
+        "id": "w021",
         "text": "açtı",
         "pronunciation": {
           "faReading": "اچتاِ",
@@ -989,7 +1057,7 @@
           "en": "opened"
         },
         "example": {
-          "text": "Leila bir grafik tasarımcısı ve henüz kendi stüdyosunu açtı.",
+          "text": "Leila bir grafik tasarımcısı ve kendi stüdyosunu yeni açtı.",
           "translation": {
             "fa": "لیلا طراح گرافیک است و به‌تازگی استودیوی خودش را باز کرده است.",
             "en": "Leila is a graphic designer and has just opened her own studio."
@@ -997,18 +1065,18 @@
         }
       },
       {
-        "id": "w021",
-        "text": "bu",
+        "id": "w022",
+        "text": "kulağa",
         "pronunciation": {
-          "faReading": "بو",
-          "ipa": "/bu/"
+          "faReading": "کولا:",
+          "ipa": "/kulaː/"
         },
         "meaning": {
-          "fa": "این",
-          "en": "this"
+          "fa": "به گوش؛ با geliyor: به نظر می‌رسد",
+          "en": "to the ear; with geliyor: sounds"
         },
         "example": {
-          "text": "Bu etkileyici duruyor, ne kadardır birbirinizi tanıyorsunuz?",
+          "text": "Kulağa etkileyici geliyor, ne zamandır birbirinizi tanıyorsunuz?",
           "translation": {
             "fa": "تأثیرگذار به نظر می‌رسد؛ چه مدت است همدیگر را می‌شناسید؟",
             "en": "That sounds impressive; how long have you known each other?"
@@ -1016,7 +1084,7 @@
         }
       },
       {
-        "id": "w022",
+        "id": "w023",
         "text": "etkileyici",
         "pronunciation": {
           "faReading": "اِتکیلِییجی",
@@ -1027,26 +1095,7 @@
           "en": "impressive"
         },
         "example": {
-          "text": "Bu etkileyici duruyor, ne kadardır birbirinizi tanıyorsunuz?",
-          "translation": {
-            "fa": "تأثیرگذار به نظر می‌رسد؛ چه مدت است همدیگر را می‌شناسید؟",
-            "en": "That sounds impressive; how long have you known each other?"
-          }
-        }
-      },
-      {
-        "id": "w023",
-        "text": "duruyor",
-        "pronunciation": {
-          "faReading": "دورویُر",
-          "ipa": "/duɾujoɾ/"
-        },
-        "meaning": {
-          "fa": "به نظر می‌رسد",
-          "en": "seems; looks"
-        },
-        "example": {
-          "text": "Bu etkileyici duruyor, ne kadardır birbirinizi tanıyorsunuz?",
+          "text": "Kulağa etkileyici geliyor, ne zamandır birbirinizi tanıyorsunuz?",
           "translation": {
             "fa": "تأثیرگذار به نظر می‌رسد؛ چه مدت است همدیگر را می‌شناسید؟",
             "en": "That sounds impressive; how long have you known each other?"
@@ -1055,6 +1104,25 @@
       },
       {
         "id": "w024",
+        "text": "geliyor",
+        "pronunciation": {
+          "faReading": "گِلییُر",
+          "ipa": "/ɡelijoɾ/"
+        },
+        "meaning": {
+          "fa": "می‌آید؛ با kulağa: به گوش می‌رسد",
+          "en": "comes; with kulağa: sounds"
+        },
+        "example": {
+          "text": "Kulağa etkileyici geliyor, ne zamandır birbirinizi tanıyorsunuz?",
+          "translation": {
+            "fa": "تأثیرگذار به نظر می‌رسد؛ چه مدت است همدیگر را می‌شناسید؟",
+            "en": "That sounds impressive; how long have you known each other?"
+          }
+        }
+      },
+      {
+        "id": "w025",
         "text": "ne",
         "pronunciation": {
           "faReading": "نِ",
@@ -1065,26 +1133,7 @@
           "en": "what"
         },
         "example": {
-          "text": "Bu etkileyici duruyor, ne kadardır birbirinizi tanıyorsunuz?",
-          "translation": {
-            "fa": "تأثیرگذار به نظر می‌رسد؛ چه مدت است همدیگر را می‌شناسید؟",
-            "en": "That sounds impressive; how long have you known each other?"
-          }
-        }
-      },
-      {
-        "id": "w025",
-        "text": "kadardır",
-        "pronunciation": {
-          "faReading": "کادارداِر",
-          "ipa": "/kadaɾdɯɾ/"
-        },
-        "meaning": {
-          "fa": "چه مدت است؛ همراه ne",
-          "en": "for how long (with ne)"
-        },
-        "example": {
-          "text": "Bu etkileyici duruyor, ne kadardır birbirinizi tanıyorsunuz?",
+          "text": "Kulağa etkileyici geliyor, ne zamandır birbirinizi tanıyorsunuz?",
           "translation": {
             "fa": "تأثیرگذار به نظر می‌رسد؛ چه مدت است همدیگر را می‌شناسید؟",
             "en": "That sounds impressive; how long have you known each other?"
@@ -1093,6 +1142,25 @@
       },
       {
         "id": "w026",
+        "text": "zamandır",
+        "pronunciation": {
+          "faReading": "زامانداِر",
+          "ipa": "/zamandɯɾ/"
+        },
+        "meaning": {
+          "fa": "مدت است؛ همراه ne: چه مدت است",
+          "en": "for some time; with ne: for how long"
+        },
+        "example": {
+          "text": "Kulağa etkileyici geliyor, ne zamandır birbirinizi tanıyorsunuz?",
+          "translation": {
+            "fa": "تأثیرگذار به نظر می‌رسد؛ چه مدت است همدیگر را می‌شناسید؟",
+            "en": "That sounds impressive; how long have you known each other?"
+          }
+        }
+      },
+      {
+        "id": "w027",
         "text": "birbirinizi",
         "pronunciation": {
           "faReading": "بیربیرینیزی",
@@ -1103,7 +1171,7 @@
           "en": "each other (object)"
         },
         "example": {
-          "text": "Bu etkileyici duruyor, ne kadardır birbirinizi tanıyorsunuz?",
+          "text": "Kulağa etkileyici geliyor, ne zamandır birbirinizi tanıyorsunuz?",
           "translation": {
             "fa": "تأثیرگذار به نظر می‌رسد؛ چه مدت است همدیگر را می‌شناسید؟",
             "en": "That sounds impressive; how long have you known each other?"
@@ -1111,7 +1179,7 @@
         }
       },
       {
-        "id": "w027",
+        "id": "w028",
         "text": "tanıyorsunuz",
         "pronunciation": {
           "faReading": "تاناِیُرسونوز",
@@ -1122,7 +1190,7 @@
           "en": "you know"
         },
         "example": {
-          "text": "Bu etkileyici duruyor, ne kadardır birbirinizi tanıyorsunuz?",
+          "text": "Kulağa etkileyici geliyor, ne zamandır birbirinizi tanıyorsunuz?",
           "translation": {
             "fa": "تأثیرگذار به نظر می‌رسد؛ چه مدت است همدیگر را می‌شناسید؟",
             "en": "That sounds impressive; how long have you known each other?"
@@ -1130,7 +1198,7 @@
         }
       },
       {
-        "id": "w028",
+        "id": "w029",
         "text": "üniversitede",
         "pronunciation": {
           "faReading": "وْنیوِرسیتِدِ",
@@ -1149,7 +1217,7 @@
         }
       },
       {
-        "id": "w029",
+        "id": "w030",
         "text": "birlikte",
         "pronunciation": {
           "faReading": "بیرلیکتِ",
@@ -1168,7 +1236,7 @@
         }
       },
       {
-        "id": "w030",
+        "id": "w031",
         "text": "okuduk",
         "pronunciation": {
           "faReading": "اُکودوک",
@@ -1187,7 +1255,7 @@
         }
       },
       {
-        "id": "w031",
+        "id": "w032",
         "text": "eski",
         "pronunciation": {
           "faReading": "اِسکی",
@@ -1206,7 +1274,7 @@
         }
       },
       {
-        "id": "w032",
+        "id": "w033",
         "text": "arkadaşlarız",
         "pronunciation": {
           "faReading": "ارکاداشلاراِز",
@@ -1225,7 +1293,7 @@
         }
       },
       {
-        "id": "w033",
+        "id": "w034",
         "text": "sağlam",
         "pronunciation": {
           "faReading": "سا:لام",
@@ -1236,34 +1304,53 @@
           "en": "strong; solid"
         },
         "example": {
-          "text": "Bu sağlam bir dostluk, onunla senin vasıtalanarak tanışmaktan mutluyum.",
+          "text": "Sağlam bir dostluğunuz var, onunla senin sayende tanışmaktan mutluyum.",
           "translation": {
-            "fa": "این دوستی محکمی است؛ خوشحالم که از طریق تو با او آشنا می‌شوم. [مقصود واژهٔ معیوب منبع]",
-            "en": "That's a strong friendship; I'm happy to meet her through you. [Intended meaning of a malformed source word.]"
-          }
-        }
-      },
-      {
-        "id": "w034",
-        "text": "dostluk",
-        "pronunciation": {
-          "faReading": "دُستلوک",
-          "ipa": "/dostluk/"
-        },
-        "meaning": {
-          "fa": "دوستی",
-          "en": "friendship"
-        },
-        "example": {
-          "text": "Bu sağlam bir dostluk, onunla senin vasıtalanarak tanışmaktan mutluyum.",
-          "translation": {
-            "fa": "این دوستی محکمی است؛ خوشحالم که از طریق تو با او آشنا می‌شوم. [مقصود واژهٔ معیوب منبع]",
-            "en": "That's a strong friendship; I'm happy to meet her through you. [Intended meaning of a malformed source word.]"
+            "fa": "دوستی محکمی دارید؛ خوشحالم که به لطف تو با او آشنا می‌شوم.",
+            "en": "You have a strong friendship; I'm happy to meet her thanks to you."
           }
         }
       },
       {
         "id": "w035",
+        "text": "dostluğunuz",
+        "pronunciation": {
+          "faReading": "دُستلو:نوز",
+          "ipa": "/dostluːnuz/"
+        },
+        "meaning": {
+          "fa": "دوستی شما",
+          "en": "your friendship"
+        },
+        "example": {
+          "text": "Sağlam bir dostluğunuz var, onunla senin sayende tanışmaktan mutluyum.",
+          "translation": {
+            "fa": "دوستی محکمی دارید؛ خوشحالم که به لطف تو با او آشنا می‌شوم.",
+            "en": "You have a strong friendship; I'm happy to meet her thanks to you."
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "var",
+        "pronunciation": {
+          "faReading": "وار",
+          "ipa": "/vaɾ/"
+        },
+        "meaning": {
+          "fa": "هست؛ وجود دارد",
+          "en": "there is; have"
+        },
+        "example": {
+          "text": "Sağlam bir dostluğunuz var, onunla senin sayende tanışmaktan mutluyum.",
+          "translation": {
+            "fa": "دوستی محکمی دارید؛ خوشحالم که به لطف تو با او آشنا می‌شوم.",
+            "en": "You have a strong friendship; I'm happy to meet her thanks to you."
+          }
+        }
+      },
+      {
+        "id": "w037",
         "text": "onunla",
         "pronunciation": {
           "faReading": "اُنونلا",
@@ -1274,15 +1361,15 @@
           "en": "with her"
         },
         "example": {
-          "text": "Bu sağlam bir dostluk, onunla senin vasıtalanarak tanışmaktan mutluyum.",
+          "text": "Sağlam bir dostluğunuz var, onunla senin sayende tanışmaktan mutluyum.",
           "translation": {
-            "fa": "این دوستی محکمی است؛ خوشحالم که از طریق تو با او آشنا می‌شوم. [مقصود واژهٔ معیوب منبع]",
-            "en": "That's a strong friendship; I'm happy to meet her through you. [Intended meaning of a malformed source word.]"
+            "fa": "دوستی محکمی دارید؛ خوشحالم که به لطف تو با او آشنا می‌شوم.",
+            "en": "You have a strong friendship; I'm happy to meet her thanks to you."
           }
         }
       },
       {
-        "id": "w036",
+        "id": "w038",
         "text": "senin",
         "pronunciation": {
           "faReading": "سِنین",
@@ -1293,34 +1380,53 @@
           "en": "your; of you"
         },
         "example": {
-          "text": "Bu sağlam bir dostluk, onunla senin vasıtalanarak tanışmaktan mutluyum.",
+          "text": "Sağlam bir dostluğunuz var, onunla senin sayende tanışmaktan mutluyum.",
           "translation": {
-            "fa": "این دوستی محکمی است؛ خوشحالم که از طریق تو با او آشنا می‌شوم. [مقصود واژهٔ معیوب منبع]",
-            "en": "That's a strong friendship; I'm happy to meet her through you. [Intended meaning of a malformed source word.]"
+            "fa": "دوستی محکمی دارید؛ خوشحالم که به لطف تو با او آشنا می‌شوم.",
+            "en": "You have a strong friendship; I'm happy to meet her thanks to you."
           }
         }
       },
       {
-        "id": "w037",
-        "text": "vasıtalanarak",
+        "id": "w039",
+        "text": "sayende",
         "pronunciation": {
-          "faReading": "واساِتالاناراک",
-          "ipa": "/vasɯtalanaɾak/"
+          "faReading": "سایِندِ",
+          "ipa": "/sajende/"
         },
         "meaning": {
-          "fa": "صورت معیوبِ «از طریق» [صورت نامعیار منبع؛ معیار در این بافت: vasıtanla (in this context)]",
-          "en": "malformed form intended as through [Nonstandard source form; use in this context: vasıtanla (in this context)]"
+          "fa": "به لطف تو",
+          "en": "thanks to you"
         },
         "example": {
-          "text": "Bu sağlam bir dostluk, onunla senin vasıtalanarak tanışmaktan mutluyum.",
+          "text": "Sağlam bir dostluğunuz var, onunla senin sayende tanışmaktan mutluyum.",
           "translation": {
-            "fa": "این دوستی محکمی است؛ خوشحالم که از طریق تو با او آشنا می‌شوم. [مقصود واژهٔ معیوب منبع]",
-            "en": "That's a strong friendship; I'm happy to meet her through you. [Intended meaning of a malformed source word.]"
+            "fa": "دوستی محکمی دارید؛ خوشحالم که به لطف تو با او آشنا می‌شوم.",
+            "en": "You have a strong friendship; I'm happy to meet her thanks to you."
           }
         }
       },
       {
-        "id": "w038",
+        "id": "w040",
+        "text": "tanışmaktan",
+        "pronunciation": {
+          "faReading": "تاناِشماکتان",
+          "ipa": "/tanɯʃmaktan/"
+        },
+        "meaning": {
+          "fa": "از آشناشدن",
+          "en": "from meeting"
+        },
+        "example": {
+          "text": "Sağlam bir dostluğunuz var, onunla senin sayende tanışmaktan mutluyum.",
+          "translation": {
+            "fa": "دوستی محکمی دارید؛ خوشحالم که به لطف تو با او آشنا می‌شوم.",
+            "en": "You have a strong friendship; I'm happy to meet her thanks to you."
+          }
+        }
+      },
+      {
+        "id": "w041",
         "text": "mutluyum",
         "pronunciation": {
           "faReading": "موتلویوم",
@@ -1331,26 +1437,26 @@
           "en": "I am happy"
         },
         "example": {
-          "text": "Bu sağlam bir dostluk, onunla senin vasıtalanarak tanışmaktan mutluyum.",
+          "text": "Sağlam bir dostluğunuz var, onunla senin sayende tanışmaktan mutluyum.",
           "translation": {
-            "fa": "این دوستی محکمی است؛ خوشحالم که از طریق تو با او آشنا می‌شوم. [مقصود واژهٔ معیوب منبع]",
-            "en": "That's a strong friendship; I'm happy to meet her through you. [Intended meaning of a malformed source word.]"
+            "fa": "دوستی محکمی دارید؛ خوشحالم که به لطف تو با او آشنا می‌شوم.",
+            "en": "You have a strong friendship; I'm happy to meet her thanks to you."
           }
         }
       },
       {
-        "id": "w039",
-        "text": "dostcanlıdır",
+        "id": "w042",
+        "text": "dost",
         "pronunciation": {
-          "faReading": "دُستجانلاِداِر",
-          "ipa": "/dostdʒanlɯdɯɾ/"
+          "faReading": "دُست",
+          "ipa": "/dost/"
         },
         "meaning": {
-          "fa": "خوش‌برخورد است؛ املای معیار: dost canlısıdır",
-          "en": "is friendly; standard spelling: dost canlısıdır"
+          "fa": "دوست؛ در dost canlısı: خوش‌برخورد",
+          "en": "friend; in dost canlısı: friendly"
         },
         "example": {
-          "text": "Çok dostcanlıdır, ikinizin anlaşacağına eminim.",
+          "text": "Çok dost canlısıdır, ikinizin iyi anlaşacağına eminim.",
           "translation": {
             "fa": "خیلی خوش‌برخورد است؛ مطمئنم شما دو نفر با هم کنار می‌آیید.",
             "en": "She's very friendly; I'm sure you two will get along."
@@ -1358,7 +1464,26 @@
         }
       },
       {
-        "id": "w040",
+        "id": "w043",
+        "text": "canlısıdır",
+        "pronunciation": {
+          "faReading": "جانلاِساِداِر",
+          "ipa": "/dʒanlɯsɯdɯɾ/"
+        },
+        "meaning": {
+          "fa": "صمیمی و خوش‌برخورد است؛ همراه dost",
+          "en": "is friendly (with dost)"
+        },
+        "example": {
+          "text": "Çok dost canlısıdır, ikinizin iyi anlaşacağına eminim.",
+          "translation": {
+            "fa": "خیلی خوش‌برخورد است؛ مطمئنم شما دو نفر با هم کنار می‌آیید.",
+            "en": "She's very friendly; I'm sure you two will get along."
+          }
+        }
+      },
+      {
+        "id": "w044",
         "text": "ikinizin",
         "pronunciation": {
           "faReading": "یکینیزین",
@@ -1369,7 +1494,7 @@
           "en": "of the two of you"
         },
         "example": {
-          "text": "Çok dostcanlıdır, ikinizin anlaşacağına eminim.",
+          "text": "Çok dost canlısıdır, ikinizin iyi anlaşacağına eminim.",
           "translation": {
             "fa": "خیلی خوش‌برخورد است؛ مطمئنم شما دو نفر با هم کنار می‌آیید.",
             "en": "She's very friendly; I'm sure you two will get along."
@@ -1377,7 +1502,26 @@
         }
       },
       {
-        "id": "w041",
+        "id": "w045",
+        "text": "iyi",
+        "pronunciation": {
+          "faReading": "ای‌یی",
+          "ipa": "/iji/"
+        },
+        "meaning": {
+          "fa": "خوب",
+          "en": "good"
+        },
+        "example": {
+          "text": "Çok dost canlısıdır, ikinizin iyi anlaşacağına eminim.",
+          "translation": {
+            "fa": "خیلی خوش‌برخورد است؛ مطمئنم شما دو نفر با هم کنار می‌آیید.",
+            "en": "She's very friendly; I'm sure you two will get along."
+          }
+        }
+      },
+      {
+        "id": "w046",
         "text": "anlaşacağına",
         "pronunciation": {
           "faReading": "انلاشاجااِنا",
@@ -1388,7 +1532,7 @@
           "en": "that they will get along"
         },
         "example": {
-          "text": "Çok dostcanlıdır, ikinizin anlaşacağına eminim.",
+          "text": "Çok dost canlısıdır, ikinizin iyi anlaşacağına eminim.",
           "translation": {
             "fa": "خیلی خوش‌برخورد است؛ مطمئنم شما دو نفر با هم کنار می‌آیید.",
             "en": "She's very friendly; I'm sure you two will get along."
@@ -1396,7 +1540,7 @@
         }
       },
       {
-        "id": "w042",
+        "id": "w047",
         "text": "eminim",
         "pronunciation": {
           "faReading": "اِمینیم",
@@ -1407,7 +1551,7 @@
           "en": "I am sure"
         },
         "example": {
-          "text": "Çok dostcanlıdır, ikinizin anlaşacağına eminim.",
+          "text": "Çok dost canlısıdır, ikinizin iyi anlaşacağına eminim.",
           "translation": {
             "fa": "خیلی خوش‌برخورد است؛ مطمئنم شما دو نفر با هم کنار می‌آیید.",
             "en": "She's very friendly; I'm sure you two will get along."
@@ -1415,7 +1559,45 @@
         }
       },
       {
-        "id": "w043",
+        "id": "w048",
+        "text": "ben",
+        "pronunciation": {
+          "faReading": "بِن",
+          "ipa": "/ben/"
+        },
+        "meaning": {
+          "fa": "من",
+          "en": "I"
+        },
+        "example": {
+          "text": "Ben de eminim, belki üçümüz önümüzdeki hafta kahve içebiliriz.",
+          "translation": {
+            "fa": "من هم مطمئنم؛ شاید هفتهٔ آینده هر سه با هم قهوه بخوریم.",
+            "en": "I'm sure too; perhaps the three of us can have coffee next week."
+          }
+        }
+      },
+      {
+        "id": "w049",
+        "text": "de",
+        "pronunciation": {
+          "faReading": "دِ",
+          "ipa": "/de/"
+        },
+        "meaning": {
+          "fa": "هم؛ نیز",
+          "en": "also; too"
+        },
+        "example": {
+          "text": "Ben de eminim, belki üçümüz önümüzdeki hafta kahve içebiliriz.",
+          "translation": {
+            "fa": "من هم مطمئنم؛ شاید هفتهٔ آینده هر سه با هم قهوه بخوریم.",
+            "en": "I'm sure too; perhaps the three of us can have coffee next week."
+          }
+        }
+      },
+      {
+        "id": "w050",
         "text": "belki",
         "pronunciation": {
           "faReading": "بِلکی",
@@ -1426,15 +1608,15 @@
           "en": "perhaps"
         },
         "example": {
-          "text": "Eminim, belki üçümüz önümüzdeki hafta kahve içebiliriz.",
+          "text": "Ben de eminim, belki üçümüz önümüzdeki hafta kahve içebiliriz.",
           "translation": {
-            "fa": "مطمئنم؛ شاید هفتهٔ آینده هر سه با هم قهوه بخوریم.",
-            "en": "I'm sure; perhaps the three of us can have coffee next week."
+            "fa": "من هم مطمئنم؛ شاید هفتهٔ آینده هر سه با هم قهوه بخوریم.",
+            "en": "I'm sure too; perhaps the three of us can have coffee next week."
           }
         }
       },
       {
-        "id": "w044",
+        "id": "w051",
         "text": "üçümüz",
         "pronunciation": {
           "faReading": "وْچوْموْز",
@@ -1445,15 +1627,15 @@
           "en": "the three of us"
         },
         "example": {
-          "text": "Eminim, belki üçümüz önümüzdeki hafta kahve içebiliriz.",
+          "text": "Ben de eminim, belki üçümüz önümüzdeki hafta kahve içebiliriz.",
           "translation": {
-            "fa": "مطمئنم؛ شاید هفتهٔ آینده هر سه با هم قهوه بخوریم.",
-            "en": "I'm sure; perhaps the three of us can have coffee next week."
+            "fa": "من هم مطمئنم؛ شاید هفتهٔ آینده هر سه با هم قهوه بخوریم.",
+            "en": "I'm sure too; perhaps the three of us can have coffee next week."
           }
         }
       },
       {
-        "id": "w045",
+        "id": "w052",
         "text": "önümüzdeki",
         "pronunciation": {
           "faReading": "ؤنوْموْزدِکی",
@@ -1464,15 +1646,15 @@
           "en": "next; upcoming"
         },
         "example": {
-          "text": "Eminim, belki üçümüz önümüzdeki hafta kahve içebiliriz.",
+          "text": "Ben de eminim, belki üçümüz önümüzdeki hafta kahve içebiliriz.",
           "translation": {
-            "fa": "مطمئنم؛ شاید هفتهٔ آینده هر سه با هم قهوه بخوریم.",
-            "en": "I'm sure; perhaps the three of us can have coffee next week."
+            "fa": "من هم مطمئنم؛ شاید هفتهٔ آینده هر سه با هم قهوه بخوریم.",
+            "en": "I'm sure too; perhaps the three of us can have coffee next week."
           }
         }
       },
       {
-        "id": "w046",
+        "id": "w053",
         "text": "hafta",
         "pronunciation": {
           "faReading": "هافتا",
@@ -1483,15 +1665,15 @@
           "en": "week"
         },
         "example": {
-          "text": "Eminim, belki üçümüz önümüzdeki hafta kahve içebiliriz.",
+          "text": "Ben de eminim, belki üçümüz önümüzdeki hafta kahve içebiliriz.",
           "translation": {
-            "fa": "مطمئنم؛ شاید هفتهٔ آینده هر سه با هم قهوه بخوریم.",
-            "en": "I'm sure; perhaps the three of us can have coffee next week."
+            "fa": "من هم مطمئنم؛ شاید هفتهٔ آینده هر سه با هم قهوه بخوریم.",
+            "en": "I'm sure too; perhaps the three of us can have coffee next week."
           }
         }
       },
       {
-        "id": "w047",
+        "id": "w054",
         "text": "kahve",
         "pronunciation": {
           "faReading": "کاهوِ",
@@ -1502,15 +1684,15 @@
           "en": "coffee"
         },
         "example": {
-          "text": "Eminim, belki üçümüz önümüzdeki hafta kahve içebiliriz.",
+          "text": "Ben de eminim, belki üçümüz önümüzdeki hafta kahve içebiliriz.",
           "translation": {
-            "fa": "مطمئنم؛ شاید هفتهٔ آینده هر سه با هم قهوه بخوریم.",
-            "en": "I'm sure; perhaps the three of us can have coffee next week."
+            "fa": "من هم مطمئنم؛ شاید هفتهٔ آینده هر سه با هم قهوه بخوریم.",
+            "en": "I'm sure too; perhaps the three of us can have coffee next week."
           }
         }
       },
       {
-        "id": "w048",
+        "id": "w055",
         "text": "içebiliriz",
         "pronunciation": {
           "faReading": "یچِبیلیریز",
@@ -1521,15 +1703,15 @@
           "en": "we can drink"
         },
         "example": {
-          "text": "Eminim, belki üçümüz önümüzdeki hafta kahve içebiliriz.",
+          "text": "Ben de eminim, belki üçümüz önümüzdeki hafta kahve içebiliriz.",
           "translation": {
-            "fa": "مطمئنم؛ شاید هفتهٔ آینده هر سه با هم قهوه بخوریم.",
-            "en": "I'm sure; perhaps the three of us can have coffee next week."
+            "fa": "من هم مطمئنم؛ شاید هفتهٔ آینده هر سه با هم قهوه بخوریم.",
+            "en": "I'm sure too; perhaps the three of us can have coffee next week."
           }
         }
       },
       {
-        "id": "w049",
+        "id": "w056",
         "text": "harika",
         "pronunciation": {
           "faReading": "هاریکا",
@@ -1540,15 +1722,15 @@
           "en": "great"
         },
         "example": {
-          "text": "Bu harika bir fikir, Leila'ya sorar ve düzenleriz.",
+          "text": "Harika bir fikir, Leila'ya sorar ve bir buluşma ayarlarız.",
           "translation": {
-            "fa": "فکر خیلی خوبی است؛ از لیلا می‌پرسیم و هماهنگ می‌کنیم.",
-            "en": "That's a great idea; we'll ask Leila and arrange it."
+            "fa": "فکر عالی‌ای است؛ از لیلا می‌پرسیم و یک دیدار هماهنگ می‌کنیم.",
+            "en": "Great idea; we'll ask Leila and arrange a meeting."
           }
         }
       },
       {
-        "id": "w050",
+        "id": "w057",
         "text": "fikir",
         "pronunciation": {
           "faReading": "فیکیر",
@@ -1559,15 +1741,15 @@
           "en": "idea"
         },
         "example": {
-          "text": "Bu harika bir fikir, Leila'ya sorar ve düzenleriz.",
+          "text": "Harika bir fikir, Leila'ya sorar ve bir buluşma ayarlarız.",
           "translation": {
-            "fa": "فکر خیلی خوبی است؛ از لیلا می‌پرسیم و هماهنگ می‌کنیم.",
-            "en": "That's a great idea; we'll ask Leila and arrange it."
+            "fa": "فکر عالی‌ای است؛ از لیلا می‌پرسیم و یک دیدار هماهنگ می‌کنیم.",
+            "en": "Great idea; we'll ask Leila and arrange a meeting."
           }
         }
       },
       {
-        "id": "w051",
+        "id": "w058",
         "text": "leila'ya",
         "pronunciation": {
           "faReading": "لِیلایا",
@@ -1578,91 +1760,91 @@
           "en": "to Leila; ask Leila with sormak"
         },
         "example": {
-          "text": "Bu harika bir fikir, Leila'ya sorar ve düzenleriz.",
+          "text": "Harika bir fikir, Leila'ya sorar ve bir buluşma ayarlarız.",
           "translation": {
-            "fa": "فکر خیلی خوبی است؛ از لیلا می‌پرسیم و هماهنگ می‌کنیم.",
-            "en": "That's a great idea; we'll ask Leila and arrange it."
+            "fa": "فکر عالی‌ای است؛ از لیلا می‌پرسیم و یک دیدار هماهنگ می‌کنیم.",
+            "en": "Great idea; we'll ask Leila and arrange a meeting."
           }
         }
       },
       {
-        "id": "w052",
+        "id": "w059",
         "text": "sorar",
         "pronunciation": {
           "faReading": "سُرار",
           "ipa": "/soɾaɾ/"
         },
         "meaning": {
-          "fa": "می‌پرسد؛ اینجا همراه düzenleriz: می‌پرسیم",
-          "en": "asks; here coordinated as we will ask"
+          "fa": "می‌پرسیم؛ در پیوند با ayarlarız",
+          "en": "we will ask; coordinated with ayarlarız"
         },
         "example": {
-          "text": "Bu harika bir fikir, Leila'ya sorar ve düzenleriz.",
+          "text": "Harika bir fikir, Leila'ya sorar ve bir buluşma ayarlarız.",
           "translation": {
-            "fa": "فکر خیلی خوبی است؛ از لیلا می‌پرسیم و هماهنگ می‌کنیم.",
-            "en": "That's a great idea; we'll ask Leila and arrange it."
+            "fa": "فکر عالی‌ای است؛ از لیلا می‌پرسیم و یک دیدار هماهنگ می‌کنیم.",
+            "en": "Great idea; we'll ask Leila and arrange a meeting."
           }
         }
       },
       {
-        "id": "w053",
-        "text": "düzenleriz",
+        "id": "w060",
+        "text": "buluşma",
         "pronunciation": {
-          "faReading": "دوْزِنلِریز",
-          "ipa": "/dyzenleɾiz/"
+          "faReading": "بولوشما",
+          "ipa": "/buluʃma/"
+        },
+        "meaning": {
+          "fa": "دیدار؛ قرار ملاقات",
+          "en": "meeting; get-together"
+        },
+        "example": {
+          "text": "Harika bir fikir, Leila'ya sorar ve bir buluşma ayarlarız.",
+          "translation": {
+            "fa": "فکر عالی‌ای است؛ از لیلا می‌پرسیم و یک دیدار هماهنگ می‌کنیم.",
+            "en": "Great idea; we'll ask Leila and arrange a meeting."
+          }
+        }
+      },
+      {
+        "id": "w061",
+        "text": "ayarlarız",
+        "pronunciation": {
+          "faReading": "ایارلاراِز",
+          "ipa": "/ajaɾlaɾɯz/"
         },
         "meaning": {
           "fa": "هماهنگ می‌کنیم",
           "en": "we will arrange"
         },
         "example": {
-          "text": "Bu harika bir fikir, Leila'ya sorar ve düzenleriz.",
+          "text": "Harika bir fikir, Leila'ya sorar ve bir buluşma ayarlarız.",
           "translation": {
-            "fa": "فکر خیلی خوبی است؛ از لیلا می‌پرسیم و هماهنگ می‌کنیم.",
-            "en": "That's a great idea; we'll ask Leila and arrange it."
+            "fa": "فکر عالی‌ای است؛ از لیلا می‌پرسیم و یک دیدار هماهنگ می‌کنیم.",
+            "en": "Great idea; we'll ask Leila and arrange a meeting."
           }
         }
       },
       {
-        "id": "w054",
-        "text": "önemli",
+        "id": "w062",
+        "text": "güzel",
         "pronunciation": {
-          "faReading": "ؤنِملی",
-          "ipa": "/ønemli/"
+          "faReading": "گوْزِل",
+          "ipa": "/ɡyzel/"
         },
         "meaning": {
-          "fa": "مهم",
-          "en": "important"
+          "fa": "خوب؛ زیبا",
+          "en": "nice; beautiful"
         },
         "example": {
-          "text": "Önemli değil, bunu gerçekten sabırsızlıkla bekliyorum.",
+          "text": "Çok güzel, bunu gerçekten sabırsızlıkla bekliyorum.",
           "translation": {
-            "fa": "مهم نیست؛ واقعاً بی‌صبرانه منتظرش هستم.",
-            "en": "It doesn't matter; I'm really looking forward to it."
+            "fa": "خیلی خوب است؛ واقعاً بی‌صبرانه منتظرش هستم.",
+            "en": "Very nice; I'm really looking forward to it."
           }
         }
       },
       {
-        "id": "w055",
-        "text": "değil",
-        "pronunciation": {
-          "faReading": "دِییل",
-          "ipa": "/dejil/"
-        },
-        "meaning": {
-          "fa": "نیست",
-          "en": "not"
-        },
-        "example": {
-          "text": "Önemli değil, bunu gerçekten sabırsızlıkla bekliyorum.",
-          "translation": {
-            "fa": "مهم نیست؛ واقعاً بی‌صبرانه منتظرش هستم.",
-            "en": "It doesn't matter; I'm really looking forward to it."
-          }
-        }
-      },
-      {
-        "id": "w056",
+        "id": "w063",
         "text": "bunu",
         "pronunciation": {
           "faReading": "بونو",
@@ -1673,15 +1855,15 @@
           "en": "this (object)"
         },
         "example": {
-          "text": "Önemli değil, bunu gerçekten sabırsızlıkla bekliyorum.",
+          "text": "Çok güzel, bunu gerçekten sabırsızlıkla bekliyorum.",
           "translation": {
-            "fa": "مهم نیست؛ واقعاً بی‌صبرانه منتظرش هستم.",
-            "en": "It doesn't matter; I'm really looking forward to it."
+            "fa": "خیلی خوب است؛ واقعاً بی‌صبرانه منتظرش هستم.",
+            "en": "Very nice; I'm really looking forward to it."
           }
         }
       },
       {
-        "id": "w057",
+        "id": "w064",
         "text": "gerçekten",
         "pronunciation": {
           "faReading": "گِرچِکتِن",
@@ -1692,15 +1874,15 @@
           "en": "really"
         },
         "example": {
-          "text": "Önemli değil, bunu gerçekten sabırsızlıkla bekliyorum.",
+          "text": "Çok güzel, bunu gerçekten sabırsızlıkla bekliyorum.",
           "translation": {
-            "fa": "مهم نیست؛ واقعاً بی‌صبرانه منتظرش هستم.",
-            "en": "It doesn't matter; I'm really looking forward to it."
+            "fa": "خیلی خوب است؛ واقعاً بی‌صبرانه منتظرش هستم.",
+            "en": "Very nice; I'm really looking forward to it."
           }
         }
       },
       {
-        "id": "w058",
+        "id": "w065",
         "text": "sabırsızlıkla",
         "pronunciation": {
           "faReading": "ساباِرساِزلاِکلا",
@@ -1711,15 +1893,15 @@
           "en": "eagerly"
         },
         "example": {
-          "text": "Önemli değil, bunu gerçekten sabırsızlıkla bekliyorum.",
+          "text": "Çok güzel, bunu gerçekten sabırsızlıkla bekliyorum.",
           "translation": {
-            "fa": "مهم نیست؛ واقعاً بی‌صبرانه منتظرش هستم.",
-            "en": "It doesn't matter; I'm really looking forward to it."
+            "fa": "خیلی خوب است؛ واقعاً بی‌صبرانه منتظرش هستم.",
+            "en": "Very nice; I'm really looking forward to it."
           }
         }
       },
       {
-        "id": "w059",
+        "id": "w066",
         "text": "bekliyorum",
         "pronunciation": {
           "faReading": "بِکلییُروم",
@@ -1730,10 +1912,10 @@
           "en": "I am waiting; I look forward to"
         },
         "example": {
-          "text": "Önemli değil, bunu gerçekten sabırsızlıkla bekliyorum.",
+          "text": "Çok güzel, bunu gerçekten sabırsızlıkla bekliyorum.",
           "translation": {
-            "fa": "مهم نیست؛ واقعاً بی‌صبرانه منتظرش هستم.",
-            "en": "It doesn't matter; I'm really looking forward to it."
+            "fa": "خیلی خوب است؛ واقعاً بی‌صبرانه منتظرش هستم.",
+            "en": "Very nice; I'm really looking forward to it."
           }
         }
       }
@@ -1742,18 +1924,18 @@
       {
         "id": "g01",
         "title": {
-          "fa": "شناختن با معرفی‌کردن فرق دارد",
-          "en": "Wanting to meet versus introducing"
+          "fa": "معرفی‌کردن دو نفر به هم",
+          "en": "Introducing two people"
         },
         "explanation": {
-          "fa": "جملهٔ istiyorsun خبری است: «می‌خواهی». برای معرفی دوست، شکل طبیعی Seni arkadaşım Leila ile tanıştırmak istiyorum است. فقط رضا و سم نوبت دارند؛ برای لیلا جمله نساز.",
-          "en": "İstiyorsun states you want; it is not I want to introduce. A natural introduction is Seni arkadaşım Leila ile tanıştırmak istiyorum. Only Reza and Sam have turns; Leila remains unvoiced."
+          "fa": "tanıştırmak یعنی آشناکردن دو نفر؛ tanışmak یعنی آشناشدن. seni فردِ معرفی‌شونده و Leila ile طرف دیگر آشنایی است. istiyorum خواست گوینده را بیان می‌کند.",
+          "en": "Tanıştırmak means introduce people; tanışmak means meet. Seni marks the person being introduced and Leila ile the other participant. İstiyorum gives the speaker’s wish."
         },
         "example": {
-          "text": "Selam Sam, arkadaşım Leila'yı tanımak istiyorsun.",
+          "text": "Selam Sam, seni arkadaşım Leila ile tanıştırmak istiyorum.",
           "translation": {
-            "fa": "سلام سم؛ می‌خواهی با دوستم لیلا آشنا شوی.",
-            "en": "Hi Sam; you want to meet my friend Leila."
+            "fa": "سلام سم، می‌خواهم تو را با دوستم لیلا آشنا کنم.",
+            "en": "Hi Sam, I want to introduce you to my friend Leila."
           }
         },
         "takeaway": {
@@ -1783,7 +1965,7 @@
             "rows": [
               [
                 {
-                  "text": "arkadaşım Leila'yı tanımak istiyorsun"
+                  "text": "seni arkadaşım Leila ile tanıştırmak istiyorum"
                 },
                 {
                   "text": "Seni arkadaşım Leila ile tanıştırmak istiyorum."
@@ -1804,11 +1986,11 @@
           "en": "A profession and her own studio"
         },
         "explanation": {
-          "fa": "در grafik tasarımcısı، پسوند -sı ترکیب شغلی می‌سازد. kendi stüdyosunu یعنی استودیوی خودش را. henüz با فعل مثبت اینجا «به‌تازگی» است، نه «هنوز نه».",
-          "en": "Grafik tasarımcısı is a profession compound with -sı. Kendi stüdyosunu means her own studio as an object. Henüz with the positive verb means just here, not not yet."
+          "fa": "grafik tasarımcısı ترکیب شغلی و kendi stüdyosunu مفعولِ متعلق به خود لیلاست. yeni با açtı یعنی به‌تازگی باز کرده، نه اینکه ساختمان حتماً نوساز است.",
+          "en": "Grafik tasarımcısı is a profession compound; kendi stüdyosunu is Leila’s own studio as object. Yeni with açtı means just opened, not necessarily a newly built studio."
         },
         "example": {
-          "text": "Leila bir grafik tasarımcısı ve henüz kendi stüdyosunu açtı.",
+          "text": "Leila bir grafik tasarımcısı ve kendi stüdyosunu yeni açtı.",
           "translation": {
             "fa": "لیلا طراح گرافیک است و به‌تازگی استودیوی خودش را باز کرده است.",
             "en": "Leila is a graphic designer and has just opened her own studio."
@@ -1841,7 +2023,7 @@
             "rows": [
               [
                 {
-                  "text": "kendi stüdyosunu açtı"
+                  "text": "kendi stüdyosunu yeni açtı"
                 },
                 {
                   "text": "Kendi stüdyosunu yeni açtı."
@@ -1858,15 +2040,15 @@
       {
         "id": "g03",
         "title": {
-          "fa": "چه مدت همدیگر را می‌شناسید؟",
-          "en": "How long have you known each other?"
+          "fa": "مدت شناخت متقابل",
+          "en": "Duration of knowing each other"
         },
         "explanation": {
-          "fa": "birbirinizi یعنی همدیگر را؛ فاعل همان شما دو نفر هستید. ne kadardır مدت آشنایی تا امروز را می‌پرسد. tanıyorsunuz برای رابطهٔ شناخت است، نه اولین لحظهٔ آشنایی.",
-          "en": "Birbirinizi means each other as an object; the subject is you two. Ne kadardır asks the duration up to now. Tanıyorsunuz describes knowing, not the first meeting."
+          "fa": "birbirinizi مفعول متقابلِ همدیگر را می‌سازد. ne zamandır با tanıyorsunuz مدت شناختِ ادامه‌دار را می‌پرسد، نه تاریخ دقیق اولین دیدار.",
+          "en": "Birbirinizi is reciprocal each other as object. Ne zamandır with tanıyorsunuz asks the duration of an ongoing acquaintance, not an exact first-meeting date."
         },
         "example": {
-          "text": "Bu etkileyici duruyor, ne kadardır birbirinizi tanıyorsunuz?",
+          "text": "Kulağa etkileyici geliyor, ne zamandır birbirinizi tanıyorsunuz?",
           "translation": {
             "fa": "تأثیرگذار به نظر می‌رسد؛ چه مدت است همدیگر را می‌شناسید؟",
             "en": "That sounds impressive; how long have you known each other?"
@@ -1899,7 +2081,7 @@
             "rows": [
               [
                 {
-                  "text": "ne kadardır birbirinizi tanıyorsunuz"
+                  "text": "ne zamandır birbirinizi tanıyorsunuz"
                 },
                 {
                   "text": "Ne zamandır birbirinizi tanıyorsunuz?"
@@ -1916,23 +2098,23 @@
       {
         "id": "g04",
         "title": {
-          "fa": "صورت معیار «از طریق تو»",
-          "en": "The standard form of through you"
+          "fa": "به لطف تو",
+          "en": "Thanks to you"
         },
         "explanation": {
-          "fa": "vasıtalanarak در این جمله واژه‌سازی معیوب است. senin vasıtanla یعنی از طریق تو. dostcanlıdır در نوبت بعد باید dost canlısıdır نوشته شود.",
-          "en": "Vasıtalanarak is malformed in this sentence. Senin vasıtanla means through you. Source dostcanlıdır in the next turn should be dost canlısıdır."
+          "fa": "sayende نقش مثبتِ کمک طرف مقابل را می‌رساند و senin مالک آن را روشن می‌کند. tanışmaktan mutluyum خوشحالی از آشنایی است؛ فقط رضا و سم نوبت مستقل دارند.",
+          "en": "Sayende credits the other person positively and senin makes the reference explicit. Tanışmaktan mutluyum expresses happiness at meeting; only Reza and Sam have independent turns."
         },
         "example": {
-          "text": "Bu sağlam bir dostluk, onunla senin vasıtalanarak tanışmaktan mutluyum.",
+          "text": "Sağlam bir dostluğunuz var, onunla senin sayende tanışmaktan mutluyum.",
           "translation": {
-            "fa": "این دوستی محکمی است؛ خوشحالم که از طریق تو با او آشنا می‌شوم. [مقصود واژهٔ معیوب منبع]",
-            "en": "That's a strong friendship; I'm happy to meet her through you. [Intended meaning of a malformed source word.]"
+            "fa": "دوستی محکمی دارید؛ خوشحالم که به لطف تو با او آشنا می‌شوم.",
+            "en": "You have a strong friendship; I'm happy to meet her thanks to you."
           }
         },
         "takeaway": {
-          "fa": "الگوی کاربردی: Senin vasıtanla tanışmaktan mutluyum.",
-          "en": "Use: Senin vasıtanla tanışmaktan mutluyum."
+          "fa": "الگوی کاربردی: Senin sayende tanışmaktan mutluyum.",
+          "en": "Use: Senin sayende tanışmaktan mutluyum."
         },
         "tables": [
           {
@@ -1957,22 +2139,80 @@
             "rows": [
               [
                 {
-                  "text": "senin vasıtalanarak"
+                  "text": "senin sayende"
                 },
                 {
-                  "text": "Senin vasıtanla tanışmaktan mutluyum."
+                  "text": "Senin sayende tanışmaktan mutluyum."
                 },
                 {
-                  "fa": "خوشحالم که از طریق تو آشنا می‌شوم.",
-                  "en": "I am happy to meet her through you."
+                  "fa": "خوشحالم که به لطف تو آشنا می‌شوم.",
+                  "en": "I am happy to meet her thanks to you."
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "اطمینان دربارهٔ کنارآمدن",
+          "en": "Confidence about getting along"
+        },
+        "explanation": {
+          "fa": "ikinizin یعنی شما دو نفر؛ anlaşacağına رویداد آینده‌ای است که به eminim وصل می‌شود. dost canlısıdır صفتِ خوش‌برخوردبودن است و جدا نوشته می‌شود.",
+          "en": "İkinizin identifies the two of you; anlaşacağına packages a future event governed by eminim. Dost canlısıdır describes friendliness and is written as separate words."
+        },
+        "example": {
+          "text": "Çok dost canlısıdır, ikinizin iyi anlaşacağına eminim.",
+          "translation": {
+            "fa": "خیلی خوش‌برخورد است؛ مطمئنم شما دو نفر با هم کنار می‌آیید.",
+            "en": "She's very friendly; I'm sure you two will get along."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: İkinizin iyi anlaşacağına eminim.",
+          "en": "Use: İkinizin iyi anlaşacağına eminim."
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "خواندن منبع و الگوی معیار",
+              "en": "Reading the source and the standard pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن منبع",
+                "en": "Source fragment"
+              },
+              {
+                "fa": "صورت معیار / الگوی پیشنهادی",
+                "en": "Standard form / suggested pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "ikinizin iyi anlaşacağına eminim"
+                },
+                {
+                  "text": "İkinizin iyi anlaşacağına eminim."
+                },
+                {
+                  "fa": "مطمئنم شما دو نفر خوب کنار می‌آیید.",
+                  "en": "I am sure you two will get along well."
                 }
               ],
               [
                 {
-                  "text": "dostcanlıdır"
+                  "text": "dost canlısıdır"
                 },
                 {
-                  "text": "dost canlısıdır"
+                  "text": "Dost canlısıdır."
                 },
                 {
                   "fa": "خوش‌برخورد است.",
@@ -1984,83 +2224,25 @@
         ]
       },
       {
-        "id": "g05",
-        "title": {
-          "fa": "مطمئنم کنار می‌آیید",
-          "en": "Being sure two people will get along"
-        },
-        "explanation": {
-          "fa": "در ikinizin anlaşacağına eminim، ikinizin یعنی شما دو نفر و anlaşacağına رویدادی آینده است که گوینده به آن اطمینان دارد؛ این ادعا دربارهٔ سازگاری است، نه یک قرار قطعی.",
-          "en": "İkinizin identifies the two of you; anlaşacağına packages the future event governed by eminim. This expresses confidence about getting along, not a scheduled meeting."
-        },
-        "example": {
-          "text": "Çok dostcanlıdır, ikinizin anlaşacağına eminim.",
-          "translation": {
-            "fa": "خیلی خوش‌برخورد است؛ مطمئنم شما دو نفر با هم کنار می‌آیید.",
-            "en": "She's very friendly; I'm sure you two will get along."
-          }
-        },
-        "takeaway": {
-          "fa": "الگوی کاربردی: İkinizin anlaşacağına eminim.",
-          "en": "Use: İkinizin anlaşacağına eminim."
-        },
-        "tables": [
-          {
-            "title": {
-              "fa": "خواندن منبع و الگوی معیار",
-              "en": "Reading the source and the standard pattern"
-            },
-            "columns": [
-              {
-                "fa": "بخش متن منبع",
-                "en": "Source fragment"
-              },
-              {
-                "fa": "صورت معیار / الگوی پیشنهادی",
-                "en": "Standard form / suggested pattern"
-              },
-              {
-                "fa": "معنی و کاربرد",
-                "en": "Meaning and use"
-              }
-            ],
-            "rows": [
-              [
-                {
-                  "text": "ikinizin anlaşacağına eminim"
-                },
-                {
-                  "text": "İkinizin anlaşacağına eminim."
-                },
-                {
-                  "fa": "مطمئنم شما دو نفر با هم کنار می‌آیید.",
-                  "en": "I am sure you two will get along."
-                }
-              ]
-            ]
-          }
-        ]
-      },
-      {
         "id": "g06",
         "title": {
-          "fa": "پیشنهاد و هماهنگی مشترک",
-          "en": "Proposing and arranging together"
+          "fa": "هماهنگی دیدار جمعی",
+          "en": "Arranging a group meeting"
         },
         "explanation": {
-          "fa": "sorar ve düzenleriz دو کار با فاعل «ما» را پیوند می‌دهد؛ شناسهٔ جمع روی فعل آخر می‌آید. kahve içebiliriz پیشنهاد امکان است. Önemli değil در پاسخ آخر بافت طبیعی ندارد و به معنی «مهم نیست» است، نه «عالی است».",
-          "en": "Sorar ve düzenleriz coordinates actions under we, with plural marking on the final verb. Kahve içebiliriz proposes a possibility. The final Önemli değil is awkward here and means it does not matter, not great."
+          "fa": "sorar ve ... ayarlarız دو عمل با فاعل ما هستند؛ شناسهٔ جمع روی فعل آخر می‌آید. belki و içebiliriz در پیشنهاد قبلی، دیدار را هنوز احتمالی نگه می‌دارند.",
+          "en": "Sorar ve ... ayarlarız coordinates two actions with we; the plural ending is on the final verb. Earlier belki and içebiliriz leave the meeting tentative."
         },
         "example": {
-          "text": "Bu harika bir fikir, Leila'ya sorar ve düzenleriz.",
+          "text": "Harika bir fikir, Leila'ya sorar ve bir buluşma ayarlarız.",
           "translation": {
-            "fa": "فکر خیلی خوبی است؛ از لیلا می‌پرسیم و هماهنگ می‌کنیم.",
-            "en": "That's a great idea; we'll ask Leila and arrange it."
+            "fa": "فکر عالی‌ای است؛ از لیلا می‌پرسیم و یک دیدار هماهنگ می‌کنیم.",
+            "en": "Great idea; we'll ask Leila and arrange a meeting."
           }
         },
         "takeaway": {
-          "fa": "الگوی کاربردی: Leila'ya sorar ve düzenleriz.",
-          "en": "Use: Leila'ya sorar ve düzenleriz."
+          "fa": "الگوی کاربردی: Leila'ya sorar ve bir buluşma ayarlarız.",
+          "en": "Use: Leila'ya sorar ve bir buluşma ayarlarız."
         },
         "tables": [
           {
@@ -2085,14 +2267,14 @@
             "rows": [
               [
                 {
-                  "text": "Leila'ya sorar ve düzenleriz"
+                  "text": "Leila'ya sorar ve bir buluşma ayarlarız"
                 },
                 {
-                  "text": "Leila'ya sorar ve düzenleriz."
+                  "text": "Leila'ya sorar ve bir buluşma ayarlarız."
                 },
                 {
-                  "fa": "از لیلا می‌پرسیم و هماهنگ می‌کنیم.",
-                  "en": "We will ask Leila and arrange it."
+                  "fa": "از لیلا می‌پرسیم و یک دیدار هماهنگ می‌کنیم.",
+                  "en": "We will ask Leila and arrange a meeting."
                 }
               ]
             ]
@@ -2103,21 +2285,21 @@
     "phrases": [
       {
         "id": "p01",
-        "text": "tanışmaktan çok memnun oldum",
+        "text": "tanıştığıma çok memnun oldum",
         "pronunciation": {
-          "faReading": "تاناِشماکتان چُک مِمنون اُلدوم",
-          "ipa": "/tanɯʃmaktan tʃok memnun oldum/"
+          "faReading": "تاناِشتاِ:ما چُک مِمنون اُلدوم",
+          "ipa": "/tanɯʃtɯːma tʃok memnun oldum/"
         },
         "meaning": {
           "fa": "از آشنایی بسیار خوشوقتم",
           "en": "Very pleased to meet you"
         },
         "context": {
-          "fa": "سم لیلا را خطاب می‌کند؛ لیلا نوبت مستقل ندارد.",
+          "fa": "سم لیلا را خطاب می‌کند؛ لیلا نوبت گفتار جداگانه ندارد.",
           "en": "Sam addresses Leila, who has no independent turn."
         },
         "example": {
-          "text": "Merhaba Leila, tanışmaktan çok memnun oldum.",
+          "text": "Merhaba Leila, tanıştığıma çok memnun oldum.",
           "translation": {
             "fa": "سلام لیلا، از آشنایی با تو خیلی خوشوقت شدم.",
             "en": "Hello Leila, I'm very pleased to meet you."
@@ -2126,21 +2308,21 @@
       },
       {
         "id": "p02",
-        "text": "Bu etkileyici duruyor",
+        "text": "Kulağa etkileyici geliyor",
         "pronunciation": {
-          "faReading": "بو اِتکیلِییجی دورویُر",
-          "ipa": "/bu etkilejidʒi duɾujoɾ/"
+          "faReading": "کولا: اِتکیلِییجی گِلییُر",
+          "ipa": "/kulaː etkilejidʒi ɡelijoɾ/"
         },
         "meaning": {
           "fa": "تأثیرگذار به نظر می‌رسد",
           "en": "That sounds impressive"
         },
         "context": {
-          "fa": "واکنش مثبت به راه‌اندازی استودیو.",
-          "en": "A positive reaction to opening a studio."
+          "fa": "واکنش مثبت به شنیدن خبر راه‌اندازی استودیو.",
+          "en": "A positive reaction to hearing about the studio opening."
         },
         "example": {
-          "text": "Bu etkileyici duruyor, ne kadardır birbirinizi tanıyorsunuz?",
+          "text": "Kulağa etkileyici geliyor, ne zamandır birbirinizi tanıyorsunuz?",
           "translation": {
             "fa": "تأثیرگذار به نظر می‌رسد؛ چه مدت است همدیگر را می‌شناسید؟",
             "en": "That sounds impressive; how long have you known each other?"
@@ -2186,7 +2368,7 @@
           "en": "Expresses confidence that two people will get along."
         },
         "example": {
-          "text": "Çok dostcanlıdır, ikinizin anlaşacağına eminim.",
+          "text": "Çok dost canlısıdır, ikinizin iyi anlaşacağına eminim.",
           "translation": {
             "fa": "خیلی خوش‌برخورد است؛ مطمئنم شما دو نفر با هم کنار می‌آیید.",
             "en": "She's very friendly; I'm sure you two will get along."
@@ -2209,10 +2391,10 @@
           "en": "A tentative proposal for the three people to meet."
         },
         "example": {
-          "text": "Eminim, belki üçümüz önümüzdeki hafta kahve içebiliriz.",
+          "text": "Ben de eminim, belki üçümüz önümüzdeki hafta kahve içebiliriz.",
           "translation": {
-            "fa": "مطمئنم؛ شاید هفتهٔ آینده هر سه با هم قهوه بخوریم.",
-            "en": "I'm sure; perhaps the three of us can have coffee next week."
+            "fa": "من هم مطمئنم؛ شاید هفتهٔ آینده هر سه با هم قهوه بخوریم.",
+            "en": "I'm sure too; perhaps the three of us can have coffee next week."
           }
         }
       },
@@ -2232,10 +2414,10 @@
           "en": "Eager anticipation of a meeting, not impatience with someone."
         },
         "example": {
-          "text": "Önemli değil, bunu gerçekten sabırsızlıkla bekliyorum.",
+          "text": "Çok güzel, bunu gerçekten sabırsızlıkla bekliyorum.",
           "translation": {
-            "fa": "مهم نیست؛ واقعاً بی‌صبرانه منتظرش هستم.",
-            "en": "It doesn't matter; I'm really looking forward to it."
+            "fa": "خیلی خوب است؛ واقعاً بی‌صبرانه منتظرش هستم.",
+            "en": "Very nice; I'm really looking forward to it."
           }
         }
       }

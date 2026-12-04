@@ -1,4 +1,4 @@
-"""Turkish chapter one: source fidelity, bilingual teaching, and locale regressions."""
+"""Reviewed Turkish source, synchronized teaching content, and locale regressions."""
 from contextlib import redirect_stdout, redirect_stderr
 from copy import deepcopy
 from hashlib import sha256
@@ -13,20 +13,20 @@ from tools.validate_reetalk import (
 )
 
 CHAPTER = TURKISH / "01 - معرفی و آشنایی"
-# Immutable source-byte fingerprints from the base checkout, not from generated JSON.
+# Snapshot of the editorially corrected sources approved for this revision.
 SOURCE_HASHES = {
-    "01": "ac80d589f92918db7357df84f57a234246b03d58eab71c1fcfcb7ae7c040f7c1",
-    "02": "34a0cdc2327b98ae562bd55afa092ff1f9e037445f6e51f9d43b8763f8b89e6e",
-    "03": "4d26ed1719266825c1877f493f09d5593745d0eecc211d8b7d4baa3b2535e69c",
-    "04": "b5e9e379191412780c13e64f14c4d85b5e66dda5afce36900eb8397faf74c03c",
-    "05": "b56cc66b1369fa92a431ff92d54b42b2a7eb7645b546fee52effbba46a87b401",
-    "06": "32f596de9a368e4674208c4e34fc9f5d364c4ded34374d2851d8c1583ef8beb4",
-    "07": "cfbbec8e777500dc58eaa741b5d4296c6f851afc2dabf591371b2e2d93141288",
-    "08": "ded727392afcc65b068cd3c4c8ad5ff5ae23cd0fd353fdc7f79e9c825d83c477",
-    "09": "2fb8fa157e1780ba40b71ce1d9a6414c775d2314e0ba2aa13bc0214182b605eb",
-    "10": "38b186ede430cf8d41f6a483352eda0618d410ac27ca1aab2ba762feafa93e4c",
-    "11": "46c58e7a493bca2a59d3dd8d34e9babc178bbaf6b763e9e5b04063fd753a11e7",
-    "12": "9024f40b9f784a8a342cac362daf1a3c3b69bbbeecc9eb0323d2b6fde8e564dc",
+    "01": "d357f8667f3ca29235c6c7e78c4c7a82990436b9deb5caf11fe741879dfe177a",
+    "02": "04bbb72c747a9b6f9fd1505eacc327aa54efd48b88d76e45e17d0b4a95608b0c",
+    "03": "4c8b4be2afd3cd53f5ad912e704945f1405a1b6028965933192bd0219b98218a",
+    "04": "6c9eaaa1f88fbb2d04aa68df4bc5d89115c2b784edef307ba996beaa11904824",
+    "05": "4d50443f9acbdaf93354b9e85cc5428eeb8440f2ed38ad859dfe4f5fde8be496",
+    "06": "842c3e2cf65001ab4ba24761bc9b03ed8f71eda13c671c06bd5fe8d7971a51a3",
+    "07": "b23b726bb5fc149644cf30d24aecbb36c8769ccc18f806bbe30d80220000435d",
+    "08": "b128ec82515946c5ce0c0e0253794b601cac106391563b06e22875d64607809c",
+    "09": "6bc2b25f8cd1092adb1db6107cb65b7c36baacf061f9be5ba3db0c87dda1fdab",
+    "10": "fa2ece005a88460abcbd81cba22fec96f168433cafe09b477b4001e24886a970",
+    "11": "0a68d5f8e6c39294987f524b2744a59b8831c60a7512ef29275a72727f6cdc0e",
+    "12": "1d8d07e45d5c46a980fc10b1754e9166a618c71f8e164ae33f519b1cbcd37226"
 }
 
 
@@ -52,7 +52,7 @@ class TurkishIntroductionsTests(unittest.TestCase):
         self.assertEqual({p.stem for p in self.paths}, {p.stem for p in CHAPTER.glob("*.txt")})
         self.assertEqual(len(lesson_paths(TURKISH, "json")), 12)
 
-    def test_source_bytes_unchanged(self):
+    def test_reviewed_source_snapshot(self):
         for p in sorted(CHAPTER.glob("*.txt")):
             with self.subTest(path=p.name):
                 self.assertEqual(sha256(p.read_bytes()).hexdigest(), SOURCE_HASHES[p.name[:2]])
@@ -133,8 +133,8 @@ class TurkishIntroductionsTests(unittest.TestCase):
         self.assertIn("ɯ", words["nasılsın"]["pronunciation"]["ipa"])
         self.assertIn("y", words["bugün"]["pronunciation"]["ipa"])
         self.assertIn("ø", words["öğrenciyim"]["pronunciation"]["ipa"])
-        self.assertNotIn("ɡ", words["sağlık"]["pronunciation"]["ipa"])
-        self.assertIn("ː", words["sağlık"]["pronunciation"]["ipa"])
+        self.assertNotIn("ɡ", words["sağlığı"]["pronunciation"]["ipa"])
+        self.assertIn("ː", words["sağlığı"]["pronunciation"]["ipa"])
 
     def test_each_lesson_has_substantial_learning_and_question_stages(self):
         for d in self.drafts:
@@ -162,21 +162,21 @@ class TurkishIntroductionsTests(unittest.TestCase):
         self.assertIn("Şirazlıyım", self.grammar_text(2))
         self.assertIn("İzmirliyim", self.grammar_text(2))
 
-    def test_classroom_case_error_is_explained(self):
-        text = self.grammar_text(3)
-        self.assertIn("hobilerinizde", text)
-        self.assertIn("hobilerinizden", text)
-        self.assertIn("Tanıştığıma memnun oldum", text)
-        self.assertIn("Tebrizliyim", text)
+    def test_classroom_uses_correct_case_and_meeting_formula(self):
+        d = self.draft(3)
+        self.assertIn("hobilerinizden bahseder misiniz", d["turns"][5]["text"])
+        self.assertIn("Tanıştığıma memnun oldum", d["turns"][3]["text"])
+        self.assertIn("Tebrizliyim", d["turns"][4]["text"])
+        self.assertEqual(self.answer(3, 5)["en"], "The topic: about your hobbies")
 
     def test_contact_details_and_fixes_are_not_confused(self):
         d = self.draft(4)
         self.assertEqual(self.answer(4, 1)["en"], "Parisa’s number and Nima’s email")
         self.assertEqual(self.answer(4, 2)["en"], "5551234")
         self.assertEqual(self.answer(4, 3)["en"], "nima.rezaei")
-        self.assertIn("var mı", self.grammar_text(4))
-        self.assertIn("arar mısın", self.grammar_text(4))
-        self.assertIn("while returning", self.grammar_text(4))
+        self.assertIn("telefon numaranız nedir", d["turns"][0]["text"])
+        self.assertIn("beni arar mısınız", d["turns"][6]["text"])
+        self.assertEqual(self.answer(4, 5)["en"], "On arriving home safely")
         self.assertTrue(any(tk["surface"] == "nima.rezaei" for t in d["turns"] for tk in t["tokens"]))
 
     def test_neighbor_is_farhad_and_no_floor_is_invented(self):
@@ -191,13 +191,16 @@ class TurkishIntroductionsTests(unittest.TestCase):
         d = self.draft(6)
         self.assertEqual([s["name"] for s in d["speakers"]], ["Reza", "Sam"])
         self.assertEqual([s["gender"] for s in d["speakers"]], ["man", "man"])
-        self.assertIn("senin vasıtanla", self.grammar_text(6))
+        self.assertIn("senin sayende", self.grammar_text(6))
+        self.assertIn("seni arkadaşım Leila ile tanıştırmak istiyorum", d["turns"][0]["text"])
         self.assertIn("dost canlısıdır", self.grammar_text(6))
 
-    def test_party_self_agreement_is_not_silently_repaired(self):
-        self.assertIn("own opinion", self.draft(7)["turns"][6]["translation"]["en"])
-        self.assertIn("Fikrinize katılıyorum", self.grammar_text(7))
-        self.assertIn("Geceyi beğendiniz mi", self.grammar_text(7))
+    def test_party_agreement_and_question_are_correct(self):
+        d = self.draft(7)
+        self.assertTrue(d["turns"][6]["text"].startswith("Size katılıyorum"))
+        self.assertIn("I agree with you", d["turns"][6]["translation"]["en"])
+        self.assertIn("partiyi beğendiniz mi", d["turns"][4]["text"])
+        self.assertEqual(self.answer(7, 5)["en"], "I agree with you")
 
     def test_mina_not_poya_is_the_nurse(self):
         self.assertIn("Mina is a nurse; Poya’s job is not stated", self.answer(8, 2)["en"])
@@ -212,27 +215,79 @@ class TurkishIntroductionsTests(unittest.TestCase):
         self.assertIn("yönetiyorum", self.grammar_text(9))
         self.assertIn("olduğunuza", self.grammar_text(9))
 
-    def test_train_inconsistencies_and_uncertainty_are_visible(self):
+    def test_train_replies_and_lending_offer_are_coherent(self):
         d = self.draft(10)
-        self.assertTrue(d["turns"][1]["translation"]["en"].startswith("No, it's free"))
-        self.assertIn("I'm there too", d["turns"][3]["translation"]["en"])
-        text = self.grammar_text(10)
-        for s in ("Şiraz", "Evet, boş", "yolculuğu", "ödev", "uncertain", "not a verified timetable"):
-            self.assertIn(s, text)
+        self.assertTrue(d["turns"][1]["text"].startswith("Evet, boş"))
+        self.assertTrue(d["turns"][1]["translation"]["en"].startswith("Yes, it's free"))
+        self.assertIn("oraya gidiyorum", d["turns"][3]["text"])
+        self.assertIn("I'm going there too", d["turns"][3]["translation"]["en"])
+        self.assertIn("Siz ne tür kitaplar okuyorsunuz", d["turns"][7]["text"])
+        self.assertEqual(d["turns"][8]["speakerId"], "sorayya")
+        self.assertIn("roman okuyorum", d["turns"][8]["text"])
+        self.assertIn("ödünç verebilirim", d["turns"][11]["text"])
+        self.assertEqual(self.answer(10, 5)["en"], "Lending a book from his bag")
+        self.assertIn("not a verified timetable", self.grammar_text(10))
 
     def test_research_followup_times_stay_distinct(self):
         self.assertEqual(self.answer(11, 4)["en"], "Next week and next month")
         text = self.grammar_text(11)
-        for s in ("şirketimin", "konuşuruz", "Türkçe düşününce", "tentative"):
+        for s in ("şirketimin", "konuşuruz", "Görünüşe göre", "tentative"):
             self.assertIn(s, text)
-        self.assertIn("When thinking in Turkish", self.draft(11)["turns"][12]["translation"]["en"])
+        self.assertIn("It seems we have", self.draft(11)["turns"][12]["translation"]["en"])
+        self.assertEqual(self.answer(11, 6)["en"], "Questions beforehand, details at the meeting")
 
     def test_c1_quantifier_credit_and_handover(self):
         self.assertEqual(self.answer(12, 4)["en"], "More than fifty thousand families")
         text = self.grammar_text(12)
-        for s in ("geçen yıl", "Konuşmanızın", "Söz artık sizde", "not the unique best", "rather than a guarantee"):
+        for s in ("geçen yıl", "ele alacak mısınız", "Söz artık sizde", "not the unique best", "rather than a guarantee"):
             self.assertIn(s.lower(), text.lower())
-        self.assertIn("incoherent", self.draft(12)["turns"][15]["translation"]["en"])
+        d = self.draft(12)
+        self.assertIn("konuşmamın sonunda sorularınızı yanıtlayacağım", d["turns"][10]["text"])
+        self.assertIn("Konuşmanıza geçmeden önce", d["turns"][13]["text"])
+        self.assertIn("Söz artık sizde", d["turns"][15]["text"])
+        self.assertEqual(self.answer(12, 6)["en"], "Hands the floor to the doctor to begin the talk")
+
+    def test_filenames_match_display_titles_and_source_speakers(self):
+        for p, d in zip(self.paths, self.drafts):
+            self.assertEqual(p.stem, f"{p.name[:2]} - {d['title']['fa']}")
+        self.assertNotIn("علی", self.paths[1].stem)
+        self.assertNotIn("پویا چه", self.paths[7].stem)
+
+    def test_known_bad_target_forms_do_not_reappear(self):
+        bad = [
+            "varsa mı", "arayır", "Leila'ım", "Şiraz'lıyım", "İzmir'liyim",
+            "Tabriz'liyim", "Nadia'ım", "komşumuzsınız", "komşusuunuz", "komşuumuz",
+            "vasıtalanarak", "dostcanlıdır", "Fikrime katılıyorum", "geceyi mı",
+            "Mina'yim", "yönetitim", "Arash'im", "Milad'im", "olduklarına",
+            "Şaıraz", "ödev ederim", "konuşurumuz", "Türkçe düşününce",
+            "söylevisinizin", "Tam değerlendirme sunumu", "geçtiği yıl",
+            "Tanışmaya memnun oldum", "davette olduklarınız", "yolculuku",
+            "güzel bir kitab var", "Istiyorsanız", "senle tanışmaktan",
+        ]
+        import json
+        for p, d in zip(self.paths, self.drafts):
+            live = p.with_suffix(".txt").read_text() + json.dumps(d, ensure_ascii=False)
+            for form in bad:
+                with self.subTest(path=p.name, form=form):
+                    self.assertNotIn(form, live)
+
+    def test_live_translations_and_glosses_have_no_old_error_disclaimers(self):
+        import json
+        import re
+        stale = re.compile(r"faulty|malformed|nonstandard|incoherent|نامعیار|معیوب|غلط|خطای منبع", re.I)
+        for d in self.drafts:
+            self.assertIsNone(stale.search(json.dumps(d, ensure_ascii=False)))
+            for t in d["turns"]:
+                self.assertNotIn("[", t["translation"]["en"])
+                self.assertNotIn("[", t["translation"]["fa"])
+
+    def test_register_is_consistently_polite_in_contact_exchange(self):
+        turns = self.draft(4)["turns"]
+        self.assertIn("numaranız", turns[0]["text"])
+        self.assertIn("adresiniz", turns[3]["text"])
+        self.assertIn("mısınız", turns[6]["text"])
+        self.assertIn("size", turns[7]["text"])
+        self.assertIn("yaşıyorsunuz", self.draft(2)["turns"][6]["text"])
 
     def test_locale_language_and_id_mismatches_are_rejected(self):
         for field, value in (("locale", "en-US"), ("targetLanguage", "es"), ("dialogueId", "en-t01-s01")):

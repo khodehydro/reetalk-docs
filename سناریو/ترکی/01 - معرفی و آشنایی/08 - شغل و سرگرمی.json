@@ -30,10 +30,10 @@
     {
       "id": "t01",
       "speakerId": "poya",
-      "text": "Merhaba, ben Poya, siz yeni komşuumuz olmalısınız.",
+      "text": "Merhaba, ben Poya, siz yeni komşumuz olmalısınız.",
       "translation": {
-        "fa": "سلام، من پویا هستم؛ حتماً شما همسایهٔ جدید ما هستید. [املای منبع غلط است]",
-        "en": "Hello, I'm Poya; you must be our new neighbor. [The source spelling is faulty.]"
+        "fa": "سلام، من پویا هستم؛ حتماً شما همسایهٔ جدید ما هستید.",
+        "en": "Hello, I'm Poya; you must be our new neighbor."
       },
       "tokens": [
         {
@@ -72,10 +72,10 @@
           }
         },
         {
-          "surface": "komşuumuz",
+          "surface": "komşumuz",
           "gloss": {
-            "fa": "همسایهٔ ما؛ املای معیوب [صورت نامعیار منبع؛ معیار در این بافت: komşumuz]",
-            "en": "our neighbor; misspelled [Nonstandard source form; use in this context: komşumuz]"
+            "fa": "همسایهٔ ما",
+            "en": "our neighbor"
           }
         },
         {
@@ -90,9 +90,9 @@
     {
       "id": "t02",
       "speakerId": "mina",
-      "text": "Evet, ben Mina'yim, iş için geçen hafta buraya taşındım.",
+      "text": "Evet, ben Mina'yım, iş için geçen hafta buraya taşındım.",
       "translation": {
-        "fa": "بله، من مینا هستم؛ هفتهٔ پیش برای کار به اینجا آمدم.",
+        "fa": "بله، من مینا هستم؛ هفتهٔ پیش برای کار به اینجا نقل مکان کردم.",
         "en": "Yes, I'm Mina; I moved here for work last week."
       },
       "tokens": [
@@ -111,10 +111,10 @@
           }
         },
         {
-          "surface": "Mina'yim,",
+          "surface": "Mina'yım,",
           "gloss": {
-            "fa": "مینا هستم؛ هماهنگی واکهٔ پسوند غلط است [صورت نامعیار منبع؛ معیار در این بافت: Mina'yım]",
-            "en": "I am Mina; faulty suffix vowel [Nonstandard source form; use in this context: Mina'yım]"
+            "fa": "مینا هستم",
+            "en": "I am Mina"
           }
         },
         {
@@ -164,17 +164,17 @@
     {
       "id": "t03",
       "speakerId": "poya",
-      "text": "Tanışmaya memnun oldum Mina, ne iş yapıyorsunuz?",
+      "text": "Tanıştığıma memnun oldum Mina, ne iş yapıyorsunuz?",
       "translation": {
         "fa": "از آشنایی خوشوقت شدم مینا؛ چه‌کاره هستید؟",
         "en": "Pleased to meet you, Mina; what do you do?"
       },
       "tokens": [
         {
-          "surface": "Tanışmaya",
+          "surface": "Tanıştığıma",
           "gloss": {
-            "fa": "برای آشناشدن؛ نامعیار با memnun oldum",
-            "en": "to meeting; nonstandard with memnun oldum"
+            "fa": "از آشنایی من",
+            "en": "that I met you"
           }
         },
         {
@@ -224,7 +224,7 @@
     {
       "id": "t04",
       "speakerId": "mina",
-      "text": "Ben bir hemşireyim, park yakınındaki hastanede çalışıyorum.",
+      "text": "Ben bir hemşireyim, parkın yakınındaki hastanede çalışıyorum.",
       "translation": {
         "fa": "من پرستارم؛ در بیمارستان نزدیک پارک کار می‌کنم.",
         "en": "I'm a nurse; I work at the hospital near the park."
@@ -252,10 +252,10 @@
           }
         },
         {
-          "surface": "park",
+          "surface": "parkın",
           "gloss": {
-            "fa": "پارک",
-            "en": "park"
+            "fa": "متعلق به پارک",
+            "en": "of the park"
           }
         },
         {
@@ -284,31 +284,24 @@
     {
       "id": "t05",
       "speakerId": "poya",
-      "text": "Bu çok yardımsever bir iş, bu mahallede yaşamayı mı seviyorsunuz?",
+      "text": "Çok faydalı bir iş yapıyorsunuz. Bu mahallede yaşamayı seviyor musunuz?",
       "translation": {
-        "fa": "این شغل خیلی کمک‌رسانی است؛ زندگی در این محله را دوست دارید؟",
-        "en": "That's a very helpful kind of work; do you like living in this neighborhood?"
+        "fa": "شغل بسیار مفیدی دارید. زندگی در این محله را دوست دارید؟",
+        "en": "You do very useful work. Do you like living in this neighborhood?"
       },
       "tokens": [
         {
-          "surface": "Bu",
-          "gloss": {
-            "fa": "این",
-            "en": "this"
-          }
-        },
-        {
-          "surface": "çok",
+          "surface": "Çok",
           "gloss": {
             "fa": "خیلی",
             "en": "very; much"
           }
         },
         {
-          "surface": "yardımsever",
+          "surface": "faydalı",
           "gloss": {
-            "fa": "کمک‌رسان؛ معمولاً وصف شخص، اینجا برای شغل",
-            "en": "helpful; normally describes a person, here a job"
+            "fa": "مفید",
+            "en": "helpful"
           }
         },
         {
@@ -319,14 +312,21 @@
           }
         },
         {
-          "surface": "iş,",
+          "surface": "iş",
           "gloss": {
             "fa": "کار",
             "en": "work"
           }
         },
         {
-          "surface": "bu",
+          "surface": "yapıyorsunuz.",
+          "gloss": {
+            "fa": "انجام می‌دهید؛ با ne iş: چه‌کاره‌اید؟",
+            "en": "you do; with ne iş: what do you do?"
+          }
+        },
+        {
+          "surface": "Bu",
           "gloss": {
             "fa": "این",
             "en": "this"
@@ -347,17 +347,17 @@
           }
         },
         {
-          "surface": "mı",
+          "surface": "seviyor",
           "gloss": {
-            "fa": "آیا؛ جزء پرسشی",
-            "en": "question particle"
+            "fa": "دوست دارد؛ با musunuz: دوست دارید؟",
+            "en": "likes; with musunuz: do you like?"
           }
         },
         {
-          "surface": "seviyorsunuz?",
+          "surface": "musunuz?",
           "gloss": {
-            "fa": "دوست دارید",
-            "en": "you like"
+            "fa": "آیا شما ...؟؛ جزء پرسشی مؤدبانه",
+            "en": "polite or plural question ending"
           }
         }
       ]
@@ -485,17 +485,17 @@
     {
       "id": "t08",
       "speakerId": "mina",
-      "text": "Bu eğlenceli duruyor, belki bir gün katılabilirim.",
+      "text": "Kulağa eğlenceli geliyor, belki bir gün size katılabilirim.",
       "translation": {
-        "fa": "سرگرم‌کننده به نظر می‌رسد؛ شاید روزی بتوانم شرکت کنم.",
-        "en": "That sounds fun; perhaps I can join one day."
+        "fa": "سرگرم‌کننده به نظر می‌رسد؛ شاید روزی بتوانم به شما بپیوندم.",
+        "en": "That sounds fun; perhaps I could join you one day."
       },
       "tokens": [
         {
-          "surface": "Bu",
+          "surface": "Kulağa",
           "gloss": {
-            "fa": "این",
-            "en": "this"
+            "fa": "به گوش؛ با geliyor: به نظر می‌رسد",
+            "en": "to the ear; with geliyor: sounds"
           }
         },
         {
@@ -506,10 +506,10 @@
           }
         },
         {
-          "surface": "duruyor,",
+          "surface": "geliyor,",
           "gloss": {
-            "fa": "به نظر می‌رسد",
-            "en": "seems; looks"
+            "fa": "می‌آید؛ با kulağa: به گوش می‌رسد",
+            "en": "comes; with kulağa: sounds"
           }
         },
         {
@@ -534,6 +534,13 @@
           }
         },
         {
+          "surface": "size",
+          "gloss": {
+            "fa": "به شما؛ برای شما",
+            "en": "to you"
+          }
+        },
+        {
           "surface": "katılabilirim.",
           "gloss": {
             "fa": "می‌توانم شرکت کنم",
@@ -545,38 +552,31 @@
     {
       "id": "t09",
       "speakerId": "poya",
-      "text": "Çok hoş geldiniz, takım her zaman yeni oyunculara ihtiyaç duyar.",
+      "text": "Memnun oluruz, takımın her zaman yeni oyunculara ihtiyacı var.",
       "translation": {
-        "fa": "خیلی خوش آمدید؛ تیم همیشه به بازیکنان جدید نیاز دارد.",
-        "en": "You're very welcome; the team always needs new players."
+        "fa": "خوشحال می‌شویم؛ تیم همیشه به بازیکنان جدید نیاز دارد.",
+        "en": "We'd be pleased; the team always needs new players."
       },
       "tokens": [
         {
-          "surface": "Çok",
+          "surface": "Memnun",
           "gloss": {
-            "fa": "خیلی",
-            "en": "very; much"
+            "fa": "خوشوقت؛ راضی",
+            "en": "pleased"
           }
         },
         {
-          "surface": "hoş",
+          "surface": "oluruz,",
           "gloss": {
-            "fa": "خوش؛ در خوشامدگویی",
-            "en": "pleasant (in welcoming)"
+            "fa": "می‌شویم؛ با memnun: خوشحال می‌شویم",
+            "en": "we would be (with memnun: pleased)"
           }
         },
         {
-          "surface": "geldiniz,",
+          "surface": "takımın",
           "gloss": {
-            "fa": "آمدید؛ با hoş: خوش آمدید",
-            "en": "you came; with hoş: welcome"
-          }
-        },
-        {
-          "surface": "takım",
-          "gloss": {
-            "fa": "تیم",
-            "en": "team"
+            "fa": "متعلق به تیم",
+            "en": "of the team"
           }
         },
         {
@@ -608,17 +608,17 @@
           }
         },
         {
-          "surface": "ihtiyaç",
+          "surface": "ihtiyacı",
           "gloss": {
-            "fa": "نیاز",
-            "en": "need"
+            "fa": "نیازِ؛ در ihtiyacı var: نیاز دارد",
+            "en": "need (possessive); with var: needs"
           }
         },
         {
-          "surface": "duyar.",
+          "surface": "var.",
           "gloss": {
-            "fa": "نیاز دارد؛ همراه ihtiyaç",
-            "en": "needs (with ihtiyaç)"
+            "fa": "هست؛ وجود دارد",
+            "en": "there is; have"
           }
         }
       ]
@@ -626,10 +626,10 @@
     {
       "id": "t10",
       "speakerId": "mina",
-      "text": "O zaman önümüzdeki hafta sonu geleceğim, davette olduklarınız için teşekkürler.",
+      "text": "O zaman önümüzdeki hafta sonu geleceğim, davetiniz için teşekkürler.",
       "translation": {
-        "fa": "پس آخر هفتهٔ آینده می‌آیم؛ ممنون بابت دعوت. [بخش پایانی منبع معیوب است]",
-        "en": "Then I'll come next weekend; thanks for the invitation. [The final source phrase is faulty.]"
+        "fa": "پس آخر هفتهٔ آینده می‌آیم؛ ممنون بابت دعوتتان.",
+        "en": "Then I'll come next weekend; thanks for your invitation."
       },
       "tokens": [
         {
@@ -675,17 +675,10 @@
           }
         },
         {
-          "surface": "davette",
+          "surface": "davetiniz",
           "gloss": {
-            "fa": "در مهمانی",
-            "en": "at the party"
-          }
-        },
-        {
-          "surface": "olduklarınız",
-          "gloss": {
-            "fa": "آنهایی که شما هستید؛ در این بافت معیوب",
-            "en": "those that you are; malformed in context"
+            "fa": "دعوت شما",
+            "en": "your invitation"
           }
         },
         {
@@ -719,10 +712,10 @@
           "en": "hello"
         },
         "example": {
-          "text": "Merhaba, ben Poya, siz yeni komşuumuz olmalısınız.",
+          "text": "Merhaba, ben Poya, siz yeni komşumuz olmalısınız.",
           "translation": {
-            "fa": "سلام، من پویا هستم؛ حتماً شما همسایهٔ جدید ما هستید. [املای منبع غلط است]",
-            "en": "Hello, I'm Poya; you must be our new neighbor. [The source spelling is faulty.]"
+            "fa": "سلام، من پویا هستم؛ حتماً شما همسایهٔ جدید ما هستید.",
+            "en": "Hello, I'm Poya; you must be our new neighbor."
           }
         }
       },
@@ -738,10 +731,10 @@
           "en": "I"
         },
         "example": {
-          "text": "Merhaba, ben Poya, siz yeni komşuumuz olmalısınız.",
+          "text": "Merhaba, ben Poya, siz yeni komşumuz olmalısınız.",
           "translation": {
-            "fa": "سلام، من پویا هستم؛ حتماً شما همسایهٔ جدید ما هستید. [املای منبع غلط است]",
-            "en": "Hello, I'm Poya; you must be our new neighbor. [The source spelling is faulty.]"
+            "fa": "سلام، من پویا هستم؛ حتماً شما همسایهٔ جدید ما هستید.",
+            "en": "Hello, I'm Poya; you must be our new neighbor."
           }
         }
       },
@@ -757,10 +750,10 @@
           "en": "Poya (name)"
         },
         "example": {
-          "text": "Merhaba, ben Poya, siz yeni komşuumuz olmalısınız.",
+          "text": "Merhaba, ben Poya, siz yeni komşumuz olmalısınız.",
           "translation": {
-            "fa": "سلام، من پویا هستم؛ حتماً شما همسایهٔ جدید ما هستید. [املای منبع غلط است]",
-            "en": "Hello, I'm Poya; you must be our new neighbor. [The source spelling is faulty.]"
+            "fa": "سلام، من پویا هستم؛ حتماً شما همسایهٔ جدید ما هستید.",
+            "en": "Hello, I'm Poya; you must be our new neighbor."
           }
         }
       },
@@ -776,10 +769,10 @@
           "en": "you (polite or plural)"
         },
         "example": {
-          "text": "Merhaba, ben Poya, siz yeni komşuumuz olmalısınız.",
+          "text": "Merhaba, ben Poya, siz yeni komşumuz olmalısınız.",
           "translation": {
-            "fa": "سلام، من پویا هستم؛ حتماً شما همسایهٔ جدید ما هستید. [املای منبع غلط است]",
-            "en": "Hello, I'm Poya; you must be our new neighbor. [The source spelling is faulty.]"
+            "fa": "سلام، من پویا هستم؛ حتماً شما همسایهٔ جدید ما هستید.",
+            "en": "Hello, I'm Poya; you must be our new neighbor."
           }
         }
       },
@@ -795,29 +788,29 @@
           "en": "new"
         },
         "example": {
-          "text": "Merhaba, ben Poya, siz yeni komşuumuz olmalısınız.",
+          "text": "Merhaba, ben Poya, siz yeni komşumuz olmalısınız.",
           "translation": {
-            "fa": "سلام، من پویا هستم؛ حتماً شما همسایهٔ جدید ما هستید. [املای منبع غلط است]",
-            "en": "Hello, I'm Poya; you must be our new neighbor. [The source spelling is faulty.]"
+            "fa": "سلام، من پویا هستم؛ حتماً شما همسایهٔ جدید ما هستید.",
+            "en": "Hello, I'm Poya; you must be our new neighbor."
           }
         }
       },
       {
         "id": "w006",
-        "text": "komşuumuz",
+        "text": "komşumuz",
         "pronunciation": {
-          "faReading": "کُمشووموز",
-          "ipa": "/komʃuumuz/"
+          "faReading": "کُمشوموز",
+          "ipa": "/komʃumuz/"
         },
         "meaning": {
-          "fa": "همسایهٔ ما؛ املای معیوب [صورت نامعیار منبع؛ معیار در این بافت: komşumuz]",
-          "en": "our neighbor; misspelled [Nonstandard source form; use in this context: komşumuz]"
+          "fa": "همسایهٔ ما",
+          "en": "our neighbor"
         },
         "example": {
-          "text": "Merhaba, ben Poya, siz yeni komşuumuz olmalısınız.",
+          "text": "Merhaba, ben Poya, siz yeni komşumuz olmalısınız.",
           "translation": {
-            "fa": "سلام، من پویا هستم؛ حتماً شما همسایهٔ جدید ما هستید. [املای منبع غلط است]",
-            "en": "Hello, I'm Poya; you must be our new neighbor. [The source spelling is faulty.]"
+            "fa": "سلام، من پویا هستم؛ حتماً شما همسایهٔ جدید ما هستید.",
+            "en": "Hello, I'm Poya; you must be our new neighbor."
           }
         }
       },
@@ -833,10 +826,10 @@
           "en": "you must be; here a deduction"
         },
         "example": {
-          "text": "Merhaba, ben Poya, siz yeni komşuumuz olmalısınız.",
+          "text": "Merhaba, ben Poya, siz yeni komşumuz olmalısınız.",
           "translation": {
-            "fa": "سلام، من پویا هستم؛ حتماً شما همسایهٔ جدید ما هستید. [املای منبع غلط است]",
-            "en": "Hello, I'm Poya; you must be our new neighbor. [The source spelling is faulty.]"
+            "fa": "سلام، من پویا هستم؛ حتماً شما همسایهٔ جدید ما هستید.",
+            "en": "Hello, I'm Poya; you must be our new neighbor."
           }
         }
       },
@@ -852,28 +845,28 @@
           "en": "yes"
         },
         "example": {
-          "text": "Evet, ben Mina'yim, iş için geçen hafta buraya taşındım.",
+          "text": "Evet, ben Mina'yım, iş için geçen hafta buraya taşındım.",
           "translation": {
-            "fa": "بله، من مینا هستم؛ هفتهٔ پیش برای کار به اینجا آمدم.",
+            "fa": "بله، من مینا هستم؛ هفتهٔ پیش برای کار به اینجا نقل مکان کردم.",
             "en": "Yes, I'm Mina; I moved here for work last week."
           }
         }
       },
       {
         "id": "w009",
-        "text": "mina'yim",
+        "text": "mina'yım",
         "pronunciation": {
-          "faReading": "میناییم",
-          "ipa": "/minajim/"
+          "faReading": "مینایاِم",
+          "ipa": "/minajɯm/"
         },
         "meaning": {
-          "fa": "مینا هستم؛ هماهنگی واکهٔ پسوند غلط است [صورت نامعیار منبع؛ معیار در این بافت: Mina'yım]",
-          "en": "I am Mina; faulty suffix vowel [Nonstandard source form; use in this context: Mina'yım]"
+          "fa": "مینا هستم",
+          "en": "I am Mina"
         },
         "example": {
-          "text": "Evet, ben Mina'yim, iş için geçen hafta buraya taşındım.",
+          "text": "Evet, ben Mina'yım, iş için geçen hafta buraya taşındım.",
           "translation": {
-            "fa": "بله، من مینا هستم؛ هفتهٔ پیش برای کار به اینجا آمدم.",
+            "fa": "بله، من مینا هستم؛ هفتهٔ پیش برای کار به اینجا نقل مکان کردم.",
             "en": "Yes, I'm Mina; I moved here for work last week."
           }
         }
@@ -890,9 +883,9 @@
           "en": "work"
         },
         "example": {
-          "text": "Evet, ben Mina'yim, iş için geçen hafta buraya taşındım.",
+          "text": "Evet, ben Mina'yım, iş için geçen hafta buraya taşındım.",
           "translation": {
-            "fa": "بله، من مینا هستم؛ هفتهٔ پیش برای کار به اینجا آمدم.",
+            "fa": "بله، من مینا هستم؛ هفتهٔ پیش برای کار به اینجا نقل مکان کردم.",
             "en": "Yes, I'm Mina; I moved here for work last week."
           }
         }
@@ -909,9 +902,9 @@
           "en": "for; because of"
         },
         "example": {
-          "text": "Evet, ben Mina'yim, iş için geçen hafta buraya taşındım.",
+          "text": "Evet, ben Mina'yım, iş için geçen hafta buraya taşındım.",
           "translation": {
-            "fa": "بله، من مینا هستم؛ هفتهٔ پیش برای کار به اینجا آمدم.",
+            "fa": "بله، من مینا هستم؛ هفتهٔ پیش برای کار به اینجا نقل مکان کردم.",
             "en": "Yes, I'm Mina; I moved here for work last week."
           }
         }
@@ -928,9 +921,9 @@
           "en": "last; past"
         },
         "example": {
-          "text": "Evet, ben Mina'yim, iş için geçen hafta buraya taşındım.",
+          "text": "Evet, ben Mina'yım, iş için geçen hafta buraya taşındım.",
           "translation": {
-            "fa": "بله، من مینا هستم؛ هفتهٔ پیش برای کار به اینجا آمدم.",
+            "fa": "بله، من مینا هستم؛ هفتهٔ پیش برای کار به اینجا نقل مکان کردم.",
             "en": "Yes, I'm Mina; I moved here for work last week."
           }
         }
@@ -947,9 +940,9 @@
           "en": "week"
         },
         "example": {
-          "text": "Evet, ben Mina'yim, iş için geçen hafta buraya taşındım.",
+          "text": "Evet, ben Mina'yım, iş için geçen hafta buraya taşındım.",
           "translation": {
-            "fa": "بله، من مینا هستم؛ هفتهٔ پیش برای کار به اینجا آمدم.",
+            "fa": "بله، من مینا هستم؛ هفتهٔ پیش برای کار به اینجا نقل مکان کردم.",
             "en": "Yes, I'm Mina; I moved here for work last week."
           }
         }
@@ -966,9 +959,9 @@
           "en": "to here"
         },
         "example": {
-          "text": "Evet, ben Mina'yim, iş için geçen hafta buraya taşındım.",
+          "text": "Evet, ben Mina'yım, iş için geçen hafta buraya taşındım.",
           "translation": {
-            "fa": "بله، من مینا هستم؛ هفتهٔ پیش برای کار به اینجا آمدم.",
+            "fa": "بله، من مینا هستم؛ هفتهٔ پیش برای کار به اینجا نقل مکان کردم.",
             "en": "Yes, I'm Mina; I moved here for work last week."
           }
         }
@@ -985,26 +978,26 @@
           "en": "I moved"
         },
         "example": {
-          "text": "Evet, ben Mina'yim, iş için geçen hafta buraya taşındım.",
+          "text": "Evet, ben Mina'yım, iş için geçen hafta buraya taşındım.",
           "translation": {
-            "fa": "بله، من مینا هستم؛ هفتهٔ پیش برای کار به اینجا آمدم.",
+            "fa": "بله، من مینا هستم؛ هفتهٔ پیش برای کار به اینجا نقل مکان کردم.",
             "en": "Yes, I'm Mina; I moved here for work last week."
           }
         }
       },
       {
         "id": "w016",
-        "text": "tanışmaya",
+        "text": "tanıştığıma",
         "pronunciation": {
-          "faReading": "تاناِشمایا",
-          "ipa": "/tanɯʃmaja/"
+          "faReading": "تاناِشتاِ:ما",
+          "ipa": "/tanɯʃtɯːma/"
         },
         "meaning": {
-          "fa": "برای آشناشدن؛ نامعیار با memnun oldum",
-          "en": "to meeting; nonstandard with memnun oldum"
+          "fa": "از آشنایی من",
+          "en": "that I met you"
         },
         "example": {
-          "text": "Tanışmaya memnun oldum Mina, ne iş yapıyorsunuz?",
+          "text": "Tanıştığıma memnun oldum Mina, ne iş yapıyorsunuz?",
           "translation": {
             "fa": "از آشنایی خوشوقت شدم مینا؛ چه‌کاره هستید؟",
             "en": "Pleased to meet you, Mina; what do you do?"
@@ -1023,7 +1016,7 @@
           "en": "pleased"
         },
         "example": {
-          "text": "Tanışmaya memnun oldum Mina, ne iş yapıyorsunuz?",
+          "text": "Tanıştığıma memnun oldum Mina, ne iş yapıyorsunuz?",
           "translation": {
             "fa": "از آشنایی خوشوقت شدم مینا؛ چه‌کاره هستید؟",
             "en": "Pleased to meet you, Mina; what do you do?"
@@ -1042,7 +1035,7 @@
           "en": "I became; in pleased to meet you"
         },
         "example": {
-          "text": "Tanışmaya memnun oldum Mina, ne iş yapıyorsunuz?",
+          "text": "Tanıştığıma memnun oldum Mina, ne iş yapıyorsunuz?",
           "translation": {
             "fa": "از آشنایی خوشوقت شدم مینا؛ چه‌کاره هستید؟",
             "en": "Pleased to meet you, Mina; what do you do?"
@@ -1061,7 +1054,7 @@
           "en": "Mina (name)"
         },
         "example": {
-          "text": "Tanışmaya memnun oldum Mina, ne iş yapıyorsunuz?",
+          "text": "Tanıştığıma memnun oldum Mina, ne iş yapıyorsunuz?",
           "translation": {
             "fa": "از آشنایی خوشوقت شدم مینا؛ چه‌کاره هستید؟",
             "en": "Pleased to meet you, Mina; what do you do?"
@@ -1080,7 +1073,7 @@
           "en": "what"
         },
         "example": {
-          "text": "Tanışmaya memnun oldum Mina, ne iş yapıyorsunuz?",
+          "text": "Tanıştığıma memnun oldum Mina, ne iş yapıyorsunuz?",
           "translation": {
             "fa": "از آشنایی خوشوقت شدم مینا؛ چه‌کاره هستید؟",
             "en": "Pleased to meet you, Mina; what do you do?"
@@ -1099,7 +1092,7 @@
           "en": "you do; with ne iş: what do you do?"
         },
         "example": {
-          "text": "Tanışmaya memnun oldum Mina, ne iş yapıyorsunuz?",
+          "text": "Tanıştığıma memnun oldum Mina, ne iş yapıyorsunuz?",
           "translation": {
             "fa": "از آشنایی خوشوقت شدم مینا؛ چه‌کاره هستید؟",
             "en": "Pleased to meet you, Mina; what do you do?"
@@ -1118,7 +1111,7 @@
           "en": "a; one"
         },
         "example": {
-          "text": "Ben bir hemşireyim, park yakınındaki hastanede çalışıyorum.",
+          "text": "Ben bir hemşireyim, parkın yakınındaki hastanede çalışıyorum.",
           "translation": {
             "fa": "من پرستارم؛ در بیمارستان نزدیک پارک کار می‌کنم.",
             "en": "I'm a nurse; I work at the hospital near the park."
@@ -1137,7 +1130,7 @@
           "en": "I am a nurse"
         },
         "example": {
-          "text": "Ben bir hemşireyim, park yakınındaki hastanede çalışıyorum.",
+          "text": "Ben bir hemşireyim, parkın yakınındaki hastanede çalışıyorum.",
           "translation": {
             "fa": "من پرستارم؛ در بیمارستان نزدیک پارک کار می‌کنم.",
             "en": "I'm a nurse; I work at the hospital near the park."
@@ -1146,17 +1139,17 @@
       },
       {
         "id": "w024",
-        "text": "park",
+        "text": "parkın",
         "pronunciation": {
-          "faReading": "پارک",
-          "ipa": "/paɾk/"
+          "faReading": "پارکاِن",
+          "ipa": "/paɾkɯn/"
         },
         "meaning": {
-          "fa": "پارک",
-          "en": "park"
+          "fa": "متعلق به پارک",
+          "en": "of the park"
         },
         "example": {
-          "text": "Ben bir hemşireyim, park yakınındaki hastanede çalışıyorum.",
+          "text": "Ben bir hemşireyim, parkın yakınındaki hastanede çalışıyorum.",
           "translation": {
             "fa": "من پرستارم؛ در بیمارستان نزدیک پارک کار می‌کنم.",
             "en": "I'm a nurse; I work at the hospital near the park."
@@ -1175,7 +1168,7 @@
           "en": "located near"
         },
         "example": {
-          "text": "Ben bir hemşireyim, park yakınındaki hastanede çalışıyorum.",
+          "text": "Ben bir hemşireyim, parkın yakınındaki hastanede çalışıyorum.",
           "translation": {
             "fa": "من پرستارم؛ در بیمارستان نزدیک پارک کار می‌کنم.",
             "en": "I'm a nurse; I work at the hospital near the park."
@@ -1194,7 +1187,7 @@
           "en": "at the hospital"
         },
         "example": {
-          "text": "Ben bir hemşireyim, park yakınındaki hastanede çalışıyorum.",
+          "text": "Ben bir hemşireyim, parkın yakınındaki hastanede çalışıyorum.",
           "translation": {
             "fa": "من پرستارم؛ در بیمارستان نزدیک پارک کار می‌کنم.",
             "en": "I'm a nurse; I work at the hospital near the park."
@@ -1213,7 +1206,7 @@
           "en": "I work"
         },
         "example": {
-          "text": "Ben bir hemşireyim, park yakınındaki hastanede çalışıyorum.",
+          "text": "Ben bir hemşireyim, parkın yakınındaki hastanede çalışıyorum.",
           "translation": {
             "fa": "من پرستارم؛ در بیمارستان نزدیک پارک کار می‌کنم.",
             "en": "I'm a nurse; I work at the hospital near the park."
@@ -1222,25 +1215,6 @@
       },
       {
         "id": "w028",
-        "text": "bu",
-        "pronunciation": {
-          "faReading": "بو",
-          "ipa": "/bu/"
-        },
-        "meaning": {
-          "fa": "این",
-          "en": "this"
-        },
-        "example": {
-          "text": "Bu çok yardımsever bir iş, bu mahallede yaşamayı mı seviyorsunuz?",
-          "translation": {
-            "fa": "این شغل خیلی کمک‌رسانی است؛ زندگی در این محله را دوست دارید؟",
-            "en": "That's a very helpful kind of work; do you like living in this neighborhood?"
-          }
-        }
-      },
-      {
-        "id": "w029",
         "text": "çok",
         "pronunciation": {
           "faReading": "چُک",
@@ -1251,29 +1225,48 @@
           "en": "very; much"
         },
         "example": {
-          "text": "Bu çok yardımsever bir iş, bu mahallede yaşamayı mı seviyorsunuz?",
+          "text": "Çok faydalı bir iş yapıyorsunuz. Bu mahallede yaşamayı seviyor musunuz?",
           "translation": {
-            "fa": "این شغل خیلی کمک‌رسانی است؛ زندگی در این محله را دوست دارید؟",
-            "en": "That's a very helpful kind of work; do you like living in this neighborhood?"
+            "fa": "شغل بسیار مفیدی دارید. زندگی در این محله را دوست دارید؟",
+            "en": "You do very useful work. Do you like living in this neighborhood?"
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "faydalı",
+        "pronunciation": {
+          "faReading": "فایدالاِ",
+          "ipa": "/fajdalɯ/"
+        },
+        "meaning": {
+          "fa": "مفید",
+          "en": "helpful"
+        },
+        "example": {
+          "text": "Çok faydalı bir iş yapıyorsunuz. Bu mahallede yaşamayı seviyor musunuz?",
+          "translation": {
+            "fa": "شغل بسیار مفیدی دارید. زندگی در این محله را دوست دارید؟",
+            "en": "You do very useful work. Do you like living in this neighborhood?"
           }
         }
       },
       {
         "id": "w030",
-        "text": "yardımsever",
+        "text": "bu",
         "pronunciation": {
-          "faReading": "یارداِمسِوِر",
-          "ipa": "/jaɾdɯmseveɾ/"
+          "faReading": "بو",
+          "ipa": "/bu/"
         },
         "meaning": {
-          "fa": "کمک‌رسان؛ معمولاً وصف شخص، اینجا برای شغل",
-          "en": "helpful; normally describes a person, here a job"
+          "fa": "این",
+          "en": "this"
         },
         "example": {
-          "text": "Bu çok yardımsever bir iş, bu mahallede yaşamayı mı seviyorsunuz?",
+          "text": "Çok faydalı bir iş yapıyorsunuz. Bu mahallede yaşamayı seviyor musunuz?",
           "translation": {
-            "fa": "این شغل خیلی کمک‌رسانی است؛ زندگی در این محله را دوست دارید؟",
-            "en": "That's a very helpful kind of work; do you like living in this neighborhood?"
+            "fa": "شغل بسیار مفیدی دارید. زندگی در این محله را دوست دارید؟",
+            "en": "You do very useful work. Do you like living in this neighborhood?"
           }
         }
       },
@@ -1289,10 +1282,10 @@
           "en": "in the neighborhood"
         },
         "example": {
-          "text": "Bu çok yardımsever bir iş, bu mahallede yaşamayı mı seviyorsunuz?",
+          "text": "Çok faydalı bir iş yapıyorsunuz. Bu mahallede yaşamayı seviyor musunuz?",
           "translation": {
-            "fa": "این شغل خیلی کمک‌رسانی است؛ زندگی در این محله را دوست دارید؟",
-            "en": "That's a very helpful kind of work; do you like living in this neighborhood?"
+            "fa": "شغل بسیار مفیدی دارید. زندگی در این محله را دوست دارید؟",
+            "en": "You do very useful work. Do you like living in this neighborhood?"
           }
         }
       },
@@ -1308,48 +1301,48 @@
           "en": "living (object)"
         },
         "example": {
-          "text": "Bu çok yardımsever bir iş, bu mahallede yaşamayı mı seviyorsunuz?",
+          "text": "Çok faydalı bir iş yapıyorsunuz. Bu mahallede yaşamayı seviyor musunuz?",
           "translation": {
-            "fa": "این شغل خیلی کمک‌رسانی است؛ زندگی در این محله را دوست دارید؟",
-            "en": "That's a very helpful kind of work; do you like living in this neighborhood?"
+            "fa": "شغل بسیار مفیدی دارید. زندگی در این محله را دوست دارید؟",
+            "en": "You do very useful work. Do you like living in this neighborhood?"
           }
         }
       },
       {
         "id": "w033",
-        "text": "mı",
+        "text": "seviyor",
         "pronunciation": {
-          "faReading": "ماِ",
-          "ipa": "/mɯ/"
+          "faReading": "سِوییُر",
+          "ipa": "/sevijoɾ/"
         },
         "meaning": {
-          "fa": "آیا؛ جزء پرسشی",
-          "en": "question particle"
+          "fa": "دوست دارد؛ با musunuz: دوست دارید؟",
+          "en": "likes; with musunuz: do you like?"
         },
         "example": {
-          "text": "Bu çok yardımsever bir iş, bu mahallede yaşamayı mı seviyorsunuz?",
+          "text": "Çok faydalı bir iş yapıyorsunuz. Bu mahallede yaşamayı seviyor musunuz?",
           "translation": {
-            "fa": "این شغل خیلی کمک‌رسانی است؛ زندگی در این محله را دوست دارید؟",
-            "en": "That's a very helpful kind of work; do you like living in this neighborhood?"
+            "fa": "شغل بسیار مفیدی دارید. زندگی در این محله را دوست دارید؟",
+            "en": "You do very useful work. Do you like living in this neighborhood?"
           }
         }
       },
       {
         "id": "w034",
-        "text": "seviyorsunuz",
+        "text": "musunuz",
         "pronunciation": {
-          "faReading": "سِوییُرسونوز",
-          "ipa": "/sevijoɾsunuz/"
+          "faReading": "موسونوز",
+          "ipa": "/musunuz/"
         },
         "meaning": {
-          "fa": "دوست دارید",
-          "en": "you like"
+          "fa": "آیا شما ...؟؛ جزء پرسشی مؤدبانه",
+          "en": "polite or plural question ending"
         },
         "example": {
-          "text": "Bu çok yardımsever bir iş, bu mahallede yaşamayı mı seviyorsunuz?",
+          "text": "Çok faydalı bir iş yapıyorsunuz. Bu mahallede yaşamayı seviyor musunuz?",
           "translation": {
-            "fa": "این شغل خیلی کمک‌رسانی است؛ زندگی در این محله را دوست دارید؟",
-            "en": "That's a very helpful kind of work; do you like living in this neighborhood?"
+            "fa": "شغل بسیار مفیدی دارید. زندگی در این محله را دوست دارید؟",
+            "en": "You do very useful work. Do you like living in this neighborhood?"
           }
         }
       },
@@ -1602,6 +1595,25 @@
       },
       {
         "id": "w048",
+        "text": "kulağa",
+        "pronunciation": {
+          "faReading": "کولا:",
+          "ipa": "/kulaː/"
+        },
+        "meaning": {
+          "fa": "به گوش؛ با geliyor: به نظر می‌رسد",
+          "en": "to the ear; with geliyor: sounds"
+        },
+        "example": {
+          "text": "Kulağa eğlenceli geliyor, belki bir gün size katılabilirim.",
+          "translation": {
+            "fa": "سرگرم‌کننده به نظر می‌رسد؛ شاید روزی بتوانم به شما بپیوندم.",
+            "en": "That sounds fun; perhaps I could join you one day."
+          }
+        }
+      },
+      {
+        "id": "w049",
         "text": "eğlenceli",
         "pronunciation": {
           "faReading": "اِ:لِنجِلی",
@@ -1612,34 +1624,34 @@
           "en": "fun"
         },
         "example": {
-          "text": "Bu eğlenceli duruyor, belki bir gün katılabilirim.",
+          "text": "Kulağa eğlenceli geliyor, belki bir gün size katılabilirim.",
           "translation": {
-            "fa": "سرگرم‌کننده به نظر می‌رسد؛ شاید روزی بتوانم شرکت کنم.",
-            "en": "That sounds fun; perhaps I can join one day."
-          }
-        }
-      },
-      {
-        "id": "w049",
-        "text": "duruyor",
-        "pronunciation": {
-          "faReading": "دورویُر",
-          "ipa": "/duɾujoɾ/"
-        },
-        "meaning": {
-          "fa": "به نظر می‌رسد",
-          "en": "seems; looks"
-        },
-        "example": {
-          "text": "Bu eğlenceli duruyor, belki bir gün katılabilirim.",
-          "translation": {
-            "fa": "سرگرم‌کننده به نظر می‌رسد؛ شاید روزی بتوانم شرکت کنم.",
-            "en": "That sounds fun; perhaps I can join one day."
+            "fa": "سرگرم‌کننده به نظر می‌رسد؛ شاید روزی بتوانم به شما بپیوندم.",
+            "en": "That sounds fun; perhaps I could join you one day."
           }
         }
       },
       {
         "id": "w050",
+        "text": "geliyor",
+        "pronunciation": {
+          "faReading": "گِلییُر",
+          "ipa": "/ɡelijoɾ/"
+        },
+        "meaning": {
+          "fa": "می‌آید؛ با kulağa: به گوش می‌رسد",
+          "en": "comes; with kulağa: sounds"
+        },
+        "example": {
+          "text": "Kulağa eğlenceli geliyor, belki bir gün size katılabilirim.",
+          "translation": {
+            "fa": "سرگرم‌کننده به نظر می‌رسد؛ شاید روزی بتوانم به شما بپیوندم.",
+            "en": "That sounds fun; perhaps I could join you one day."
+          }
+        }
+      },
+      {
+        "id": "w051",
         "text": "belki",
         "pronunciation": {
           "faReading": "بِلکی",
@@ -1650,15 +1662,15 @@
           "en": "perhaps"
         },
         "example": {
-          "text": "Bu eğlenceli duruyor, belki bir gün katılabilirim.",
+          "text": "Kulağa eğlenceli geliyor, belki bir gün size katılabilirim.",
           "translation": {
-            "fa": "سرگرم‌کننده به نظر می‌رسد؛ شاید روزی بتوانم شرکت کنم.",
-            "en": "That sounds fun; perhaps I can join one day."
+            "fa": "سرگرم‌کننده به نظر می‌رسد؛ شاید روزی بتوانم به شما بپیوندم.",
+            "en": "That sounds fun; perhaps I could join you one day."
           }
         }
       },
       {
-        "id": "w051",
+        "id": "w052",
         "text": "gün",
         "pronunciation": {
           "faReading": "گوْن",
@@ -1669,15 +1681,34 @@
           "en": "day"
         },
         "example": {
-          "text": "Bu eğlenceli duruyor, belki bir gün katılabilirim.",
+          "text": "Kulağa eğlenceli geliyor, belki bir gün size katılabilirim.",
           "translation": {
-            "fa": "سرگرم‌کننده به نظر می‌رسد؛ شاید روزی بتوانم شرکت کنم.",
-            "en": "That sounds fun; perhaps I can join one day."
+            "fa": "سرگرم‌کننده به نظر می‌رسد؛ شاید روزی بتوانم به شما بپیوندم.",
+            "en": "That sounds fun; perhaps I could join you one day."
           }
         }
       },
       {
-        "id": "w052",
+        "id": "w053",
+        "text": "size",
+        "pronunciation": {
+          "faReading": "سیزِ",
+          "ipa": "/size/"
+        },
+        "meaning": {
+          "fa": "به شما؛ برای شما",
+          "en": "to you"
+        },
+        "example": {
+          "text": "Kulağa eğlenceli geliyor, belki bir gün size katılabilirim.",
+          "translation": {
+            "fa": "سرگرم‌کننده به نظر می‌رسد؛ شاید روزی بتوانم به شما بپیوندم.",
+            "en": "That sounds fun; perhaps I could join you one day."
+          }
+        }
+      },
+      {
+        "id": "w054",
         "text": "katılabilirim",
         "pronunciation": {
           "faReading": "کاتاِلابیلیریم",
@@ -1688,72 +1719,53 @@
           "en": "I can join"
         },
         "example": {
-          "text": "Bu eğlenceli duruyor, belki bir gün katılabilirim.",
+          "text": "Kulağa eğlenceli geliyor, belki bir gün size katılabilirim.",
           "translation": {
-            "fa": "سرگرم‌کننده به نظر می‌رسد؛ شاید روزی بتوانم شرکت کنم.",
-            "en": "That sounds fun; perhaps I can join one day."
-          }
-        }
-      },
-      {
-        "id": "w053",
-        "text": "hoş",
-        "pronunciation": {
-          "faReading": "هُش",
-          "ipa": "/hoʃ/"
-        },
-        "meaning": {
-          "fa": "خوش؛ در خوشامدگویی",
-          "en": "pleasant (in welcoming)"
-        },
-        "example": {
-          "text": "Çok hoş geldiniz, takım her zaman yeni oyunculara ihtiyaç duyar.",
-          "translation": {
-            "fa": "خیلی خوش آمدید؛ تیم همیشه به بازیکنان جدید نیاز دارد.",
-            "en": "You're very welcome; the team always needs new players."
-          }
-        }
-      },
-      {
-        "id": "w054",
-        "text": "geldiniz",
-        "pronunciation": {
-          "faReading": "گِلدینیز",
-          "ipa": "/ɡeldiniz/"
-        },
-        "meaning": {
-          "fa": "آمدید؛ با hoş: خوش آمدید",
-          "en": "you came; with hoş: welcome"
-        },
-        "example": {
-          "text": "Çok hoş geldiniz, takım her zaman yeni oyunculara ihtiyaç duyar.",
-          "translation": {
-            "fa": "خیلی خوش آمدید؛ تیم همیشه به بازیکنان جدید نیاز دارد.",
-            "en": "You're very welcome; the team always needs new players."
+            "fa": "سرگرم‌کننده به نظر می‌رسد؛ شاید روزی بتوانم به شما بپیوندم.",
+            "en": "That sounds fun; perhaps I could join you one day."
           }
         }
       },
       {
         "id": "w055",
-        "text": "takım",
+        "text": "oluruz",
         "pronunciation": {
-          "faReading": "تاکاِم",
-          "ipa": "/takɯm/"
+          "faReading": "اُلوروز",
+          "ipa": "/oluɾuz/"
         },
         "meaning": {
-          "fa": "تیم",
-          "en": "team"
+          "fa": "می‌شویم؛ با memnun: خوشحال می‌شویم",
+          "en": "we would be (with memnun: pleased)"
         },
         "example": {
-          "text": "Çok hoş geldiniz, takım her zaman yeni oyunculara ihtiyaç duyar.",
+          "text": "Memnun oluruz, takımın her zaman yeni oyunculara ihtiyacı var.",
           "translation": {
-            "fa": "خیلی خوش آمدید؛ تیم همیشه به بازیکنان جدید نیاز دارد.",
-            "en": "You're very welcome; the team always needs new players."
+            "fa": "خوشحال می‌شویم؛ تیم همیشه به بازیکنان جدید نیاز دارد.",
+            "en": "We'd be pleased; the team always needs new players."
           }
         }
       },
       {
         "id": "w056",
+        "text": "takımın",
+        "pronunciation": {
+          "faReading": "تاکاِماِن",
+          "ipa": "/takɯmɯn/"
+        },
+        "meaning": {
+          "fa": "متعلق به تیم",
+          "en": "of the team"
+        },
+        "example": {
+          "text": "Memnun oluruz, takımın her zaman yeni oyunculara ihtiyacı var.",
+          "translation": {
+            "fa": "خوشحال می‌شویم؛ تیم همیشه به بازیکنان جدید نیاز دارد.",
+            "en": "We'd be pleased; the team always needs new players."
+          }
+        }
+      },
+      {
+        "id": "w057",
         "text": "her",
         "pronunciation": {
           "faReading": "هِر",
@@ -1764,15 +1776,15 @@
           "en": "every"
         },
         "example": {
-          "text": "Çok hoş geldiniz, takım her zaman yeni oyunculara ihtiyaç duyar.",
+          "text": "Memnun oluruz, takımın her zaman yeni oyunculara ihtiyacı var.",
           "translation": {
-            "fa": "خیلی خوش آمدید؛ تیم همیشه به بازیکنان جدید نیاز دارد.",
-            "en": "You're very welcome; the team always needs new players."
+            "fa": "خوشحال می‌شویم؛ تیم همیشه به بازیکنان جدید نیاز دارد.",
+            "en": "We'd be pleased; the team always needs new players."
           }
         }
       },
       {
-        "id": "w057",
+        "id": "w058",
         "text": "zaman",
         "pronunciation": {
           "faReading": "زامان",
@@ -1783,15 +1795,15 @@
           "en": "time; with o: then"
         },
         "example": {
-          "text": "Çok hoş geldiniz, takım her zaman yeni oyunculara ihtiyaç duyar.",
+          "text": "Memnun oluruz, takımın her zaman yeni oyunculara ihtiyacı var.",
           "translation": {
-            "fa": "خیلی خوش آمدید؛ تیم همیشه به بازیکنان جدید نیاز دارد.",
-            "en": "You're very welcome; the team always needs new players."
+            "fa": "خوشحال می‌شویم؛ تیم همیشه به بازیکنان جدید نیاز دارد.",
+            "en": "We'd be pleased; the team always needs new players."
           }
         }
       },
       {
-        "id": "w058",
+        "id": "w059",
         "text": "oyunculara",
         "pronunciation": {
           "faReading": "اُیونجولارا",
@@ -1802,53 +1814,53 @@
           "en": "for players"
         },
         "example": {
-          "text": "Çok hoş geldiniz, takım her zaman yeni oyunculara ihtiyaç duyar.",
+          "text": "Memnun oluruz, takımın her zaman yeni oyunculara ihtiyacı var.",
           "translation": {
-            "fa": "خیلی خوش آمدید؛ تیم همیشه به بازیکنان جدید نیاز دارد.",
-            "en": "You're very welcome; the team always needs new players."
-          }
-        }
-      },
-      {
-        "id": "w059",
-        "text": "ihtiyaç",
-        "pronunciation": {
-          "faReading": "یهتییاچ",
-          "ipa": "/ihtijatʃ/"
-        },
-        "meaning": {
-          "fa": "نیاز",
-          "en": "need"
-        },
-        "example": {
-          "text": "Çok hoş geldiniz, takım her zaman yeni oyunculara ihtiyaç duyar.",
-          "translation": {
-            "fa": "خیلی خوش آمدید؛ تیم همیشه به بازیکنان جدید نیاز دارد.",
-            "en": "You're very welcome; the team always needs new players."
+            "fa": "خوشحال می‌شویم؛ تیم همیشه به بازیکنان جدید نیاز دارد.",
+            "en": "We'd be pleased; the team always needs new players."
           }
         }
       },
       {
         "id": "w060",
-        "text": "duyar",
+        "text": "ihtiyacı",
         "pronunciation": {
-          "faReading": "دویار",
-          "ipa": "/dujaɾ/"
+          "faReading": "یهتییاجاِ",
+          "ipa": "/ihtijadʒɯ/"
         },
         "meaning": {
-          "fa": "نیاز دارد؛ همراه ihtiyaç",
-          "en": "needs (with ihtiyaç)"
+          "fa": "نیازِ؛ در ihtiyacı var: نیاز دارد",
+          "en": "need (possessive); with var: needs"
         },
         "example": {
-          "text": "Çok hoş geldiniz, takım her zaman yeni oyunculara ihtiyaç duyar.",
+          "text": "Memnun oluruz, takımın her zaman yeni oyunculara ihtiyacı var.",
           "translation": {
-            "fa": "خیلی خوش آمدید؛ تیم همیشه به بازیکنان جدید نیاز دارد.",
-            "en": "You're very welcome; the team always needs new players."
+            "fa": "خوشحال می‌شویم؛ تیم همیشه به بازیکنان جدید نیاز دارد.",
+            "en": "We'd be pleased; the team always needs new players."
           }
         }
       },
       {
         "id": "w061",
+        "text": "var",
+        "pronunciation": {
+          "faReading": "وار",
+          "ipa": "/vaɾ/"
+        },
+        "meaning": {
+          "fa": "هست؛ وجود دارد",
+          "en": "there is; have"
+        },
+        "example": {
+          "text": "Memnun oluruz, takımın her zaman yeni oyunculara ihtiyacı var.",
+          "translation": {
+            "fa": "خوشحال می‌شویم؛ تیم همیشه به بازیکنان جدید نیاز دارد.",
+            "en": "We'd be pleased; the team always needs new players."
+          }
+        }
+      },
+      {
+        "id": "w062",
         "text": "o",
         "pronunciation": {
           "faReading": "اُ",
@@ -1859,15 +1871,15 @@
           "en": "that; with zaman: then"
         },
         "example": {
-          "text": "O zaman önümüzdeki hafta sonu geleceğim, davette olduklarınız için teşekkürler.",
+          "text": "O zaman önümüzdeki hafta sonu geleceğim, davetiniz için teşekkürler.",
           "translation": {
-            "fa": "پس آخر هفتهٔ آینده می‌آیم؛ ممنون بابت دعوت. [بخش پایانی منبع معیوب است]",
-            "en": "Then I'll come next weekend; thanks for the invitation. [The final source phrase is faulty.]"
+            "fa": "پس آخر هفتهٔ آینده می‌آیم؛ ممنون بابت دعوتتان.",
+            "en": "Then I'll come next weekend; thanks for your invitation."
           }
         }
       },
       {
-        "id": "w062",
+        "id": "w063",
         "text": "önümüzdeki",
         "pronunciation": {
           "faReading": "ؤنوْموْزدِکی",
@@ -1878,15 +1890,15 @@
           "en": "next; upcoming"
         },
         "example": {
-          "text": "O zaman önümüzdeki hafta sonu geleceğim, davette olduklarınız için teşekkürler.",
+          "text": "O zaman önümüzdeki hafta sonu geleceğim, davetiniz için teşekkürler.",
           "translation": {
-            "fa": "پس آخر هفتهٔ آینده می‌آیم؛ ممنون بابت دعوت. [بخش پایانی منبع معیوب است]",
-            "en": "Then I'll come next weekend; thanks for the invitation. [The final source phrase is faulty.]"
+            "fa": "پس آخر هفتهٔ آینده می‌آیم؛ ممنون بابت دعوتتان.",
+            "en": "Then I'll come next weekend; thanks for your invitation."
           }
         }
       },
       {
-        "id": "w063",
+        "id": "w064",
         "text": "sonu",
         "pronunciation": {
           "faReading": "سُنو",
@@ -1897,15 +1909,15 @@
           "en": "end (in weekend)"
         },
         "example": {
-          "text": "O zaman önümüzdeki hafta sonu geleceğim, davette olduklarınız için teşekkürler.",
+          "text": "O zaman önümüzdeki hafta sonu geleceğim, davetiniz için teşekkürler.",
           "translation": {
-            "fa": "پس آخر هفتهٔ آینده می‌آیم؛ ممنون بابت دعوت. [بخش پایانی منبع معیوب است]",
-            "en": "Then I'll come next weekend; thanks for the invitation. [The final source phrase is faulty.]"
+            "fa": "پس آخر هفتهٔ آینده می‌آیم؛ ممنون بابت دعوتتان.",
+            "en": "Then I'll come next weekend; thanks for your invitation."
           }
         }
       },
       {
-        "id": "w064",
+        "id": "w065",
         "text": "geleceğim",
         "pronunciation": {
           "faReading": "گِلِجِژیم",
@@ -1916,48 +1928,29 @@
           "en": "I will come"
         },
         "example": {
-          "text": "O zaman önümüzdeki hafta sonu geleceğim, davette olduklarınız için teşekkürler.",
+          "text": "O zaman önümüzdeki hafta sonu geleceğim, davetiniz için teşekkürler.",
           "translation": {
-            "fa": "پس آخر هفتهٔ آینده می‌آیم؛ ممنون بابت دعوت. [بخش پایانی منبع معیوب است]",
-            "en": "Then I'll come next weekend; thanks for the invitation. [The final source phrase is faulty.]"
-          }
-        }
-      },
-      {
-        "id": "w065",
-        "text": "davette",
-        "pronunciation": {
-          "faReading": "داوِتتِ",
-          "ipa": "/davette/"
-        },
-        "meaning": {
-          "fa": "در مهمانی",
-          "en": "at the party"
-        },
-        "example": {
-          "text": "O zaman önümüzdeki hafta sonu geleceğim, davette olduklarınız için teşekkürler.",
-          "translation": {
-            "fa": "پس آخر هفتهٔ آینده می‌آیم؛ ممنون بابت دعوت. [بخش پایانی منبع معیوب است]",
-            "en": "Then I'll come next weekend; thanks for the invitation. [The final source phrase is faulty.]"
+            "fa": "پس آخر هفتهٔ آینده می‌آیم؛ ممنون بابت دعوتتان.",
+            "en": "Then I'll come next weekend; thanks for your invitation."
           }
         }
       },
       {
         "id": "w066",
-        "text": "olduklarınız",
+        "text": "davetiniz",
         "pronunciation": {
-          "faReading": "اُلدوکلاراِناِز",
-          "ipa": "/olduklaɾɯnɯz/"
+          "faReading": "داوِتینیز",
+          "ipa": "/davetiniz/"
         },
         "meaning": {
-          "fa": "آنهایی که شما هستید؛ در این بافت معیوب",
-          "en": "those that you are; malformed in context"
+          "fa": "دعوت شما",
+          "en": "your invitation"
         },
         "example": {
-          "text": "O zaman önümüzdeki hafta sonu geleceğim, davette olduklarınız için teşekkürler.",
+          "text": "O zaman önümüzdeki hafta sonu geleceğim, davetiniz için teşekkürler.",
           "translation": {
-            "fa": "پس آخر هفتهٔ آینده می‌آیم؛ ممنون بابت دعوت. [بخش پایانی منبع معیوب است]",
-            "en": "Then I'll come next weekend; thanks for the invitation. [The final source phrase is faulty.]"
+            "fa": "پس آخر هفتهٔ آینده می‌آیم؛ ممنون بابت دعوتتان.",
+            "en": "Then I'll come next weekend; thanks for your invitation."
           }
         }
       },
@@ -1973,10 +1966,10 @@
           "en": "thanks"
         },
         "example": {
-          "text": "O zaman önümüzdeki hafta sonu geleceğim, davette olduklarınız için teşekkürler.",
+          "text": "O zaman önümüzdeki hafta sonu geleceğim, davetiniz için teşekkürler.",
           "translation": {
-            "fa": "پس آخر هفتهٔ آینده می‌آیم؛ ممنون بابت دعوت. [بخش پایانی منبع معیوب است]",
-            "en": "Then I'll come next weekend; thanks for the invitation. [The final source phrase is faulty.]"
+            "fa": "پس آخر هفتهٔ آینده می‌آیم؛ ممنون بابت دعوتتان.",
+            "en": "Then I'll come next weekend; thanks for your invitation."
           }
         }
       }
@@ -1985,18 +1978,18 @@
       {
         "id": "g01",
         "title": {
-          "fa": "حتماً همسایهٔ جدید ما هستید",
-          "en": "Deducing who the new neighbor is"
+          "fa": "حدس مطمئن، نه اجبار",
+          "en": "Deduction, not obligation"
         },
         "explanation": {
-          "fa": "olmalısınız اینجا حدس مطمئن است، نه اجبار به همسایه‌شدن. komşuumuz یک u اضافه دارد؛ صورت درست komşumuz است. معرفی مینا هم به پسوند -yım نیاز دارد، نه -yim.",
-          "en": "Olmalısınız is a strong deduction here, not an obligation to become a neighbor. Komşuumuz has an extra u; use komşumuz. Introducing Mina requires -yım, not -yim."
+          "fa": "olmalısınız در این معرفی «حتماً هستید» است؛ پویا دستور نمی‌دهد همسایه شوید. komşumuz یعنی همسایهٔ ما و siz خطاب محترمانه است.",
+          "en": "Olmalısınız in this introduction means you must be, a deduction rather than an order to become a neighbor. Komşumuz means our neighbor; siz is polite address."
         },
         "example": {
-          "text": "Merhaba, ben Poya, siz yeni komşuumuz olmalısınız.",
+          "text": "Merhaba, ben Poya, siz yeni komşumuz olmalısınız.",
           "translation": {
-            "fa": "سلام، من پویا هستم؛ حتماً شما همسایهٔ جدید ما هستید. [املای منبع غلط است]",
-            "en": "Hello, I'm Poya; you must be our new neighbor. [The source spelling is faulty.]"
+            "fa": "سلام، من پویا هستم؛ حتماً شما همسایهٔ جدید ما هستید.",
+            "en": "Hello, I'm Poya; you must be our new neighbor."
           }
         },
         "takeaway": {
@@ -2026,7 +2019,7 @@
             "rows": [
               [
                 {
-                  "text": "yeni komşuumuz olmalısınız"
+                  "text": "yeni komşumuz olmalısınız"
                 },
                 {
                   "text": "Yeni komşumuz olmalısınız."
@@ -2034,18 +2027,6 @@
                 {
                   "fa": "حتماً همسایهٔ جدید ما هستید.",
                   "en": "You must be our new neighbor."
-                }
-              ],
-              [
-                {
-                  "text": "Mina'yim"
-                },
-                {
-                  "text": "Mina'yım."
-                },
-                {
-                  "fa": "من مینا هستم.",
-                  "en": "I am Mina."
                 }
               ]
             ]
@@ -2055,15 +2036,15 @@
       {
         "id": "g02",
         "title": {
-          "fa": "پرسیدن شغل و خوشوقتی",
-          "en": "Asking about work and expressing pleasure"
+          "fa": "پرسیدن شغل",
+          "en": "Asking about a profession"
         },
         "explanation": {
-          "fa": "Ne iş yapıyorsunuz؟ دربارهٔ شغل است، نه کار همین لحظه. Tanışmaya memnun oldum نامعیار است؛ Tanıştığıma memnun oldum را برای خوشوقتی به کار ببر.",
-          "en": "Ne iş yapıyorsunuz? asks about occupation rather than the current task. Tanışmaya memnun oldum is nonstandard; use Tanıştığıma memnun oldum."
+          "fa": "ne iş yapıyorsunuz دربارهٔ شغل است، نه الزاماً کاری که همین لحظه انجام می‌شود. در معرفی مینا، -yım بعد از نام Mina می‌آید.",
+          "en": "Ne iş yapıyorsunuz asks about occupation, not necessarily the current action. Mina’s introduction attaches -yım after her vowel-final name."
         },
         "example": {
-          "text": "Tanışmaya memnun oldum Mina, ne iş yapıyorsunuz?",
+          "text": "Tanıştığıma memnun oldum Mina, ne iş yapıyorsunuz?",
           "translation": {
             "fa": "از آشنایی خوشوقت شدم مینا؛ چه‌کاره هستید؟",
             "en": "Pleased to meet you, Mina; what do you do?"
@@ -2108,14 +2089,14 @@
               ],
               [
                 {
-                  "text": "Tanışmaya memnun oldum"
+                  "text": "Mina'yım"
                 },
                 {
-                  "text": "Tanıştığıma memnun oldum."
+                  "text": "Mina'yım."
                 },
                 {
-                  "fa": "از آشنایی خوشوقتم.",
-                  "en": "Pleased to meet you."
+                  "fa": "من مینا هستم.",
+                  "en": "I am Mina."
                 }
               ]
             ]
@@ -2125,15 +2106,15 @@
       {
         "id": "g03",
         "title": {
-          "fa": "من پرستارم؛ نزدیک پارک",
-          "en": "Being a nurse and describing a workplace"
+          "fa": "پرستار و محل کار او",
+          "en": "A nurse and her workplace"
         },
         "explanation": {
-          "fa": "hemşireyim یعنی من پرستارم و park yakınındaki hastane بیمارستان نزدیک پارک را مشخص می‌کند. -de در hastanede محل کار را می‌سازد. متن شغلی برای پویا نمی‌گوید.",
-          "en": "Hemşireyim means I am a nurse. Park yakınındaki hastane identifies the hospital near the park; -de marks at the hospital. Poya’s occupation is not stated."
+          "fa": "hemşireyim یعنی پرستارم. parkın yakınındaki بیمارستان را با موقعیت نزدیک پارک توصیف می‌کند و -de در hastanede محل کار است. شغل پویا گفته نشده است.",
+          "en": "Hemşireyim means I am a nurse. Parkın yakınındaki locates the hospital near the park; -de in hastanede marks the workplace. Poya’s job is not stated."
         },
         "example": {
-          "text": "Ben bir hemşireyim, park yakınındaki hastanede çalışıyorum.",
+          "text": "Ben bir hemşireyim, parkın yakınındaki hastanede çalışıyorum.",
           "translation": {
             "fa": "من پرستارم؛ در بیمارستان نزدیک پارک کار می‌کنم.",
             "en": "I'm a nurse; I work at the hospital near the park."
@@ -2166,7 +2147,7 @@
             "rows": [
               [
                 {
-                  "text": "park yakınındaki hastanede"
+                  "text": "parkın yakınındaki hastanede"
                 },
                 {
                   "text": "Parkın yakınındaki hastanede çalışıyorum."
@@ -2183,18 +2164,18 @@
       {
         "id": "g04",
         "title": {
-          "fa": "زندگی را دوست داشتن",
+          "fa": "علاقه به زندگی در محله",
           "en": "Liking life in a neighborhood"
         },
         "explanation": {
-          "fa": "yaşamayı از yaşamak ساخته می‌شود و با sevmek می‌آید. برای پرسش خنثی بگو Bu mahallede yaşamayı seviyor musunuz؟ جای mı در منبع روی «زندگی‌کردن» تأکید می‌گذارد. yardımsever معمولاً صفت شخص است؛ برای شغل faydalı طبیعی‌تر است.",
-          "en": "Yaşamayı comes from yaşamak and is governed by sevmek. A neutral question is Bu mahallede yaşamayı seviyor musunuz? The source particle placement focuses living. Yardımsever usually describes a person; faydalı is more natural for work."
+          "fa": "yaşamayı نام فعالیت به‌عنوان مفعولِ sevmek است. برای پرسشِ خطاب محترمانه، شناسهٔ مخاطب روی جزء پرسشی musunuz می‌آید.",
+          "en": "Yaşamayı names an activity as the object of sevmek. In the polite question, the person ending attaches to question particle musunuz."
         },
         "example": {
-          "text": "Bu çok yardımsever bir iş, bu mahallede yaşamayı mı seviyorsunuz?",
+          "text": "Çok faydalı bir iş yapıyorsunuz. Bu mahallede yaşamayı seviyor musunuz?",
           "translation": {
-            "fa": "این شغل خیلی کمک‌رسانی است؛ زندگی در این محله را دوست دارید؟",
-            "en": "That's a very helpful kind of work; do you like living in this neighborhood?"
+            "fa": "شغل بسیار مفیدی دارید. زندگی در این محله را دوست دارید؟",
+            "en": "You do very useful work. Do you like living in this neighborhood?"
           }
         },
         "takeaway": {
@@ -2224,7 +2205,7 @@
             "rows": [
               [
                 {
-                  "text": "yaşamayı mı seviyorsunuz"
+                  "text": "Bu mahallede yaşamayı seviyor musunuz"
                 },
                 {
                   "text": "Bu mahallede yaşamayı seviyor musunuz?"
@@ -2241,12 +2222,12 @@
       {
         "id": "g05",
         "title": {
-          "fa": "عادت و امکان شرکت",
-          "en": "Habit and possible participation"
+          "fa": "عادت در اوقات فراغت",
+          "en": "A free-time habit"
         },
         "explanation": {
-          "fa": "oynarım با boş zamanlarımda عادت اوقات فراغت است. katılabilirim با belki امکان شرکت را مطرح می‌کند. بازیکنان جدید با -a در oyunculara به ihtiyaç duyar وصل می‌شوند.",
-          "en": "Oynarım with boş zamanlarımda expresses a free-time habit. Belki katılabilirim proposes possible participation. The -a in oyunculara is required by ihtiyaç duyar."
+          "fa": "oynarım با boş zamanlarımda عادت را بیان می‌کند. در پیشنهاد مینا، katılabilirim همراه belki امکان شرکت است، نه حضور قطعی.",
+          "en": "Oynarım with boş zamanlarımda expresses a habit. Mina’s belki katılabilirim describes possible participation, not confirmed attendance."
         },
         "example": {
           "text": "Boş zamanlarımda arkadaşlarla spor merkezinde futbol oynarım.",
@@ -2299,18 +2280,18 @@
       {
         "id": "g06",
         "title": {
-          "fa": "برنامهٔ آخر هفته و تشکر از دعوت",
-          "en": "A weekend plan and thanks for inviting"
+          "fa": "برنامه و تشکر از دعوت",
+          "en": "A plan and thanks for inviting"
         },
         "explanation": {
-          "fa": "önümüzdeki hafta sonu یعنی آخر هفتهٔ آینده. geleceğim یک تصمیم آینده را بیان می‌کند. davette olduklarınız için در این جمله معیوب است؛ برای تشکر از دعوت بگو Davetiniz için teşekkürler.",
-          "en": "Önümüzdeki hafta sonu means next weekend. Geleceğim expresses a future intention. Davette olduklarınız için is faulty here; thank an invitation with Davetiniz için teşekkürler."
+          "fa": "önümüzdeki hafta sonu زمان آیندهٔ مشخص‌تری از bir gün می‌دهد. geleceğim قصد آمدن را بیان می‌کند. davetiniz için دلیلِ تشکر است.",
+          "en": "Önümüzdeki hafta sonu gives a more specific future time than bir gün. Geleceğim expresses an intention to come. Davetiniz için gives the reason for thanks."
         },
         "example": {
-          "text": "O zaman önümüzdeki hafta sonu geleceğim, davette olduklarınız için teşekkürler.",
+          "text": "O zaman önümüzdeki hafta sonu geleceğim, davetiniz için teşekkürler.",
           "translation": {
-            "fa": "پس آخر هفتهٔ آینده می‌آیم؛ ممنون بابت دعوت. [بخش پایانی منبع معیوب است]",
-            "en": "Then I'll come next weekend; thanks for the invitation. [The final source phrase is faulty.]"
+            "fa": "پس آخر هفتهٔ آینده می‌آیم؛ ممنون بابت دعوتتان.",
+            "en": "Then I'll come next weekend; thanks for your invitation."
           }
         },
         "takeaway": {
@@ -2340,7 +2321,7 @@
             "rows": [
               [
                 {
-                  "text": "davette olduklarınız için teşekkürler"
+                  "text": "davetiniz için teşekkürler"
                 },
                 {
                   "text": "Davetiniz için teşekkürler."
@@ -2372,7 +2353,7 @@
           "en": "A polite question about occupation."
         },
         "example": {
-          "text": "Tanışmaya memnun oldum Mina, ne iş yapıyorsunuz?",
+          "text": "Tanıştığıma memnun oldum Mina, ne iş yapıyorsunuz?",
           "translation": {
             "fa": "از آشنایی خوشوقت شدم مینا؛ چه‌کاره هستید؟",
             "en": "Pleased to meet you, Mina; what do you do?"
@@ -2395,7 +2376,7 @@
           "en": "Mina introduces her profession; Poya’s is not stated."
         },
         "example": {
-          "text": "Ben bir hemşireyim, park yakınındaki hastanede çalışıyorum.",
+          "text": "Ben bir hemşireyim, parkın yakınındaki hastanede çalışıyorum.",
           "translation": {
             "fa": "من پرستارم؛ در بیمارستان نزدیک پارک کار می‌کنم.",
             "en": "I'm a nurse; I work at the hospital near the park."
@@ -2450,24 +2431,24 @@
       },
       {
         "id": "p05",
-        "text": "belki bir gün katılabilirim",
+        "text": "belki bir gün size katılabilirim",
         "pronunciation": {
-          "faReading": "بِلکی بیر گوْن کاتاِلابیلیریم",
-          "ipa": "/belki biɾ ɡyn katɯlabiliɾim/"
+          "faReading": "بِلکی بیر گوْن سیزِ کاتاِلابیلیریم",
+          "ipa": "/belki biɾ ɡyn size katɯlabiliɾim/"
         },
         "meaning": {
-          "fa": "شاید روزی بتوانم شرکت کنم",
-          "en": "Perhaps I could join one day"
+          "fa": "شاید روزی بتوانم به شما بپیوندم",
+          "en": "Perhaps I could join you one day"
         },
         "context": {
-          "fa": "ابراز علاقهٔ اولیه؛ هنوز روز مشخصی نیست.",
-          "en": "An initial expression of interest without a specific date."
+          "fa": "علاقهٔ اولیه بدون تعیین روز مشخص.",
+          "en": "Initial interest without a specific date."
         },
         "example": {
-          "text": "Bu eğlenceli duruyor, belki bir gün katılabilirim.",
+          "text": "Kulağa eğlenceli geliyor, belki bir gün size katılabilirim.",
           "translation": {
-            "fa": "سرگرم‌کننده به نظر می‌رسد؛ شاید روزی بتوانم شرکت کنم.",
-            "en": "That sounds fun; perhaps I can join one day."
+            "fa": "سرگرم‌کننده به نظر می‌رسد؛ شاید روزی بتوانم به شما بپیوندم.",
+            "en": "That sounds fun; perhaps I could join you one day."
           }
         }
       },
@@ -2487,10 +2468,10 @@
           "en": "Mina’s more definite plan after the football invitation."
         },
         "example": {
-          "text": "O zaman önümüzdeki hafta sonu geleceğim, davette olduklarınız için teşekkürler.",
+          "text": "O zaman önümüzdeki hafta sonu geleceğim, davetiniz için teşekkürler.",
           "translation": {
-            "fa": "پس آخر هفتهٔ آینده می‌آیم؛ ممنون بابت دعوت. [بخش پایانی منبع معیوب است]",
-            "en": "Then I'll come next weekend; thanks for the invitation. [The final source phrase is faulty.]"
+            "fa": "پس آخر هفتهٔ آینده می‌آیم؛ ممنون بابت دعوتتان.",
+            "en": "Then I'll come next weekend; thanks for your invitation."
           }
         }
       }

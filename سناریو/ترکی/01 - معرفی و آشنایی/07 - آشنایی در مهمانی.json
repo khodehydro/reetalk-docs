@@ -11,8 +11,8 @@
     "en": "Meeting at a Party"
   },
   "objective": {
-    "fa": "رابطهٔ آرمان با میزبان، مدت همکاری و برنامهٔ حفظ تماس را بفهم؛ خطای «نظر خودم» را تشخیص بده.",
-    "en": "Understand Arman’s connection to the host, the duration of their work together, and plans to stay in touch; recognize the “my own opinion” error."
+    "fa": "رابطهٔ آرمان با میزبان، مدت همکاری و برنامهٔ حفظ تماس را بفهم.",
+    "en": "Understand Arman’s connection to the host, the duration of their collaboration, and plans to stay in touch."
   },
   "speakers": [
     {
@@ -60,7 +60,7 @@
         {
           "surface": "önce",
           "gloss": {
-            "fa": "پیش؛ قبل",
+            "fa": "پیش؛ با گذشته: پیش، با bitmeden: پیش از",
             "en": "ago; before"
           }
         },
@@ -76,9 +76,9 @@
     {
       "id": "t02",
       "speakerId": "arman",
-      "text": "Doğru, ben Arman'ım, davetçinin arkadaşıyım.",
+      "text": "Doğru, ben Arman'ım, ev sahibinin arkadaşıyım.",
       "translation": {
-        "fa": "درست است، من آرمانم؛ دوستِ دعوت‌کننده هستم.",
+        "fa": "درست است؛ من آرمانم، دوست میزبان هستم.",
         "en": "That's right; I'm Arman, a friend of the host."
       },
       "tokens": [
@@ -104,10 +104,17 @@
           }
         },
         {
-          "surface": "davetçinin",
+          "surface": "ev",
           "gloss": {
-            "fa": "متعلق به دعوت‌کننده",
-            "en": "of the host"
+            "fa": "خانه؛ در ev sahibi: میزبان",
+            "en": "home; in ev sahibi: host"
+          }
+        },
+        {
+          "surface": "sahibinin",
+          "gloss": {
+            "fa": "متعلق به صاحب؛ در ev sahibinin: متعلق به میزبان",
+            "en": "of the owner; with ev: of the host"
           }
         },
         {
@@ -122,9 +129,9 @@
     {
       "id": "t03",
       "speakerId": "nigar",
-      "text": "Ben Nigar'ım, çok güzel bir davet, davetçiyi nasıl tanıyorsunuz?",
+      "text": "Ben Nigar'ım, çok güzel bir parti. Ev sahibini nasıl tanıyorsunuz?",
       "translation": {
-        "fa": "من نگارم؛ مهمانی خیلی خوبی است. دعوت‌کننده را چطور می‌شناسید؟",
+        "fa": "من نگارم؛ مهمانی خیلی خوبی است. میزبان را چطور می‌شناسید؟",
         "en": "I'm Nigar; it's a lovely party. How do you know the host?"
       },
       "tokens": [
@@ -164,17 +171,24 @@
           }
         },
         {
-          "surface": "davet,",
+          "surface": "parti.",
           "gloss": {
-            "fa": "مهمانی؛ دعوت",
-            "en": "party; invitation"
+            "fa": "مهمانی",
+            "en": "party"
           }
         },
         {
-          "surface": "davetçiyi",
+          "surface": "Ev",
           "gloss": {
-            "fa": "دعوت‌کننده را",
-            "en": "the host (object)"
+            "fa": "خانه؛ در ev sahibi: میزبان",
+            "en": "home; in ev sahibi: host"
+          }
+        },
+        {
+          "surface": "sahibini",
+          "gloss": {
+            "fa": "صاحب را؛ در ev sahibini: میزبان را",
+            "en": "the owner (object); with ev: the host"
           }
         },
         {
@@ -196,21 +210,14 @@
     {
       "id": "t04",
       "speakerId": "arman",
-      "text": "Birlikte iki yıldır bir projede çalışıyoruz.",
+      "text": "İki yıldır birlikte bir projede çalışıyoruz.",
       "translation": {
         "fa": "دو سال است با هم روی یک پروژه کار می‌کنیم.",
         "en": "We've been working together on a project for two years."
       },
       "tokens": [
         {
-          "surface": "Birlikte",
-          "gloss": {
-            "fa": "با هم",
-            "en": "together"
-          }
-        },
-        {
-          "surface": "iki",
+          "surface": "İki",
           "gloss": {
             "fa": "دو",
             "en": "two"
@@ -221,6 +228,13 @@
           "gloss": {
             "fa": "سال است",
             "en": "for years"
+          }
+        },
+        {
+          "surface": "birlikte",
+          "gloss": {
+            "fa": "با هم",
+            "en": "together"
           }
         },
         {
@@ -249,10 +263,10 @@
     {
       "id": "t05",
       "speakerId": "nigar",
-      "text": "Uzun bir süre, şimdiye kadar geceyi mı beğendiniz?",
+      "text": "Uzun bir süre. Şimdiye kadar partiyi beğendiniz mi?",
       "translation": {
-        "fa": "مدت زیادی است؛ تا الان از امشب خوشتان آمده؟ [جای‌گذاری واکهٔ پرسشی در منبع غلط است]",
-        "en": "That's a long time; have you enjoyed the evening so far? [The source question particle has the wrong vowel.]"
+        "fa": "مدت زیادی است. تا الان از مهمانی خوشتان آمده؟",
+        "en": "That's a long time. Have you enjoyed the party so far?"
       },
       "tokens": [
         {
@@ -270,14 +284,14 @@
           }
         },
         {
-          "surface": "süre,",
+          "surface": "süre.",
           "gloss": {
             "fa": "مدت",
             "en": "period of time"
           }
         },
         {
-          "surface": "şimdiye",
+          "surface": "Şimdiye",
           "gloss": {
             "fa": "تا اکنون؛ همراه kadar",
             "en": "up to now (with kadar)"
@@ -286,29 +300,29 @@
         {
           "surface": "kadar",
           "gloss": {
-            "fa": "تا؛ به اندازهٔ",
-            "en": "up to; as much as"
+            "fa": "تا؛ در ne kadar: چقدر",
+            "en": "up to; with ne: how much or how long"
           }
         },
         {
-          "surface": "geceyi",
+          "surface": "partiyi",
           "gloss": {
-            "fa": "شب را؛ اینجا امشب",
-            "en": "the evening (object)"
+            "fa": "مهمانی را",
+            "en": "the party (object)"
           }
         },
         {
-          "surface": "mı",
-          "gloss": {
-            "fa": "آیا؛ جزء پرسشی",
-            "en": "question particle"
-          }
-        },
-        {
-          "surface": "beğendiniz?",
+          "surface": "beğendiniz",
           "gloss": {
             "fa": "پسندیدید",
             "en": "you enjoyed"
+          }
+        },
+        {
+          "surface": "mi?",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
           }
         }
       ]
@@ -316,9 +330,9 @@
     {
       "id": "t06",
       "speakerId": "arman",
-      "text": "Çok, müzik ve yemek her ikisi de mükemmel.",
+      "text": "Çok, hem müzik hem de yemekler mükemmel.",
       "translation": {
-        "fa": "خیلی؛ هم موسیقی و هم غذا عالی‌اند.",
+        "fa": "خیلی؛ هم موسیقی و هم غذاها عالی‌اند.",
         "en": "Very much; both the music and the food are excellent."
       },
       "tokens": [
@@ -330,6 +344,13 @@
           }
         },
         {
+          "surface": "hem",
+          "gloss": {
+            "fa": "هم؛ در hem ... hem de: هم ... و هم",
+            "en": "both; in hem ... hem de: both ... and"
+          }
+        },
+        {
           "surface": "müzik",
           "gloss": {
             "fa": "موسیقی",
@@ -337,31 +358,10 @@
           }
         },
         {
-          "surface": "ve",
+          "surface": "hem",
           "gloss": {
-            "fa": "و",
-            "en": "and"
-          }
-        },
-        {
-          "surface": "yemek",
-          "gloss": {
-            "fa": "غذا؛ خوردن در yemek yemek",
-            "en": "food; eating in yemek yemek"
-          }
-        },
-        {
-          "surface": "her",
-          "gloss": {
-            "fa": "هر",
-            "en": "every"
-          }
-        },
-        {
-          "surface": "ikisi",
-          "gloss": {
-            "fa": "هر دو",
-            "en": "both"
+            "fa": "هم؛ در hem ... hem de: هم ... و هم",
+            "en": "both; in hem ... hem de: both ... and"
           }
         },
         {
@@ -369,6 +369,13 @@
           "gloss": {
             "fa": "هم؛ نیز",
             "en": "also; too"
+          }
+        },
+        {
+          "surface": "yemekler",
+          "gloss": {
+            "fa": "غذاها",
+            "en": "dishes; food"
           }
         },
         {
@@ -383,17 +390,17 @@
     {
       "id": "t07",
       "speakerId": "nigar",
-      "text": "Fikrime katılıyorum, burada zaten çok ilginç insanlarla tanıştım.",
+      "text": "Size katılıyorum, burada şimdiden çok ilginç insanlarla tanıştım.",
       "translation": {
-        "fa": "با نظر خودم موافقم؛ همین حالا هم با افراد خیلی جالبی اینجا آشنا شده‌ام. [منبع واقعاً «نظر خودم» می‌گوید]",
-        "en": "I agree with my own opinion; I've already met some very interesting people here. [The source really says “my own opinion.”]"
+        "fa": "با شما موافقم؛ همین حالا هم با افراد خیلی جالبی اینجا آشنا شده‌ام.",
+        "en": "I agree with you; I've already met some very interesting people here."
       },
       "tokens": [
         {
-          "surface": "Fikrime",
+          "surface": "Size",
           "gloss": {
-            "fa": "با نظر خودم",
-            "en": "with my own opinion"
+            "fa": "به شما؛ برای شما",
+            "en": "to you"
           }
         },
         {
@@ -411,10 +418,10 @@
           }
         },
         {
-          "surface": "zaten",
+          "surface": "şimdiden",
           "gloss": {
-            "fa": "همین حالا هم؛ اصلاً در رفع نگرانی",
-            "en": "already; anyway in reassurance"
+            "fa": "همین حالا هم؛ از همین الان",
+            "en": "already"
           }
         },
         {
@@ -450,17 +457,17 @@
     {
       "id": "t08",
       "speakerId": "arman",
-      "text": "Davet bitmeden önce belki iletişim bilgimizi alabiliriz.",
+      "text": "Parti bitmeden önce belki iletişim bilgilerimizi paylaşabiliriz.",
       "translation": {
-        "fa": "شاید پیش از پایان مهمانی بتوانیم اطلاعات تماس بگیریم.",
-        "en": "Perhaps we can get contact information before the party ends."
+        "fa": "شاید پیش از پایان مهمانی بتوانیم اطلاعات تماس ردوبدل کنیم.",
+        "en": "Perhaps we can exchange contact information before the party ends."
       },
       "tokens": [
         {
-          "surface": "Davet",
+          "surface": "Parti",
           "gloss": {
-            "fa": "مهمانی؛ دعوت",
-            "en": "party; invitation"
+            "fa": "مهمانی",
+            "en": "party"
           }
         },
         {
@@ -473,7 +480,7 @@
         {
           "surface": "önce",
           "gloss": {
-            "fa": "پیش؛ قبل",
+            "fa": "پیش؛ با گذشته: پیش، با bitmeden: پیش از",
             "en": "ago; before"
           }
         },
@@ -492,17 +499,17 @@
           }
         },
         {
-          "surface": "bilgimizi",
+          "surface": "bilgilerimizi",
           "gloss": {
             "fa": "اطلاعاتمان را",
             "en": "our information (object)"
           }
         },
         {
-          "surface": "alabiliriz.",
+          "surface": "paylaşabiliriz.",
           "gloss": {
-            "fa": "می‌توانیم بگیریم",
-            "en": "we can get"
+            "fa": "می‌توانیم به اشتراک بگذاریم",
+            "en": "we can share"
           }
         }
       ]
@@ -510,21 +517,14 @@
     {
       "id": "t09",
       "speakerId": "nigar",
-      "text": "Bu çok iyi olur, aramızdaki ilişkiyi sürdürmek isterim.",
+      "text": "Çok iyi olur, sizinle iletişimde kalmak isterim.",
       "translation": {
-        "fa": "خیلی خوب می‌شود؛ دوست دارم ارتباط بینمان را حفظ کنم.",
-        "en": "That would be very nice; I'd like to keep in touch."
+        "fa": "خیلی خوب می‌شود؛ دوست دارم با شما در تماس بمانم.",
+        "en": "That would be very nice; I'd like to keep in touch with you."
       },
       "tokens": [
         {
-          "surface": "Bu",
-          "gloss": {
-            "fa": "این",
-            "en": "this"
-          }
-        },
-        {
-          "surface": "çok",
+          "surface": "Çok",
           "gloss": {
             "fa": "خیلی",
             "en": "very; much"
@@ -545,24 +545,24 @@
           }
         },
         {
-          "surface": "aramızdaki",
+          "surface": "sizinle",
           "gloss": {
-            "fa": "بین ما",
-            "en": "between us"
+            "fa": "با شما",
+            "en": "with you (polite or plural)"
           }
         },
         {
-          "surface": "ilişkiyi",
+          "surface": "iletişimde",
           "gloss": {
-            "fa": "ارتباط را",
-            "en": "the relationship (object)"
+            "fa": "در ارتباط",
+            "en": "in contact"
           }
         },
         {
-          "surface": "sürdürmek",
+          "surface": "kalmak",
           "gloss": {
-            "fa": "حفظ‌کردن؛ ادامه‌دادن",
-            "en": "to maintain"
+            "fa": "ماندن",
+            "en": "to stay"
           }
         },
         {
@@ -577,31 +577,24 @@
     {
       "id": "t10",
       "speakerId": "arman",
-      "text": "Burada kartım var, yarın size yazacağım.",
+      "text": "Kartvizitim burada, yarın size yazacağım.",
       "translation": {
-        "fa": "کارتم اینجاست؛ فردا برایتان می‌نویسم.",
-        "en": "Here's my card; I'll write to you tomorrow."
+        "fa": "کارت ویزیتم اینجاست؛ فردا برایتان می‌نویسم.",
+        "en": "Here's my business card; I'll write to you tomorrow."
       },
       "tokens": [
         {
-          "surface": "Burada",
+          "surface": "Kartvizitim",
+          "gloss": {
+            "fa": "کارت ویزیتم",
+            "en": "my business card"
+          }
+        },
+        {
+          "surface": "burada,",
           "gloss": {
             "fa": "اینجا",
             "en": "here"
-          }
-        },
-        {
-          "surface": "kartım",
-          "gloss": {
-            "fa": "کارتم",
-            "en": "my card"
-          }
-        },
-        {
-          "surface": "var,",
-          "gloss": {
-            "fa": "هست؛ وجود دارد",
-            "en": "there is; have"
           }
         },
         {
@@ -695,7 +688,7 @@
           "ipa": "/øndʒe/"
         },
         "meaning": {
-          "fa": "پیش؛ قبل",
+          "fa": "پیش؛ با گذشته: پیش، با bitmeden: پیش از",
           "en": "ago; before"
         },
         "example": {
@@ -737,9 +730,9 @@
           "en": "right; correct"
         },
         "example": {
-          "text": "Doğru, ben Arman'ım, davetçinin arkadaşıyım.",
+          "text": "Doğru, ben Arman'ım, ev sahibinin arkadaşıyım.",
           "translation": {
-            "fa": "درست است، من آرمانم؛ دوستِ دعوت‌کننده هستم.",
+            "fa": "درست است؛ من آرمانم، دوست میزبان هستم.",
             "en": "That's right; I'm Arman, a friend of the host."
           }
         }
@@ -756,9 +749,9 @@
           "en": "I"
         },
         "example": {
-          "text": "Doğru, ben Arman'ım, davetçinin arkadaşıyım.",
+          "text": "Doğru, ben Arman'ım, ev sahibinin arkadaşıyım.",
           "translation": {
-            "fa": "درست است، من آرمانم؛ دوستِ دعوت‌کننده هستم.",
+            "fa": "درست است؛ من آرمانم، دوست میزبان هستم.",
             "en": "That's right; I'm Arman, a friend of the host."
           }
         }
@@ -775,34 +768,53 @@
           "en": "I am Arman"
         },
         "example": {
-          "text": "Doğru, ben Arman'ım, davetçinin arkadaşıyım.",
+          "text": "Doğru, ben Arman'ım, ev sahibinin arkadaşıyım.",
           "translation": {
-            "fa": "درست است، من آرمانم؛ دوستِ دعوت‌کننده هستم.",
+            "fa": "درست است؛ من آرمانم، دوست میزبان هستم.",
             "en": "That's right; I'm Arman, a friend of the host."
           }
         }
       },
       {
         "id": "w009",
-        "text": "davetçinin",
+        "text": "ev",
         "pronunciation": {
-          "faReading": "داوِتچینین",
-          "ipa": "/davettʃinin/"
+          "faReading": "اِو",
+          "ipa": "/ev/"
         },
         "meaning": {
-          "fa": "متعلق به دعوت‌کننده",
-          "en": "of the host"
+          "fa": "خانه؛ در ev sahibi: میزبان",
+          "en": "home; in ev sahibi: host"
         },
         "example": {
-          "text": "Doğru, ben Arman'ım, davetçinin arkadaşıyım.",
+          "text": "Doğru, ben Arman'ım, ev sahibinin arkadaşıyım.",
           "translation": {
-            "fa": "درست است، من آرمانم؛ دوستِ دعوت‌کننده هستم.",
+            "fa": "درست است؛ من آرمانم، دوست میزبان هستم.",
             "en": "That's right; I'm Arman, a friend of the host."
           }
         }
       },
       {
         "id": "w010",
+        "text": "sahibinin",
+        "pronunciation": {
+          "faReading": "ساهیبینین",
+          "ipa": "/sahibinin/"
+        },
+        "meaning": {
+          "fa": "متعلق به صاحب؛ در ev sahibinin: متعلق به میزبان",
+          "en": "of the owner; with ev: of the host"
+        },
+        "example": {
+          "text": "Doğru, ben Arman'ım, ev sahibinin arkadaşıyım.",
+          "translation": {
+            "fa": "درست است؛ من آرمانم، دوست میزبان هستم.",
+            "en": "That's right; I'm Arman, a friend of the host."
+          }
+        }
+      },
+      {
+        "id": "w011",
         "text": "arkadaşıyım",
         "pronunciation": {
           "faReading": "ارکاداشاِیاِم",
@@ -813,15 +825,15 @@
           "en": "I am the friend of"
         },
         "example": {
-          "text": "Doğru, ben Arman'ım, davetçinin arkadaşıyım.",
+          "text": "Doğru, ben Arman'ım, ev sahibinin arkadaşıyım.",
           "translation": {
-            "fa": "درست است، من آرمانم؛ دوستِ دعوت‌کننده هستم.",
+            "fa": "درست است؛ من آرمانم، دوست میزبان هستم.",
             "en": "That's right; I'm Arman, a friend of the host."
           }
         }
       },
       {
-        "id": "w011",
+        "id": "w012",
         "text": "nigar'ım",
         "pronunciation": {
           "faReading": "نیگاراِم",
@@ -832,15 +844,15 @@
           "en": "I am Nigar"
         },
         "example": {
-          "text": "Ben Nigar'ım, çok güzel bir davet, davetçiyi nasıl tanıyorsunuz?",
+          "text": "Ben Nigar'ım, çok güzel bir parti. Ev sahibini nasıl tanıyorsunuz?",
           "translation": {
-            "fa": "من نگارم؛ مهمانی خیلی خوبی است. دعوت‌کننده را چطور می‌شناسید؟",
+            "fa": "من نگارم؛ مهمانی خیلی خوبی است. میزبان را چطور می‌شناسید؟",
             "en": "I'm Nigar; it's a lovely party. How do you know the host?"
           }
         }
       },
       {
-        "id": "w012",
+        "id": "w013",
         "text": "çok",
         "pronunciation": {
           "faReading": "چُک",
@@ -851,15 +863,15 @@
           "en": "very; much"
         },
         "example": {
-          "text": "Ben Nigar'ım, çok güzel bir davet, davetçiyi nasıl tanıyorsunuz?",
+          "text": "Ben Nigar'ım, çok güzel bir parti. Ev sahibini nasıl tanıyorsunuz?",
           "translation": {
-            "fa": "من نگارم؛ مهمانی خیلی خوبی است. دعوت‌کننده را چطور می‌شناسید؟",
+            "fa": "من نگارم؛ مهمانی خیلی خوبی است. میزبان را چطور می‌شناسید؟",
             "en": "I'm Nigar; it's a lovely party. How do you know the host?"
           }
         }
       },
       {
-        "id": "w013",
+        "id": "w014",
         "text": "güzel",
         "pronunciation": {
           "faReading": "گوْزِل",
@@ -870,15 +882,15 @@
           "en": "nice; beautiful"
         },
         "example": {
-          "text": "Ben Nigar'ım, çok güzel bir davet, davetçiyi nasıl tanıyorsunuz?",
+          "text": "Ben Nigar'ım, çok güzel bir parti. Ev sahibini nasıl tanıyorsunuz?",
           "translation": {
-            "fa": "من نگارم؛ مهمانی خیلی خوبی است. دعوت‌کننده را چطور می‌شناسید؟",
+            "fa": "من نگارم؛ مهمانی خیلی خوبی است. میزبان را چطور می‌شناسید؟",
             "en": "I'm Nigar; it's a lovely party. How do you know the host?"
           }
         }
       },
       {
-        "id": "w014",
+        "id": "w015",
         "text": "bir",
         "pronunciation": {
           "faReading": "بیر",
@@ -889,53 +901,53 @@
           "en": "a; one"
         },
         "example": {
-          "text": "Ben Nigar'ım, çok güzel bir davet, davetçiyi nasıl tanıyorsunuz?",
+          "text": "Ben Nigar'ım, çok güzel bir parti. Ev sahibini nasıl tanıyorsunuz?",
           "translation": {
-            "fa": "من نگارم؛ مهمانی خیلی خوبی است. دعوت‌کننده را چطور می‌شناسید؟",
-            "en": "I'm Nigar; it's a lovely party. How do you know the host?"
-          }
-        }
-      },
-      {
-        "id": "w015",
-        "text": "davet",
-        "pronunciation": {
-          "faReading": "داوِت",
-          "ipa": "/davet/"
-        },
-        "meaning": {
-          "fa": "مهمانی؛ دعوت",
-          "en": "party; invitation"
-        },
-        "example": {
-          "text": "Ben Nigar'ım, çok güzel bir davet, davetçiyi nasıl tanıyorsunuz?",
-          "translation": {
-            "fa": "من نگارم؛ مهمانی خیلی خوبی است. دعوت‌کننده را چطور می‌شناسید؟",
+            "fa": "من نگارم؛ مهمانی خیلی خوبی است. میزبان را چطور می‌شناسید؟",
             "en": "I'm Nigar; it's a lovely party. How do you know the host?"
           }
         }
       },
       {
         "id": "w016",
-        "text": "davetçiyi",
+        "text": "parti",
         "pronunciation": {
-          "faReading": "داوِتچییی",
-          "ipa": "/davettʃiji/"
+          "faReading": "پارتی",
+          "ipa": "/paɾti/"
         },
         "meaning": {
-          "fa": "دعوت‌کننده را",
-          "en": "the host (object)"
+          "fa": "مهمانی",
+          "en": "party"
         },
         "example": {
-          "text": "Ben Nigar'ım, çok güzel bir davet, davetçiyi nasıl tanıyorsunuz?",
+          "text": "Ben Nigar'ım, çok güzel bir parti. Ev sahibini nasıl tanıyorsunuz?",
           "translation": {
-            "fa": "من نگارم؛ مهمانی خیلی خوبی است. دعوت‌کننده را چطور می‌شناسید؟",
+            "fa": "من نگارم؛ مهمانی خیلی خوبی است. میزبان را چطور می‌شناسید؟",
             "en": "I'm Nigar; it's a lovely party. How do you know the host?"
           }
         }
       },
       {
         "id": "w017",
+        "text": "sahibini",
+        "pronunciation": {
+          "faReading": "ساهیبینی",
+          "ipa": "/sahibini/"
+        },
+        "meaning": {
+          "fa": "صاحب را؛ در ev sahibini: میزبان را",
+          "en": "the owner (object); with ev: the host"
+        },
+        "example": {
+          "text": "Ben Nigar'ım, çok güzel bir parti. Ev sahibini nasıl tanıyorsunuz?",
+          "translation": {
+            "fa": "من نگارم؛ مهمانی خیلی خوبی است. میزبان را چطور می‌شناسید؟",
+            "en": "I'm Nigar; it's a lovely party. How do you know the host?"
+          }
+        }
+      },
+      {
+        "id": "w018",
         "text": "nasıl",
         "pronunciation": {
           "faReading": "ناساِل",
@@ -946,15 +958,15 @@
           "en": "how"
         },
         "example": {
-          "text": "Ben Nigar'ım, çok güzel bir davet, davetçiyi nasıl tanıyorsunuz?",
+          "text": "Ben Nigar'ım, çok güzel bir parti. Ev sahibini nasıl tanıyorsunuz?",
           "translation": {
-            "fa": "من نگارم؛ مهمانی خیلی خوبی است. دعوت‌کننده را چطور می‌شناسید؟",
+            "fa": "من نگارم؛ مهمانی خیلی خوبی است. میزبان را چطور می‌شناسید؟",
             "en": "I'm Nigar; it's a lovely party. How do you know the host?"
           }
         }
       },
       {
-        "id": "w018",
+        "id": "w019",
         "text": "tanıyorsunuz",
         "pronunciation": {
           "faReading": "تاناِیُرسونوز",
@@ -965,29 +977,10 @@
           "en": "you know"
         },
         "example": {
-          "text": "Ben Nigar'ım, çok güzel bir davet, davetçiyi nasıl tanıyorsunuz?",
+          "text": "Ben Nigar'ım, çok güzel bir parti. Ev sahibini nasıl tanıyorsunuz?",
           "translation": {
-            "fa": "من نگارم؛ مهمانی خیلی خوبی است. دعوت‌کننده را چطور می‌شناسید؟",
+            "fa": "من نگارم؛ مهمانی خیلی خوبی است. میزبان را چطور می‌شناسید؟",
             "en": "I'm Nigar; it's a lovely party. How do you know the host?"
-          }
-        }
-      },
-      {
-        "id": "w019",
-        "text": "birlikte",
-        "pronunciation": {
-          "faReading": "بیرلیکتِ",
-          "ipa": "/biɾlikte/"
-        },
-        "meaning": {
-          "fa": "با هم",
-          "en": "together"
-        },
-        "example": {
-          "text": "Birlikte iki yıldır bir projede çalışıyoruz.",
-          "translation": {
-            "fa": "دو سال است با هم روی یک پروژه کار می‌کنیم.",
-            "en": "We've been working together on a project for two years."
           }
         }
       },
@@ -1003,7 +996,7 @@
           "en": "two"
         },
         "example": {
-          "text": "Birlikte iki yıldır bir projede çalışıyoruz.",
+          "text": "İki yıldır birlikte bir projede çalışıyoruz.",
           "translation": {
             "fa": "دو سال است با هم روی یک پروژه کار می‌کنیم.",
             "en": "We've been working together on a project for two years."
@@ -1022,7 +1015,7 @@
           "en": "for years"
         },
         "example": {
-          "text": "Birlikte iki yıldır bir projede çalışıyoruz.",
+          "text": "İki yıldır birlikte bir projede çalışıyoruz.",
           "translation": {
             "fa": "دو سال است با هم روی یک پروژه کار می‌کنیم.",
             "en": "We've been working together on a project for two years."
@@ -1031,6 +1024,25 @@
       },
       {
         "id": "w022",
+        "text": "birlikte",
+        "pronunciation": {
+          "faReading": "بیرلیکتِ",
+          "ipa": "/biɾlikte/"
+        },
+        "meaning": {
+          "fa": "با هم",
+          "en": "together"
+        },
+        "example": {
+          "text": "İki yıldır birlikte bir projede çalışıyoruz.",
+          "translation": {
+            "fa": "دو سال است با هم روی یک پروژه کار می‌کنیم.",
+            "en": "We've been working together on a project for two years."
+          }
+        }
+      },
+      {
+        "id": "w023",
         "text": "projede",
         "pronunciation": {
           "faReading": "پرُژِدِ",
@@ -1041,7 +1053,7 @@
           "en": "on a project"
         },
         "example": {
-          "text": "Birlikte iki yıldır bir projede çalışıyoruz.",
+          "text": "İki yıldır birlikte bir projede çalışıyoruz.",
           "translation": {
             "fa": "دو سال است با هم روی یک پروژه کار می‌کنیم.",
             "en": "We've been working together on a project for two years."
@@ -1049,7 +1061,7 @@
         }
       },
       {
-        "id": "w023",
+        "id": "w024",
         "text": "çalışıyoruz",
         "pronunciation": {
           "faReading": "چالاِشاِیُروز",
@@ -1060,7 +1072,7 @@
           "en": "we work"
         },
         "example": {
-          "text": "Birlikte iki yıldır bir projede çalışıyoruz.",
+          "text": "İki yıldır birlikte bir projede çalışıyoruz.",
           "translation": {
             "fa": "دو سال است با هم روی یک پروژه کار می‌کنیم.",
             "en": "We've been working together on a project for two years."
@@ -1068,7 +1080,7 @@
         }
       },
       {
-        "id": "w024",
+        "id": "w025",
         "text": "uzun",
         "pronunciation": {
           "faReading": "وزون",
@@ -1079,15 +1091,15 @@
           "en": "long"
         },
         "example": {
-          "text": "Uzun bir süre, şimdiye kadar geceyi mı beğendiniz?",
+          "text": "Uzun bir süre. Şimdiye kadar partiyi beğendiniz mi?",
           "translation": {
-            "fa": "مدت زیادی است؛ تا الان از امشب خوشتان آمده؟ [جای‌گذاری واکهٔ پرسشی در منبع غلط است]",
-            "en": "That's a long time; have you enjoyed the evening so far? [The source question particle has the wrong vowel.]"
+            "fa": "مدت زیادی است. تا الان از مهمانی خوشتان آمده؟",
+            "en": "That's a long time. Have you enjoyed the party so far?"
           }
         }
       },
       {
-        "id": "w025",
+        "id": "w026",
         "text": "süre",
         "pronunciation": {
           "faReading": "سوْرِ",
@@ -1098,15 +1110,15 @@
           "en": "period of time"
         },
         "example": {
-          "text": "Uzun bir süre, şimdiye kadar geceyi mı beğendiniz?",
+          "text": "Uzun bir süre. Şimdiye kadar partiyi beğendiniz mi?",
           "translation": {
-            "fa": "مدت زیادی است؛ تا الان از امشب خوشتان آمده؟ [جای‌گذاری واکهٔ پرسشی در منبع غلط است]",
-            "en": "That's a long time; have you enjoyed the evening so far? [The source question particle has the wrong vowel.]"
+            "fa": "مدت زیادی است. تا الان از مهمانی خوشتان آمده؟",
+            "en": "That's a long time. Have you enjoyed the party so far?"
           }
         }
       },
       {
-        "id": "w026",
+        "id": "w027",
         "text": "şimdiye",
         "pronunciation": {
           "faReading": "شیمدییِ",
@@ -1117,67 +1129,48 @@
           "en": "up to now (with kadar)"
         },
         "example": {
-          "text": "Uzun bir süre, şimdiye kadar geceyi mı beğendiniz?",
+          "text": "Uzun bir süre. Şimdiye kadar partiyi beğendiniz mi?",
           "translation": {
-            "fa": "مدت زیادی است؛ تا الان از امشب خوشتان آمده؟ [جای‌گذاری واکهٔ پرسشی در منبع غلط است]",
-            "en": "That's a long time; have you enjoyed the evening so far? [The source question particle has the wrong vowel.]"
+            "fa": "مدت زیادی است. تا الان از مهمانی خوشتان آمده؟",
+            "en": "That's a long time. Have you enjoyed the party so far?"
           }
         }
       },
       {
-        "id": "w027",
+        "id": "w028",
         "text": "kadar",
         "pronunciation": {
           "faReading": "کادار",
           "ipa": "/kadaɾ/"
         },
         "meaning": {
-          "fa": "تا؛ به اندازهٔ",
-          "en": "up to; as much as"
+          "fa": "تا؛ در ne kadar: چقدر",
+          "en": "up to; with ne: how much or how long"
         },
         "example": {
-          "text": "Uzun bir süre, şimdiye kadar geceyi mı beğendiniz?",
+          "text": "Uzun bir süre. Şimdiye kadar partiyi beğendiniz mi?",
           "translation": {
-            "fa": "مدت زیادی است؛ تا الان از امشب خوشتان آمده؟ [جای‌گذاری واکهٔ پرسشی در منبع غلط است]",
-            "en": "That's a long time; have you enjoyed the evening so far? [The source question particle has the wrong vowel.]"
-          }
-        }
-      },
-      {
-        "id": "w028",
-        "text": "geceyi",
-        "pronunciation": {
-          "faReading": "گِجِیی",
-          "ipa": "/ɡedʒeji/"
-        },
-        "meaning": {
-          "fa": "شب را؛ اینجا امشب",
-          "en": "the evening (object)"
-        },
-        "example": {
-          "text": "Uzun bir süre, şimdiye kadar geceyi mı beğendiniz?",
-          "translation": {
-            "fa": "مدت زیادی است؛ تا الان از امشب خوشتان آمده؟ [جای‌گذاری واکهٔ پرسشی در منبع غلط است]",
-            "en": "That's a long time; have you enjoyed the evening so far? [The source question particle has the wrong vowel.]"
+            "fa": "مدت زیادی است. تا الان از مهمانی خوشتان آمده؟",
+            "en": "That's a long time. Have you enjoyed the party so far?"
           }
         }
       },
       {
         "id": "w029",
-        "text": "mı",
+        "text": "partiyi",
         "pronunciation": {
-          "faReading": "ماِ",
-          "ipa": "/mɯ/"
+          "faReading": "پارتییی",
+          "ipa": "/paɾtiji/"
         },
         "meaning": {
-          "fa": "آیا؛ جزء پرسشی",
-          "en": "question particle"
+          "fa": "مهمانی را",
+          "en": "the party (object)"
         },
         "example": {
-          "text": "Uzun bir süre, şimdiye kadar geceyi mı beğendiniz?",
+          "text": "Uzun bir süre. Şimdiye kadar partiyi beğendiniz mi?",
           "translation": {
-            "fa": "مدت زیادی است؛ تا الان از امشب خوشتان آمده؟ [جای‌گذاری واکهٔ پرسشی در منبع غلط است]",
-            "en": "That's a long time; have you enjoyed the evening so far? [The source question particle has the wrong vowel.]"
+            "fa": "مدت زیادی است. تا الان از مهمانی خوشتان آمده؟",
+            "en": "That's a long time. Have you enjoyed the party so far?"
           }
         }
       },
@@ -1193,15 +1186,53 @@
           "en": "you enjoyed"
         },
         "example": {
-          "text": "Uzun bir süre, şimdiye kadar geceyi mı beğendiniz?",
+          "text": "Uzun bir süre. Şimdiye kadar partiyi beğendiniz mi?",
           "translation": {
-            "fa": "مدت زیادی است؛ تا الان از امشب خوشتان آمده؟ [جای‌گذاری واکهٔ پرسشی در منبع غلط است]",
-            "en": "That's a long time; have you enjoyed the evening so far? [The source question particle has the wrong vowel.]"
+            "fa": "مدت زیادی است. تا الان از مهمانی خوشتان آمده؟",
+            "en": "That's a long time. Have you enjoyed the party so far?"
           }
         }
       },
       {
         "id": "w031",
+        "text": "mi",
+        "pronunciation": {
+          "faReading": "می",
+          "ipa": "/mi/"
+        },
+        "meaning": {
+          "fa": "آیا؛ جزء پرسشی",
+          "en": "question particle"
+        },
+        "example": {
+          "text": "Uzun bir süre. Şimdiye kadar partiyi beğendiniz mi?",
+          "translation": {
+            "fa": "مدت زیادی است. تا الان از مهمانی خوشتان آمده؟",
+            "en": "That's a long time. Have you enjoyed the party so far?"
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "hem",
+        "pronunciation": {
+          "faReading": "هِم",
+          "ipa": "/hem/"
+        },
+        "meaning": {
+          "fa": "هم؛ در hem ... hem de: هم ... و هم",
+          "en": "both; in hem ... hem de: both ... and"
+        },
+        "example": {
+          "text": "Çok, hem müzik hem de yemekler mükemmel.",
+          "translation": {
+            "fa": "خیلی؛ هم موسیقی و هم غذاها عالی‌اند.",
+            "en": "Very much; both the music and the food are excellent."
+          }
+        }
+      },
+      {
+        "id": "w033",
         "text": "müzik",
         "pronunciation": {
           "faReading": "موْزیک",
@@ -1212,91 +1243,15 @@
           "en": "music"
         },
         "example": {
-          "text": "Çok, müzik ve yemek her ikisi de mükemmel.",
+          "text": "Çok, hem müzik hem de yemekler mükemmel.",
           "translation": {
-            "fa": "خیلی؛ هم موسیقی و هم غذا عالی‌اند.",
-            "en": "Very much; both the music and the food are excellent."
-          }
-        }
-      },
-      {
-        "id": "w032",
-        "text": "ve",
-        "pronunciation": {
-          "faReading": "وِ",
-          "ipa": "/ve/"
-        },
-        "meaning": {
-          "fa": "و",
-          "en": "and"
-        },
-        "example": {
-          "text": "Çok, müzik ve yemek her ikisi de mükemmel.",
-          "translation": {
-            "fa": "خیلی؛ هم موسیقی و هم غذا عالی‌اند.",
-            "en": "Very much; both the music and the food are excellent."
-          }
-        }
-      },
-      {
-        "id": "w033",
-        "text": "yemek",
-        "pronunciation": {
-          "faReading": "یِمِک",
-          "ipa": "/jemek/"
-        },
-        "meaning": {
-          "fa": "غذا؛ خوردن در yemek yemek",
-          "en": "food; eating in yemek yemek"
-        },
-        "example": {
-          "text": "Çok, müzik ve yemek her ikisi de mükemmel.",
-          "translation": {
-            "fa": "خیلی؛ هم موسیقی و هم غذا عالی‌اند.",
+            "fa": "خیلی؛ هم موسیقی و هم غذاها عالی‌اند.",
             "en": "Very much; both the music and the food are excellent."
           }
         }
       },
       {
         "id": "w034",
-        "text": "her",
-        "pronunciation": {
-          "faReading": "هِر",
-          "ipa": "/heɾ/"
-        },
-        "meaning": {
-          "fa": "هر",
-          "en": "every"
-        },
-        "example": {
-          "text": "Çok, müzik ve yemek her ikisi de mükemmel.",
-          "translation": {
-            "fa": "خیلی؛ هم موسیقی و هم غذا عالی‌اند.",
-            "en": "Very much; both the music and the food are excellent."
-          }
-        }
-      },
-      {
-        "id": "w035",
-        "text": "ikisi",
-        "pronunciation": {
-          "faReading": "یکیسی",
-          "ipa": "/ikisi/"
-        },
-        "meaning": {
-          "fa": "هر دو",
-          "en": "both"
-        },
-        "example": {
-          "text": "Çok, müzik ve yemek her ikisi de mükemmel.",
-          "translation": {
-            "fa": "خیلی؛ هم موسیقی و هم غذا عالی‌اند.",
-            "en": "Very much; both the music and the food are excellent."
-          }
-        }
-      },
-      {
-        "id": "w036",
         "text": "de",
         "pronunciation": {
           "faReading": "دِ",
@@ -1307,15 +1262,34 @@
           "en": "also; too"
         },
         "example": {
-          "text": "Çok, müzik ve yemek her ikisi de mükemmel.",
+          "text": "Çok, hem müzik hem de yemekler mükemmel.",
           "translation": {
-            "fa": "خیلی؛ هم موسیقی و هم غذا عالی‌اند.",
+            "fa": "خیلی؛ هم موسیقی و هم غذاها عالی‌اند.",
             "en": "Very much; both the music and the food are excellent."
           }
         }
       },
       {
-        "id": "w037",
+        "id": "w035",
+        "text": "yemekler",
+        "pronunciation": {
+          "faReading": "یِمِکلِر",
+          "ipa": "/jemekleɾ/"
+        },
+        "meaning": {
+          "fa": "غذاها",
+          "en": "dishes; food"
+        },
+        "example": {
+          "text": "Çok, hem müzik hem de yemekler mükemmel.",
+          "translation": {
+            "fa": "خیلی؛ هم موسیقی و هم غذاها عالی‌اند.",
+            "en": "Very much; both the music and the food are excellent."
+          }
+        }
+      },
+      {
+        "id": "w036",
         "text": "mükemmel",
         "pronunciation": {
           "faReading": "موْکِممِل",
@@ -1326,433 +1300,15 @@
           "en": "excellent"
         },
         "example": {
-          "text": "Çok, müzik ve yemek her ikisi de mükemmel.",
+          "text": "Çok, hem müzik hem de yemekler mükemmel.",
           "translation": {
-            "fa": "خیلی؛ هم موسیقی و هم غذا عالی‌اند.",
+            "fa": "خیلی؛ هم موسیقی و هم غذاها عالی‌اند.",
             "en": "Very much; both the music and the food are excellent."
           }
         }
       },
       {
-        "id": "w038",
-        "text": "fikrime",
-        "pronunciation": {
-          "faReading": "فیکریمِ",
-          "ipa": "/fikɾime/"
-        },
-        "meaning": {
-          "fa": "با نظر خودم",
-          "en": "with my own opinion"
-        },
-        "example": {
-          "text": "Fikrime katılıyorum, burada zaten çok ilginç insanlarla tanıştım.",
-          "translation": {
-            "fa": "با نظر خودم موافقم؛ همین حالا هم با افراد خیلی جالبی اینجا آشنا شده‌ام. [منبع واقعاً «نظر خودم» می‌گوید]",
-            "en": "I agree with my own opinion; I've already met some very interesting people here. [The source really says “my own opinion.”]"
-          }
-        }
-      },
-      {
-        "id": "w039",
-        "text": "katılıyorum",
-        "pronunciation": {
-          "faReading": "کاتاِلاِیُروم",
-          "ipa": "/katɯlɯjoɾum/"
-        },
-        "meaning": {
-          "fa": "موافقم؛ می‌پیوندم",
-          "en": "I agree; I join"
-        },
-        "example": {
-          "text": "Fikrime katılıyorum, burada zaten çok ilginç insanlarla tanıştım.",
-          "translation": {
-            "fa": "با نظر خودم موافقم؛ همین حالا هم با افراد خیلی جالبی اینجا آشنا شده‌ام. [منبع واقعاً «نظر خودم» می‌گوید]",
-            "en": "I agree with my own opinion; I've already met some very interesting people here. [The source really says “my own opinion.”]"
-          }
-        }
-      },
-      {
-        "id": "w040",
-        "text": "burada",
-        "pronunciation": {
-          "faReading": "بورادا",
-          "ipa": "/buɾada/"
-        },
-        "meaning": {
-          "fa": "اینجا",
-          "en": "here"
-        },
-        "example": {
-          "text": "Fikrime katılıyorum, burada zaten çok ilginç insanlarla tanıştım.",
-          "translation": {
-            "fa": "با نظر خودم موافقم؛ همین حالا هم با افراد خیلی جالبی اینجا آشنا شده‌ام. [منبع واقعاً «نظر خودم» می‌گوید]",
-            "en": "I agree with my own opinion; I've already met some very interesting people here. [The source really says “my own opinion.”]"
-          }
-        }
-      },
-      {
-        "id": "w041",
-        "text": "zaten",
-        "pronunciation": {
-          "faReading": "زاتِن",
-          "ipa": "/zaten/"
-        },
-        "meaning": {
-          "fa": "همین حالا هم؛ اصلاً در رفع نگرانی",
-          "en": "already; anyway in reassurance"
-        },
-        "example": {
-          "text": "Fikrime katılıyorum, burada zaten çok ilginç insanlarla tanıştım.",
-          "translation": {
-            "fa": "با نظر خودم موافقم؛ همین حالا هم با افراد خیلی جالبی اینجا آشنا شده‌ام. [منبع واقعاً «نظر خودم» می‌گوید]",
-            "en": "I agree with my own opinion; I've already met some very interesting people here. [The source really says “my own opinion.”]"
-          }
-        }
-      },
-      {
-        "id": "w042",
-        "text": "ilginç",
-        "pronunciation": {
-          "faReading": "یلگینچ",
-          "ipa": "/ilɡintʃ/"
-        },
-        "meaning": {
-          "fa": "جالب",
-          "en": "interesting"
-        },
-        "example": {
-          "text": "Fikrime katılıyorum, burada zaten çok ilginç insanlarla tanıştım.",
-          "translation": {
-            "fa": "با نظر خودم موافقم؛ همین حالا هم با افراد خیلی جالبی اینجا آشنا شده‌ام. [منبع واقعاً «نظر خودم» می‌گوید]",
-            "en": "I agree with my own opinion; I've already met some very interesting people here. [The source really says “my own opinion.”]"
-          }
-        }
-      },
-      {
-        "id": "w043",
-        "text": "insanlarla",
-        "pronunciation": {
-          "faReading": "ینسانلارلا",
-          "ipa": "/insanlaɾla/"
-        },
-        "meaning": {
-          "fa": "با افراد",
-          "en": "with people"
-        },
-        "example": {
-          "text": "Fikrime katılıyorum, burada zaten çok ilginç insanlarla tanıştım.",
-          "translation": {
-            "fa": "با نظر خودم موافقم؛ همین حالا هم با افراد خیلی جالبی اینجا آشنا شده‌ام. [منبع واقعاً «نظر خودم» می‌گوید]",
-            "en": "I agree with my own opinion; I've already met some very interesting people here. [The source really says “my own opinion.”]"
-          }
-        }
-      },
-      {
-        "id": "w044",
-        "text": "tanıştım",
-        "pronunciation": {
-          "faReading": "تاناِشتاِم",
-          "ipa": "/tanɯʃtɯm/"
-        },
-        "meaning": {
-          "fa": "آشنا شدم",
-          "en": "I met"
-        },
-        "example": {
-          "text": "Fikrime katılıyorum, burada zaten çok ilginç insanlarla tanıştım.",
-          "translation": {
-            "fa": "با نظر خودم موافقم؛ همین حالا هم با افراد خیلی جالبی اینجا آشنا شده‌ام. [منبع واقعاً «نظر خودم» می‌گوید]",
-            "en": "I agree with my own opinion; I've already met some very interesting people here. [The source really says “my own opinion.”]"
-          }
-        }
-      },
-      {
-        "id": "w045",
-        "text": "bitmeden",
-        "pronunciation": {
-          "faReading": "بیتمِدِن",
-          "ipa": "/bitmeden/"
-        },
-        "meaning": {
-          "fa": "پیش از تمام‌شدن",
-          "en": "before ending"
-        },
-        "example": {
-          "text": "Davet bitmeden önce belki iletişim bilgimizi alabiliriz.",
-          "translation": {
-            "fa": "شاید پیش از پایان مهمانی بتوانیم اطلاعات تماس بگیریم.",
-            "en": "Perhaps we can get contact information before the party ends."
-          }
-        }
-      },
-      {
-        "id": "w046",
-        "text": "belki",
-        "pronunciation": {
-          "faReading": "بِلکی",
-          "ipa": "/belki/"
-        },
-        "meaning": {
-          "fa": "شاید",
-          "en": "perhaps"
-        },
-        "example": {
-          "text": "Davet bitmeden önce belki iletişim bilgimizi alabiliriz.",
-          "translation": {
-            "fa": "شاید پیش از پایان مهمانی بتوانیم اطلاعات تماس بگیریم.",
-            "en": "Perhaps we can get contact information before the party ends."
-          }
-        }
-      },
-      {
-        "id": "w047",
-        "text": "iletişim",
-        "pronunciation": {
-          "faReading": "یلِتیشیم",
-          "ipa": "/iletiʃim/"
-        },
-        "meaning": {
-          "fa": "ارتباط؛ در اطلاعات تماس",
-          "en": "communication; contact"
-        },
-        "example": {
-          "text": "Davet bitmeden önce belki iletişim bilgimizi alabiliriz.",
-          "translation": {
-            "fa": "شاید پیش از پایان مهمانی بتوانیم اطلاعات تماس بگیریم.",
-            "en": "Perhaps we can get contact information before the party ends."
-          }
-        }
-      },
-      {
-        "id": "w048",
-        "text": "bilgimizi",
-        "pronunciation": {
-          "faReading": "بیلگیمیزی",
-          "ipa": "/bilɡimizi/"
-        },
-        "meaning": {
-          "fa": "اطلاعاتمان را",
-          "en": "our information (object)"
-        },
-        "example": {
-          "text": "Davet bitmeden önce belki iletişim bilgimizi alabiliriz.",
-          "translation": {
-            "fa": "شاید پیش از پایان مهمانی بتوانیم اطلاعات تماس بگیریم.",
-            "en": "Perhaps we can get contact information before the party ends."
-          }
-        }
-      },
-      {
-        "id": "w049",
-        "text": "alabiliriz",
-        "pronunciation": {
-          "faReading": "الابیلیریز",
-          "ipa": "/alabiliɾiz/"
-        },
-        "meaning": {
-          "fa": "می‌توانیم بگیریم",
-          "en": "we can get"
-        },
-        "example": {
-          "text": "Davet bitmeden önce belki iletişim bilgimizi alabiliriz.",
-          "translation": {
-            "fa": "شاید پیش از پایان مهمانی بتوانیم اطلاعات تماس بگیریم.",
-            "en": "Perhaps we can get contact information before the party ends."
-          }
-        }
-      },
-      {
-        "id": "w050",
-        "text": "bu",
-        "pronunciation": {
-          "faReading": "بو",
-          "ipa": "/bu/"
-        },
-        "meaning": {
-          "fa": "این",
-          "en": "this"
-        },
-        "example": {
-          "text": "Bu çok iyi olur, aramızdaki ilişkiyi sürdürmek isterim.",
-          "translation": {
-            "fa": "خیلی خوب می‌شود؛ دوست دارم ارتباط بینمان را حفظ کنم.",
-            "en": "That would be very nice; I'd like to keep in touch."
-          }
-        }
-      },
-      {
-        "id": "w051",
-        "text": "iyi",
-        "pronunciation": {
-          "faReading": "ای‌یی",
-          "ipa": "/iji/"
-        },
-        "meaning": {
-          "fa": "خوب",
-          "en": "good"
-        },
-        "example": {
-          "text": "Bu çok iyi olur, aramızdaki ilişkiyi sürdürmek isterim.",
-          "translation": {
-            "fa": "خیلی خوب می‌شود؛ دوست دارم ارتباط بینمان را حفظ کنم.",
-            "en": "That would be very nice; I'd like to keep in touch."
-          }
-        }
-      },
-      {
-        "id": "w052",
-        "text": "olur",
-        "pronunciation": {
-          "faReading": "اُلور",
-          "ipa": "/oluɾ/"
-        },
-        "meaning": {
-          "fa": "می‌شود؛ خواهد بود",
-          "en": "would be; will be"
-        },
-        "example": {
-          "text": "Bu çok iyi olur, aramızdaki ilişkiyi sürdürmek isterim.",
-          "translation": {
-            "fa": "خیلی خوب می‌شود؛ دوست دارم ارتباط بینمان را حفظ کنم.",
-            "en": "That would be very nice; I'd like to keep in touch."
-          }
-        }
-      },
-      {
-        "id": "w053",
-        "text": "aramızdaki",
-        "pronunciation": {
-          "faReading": "اراماِزداکی",
-          "ipa": "/aɾamɯzdaki/"
-        },
-        "meaning": {
-          "fa": "بین ما",
-          "en": "between us"
-        },
-        "example": {
-          "text": "Bu çok iyi olur, aramızdaki ilişkiyi sürdürmek isterim.",
-          "translation": {
-            "fa": "خیلی خوب می‌شود؛ دوست دارم ارتباط بینمان را حفظ کنم.",
-            "en": "That would be very nice; I'd like to keep in touch."
-          }
-        }
-      },
-      {
-        "id": "w054",
-        "text": "ilişkiyi",
-        "pronunciation": {
-          "faReading": "یلیشکییی",
-          "ipa": "/iliʃkiji/"
-        },
-        "meaning": {
-          "fa": "ارتباط را",
-          "en": "the relationship (object)"
-        },
-        "example": {
-          "text": "Bu çok iyi olur, aramızdaki ilişkiyi sürdürmek isterim.",
-          "translation": {
-            "fa": "خیلی خوب می‌شود؛ دوست دارم ارتباط بینمان را حفظ کنم.",
-            "en": "That would be very nice; I'd like to keep in touch."
-          }
-        }
-      },
-      {
-        "id": "w055",
-        "text": "sürdürmek",
-        "pronunciation": {
-          "faReading": "سوْردوْرمِک",
-          "ipa": "/syɾdyɾmek/"
-        },
-        "meaning": {
-          "fa": "حفظ‌کردن؛ ادامه‌دادن",
-          "en": "to maintain"
-        },
-        "example": {
-          "text": "Bu çok iyi olur, aramızdaki ilişkiyi sürdürmek isterim.",
-          "translation": {
-            "fa": "خیلی خوب می‌شود؛ دوست دارم ارتباط بینمان را حفظ کنم.",
-            "en": "That would be very nice; I'd like to keep in touch."
-          }
-        }
-      },
-      {
-        "id": "w056",
-        "text": "isterim",
-        "pronunciation": {
-          "faReading": "یستِریم",
-          "ipa": "/isteɾim/"
-        },
-        "meaning": {
-          "fa": "می‌خواهم؛ مایلم",
-          "en": "I would like"
-        },
-        "example": {
-          "text": "Bu çok iyi olur, aramızdaki ilişkiyi sürdürmek isterim.",
-          "translation": {
-            "fa": "خیلی خوب می‌شود؛ دوست دارم ارتباط بینمان را حفظ کنم.",
-            "en": "That would be very nice; I'd like to keep in touch."
-          }
-        }
-      },
-      {
-        "id": "w057",
-        "text": "kartım",
-        "pronunciation": {
-          "faReading": "کارتاِم",
-          "ipa": "/kaɾtɯm/"
-        },
-        "meaning": {
-          "fa": "کارتم",
-          "en": "my card"
-        },
-        "example": {
-          "text": "Burada kartım var, yarın size yazacağım.",
-          "translation": {
-            "fa": "کارتم اینجاست؛ فردا برایتان می‌نویسم.",
-            "en": "Here's my card; I'll write to you tomorrow."
-          }
-        }
-      },
-      {
-        "id": "w058",
-        "text": "var",
-        "pronunciation": {
-          "faReading": "وار",
-          "ipa": "/vaɾ/"
-        },
-        "meaning": {
-          "fa": "هست؛ وجود دارد",
-          "en": "there is; have"
-        },
-        "example": {
-          "text": "Burada kartım var, yarın size yazacağım.",
-          "translation": {
-            "fa": "کارتم اینجاست؛ فردا برایتان می‌نویسم.",
-            "en": "Here's my card; I'll write to you tomorrow."
-          }
-        }
-      },
-      {
-        "id": "w059",
-        "text": "yarın",
-        "pronunciation": {
-          "faReading": "یاراِن",
-          "ipa": "/jaɾɯn/"
-        },
-        "meaning": {
-          "fa": "فردا",
-          "en": "tomorrow"
-        },
-        "example": {
-          "text": "Burada kartım var, yarın size yazacağım.",
-          "translation": {
-            "fa": "کارتم اینجاست؛ فردا برایتان می‌نویسم.",
-            "en": "Here's my card; I'll write to you tomorrow."
-          }
-        }
-      },
-      {
-        "id": "w060",
+        "id": "w037",
         "text": "size",
         "pronunciation": {
           "faReading": "سیزِ",
@@ -1763,15 +1319,376 @@
           "en": "to you"
         },
         "example": {
-          "text": "Burada kartım var, yarın size yazacağım.",
+          "text": "Size katılıyorum, burada şimdiden çok ilginç insanlarla tanıştım.",
           "translation": {
-            "fa": "کارتم اینجاست؛ فردا برایتان می‌نویسم.",
-            "en": "Here's my card; I'll write to you tomorrow."
+            "fa": "با شما موافقم؛ همین حالا هم با افراد خیلی جالبی اینجا آشنا شده‌ام.",
+            "en": "I agree with you; I've already met some very interesting people here."
           }
         }
       },
       {
-        "id": "w061",
+        "id": "w038",
+        "text": "katılıyorum",
+        "pronunciation": {
+          "faReading": "کاتاِلاِیُروم",
+          "ipa": "/katɯlɯjoɾum/"
+        },
+        "meaning": {
+          "fa": "موافقم؛ می‌پیوندم",
+          "en": "I agree; I join"
+        },
+        "example": {
+          "text": "Size katılıyorum, burada şimdiden çok ilginç insanlarla tanıştım.",
+          "translation": {
+            "fa": "با شما موافقم؛ همین حالا هم با افراد خیلی جالبی اینجا آشنا شده‌ام.",
+            "en": "I agree with you; I've already met some very interesting people here."
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "burada",
+        "pronunciation": {
+          "faReading": "بورادا",
+          "ipa": "/buɾada/"
+        },
+        "meaning": {
+          "fa": "اینجا",
+          "en": "here"
+        },
+        "example": {
+          "text": "Size katılıyorum, burada şimdiden çok ilginç insanlarla tanıştım.",
+          "translation": {
+            "fa": "با شما موافقم؛ همین حالا هم با افراد خیلی جالبی اینجا آشنا شده‌ام.",
+            "en": "I agree with you; I've already met some very interesting people here."
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "şimdiden",
+        "pronunciation": {
+          "faReading": "شیمدیدِن",
+          "ipa": "/ʃimdiden/"
+        },
+        "meaning": {
+          "fa": "همین حالا هم؛ از همین الان",
+          "en": "already"
+        },
+        "example": {
+          "text": "Size katılıyorum, burada şimdiden çok ilginç insanlarla tanıştım.",
+          "translation": {
+            "fa": "با شما موافقم؛ همین حالا هم با افراد خیلی جالبی اینجا آشنا شده‌ام.",
+            "en": "I agree with you; I've already met some very interesting people here."
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "ilginç",
+        "pronunciation": {
+          "faReading": "یلگینچ",
+          "ipa": "/ilɡintʃ/"
+        },
+        "meaning": {
+          "fa": "جالب",
+          "en": "interesting"
+        },
+        "example": {
+          "text": "Size katılıyorum, burada şimdiden çok ilginç insanlarla tanıştım.",
+          "translation": {
+            "fa": "با شما موافقم؛ همین حالا هم با افراد خیلی جالبی اینجا آشنا شده‌ام.",
+            "en": "I agree with you; I've already met some very interesting people here."
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "insanlarla",
+        "pronunciation": {
+          "faReading": "ینسانلارلا",
+          "ipa": "/insanlaɾla/"
+        },
+        "meaning": {
+          "fa": "با افراد",
+          "en": "with people"
+        },
+        "example": {
+          "text": "Size katılıyorum, burada şimdiden çok ilginç insanlarla tanıştım.",
+          "translation": {
+            "fa": "با شما موافقم؛ همین حالا هم با افراد خیلی جالبی اینجا آشنا شده‌ام.",
+            "en": "I agree with you; I've already met some very interesting people here."
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "tanıştım",
+        "pronunciation": {
+          "faReading": "تاناِشتاِم",
+          "ipa": "/tanɯʃtɯm/"
+        },
+        "meaning": {
+          "fa": "آشنا شدم",
+          "en": "I met"
+        },
+        "example": {
+          "text": "Size katılıyorum, burada şimdiden çok ilginç insanlarla tanıştım.",
+          "translation": {
+            "fa": "با شما موافقم؛ همین حالا هم با افراد خیلی جالبی اینجا آشنا شده‌ام.",
+            "en": "I agree with you; I've already met some very interesting people here."
+          }
+        }
+      },
+      {
+        "id": "w044",
+        "text": "bitmeden",
+        "pronunciation": {
+          "faReading": "بیتمِدِن",
+          "ipa": "/bitmeden/"
+        },
+        "meaning": {
+          "fa": "پیش از تمام‌شدن",
+          "en": "before ending"
+        },
+        "example": {
+          "text": "Parti bitmeden önce belki iletişim bilgilerimizi paylaşabiliriz.",
+          "translation": {
+            "fa": "شاید پیش از پایان مهمانی بتوانیم اطلاعات تماس ردوبدل کنیم.",
+            "en": "Perhaps we can exchange contact information before the party ends."
+          }
+        }
+      },
+      {
+        "id": "w045",
+        "text": "belki",
+        "pronunciation": {
+          "faReading": "بِلکی",
+          "ipa": "/belki/"
+        },
+        "meaning": {
+          "fa": "شاید",
+          "en": "perhaps"
+        },
+        "example": {
+          "text": "Parti bitmeden önce belki iletişim bilgilerimizi paylaşabiliriz.",
+          "translation": {
+            "fa": "شاید پیش از پایان مهمانی بتوانیم اطلاعات تماس ردوبدل کنیم.",
+            "en": "Perhaps we can exchange contact information before the party ends."
+          }
+        }
+      },
+      {
+        "id": "w046",
+        "text": "iletişim",
+        "pronunciation": {
+          "faReading": "یلِتیشیم",
+          "ipa": "/iletiʃim/"
+        },
+        "meaning": {
+          "fa": "ارتباط؛ در اطلاعات تماس",
+          "en": "communication; contact"
+        },
+        "example": {
+          "text": "Parti bitmeden önce belki iletişim bilgilerimizi paylaşabiliriz.",
+          "translation": {
+            "fa": "شاید پیش از پایان مهمانی بتوانیم اطلاعات تماس ردوبدل کنیم.",
+            "en": "Perhaps we can exchange contact information before the party ends."
+          }
+        }
+      },
+      {
+        "id": "w047",
+        "text": "bilgilerimizi",
+        "pronunciation": {
+          "faReading": "بیلگیلِریمیزی",
+          "ipa": "/bilɡileɾimizi/"
+        },
+        "meaning": {
+          "fa": "اطلاعاتمان را",
+          "en": "our information (object)"
+        },
+        "example": {
+          "text": "Parti bitmeden önce belki iletişim bilgilerimizi paylaşabiliriz.",
+          "translation": {
+            "fa": "شاید پیش از پایان مهمانی بتوانیم اطلاعات تماس ردوبدل کنیم.",
+            "en": "Perhaps we can exchange contact information before the party ends."
+          }
+        }
+      },
+      {
+        "id": "w048",
+        "text": "paylaşabiliriz",
+        "pronunciation": {
+          "faReading": "پایلاشابیلیریز",
+          "ipa": "/pajlaʃabiliɾiz/"
+        },
+        "meaning": {
+          "fa": "می‌توانیم به اشتراک بگذاریم",
+          "en": "we can share"
+        },
+        "example": {
+          "text": "Parti bitmeden önce belki iletişim bilgilerimizi paylaşabiliriz.",
+          "translation": {
+            "fa": "شاید پیش از پایان مهمانی بتوانیم اطلاعات تماس ردوبدل کنیم.",
+            "en": "Perhaps we can exchange contact information before the party ends."
+          }
+        }
+      },
+      {
+        "id": "w049",
+        "text": "iyi",
+        "pronunciation": {
+          "faReading": "ای‌یی",
+          "ipa": "/iji/"
+        },
+        "meaning": {
+          "fa": "خوب",
+          "en": "good"
+        },
+        "example": {
+          "text": "Çok iyi olur, sizinle iletişimde kalmak isterim.",
+          "translation": {
+            "fa": "خیلی خوب می‌شود؛ دوست دارم با شما در تماس بمانم.",
+            "en": "That would be very nice; I'd like to keep in touch with you."
+          }
+        }
+      },
+      {
+        "id": "w050",
+        "text": "olur",
+        "pronunciation": {
+          "faReading": "اُلور",
+          "ipa": "/oluɾ/"
+        },
+        "meaning": {
+          "fa": "می‌شود؛ خواهد بود",
+          "en": "would be; will be"
+        },
+        "example": {
+          "text": "Çok iyi olur, sizinle iletişimde kalmak isterim.",
+          "translation": {
+            "fa": "خیلی خوب می‌شود؛ دوست دارم با شما در تماس بمانم.",
+            "en": "That would be very nice; I'd like to keep in touch with you."
+          }
+        }
+      },
+      {
+        "id": "w051",
+        "text": "sizinle",
+        "pronunciation": {
+          "faReading": "سیزینلِ",
+          "ipa": "/sizinle/"
+        },
+        "meaning": {
+          "fa": "با شما",
+          "en": "with you (polite or plural)"
+        },
+        "example": {
+          "text": "Çok iyi olur, sizinle iletişimde kalmak isterim.",
+          "translation": {
+            "fa": "خیلی خوب می‌شود؛ دوست دارم با شما در تماس بمانم.",
+            "en": "That would be very nice; I'd like to keep in touch with you."
+          }
+        }
+      },
+      {
+        "id": "w052",
+        "text": "iletişimde",
+        "pronunciation": {
+          "faReading": "یلِتیشیمدِ",
+          "ipa": "/iletiʃimde/"
+        },
+        "meaning": {
+          "fa": "در ارتباط",
+          "en": "in contact"
+        },
+        "example": {
+          "text": "Çok iyi olur, sizinle iletişimde kalmak isterim.",
+          "translation": {
+            "fa": "خیلی خوب می‌شود؛ دوست دارم با شما در تماس بمانم.",
+            "en": "That would be very nice; I'd like to keep in touch with you."
+          }
+        }
+      },
+      {
+        "id": "w053",
+        "text": "kalmak",
+        "pronunciation": {
+          "faReading": "کالماک",
+          "ipa": "/kalmak/"
+        },
+        "meaning": {
+          "fa": "ماندن",
+          "en": "to stay"
+        },
+        "example": {
+          "text": "Çok iyi olur, sizinle iletişimde kalmak isterim.",
+          "translation": {
+            "fa": "خیلی خوب می‌شود؛ دوست دارم با شما در تماس بمانم.",
+            "en": "That would be very nice; I'd like to keep in touch with you."
+          }
+        }
+      },
+      {
+        "id": "w054",
+        "text": "isterim",
+        "pronunciation": {
+          "faReading": "یستِریم",
+          "ipa": "/isteɾim/"
+        },
+        "meaning": {
+          "fa": "می‌خواهم؛ مایلم",
+          "en": "I would like"
+        },
+        "example": {
+          "text": "Çok iyi olur, sizinle iletişimde kalmak isterim.",
+          "translation": {
+            "fa": "خیلی خوب می‌شود؛ دوست دارم با شما در تماس بمانم.",
+            "en": "That would be very nice; I'd like to keep in touch with you."
+          }
+        }
+      },
+      {
+        "id": "w055",
+        "text": "kartvizitim",
+        "pronunciation": {
+          "faReading": "کارتویزیتیم",
+          "ipa": "/kaɾtvizitim/"
+        },
+        "meaning": {
+          "fa": "کارت ویزیتم",
+          "en": "my business card"
+        },
+        "example": {
+          "text": "Kartvizitim burada, yarın size yazacağım.",
+          "translation": {
+            "fa": "کارت ویزیتم اینجاست؛ فردا برایتان می‌نویسم.",
+            "en": "Here's my business card; I'll write to you tomorrow."
+          }
+        }
+      },
+      {
+        "id": "w056",
+        "text": "yarın",
+        "pronunciation": {
+          "faReading": "یاراِن",
+          "ipa": "/jaɾɯn/"
+        },
+        "meaning": {
+          "fa": "فردا",
+          "en": "tomorrow"
+        },
+        "example": {
+          "text": "Kartvizitim burada, yarın size yazacağım.",
+          "translation": {
+            "fa": "کارت ویزیتم اینجاست؛ فردا برایتان می‌نویسم.",
+            "en": "Here's my business card; I'll write to you tomorrow."
+          }
+        }
+      },
+      {
+        "id": "w057",
         "text": "yazacağım",
         "pronunciation": {
           "faReading": "یازاجااِم",
@@ -1782,10 +1699,10 @@
           "en": "I will write"
         },
         "example": {
-          "text": "Burada kartım var, yarın size yazacağım.",
+          "text": "Kartvizitim burada, yarın size yazacağım.",
           "translation": {
-            "fa": "کارتم اینجاست؛ فردا برایتان می‌نویسم.",
-            "en": "Here's my card; I'll write to you tomorrow."
+            "fa": "کارت ویزیتم اینجاست؛ فردا برایتان می‌نویسم.",
+            "en": "Here's my business card; I'll write to you tomorrow."
           }
         }
       }
@@ -1794,12 +1711,12 @@
       {
         "id": "g01",
         "title": {
-          "fa": "قبلاً آشنا نشده بودیم",
-          "en": "Not having met before"
+          "fa": "پیش‌تر آشنا نشده بودیم",
+          "en": "We had not met before"
         },
         "explanation": {
-          "fa": "tanışmamıştık از tanış + ma + mış + tı + k ساخته می‌شود: آشنایی پیش از آن زمان رخ نداده بود. sanırım میزان قطعیت را کم می‌کند و daha önce یعنی قبلاً.",
-          "en": "Tanışmamıştık combines meet, negation, anterior -mış, past -tı, and we. The meeting had not happened before then. Sanırım softens certainty and daha önce means before."
+          "fa": "tanışmamıştık دارای نفی -ma، بخش -mış و گذشتهٔ -tı است؛ آشنایی تا پیش از آن لحظه رخ نداده بود. sanırım قطعیت جمله را ملایم می‌کند.",
+          "en": "Tanışmamıştık combines negation -ma, -mış, and past -tı: the meeting had not happened before then. Sanırım softens certainty."
         },
         "example": {
           "text": "Merhaba, sanırım daha önce tanışmamıştık.",
@@ -1852,17 +1769,17 @@
       {
         "id": "g02",
         "title": {
-          "fa": "دوستِ میزبان",
-          "en": "A friend of the host"
+          "fa": "دوست میزبان بودن",
+          "en": "Being the host’s friend"
         },
         "explanation": {
-          "fa": "davetçinin arkadaşıyım دارای پیوند ملکی است: دوستِ دعوت‌کننده‌ام. در مهمانی، ev sahibi برای میزبان طبیعی‌تر از davetçi است؛ ادعای اینکه خود نگار میزبان است از متن درنمی‌آید.",
-          "en": "Davetçinin arkadaşıyım is a possessive construction: I am the inviter’s friend. Ev sahibi is more idiomatic for party host. The dialogue does not establish Nigar as the host."
+          "fa": "ev sahibi یعنی میزبان. در ev sahibinin arkadaşıyım، ملکیِ -nin به دوست میزبان وصل است و -yım گوینده را معرفی می‌کند. نگار در متن خودش را میزبان معرفی نمی‌کند.",
+          "en": "Ev sahibi means host. In ev sahibinin arkadaşıyım, genitive -nin links the host to friend, and -yım identifies the speaker. Nigar does not identify herself as host."
         },
         "example": {
-          "text": "Doğru, ben Arman'ım, davetçinin arkadaşıyım.",
+          "text": "Doğru, ben Arman'ım, ev sahibinin arkadaşıyım.",
           "translation": {
-            "fa": "درست است، من آرمانم؛ دوستِ دعوت‌کننده هستم.",
+            "fa": "درست است؛ من آرمانم، دوست میزبان هستم.",
             "en": "That's right; I'm Arman, a friend of the host."
           }
         },
@@ -1893,13 +1810,13 @@
             "rows": [
               [
                 {
-                  "text": "davetçinin arkadaşıyım"
+                  "text": "ev sahibinin arkadaşıyım"
                 },
                 {
                   "text": "Ev sahibinin arkadaşıyım."
                 },
                 {
-                  "fa": "دوستِ میزبان هستم.",
+                  "fa": "دوست میزبان هستم.",
                   "en": "I am a friend of the host."
                 }
               ]
@@ -1910,15 +1827,15 @@
       {
         "id": "g03",
         "title": {
-          "fa": "دو سال است با هم کار می‌کنیم",
-          "en": "Working together for two years"
+          "fa": "دو سال است کار می‌کنیم",
+          "en": "Working for two years"
         },
         "explanation": {
-          "fa": "iki yıldır با کارِ درحال‌ادامه می‌آید و یعنی دو سال است، نه دو سال پیش. پیش از yıldır عدد می‌آید و خود yıl جمع نمی‌شود.",
-          "en": "İki yıldır with an ongoing verb means for two years, not two years ago. The noun yıl stays singular after the number."
+          "fa": "iki yıldır مدت همکاری تا اکنون است. برای «دو سال پیش» iki yıl önce لازم است. با عدد iki، خود yıl جمع نمی‌شود.",
+          "en": "İki yıldır gives duration up to now. Two years ago would be iki yıl önce. Yıl stays singular after iki."
         },
         "example": {
-          "text": "Birlikte iki yıldır bir projede çalışıyoruz.",
+          "text": "İki yıldır birlikte bir projede çalışıyoruz.",
           "translation": {
             "fa": "دو سال است با هم روی یک پروژه کار می‌کنیم.",
             "en": "We've been working together on a project for two years."
@@ -1951,7 +1868,7 @@
             "rows": [
               [
                 {
-                  "text": "iki yıldır bir projede çalışıyoruz"
+                  "text": "İki yıldır"
                 },
                 {
                   "text": "İki yıldır birlikte çalışıyoruz."
@@ -1968,23 +1885,23 @@
       {
         "id": "g04",
         "title": {
-          "fa": "هماهنگی واکه در پرسش",
-          "en": "Vowel harmony in questions"
+          "fa": "پرسش از پسندیدن",
+          "en": "Asking whether someone enjoyed something"
         },
         "explanation": {
-          "fa": "beğendiniz دارای آخرین واکهٔ i است، پس جزء پرسشی mi می‌شود. geceyi mı beğendiniz نادرست است؛ برای تمرکز عادی روی فعل بگو Geceyi beğendiniz mi؟",
-          "en": "Beğendiniz ends with vowel i, so the question particle is mi. Source geceyi mı beğendiniz is faulty; for a neutral verb-focused question use Geceyi beğendiniz mi?"
+          "fa": "partiyi مفعولِ مشخص و beğendiniz فعلِ پسندیدن است. جزء پرسشی پس از فعل و جدا می‌آید؛ با آخرین واکهٔ i، شکل آن mi است.",
+          "en": "Partiyi is the definite object and beğendiniz means you enjoyed. The separate question particle follows the verb; its vowel is mi after final i."
         },
         "example": {
-          "text": "Uzun bir süre, şimdiye kadar geceyi mı beğendiniz?",
+          "text": "Uzun bir süre. Şimdiye kadar partiyi beğendiniz mi?",
           "translation": {
-            "fa": "مدت زیادی است؛ تا الان از امشب خوشتان آمده؟ [جای‌گذاری واکهٔ پرسشی در منبع غلط است]",
-            "en": "That's a long time; have you enjoyed the evening so far? [The source question particle has the wrong vowel.]"
+            "fa": "مدت زیادی است. تا الان از مهمانی خوشتان آمده؟",
+            "en": "That's a long time. Have you enjoyed the party so far?"
           }
         },
         "takeaway": {
-          "fa": "الگوی کاربردی: Geceyi beğendiniz mi?",
-          "en": "Use: Geceyi beğendiniz mi?"
+          "fa": "الگوی کاربردی: Partiyi beğendiniz mi?",
+          "en": "Use: Partiyi beğendiniz mi?"
         },
         "tables": [
           {
@@ -2009,14 +1926,14 @@
             "rows": [
               [
                 {
-                  "text": "geceyi mı beğendiniz"
+                  "text": "partiyi beğendiniz mi"
                 },
                 {
-                  "text": "Geceyi beğendiniz mi?"
+                  "text": "Partiyi beğendiniz mi?"
                 },
                 {
-                  "fa": "از امشب خوشتان آمد؟",
-                  "en": "Did you enjoy the evening?"
+                  "fa": "از مهمانی خوشتان آمد؟",
+                  "en": "Did you enjoy the party?"
                 }
               ]
             ]
@@ -2026,23 +1943,23 @@
       {
         "id": "g05",
         "title": {
-          "fa": "نظر خودم یا نظر شما؟",
-          "en": "My opinion or yours?"
+          "fa": "موافقت با دیگری",
+          "en": "Agreeing with someone"
         },
         "explanation": {
-          "fa": "fikrime یعنی «با نظر خودم». بنابراین متن واقعاً می‌گوید با خودم موافقم؛ آن را بی‌علامت به «با شما موافقم» ترجمه نکن. برای موافقت با دیگری Fikrinize katılıyorum یا Size katılıyorum بگو.",
-          "en": "Fikrime means with my opinion. The source literally agrees with the speaker’s own opinion; do not silently translate it as I agree with you. Use Fikrinize katılıyorum or Size katılıyorum to agree with another person."
+          "fa": "katılmak برای موافقت با شخص، حالت جهتی می‌گیرد؛ size یعنی با شما در این ترکیب. şimdiden رخ‌دادن آشنایی‌ها تا همین حالا را برجسته می‌کند.",
+          "en": "Katılmak takes a dative complement for agreeing; size means with you in this pattern. Şimdiden emphasizes meetings that have already happened."
         },
         "example": {
-          "text": "Fikrime katılıyorum, burada zaten çok ilginç insanlarla tanıştım.",
+          "text": "Size katılıyorum, burada şimdiden çok ilginç insanlarla tanıştım.",
           "translation": {
-            "fa": "با نظر خودم موافقم؛ همین حالا هم با افراد خیلی جالبی اینجا آشنا شده‌ام. [منبع واقعاً «نظر خودم» می‌گوید]",
-            "en": "I agree with my own opinion; I've already met some very interesting people here. [The source really says “my own opinion.”]"
+            "fa": "با شما موافقم؛ همین حالا هم با افراد خیلی جالبی اینجا آشنا شده‌ام.",
+            "en": "I agree with you; I've already met some very interesting people here."
           }
         },
         "takeaway": {
-          "fa": "الگوی کاربردی: Fikrinize katılıyorum.",
-          "en": "Use: Fikrinize katılıyorum."
+          "fa": "الگوی کاربردی: Size katılıyorum.",
+          "en": "Use: Size katılıyorum."
         },
         "tables": [
           {
@@ -2067,14 +1984,14 @@
             "rows": [
               [
                 {
-                  "text": "Fikrime katılıyorum"
+                  "text": "Size katılıyorum"
                 },
                 {
-                  "text": "Fikrinize katılıyorum."
+                  "text": "Size katılıyorum."
                 },
                 {
-                  "fa": "با نظرتان موافقم.",
-                  "en": "I agree with your opinion."
+                  "fa": "با شما موافقم.",
+                  "en": "I agree with you."
                 }
               ]
             ]
@@ -2084,23 +2001,23 @@
       {
         "id": "g06",
         "title": {
-          "fa": "پیش از پایان و حفظ ارتباط",
-          "en": "Before the end and keeping in touch"
+          "fa": "پیش از پایان در تماس بمانیم",
+          "en": "Keeping in touch before the party ends"
         },
         "explanation": {
-          "fa": "bitmeden önce یعنی پیش از تمام‌شدن. alabiliriz فقط امکان گرفتن اطلاعات را می‌رساند؛ برای تبادل روشن‌تر بگو iletişim bilgilerimizi paylaşabiliriz. برای حفظ ارتباط نیز iletişimde kalmak طبیعی است.",
-          "en": "Bitmeden önce means before ending. Alabiliriz only says we can get information; iletişim bilgilerimizi paylaşabiliriz clearly expresses exchange. İletişimde kalmak is idiomatic for keeping in touch."
+          "fa": "bitmeden önce یعنی پیش از پایان. iletişim bilgilerimizi paylaşabiliriz امکان تبادل اطلاعات تماس را پیشنهاد می‌دهد. iletişimde kalmak به معنی در تماس ماندن است.",
+          "en": "Bitmeden önce means before the end. İletişim bilgilerimizi paylaşabiliriz proposes exchanging contact details. İletişimde kalmak means keep in touch."
         },
         "example": {
-          "text": "Davet bitmeden önce belki iletişim bilgimizi alabiliriz.",
+          "text": "Parti bitmeden önce belki iletişim bilgilerimizi paylaşabiliriz.",
           "translation": {
-            "fa": "شاید پیش از پایان مهمانی بتوانیم اطلاعات تماس بگیریم.",
-            "en": "Perhaps we can get contact information before the party ends."
+            "fa": "شاید پیش از پایان مهمانی بتوانیم اطلاعات تماس ردوبدل کنیم.",
+            "en": "Perhaps we can exchange contact information before the party ends."
           }
         },
         "takeaway": {
-          "fa": "الگوی کاربردی: Davet bitmeden önce iletişim bilgilerimizi paylaşabiliriz.",
-          "en": "Use: Davet bitmeden önce iletişim bilgilerimizi paylaşabiliriz."
+          "fa": "الگوی کاربردی: İletişim bilgilerimizi paylaşabiliriz.",
+          "en": "Use: İletişim bilgilerimizi paylaşabiliriz."
         },
         "tables": [
           {
@@ -2125,14 +2042,26 @@
             "rows": [
               [
                 {
-                  "text": "Davet bitmeden önce"
+                  "text": "iletişim bilgilerimizi paylaşabiliriz"
                 },
                 {
-                  "text": "Davet bitmeden önce iletişim bilgilerimizi paylaşabiliriz."
+                  "text": "İletişim bilgilerimizi paylaşabiliriz."
                 },
                 {
-                  "fa": "پیش از پایان مهمانی می‌توانیم اطلاعات تماس ردوبدل کنیم.",
-                  "en": "We can exchange contact details before the party ends."
+                  "fa": "می‌توانیم اطلاعات تماس ردوبدل کنیم.",
+                  "en": "We can exchange contact details."
+                }
+              ],
+              [
+                {
+                  "text": "iletişimde kalmak isterim"
+                },
+                {
+                  "text": "Sizinle iletişimde kalmak isterim."
+                },
+                {
+                  "fa": "دوست دارم با شما در تماس بمانم.",
+                  "en": "I would like to keep in touch with you."
                 }
               ]
             ]
@@ -2180,16 +2109,16 @@
           "en": "Asks about the connection to the host."
         },
         "example": {
-          "text": "Ben Nigar'ım, çok güzel bir davet, davetçiyi nasıl tanıyorsunuz?",
+          "text": "Ben Nigar'ım, çok güzel bir parti. Ev sahibini nasıl tanıyorsunuz?",
           "translation": {
-            "fa": "من نگارم؛ مهمانی خیلی خوبی است. دعوت‌کننده را چطور می‌شناسید؟",
+            "fa": "من نگارم؛ مهمانی خیلی خوبی است. میزبان را چطور می‌شناسید؟",
             "en": "I'm Nigar; it's a lovely party. How do you know the host?"
           }
         }
       },
       {
         "id": "p03",
-        "text": "iki yıldır",
+        "text": "İki yıldır",
         "pronunciation": {
           "faReading": "یکی یاِلداِر",
           "ipa": "/iki jɯldɯɾ/"
@@ -2199,11 +2128,11 @@
           "en": "For two years"
         },
         "context": {
-          "fa": "مدت همکاری ادامه‌دار، نه زمان شروع به صورت «دو سال پیش».",
-          "en": "Duration of ongoing collaboration, not an ago expression."
+          "fa": "مدت همکاری ادامه‌دار؛ با «دو سال پیش» فرق دارد.",
+          "en": "The duration of ongoing collaboration, unlike two years ago."
         },
         "example": {
-          "text": "Birlikte iki yıldır bir projede çalışıyoruz.",
+          "text": "İki yıldır birlikte bir projede çalışıyoruz.",
           "translation": {
             "fa": "دو سال است با هم روی یک پروژه کار می‌کنیم.",
             "en": "We've been working together on a project for two years."
@@ -2212,47 +2141,47 @@
       },
       {
         "id": "p04",
-        "text": "her ikisi de mükemmel",
+        "text": "hem müzik hem de yemekler mükemmel",
         "pronunciation": {
-          "faReading": "هِر یکیسی دِ موْکِممِل",
-          "ipa": "/heɾ ikisi de mykemmel/"
+          "faReading": "هِم موْزیک هِم دِ یِمِکلِر موْکِممِل",
+          "ipa": "/hem myzik hem de jemekleɾ mykemmel/"
         },
         "meaning": {
-          "fa": "هر دو عالی‌اند",
-          "en": "Both are excellent"
+          "fa": "هم موسیقی و هم غذاها عالی‌اند",
+          "en": "Both the music and food are excellent"
         },
         "context": {
-          "fa": "ارزیابی مشترک موسیقی و غذا.",
-          "en": "A shared positive evaluation of music and food."
+          "fa": "hem ... hem de هر دو جنبهٔ مهمانی را شامل می‌شود.",
+          "en": "Hem ... hem de includes both aspects of the party."
         },
         "example": {
-          "text": "Çok, müzik ve yemek her ikisi de mükemmel.",
+          "text": "Çok, hem müzik hem de yemekler mükemmel.",
           "translation": {
-            "fa": "خیلی؛ هم موسیقی و هم غذا عالی‌اند.",
+            "fa": "خیلی؛ هم موسیقی و هم غذاها عالی‌اند.",
             "en": "Very much; both the music and the food are excellent."
           }
         }
       },
       {
         "id": "p05",
-        "text": "ilişkiyi sürdürmek isterim",
+        "text": "sizinle iletişimde kalmak isterim",
         "pronunciation": {
-          "faReading": "یلیشکییی سوْردوْرمِک یستِریم",
-          "ipa": "/iliʃkiji syɾdyɾmek isteɾim/"
+          "faReading": "سیزینلِ یلِتیشیمدِ کالماک یستِریم",
+          "ipa": "/sizinle iletiʃimde kalmak isteɾim/"
         },
         "meaning": {
-          "fa": "می‌خواهم ارتباط را حفظ کنم",
-          "en": "I would like to maintain the connection"
+          "fa": "دوست دارم با شما در تماس بمانم",
+          "en": "I would like to keep in touch with you"
         },
         "context": {
-          "fa": "تمایل به ادامهٔ ارتباط؛ در گفتار روزمره iletişimde kalmak طبیعی‌تر است.",
-          "en": "Wishing to stay connected; iletişimde kalmak is more idiomatic in everyday speech."
+          "fa": "پیشنهاد محترمانه برای ادامهٔ ارتباط پس از مهمانی.",
+          "en": "A polite wish to stay connected after the party."
         },
         "example": {
-          "text": "Bu çok iyi olur, aramızdaki ilişkiyi sürdürmek isterim.",
+          "text": "Çok iyi olur, sizinle iletişimde kalmak isterim.",
           "translation": {
-            "fa": "خیلی خوب می‌شود؛ دوست دارم ارتباط بینمان را حفظ کنم.",
-            "en": "That would be very nice; I'd like to keep in touch."
+            "fa": "خیلی خوب می‌شود؛ دوست دارم با شما در تماس بمانم.",
+            "en": "That would be very nice; I'd like to keep in touch with you."
           }
         }
       },
@@ -2272,10 +2201,10 @@
           "en": "A promise to write the next day, not a confirmed meeting date."
         },
         "example": {
-          "text": "Burada kartım var, yarın size yazacağım.",
+          "text": "Kartvizitim burada, yarın size yazacağım.",
           "translation": {
-            "fa": "کارتم اینجاست؛ فردا برایتان می‌نویسم.",
-            "en": "Here's my card; I'll write to you tomorrow."
+            "fa": "کارت ویزیتم اینجاست؛ فردا برایتان می‌نویسم.",
+            "en": "Here's my business card; I'll write to you tomorrow."
           }
         }
       }
@@ -2356,8 +2285,8 @@
         ],
         "correctOptionId": "o1",
         "explanation": {
-          "fa": "Birlikte iki yıldır bir projede çalışıyoruz رابطهٔ کاری را توضیح می‌دهد.",
-          "en": "Birlikte iki yıldır bir projede çalışıyoruz describes the work connection."
+          "fa": "İki yıldır مدت همکاریِ ادامه‌دار روی پروژه را بیان می‌کند.",
+          "en": "İki yıldır gives the duration of their continuing collaboration on a project."
         },
         "evidenceTurnIds": [
           "t04"
@@ -2396,8 +2325,8 @@
         ],
         "correctOptionId": "o2",
         "explanation": {
-          "fa": "her ikisi de هر دوی موسیقی و غذا را دربر می‌گیرد.",
-          "en": "Her ikisi de includes both music and food."
+          "fa": "hem ... hem de هر دو مورد موسیقی و غذا را دربر می‌گیرد.",
+          "en": "Hem ... hem de includes both music and food."
         },
         "evidenceTurnIds": [
           "t06"
@@ -2448,38 +2377,39 @@
         "stage": "review",
         "type": "multiple_choice",
         "prompt": {
-          "fa": "Fikrime katılıyorum در خود متن چه معنی دارد؟",
-          "en": "What does Fikrime katılıyorum literally mean in the source?"
+          "fa": "Size katılıyorum در این بافت چه معنی دارد؟",
+          "en": "What does Size katılıyorum mean here?"
         },
         "options": [
           {
             "id": "o1",
             "text": {
-              "fa": "با نظر خودم موافقم",
-              "en": "I agree with my own opinion"
+              "fa": "با شما موافقم",
+              "en": "I agree with you"
             }
           },
           {
             "id": "o2",
             "text": {
-              "fa": "با نظر شما موافقم",
-              "en": "I agree with your opinion"
+              "fa": "اسم شما را می‌پرسم",
+              "en": "I am asking your name"
             }
           },
           {
             "id": "o3",
             "text": {
-              "fa": "نام شما را فراموش کردم",
-              "en": "I forgot your name"
+              "fa": "از شما خداحافظی می‌کنم",
+              "en": "I am saying goodbye to you"
             }
           }
         ],
         "correctOptionId": "o1",
         "explanation": {
-          "fa": "پسوند -im در fikrim مالک اول‌شخص است؛ برای نظر شما fikriniz لازم است.",
-          "en": "The -im in fikrim marks first-person ownership; your opinion requires fikriniz."
+          "fa": "در بحث نظر دربارهٔ مهمانی، katılmak با size موافقت را بیان می‌کند.",
+          "en": "In discussing opinions about the party, katılmak with size expresses agreement."
         },
         "evidenceTurnIds": [
+          "t06",
           "t07"
         ]
       }

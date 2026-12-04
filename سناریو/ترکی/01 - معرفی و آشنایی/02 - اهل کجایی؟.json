@@ -101,7 +101,7 @@
     {
       "id": "t03",
       "speakerId": "leila",
-      "text": "Teşekkürler, ben Leila'ım.",
+      "text": "Teşekkürler, ben Leila'yım.",
       "translation": {
         "fa": "ممنون، من لیلا هستم.",
         "en": "Thanks, I'm Leila."
@@ -122,10 +122,10 @@
           }
         },
         {
-          "surface": "Leila'ım.",
+          "surface": "Leila'yım.",
           "gloss": {
-            "fa": "لیلا هستم؛ پسوند منبع نادرست است [صورت نامعیار منبع؛ معیار در این بافت: Leila'yım]",
-            "en": "I am Leila; faulty source suffix [Nonstandard source form; use in this context: Leila'yım]"
+            "fa": "لیلا هستم",
+            "en": "I am Leila"
           }
         }
       ]
@@ -165,17 +165,17 @@
     {
       "id": "t05",
       "speakerId": "leila",
-      "text": "Şiraz'lıyım, şimdi burada yaşıyorum.",
+      "text": "Şirazlıyım, şimdi burada yaşıyorum.",
       "translation": {
         "fa": "اهل شیرازم؛ الان اینجا زندگی می‌کنم.",
         "en": "I'm from Shiraz; I live here now."
       },
       "tokens": [
         {
-          "surface": "Şiraz'lıyım,",
+          "surface": "Şirazlıyım,",
           "gloss": {
-            "fa": "اهل شیرازم؛ معیار: Şirazlıyım",
-            "en": "I am from Shiraz; standard: Şirazlıyım"
+            "fa": "اهل شیرازم",
+            "en": "I am from Shiraz"
           }
         },
         {
@@ -204,7 +204,7 @@
     {
       "id": "t06",
       "speakerId": "omid",
-      "text": "Ben İzmir'liyim, ama bu kentte çalışıyorum.",
+      "text": "Ben İzmirliyim, ama bu kentte çalışıyorum.",
       "translation": {
         "fa": "من اهل ازمیرم، اما در این شهر کار می‌کنم.",
         "en": "I'm from İzmir, but I work in this city."
@@ -218,10 +218,10 @@
           }
         },
         {
-          "surface": "İzmir'liyim,",
+          "surface": "İzmirliyim,",
           "gloss": {
-            "fa": "اهل ازمیرم؛ معیار: İzmirliyim",
-            "en": "I am from İzmir; standard: İzmirliyim"
+            "fa": "اهل ازمیرم",
+            "en": "I am from İzmir"
           }
         },
         {
@@ -257,31 +257,17 @@
     {
       "id": "t07",
       "speakerId": "leila",
-      "text": "Bu ilginç, burada ne kadar süredir yaşıyorsun?",
+      "text": "İlginç, ne kadar süredir burada yaşıyorsunuz?",
       "translation": {
-        "fa": "جالب است؛ چه مدت است اینجا زندگی می‌کنی؟",
-        "en": "That's interesting; how long have you been living here?"
+        "fa": "جالب است؛ چه مدت است اینجا زندگی می‌کنید؟",
+        "en": "That's interesting; how long have you lived here?"
       },
       "tokens": [
         {
-          "surface": "Bu",
-          "gloss": {
-            "fa": "این",
-            "en": "this"
-          }
-        },
-        {
-          "surface": "ilginç,",
+          "surface": "İlginç,",
           "gloss": {
             "fa": "جالب",
             "en": "interesting"
-          }
-        },
-        {
-          "surface": "burada",
-          "gloss": {
-            "fa": "اینجا",
-            "en": "here"
           }
         },
         {
@@ -294,8 +280,8 @@
         {
           "surface": "kadar",
           "gloss": {
-            "fa": "تا؛ به اندازهٔ",
-            "en": "up to; as much as"
+            "fa": "تا؛ در ne kadar: چقدر",
+            "en": "up to; with ne: how much or how long"
           }
         },
         {
@@ -306,10 +292,17 @@
           }
         },
         {
-          "surface": "yaşıyorsun?",
+          "surface": "burada",
           "gloss": {
-            "fa": "زندگی می‌کنی",
-            "en": "you live (informal)"
+            "fa": "اینجا",
+            "en": "here"
+          }
+        },
+        {
+          "surface": "yaşıyorsunuz?",
+          "gloss": {
+            "fa": "زندگی می‌کنید",
+            "en": "you live (polite or plural)"
           }
         }
       ]
@@ -354,7 +347,7 @@
         {
           "surface": "önce",
           "gloss": {
-            "fa": "پیش؛ قبل",
+            "fa": "پیش؛ با گذشته: پیش، با bitmeden: پیش از",
             "en": "ago; before"
           }
         },
@@ -522,7 +515,7 @@
           "en": "thanks"
         },
         "example": {
-          "text": "Teşekkürler, ben Leila'ım.",
+          "text": "Teşekkürler, ben Leila'yım.",
           "translation": {
             "fa": "ممنون، من لیلا هستم.",
             "en": "Thanks, I'm Leila."
@@ -541,7 +534,7 @@
           "en": "I"
         },
         "example": {
-          "text": "Teşekkürler, ben Leila'ım.",
+          "text": "Teşekkürler, ben Leila'yım.",
           "translation": {
             "fa": "ممنون، من لیلا هستم.",
             "en": "Thanks, I'm Leila."
@@ -550,17 +543,17 @@
       },
       {
         "id": "w010",
-        "text": "leila'ım",
+        "text": "leila'yım",
         "pronunciation": {
-          "faReading": "لِیلااِم",
-          "ipa": "/leilaɯm/"
+          "faReading": "لِیلایاِم",
+          "ipa": "/leilajɯm/"
         },
         "meaning": {
-          "fa": "لیلا هستم؛ پسوند منبع نادرست است [صورت نامعیار منبع؛ معیار در این بافت: Leila'yım]",
-          "en": "I am Leila; faulty source suffix [Nonstandard source form; use in this context: Leila'yım]"
+          "fa": "لیلا هستم",
+          "en": "I am Leila"
         },
         "example": {
-          "text": "Teşekkürler, ben Leila'ım.",
+          "text": "Teşekkürler, ben Leila'yım.",
           "translation": {
             "fa": "ممنون، من لیلا هستم.",
             "en": "Thanks, I'm Leila."
@@ -607,17 +600,17 @@
       },
       {
         "id": "w013",
-        "text": "şiraz'lıyım",
+        "text": "şirazlıyım",
         "pronunciation": {
           "faReading": "شیرازلاِیاِم",
           "ipa": "/ʃiɾazlɯjɯm/"
         },
         "meaning": {
-          "fa": "اهل شیرازم؛ معیار: Şirazlıyım",
-          "en": "I am from Shiraz; standard: Şirazlıyım"
+          "fa": "اهل شیرازم",
+          "en": "I am from Shiraz"
         },
         "example": {
-          "text": "Şiraz'lıyım, şimdi burada yaşıyorum.",
+          "text": "Şirazlıyım, şimdi burada yaşıyorum.",
           "translation": {
             "fa": "اهل شیرازم؛ الان اینجا زندگی می‌کنم.",
             "en": "I'm from Shiraz; I live here now."
@@ -636,7 +629,7 @@
           "en": "now"
         },
         "example": {
-          "text": "Şiraz'lıyım, şimdi burada yaşıyorum.",
+          "text": "Şirazlıyım, şimdi burada yaşıyorum.",
           "translation": {
             "fa": "اهل شیرازم؛ الان اینجا زندگی می‌کنم.",
             "en": "I'm from Shiraz; I live here now."
@@ -655,7 +648,7 @@
           "en": "I live"
         },
         "example": {
-          "text": "Şiraz'lıyım, şimdi burada yaşıyorum.",
+          "text": "Şirazlıyım, şimdi burada yaşıyorum.",
           "translation": {
             "fa": "اهل شیرازم؛ الان اینجا زندگی می‌کنم.",
             "en": "I'm from Shiraz; I live here now."
@@ -664,17 +657,17 @@
       },
       {
         "id": "w016",
-        "text": "izmir'liyim",
+        "text": "izmirliyim",
         "pronunciation": {
           "faReading": "یزمیرلیییم",
           "ipa": "/izmiɾlijim/"
         },
         "meaning": {
-          "fa": "اهل ازمیرم؛ معیار: İzmirliyim",
-          "en": "I am from İzmir; standard: İzmirliyim"
+          "fa": "اهل ازمیرم",
+          "en": "I am from İzmir"
         },
         "example": {
-          "text": "Ben İzmir'liyim, ama bu kentte çalışıyorum.",
+          "text": "Ben İzmirliyim, ama bu kentte çalışıyorum.",
           "translation": {
             "fa": "من اهل ازمیرم، اما در این شهر کار می‌کنم.",
             "en": "I'm from İzmir, but I work in this city."
@@ -693,7 +686,7 @@
           "en": "but"
         },
         "example": {
-          "text": "Ben İzmir'liyim, ama bu kentte çalışıyorum.",
+          "text": "Ben İzmirliyim, ama bu kentte çalışıyorum.",
           "translation": {
             "fa": "من اهل ازمیرم، اما در این شهر کار می‌کنم.",
             "en": "I'm from İzmir, but I work in this city."
@@ -712,7 +705,7 @@
           "en": "this"
         },
         "example": {
-          "text": "Ben İzmir'liyim, ama bu kentte çalışıyorum.",
+          "text": "Ben İzmirliyim, ama bu kentte çalışıyorum.",
           "translation": {
             "fa": "من اهل ازمیرم، اما در این شهر کار می‌کنم.",
             "en": "I'm from İzmir, but I work in this city."
@@ -731,7 +724,7 @@
           "en": "in the city"
         },
         "example": {
-          "text": "Ben İzmir'liyim, ama bu kentte çalışıyorum.",
+          "text": "Ben İzmirliyim, ama bu kentte çalışıyorum.",
           "translation": {
             "fa": "من اهل ازمیرم، اما در این شهر کار می‌کنم.",
             "en": "I'm from İzmir, but I work in this city."
@@ -750,7 +743,7 @@
           "en": "I work"
         },
         "example": {
-          "text": "Ben İzmir'liyim, ama bu kentte çalışıyorum.",
+          "text": "Ben İzmirliyim, ama bu kentte çalışıyorum.",
           "translation": {
             "fa": "من اهل ازمیرم، اما در این شهر کار می‌کنم.",
             "en": "I'm from İzmir, but I work in this city."
@@ -769,10 +762,10 @@
           "en": "interesting"
         },
         "example": {
-          "text": "Bu ilginç, burada ne kadar süredir yaşıyorsun?",
+          "text": "İlginç, ne kadar süredir burada yaşıyorsunuz?",
           "translation": {
-            "fa": "جالب است؛ چه مدت است اینجا زندگی می‌کنی؟",
-            "en": "That's interesting; how long have you been living here?"
+            "fa": "جالب است؛ چه مدت است اینجا زندگی می‌کنید؟",
+            "en": "That's interesting; how long have you lived here?"
           }
         }
       },
@@ -788,10 +781,10 @@
           "en": "what"
         },
         "example": {
-          "text": "Bu ilginç, burada ne kadar süredir yaşıyorsun?",
+          "text": "İlginç, ne kadar süredir burada yaşıyorsunuz?",
           "translation": {
-            "fa": "جالب است؛ چه مدت است اینجا زندگی می‌کنی؟",
-            "en": "That's interesting; how long have you been living here?"
+            "fa": "جالب است؛ چه مدت است اینجا زندگی می‌کنید؟",
+            "en": "That's interesting; how long have you lived here?"
           }
         }
       },
@@ -803,14 +796,14 @@
           "ipa": "/kadaɾ/"
         },
         "meaning": {
-          "fa": "تا؛ به اندازهٔ",
-          "en": "up to; as much as"
+          "fa": "تا؛ در ne kadar: چقدر",
+          "en": "up to; with ne: how much or how long"
         },
         "example": {
-          "text": "Bu ilginç, burada ne kadar süredir yaşıyorsun?",
+          "text": "İlginç, ne kadar süredir burada yaşıyorsunuz?",
           "translation": {
-            "fa": "جالب است؛ چه مدت است اینجا زندگی می‌کنی؟",
-            "en": "That's interesting; how long have you been living here?"
+            "fa": "جالب است؛ چه مدت است اینجا زندگی می‌کنید؟",
+            "en": "That's interesting; how long have you lived here?"
           }
         }
       },
@@ -826,29 +819,29 @@
           "en": "for a period of time"
         },
         "example": {
-          "text": "Bu ilginç, burada ne kadar süredir yaşıyorsun?",
+          "text": "İlginç, ne kadar süredir burada yaşıyorsunuz?",
           "translation": {
-            "fa": "جالب است؛ چه مدت است اینجا زندگی می‌کنی؟",
-            "en": "That's interesting; how long have you been living here?"
+            "fa": "جالب است؛ چه مدت است اینجا زندگی می‌کنید؟",
+            "en": "That's interesting; how long have you lived here?"
           }
         }
       },
       {
         "id": "w025",
-        "text": "yaşıyorsun",
+        "text": "yaşıyorsunuz",
         "pronunciation": {
-          "faReading": "یاشاِیُرسون",
-          "ipa": "/jaʃɯjoɾsun/"
+          "faReading": "یاشاِیُرسونوز",
+          "ipa": "/jaʃɯjoɾsunuz/"
         },
         "meaning": {
-          "fa": "زندگی می‌کنی",
-          "en": "you live (informal)"
+          "fa": "زندگی می‌کنید",
+          "en": "you live (polite or plural)"
         },
         "example": {
-          "text": "Bu ilginç, burada ne kadar süredir yaşıyorsun?",
+          "text": "İlginç, ne kadar süredir burada yaşıyorsunuz?",
           "translation": {
-            "fa": "جالب است؛ چه مدت است اینجا زندگی می‌کنی؟",
-            "en": "That's interesting; how long have you been living here?"
+            "fa": "جالب است؛ چه مدت است اینجا زندگی می‌کنید؟",
+            "en": "That's interesting; how long have you lived here?"
           }
         }
       },
@@ -936,7 +929,7 @@
           "ipa": "/øndʒe/"
         },
         "meaning": {
-          "fa": "پیش؛ قبل",
+          "fa": "پیش؛ با گذشته: پیش، با bitmeden: پیش از",
           "en": "ago; before"
         },
         "example": {
@@ -991,11 +984,11 @@
         "id": "g01",
         "title": {
           "fa": "اجازه برای نشستن",
-          "en": "Asking permission to sit"
+          "en": "Permission to sit"
         },
         "explanation": {
-          "fa": "برای اجازه‌گرفتن بگو oturabilir miyim؟ miyim جدا نوشته می‌شود و دربارهٔ «من» می‌پرسد. lütfen oturun پاسخ مؤدبانهٔ «بفرمایید بنشینید» است.",
-          "en": "Ask permission with oturabilir miyim? The separate miyim asks about I. Lütfen oturun politely invites someone to sit."
+          "fa": "oturabilir miyim؟ درخواست اجازه برای خود گوینده است. miyim جدا نوشته می‌شود؛ oturun دعوت محترمانه به نشستن است.",
+          "en": "Oturabilir miyim? asks permission for the speaker. Miyim is separate; oturun politely invites the listener to sit."
         },
         "example": {
           "text": "Merhaba, burada oturabilir miyim?",
@@ -1049,11 +1042,11 @@
         "id": "g02",
         "title": {
           "fa": "اهل کجا هستید؟",
-          "en": "Asking where someone is from"
+          "en": "Where are you from?"
         },
         "explanation": {
-          "fa": "nereden یعنی از کجا و -siniz خطاب محترمانه است. در متن بعداً yaşıyorsun خودمانی می‌شود؛ این تغییر لحن را بی‌دلیل در گفت‌وگوی خودت تکرار نکن.",
-          "en": "Nereden means from where; -siniz is polite or plural. The source later switches to informal yaşıyorsun; keep a consistent register in your own conversation."
+          "fa": "nereden یعنی از کجا و -siniz خطاب محترمانه یا جمع است. yaşıyorsunuz در ادامه هم همان لحن محترمانه را نگه می‌دارد.",
+          "en": "Nereden means from where; -siniz is polite or plural address. Later yaşıyorsunuz maintains the same respectful register."
         },
         "example": {
           "text": "Ben Omid'im, neredensiniz?",
@@ -1106,23 +1099,23 @@
       {
         "id": "g03",
         "title": {
-          "fa": "گفتن شهر و معرفی اسم",
-          "en": "City origins and personal names"
+          "fa": "پسوند اهل یک شهر بودن",
+          "en": "Saying you are from a city"
         },
         "explanation": {
-          "fa": "برای اهل یک شهر بودن از -lı/-li و سپس پسوند شخص استفاده کن. پسوند اشتقاقی شهر با آپاستروف جدا نمی‌شود. Leila به واکه ختم می‌شود و برای «هستم» به y نیاز دارد.",
-          "en": "Use -lı/-li plus a personal ending for city origins. Do not separate this derivational suffix with an apostrophe. Vowel-final Leila needs linking y before I am."
+          "fa": "-lı/-li را به نام شهر وصل کن و بعد پسوند شخص را بیاور. این پسوند اشتقاقی با آپاستروف جدا نمی‌شود. پس از واکه در نام شخص، مانند Leila، برای «هستم» y پیوندی می‌آید.",
+          "en": "Attach derivational -lı/-li to a city name and then add a personal ending, without an apostrophe. A vowel-final personal name such as Leila takes linking y before I am."
         },
         "example": {
-          "text": "Şiraz'lıyım, şimdi burada yaşıyorum.",
+          "text": "Şirazlıyım, şimdi burada yaşıyorum.",
           "translation": {
             "fa": "اهل شیرازم؛ الان اینجا زندگی می‌کنم.",
             "en": "I'm from Shiraz; I live here now."
           }
         },
         "takeaway": {
-          "fa": "الگوی کاربردی: Şirazlıyım.",
-          "en": "Use: Şirazlıyım."
+          "fa": "الگوی کاربردی: Şirazlıyım. / İzmirliyim.",
+          "en": "Use: Şirazlıyım. / İzmirliyim."
         },
         "tables": [
           {
@@ -1147,31 +1140,19 @@
             "rows": [
               [
                 {
-                  "text": "Şiraz'lıyım"
+                  "text": "Şirazlıyım"
                 },
                 {
-                  "text": "Şirazlıyım."
+                  "text": "Şirazlıyım. / İzmirliyim."
                 },
                 {
-                  "fa": "اهل شیرازم.",
-                  "en": "I am from Shiraz."
+                  "fa": "اهل شیرازم. / اهل ازمیرم.",
+                  "en": "I am from Shiraz. / I am from İzmir."
                 }
               ],
               [
                 {
-                  "text": "İzmir'liyim"
-                },
-                {
-                  "text": "İzmirliyim."
-                },
-                {
-                  "fa": "اهل ازمیرم.",
-                  "en": "I am from İzmir."
-                }
-              ],
-              [
-                {
-                  "text": "Leila'ım"
+                  "text": "Leila'yım"
                 },
                 {
                   "text": "Leila'yım."
@@ -1192,14 +1173,14 @@
           "en": "Asking how long someone has lived somewhere"
         },
         "explanation": {
-          "fa": "ne kadar süredir یعنی «چه مدت است». با yaşıyorsun از زندگی‌ای می‌پرسی که هنوز ادامه دارد، نه فقط کاری که همین لحظه انجام می‌شود.",
-          "en": "Ne kadar süredir means for how long. With yaşıyorsun it asks about a continuing living situation, not merely a momentary action."
+          "fa": "ne kadar süredir مدت یک وضعیتِ ادامه‌دار را می‌پرسد. yaşıyorsunuz اینجا زندگی‌کردن در شهر تا امروز است، نه فقط لحظهٔ حاضر.",
+          "en": "Ne kadar süredir asks the duration of a continuing situation. Yaşıyorsunuz refers to living in the city up to now, not just a momentary action."
         },
         "example": {
-          "text": "Bu ilginç, burada ne kadar süredir yaşıyorsun?",
+          "text": "İlginç, ne kadar süredir burada yaşıyorsunuz?",
           "translation": {
-            "fa": "جالب است؛ چه مدت است اینجا زندگی می‌کنی؟",
-            "en": "That's interesting; how long have you been living here?"
+            "fa": "جالب است؛ چه مدت است اینجا زندگی می‌کنید؟",
+            "en": "That's interesting; how long have you lived here?"
           }
         },
         "takeaway": {
@@ -1229,7 +1210,7 @@
             "rows": [
               [
                 {
-                  "text": "ne kadar süredir yaşıyorsun"
+                  "text": "ne kadar süredir burada yaşıyorsunuz"
                 },
                 {
                   "text": "Ne kadar süredir burada yaşıyorsunuz?"
@@ -1250,8 +1231,8 @@
           "en": "Moving for work three years ago"
         },
         "explanation": {
-          "fa": "üç yıl önce یعنی سه سال پیش؛ بعد از عدد، yıl جمع نمی‌بندیم. taşındım کار تمام‌شدهٔ گذشته و iş için دلیل جابه‌جایی است.",
-          "en": "Üç yıl önce means three years ago; yıl stays singular after a number. Taşındım is a completed past move, and iş için gives its purpose."
+          "fa": "üç yıl önce یعنی سه سال پیش؛ بعد از عدد yıl جمع نمی‌بندیم. iş için هدف و taşındım جابه‌جاییِ تمام‌شده را نشان می‌دهد.",
+          "en": "Üç yıl önce means three years ago; yıl remains singular after a number. İş için gives the purpose and taşındım a completed move."
         },
         "example": {
           "text": "İş için üç yıl önce buraya taşındım.",
@@ -1411,10 +1392,10 @@
           "en": "Asks the duration of a continuing situation such as living in a city."
         },
         "example": {
-          "text": "Bu ilginç, burada ne kadar süredir yaşıyorsun?",
+          "text": "İlginç, ne kadar süredir burada yaşıyorsunuz?",
           "translation": {
-            "fa": "جالب است؛ چه مدت است اینجا زندگی می‌کنی؟",
-            "en": "That's interesting; how long have you been living here?"
+            "fa": "جالب است؛ چه مدت است اینجا زندگی می‌کنید؟",
+            "en": "That's interesting; how long have you lived here?"
           }
         }
       },
@@ -1492,8 +1473,8 @@
         "stage": "detail",
         "type": "multiple_choice",
         "prompt": {
-          "fa": "نام گویندگان متن چیست؟",
-          "en": "Who are the speakers in the actual text?"
+          "fa": "گویندگان این گفت‌وگو چه کسانی هستند؟",
+          "en": "Who are the speakers?"
         },
         "options": [
           {
@@ -1520,8 +1501,8 @@
         ],
         "correctOptionId": "o2",
         "explanation": {
-          "fa": "با وجود نام علی در عنوان فایل، خود متن لیلا و امید را معرفی می‌کند.",
-          "en": "Despite Ali in the filename, the dialogue introduces Leila and Omid."
+          "fa": "هر دو نامشان را در معرفی خود بیان می‌کنند.",
+          "en": "Both give their names in their introductions."
         },
         "evidenceTurnIds": [
           "t03",
@@ -1613,36 +1594,36 @@
         "stage": "review",
         "type": "multiple_choice",
         "prompt": {
-          "fa": "کدام پسوندگذاری برای اهل ازمیر بودن معیار است؟",
-          "en": "Which is the standard form for being from İzmir?"
+          "fa": "İzmirliyim دربارهٔ چه چیزی است؟",
+          "en": "What does İzmirliyim express?"
         },
         "options": [
           {
             "id": "o1",
             "text": {
-              "fa": "İzmirdeyim.",
-              "en": "İzmirdeyim."
+              "fa": "قصد سفر فردا",
+              "en": "An intention to travel tomorrow"
             }
           },
           {
             "id": "o2",
             "text": {
-              "fa": "İzmirliyim.",
-              "en": "İzmirliyim."
+              "fa": "خاستگاه فرد",
+              "en": "The person’s origin"
             }
           },
           {
             "id": "o3",
             "text": {
-              "fa": "İzmir'liyim.",
-              "en": "İzmir'liyim."
+              "fa": "محل حضور همین لحظه",
+              "en": "The person’s current location"
             }
           }
         ],
         "correctOptionId": "o2",
         "explanation": {
-          "fa": "پسوند اشتقاقی -li با آپاستروف از نام شهر جدا نمی‌شود؛ صورت منبع معیار نیست.",
-          "en": "Derivational -li is not separated from a city name by an apostrophe; the source form is nonstandard."
+          "fa": "پسوند -li همراه شناسهٔ شخص، اهل ازمیر بودن را می‌رساند.",
+          "en": "The suffix -li plus a personal ending expresses being from İzmir."
         },
         "evidenceTurnIds": [
           "t06"

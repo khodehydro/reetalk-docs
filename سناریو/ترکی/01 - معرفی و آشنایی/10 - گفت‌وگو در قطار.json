@@ -11,8 +11,8 @@
     "en": "A Conversation on the Train"
   },
   "objective": {
-    "fa": "هدف سفر هر نفر، مدت ادعاشده و تفاوت عادت با برنامهٔ امروز را بفهم و ابهام پیشنهاد آخر را تشخیص بده.",
-    "en": "Understand each travel purpose, the claimed duration, and habit versus today’s plan; recognize the ambiguity in the final offer."
+    "fa": "دلیل سفر هر نفر، مدت ادعاشده، عادت مطالعه و پیشنهاد امانت‌دادن کتاب را بفهم.",
+    "en": "Understand each person’s travel purpose, the claimed duration, reading habits, and the offer to lend a book."
   },
   "speakers": [
     {
@@ -30,10 +30,10 @@
     {
       "id": "t01",
       "speakerId": "sorayya",
-      "text": "Afedersiniz, Şaıraz'a giden trendeki bu koltuk boş mu?",
+      "text": "Afedersiniz, Şiraz'a giden trendeki bu koltuk boş mu?",
       "translation": {
-        "fa": "ببخشید، این صندلی در قطار عازم شیراز خالی است؟ [نام شهر در منبع غلط تایپ شده]",
-        "en": "Excuse me, is this seat on the train to Shiraz free? [The city name is mistyped in the source.]"
+        "fa": "ببخشید، این صندلی در قطار عازم شیراز خالی است؟",
+        "en": "Excuse me, is this seat on the train to Shiraz free?"
       },
       "tokens": [
         {
@@ -44,10 +44,10 @@
           }
         },
         {
-          "surface": "Şaıraz'a",
+          "surface": "Şiraz'a",
           "gloss": {
-            "fa": "به شیراز؛ نام شهر غلط تایپ شده",
-            "en": "to Shiraz; mistyped city name"
+            "fa": "به شیراز",
+            "en": "to Shiraz"
           }
         },
         {
@@ -97,24 +97,24 @@
     {
       "id": "t02",
       "speakerId": "behnam",
-      "text": "Hayır, boştur, lütfen oturun.",
+      "text": "Evet, boş, lütfen oturun.",
       "translation": {
-        "fa": "نه، خالی است؛ بفرمایید بنشینید. [پاسخ منبع از نظر منطقی ناسازگار است]",
-        "en": "No, it's free; please sit down. [The source reply is logically inconsistent.]"
+        "fa": "بله، خالی است؛ بفرمایید بنشینید.",
+        "en": "Yes, it's free; please sit down."
       },
       "tokens": [
         {
-          "surface": "Hayır,",
+          "surface": "Evet,",
           "gloss": {
-            "fa": "نه",
-            "en": "no"
+            "fa": "بله",
+            "en": "yes"
           }
         },
         {
-          "surface": "boştur,",
+          "surface": "boş,",
           "gloss": {
-            "fa": "خالی است",
-            "en": "is empty; is free"
+            "fa": "خالی",
+            "en": "empty; free"
           }
         },
         {
@@ -136,7 +136,7 @@
     {
       "id": "t03",
       "speakerId": "sorayya",
-      "text": "Çok teşekkür ederim, ailemi ziyaret için Şaıraz'a gidiyorum.",
+      "text": "Çok teşekkür ederim, ailemi ziyaret etmek için Şiraz'a gidiyorum.",
       "translation": {
         "fa": "خیلی متشکرم؛ برای دیدن خانواده‌ام به شیراز می‌روم.",
         "en": "Thank you very much; I'm going to Shiraz to visit my family."
@@ -178,6 +178,13 @@
           }
         },
         {
+          "surface": "etmek",
+          "gloss": {
+            "fa": "کردن؛ فعل کمکی ترکیب",
+            "en": "to do (compound verb auxiliary)"
+          }
+        },
+        {
           "surface": "için",
           "gloss": {
             "fa": "برای؛ به‌خاطر",
@@ -185,10 +192,10 @@
           }
         },
         {
-          "surface": "Şaıraz'a",
+          "surface": "Şiraz'a",
           "gloss": {
-            "fa": "به شیراز؛ نام شهر غلط تایپ شده",
-            "en": "to Shiraz; mistyped city name"
+            "fa": "به شیراز",
+            "en": "to Shiraz"
           }
         },
         {
@@ -203,10 +210,10 @@
     {
       "id": "t04",
       "speakerId": "behnam",
-      "text": "Ben de oradayım, yarın sabah bir iş toplantım var.",
+      "text": "Ben de oraya gidiyorum, yarın sabah bir iş toplantım var.",
       "translation": {
-        "fa": "من هم آنجا هستم؛ فردا صبح یک جلسهٔ کاری دارم. [منبع «آن‌جا هستم» می‌گوید، نه «به آن‌جا می‌روم»]",
-        "en": "I'm there too; I have a business meeting tomorrow morning. [The source says “I'm there,” not “I'm going there.”]"
+        "fa": "من هم به آنجا می‌روم؛ فردا صبح یک جلسهٔ کاری دارم.",
+        "en": "I'm going there too; I have a business meeting tomorrow morning."
       },
       "tokens": [
         {
@@ -224,10 +231,17 @@
           }
         },
         {
-          "surface": "oradayım,",
+          "surface": "oraya",
           "gloss": {
-            "fa": "آنجا هستم",
-            "en": "I am there"
+            "fa": "به آنجا",
+            "en": "to there"
+          }
+        },
+        {
+          "surface": "gidiyorum,",
+          "gloss": {
+            "fa": "می‌روم",
+            "en": "I am going"
           }
         },
         {
@@ -277,31 +291,17 @@
     {
       "id": "t05",
       "speakerId": "sorayya",
-      "text": "Tebriz'den Şaıraz'a varmak ne kadar sürer?",
+      "text": "Yolculuk ne kadar sürer?",
       "translation": {
-        "fa": "رسیدن از تبریز به شیراز چقدر طول می‌کشد؟",
-        "en": "How long does it take to get from Tabriz to Shiraz?"
+        "fa": "سفر چقدر طول می‌کشد؟",
+        "en": "How long does the journey take?"
       },
       "tokens": [
         {
-          "surface": "Tebriz'den",
+          "surface": "Yolculuk",
           "gloss": {
-            "fa": "از تبریز",
-            "en": "from Tabriz"
-          }
-        },
-        {
-          "surface": "Şaıraz'a",
-          "gloss": {
-            "fa": "به شیراز؛ نام شهر غلط تایپ شده",
-            "en": "to Shiraz; mistyped city name"
-          }
-        },
-        {
-          "surface": "varmak",
-          "gloss": {
-            "fa": "رسیدن",
-            "en": "to arrive"
+            "fa": "سفر",
+            "en": "journey"
           }
         },
         {
@@ -314,8 +314,8 @@
         {
           "surface": "kadar",
           "gloss": {
-            "fa": "تا؛ به اندازهٔ",
-            "en": "up to; as much as"
+            "fa": "تا؛ در ne kadar: چقدر",
+            "en": "up to; with ne: how much or how long"
           }
         },
         {
@@ -330,7 +330,7 @@
     {
       "id": "t06",
       "speakerId": "behnam",
-      "text": "Bu express trenle yaklaşık altı saat sürer.",
+      "text": "Bu ekspres trenle yaklaşık altı saat sürer.",
       "translation": {
         "fa": "با این قطار سریع حدود شش ساعت طول می‌کشد.",
         "en": "It takes about six hours on this express train."
@@ -344,10 +344,10 @@
           }
         },
         {
-          "surface": "express",
+          "surface": "ekspres",
           "gloss": {
-            "fa": "سریع؛ املای معیار: ekspres",
-            "en": "express; standard Turkish: ekspres"
+            "fa": "سریع؛ اکسپرس",
+            "en": "express"
           }
         },
         {
@@ -450,31 +450,31 @@
     {
       "id": "t08",
       "speakerId": "behnam",
-      "text": "Genelde bilgisayar üzerinden çalışıyorum, ama bugün dinlenip manzaraya bakacağım.",
+      "text": "Ben genelde bilgisayarda çalışıyorum, ama bugün dinlenip manzaraya bakacağım. Siz ne tür kitaplar okuyorsunuz?",
       "translation": {
-        "fa": "معمولاً با رایانه کار می‌کنم، اما امروز استراحت می‌کنم و منظره را تماشا خواهم کرد.",
-        "en": "I usually work on a computer, but today I'll rest and look at the scenery."
+        "fa": "من معمولاً با رایانه کار می‌کنم، اما امروز استراحت می‌کنم و منظره را تماشا خواهم کرد. شما چه نوع کتاب‌هایی می‌خوانید؟",
+        "en": "I usually work on a computer, but today I'll rest and look at the scenery. What kinds of books do you read?"
       },
       "tokens": [
         {
-          "surface": "Genelde",
+          "surface": "Ben",
+          "gloss": {
+            "fa": "من",
+            "en": "I"
+          }
+        },
+        {
+          "surface": "genelde",
           "gloss": {
             "fa": "معمولاً",
             "en": "usually"
           }
         },
         {
-          "surface": "bilgisayar",
+          "surface": "bilgisayarda",
           "gloss": {
-            "fa": "رایانه",
-            "en": "computer"
-          }
-        },
-        {
-          "surface": "üzerinden",
-          "gloss": {
-            "fa": "از طریق",
-            "en": "via; through"
+            "fa": "با رایانه؛ در رایانه",
+            "en": "on a computer"
           }
         },
         {
@@ -518,30 +518,19 @@
             "fa": "نگاه خواهم کرد",
             "en": "I will look"
           }
-        }
-      ]
-    },
-    {
-      "id": "t09",
-      "speakerId": "sorayya",
-      "text": "Yolda hangi tür kitaplar okuyorsunuz?",
-      "translation": {
-        "fa": "در راه چه نوع کتاب‌هایی می‌خوانید؟",
-        "en": "What kinds of books do you read while traveling?"
-      },
-      "tokens": [
+        },
         {
-          "surface": "Yolda",
+          "surface": "Siz",
           "gloss": {
-            "fa": "در راه",
-            "en": "on the way"
+            "fa": "شما",
+            "en": "you (polite or plural)"
           }
         },
         {
-          "surface": "hangi",
+          "surface": "ne",
           "gloss": {
-            "fa": "کدام؛ چه",
-            "en": "which; what"
+            "fa": "چه",
+            "en": "what"
           }
         },
         {
@@ -554,8 +543,8 @@
         {
           "surface": "kitaplar",
           "gloss": {
-            "fa": "کتاب‌ها؛ پس از «چه نوع»",
-            "en": "books; after what kind of"
+            "fa": "کتاب‌ها",
+            "en": "books"
           }
         },
         {
@@ -568,19 +557,72 @@
       ]
     },
     {
+      "id": "t09",
+      "speakerId": "sorayya",
+      "text": "Genelde roman okuyorum. Peki ya siz?",
+      "translation": {
+        "fa": "معمولاً رمان می‌خوانم. شما چطور؟",
+        "en": "I usually read novels. What about you?"
+      },
+      "tokens": [
+        {
+          "surface": "Genelde",
+          "gloss": {
+            "fa": "معمولاً",
+            "en": "usually"
+          }
+        },
+        {
+          "surface": "roman",
+          "gloss": {
+            "fa": "رمان؛ کتاب داستان بلند",
+            "en": "novel"
+          }
+        },
+        {
+          "surface": "okuyorum.",
+          "gloss": {
+            "fa": "می‌خوانم",
+            "en": "I read"
+          }
+        },
+        {
+          "surface": "Peki",
+          "gloss": {
+            "fa": "خب؛ در peki ya siz: شما چطور؟",
+            "en": "well; in peki ya siz: what about you?"
+          }
+        },
+        {
+          "surface": "ya",
+          "gloss": {
+            "fa": "پس ... چطور؟",
+            "en": "what about?"
+          }
+        },
+        {
+          "surface": "siz?",
+          "gloss": {
+            "fa": "شما",
+            "en": "you (polite or plural)"
+          }
+        }
+      ]
+    },
+    {
       "id": "t10",
       "speakerId": "behnam",
-      "text": "Tarih kitapları okuyorum, uzun yolculuku kısaltıyorlar.",
+      "text": "Tarih kitapları okuyorum, uzun yolculukları daha keyifli hâle getiriyorlar.",
       "translation": {
-        "fa": "کتاب‌های تاریخ می‌خوانم؛ سفر طولانی را کوتاه‌تر می‌کنند. [پسوند منبع غلط است]",
-        "en": "I read history books; they make a long journey shorter. [The source suffix is faulty.]"
+        "fa": "کتاب‌های تاریخ می‌خوانم؛ سفرهای طولانی را لذت‌بخش‌تر می‌کنند.",
+        "en": "I read history books; they make long journeys more enjoyable."
       },
       "tokens": [
         {
           "surface": "Tarih",
           "gloss": {
-            "fa": "تاریخ",
-            "en": "history"
+            "fa": "تاریخ؛ زمینهٔ کتاب‌ها",
+            "en": "history; the subject of the books"
           }
         },
         {
@@ -605,17 +647,38 @@
           }
         },
         {
-          "surface": "yolculuku",
+          "surface": "yolculukları",
           "gloss": {
-            "fa": "سفر را؛ پسوند معیوب [صورت نامعیار منبع؛ معیار در این بافت: yolculuğu]",
-            "en": "the journey (object); faulty suffix [Nonstandard source form; use in this context: yolculuğu]"
+            "fa": "سفرها را",
+            "en": "journeys (object)"
           }
         },
         {
-          "surface": "kısaltıyorlar.",
+          "surface": "daha",
           "gloss": {
-            "fa": "کوتاه‌تر می‌کنند",
-            "en": "they shorten"
+            "fa": "بیشتر؛ با önce: قبلاً",
+            "en": "more; with önce: before"
+          }
+        },
+        {
+          "surface": "keyifli",
+          "gloss": {
+            "fa": "لذت‌بخش",
+            "en": "enjoyable"
+          }
+        },
+        {
+          "surface": "hâle",
+          "gloss": {
+            "fa": "به حالت؛ با getirmek: تبدیل‌کردن",
+            "en": "into a state (with getirmek)"
+          }
+        },
+        {
+          "surface": "getiriyorlar.",
+          "gloss": {
+            "fa": "می‌کنند؛ در hâle getirmek: به وضعی تبدیل‌کردن",
+            "en": "they make; with hâle: bring into a state"
           }
         }
       ]
@@ -623,21 +686,14 @@
     {
       "id": "t11",
       "speakerId": "sorayya",
-      "text": "Bu güzel bir fikir, belki sonraki sefer tarih kitabı denerim.",
+      "text": "Güzel bir fikir, belki sonraki sefer bir tarih kitabı okurum.",
       "translation": {
-        "fa": "فکر خوبی است؛ شاید دفعهٔ بعد کتاب تاریخی امتحان کنم.",
-        "en": "That's a nice idea; perhaps I'll try a history book next time."
+        "fa": "فکر خوبی است؛ شاید دفعهٔ بعد یک کتاب تاریخ بخوانم.",
+        "en": "Nice idea; perhaps I'll read a history book next time."
       },
       "tokens": [
         {
-          "surface": "Bu",
-          "gloss": {
-            "fa": "این",
-            "en": "this"
-          }
-        },
-        {
-          "surface": "güzel",
+          "surface": "Güzel",
           "gloss": {
             "fa": "خوب؛ زیبا",
             "en": "nice; beautiful"
@@ -679,10 +735,17 @@
           }
         },
         {
+          "surface": "bir",
+          "gloss": {
+            "fa": "یک",
+            "en": "a; one"
+          }
+        },
+        {
           "surface": "tarih",
           "gloss": {
-            "fa": "تاریخ",
-            "en": "history"
+            "fa": "تاریخ؛ زمینهٔ کتاب‌ها",
+            "en": "history; the subject of the books"
           }
         },
         {
@@ -693,10 +756,10 @@
           }
         },
         {
-          "surface": "denerim.",
+          "surface": "okurum.",
           "gloss": {
-            "fa": "امتحان می‌کنم",
-            "en": "I will try"
+            "fa": "می‌خوانم؛ اینجا قصد آینده",
+            "en": "I will read (intention here)"
           }
         }
       ]
@@ -704,31 +767,52 @@
     {
       "id": "t12",
       "speakerId": "behnam",
-      "text": "Istiyorsanız ödev ederim, çantamda güzel bir kitab var.",
+      "text": "İsterseniz size bir kitap ödünç verebilirim, çantamda güzel bir kitap var.",
       "translation": {
-        "fa": "اگر بخواهید، تکلیف می‌کنم؛ در کیفم کتاب خوبی هست. [ödev ederim نادرست است؛ احتمالاً منظور امانت‌دادن است]",
-        "en": "If you want, I “do homework”; I have a nice book in my bag. [Ödev ederim is malformed; lending a book is a likely intention.]"
+        "fa": "اگر بخواهید، می‌توانم کتابی به شما امانت بدهم؛ در کیفم کتاب خوبی هست.",
+        "en": "If you'd like, I can lend you a book; I have a nice book in my bag."
       },
       "tokens": [
         {
-          "surface": "Istiyorsanız",
+          "surface": "İsterseniz",
           "gloss": {
-            "fa": "اگر بخواهید؛ املای منبع با I آغاز شده [صورت نامعیار منبع؛ معیار در این بافت: İstiyorsanız]",
-            "en": "if you want; source incorrectly starts with I [Nonstandard source form; use in this context: İstiyorsanız]"
+            "fa": "اگر بخواهید",
+            "en": "if you would like"
           }
         },
         {
-          "surface": "ödev",
+          "surface": "size",
           "gloss": {
-            "fa": "تکلیف؛ اینجا نامربوط",
-            "en": "homework; incongruous here"
+            "fa": "به شما؛ برای شما",
+            "en": "to you"
           }
         },
         {
-          "surface": "ederim,",
+          "surface": "bir",
           "gloss": {
-            "fa": "می‌کنم؛ در تشکر یا پاسخ آن",
-            "en": "I do (in thanking or responding)"
+            "fa": "یک",
+            "en": "a; one"
+          }
+        },
+        {
+          "surface": "kitap",
+          "gloss": {
+            "fa": "کتاب",
+            "en": "book"
+          }
+        },
+        {
+          "surface": "ödünç",
+          "gloss": {
+            "fa": "به امانت",
+            "en": "on loan"
+          }
+        },
+        {
+          "surface": "verebilirim,",
+          "gloss": {
+            "fa": "می‌توانم بدهم؛ با ödünç: امانت بدهم",
+            "en": "I can give; with ödünç: I can lend"
           }
         },
         {
@@ -753,10 +837,10 @@
           }
         },
         {
-          "surface": "kitab",
+          "surface": "kitap",
           "gloss": {
-            "fa": "کتاب؛ املای معیار: kitap",
-            "en": "book; standard spelling: kitap"
+            "fa": "کتاب",
+            "en": "book"
           }
         },
         {
@@ -783,29 +867,29 @@
           "en": "excuse me"
         },
         "example": {
-          "text": "Afedersiniz, Şaıraz'a giden trendeki bu koltuk boş mu?",
+          "text": "Afedersiniz, Şiraz'a giden trendeki bu koltuk boş mu?",
           "translation": {
-            "fa": "ببخشید، این صندلی در قطار عازم شیراز خالی است؟ [نام شهر در منبع غلط تایپ شده]",
-            "en": "Excuse me, is this seat on the train to Shiraz free? [The city name is mistyped in the source.]"
+            "fa": "ببخشید، این صندلی در قطار عازم شیراز خالی است؟",
+            "en": "Excuse me, is this seat on the train to Shiraz free?"
           }
         }
       },
       {
         "id": "w002",
-        "text": "şaıraz'a",
+        "text": "şiraz'a",
         "pronunciation": {
-          "faReading": "شااِرازا",
-          "ipa": "/ʃaɯɾaza/"
+          "faReading": "شیرازا",
+          "ipa": "/ʃiɾaza/"
         },
         "meaning": {
-          "fa": "به شیراز؛ نام شهر غلط تایپ شده",
-          "en": "to Shiraz; mistyped city name"
+          "fa": "به شیراز",
+          "en": "to Shiraz"
         },
         "example": {
-          "text": "Afedersiniz, Şaıraz'a giden trendeki bu koltuk boş mu?",
+          "text": "Afedersiniz, Şiraz'a giden trendeki bu koltuk boş mu?",
           "translation": {
-            "fa": "ببخشید، این صندلی در قطار عازم شیراز خالی است؟ [نام شهر در منبع غلط تایپ شده]",
-            "en": "Excuse me, is this seat on the train to Shiraz free? [The city name is mistyped in the source.]"
+            "fa": "ببخشید، این صندلی در قطار عازم شیراز خالی است؟",
+            "en": "Excuse me, is this seat on the train to Shiraz free?"
           }
         }
       },
@@ -821,10 +905,10 @@
           "en": "going to"
         },
         "example": {
-          "text": "Afedersiniz, Şaıraz'a giden trendeki bu koltuk boş mu?",
+          "text": "Afedersiniz, Şiraz'a giden trendeki bu koltuk boş mu?",
           "translation": {
-            "fa": "ببخشید، این صندلی در قطار عازم شیراز خالی است؟ [نام شهر در منبع غلط تایپ شده]",
-            "en": "Excuse me, is this seat on the train to Shiraz free? [The city name is mistyped in the source.]"
+            "fa": "ببخشید، این صندلی در قطار عازم شیراز خالی است؟",
+            "en": "Excuse me, is this seat on the train to Shiraz free?"
           }
         }
       },
@@ -840,10 +924,10 @@
           "en": "on the train"
         },
         "example": {
-          "text": "Afedersiniz, Şaıraz'a giden trendeki bu koltuk boş mu?",
+          "text": "Afedersiniz, Şiraz'a giden trendeki bu koltuk boş mu?",
           "translation": {
-            "fa": "ببخشید، این صندلی در قطار عازم شیراز خالی است؟ [نام شهر در منبع غلط تایپ شده]",
-            "en": "Excuse me, is this seat on the train to Shiraz free? [The city name is mistyped in the source.]"
+            "fa": "ببخشید، این صندلی در قطار عازم شیراز خالی است؟",
+            "en": "Excuse me, is this seat on the train to Shiraz free?"
           }
         }
       },
@@ -859,10 +943,10 @@
           "en": "this"
         },
         "example": {
-          "text": "Afedersiniz, Şaıraz'a giden trendeki bu koltuk boş mu?",
+          "text": "Afedersiniz, Şiraz'a giden trendeki bu koltuk boş mu?",
           "translation": {
-            "fa": "ببخشید، این صندلی در قطار عازم شیراز خالی است؟ [نام شهر در منبع غلط تایپ شده]",
-            "en": "Excuse me, is this seat on the train to Shiraz free? [The city name is mistyped in the source.]"
+            "fa": "ببخشید، این صندلی در قطار عازم شیراز خالی است؟",
+            "en": "Excuse me, is this seat on the train to Shiraz free?"
           }
         }
       },
@@ -878,10 +962,10 @@
           "en": "seat"
         },
         "example": {
-          "text": "Afedersiniz, Şaıraz'a giden trendeki bu koltuk boş mu?",
+          "text": "Afedersiniz, Şiraz'a giden trendeki bu koltuk boş mu?",
           "translation": {
-            "fa": "ببخشید، این صندلی در قطار عازم شیراز خالی است؟ [نام شهر در منبع غلط تایپ شده]",
-            "en": "Excuse me, is this seat on the train to Shiraz free? [The city name is mistyped in the source.]"
+            "fa": "ببخشید، این صندلی در قطار عازم شیراز خالی است؟",
+            "en": "Excuse me, is this seat on the train to Shiraz free?"
           }
         }
       },
@@ -897,10 +981,10 @@
           "en": "empty; free"
         },
         "example": {
-          "text": "Afedersiniz, Şaıraz'a giden trendeki bu koltuk boş mu?",
+          "text": "Afedersiniz, Şiraz'a giden trendeki bu koltuk boş mu?",
           "translation": {
-            "fa": "ببخشید، این صندلی در قطار عازم شیراز خالی است؟ [نام شهر در منبع غلط تایپ شده]",
-            "en": "Excuse me, is this seat on the train to Shiraz free? [The city name is mistyped in the source.]"
+            "fa": "ببخشید، این صندلی در قطار عازم شیراز خالی است؟",
+            "en": "Excuse me, is this seat on the train to Shiraz free?"
           }
         }
       },
@@ -916,53 +1000,34 @@
           "en": "question particle"
         },
         "example": {
-          "text": "Afedersiniz, Şaıraz'a giden trendeki bu koltuk boş mu?",
+          "text": "Afedersiniz, Şiraz'a giden trendeki bu koltuk boş mu?",
           "translation": {
-            "fa": "ببخشید، این صندلی در قطار عازم شیراز خالی است؟ [نام شهر در منبع غلط تایپ شده]",
-            "en": "Excuse me, is this seat on the train to Shiraz free? [The city name is mistyped in the source.]"
+            "fa": "ببخشید، این صندلی در قطار عازم شیراز خالی است؟",
+            "en": "Excuse me, is this seat on the train to Shiraz free?"
           }
         }
       },
       {
         "id": "w009",
-        "text": "hayır",
+        "text": "evet",
         "pronunciation": {
-          "faReading": "هایاِر",
-          "ipa": "/hajɯɾ/"
+          "faReading": "اِوِت",
+          "ipa": "/evet/"
         },
         "meaning": {
-          "fa": "نه",
-          "en": "no"
+          "fa": "بله",
+          "en": "yes"
         },
         "example": {
-          "text": "Hayır, boştur, lütfen oturun.",
+          "text": "Evet, boş, lütfen oturun.",
           "translation": {
-            "fa": "نه، خالی است؛ بفرمایید بنشینید. [پاسخ منبع از نظر منطقی ناسازگار است]",
-            "en": "No, it's free; please sit down. [The source reply is logically inconsistent.]"
+            "fa": "بله، خالی است؛ بفرمایید بنشینید.",
+            "en": "Yes, it's free; please sit down."
           }
         }
       },
       {
         "id": "w010",
-        "text": "boştur",
-        "pronunciation": {
-          "faReading": "بُشتور",
-          "ipa": "/boʃtuɾ/"
-        },
-        "meaning": {
-          "fa": "خالی است",
-          "en": "is empty; is free"
-        },
-        "example": {
-          "text": "Hayır, boştur, lütfen oturun.",
-          "translation": {
-            "fa": "نه، خالی است؛ بفرمایید بنشینید. [پاسخ منبع از نظر منطقی ناسازگار است]",
-            "en": "No, it's free; please sit down. [The source reply is logically inconsistent.]"
-          }
-        }
-      },
-      {
-        "id": "w011",
         "text": "lütfen",
         "pronunciation": {
           "faReading": "لوْتفِن",
@@ -973,15 +1038,15 @@
           "en": "please"
         },
         "example": {
-          "text": "Hayır, boştur, lütfen oturun.",
+          "text": "Evet, boş, lütfen oturun.",
           "translation": {
-            "fa": "نه، خالی است؛ بفرمایید بنشینید. [پاسخ منبع از نظر منطقی ناسازگار است]",
-            "en": "No, it's free; please sit down. [The source reply is logically inconsistent.]"
+            "fa": "بله، خالی است؛ بفرمایید بنشینید.",
+            "en": "Yes, it's free; please sit down."
           }
         }
       },
       {
-        "id": "w012",
+        "id": "w011",
         "text": "oturun",
         "pronunciation": {
           "faReading": "اُتورون",
@@ -992,15 +1057,15 @@
           "en": "please sit"
         },
         "example": {
-          "text": "Hayır, boştur, lütfen oturun.",
+          "text": "Evet, boş, lütfen oturun.",
           "translation": {
-            "fa": "نه، خالی است؛ بفرمایید بنشینید. [پاسخ منبع از نظر منطقی ناسازگار است]",
-            "en": "No, it's free; please sit down. [The source reply is logically inconsistent.]"
+            "fa": "بله، خالی است؛ بفرمایید بنشینید.",
+            "en": "Yes, it's free; please sit down."
           }
         }
       },
       {
-        "id": "w013",
+        "id": "w012",
         "text": "çok",
         "pronunciation": {
           "faReading": "چُک",
@@ -1011,7 +1076,7 @@
           "en": "very; much"
         },
         "example": {
-          "text": "Çok teşekkür ederim, ailemi ziyaret için Şaıraz'a gidiyorum.",
+          "text": "Çok teşekkür ederim, ailemi ziyaret etmek için Şiraz'a gidiyorum.",
           "translation": {
             "fa": "خیلی متشکرم؛ برای دیدن خانواده‌ام به شیراز می‌روم.",
             "en": "Thank you very much; I'm going to Shiraz to visit my family."
@@ -1019,7 +1084,7 @@
         }
       },
       {
-        "id": "w014",
+        "id": "w013",
         "text": "teşekkür",
         "pronunciation": {
           "faReading": "تِشِکّوْر",
@@ -1030,7 +1095,7 @@
           "en": "thanks (with etmek)"
         },
         "example": {
-          "text": "Çok teşekkür ederim, ailemi ziyaret için Şaıraz'a gidiyorum.",
+          "text": "Çok teşekkür ederim, ailemi ziyaret etmek için Şiraz'a gidiyorum.",
           "translation": {
             "fa": "خیلی متشکرم؛ برای دیدن خانواده‌ام به شیراز می‌روم.",
             "en": "Thank you very much; I'm going to Shiraz to visit my family."
@@ -1038,7 +1103,7 @@
         }
       },
       {
-        "id": "w015",
+        "id": "w014",
         "text": "ederim",
         "pronunciation": {
           "faReading": "اِدِریم",
@@ -1049,7 +1114,7 @@
           "en": "I do (in thanking or responding)"
         },
         "example": {
-          "text": "Çok teşekkür ederim, ailemi ziyaret için Şaıraz'a gidiyorum.",
+          "text": "Çok teşekkür ederim, ailemi ziyaret etmek için Şiraz'a gidiyorum.",
           "translation": {
             "fa": "خیلی متشکرم؛ برای دیدن خانواده‌ام به شیراز می‌روم.",
             "en": "Thank you very much; I'm going to Shiraz to visit my family."
@@ -1057,7 +1122,7 @@
         }
       },
       {
-        "id": "w016",
+        "id": "w015",
         "text": "ailemi",
         "pronunciation": {
           "faReading": "ایلِمی",
@@ -1068,7 +1133,7 @@
           "en": "my family (object)"
         },
         "example": {
-          "text": "Çok teşekkür ederim, ailemi ziyaret için Şaıraz'a gidiyorum.",
+          "text": "Çok teşekkür ederim, ailemi ziyaret etmek için Şiraz'a gidiyorum.",
           "translation": {
             "fa": "خیلی متشکرم؛ برای دیدن خانواده‌ام به شیراز می‌روم.",
             "en": "Thank you very much; I'm going to Shiraz to visit my family."
@@ -1076,7 +1141,7 @@
         }
       },
       {
-        "id": "w017",
+        "id": "w016",
         "text": "ziyaret",
         "pronunciation": {
           "faReading": "زییارِت",
@@ -1087,7 +1152,26 @@
           "en": "visit"
         },
         "example": {
-          "text": "Çok teşekkür ederim, ailemi ziyaret için Şaıraz'a gidiyorum.",
+          "text": "Çok teşekkür ederim, ailemi ziyaret etmek için Şiraz'a gidiyorum.",
+          "translation": {
+            "fa": "خیلی متشکرم؛ برای دیدن خانواده‌ام به شیراز می‌روم.",
+            "en": "Thank you very much; I'm going to Shiraz to visit my family."
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "etmek",
+        "pronunciation": {
+          "faReading": "اِتمِک",
+          "ipa": "/etmek/"
+        },
+        "meaning": {
+          "fa": "کردن؛ فعل کمکی ترکیب",
+          "en": "to do (compound verb auxiliary)"
+        },
+        "example": {
+          "text": "Çok teşekkür ederim, ailemi ziyaret etmek için Şiraz'a gidiyorum.",
           "translation": {
             "fa": "خیلی متشکرم؛ برای دیدن خانواده‌ام به شیراز می‌روم.",
             "en": "Thank you very much; I'm going to Shiraz to visit my family."
@@ -1106,7 +1190,7 @@
           "en": "for; because of"
         },
         "example": {
-          "text": "Çok teşekkür ederim, ailemi ziyaret için Şaıraz'a gidiyorum.",
+          "text": "Çok teşekkür ederim, ailemi ziyaret etmek için Şiraz'a gidiyorum.",
           "translation": {
             "fa": "خیلی متشکرم؛ برای دیدن خانواده‌ام به شیراز می‌روم.",
             "en": "Thank you very much; I'm going to Shiraz to visit my family."
@@ -1125,7 +1209,7 @@
           "en": "I am going"
         },
         "example": {
-          "text": "Çok teşekkür ederim, ailemi ziyaret için Şaıraz'a gidiyorum.",
+          "text": "Çok teşekkür ederim, ailemi ziyaret etmek için Şiraz'a gidiyorum.",
           "translation": {
             "fa": "خیلی متشکرم؛ برای دیدن خانواده‌ام به شیراز می‌روم.",
             "en": "Thank you very much; I'm going to Shiraz to visit my family."
@@ -1144,10 +1228,10 @@
           "en": "I"
         },
         "example": {
-          "text": "Ben de oradayım, yarın sabah bir iş toplantım var.",
+          "text": "Ben de oraya gidiyorum, yarın sabah bir iş toplantım var.",
           "translation": {
-            "fa": "من هم آنجا هستم؛ فردا صبح یک جلسهٔ کاری دارم. [منبع «آن‌جا هستم» می‌گوید، نه «به آن‌جا می‌روم»]",
-            "en": "I'm there too; I have a business meeting tomorrow morning. [The source says “I'm there,” not “I'm going there.”]"
+            "fa": "من هم به آنجا می‌روم؛ فردا صبح یک جلسهٔ کاری دارم.",
+            "en": "I'm going there too; I have a business meeting tomorrow morning."
           }
         }
       },
@@ -1163,29 +1247,29 @@
           "en": "also; too"
         },
         "example": {
-          "text": "Ben de oradayım, yarın sabah bir iş toplantım var.",
+          "text": "Ben de oraya gidiyorum, yarın sabah bir iş toplantım var.",
           "translation": {
-            "fa": "من هم آنجا هستم؛ فردا صبح یک جلسهٔ کاری دارم. [منبع «آن‌جا هستم» می‌گوید، نه «به آن‌جا می‌روم»]",
-            "en": "I'm there too; I have a business meeting tomorrow morning. [The source says “I'm there,” not “I'm going there.”]"
+            "fa": "من هم به آنجا می‌روم؛ فردا صبح یک جلسهٔ کاری دارم.",
+            "en": "I'm going there too; I have a business meeting tomorrow morning."
           }
         }
       },
       {
         "id": "w022",
-        "text": "oradayım",
+        "text": "oraya",
         "pronunciation": {
-          "faReading": "اُرادایاِم",
-          "ipa": "/oɾadajɯm/"
+          "faReading": "اُرایا",
+          "ipa": "/oɾaja/"
         },
         "meaning": {
-          "fa": "آنجا هستم",
-          "en": "I am there"
+          "fa": "به آنجا",
+          "en": "to there"
         },
         "example": {
-          "text": "Ben de oradayım, yarın sabah bir iş toplantım var.",
+          "text": "Ben de oraya gidiyorum, yarın sabah bir iş toplantım var.",
           "translation": {
-            "fa": "من هم آنجا هستم؛ فردا صبح یک جلسهٔ کاری دارم. [منبع «آن‌جا هستم» می‌گوید، نه «به آن‌جا می‌روم»]",
-            "en": "I'm there too; I have a business meeting tomorrow morning. [The source says “I'm there,” not “I'm going there.”]"
+            "fa": "من هم به آنجا می‌روم؛ فردا صبح یک جلسهٔ کاری دارم.",
+            "en": "I'm going there too; I have a business meeting tomorrow morning."
           }
         }
       },
@@ -1201,10 +1285,10 @@
           "en": "tomorrow"
         },
         "example": {
-          "text": "Ben de oradayım, yarın sabah bir iş toplantım var.",
+          "text": "Ben de oraya gidiyorum, yarın sabah bir iş toplantım var.",
           "translation": {
-            "fa": "من هم آنجا هستم؛ فردا صبح یک جلسهٔ کاری دارم. [منبع «آن‌جا هستم» می‌گوید، نه «به آن‌جا می‌روم»]",
-            "en": "I'm there too; I have a business meeting tomorrow morning. [The source says “I'm there,” not “I'm going there.”]"
+            "fa": "من هم به آنجا می‌روم؛ فردا صبح یک جلسهٔ کاری دارم.",
+            "en": "I'm going there too; I have a business meeting tomorrow morning."
           }
         }
       },
@@ -1220,10 +1304,10 @@
           "en": "morning"
         },
         "example": {
-          "text": "Ben de oradayım, yarın sabah bir iş toplantım var.",
+          "text": "Ben de oraya gidiyorum, yarın sabah bir iş toplantım var.",
           "translation": {
-            "fa": "من هم آنجا هستم؛ فردا صبح یک جلسهٔ کاری دارم. [منبع «آن‌جا هستم» می‌گوید، نه «به آن‌جا می‌روم»]",
-            "en": "I'm there too; I have a business meeting tomorrow morning. [The source says “I'm there,” not “I'm going there.”]"
+            "fa": "من هم به آنجا می‌روم؛ فردا صبح یک جلسهٔ کاری دارم.",
+            "en": "I'm going there too; I have a business meeting tomorrow morning."
           }
         }
       },
@@ -1239,10 +1323,10 @@
           "en": "a; one"
         },
         "example": {
-          "text": "Ben de oradayım, yarın sabah bir iş toplantım var.",
+          "text": "Ben de oraya gidiyorum, yarın sabah bir iş toplantım var.",
           "translation": {
-            "fa": "من هم آنجا هستم؛ فردا صبح یک جلسهٔ کاری دارم. [منبع «آن‌جا هستم» می‌گوید، نه «به آن‌جا می‌روم»]",
-            "en": "I'm there too; I have a business meeting tomorrow morning. [The source says “I'm there,” not “I'm going there.”]"
+            "fa": "من هم به آنجا می‌روم؛ فردا صبح یک جلسهٔ کاری دارم.",
+            "en": "I'm going there too; I have a business meeting tomorrow morning."
           }
         }
       },
@@ -1258,10 +1342,10 @@
           "en": "work"
         },
         "example": {
-          "text": "Ben de oradayım, yarın sabah bir iş toplantım var.",
+          "text": "Ben de oraya gidiyorum, yarın sabah bir iş toplantım var.",
           "translation": {
-            "fa": "من هم آنجا هستم؛ فردا صبح یک جلسهٔ کاری دارم. [منبع «آن‌جا هستم» می‌گوید، نه «به آن‌جا می‌روم»]",
-            "en": "I'm there too; I have a business meeting tomorrow morning. [The source says “I'm there,” not “I'm going there.”]"
+            "fa": "من هم به آنجا می‌روم؛ فردا صبح یک جلسهٔ کاری دارم.",
+            "en": "I'm going there too; I have a business meeting tomorrow morning."
           }
         }
       },
@@ -1277,10 +1361,10 @@
           "en": "my meeting"
         },
         "example": {
-          "text": "Ben de oradayım, yarın sabah bir iş toplantım var.",
+          "text": "Ben de oraya gidiyorum, yarın sabah bir iş toplantım var.",
           "translation": {
-            "fa": "من هم آنجا هستم؛ فردا صبح یک جلسهٔ کاری دارم. [منبع «آن‌جا هستم» می‌گوید، نه «به آن‌جا می‌روم»]",
-            "en": "I'm there too; I have a business meeting tomorrow morning. [The source says “I'm there,” not “I'm going there.”]"
+            "fa": "من هم به آنجا می‌روم؛ فردا صبح یک جلسهٔ کاری دارم.",
+            "en": "I'm going there too; I have a business meeting tomorrow morning."
           }
         }
       },
@@ -1296,53 +1380,34 @@
           "en": "there is; have"
         },
         "example": {
-          "text": "Ben de oradayım, yarın sabah bir iş toplantım var.",
+          "text": "Ben de oraya gidiyorum, yarın sabah bir iş toplantım var.",
           "translation": {
-            "fa": "من هم آنجا هستم؛ فردا صبح یک جلسهٔ کاری دارم. [منبع «آن‌جا هستم» می‌گوید، نه «به آن‌جا می‌روم»]",
-            "en": "I'm there too; I have a business meeting tomorrow morning. [The source says “I'm there,” not “I'm going there.”]"
+            "fa": "من هم به آنجا می‌روم؛ فردا صبح یک جلسهٔ کاری دارم.",
+            "en": "I'm going there too; I have a business meeting tomorrow morning."
           }
         }
       },
       {
         "id": "w029",
-        "text": "tebriz'den",
+        "text": "yolculuk",
         "pronunciation": {
-          "faReading": "تِبریزدِن",
-          "ipa": "/tebɾizden/"
+          "faReading": "یُلجولوک",
+          "ipa": "/joldʒuluk/"
         },
         "meaning": {
-          "fa": "از تبریز",
-          "en": "from Tabriz"
+          "fa": "سفر",
+          "en": "journey"
         },
         "example": {
-          "text": "Tebriz'den Şaıraz'a varmak ne kadar sürer?",
+          "text": "Yolculuk ne kadar sürer?",
           "translation": {
-            "fa": "رسیدن از تبریز به شیراز چقدر طول می‌کشد؟",
-            "en": "How long does it take to get from Tabriz to Shiraz?"
+            "fa": "سفر چقدر طول می‌کشد؟",
+            "en": "How long does the journey take?"
           }
         }
       },
       {
         "id": "w030",
-        "text": "varmak",
-        "pronunciation": {
-          "faReading": "وارماک",
-          "ipa": "/vaɾmak/"
-        },
-        "meaning": {
-          "fa": "رسیدن",
-          "en": "to arrive"
-        },
-        "example": {
-          "text": "Tebriz'den Şaıraz'a varmak ne kadar sürer?",
-          "translation": {
-            "fa": "رسیدن از تبریز به شیراز چقدر طول می‌کشد؟",
-            "en": "How long does it take to get from Tabriz to Shiraz?"
-          }
-        }
-      },
-      {
-        "id": "w031",
         "text": "ne",
         "pronunciation": {
           "faReading": "نِ",
@@ -1353,34 +1418,34 @@
           "en": "what"
         },
         "example": {
-          "text": "Tebriz'den Şaıraz'a varmak ne kadar sürer?",
+          "text": "Yolculuk ne kadar sürer?",
           "translation": {
-            "fa": "رسیدن از تبریز به شیراز چقدر طول می‌کشد؟",
-            "en": "How long does it take to get from Tabriz to Shiraz?"
+            "fa": "سفر چقدر طول می‌کشد؟",
+            "en": "How long does the journey take?"
           }
         }
       },
       {
-        "id": "w032",
+        "id": "w031",
         "text": "kadar",
         "pronunciation": {
           "faReading": "کادار",
           "ipa": "/kadaɾ/"
         },
         "meaning": {
-          "fa": "تا؛ به اندازهٔ",
-          "en": "up to; as much as"
+          "fa": "تا؛ در ne kadar: چقدر",
+          "en": "up to; with ne: how much or how long"
         },
         "example": {
-          "text": "Tebriz'den Şaıraz'a varmak ne kadar sürer?",
+          "text": "Yolculuk ne kadar sürer?",
           "translation": {
-            "fa": "رسیدن از تبریز به شیراز چقدر طول می‌کشد؟",
-            "en": "How long does it take to get from Tabriz to Shiraz?"
+            "fa": "سفر چقدر طول می‌کشد؟",
+            "en": "How long does the journey take?"
           }
         }
       },
       {
-        "id": "w033",
+        "id": "w032",
         "text": "sürer",
         "pronunciation": {
           "faReading": "سوْرِر",
@@ -1391,26 +1456,26 @@
           "en": "takes (time)"
         },
         "example": {
-          "text": "Tebriz'den Şaıraz'a varmak ne kadar sürer?",
+          "text": "Yolculuk ne kadar sürer?",
           "translation": {
-            "fa": "رسیدن از تبریز به شیراز چقدر طول می‌کشد؟",
-            "en": "How long does it take to get from Tabriz to Shiraz?"
+            "fa": "سفر چقدر طول می‌کشد؟",
+            "en": "How long does the journey take?"
           }
         }
       },
       {
-        "id": "w034",
-        "text": "express",
+        "id": "w033",
+        "text": "ekspres",
         "pronunciation": {
           "faReading": "اِکسپرِس",
           "ipa": "/ekspɾes/"
         },
         "meaning": {
-          "fa": "سریع؛ املای معیار: ekspres",
-          "en": "express; standard Turkish: ekspres"
+          "fa": "سریع؛ اکسپرس",
+          "en": "express"
         },
         "example": {
-          "text": "Bu express trenle yaklaşık altı saat sürer.",
+          "text": "Bu ekspres trenle yaklaşık altı saat sürer.",
           "translation": {
             "fa": "با این قطار سریع حدود شش ساعت طول می‌کشد.",
             "en": "It takes about six hours on this express train."
@@ -1418,7 +1483,7 @@
         }
       },
       {
-        "id": "w035",
+        "id": "w034",
         "text": "trenle",
         "pronunciation": {
           "faReading": "ترِنلِ",
@@ -1429,7 +1494,7 @@
           "en": "by train"
         },
         "example": {
-          "text": "Bu express trenle yaklaşık altı saat sürer.",
+          "text": "Bu ekspres trenle yaklaşık altı saat sürer.",
           "translation": {
             "fa": "با این قطار سریع حدود شش ساعت طول می‌کشد.",
             "en": "It takes about six hours on this express train."
@@ -1437,7 +1502,7 @@
         }
       },
       {
-        "id": "w036",
+        "id": "w035",
         "text": "yaklaşık",
         "pronunciation": {
           "faReading": "یاکلاشاِک",
@@ -1448,7 +1513,7 @@
           "en": "approximately"
         },
         "example": {
-          "text": "Bu express trenle yaklaşık altı saat sürer.",
+          "text": "Bu ekspres trenle yaklaşık altı saat sürer.",
           "translation": {
             "fa": "با این قطار سریع حدود شش ساعت طول می‌کشد.",
             "en": "It takes about six hours on this express train."
@@ -1456,7 +1521,7 @@
         }
       },
       {
-        "id": "w037",
+        "id": "w036",
         "text": "altı",
         "pronunciation": {
           "faReading": "التاِ",
@@ -1467,7 +1532,7 @@
           "en": "six"
         },
         "example": {
-          "text": "Bu express trenle yaklaşık altı saat sürer.",
+          "text": "Bu ekspres trenle yaklaşık altı saat sürer.",
           "translation": {
             "fa": "با این قطار سریع حدود شش ساعت طول می‌کشد.",
             "en": "It takes about six hours on this express train."
@@ -1475,7 +1540,7 @@
         }
       },
       {
-        "id": "w038",
+        "id": "w037",
         "text": "saat",
         "pronunciation": {
           "faReading": "ساآت",
@@ -1486,7 +1551,7 @@
           "en": "hours (duration)"
         },
         "example": {
-          "text": "Bu express trenle yaklaşık altı saat sürer.",
+          "text": "Bu ekspres trenle yaklaşık altı saat sürer.",
           "translation": {
             "fa": "با این قطار سریع حدود شش ساعت طول می‌کشد.",
             "en": "It takes about six hours on this express train."
@@ -1494,7 +1559,7 @@
         }
       },
       {
-        "id": "w039",
+        "id": "w038",
         "text": "uzun",
         "pronunciation": {
           "faReading": "وزون",
@@ -1513,7 +1578,7 @@
         }
       },
       {
-        "id": "w040",
+        "id": "w039",
         "text": "değil",
         "pronunciation": {
           "faReading": "دِییل",
@@ -1532,7 +1597,7 @@
         }
       },
       {
-        "id": "w041",
+        "id": "w040",
         "text": "genelde",
         "pronunciation": {
           "faReading": "گِنِلدِ",
@@ -1551,7 +1616,7 @@
         }
       },
       {
-        "id": "w042",
+        "id": "w041",
         "text": "yolda",
         "pronunciation": {
           "faReading": "یُلدا",
@@ -1570,7 +1635,7 @@
         }
       },
       {
-        "id": "w043",
+        "id": "w042",
         "text": "kitap",
         "pronunciation": {
           "faReading": "کیتاپ",
@@ -1589,7 +1654,7 @@
         }
       },
       {
-        "id": "w044",
+        "id": "w043",
         "text": "okuyorum",
         "pronunciation": {
           "faReading": "اُکویُروم",
@@ -1608,45 +1673,26 @@
         }
       },
       {
+        "id": "w044",
+        "text": "bilgisayarda",
+        "pronunciation": {
+          "faReading": "بیلگیسایاردا",
+          "ipa": "/bilɡisajaɾda/"
+        },
+        "meaning": {
+          "fa": "با رایانه؛ در رایانه",
+          "en": "on a computer"
+        },
+        "example": {
+          "text": "Ben genelde bilgisayarda çalışıyorum, ama bugün dinlenip manzaraya bakacağım. Siz ne tür kitaplar okuyorsunuz?",
+          "translation": {
+            "fa": "من معمولاً با رایانه کار می‌کنم، اما امروز استراحت می‌کنم و منظره را تماشا خواهم کرد. شما چه نوع کتاب‌هایی می‌خوانید؟",
+            "en": "I usually work on a computer, but today I'll rest and look at the scenery. What kinds of books do you read?"
+          }
+        }
+      },
+      {
         "id": "w045",
-        "text": "bilgisayar",
-        "pronunciation": {
-          "faReading": "بیلگیسایار",
-          "ipa": "/bilɡisajaɾ/"
-        },
-        "meaning": {
-          "fa": "رایانه",
-          "en": "computer"
-        },
-        "example": {
-          "text": "Genelde bilgisayar üzerinden çalışıyorum, ama bugün dinlenip manzaraya bakacağım.",
-          "translation": {
-            "fa": "معمولاً با رایانه کار می‌کنم، اما امروز استراحت می‌کنم و منظره را تماشا خواهم کرد.",
-            "en": "I usually work on a computer, but today I'll rest and look at the scenery."
-          }
-        }
-      },
-      {
-        "id": "w046",
-        "text": "üzerinden",
-        "pronunciation": {
-          "faReading": "وْزِریندِن",
-          "ipa": "/yzeɾinden/"
-        },
-        "meaning": {
-          "fa": "از طریق",
-          "en": "via; through"
-        },
-        "example": {
-          "text": "Genelde bilgisayar üzerinden çalışıyorum, ama bugün dinlenip manzaraya bakacağım.",
-          "translation": {
-            "fa": "معمولاً با رایانه کار می‌کنم، اما امروز استراحت می‌کنم و منظره را تماشا خواهم کرد.",
-            "en": "I usually work on a computer, but today I'll rest and look at the scenery."
-          }
-        }
-      },
-      {
-        "id": "w047",
         "text": "çalışıyorum",
         "pronunciation": {
           "faReading": "چالاِشاِیُروم",
@@ -1657,15 +1703,15 @@
           "en": "I work"
         },
         "example": {
-          "text": "Genelde bilgisayar üzerinden çalışıyorum, ama bugün dinlenip manzaraya bakacağım.",
+          "text": "Ben genelde bilgisayarda çalışıyorum, ama bugün dinlenip manzaraya bakacağım. Siz ne tür kitaplar okuyorsunuz?",
           "translation": {
-            "fa": "معمولاً با رایانه کار می‌کنم، اما امروز استراحت می‌کنم و منظره را تماشا خواهم کرد.",
-            "en": "I usually work on a computer, but today I'll rest and look at the scenery."
+            "fa": "من معمولاً با رایانه کار می‌کنم، اما امروز استراحت می‌کنم و منظره را تماشا خواهم کرد. شما چه نوع کتاب‌هایی می‌خوانید؟",
+            "en": "I usually work on a computer, but today I'll rest and look at the scenery. What kinds of books do you read?"
           }
         }
       },
       {
-        "id": "w048",
+        "id": "w046",
         "text": "ama",
         "pronunciation": {
           "faReading": "اما",
@@ -1676,15 +1722,15 @@
           "en": "but"
         },
         "example": {
-          "text": "Genelde bilgisayar üzerinden çalışıyorum, ama bugün dinlenip manzaraya bakacağım.",
+          "text": "Ben genelde bilgisayarda çalışıyorum, ama bugün dinlenip manzaraya bakacağım. Siz ne tür kitaplar okuyorsunuz?",
           "translation": {
-            "fa": "معمولاً با رایانه کار می‌کنم، اما امروز استراحت می‌کنم و منظره را تماشا خواهم کرد.",
-            "en": "I usually work on a computer, but today I'll rest and look at the scenery."
+            "fa": "من معمولاً با رایانه کار می‌کنم، اما امروز استراحت می‌کنم و منظره را تماشا خواهم کرد. شما چه نوع کتاب‌هایی می‌خوانید؟",
+            "en": "I usually work on a computer, but today I'll rest and look at the scenery. What kinds of books do you read?"
           }
         }
       },
       {
-        "id": "w049",
+        "id": "w047",
         "text": "bugün",
         "pronunciation": {
           "faReading": "بوگوْن",
@@ -1695,15 +1741,15 @@
           "en": "today"
         },
         "example": {
-          "text": "Genelde bilgisayar üzerinden çalışıyorum, ama bugün dinlenip manzaraya bakacağım.",
+          "text": "Ben genelde bilgisayarda çalışıyorum, ama bugün dinlenip manzaraya bakacağım. Siz ne tür kitaplar okuyorsunuz?",
           "translation": {
-            "fa": "معمولاً با رایانه کار می‌کنم، اما امروز استراحت می‌کنم و منظره را تماشا خواهم کرد.",
-            "en": "I usually work on a computer, but today I'll rest and look at the scenery."
+            "fa": "من معمولاً با رایانه کار می‌کنم، اما امروز استراحت می‌کنم و منظره را تماشا خواهم کرد. شما چه نوع کتاب‌هایی می‌خوانید؟",
+            "en": "I usually work on a computer, but today I'll rest and look at the scenery. What kinds of books do you read?"
           }
         }
       },
       {
-        "id": "w050",
+        "id": "w048",
         "text": "dinlenip",
         "pronunciation": {
           "faReading": "دینلِنیپ",
@@ -1714,15 +1760,15 @@
           "en": "resting and then"
         },
         "example": {
-          "text": "Genelde bilgisayar üzerinden çalışıyorum, ama bugün dinlenip manzaraya bakacağım.",
+          "text": "Ben genelde bilgisayarda çalışıyorum, ama bugün dinlenip manzaraya bakacağım. Siz ne tür kitaplar okuyorsunuz?",
           "translation": {
-            "fa": "معمولاً با رایانه کار می‌کنم، اما امروز استراحت می‌کنم و منظره را تماشا خواهم کرد.",
-            "en": "I usually work on a computer, but today I'll rest and look at the scenery."
+            "fa": "من معمولاً با رایانه کار می‌کنم، اما امروز استراحت می‌کنم و منظره را تماشا خواهم کرد. شما چه نوع کتاب‌هایی می‌خوانید؟",
+            "en": "I usually work on a computer, but today I'll rest and look at the scenery. What kinds of books do you read?"
           }
         }
       },
       {
-        "id": "w051",
+        "id": "w049",
         "text": "manzaraya",
         "pronunciation": {
           "faReading": "مانزارایا",
@@ -1733,15 +1779,15 @@
           "en": "at the scenery"
         },
         "example": {
-          "text": "Genelde bilgisayar üzerinden çalışıyorum, ama bugün dinlenip manzaraya bakacağım.",
+          "text": "Ben genelde bilgisayarda çalışıyorum, ama bugün dinlenip manzaraya bakacağım. Siz ne tür kitaplar okuyorsunuz?",
           "translation": {
-            "fa": "معمولاً با رایانه کار می‌کنم، اما امروز استراحت می‌کنم و منظره را تماشا خواهم کرد.",
-            "en": "I usually work on a computer, but today I'll rest and look at the scenery."
+            "fa": "من معمولاً با رایانه کار می‌کنم، اما امروز استراحت می‌کنم و منظره را تماشا خواهم کرد. شما چه نوع کتاب‌هایی می‌خوانید؟",
+            "en": "I usually work on a computer, but today I'll rest and look at the scenery. What kinds of books do you read?"
           }
         }
       },
       {
-        "id": "w052",
+        "id": "w050",
         "text": "bakacağım",
         "pronunciation": {
           "faReading": "باکاجااِم",
@@ -1752,34 +1798,34 @@
           "en": "I will look"
         },
         "example": {
-          "text": "Genelde bilgisayar üzerinden çalışıyorum, ama bugün dinlenip manzaraya bakacağım.",
+          "text": "Ben genelde bilgisayarda çalışıyorum, ama bugün dinlenip manzaraya bakacağım. Siz ne tür kitaplar okuyorsunuz?",
           "translation": {
-            "fa": "معمولاً با رایانه کار می‌کنم، اما امروز استراحت می‌کنم و منظره را تماشا خواهم کرد.",
-            "en": "I usually work on a computer, but today I'll rest and look at the scenery."
+            "fa": "من معمولاً با رایانه کار می‌کنم، اما امروز استراحت می‌کنم و منظره را تماشا خواهم کرد. شما چه نوع کتاب‌هایی می‌خوانید؟",
+            "en": "I usually work on a computer, but today I'll rest and look at the scenery. What kinds of books do you read?"
           }
         }
       },
       {
-        "id": "w053",
-        "text": "hangi",
+        "id": "w051",
+        "text": "siz",
         "pronunciation": {
-          "faReading": "هانگی",
-          "ipa": "/hanɡi/"
+          "faReading": "سیز",
+          "ipa": "/siz/"
         },
         "meaning": {
-          "fa": "کدام؛ چه",
-          "en": "which; what"
+          "fa": "شما",
+          "en": "you (polite or plural)"
         },
         "example": {
-          "text": "Yolda hangi tür kitaplar okuyorsunuz?",
+          "text": "Ben genelde bilgisayarda çalışıyorum, ama bugün dinlenip manzaraya bakacağım. Siz ne tür kitaplar okuyorsunuz?",
           "translation": {
-            "fa": "در راه چه نوع کتاب‌هایی می‌خوانید؟",
-            "en": "What kinds of books do you read while traveling?"
+            "fa": "من معمولاً با رایانه کار می‌کنم، اما امروز استراحت می‌کنم و منظره را تماشا خواهم کرد. شما چه نوع کتاب‌هایی می‌خوانید؟",
+            "en": "I usually work on a computer, but today I'll rest and look at the scenery. What kinds of books do you read?"
           }
         }
       },
       {
-        "id": "w054",
+        "id": "w052",
         "text": "tür",
         "pronunciation": {
           "faReading": "توْر",
@@ -1790,34 +1836,34 @@
           "en": "kind"
         },
         "example": {
-          "text": "Yolda hangi tür kitaplar okuyorsunuz?",
+          "text": "Ben genelde bilgisayarda çalışıyorum, ama bugün dinlenip manzaraya bakacağım. Siz ne tür kitaplar okuyorsunuz?",
           "translation": {
-            "fa": "در راه چه نوع کتاب‌هایی می‌خوانید؟",
-            "en": "What kinds of books do you read while traveling?"
+            "fa": "من معمولاً با رایانه کار می‌کنم، اما امروز استراحت می‌کنم و منظره را تماشا خواهم کرد. شما چه نوع کتاب‌هایی می‌خوانید؟",
+            "en": "I usually work on a computer, but today I'll rest and look at the scenery. What kinds of books do you read?"
           }
         }
       },
       {
-        "id": "w055",
+        "id": "w053",
         "text": "kitaplar",
         "pronunciation": {
           "faReading": "کیتاپلار",
           "ipa": "/kitaplaɾ/"
         },
         "meaning": {
-          "fa": "کتاب‌ها؛ پس از «چه نوع»",
-          "en": "books; after what kind of"
+          "fa": "کتاب‌ها",
+          "en": "books"
         },
         "example": {
-          "text": "Yolda hangi tür kitaplar okuyorsunuz?",
+          "text": "Ben genelde bilgisayarda çalışıyorum, ama bugün dinlenip manzaraya bakacağım. Siz ne tür kitaplar okuyorsunuz?",
           "translation": {
-            "fa": "در راه چه نوع کتاب‌هایی می‌خوانید؟",
-            "en": "What kinds of books do you read while traveling?"
+            "fa": "من معمولاً با رایانه کار می‌کنم، اما امروز استراحت می‌کنم و منظره را تماشا خواهم کرد. شما چه نوع کتاب‌هایی می‌خوانید؟",
+            "en": "I usually work on a computer, but today I'll rest and look at the scenery. What kinds of books do you read?"
           }
         }
       },
       {
-        "id": "w056",
+        "id": "w054",
         "text": "okuyorsunuz",
         "pronunciation": {
           "faReading": "اُکویُرسونوز",
@@ -1828,34 +1874,91 @@
           "en": "you read"
         },
         "example": {
-          "text": "Yolda hangi tür kitaplar okuyorsunuz?",
+          "text": "Ben genelde bilgisayarda çalışıyorum, ama bugün dinlenip manzaraya bakacağım. Siz ne tür kitaplar okuyorsunuz?",
           "translation": {
-            "fa": "در راه چه نوع کتاب‌هایی می‌خوانید؟",
-            "en": "What kinds of books do you read while traveling?"
+            "fa": "من معمولاً با رایانه کار می‌کنم، اما امروز استراحت می‌کنم و منظره را تماشا خواهم کرد. شما چه نوع کتاب‌هایی می‌خوانید؟",
+            "en": "I usually work on a computer, but today I'll rest and look at the scenery. What kinds of books do you read?"
+          }
+        }
+      },
+      {
+        "id": "w055",
+        "text": "roman",
+        "pronunciation": {
+          "faReading": "رُمان",
+          "ipa": "/ɾoman/"
+        },
+        "meaning": {
+          "fa": "رمان؛ کتاب داستان بلند",
+          "en": "novel"
+        },
+        "example": {
+          "text": "Genelde roman okuyorum. Peki ya siz?",
+          "translation": {
+            "fa": "معمولاً رمان می‌خوانم. شما چطور؟",
+            "en": "I usually read novels. What about you?"
+          }
+        }
+      },
+      {
+        "id": "w056",
+        "text": "peki",
+        "pronunciation": {
+          "faReading": "پِکی",
+          "ipa": "/peki/"
+        },
+        "meaning": {
+          "fa": "خب؛ در peki ya siz: شما چطور؟",
+          "en": "well; in peki ya siz: what about you?"
+        },
+        "example": {
+          "text": "Genelde roman okuyorum. Peki ya siz?",
+          "translation": {
+            "fa": "معمولاً رمان می‌خوانم. شما چطور؟",
+            "en": "I usually read novels. What about you?"
           }
         }
       },
       {
         "id": "w057",
+        "text": "ya",
+        "pronunciation": {
+          "faReading": "یا",
+          "ipa": "/ja/"
+        },
+        "meaning": {
+          "fa": "پس ... چطور؟",
+          "en": "what about?"
+        },
+        "example": {
+          "text": "Genelde roman okuyorum. Peki ya siz?",
+          "translation": {
+            "fa": "معمولاً رمان می‌خوانم. شما چطور؟",
+            "en": "I usually read novels. What about you?"
+          }
+        }
+      },
+      {
+        "id": "w058",
         "text": "tarih",
         "pronunciation": {
           "faReading": "تاریه",
           "ipa": "/taɾih/"
         },
         "meaning": {
-          "fa": "تاریخ",
-          "en": "history"
+          "fa": "تاریخ؛ زمینهٔ کتاب‌ها",
+          "en": "history; the subject of the books"
         },
         "example": {
-          "text": "Tarih kitapları okuyorum, uzun yolculuku kısaltıyorlar.",
+          "text": "Tarih kitapları okuyorum, uzun yolculukları daha keyifli hâle getiriyorlar.",
           "translation": {
-            "fa": "کتاب‌های تاریخ می‌خوانم؛ سفر طولانی را کوتاه‌تر می‌کنند. [پسوند منبع غلط است]",
-            "en": "I read history books; they make a long journey shorter. [The source suffix is faulty.]"
+            "fa": "کتاب‌های تاریخ می‌خوانم؛ سفرهای طولانی را لذت‌بخش‌تر می‌کنند.",
+            "en": "I read history books; they make long journeys more enjoyable."
           }
         }
       },
       {
-        "id": "w058",
+        "id": "w059",
         "text": "kitapları",
         "pronunciation": {
           "faReading": "کیتاپلاراِ",
@@ -1866,53 +1969,110 @@
           "en": "books; compound ending in history books"
         },
         "example": {
-          "text": "Tarih kitapları okuyorum, uzun yolculuku kısaltıyorlar.",
+          "text": "Tarih kitapları okuyorum, uzun yolculukları daha keyifli hâle getiriyorlar.",
           "translation": {
-            "fa": "کتاب‌های تاریخ می‌خوانم؛ سفر طولانی را کوتاه‌تر می‌کنند. [پسوند منبع غلط است]",
-            "en": "I read history books; they make a long journey shorter. [The source suffix is faulty.]"
-          }
-        }
-      },
-      {
-        "id": "w059",
-        "text": "yolculuku",
-        "pronunciation": {
-          "faReading": "یُلجولوکو",
-          "ipa": "/joldʒuluku/"
-        },
-        "meaning": {
-          "fa": "سفر را؛ پسوند معیوب [صورت نامعیار منبع؛ معیار در این بافت: yolculuğu]",
-          "en": "the journey (object); faulty suffix [Nonstandard source form; use in this context: yolculuğu]"
-        },
-        "example": {
-          "text": "Tarih kitapları okuyorum, uzun yolculuku kısaltıyorlar.",
-          "translation": {
-            "fa": "کتاب‌های تاریخ می‌خوانم؛ سفر طولانی را کوتاه‌تر می‌کنند. [پسوند منبع غلط است]",
-            "en": "I read history books; they make a long journey shorter. [The source suffix is faulty.]"
+            "fa": "کتاب‌های تاریخ می‌خوانم؛ سفرهای طولانی را لذت‌بخش‌تر می‌کنند.",
+            "en": "I read history books; they make long journeys more enjoyable."
           }
         }
       },
       {
         "id": "w060",
-        "text": "kısaltıyorlar",
+        "text": "yolculukları",
         "pronunciation": {
-          "faReading": "کاِسالتاِیُرلار",
-          "ipa": "/kɯsaltɯjoɾlaɾ/"
+          "faReading": "یُلجولوکلاراِ",
+          "ipa": "/joldʒuluklaɾɯ/"
         },
         "meaning": {
-          "fa": "کوتاه‌تر می‌کنند",
-          "en": "they shorten"
+          "fa": "سفرها را",
+          "en": "journeys (object)"
         },
         "example": {
-          "text": "Tarih kitapları okuyorum, uzun yolculuku kısaltıyorlar.",
+          "text": "Tarih kitapları okuyorum, uzun yolculukları daha keyifli hâle getiriyorlar.",
           "translation": {
-            "fa": "کتاب‌های تاریخ می‌خوانم؛ سفر طولانی را کوتاه‌تر می‌کنند. [پسوند منبع غلط است]",
-            "en": "I read history books; they make a long journey shorter. [The source suffix is faulty.]"
+            "fa": "کتاب‌های تاریخ می‌خوانم؛ سفرهای طولانی را لذت‌بخش‌تر می‌کنند.",
+            "en": "I read history books; they make long journeys more enjoyable."
           }
         }
       },
       {
         "id": "w061",
+        "text": "daha",
+        "pronunciation": {
+          "faReading": "داها",
+          "ipa": "/daha/"
+        },
+        "meaning": {
+          "fa": "بیشتر؛ با önce: قبلاً",
+          "en": "more; with önce: before"
+        },
+        "example": {
+          "text": "Tarih kitapları okuyorum, uzun yolculukları daha keyifli hâle getiriyorlar.",
+          "translation": {
+            "fa": "کتاب‌های تاریخ می‌خوانم؛ سفرهای طولانی را لذت‌بخش‌تر می‌کنند.",
+            "en": "I read history books; they make long journeys more enjoyable."
+          }
+        }
+      },
+      {
+        "id": "w062",
+        "text": "keyifli",
+        "pronunciation": {
+          "faReading": "کِییفلی",
+          "ipa": "/kejifli/"
+        },
+        "meaning": {
+          "fa": "لذت‌بخش",
+          "en": "enjoyable"
+        },
+        "example": {
+          "text": "Tarih kitapları okuyorum, uzun yolculukları daha keyifli hâle getiriyorlar.",
+          "translation": {
+            "fa": "کتاب‌های تاریخ می‌خوانم؛ سفرهای طولانی را لذت‌بخش‌تر می‌کنند.",
+            "en": "I read history books; they make long journeys more enjoyable."
+          }
+        }
+      },
+      {
+        "id": "w063",
+        "text": "hâle",
+        "pronunciation": {
+          "faReading": "هآلِ",
+          "ipa": "/haːle/"
+        },
+        "meaning": {
+          "fa": "به حالت؛ با getirmek: تبدیل‌کردن",
+          "en": "into a state (with getirmek)"
+        },
+        "example": {
+          "text": "Tarih kitapları okuyorum, uzun yolculukları daha keyifli hâle getiriyorlar.",
+          "translation": {
+            "fa": "کتاب‌های تاریخ می‌خوانم؛ سفرهای طولانی را لذت‌بخش‌تر می‌کنند.",
+            "en": "I read history books; they make long journeys more enjoyable."
+          }
+        }
+      },
+      {
+        "id": "w064",
+        "text": "getiriyorlar",
+        "pronunciation": {
+          "faReading": "گِتیرییُرلار",
+          "ipa": "/ɡetiɾijoɾlaɾ/"
+        },
+        "meaning": {
+          "fa": "می‌کنند؛ در hâle getirmek: به وضعی تبدیل‌کردن",
+          "en": "they make; with hâle: bring into a state"
+        },
+        "example": {
+          "text": "Tarih kitapları okuyorum, uzun yolculukları daha keyifli hâle getiriyorlar.",
+          "translation": {
+            "fa": "کتاب‌های تاریخ می‌خوانم؛ سفرهای طولانی را لذت‌بخش‌تر می‌کنند.",
+            "en": "I read history books; they make long journeys more enjoyable."
+          }
+        }
+      },
+      {
+        "id": "w065",
         "text": "güzel",
         "pronunciation": {
           "faReading": "گوْزِل",
@@ -1923,15 +2083,15 @@
           "en": "nice; beautiful"
         },
         "example": {
-          "text": "Bu güzel bir fikir, belki sonraki sefer tarih kitabı denerim.",
+          "text": "Güzel bir fikir, belki sonraki sefer bir tarih kitabı okurum.",
           "translation": {
-            "fa": "فکر خوبی است؛ شاید دفعهٔ بعد کتاب تاریخی امتحان کنم.",
-            "en": "That's a nice idea; perhaps I'll try a history book next time."
+            "fa": "فکر خوبی است؛ شاید دفعهٔ بعد یک کتاب تاریخ بخوانم.",
+            "en": "Nice idea; perhaps I'll read a history book next time."
           }
         }
       },
       {
-        "id": "w062",
+        "id": "w066",
         "text": "fikir",
         "pronunciation": {
           "faReading": "فیکیر",
@@ -1942,15 +2102,15 @@
           "en": "idea"
         },
         "example": {
-          "text": "Bu güzel bir fikir, belki sonraki sefer tarih kitabı denerim.",
+          "text": "Güzel bir fikir, belki sonraki sefer bir tarih kitabı okurum.",
           "translation": {
-            "fa": "فکر خوبی است؛ شاید دفعهٔ بعد کتاب تاریخی امتحان کنم.",
-            "en": "That's a nice idea; perhaps I'll try a history book next time."
+            "fa": "فکر خوبی است؛ شاید دفعهٔ بعد یک کتاب تاریخ بخوانم.",
+            "en": "Nice idea; perhaps I'll read a history book next time."
           }
         }
       },
       {
-        "id": "w063",
+        "id": "w067",
         "text": "belki",
         "pronunciation": {
           "faReading": "بِلکی",
@@ -1961,15 +2121,15 @@
           "en": "perhaps"
         },
         "example": {
-          "text": "Bu güzel bir fikir, belki sonraki sefer tarih kitabı denerim.",
+          "text": "Güzel bir fikir, belki sonraki sefer bir tarih kitabı okurum.",
           "translation": {
-            "fa": "فکر خوبی است؛ شاید دفعهٔ بعد کتاب تاریخی امتحان کنم.",
-            "en": "That's a nice idea; perhaps I'll try a history book next time."
+            "fa": "فکر خوبی است؛ شاید دفعهٔ بعد یک کتاب تاریخ بخوانم.",
+            "en": "Nice idea; perhaps I'll read a history book next time."
           }
         }
       },
       {
-        "id": "w064",
+        "id": "w068",
         "text": "sonraki",
         "pronunciation": {
           "faReading": "سُنراکی",
@@ -1980,15 +2140,15 @@
           "en": "next"
         },
         "example": {
-          "text": "Bu güzel bir fikir, belki sonraki sefer tarih kitabı denerim.",
+          "text": "Güzel bir fikir, belki sonraki sefer bir tarih kitabı okurum.",
           "translation": {
-            "fa": "فکر خوبی است؛ شاید دفعهٔ بعد کتاب تاریخی امتحان کنم.",
-            "en": "That's a nice idea; perhaps I'll try a history book next time."
+            "fa": "فکر خوبی است؛ شاید دفعهٔ بعد یک کتاب تاریخ بخوانم.",
+            "en": "Nice idea; perhaps I'll read a history book next time."
           }
         }
       },
       {
-        "id": "w065",
+        "id": "w069",
         "text": "sefer",
         "pronunciation": {
           "faReading": "سِفِر",
@@ -1999,15 +2159,15 @@
           "en": "time; occasion"
         },
         "example": {
-          "text": "Bu güzel bir fikir, belki sonraki sefer tarih kitabı denerim.",
+          "text": "Güzel bir fikir, belki sonraki sefer bir tarih kitabı okurum.",
           "translation": {
-            "fa": "فکر خوبی است؛ شاید دفعهٔ بعد کتاب تاریخی امتحان کنم.",
-            "en": "That's a nice idea; perhaps I'll try a history book next time."
+            "fa": "فکر خوبی است؛ شاید دفعهٔ بعد یک کتاب تاریخ بخوانم.",
+            "en": "Nice idea; perhaps I'll read a history book next time."
           }
         }
       },
       {
-        "id": "w066",
+        "id": "w070",
         "text": "kitabı",
         "pronunciation": {
           "faReading": "کیتاباِ",
@@ -2018,72 +2178,110 @@
           "en": "book (compound or object form)"
         },
         "example": {
-          "text": "Bu güzel bir fikir, belki sonraki sefer tarih kitabı denerim.",
+          "text": "Güzel bir fikir, belki sonraki sefer bir tarih kitabı okurum.",
           "translation": {
-            "fa": "فکر خوبی است؛ شاید دفعهٔ بعد کتاب تاریخی امتحان کنم.",
-            "en": "That's a nice idea; perhaps I'll try a history book next time."
+            "fa": "فکر خوبی است؛ شاید دفعهٔ بعد یک کتاب تاریخ بخوانم.",
+            "en": "Nice idea; perhaps I'll read a history book next time."
           }
         }
       },
       {
-        "id": "w067",
-        "text": "denerim",
+        "id": "w071",
+        "text": "okurum",
         "pronunciation": {
-          "faReading": "دِنِریم",
-          "ipa": "/deneɾim/"
+          "faReading": "اُکوروم",
+          "ipa": "/okuɾum/"
         },
         "meaning": {
-          "fa": "امتحان می‌کنم",
-          "en": "I will try"
+          "fa": "می‌خوانم؛ اینجا قصد آینده",
+          "en": "I will read (intention here)"
         },
         "example": {
-          "text": "Bu güzel bir fikir, belki sonraki sefer tarih kitabı denerim.",
+          "text": "Güzel bir fikir, belki sonraki sefer bir tarih kitabı okurum.",
           "translation": {
-            "fa": "فکر خوبی است؛ شاید دفعهٔ بعد کتاب تاریخی امتحان کنم.",
-            "en": "That's a nice idea; perhaps I'll try a history book next time."
+            "fa": "فکر خوبی است؛ شاید دفعهٔ بعد یک کتاب تاریخ بخوانم.",
+            "en": "Nice idea; perhaps I'll read a history book next time."
           }
         }
       },
       {
-        "id": "w068",
-        "text": "ıstiyorsanız",
+        "id": "w072",
+        "text": "isterseniz",
         "pronunciation": {
-          "faReading": "اِستییُرساناِز",
-          "ipa": "/ɯstijoɾsanɯz/"
+          "faReading": "یستِرسِنیز",
+          "ipa": "/isteɾseniz/"
         },
         "meaning": {
-          "fa": "اگر بخواهید؛ املای منبع با I آغاز شده [صورت نامعیار منبع؛ معیار در این بافت: İstiyorsanız]",
-          "en": "if you want; source incorrectly starts with I [Nonstandard source form; use in this context: İstiyorsanız]"
+          "fa": "اگر بخواهید",
+          "en": "if you would like"
         },
         "example": {
-          "text": "Istiyorsanız ödev ederim, çantamda güzel bir kitab var.",
+          "text": "İsterseniz size bir kitap ödünç verebilirim, çantamda güzel bir kitap var.",
           "translation": {
-            "fa": "اگر بخواهید، تکلیف می‌کنم؛ در کیفم کتاب خوبی هست. [ödev ederim نادرست است؛ احتمالاً منظور امانت‌دادن است]",
-            "en": "If you want, I “do homework”; I have a nice book in my bag. [Ödev ederim is malformed; lending a book is a likely intention.]"
+            "fa": "اگر بخواهید، می‌توانم کتابی به شما امانت بدهم؛ در کیفم کتاب خوبی هست.",
+            "en": "If you'd like, I can lend you a book; I have a nice book in my bag."
           }
         }
       },
       {
-        "id": "w069",
-        "text": "ödev",
+        "id": "w073",
+        "text": "size",
         "pronunciation": {
-          "faReading": "ؤدِو",
-          "ipa": "/ødev/"
+          "faReading": "سیزِ",
+          "ipa": "/size/"
         },
         "meaning": {
-          "fa": "تکلیف؛ اینجا نامربوط",
-          "en": "homework; incongruous here"
+          "fa": "به شما؛ برای شما",
+          "en": "to you"
         },
         "example": {
-          "text": "Istiyorsanız ödev ederim, çantamda güzel bir kitab var.",
+          "text": "İsterseniz size bir kitap ödünç verebilirim, çantamda güzel bir kitap var.",
           "translation": {
-            "fa": "اگر بخواهید، تکلیف می‌کنم؛ در کیفم کتاب خوبی هست. [ödev ederim نادرست است؛ احتمالاً منظور امانت‌دادن است]",
-            "en": "If you want, I “do homework”; I have a nice book in my bag. [Ödev ederim is malformed; lending a book is a likely intention.]"
+            "fa": "اگر بخواهید، می‌توانم کتابی به شما امانت بدهم؛ در کیفم کتاب خوبی هست.",
+            "en": "If you'd like, I can lend you a book; I have a nice book in my bag."
           }
         }
       },
       {
-        "id": "w070",
+        "id": "w074",
+        "text": "ödünç",
+        "pronunciation": {
+          "faReading": "ؤدوْنچ",
+          "ipa": "/ødyn̪tʃ/"
+        },
+        "meaning": {
+          "fa": "به امانت",
+          "en": "on loan"
+        },
+        "example": {
+          "text": "İsterseniz size bir kitap ödünç verebilirim, çantamda güzel bir kitap var.",
+          "translation": {
+            "fa": "اگر بخواهید، می‌توانم کتابی به شما امانت بدهم؛ در کیفم کتاب خوبی هست.",
+            "en": "If you'd like, I can lend you a book; I have a nice book in my bag."
+          }
+        }
+      },
+      {
+        "id": "w075",
+        "text": "verebilirim",
+        "pronunciation": {
+          "faReading": "وِرِبیلیریم",
+          "ipa": "/veɾebiliɾim/"
+        },
+        "meaning": {
+          "fa": "می‌توانم بدهم؛ با ödünç: امانت بدهم",
+          "en": "I can give; with ödünç: I can lend"
+        },
+        "example": {
+          "text": "İsterseniz size bir kitap ödünç verebilirim, çantamda güzel bir kitap var.",
+          "translation": {
+            "fa": "اگر بخواهید، می‌توانم کتابی به شما امانت بدهم؛ در کیفم کتاب خوبی هست.",
+            "en": "If you'd like, I can lend you a book; I have a nice book in my bag."
+          }
+        }
+      },
+      {
+        "id": "w076",
         "text": "çantamda",
         "pronunciation": {
           "faReading": "چانتامدا",
@@ -2094,29 +2292,10 @@
           "en": "in my bag"
         },
         "example": {
-          "text": "Istiyorsanız ödev ederim, çantamda güzel bir kitab var.",
+          "text": "İsterseniz size bir kitap ödünç verebilirim, çantamda güzel bir kitap var.",
           "translation": {
-            "fa": "اگر بخواهید، تکلیف می‌کنم؛ در کیفم کتاب خوبی هست. [ödev ederim نادرست است؛ احتمالاً منظور امانت‌دادن است]",
-            "en": "If you want, I “do homework”; I have a nice book in my bag. [Ödev ederim is malformed; lending a book is a likely intention.]"
-          }
-        }
-      },
-      {
-        "id": "w071",
-        "text": "kitab",
-        "pronunciation": {
-          "faReading": "کیتاب",
-          "ipa": "/kitab/"
-        },
-        "meaning": {
-          "fa": "کتاب؛ املای معیار: kitap",
-          "en": "book; standard spelling: kitap"
-        },
-        "example": {
-          "text": "Istiyorsanız ödev ederim, çantamda güzel bir kitab var.",
-          "translation": {
-            "fa": "اگر بخواهید، تکلیف می‌کنم؛ در کیفم کتاب خوبی هست. [ödev ederim نادرست است؛ احتمالاً منظور امانت‌دادن است]",
-            "en": "If you want, I “do homework”; I have a nice book in my bag. [Ödev ederim is malformed; lending a book is a likely intention.]"
+            "fa": "اگر بخواهید، می‌توانم کتابی به شما امانت بدهم؛ در کیفم کتاب خوبی هست.",
+            "en": "If you'd like, I can lend you a book; I have a nice book in my bag."
           }
         }
       }
@@ -2125,18 +2304,18 @@
       {
         "id": "g01",
         "title": {
-          "fa": "قطار عازم و پاسخ سازگار",
-          "en": "A train bound for a city and a coherent reply"
+          "fa": "قطار عازم و صندلی داخل آن",
+          "en": "A train bound for somewhere and a seat on it"
         },
         "explanation": {
-          "fa": "giden پیش از tren قطار را توصیف می‌کند؛ trendeki صندلیِ داخل آن قطار را مشخص می‌کند. Şaıraz املای خراب Şiraz است. به «صندلی خالی است؟» پاسخ مثبت Evet, boş درست است؛ Hayır, boştur منبع ناسازگار است.",
-          "en": "Giden describes the train as bound for somewhere; trendeki locates the seat on that train. Şaıraz is a mistyping of Şiraz. Answer a free-seat question with Evet, boş; source Hayır, boştur is inconsistent."
+          "fa": "giden پیش از tren قطار را به‌عنوان عازم شیراز توصیف می‌کند. trendeki وابستگی مکانی صندلی را می‌سازد. boş mu پرسش خالی‌بودن است و Evet, boş پاسخ مثبتِ سازگار آن.",
+          "en": "Giden describes the train as bound for Shiraz. Trendeki locates the seat on that train. Boş mu asks whether it is free; Evet, boş is the corresponding affirmative reply."
         },
         "example": {
-          "text": "Afedersiniz, Şaıraz'a giden trendeki bu koltuk boş mu?",
+          "text": "Afedersiniz, Şiraz'a giden trendeki bu koltuk boş mu?",
           "translation": {
-            "fa": "ببخشید، این صندلی در قطار عازم شیراز خالی است؟ [نام شهر در منبع غلط تایپ شده]",
-            "en": "Excuse me, is this seat on the train to Shiraz free? [The city name is mistyped in the source.]"
+            "fa": "ببخشید، این صندلی در قطار عازم شیراز خالی است؟",
+            "en": "Excuse me, is this seat on the train to Shiraz free?"
           }
         },
         "takeaway": {
@@ -2166,7 +2345,7 @@
             "rows": [
               [
                 {
-                  "text": "Şaıraz'a giden trendeki"
+                  "text": "Şiraz'a giden trendeki"
                 },
                 {
                   "text": "Şiraz'a giden trendeki bu koltuk boş mu?"
@@ -2178,7 +2357,7 @@
               ],
               [
                 {
-                  "text": "Hayır, boştur"
+                  "text": "Evet, boş"
                 },
                 {
                   "text": "Evet, boş."
@@ -2195,18 +2374,18 @@
       {
         "id": "g02",
         "title": {
-          "fa": "آنجا هستم یا آنجا می‌روم؟",
-          "en": "Being there versus going there"
+          "fa": "جهت رفتن و دلیل سفر",
+          "en": "A destination and a reason for travel"
         },
         "explanation": {
-          "fa": "oradayım یعنی «آنجا هستم» و نه «به آنجا می‌روم». برای هم‌مقصد بودن Ben de oraya gidiyorum طبیعی است. ترجمه نباید این ناسازگاری منبع را پنهان کند.",
-          "en": "Oradayım means I am there, not I am going there. Ben de oraya gidiyorum naturally expresses a shared destination. Translation must not hide the source inconsistency."
+          "fa": "oraya جهت «به آنجا» را بیان می‌کند، نه محل ثابت orada. ben de یعنی من هم؛ بهنام با ثریا هم‌مقصد است اما دلیل او جلسهٔ کاری و دلیل ثریا دیدار خانواده است.",
+          "en": "Oraya means to there, unlike locative orada. Ben de means me too: Behnam shares Sorayya’s destination but travels for a business meeting, while she visits family."
         },
         "example": {
-          "text": "Ben de oradayım, yarın sabah bir iş toplantım var.",
+          "text": "Ben de oraya gidiyorum, yarın sabah bir iş toplantım var.",
           "translation": {
-            "fa": "من هم آنجا هستم؛ فردا صبح یک جلسهٔ کاری دارم. [منبع «آن‌جا هستم» می‌گوید، نه «به آن‌جا می‌روم»]",
-            "en": "I'm there too; I have a business meeting tomorrow morning. [The source says “I'm there,” not “I'm going there.”]"
+            "fa": "من هم به آنجا می‌روم؛ فردا صبح یک جلسهٔ کاری دارم.",
+            "en": "I'm going there too; I have a business meeting tomorrow morning."
           }
         },
         "takeaway": {
@@ -2236,7 +2415,7 @@
             "rows": [
               [
                 {
-                  "text": "Ben de oradayım"
+                  "text": "Ben de oraya gidiyorum"
                 },
                 {
                   "text": "Ben de oraya gidiyorum."
@@ -2253,23 +2432,23 @@
       {
         "id": "g03",
         "title": {
-          "fa": "مدت مسیر، نه برنامهٔ واقعی قطار",
-          "en": "Travel duration, not a verified timetable"
+          "fa": "پرسش مدت و عدد تقریبی",
+          "en": "Asking duration and giving an approximation"
         },
         "explanation": {
-          "fa": "-den مبدأ و -a مقصد را نشان می‌دهد. varmak رسیدن است و ne kadar sürer مدت را می‌پرسد. «حدود شش ساعت» فقط ادعای گفت‌وگوست؛ برنامهٔ تأییدشدهٔ سفر نیست. املای ترکی express نیز ekspres است.",
-          "en": "-den marks origin and -a marks destination. Varmak means arrive; ne kadar sürer asks duration. About six hours is only a dialogue claim, not a verified timetable. Standard Turkish spells express as ekspres."
+          "fa": "ne kadar sürer مدت سفر را می‌پرسد، نه ساعت حرکت یا قیمت. yaklaşık altı saat حدود شش ساعت است؛ فقط ادعای همین گفت‌وگوست و برنامهٔ واقعی تأییدشده نیست.",
+          "en": "Ne kadar sürer asks duration, not departure time or price. Yaklaşık altı saat means about six hours; it is only this dialogue’s claim, not a verified timetable."
         },
         "example": {
-          "text": "Tebriz'den Şaıraz'a varmak ne kadar sürer?",
+          "text": "Yolculuk ne kadar sürer?",
           "translation": {
-            "fa": "رسیدن از تبریز به شیراز چقدر طول می‌کشد؟",
-            "en": "How long does it take to get from Tabriz to Shiraz?"
+            "fa": "سفر چقدر طول می‌کشد؟",
+            "en": "How long does the journey take?"
           }
         },
         "takeaway": {
-          "fa": "الگوی کاربردی: Tebriz’den Şiraz’a varmak ne kadar sürer?",
-          "en": "Use: Tebriz’den Şiraz’a varmak ne kadar sürer?"
+          "fa": "الگوی کاربردی: Yolculuk ne kadar sürer?",
+          "en": "Use: Yolculuk ne kadar sürer?"
         },
         "tables": [
           {
@@ -2294,14 +2473,14 @@
             "rows": [
               [
                 {
-                  "text": "varmak ne kadar sürer"
+                  "text": "Yolculuk ne kadar sürer"
                 },
                 {
-                  "text": "Tebriz’den Şiraz’a varmak ne kadar sürer?"
+                  "text": "Yolculuk ne kadar sürer?"
                 },
                 {
-                  "fa": "رسیدن از تبریز به شیراز چقدر طول می‌کشد؟",
-                  "en": "How long does it take to get from Tabriz to Shiraz?"
+                  "fa": "سفر چقدر طول می‌کشد؟",
+                  "en": "How long does the journey take?"
                 }
               ]
             ]
@@ -2311,18 +2490,18 @@
       {
         "id": "g04",
         "title": {
-          "fa": "عادت در برابر تصمیم امروز",
-          "en": "A habit versus today’s intention"
+          "fa": "عادت در برابر برنامهٔ امروز",
+          "en": "Habit versus today’s intention"
         },
         "explanation": {
-          "fa": "genelde çalışıyorum عادت را در بافت مشخص می‌کند. با ama برنامهٔ امروز از عادت جدا شده و bakacağım آینده است. -ip در dinlenip دو فعالیتِ یک فاعل را پیوند می‌دهد: استراحت و تماشای منظره.",
-          "en": "Genelde çalışıyorum describes a habit in context. Ama contrasts today, and bakacağım is future. The -ip in dinlenip links two actions by the same subject: resting and looking at scenery."
+          "fa": "genelde عادتِ کار با رایانه را می‌رساند؛ ama امروز را از آن جدا می‌کند. dinlenip دو فعالیتِ یک فاعل را وصل و bakacağım آینده را روشن می‌کند.",
+          "en": "Genelde marks the usual computer work; ama contrasts today. Dinlenip links actions by one subject and bakacağım makes the future intention explicit."
         },
         "example": {
-          "text": "Genelde bilgisayar üzerinden çalışıyorum, ama bugün dinlenip manzaraya bakacağım.",
+          "text": "Ben genelde bilgisayarda çalışıyorum, ama bugün dinlenip manzaraya bakacağım. Siz ne tür kitaplar okuyorsunuz?",
           "translation": {
-            "fa": "معمولاً با رایانه کار می‌کنم، اما امروز استراحت می‌کنم و منظره را تماشا خواهم کرد.",
-            "en": "I usually work on a computer, but today I'll rest and look at the scenery."
+            "fa": "من معمولاً با رایانه کار می‌کنم، اما امروز استراحت می‌کنم و منظره را تماشا خواهم کرد. شما چه نوع کتاب‌هایی می‌خوانید؟",
+            "en": "I usually work on a computer, but today I'll rest and look at the scenery. What kinds of books do you read?"
           }
         },
         "takeaway": {
@@ -2369,23 +2548,23 @@
       {
         "id": "g05",
         "title": {
-          "fa": "کتاب تاریخ و کوتاه‌ترشدن سفر",
-          "en": "History books making a journey feel shorter"
+          "fa": "لذت‌بخش‌ترکردن سفر",
+          "en": "Making a journey more enjoyable"
         },
         "explanation": {
-          "fa": "tarih kitapları ترکیب اسمی است، نه الزاماً مفعول معین. yolculuku غلط است؛ yolculuğu درست است. «کوتاه می‌کنند» دربارهٔ احساس گذر زمان است، نه سرعت واقعی قطار. منبع ابتدا از ثریا می‌پرسد ولی بهنام از کتاب‌های خودش جواب می‌دهد.",
-          "en": "Tarih kitapları is a noun compound, not necessarily a definite object. Source yolculuku should be yolculuğu. Shortening refers to perceived travel time, not train speed. The source asks Sorayya about reading but Behnam answers about his own books."
+          "fa": "daha keyifli hâle getirmek یعنی به حالت لذت‌بخش‌تری تبدیل‌کردن. yolculukları مفعولِ جمع است؛ ادعا دربارهٔ تجربهٔ سفر است، نه کوتاه‌شدن واقعی مسیر یا زمان قطار. تاریخ، موضوع کتاب‌هاست.",
+          "en": "Daha keyifli hâle getirmek means make more enjoyable. Yolculukları is a plural object; this concerns the travel experience, not a shorter route or train time. History is the books’ subject."
         },
         "example": {
-          "text": "Tarih kitapları okuyorum, uzun yolculuku kısaltıyorlar.",
+          "text": "Tarih kitapları okuyorum, uzun yolculukları daha keyifli hâle getiriyorlar.",
           "translation": {
-            "fa": "کتاب‌های تاریخ می‌خوانم؛ سفر طولانی را کوتاه‌تر می‌کنند. [پسوند منبع غلط است]",
-            "en": "I read history books; they make a long journey shorter. [The source suffix is faulty.]"
+            "fa": "کتاب‌های تاریخ می‌خوانم؛ سفرهای طولانی را لذت‌بخش‌تر می‌کنند.",
+            "en": "I read history books; they make long journeys more enjoyable."
           }
         },
         "takeaway": {
-          "fa": "الگوی کاربردی: Uzun yolculuğu kısaltıyorlar.",
-          "en": "Use: Uzun yolculuğu kısaltıyorlar."
+          "fa": "الگوی کاربردی: Uzun yolculukları daha keyifli hâle getiriyorlar.",
+          "en": "Use: Uzun yolculukları daha keyifli hâle getiriyorlar."
         },
         "tables": [
           {
@@ -2410,14 +2589,14 @@
             "rows": [
               [
                 {
-                  "text": "uzun yolculuku kısaltıyorlar"
+                  "text": "uzun yolculukları daha keyifli hâle getiriyorlar"
                 },
                 {
-                  "text": "Uzun yolculuğu kısaltıyorlar."
+                  "text": "Uzun yolculukları daha keyifli hâle getiriyorlar."
                 },
                 {
-                  "fa": "سفر طولانی را کوتاه‌تر جلوه می‌دهند.",
-                  "en": "They make a long journey feel shorter."
+                  "fa": "سفرهای طولانی را لذت‌بخش‌تر می‌کنند.",
+                  "en": "They make long journeys more enjoyable."
                 }
               ]
             ]
@@ -2427,23 +2606,23 @@
       {
         "id": "g06",
         "title": {
-          "fa": "پیشنهاد کتاب: خطای منبع و عدم قطعیت",
-          "en": "A book offer: source error and uncertainty"
+          "fa": "پیشنهاد امانت‌دادن کتاب",
+          "en": "Offering to lend a book"
         },
         "explanation": {
-          "fa": "Istiyorsanız باید İstiyorsanız باشد. ödev ederim ساخت درستی نیست؛ ödev یعنی تکلیف. با توجه به کتاب داخل کیف، احتمالاً Ödünç verebilirim «می‌توانم امانت بدهم» منظور است، ولی این برداشت قطعی نیست. kitab هم باید kitap باشد.",
-          "en": "Istiyorsanız should start with İ. Ödev ederim is malformed; ödev means homework. A book in the bag suggests Ödünç verebilirim, I can lend it, but that intention is uncertain. Kitab should also be kitap."
+          "fa": "İsterseniz شرطِ مؤدبانهٔ اگر بخواهید است. ödünç vermek امانت‌دادن و verebilirim پیشنهادِ امکان آن است. çantamda مالک و مکان را یکجا مشخص می‌کند: در کیف من.",
+          "en": "İsterseniz politely means if you would like. Ödünç vermek means lend and verebilirim offers the ability to do so. Çantamda combines ownership and location: in my bag."
         },
         "example": {
-          "text": "Istiyorsanız ödev ederim, çantamda güzel bir kitab var.",
+          "text": "İsterseniz size bir kitap ödünç verebilirim, çantamda güzel bir kitap var.",
           "translation": {
-            "fa": "اگر بخواهید، تکلیف می‌کنم؛ در کیفم کتاب خوبی هست. [ödev ederim نادرست است؛ احتمالاً منظور امانت‌دادن است]",
-            "en": "If you want, I “do homework”; I have a nice book in my bag. [Ödev ederim is malformed; lending a book is a likely intention.]"
+            "fa": "اگر بخواهید، می‌توانم کتابی به شما امانت بدهم؛ در کیفم کتاب خوبی هست.",
+            "en": "If you'd like, I can lend you a book; I have a nice book in my bag."
           }
         },
         "takeaway": {
-          "fa": "الگوی کاربردی: İstiyorsanız ödünç verebilirim.",
-          "en": "Use: İstiyorsanız ödünç verebilirim."
+          "fa": "الگوی کاربردی: İsterseniz size bir kitap ödünç verebilirim.",
+          "en": "Use: İsterseniz size bir kitap ödünç verebilirim."
         },
         "tables": [
           {
@@ -2468,26 +2647,14 @@
             "rows": [
               [
                 {
-                  "text": "Istiyorsanız ödev ederim"
+                  "text": "İsterseniz size bir kitap ödünç verebilirim"
                 },
                 {
-                  "text": "İstiyorsanız ödünç verebilirim."
+                  "text": "İsterseniz size bir kitap ödünç verebilirim."
                 },
                 {
-                  "fa": "اگر بخواهید، می‌توانم امانت بدهم. [بازنویسی احتمالی]",
-                  "en": "If you want, I can lend it. [A possible repair.]"
-                }
-              ],
-              [
-                {
-                  "text": "güzel bir kitab var"
-                },
-                {
-                  "text": "Güzel bir kitap var."
-                },
-                {
-                  "fa": "کتاب خوبی هست.",
-                  "en": "There is a nice book."
+                  "fa": "اگر بخواهید می‌توانم کتابی به شما امانت بدهم.",
+                  "en": "If you would like, I can lend you a book."
                 }
               ]
             ]
@@ -2508,34 +2675,34 @@
           "en": "Is this seat free?"
         },
         "context": {
-          "fa": "پیش از نشستن در قطار؛ پاسخ منبع با Hayır ناسازگار است.",
-          "en": "Before taking a train seat; the source reply with Hayır is inconsistent."
+          "fa": "پرسیدن پیش از نشستن؛ پاسخ مثبت Evet, boş است.",
+          "en": "Asking before sitting; the positive response is Evet, boş."
         },
         "example": {
-          "text": "Afedersiniz, Şaıraz'a giden trendeki bu koltuk boş mu?",
+          "text": "Afedersiniz, Şiraz'a giden trendeki bu koltuk boş mu?",
           "translation": {
-            "fa": "ببخشید، این صندلی در قطار عازم شیراز خالی است؟ [نام شهر در منبع غلط تایپ شده]",
-            "en": "Excuse me, is this seat on the train to Shiraz free? [The city name is mistyped in the source.]"
+            "fa": "ببخشید، این صندلی در قطار عازم شیراز خالی است؟",
+            "en": "Excuse me, is this seat on the train to Shiraz free?"
           }
         }
       },
       {
         "id": "p02",
-        "text": "ailemi ziyaret için",
+        "text": "ailemi ziyaret etmek için",
         "pronunciation": {
-          "faReading": "ایلِمی زییارِت یچین",
-          "ipa": "/ailemi zijaɾet itʃin/"
+          "faReading": "ایلِمی زییارِت اِتمِک یچین",
+          "ipa": "/ailemi zijaɾet etmek itʃin/"
         },
         "meaning": {
           "fa": "برای دیدن خانواده‌ام",
           "en": "To visit my family"
         },
         "context": {
-          "fa": "دلیل سفر ثریا، نه دلیل سفر بهنام.",
-          "en": "Sorayya’s reason for travel, not Behnam’s."
+          "fa": "هدف سفر ثریا، نه هدف سفر کاری بهنام.",
+          "en": "Sorayya’s travel purpose, not Behnam’s business purpose."
         },
         "example": {
-          "text": "Çok teşekkür ederim, ailemi ziyaret için Şaıraz'a gidiyorum.",
+          "text": "Çok teşekkür ederim, ailemi ziyaret etmek için Şiraz'a gidiyorum.",
           "translation": {
             "fa": "خیلی متشکرم؛ برای دیدن خانواده‌ام به شیراز می‌روم.",
             "en": "Thank you very much; I'm going to Shiraz to visit my family."
@@ -2558,10 +2725,10 @@
           "en": "Asks duration, not price or departure time."
         },
         "example": {
-          "text": "Tebriz'den Şaıraz'a varmak ne kadar sürer?",
+          "text": "Yolculuk ne kadar sürer?",
           "translation": {
-            "fa": "رسیدن از تبریز به شیراز چقدر طول می‌کشد؟",
-            "en": "How long does it take to get from Tabriz to Shiraz?"
+            "fa": "سفر چقدر طول می‌کشد؟",
+            "en": "How long does the journey take?"
           }
         }
       },
@@ -2581,7 +2748,7 @@
           "en": "An approximate fictional-dialogue claim, not a verified timetable."
         },
         "example": {
-          "text": "Bu express trenle yaklaşık altı saat sürer.",
+          "text": "Bu ekspres trenle yaklaşık altı saat sürer.",
           "translation": {
             "fa": "با این قطار سریع حدود شش ساعت طول می‌کشد.",
             "en": "It takes about six hours on this express train."
@@ -2604,10 +2771,10 @@
           "en": "Today’s intention, contrasted with usually working on a computer."
         },
         "example": {
-          "text": "Genelde bilgisayar üzerinden çalışıyorum, ama bugün dinlenip manzaraya bakacağım.",
+          "text": "Ben genelde bilgisayarda çalışıyorum, ama bugün dinlenip manzaraya bakacağım. Siz ne tür kitaplar okuyorsunuz?",
           "translation": {
-            "fa": "معمولاً با رایانه کار می‌کنم، اما امروز استراحت می‌کنم و منظره را تماشا خواهم کرد.",
-            "en": "I usually work on a computer, but today I'll rest and look at the scenery."
+            "fa": "من معمولاً با رایانه کار می‌کنم، اما امروز استراحت می‌کنم و منظره را تماشا خواهم کرد. شما چه نوع کتاب‌هایی می‌خوانید؟",
+            "en": "I usually work on a computer, but today I'll rest and look at the scenery. What kinds of books do you read?"
           }
         }
       },
@@ -2627,10 +2794,10 @@
           "en": "A tentative intention to try a history book on a later journey."
         },
         "example": {
-          "text": "Bu güzel bir fikir, belki sonraki sefer tarih kitabı denerim.",
+          "text": "Güzel bir fikir, belki sonraki sefer bir tarih kitabı okurum.",
           "translation": {
-            "fa": "فکر خوبی است؛ شاید دفعهٔ بعد کتاب تاریخی امتحان کنم.",
-            "en": "That's a nice idea; perhaps I'll try a history book next time."
+            "fa": "فکر خوبی است؛ شاید دفعهٔ بعد یک کتاب تاریخ بخوانم.",
+            "en": "Nice idea; perhaps I'll read a history book next time."
           }
         }
       }
@@ -2806,36 +2973,36 @@
         "stage": "review",
         "type": "multiple_choice",
         "prompt": {
-          "fa": "دربارهٔ آخرین پیشنهاد کدام تحلیل دقیق‌تر است؟",
-          "en": "Which reading of the final offer is most careful?"
+          "fa": "بهنام در پایان چه پیشنهادی می‌دهد؟",
+          "en": "What does Behnam offer at the end?"
         },
         "options": [
           {
             "id": "o1",
             "text": {
-              "fa": "ödev ederim معیوب است؛ امانت‌دادن فقط برداشت احتمالی است",
-              "en": "Ödev ederim is malformed; lending is only a possible intention"
+              "fa": "امانت‌دادن یک کتاب از کیفش",
+              "en": "Lending a book from his bag"
             }
           },
           {
             "id": "o2",
             "text": {
-              "fa": "ödev ederim شکل معیار امانت‌دادن است",
-              "en": "Ödev ederim is standard Turkish for lending"
+              "fa": "فروختن رایانه‌اش",
+              "en": "Selling his computer"
             }
           },
           {
             "id": "o3",
             "text": {
-              "fa": "گوینده حتماً کتاب را می‌فروشد",
-              "en": "The speaker is definitely selling the book"
+              "fa": "عوض‌کردن مقصد سفر",
+              "en": "Changing the travel destination"
             }
           }
         ],
         "correctOptionId": "o1",
         "explanation": {
-          "fa": "ödev یعنی تکلیف؛ وجود کتاب در کیف فقط قرینه‌ای برای بازنویسی احتمالی است.",
-          "en": "Ödev means homework; the book in the bag only supports a possible editorial repair."
+          "fa": "ödünç verebilirim پیشنهاد امانت‌دادن و çantamda محل کتاب است.",
+          "en": "Ödünç verebilirim offers to lend; çantamda says the book is in his bag."
         },
         "evidenceTurnIds": [
           "t12"

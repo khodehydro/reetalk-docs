@@ -30,10 +30,10 @@
     {
       "id": "t01",
       "speakerId": "nima",
-      "text": "Afedersiniz, telefon numaranız varsa mı?",
+      "text": "Afedersiniz, telefon numaranız nedir?",
       "translation": {
-        "fa": "ببخشید، شمارهٔ تلفن دارید؟ [مقصود ساخت نادرست منبع]",
-        "en": "Excuse me, do you have a phone number? [Intended meaning of the faulty source construction.]"
+        "fa": "ببخشید، شمارهٔ تلفن شما چیست؟",
+        "en": "Excuse me, what is your phone number?"
       },
       "tokens": [
         {
@@ -58,17 +58,10 @@
           }
         },
         {
-          "surface": "varsa",
+          "surface": "nedir?",
           "gloss": {
-            "fa": "اگر هست؛ اینجا نادرست در پرسش ساده",
-            "en": "if there is; faulty here in a simple question"
-          }
-        },
-        {
-          "surface": "mı?",
-          "gloss": {
-            "fa": "آیا؛ جزء پرسشی",
-            "en": "question particle"
+            "fa": "چیست؟",
+            "en": "what is it?"
           }
         }
       ]
@@ -76,21 +69,14 @@
     {
       "id": "t02",
       "speakerId": "parisa",
-      "text": "Evet, beş beş beş, bir iki üç dört.",
+      "text": "Beş beş beş, bir iki üç dört.",
       "translation": {
-        "fa": "بله، پنج پنج پنج، یک دو سه چهار.",
-        "en": "Yes, five five five, one two three four."
+        "fa": "پنج پنج پنج، یک دو سه چهار.",
+        "en": "Five five five, one two three four."
       },
       "tokens": [
         {
-          "surface": "Evet,",
-          "gloss": {
-            "fa": "بله",
-            "en": "yes"
-          }
-        },
-        {
-          "surface": "beş",
+          "surface": "Beş",
           "gloss": {
             "fa": "پنج",
             "en": "five"
@@ -221,10 +207,10 @@
     {
       "id": "t05",
       "speakerId": "nima",
-      "text": "nima.rezaei at example dot com adresi.",
+      "text": "nima.rezaei at example dot com.",
       "translation": {
-        "fa": "نشانی‌اش nima.rezaei at example dot com است.",
-        "en": "The address is nima.rezaei at example dot com."
+        "fa": "ایمیلم nima.rezaei@example.com است.",
+        "en": "My email is nima.rezaei@example.com."
       },
       "tokens": [
         {
@@ -256,17 +242,10 @@
           }
         },
         {
-          "surface": "com",
+          "surface": "com.",
           "gloss": {
             "fa": "کام؛ بخش پایانی نشانی",
             "en": "com (email domain ending)"
-          }
-        },
-        {
-          "surface": "adresi.",
-          "gloss": {
-            "fa": "نشانیِ آن",
-            "en": "its address"
           }
         }
       ]
@@ -274,10 +253,10 @@
     {
       "id": "t06",
       "speakerId": "parisa",
-      "text": "Bunu şu an telefonuma kaydedeceğim.",
+      "text": "Bunu şimdi telefonuma kaydedeceğim.",
       "translation": {
-        "fa": "همین الان این را در تلفنم ذخیره خواهم کرد.",
-        "en": "I'll save this on my phone right now."
+        "fa": "این را الان در تلفنم ذخیره می‌کنم.",
+        "en": "I'll save this on my phone now."
       },
       "tokens": [
         {
@@ -288,17 +267,10 @@
           }
         },
         {
-          "surface": "şu",
+          "surface": "şimdi",
           "gloss": {
-            "fa": "همین؛ آن",
-            "en": "this; that"
-          }
-        },
-        {
-          "surface": "an",
-          "gloss": {
-            "fa": "لحظه",
-            "en": "moment"
+            "fa": "اکنون",
+            "en": "now"
           }
         },
         {
@@ -320,10 +292,10 @@
     {
       "id": "t07",
       "speakerId": "nima",
-      "text": "Eve güvenle dönerken arayır mısın?",
+      "text": "Eve sağ salim varınca beni arar mısınız?",
       "translation": {
-        "fa": "موقع برگشتنِ امن به خانه زنگ می‌زنی؟ [صورت فعل در منبع غلط است]",
-        "en": "Will you call while returning home safely? [The source verb form is misspelled.]"
+        "fa": "وقتی سالم به خانه رسیدید به من زنگ می‌زنید؟",
+        "en": "Will you call me when you get home safely?"
       },
       "tokens": [
         {
@@ -334,31 +306,45 @@
           }
         },
         {
-          "surface": "güvenle",
+          "surface": "sağ",
           "gloss": {
-            "fa": "با ایمنی",
-            "en": "safely"
+            "fa": "سالم؛ همراه salim",
+            "en": "safe; with salim: safe and sound"
           }
         },
         {
-          "surface": "dönerken",
+          "surface": "salim",
           "gloss": {
-            "fa": "هنگام برگشتن",
-            "en": "while returning"
+            "fa": "سالم؛ همراه sağ",
+            "en": "safe; with sağ: safe and sound"
           }
         },
         {
-          "surface": "arayır",
+          "surface": "varınca",
           "gloss": {
-            "fa": "صورت معیوبِ فعل زنگ‌زدن [صورت نامعیار منبع؛ معیار در این بافت: arar (in arar mısın?)]",
-            "en": "malformed form of call [Nonstandard source form; use in this context: arar (in arar mısın?)]"
+            "fa": "وقتی رسیدید",
+            "en": "when arriving"
           }
         },
         {
-          "surface": "mısın?",
+          "surface": "beni",
           "gloss": {
-            "fa": "آیا تو ...؟؛ جزء پرسشی",
-            "en": "informal singular question ending"
+            "fa": "مرا؛ به من با زنگ‌زدن",
+            "en": "me (object of call)"
+          }
+        },
+        {
+          "surface": "arar",
+          "gloss": {
+            "fa": "زنگ می‌زند؛ در درخواستِ تماس",
+            "en": "calls; in a request to call"
+          }
+        },
+        {
+          "surface": "mısınız?",
+          "gloss": {
+            "fa": "آیا شما ...؟؛ جزء پرسشی مؤدبانه",
+            "en": "polite or plural question ending"
           }
         }
       ]
@@ -366,9 +352,9 @@
     {
       "id": "t08",
       "speakerId": "parisa",
-      "text": "Ararım, size de mesaj atarım.",
+      "text": "Ararım, size mesaj da atarım.",
       "translation": {
-        "fa": "زنگ می‌زنم؛ برای شما هم پیام می‌فرستم.",
+        "fa": "زنگ می‌زنم؛ برایتان پیام هم می‌فرستم.",
         "en": "I'll call, and I'll send you a message too."
       },
       "tokens": [
@@ -387,17 +373,17 @@
           }
         },
         {
-          "surface": "de",
-          "gloss": {
-            "fa": "هم؛ نیز",
-            "en": "also; too"
-          }
-        },
-        {
           "surface": "mesaj",
           "gloss": {
             "fa": "پیام",
             "en": "message"
+          }
+        },
+        {
+          "surface": "da",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
           }
         },
         {
@@ -424,10 +410,10 @@
           "en": "excuse me"
         },
         "example": {
-          "text": "Afedersiniz, telefon numaranız varsa mı?",
+          "text": "Afedersiniz, telefon numaranız nedir?",
           "translation": {
-            "fa": "ببخشید، شمارهٔ تلفن دارید؟ [مقصود ساخت نادرست منبع]",
-            "en": "Excuse me, do you have a phone number? [Intended meaning of the faulty source construction.]"
+            "fa": "ببخشید، شمارهٔ تلفن شما چیست؟",
+            "en": "Excuse me, what is your phone number?"
           }
         }
       },
@@ -443,10 +429,10 @@
           "en": "phone"
         },
         "example": {
-          "text": "Afedersiniz, telefon numaranız varsa mı?",
+          "text": "Afedersiniz, telefon numaranız nedir?",
           "translation": {
-            "fa": "ببخشید، شمارهٔ تلفن دارید؟ [مقصود ساخت نادرست منبع]",
-            "en": "Excuse me, do you have a phone number? [Intended meaning of the faulty source construction.]"
+            "fa": "ببخشید، شمارهٔ تلفن شما چیست؟",
+            "en": "Excuse me, what is your phone number?"
           }
         }
       },
@@ -462,72 +448,34 @@
           "en": "your number"
         },
         "example": {
-          "text": "Afedersiniz, telefon numaranız varsa mı?",
+          "text": "Afedersiniz, telefon numaranız nedir?",
           "translation": {
-            "fa": "ببخشید، شمارهٔ تلفن دارید؟ [مقصود ساخت نادرست منبع]",
-            "en": "Excuse me, do you have a phone number? [Intended meaning of the faulty source construction.]"
+            "fa": "ببخشید، شمارهٔ تلفن شما چیست؟",
+            "en": "Excuse me, what is your phone number?"
           }
         }
       },
       {
         "id": "w004",
-        "text": "varsa",
+        "text": "nedir",
         "pronunciation": {
-          "faReading": "وارسا",
-          "ipa": "/vaɾsa/"
+          "faReading": "نِدیر",
+          "ipa": "/nediɾ/"
         },
         "meaning": {
-          "fa": "اگر هست؛ اینجا نادرست در پرسش ساده",
-          "en": "if there is; faulty here in a simple question"
+          "fa": "چیست؟",
+          "en": "what is it?"
         },
         "example": {
-          "text": "Afedersiniz, telefon numaranız varsa mı?",
+          "text": "Afedersiniz, telefon numaranız nedir?",
           "translation": {
-            "fa": "ببخشید، شمارهٔ تلفن دارید؟ [مقصود ساخت نادرست منبع]",
-            "en": "Excuse me, do you have a phone number? [Intended meaning of the faulty source construction.]"
+            "fa": "ببخشید، شمارهٔ تلفن شما چیست؟",
+            "en": "Excuse me, what is your phone number?"
           }
         }
       },
       {
         "id": "w005",
-        "text": "mı",
-        "pronunciation": {
-          "faReading": "ماِ",
-          "ipa": "/mɯ/"
-        },
-        "meaning": {
-          "fa": "آیا؛ جزء پرسشی",
-          "en": "question particle"
-        },
-        "example": {
-          "text": "Afedersiniz, telefon numaranız varsa mı?",
-          "translation": {
-            "fa": "ببخشید، شمارهٔ تلفن دارید؟ [مقصود ساخت نادرست منبع]",
-            "en": "Excuse me, do you have a phone number? [Intended meaning of the faulty source construction.]"
-          }
-        }
-      },
-      {
-        "id": "w006",
-        "text": "evet",
-        "pronunciation": {
-          "faReading": "اِوِت",
-          "ipa": "/evet/"
-        },
-        "meaning": {
-          "fa": "بله",
-          "en": "yes"
-        },
-        "example": {
-          "text": "Evet, beş beş beş, bir iki üç dört.",
-          "translation": {
-            "fa": "بله، پنج پنج پنج، یک دو سه چهار.",
-            "en": "Yes, five five five, one two three four."
-          }
-        }
-      },
-      {
-        "id": "w007",
         "text": "beş",
         "pronunciation": {
           "faReading": "بِش",
@@ -538,15 +486,15 @@
           "en": "five"
         },
         "example": {
-          "text": "Evet, beş beş beş, bir iki üç dört.",
+          "text": "Beş beş beş, bir iki üç dört.",
           "translation": {
-            "fa": "بله، پنج پنج پنج، یک دو سه چهار.",
-            "en": "Yes, five five five, one two three four."
+            "fa": "پنج پنج پنج، یک دو سه چهار.",
+            "en": "Five five five, one two three four."
           }
         }
       },
       {
-        "id": "w008",
+        "id": "w006",
         "text": "bir",
         "pronunciation": {
           "faReading": "بیر",
@@ -557,15 +505,15 @@
           "en": "a; one"
         },
         "example": {
-          "text": "Evet, beş beş beş, bir iki üç dört.",
+          "text": "Beş beş beş, bir iki üç dört.",
           "translation": {
-            "fa": "بله، پنج پنج پنج، یک دو سه چهار.",
-            "en": "Yes, five five five, one two three four."
+            "fa": "پنج پنج پنج، یک دو سه چهار.",
+            "en": "Five five five, one two three four."
           }
         }
       },
       {
-        "id": "w009",
+        "id": "w007",
         "text": "iki",
         "pronunciation": {
           "faReading": "یکی",
@@ -576,15 +524,15 @@
           "en": "two"
         },
         "example": {
-          "text": "Evet, beş beş beş, bir iki üç dört.",
+          "text": "Beş beş beş, bir iki üç dört.",
           "translation": {
-            "fa": "بله، پنج پنج پنج، یک دو سه چهار.",
-            "en": "Yes, five five five, one two three four."
+            "fa": "پنج پنج پنج، یک دو سه چهار.",
+            "en": "Five five five, one two three four."
           }
         }
       },
       {
-        "id": "w010",
+        "id": "w008",
         "text": "üç",
         "pronunciation": {
           "faReading": "وْچ",
@@ -595,15 +543,15 @@
           "en": "three"
         },
         "example": {
-          "text": "Evet, beş beş beş, bir iki üç dört.",
+          "text": "Beş beş beş, bir iki üç dört.",
           "translation": {
-            "fa": "بله، پنج پنج پنج، یک دو سه چهار.",
-            "en": "Yes, five five five, one two three four."
+            "fa": "پنج پنج پنج، یک دو سه چهار.",
+            "en": "Five five five, one two three four."
           }
         }
       },
       {
-        "id": "w011",
+        "id": "w009",
         "text": "dört",
         "pronunciation": {
           "faReading": "دؤرت",
@@ -614,15 +562,15 @@
           "en": "four"
         },
         "example": {
-          "text": "Evet, beş beş beş, bir iki üç dört.",
+          "text": "Beş beş beş, bir iki üç dört.",
           "translation": {
-            "fa": "بله، پنج پنج پنج، یک دو سه چهار.",
-            "en": "Yes, five five five, one two three four."
+            "fa": "پنج پنج پنج، یک دو سه چهار.",
+            "en": "Five five five, one two three four."
           }
         }
       },
       {
-        "id": "w012",
+        "id": "w010",
         "text": "yazayım",
         "pronunciation": {
           "faReading": "یازایاِم",
@@ -641,7 +589,7 @@
         }
       },
       {
-        "id": "w013",
+        "id": "w011",
         "text": "teşekkür",
         "pronunciation": {
           "faReading": "تِشِکّوْر",
@@ -660,7 +608,7 @@
         }
       },
       {
-        "id": "w014",
+        "id": "w012",
         "text": "ederim",
         "pronunciation": {
           "faReading": "اِدِریم",
@@ -679,7 +627,7 @@
         }
       },
       {
-        "id": "w015",
+        "id": "w013",
         "text": "rica",
         "pronunciation": {
           "faReading": "ریجا",
@@ -698,7 +646,7 @@
         }
       },
       {
-        "id": "w016",
+        "id": "w014",
         "text": "ya",
         "pronunciation": {
           "faReading": "یا",
@@ -717,7 +665,7 @@
         }
       },
       {
-        "id": "w017",
+        "id": "w015",
         "text": "e-posta",
         "pronunciation": {
           "faReading": "اِ-پُستا",
@@ -736,7 +684,7 @@
         }
       },
       {
-        "id": "w018",
+        "id": "w016",
         "text": "adresiniz",
         "pronunciation": {
           "faReading": "ادرِسینیز",
@@ -755,7 +703,7 @@
         }
       },
       {
-        "id": "w019",
+        "id": "w017",
         "text": "nima.rezaei",
         "pronunciation": {
           "faReading": "نیما دات رضایی",
@@ -766,15 +714,15 @@
           "en": "nima.rezaei (email username)"
         },
         "example": {
-          "text": "nima.rezaei at example dot com adresi.",
+          "text": "nima.rezaei at example dot com.",
           "translation": {
-            "fa": "نشانی‌اش nima.rezaei at example dot com است.",
-            "en": "The address is nima.rezaei at example dot com."
+            "fa": "ایمیلم nima.rezaei@example.com است.",
+            "en": "My email is nima.rezaei@example.com."
           }
         }
       },
       {
-        "id": "w020",
+        "id": "w018",
         "text": "at",
         "pronunciation": {
           "faReading": "اَت",
@@ -785,15 +733,15 @@
           "en": "at; spoken @ in an email"
         },
         "example": {
-          "text": "nima.rezaei at example dot com adresi.",
+          "text": "nima.rezaei at example dot com.",
           "translation": {
-            "fa": "نشانی‌اش nima.rezaei at example dot com است.",
-            "en": "The address is nima.rezaei at example dot com."
+            "fa": "ایمیلم nima.rezaei@example.com است.",
+            "en": "My email is nima.rezaei@example.com."
           }
         }
       },
       {
-        "id": "w021",
+        "id": "w019",
         "text": "example",
         "pronunciation": {
           "faReading": "اِگ‌زَمپِل",
@@ -804,15 +752,15 @@
           "en": "example (sample email domain)"
         },
         "example": {
-          "text": "nima.rezaei at example dot com adresi.",
+          "text": "nima.rezaei at example dot com.",
           "translation": {
-            "fa": "نشانی‌اش nima.rezaei at example dot com است.",
-            "en": "The address is nima.rezaei at example dot com."
+            "fa": "ایمیلم nima.rezaei@example.com است.",
+            "en": "My email is nima.rezaei@example.com."
           }
         }
       },
       {
-        "id": "w022",
+        "id": "w020",
         "text": "dot",
         "pronunciation": {
           "faReading": "دات",
@@ -823,15 +771,15 @@
           "en": "dot in an email address"
         },
         "example": {
-          "text": "nima.rezaei at example dot com adresi.",
+          "text": "nima.rezaei at example dot com.",
           "translation": {
-            "fa": "نشانی‌اش nima.rezaei at example dot com است.",
-            "en": "The address is nima.rezaei at example dot com."
+            "fa": "ایمیلم nima.rezaei@example.com است.",
+            "en": "My email is nima.rezaei@example.com."
           }
         }
       },
       {
-        "id": "w023",
+        "id": "w021",
         "text": "com",
         "pronunciation": {
           "faReading": "کام",
@@ -842,34 +790,15 @@
           "en": "com (email domain ending)"
         },
         "example": {
-          "text": "nima.rezaei at example dot com adresi.",
+          "text": "nima.rezaei at example dot com.",
           "translation": {
-            "fa": "نشانی‌اش nima.rezaei at example dot com است.",
-            "en": "The address is nima.rezaei at example dot com."
+            "fa": "ایمیلم nima.rezaei@example.com است.",
+            "en": "My email is nima.rezaei@example.com."
           }
         }
       },
       {
-        "id": "w024",
-        "text": "adresi",
-        "pronunciation": {
-          "faReading": "ادرِسی",
-          "ipa": "/adɾesi/"
-        },
-        "meaning": {
-          "fa": "نشانیِ آن",
-          "en": "its address"
-        },
-        "example": {
-          "text": "nima.rezaei at example dot com adresi.",
-          "translation": {
-            "fa": "نشانی‌اش nima.rezaei at example dot com است.",
-            "en": "The address is nima.rezaei at example dot com."
-          }
-        }
-      },
-      {
-        "id": "w025",
+        "id": "w022",
         "text": "bunu",
         "pronunciation": {
           "faReading": "بونو",
@@ -880,53 +809,34 @@
           "en": "this (object)"
         },
         "example": {
-          "text": "Bunu şu an telefonuma kaydedeceğim.",
+          "text": "Bunu şimdi telefonuma kaydedeceğim.",
           "translation": {
-            "fa": "همین الان این را در تلفنم ذخیره خواهم کرد.",
-            "en": "I'll save this on my phone right now."
+            "fa": "این را الان در تلفنم ذخیره می‌کنم.",
+            "en": "I'll save this on my phone now."
           }
         }
       },
       {
-        "id": "w026",
-        "text": "şu",
+        "id": "w023",
+        "text": "şimdi",
         "pronunciation": {
-          "faReading": "شو",
-          "ipa": "/ʃu/"
+          "faReading": "شیمدی",
+          "ipa": "/ʃimdi/"
         },
         "meaning": {
-          "fa": "همین؛ آن",
-          "en": "this; that"
+          "fa": "اکنون",
+          "en": "now"
         },
         "example": {
-          "text": "Bunu şu an telefonuma kaydedeceğim.",
+          "text": "Bunu şimdi telefonuma kaydedeceğim.",
           "translation": {
-            "fa": "همین الان این را در تلفنم ذخیره خواهم کرد.",
-            "en": "I'll save this on my phone right now."
+            "fa": "این را الان در تلفنم ذخیره می‌کنم.",
+            "en": "I'll save this on my phone now."
           }
         }
       },
       {
-        "id": "w027",
-        "text": "an",
-        "pronunciation": {
-          "faReading": "ان",
-          "ipa": "/an/"
-        },
-        "meaning": {
-          "fa": "لحظه",
-          "en": "moment"
-        },
-        "example": {
-          "text": "Bunu şu an telefonuma kaydedeceğim.",
-          "translation": {
-            "fa": "همین الان این را در تلفنم ذخیره خواهم کرد.",
-            "en": "I'll save this on my phone right now."
-          }
-        }
-      },
-      {
-        "id": "w028",
+        "id": "w024",
         "text": "telefonuma",
         "pronunciation": {
           "faReading": "تِلِفُنوما",
@@ -937,15 +847,15 @@
           "en": "to my phone"
         },
         "example": {
-          "text": "Bunu şu an telefonuma kaydedeceğim.",
+          "text": "Bunu şimdi telefonuma kaydedeceğim.",
           "translation": {
-            "fa": "همین الان این را در تلفنم ذخیره خواهم کرد.",
-            "en": "I'll save this on my phone right now."
+            "fa": "این را الان در تلفنم ذخیره می‌کنم.",
+            "en": "I'll save this on my phone now."
           }
         }
       },
       {
-        "id": "w029",
+        "id": "w025",
         "text": "kaydedeceğim",
         "pronunciation": {
           "faReading": "کایدِدِجِژیم",
@@ -956,15 +866,15 @@
           "en": "I will save"
         },
         "example": {
-          "text": "Bunu şu an telefonuma kaydedeceğim.",
+          "text": "Bunu şimdi telefonuma kaydedeceğim.",
           "translation": {
-            "fa": "همین الان این را در تلفنم ذخیره خواهم کرد.",
-            "en": "I'll save this on my phone right now."
+            "fa": "این را الان در تلفنم ذخیره می‌کنم.",
+            "en": "I'll save this on my phone now."
           }
         }
       },
       {
-        "id": "w030",
+        "id": "w026",
         "text": "eve",
         "pronunciation": {
           "faReading": "اِوِ",
@@ -975,91 +885,129 @@
           "en": "home; to the house"
         },
         "example": {
-          "text": "Eve güvenle dönerken arayır mısın?",
+          "text": "Eve sağ salim varınca beni arar mısınız?",
           "translation": {
-            "fa": "موقع برگشتنِ امن به خانه زنگ می‌زنی؟ [صورت فعل در منبع غلط است]",
-            "en": "Will you call while returning home safely? [The source verb form is misspelled.]"
+            "fa": "وقتی سالم به خانه رسیدید به من زنگ می‌زنید؟",
+            "en": "Will you call me when you get home safely?"
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "sağ",
+        "pronunciation": {
+          "faReading": "سا:",
+          "ipa": "/saː/"
+        },
+        "meaning": {
+          "fa": "سالم؛ همراه salim",
+          "en": "safe; with salim: safe and sound"
+        },
+        "example": {
+          "text": "Eve sağ salim varınca beni arar mısınız?",
+          "translation": {
+            "fa": "وقتی سالم به خانه رسیدید به من زنگ می‌زنید؟",
+            "en": "Will you call me when you get home safely?"
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "salim",
+        "pronunciation": {
+          "faReading": "سالیم",
+          "ipa": "/salim/"
+        },
+        "meaning": {
+          "fa": "سالم؛ همراه sağ",
+          "en": "safe; with sağ: safe and sound"
+        },
+        "example": {
+          "text": "Eve sağ salim varınca beni arar mısınız?",
+          "translation": {
+            "fa": "وقتی سالم به خانه رسیدید به من زنگ می‌زنید؟",
+            "en": "Will you call me when you get home safely?"
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "varınca",
+        "pronunciation": {
+          "faReading": "واراِنجا",
+          "ipa": "/vaɾɯndʒa/"
+        },
+        "meaning": {
+          "fa": "وقتی رسیدید",
+          "en": "when arriving"
+        },
+        "example": {
+          "text": "Eve sağ salim varınca beni arar mısınız?",
+          "translation": {
+            "fa": "وقتی سالم به خانه رسیدید به من زنگ می‌زنید؟",
+            "en": "Will you call me when you get home safely?"
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "beni",
+        "pronunciation": {
+          "faReading": "بِنی",
+          "ipa": "/beni/"
+        },
+        "meaning": {
+          "fa": "مرا؛ به من با زنگ‌زدن",
+          "en": "me (object of call)"
+        },
+        "example": {
+          "text": "Eve sağ salim varınca beni arar mısınız?",
+          "translation": {
+            "fa": "وقتی سالم به خانه رسیدید به من زنگ می‌زنید؟",
+            "en": "Will you call me when you get home safely?"
           }
         }
       },
       {
         "id": "w031",
-        "text": "güvenle",
+        "text": "arar",
         "pronunciation": {
-          "faReading": "گوْوِنلِ",
-          "ipa": "/ɡyvenle/"
+          "faReading": "ارار",
+          "ipa": "/aɾaɾ/"
         },
         "meaning": {
-          "fa": "با ایمنی",
-          "en": "safely"
+          "fa": "زنگ می‌زند؛ در درخواستِ تماس",
+          "en": "calls; in a request to call"
         },
         "example": {
-          "text": "Eve güvenle dönerken arayır mısın?",
+          "text": "Eve sağ salim varınca beni arar mısınız?",
           "translation": {
-            "fa": "موقع برگشتنِ امن به خانه زنگ می‌زنی؟ [صورت فعل در منبع غلط است]",
-            "en": "Will you call while returning home safely? [The source verb form is misspelled.]"
+            "fa": "وقتی سالم به خانه رسیدید به من زنگ می‌زنید؟",
+            "en": "Will you call me when you get home safely?"
           }
         }
       },
       {
         "id": "w032",
-        "text": "dönerken",
+        "text": "mısınız",
         "pronunciation": {
-          "faReading": "دؤنِرکِن",
-          "ipa": "/døneɾken/"
+          "faReading": "ماِساِناِز",
+          "ipa": "/mɯsɯnɯz/"
         },
         "meaning": {
-          "fa": "هنگام برگشتن",
-          "en": "while returning"
+          "fa": "آیا شما ...؟؛ جزء پرسشی مؤدبانه",
+          "en": "polite or plural question ending"
         },
         "example": {
-          "text": "Eve güvenle dönerken arayır mısın?",
+          "text": "Eve sağ salim varınca beni arar mısınız?",
           "translation": {
-            "fa": "موقع برگشتنِ امن به خانه زنگ می‌زنی؟ [صورت فعل در منبع غلط است]",
-            "en": "Will you call while returning home safely? [The source verb form is misspelled.]"
+            "fa": "وقتی سالم به خانه رسیدید به من زنگ می‌زنید؟",
+            "en": "Will you call me when you get home safely?"
           }
         }
       },
       {
         "id": "w033",
-        "text": "arayır",
-        "pronunciation": {
-          "faReading": "ارایاِر",
-          "ipa": "/aɾajɯɾ/"
-        },
-        "meaning": {
-          "fa": "صورت معیوبِ فعل زنگ‌زدن [صورت نامعیار منبع؛ معیار در این بافت: arar (in arar mısın?)]",
-          "en": "malformed form of call [Nonstandard source form; use in this context: arar (in arar mısın?)]"
-        },
-        "example": {
-          "text": "Eve güvenle dönerken arayır mısın?",
-          "translation": {
-            "fa": "موقع برگشتنِ امن به خانه زنگ می‌زنی؟ [صورت فعل در منبع غلط است]",
-            "en": "Will you call while returning home safely? [The source verb form is misspelled.]"
-          }
-        }
-      },
-      {
-        "id": "w034",
-        "text": "mısın",
-        "pronunciation": {
-          "faReading": "ماِساِن",
-          "ipa": "/mɯsɯn/"
-        },
-        "meaning": {
-          "fa": "آیا تو ...؟؛ جزء پرسشی",
-          "en": "informal singular question ending"
-        },
-        "example": {
-          "text": "Eve güvenle dönerken arayır mısın?",
-          "translation": {
-            "fa": "موقع برگشتنِ امن به خانه زنگ می‌زنی؟ [صورت فعل در منبع غلط است]",
-            "en": "Will you call while returning home safely? [The source verb form is misspelled.]"
-          }
-        }
-      },
-      {
-        "id": "w035",
         "text": "ararım",
         "pronunciation": {
           "faReading": "اراراِم",
@@ -1070,15 +1018,15 @@
           "en": "I will call"
         },
         "example": {
-          "text": "Ararım, size de mesaj atarım.",
+          "text": "Ararım, size mesaj da atarım.",
           "translation": {
-            "fa": "زنگ می‌زنم؛ برای شما هم پیام می‌فرستم.",
+            "fa": "زنگ می‌زنم؛ برایتان پیام هم می‌فرستم.",
             "en": "I'll call, and I'll send you a message too."
           }
         }
       },
       {
-        "id": "w036",
+        "id": "w034",
         "text": "size",
         "pronunciation": {
           "faReading": "سیزِ",
@@ -1089,34 +1037,15 @@
           "en": "to you"
         },
         "example": {
-          "text": "Ararım, size de mesaj atarım.",
+          "text": "Ararım, size mesaj da atarım.",
           "translation": {
-            "fa": "زنگ می‌زنم؛ برای شما هم پیام می‌فرستم.",
+            "fa": "زنگ می‌زنم؛ برایتان پیام هم می‌فرستم.",
             "en": "I'll call, and I'll send you a message too."
           }
         }
       },
       {
-        "id": "w037",
-        "text": "de",
-        "pronunciation": {
-          "faReading": "دِ",
-          "ipa": "/de/"
-        },
-        "meaning": {
-          "fa": "هم؛ نیز",
-          "en": "also; too"
-        },
-        "example": {
-          "text": "Ararım, size de mesaj atarım.",
-          "translation": {
-            "fa": "زنگ می‌زنم؛ برای شما هم پیام می‌فرستم.",
-            "en": "I'll call, and I'll send you a message too."
-          }
-        }
-      },
-      {
-        "id": "w038",
+        "id": "w035",
         "text": "mesaj",
         "pronunciation": {
           "faReading": "مِساژ",
@@ -1127,15 +1056,34 @@
           "en": "message"
         },
         "example": {
-          "text": "Ararım, size de mesaj atarım.",
+          "text": "Ararım, size mesaj da atarım.",
           "translation": {
-            "fa": "زنگ می‌زنم؛ برای شما هم پیام می‌فرستم.",
+            "fa": "زنگ می‌زنم؛ برایتان پیام هم می‌فرستم.",
             "en": "I'll call, and I'll send you a message too."
           }
         }
       },
       {
-        "id": "w039",
+        "id": "w036",
+        "text": "da",
+        "pronunciation": {
+          "faReading": "دا",
+          "ipa": "/da/"
+        },
+        "meaning": {
+          "fa": "هم؛ نیز",
+          "en": "also; too"
+        },
+        "example": {
+          "text": "Ararım, size mesaj da atarım.",
+          "translation": {
+            "fa": "زنگ می‌زنم؛ برایتان پیام هم می‌فرستم.",
+            "en": "I'll call, and I'll send you a message too."
+          }
+        }
+      },
+      {
+        "id": "w037",
         "text": "atarım",
         "pronunciation": {
           "faReading": "اتاراِم",
@@ -1146,9 +1094,9 @@
           "en": "I will send (a message)"
         },
         "example": {
-          "text": "Ararım, size de mesaj atarım.",
+          "text": "Ararım, size mesaj da atarım.",
           "translation": {
-            "fa": "زنگ می‌زنم؛ برای شما هم پیام می‌فرستم.",
+            "fa": "زنگ می‌زنم؛ برایتان پیام هم می‌فرستم.",
             "en": "I'll call, and I'll send you a message too."
           }
         }
@@ -1158,23 +1106,23 @@
       {
         "id": "g01",
         "title": {
-          "fa": "پرسش درست دربارهٔ داشتن شماره",
-          "en": "Asking correctly about a phone number"
+          "fa": "پرسیدن خودِ شماره",
+          "en": "Asking for the number itself"
         },
         "explanation": {
-          "fa": "varsa یعنی «اگر هست»، نه «آیا هست». برای پرسش ساده از var mı استفاده کن: Telefon numaranız var mı؟ numaranız یعنی شمارهٔ شما.",
-          "en": "Varsa means if there is, not is there? Use var mı for a simple question: Telefon numaranız var mı? Numaranız means your number."
+          "fa": "numaranız یعنی شمارهٔ شما و nedir یعنی چیست. این پرسش خودِ شماره را می‌خواهد، نه فقط جواب بله یا نه دربارهٔ داشتن تلفن.",
+          "en": "Numaranız means your number and nedir means what is it. This question asks for the actual number, not merely a yes-or-no answer about having a phone."
         },
         "example": {
-          "text": "Afedersiniz, telefon numaranız varsa mı?",
+          "text": "Afedersiniz, telefon numaranız nedir?",
           "translation": {
-            "fa": "ببخشید، شمارهٔ تلفن دارید؟ [مقصود ساخت نادرست منبع]",
-            "en": "Excuse me, do you have a phone number? [Intended meaning of the faulty source construction.]"
+            "fa": "ببخشید، شمارهٔ تلفن شما چیست؟",
+            "en": "Excuse me, what is your phone number?"
           }
         },
         "takeaway": {
-          "fa": "الگوی کاربردی: Telefon numaranız var mı?",
-          "en": "Use: Telefon numaranız var mı?"
+          "fa": "الگوی کاربردی: Telefon numaranız nedir?",
+          "en": "Use: Telefon numaranız nedir?"
         },
         "tables": [
           {
@@ -1199,14 +1147,14 @@
             "rows": [
               [
                 {
-                  "text": "telefon numaranız varsa mı"
+                  "text": "telefon numaranız nedir"
                 },
                 {
-                  "text": "Telefon numaranız var mı?"
+                  "text": "Telefon numaranız nedir?"
                 },
                 {
-                  "fa": "شمارهٔ تلفن دارید؟",
-                  "en": "Do you have a phone number?"
+                  "fa": "شمارهٔ تلفن شما چیست؟",
+                  "en": "What is your phone number?"
                 }
               ]
             ]
@@ -1216,12 +1164,12 @@
       {
         "id": "g02",
         "title": {
-          "fa": "بگذار یادداشت کنم",
-          "en": "Offering to write something down"
+          "fa": "یادداشت کنم",
+          "en": "Let me write it down"
         },
         "explanation": {
-          "fa": "yazayım یعنی «بگذار بنویسم / یادداشت کنم». این پیشنهادِ انجام کار توسط خود گوینده است، نه دستور به طرف مقابل.",
-          "en": "Yazayım means let me write it down. It offers an action by the speaker rather than ordering the listener to write."
+          "fa": "yazayım پیشنهاد انجام کار توسط خود گوینده است: «بگذار بنویسم». آن را با دستور به طرف مقابل اشتباه نگیر.",
+          "en": "Yazayım offers an action by the speaker: let me write it down. It is not an order for the listener to write."
         },
         "example": {
           "text": "Yazayım, teşekkür ederim.",
@@ -1274,12 +1222,12 @@
       {
         "id": "g03",
         "title": {
-          "fa": "پاسخ تشکر و پرسش متقابل",
-          "en": "Responding to thanks and asking back"
+          "fa": "خواهش می‌کنم؛ شما چطور؟",
+          "en": "You are welcome; what about you?"
         },
         "explanation": {
-          "fa": "Rica ederim پاسخ ثابت تشکر است. ya پیش از e-posta adresiniz یعنی «نشانی ایمیل شما چطور؟»؛ کلمهٔ email ترکی e-posta است.",
-          "en": "Rica ederim is a set response to thanks. Ya before e-posta adresiniz asks and what about your email address? Turkish uses e-posta for email."
+          "fa": "Rica ederim پاسخ تشکر است. ya پرسش متقابل را کوتاه می‌کند: نشانی ایمیل شما چطور؟",
+          "en": "Rica ederim responds to thanks. Ya introduces a shortened reciprocal question: what about your email address?"
         },
         "example": {
           "text": "Rica ederim, ya e-posta adresiniz?",
@@ -1332,18 +1280,18 @@
       {
         "id": "g04",
         "title": {
-          "fa": "ذخیره خواهم کرد",
-          "en": "Talking about saving a contact"
+          "fa": "ذخیره در تلفنم",
+          "en": "Saving on my phone"
         },
         "explanation": {
-          "fa": "در kaydedeceğim، -ecek آینده و -im شخص من است. telefonuma یعنی «به تلفن من»؛ در فارسی اینجا «در تلفنم» ترجمه می‌شود. şu an یعنی همین الان.",
-          "en": "Kaydedeceğim contains future -ecek and first-person -im. Telefonuma literally marks to my phone, naturally on my phone in English. Şu an means right now."
+          "fa": "kaydedeceğim کار آیندهٔ گوینده است. telefonuma یعنی «به تلفن من» و در ترجمهٔ طبیعی «در تلفنم». şimdi یعنی الان.",
+          "en": "Kaydedeceğim describes the speaker’s future action. Telefonuma literally means to my phone, naturally on my phone. Şimdi means now."
         },
         "example": {
-          "text": "Bunu şu an telefonuma kaydedeceğim.",
+          "text": "Bunu şimdi telefonuma kaydedeceğim.",
           "translation": {
-            "fa": "همین الان این را در تلفنم ذخیره خواهم کرد.",
-            "en": "I'll save this on my phone right now."
+            "fa": "این را الان در تلفنم ذخیره می‌کنم.",
+            "en": "I'll save this on my phone now."
           }
         },
         "takeaway": {
@@ -1379,7 +1327,7 @@
                   "text": "Bunu telefonuma kaydedeceğim."
                 },
                 {
-                  "fa": "این را در تلفنم ذخیره خواهم کرد.",
+                  "fa": "این را در تلفنم ذخیره می‌کنم.",
                   "en": "I will save this on my phone."
                 }
               ]
@@ -1390,23 +1338,23 @@
       {
         "id": "g05",
         "title": {
-          "fa": "تماس هنگام برگشت یا بعد از رسیدن؟",
-          "en": "Calling while returning or after arriving?"
+          "fa": "تماس پس از رسیدن سالم",
+          "en": "Calling after arriving safely"
         },
         "explanation": {
-          "fa": "arayır غلط است؛ برای درخواست تماس بگو arar mısın؟ dönerken یعنی «هنگام برگشتن» و تضمین رسیدن نیست. اگر مقصود تماس پس از رسیدن امن است، eve sağ salim varınca بگو. متن از لحن محترمانه به خودمانی می‌رود.",
-          "en": "Arayır is malformed; use arar mısın? Dönerken means while returning, not after arriving. For a call after arriving safely, use eve sağ salim varınca. The source also switches from polite to familiar address."
+          "fa": "varınca یعنی وقتی رسیدید؛ sağ salim یعنی سالم و سلامت. arar mısınız درخواست محترمانهٔ تماس است و beni شخصِ دریافت‌کننده را مشخص می‌کند.",
+          "en": "Varınca means when you arrive; sağ salim means safe and sound. Arar mısınız politely requests a call and beni identifies whom to call."
         },
         "example": {
-          "text": "Eve güvenle dönerken arayır mısın?",
+          "text": "Eve sağ salim varınca beni arar mısınız?",
           "translation": {
-            "fa": "موقع برگشتنِ امن به خانه زنگ می‌زنی؟ [صورت فعل در منبع غلط است]",
-            "en": "Will you call while returning home safely? [The source verb form is misspelled.]"
+            "fa": "وقتی سالم به خانه رسیدید به من زنگ می‌زنید؟",
+            "en": "Will you call me when you get home safely?"
           }
         },
         "takeaway": {
-          "fa": "الگوی کاربردی: Eve sağ salim varınca arar mısın?",
-          "en": "Use: Eve sağ salim varınca arar mısın?"
+          "fa": "الگوی کاربردی: Eve sağ salim varınca beni arar mısınız?",
+          "en": "Use: Eve sağ salim varınca beni arar mısınız?"
         },
         "tables": [
           {
@@ -1431,26 +1379,14 @@
             "rows": [
               [
                 {
-                  "text": "arayır mısın"
+                  "text": "Eve sağ salim varınca beni arar mısınız"
                 },
                 {
-                  "text": "Eve sağ salim varınca arar mısın?"
+                  "text": "Eve sağ salim varınca beni arar mısınız?"
                 },
                 {
-                  "fa": "وقتی سالم به خانه رسیدی زنگ می‌زنی؟",
-                  "en": "Will you call when you get home safely?"
-                }
-              ],
-              [
-                {
-                  "text": "mesaj atarım"
-                },
-                {
-                  "text": "Size mesaj atarım."
-                },
-                {
-                  "fa": "برایتان پیام می‌فرستم.",
-                  "en": "I will send you a message."
+                  "fa": "وقتی سالم به خانه رسیدید به من زنگ می‌زنید؟",
+                  "en": "Will you call me when you get home safely?"
                 }
               ]
             ]
@@ -1471,20 +1407,20 @@
           "en": "Excuse me"
         },
         "context": {
-          "fa": "برای جلب توجه مؤدبانه؛ ادامهٔ پرسش همین نوبت در منبع خطا دارد.",
-          "en": "Politely gets attention; the rest of this source question is faulty."
+          "fa": "برای جلب توجه محترمانه پیش از پرسیدن شماره.",
+          "en": "Politely gets attention before asking for a number."
         },
         "example": {
-          "text": "Afedersiniz, telefon numaranız varsa mı?",
+          "text": "Afedersiniz, telefon numaranız nedir?",
           "translation": {
-            "fa": "ببخشید، شمارهٔ تلفن دارید؟ [مقصود ساخت نادرست منبع]",
-            "en": "Excuse me, do you have a phone number? [Intended meaning of the faulty source construction.]"
+            "fa": "ببخشید، شمارهٔ تلفن شما چیست؟",
+            "en": "Excuse me, what is your phone number?"
           }
         }
       },
       {
         "id": "p02",
-        "text": "beş beş beş",
+        "text": "Beş beş beş",
         "pronunciation": {
           "faReading": "بِش بِش بِش",
           "ipa": "/beʃ beʃ beʃ/"
@@ -1494,14 +1430,14 @@
           "en": "Five five five"
         },
         "context": {
-          "fa": "خواندن سه رقم جداگانهٔ شماره، نه عدد پانصد و پنجاه و پنج.",
-          "en": "Reading separate digits, not the number five hundred fifty-five."
+          "fa": "سه رقم جداگانهٔ شماره، نه عدد پانصد و پنجاه و پنج.",
+          "en": "Three separate digits, not the number five hundred fifty-five."
         },
         "example": {
-          "text": "Evet, beş beş beş, bir iki üç dört.",
+          "text": "Beş beş beş, bir iki üç dört.",
           "translation": {
-            "fa": "بله، پنج پنج پنج، یک دو سه چهار.",
-            "en": "Yes, five five five, one two three four."
+            "fa": "پنج پنج پنج، یک دو سه چهار.",
+            "en": "Five five five, one two three four."
           }
         }
       },
@@ -1576,23 +1512,23 @@
       },
       {
         "id": "p06",
-        "text": "mesaj atarım",
+        "text": "mesaj da atarım",
         "pronunciation": {
-          "faReading": "مِساژ اتاراِم",
-          "ipa": "/mesaʒ ataɾɯm/"
+          "faReading": "مِساژ دا اتاراِم",
+          "ipa": "/mesaʒ da ataɾɯm/"
         },
         "meaning": {
-          "fa": "پیام می‌فرستم",
-          "en": "I will send a message"
+          "fa": "پیام هم می‌فرستم",
+          "en": "I will also send a message"
         },
         "context": {
-          "fa": "قولِ پیام‌دادن؛ atmak در این ترکیب معنی پرتاب فیزیکی ندارد.",
-          "en": "A promise to message; atmak does not mean physically throw here."
+          "fa": "da افزودن پیام به تماس تلفنی را نشان می‌دهد.",
+          "en": "Da adds messaging to the phone call."
         },
         "example": {
-          "text": "Ararım, size de mesaj atarım.",
+          "text": "Ararım, size mesaj da atarım.",
           "translation": {
-            "fa": "زنگ می‌زنم؛ برای شما هم پیام می‌فرستم.",
+            "fa": "زنگ می‌زنم؛ برایتان پیام هم می‌فرستم.",
             "en": "I'll call, and I'll send you a message too."
           }
         }
@@ -1674,7 +1610,7 @@
         ],
         "correctOptionId": "o1",
         "explanation": {
-          "fa": "beş beş beş, bir iki üç dört به ترتیب همین هفت رقم است.",
+          "fa": "Beş beş beş, bir iki üç dört همین هفت رقم را به ترتیب می‌دهد.",
           "en": "Beş beş beş, bir iki üç dört gives these seven digits in order."
         },
         "evidenceTurnIds": [
@@ -1747,15 +1683,15 @@
           {
             "id": "o3",
             "text": {
-              "fa": "همان لحظه در تلفنش ذخیره می‌کند",
-              "en": "Save it on her phone right then"
+              "fa": "الان در تلفنش ذخیره می‌کند",
+              "en": "Save it on her phone now"
             }
           }
         ],
         "correctOptionId": "o3",
         "explanation": {
-          "fa": "şu an زمانِ همین الان و telefonuma kaydedeceğim ذخیره در تلفن است.",
-          "en": "Şu an means right now and telefonuma kaydedeceğim means I will save it on my phone."
+          "fa": "şimdi یعنی الان و telefonuma kaydedeceğim یعنی در تلفنم ذخیره خواهم کرد.",
+          "en": "Şimdi means now; telefonuma kaydedeceğim means I will save it on my phone."
         },
         "evidenceTurnIds": [
           "t06"
@@ -1766,39 +1702,39 @@
         "stage": "review",
         "type": "multiple_choice",
         "prompt": {
-          "fa": "کدام پرسشِ داشتن شماره درست است؟",
-          "en": "Which phone-number question is correct?"
+          "fa": "درخواست تماس برای چه زمانی است؟",
+          "en": "When is the requested call?"
         },
         "options": [
           {
             "id": "o1",
             "text": {
-              "fa": "Telefon numaranız var mı?",
-              "en": "Telefon numaranız var mı?"
+              "fa": "پس از رسیدن سالم به خانه",
+              "en": "On arriving home safely"
             }
           },
           {
             "id": "o2",
             "text": {
-              "fa": "Telefon numaranız varsa mı?",
-              "en": "Telefon numaranız varsa mı?"
+              "fa": "هنگام نوشتن ایمیل",
+              "en": "While writing an email"
             }
           },
           {
             "id": "o3",
             "text": {
-              "fa": "Telefon numaranız varım mı?",
-              "en": "Telefon numaranız varım mı?"
+              "fa": "پیش از حرکت از خانه",
+              "en": "Before leaving home"
             }
           }
         ],
         "correctOptionId": "o1",
         "explanation": {
-          "fa": "var mı وجود داشتن را می‌پرسد؛ varsa به معنی اگر هست است.",
-          "en": "Var mı asks whether something exists; varsa means if there is."
+          "fa": "varınca یعنی وقتی رسیدید و sağ salim رسیدن سالم را مشخص می‌کند.",
+          "en": "Varınca means when you arrive and sağ salim specifies safe arrival."
         },
         "evidenceTurnIds": [
-          "t01"
+          "t07"
         ]
       }
     ]
