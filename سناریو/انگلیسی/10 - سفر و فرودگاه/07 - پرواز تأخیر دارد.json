@@ -1,0 +1,3911 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "en-t10-s07",
+  "categoryId": "travel-and-airport",
+  "targetLanguage": "en",
+  "locale": "en-US",
+  "level": "B1",
+  "title": {
+    "fa": "پرواز تأخیر دارد",
+    "en": "The Flight Is Delayed"
+  },
+  "objective": {
+    "fa": "تأخیر پرواز و گرفتن اطلاعات",
+    "en": "Ask about a flight delay, the new departure time, and services for waiting passengers."
+  },
+  "speakers": [
+    {
+      "id": "traveler",
+      "name": "Traveler",
+      "gender": "woman"
+    },
+    {
+      "id": "agent",
+      "name": "Agent",
+      "gender": "man"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "traveler",
+      "text": "My flight has been delayed, can you tell me how long the delay will be?",
+      "translation": {
+        "en": "My flight has been delayed, can you tell me how long the delay will be?",
+        "fa": "پروازم تأخیر خورده، می‌توانید بگویید تأخیر چقدر است؟"
+      },
+      "tokens": [
+        {
+          "surface": "My",
+          "gloss": {
+            "fa": "مال من",
+            "en": "belonging to me"
+          }
+        },
+        {
+          "surface": "flight",
+          "gloss": {
+            "fa": "پرواز",
+            "en": "a trip by plane"
+          }
+        },
+        {
+          "surface": "has",
+          "gloss": {
+            "fa": "دارد",
+            "en": "owns (he/she/it)"
+          }
+        },
+        {
+          "surface": "been",
+          "gloss": {
+            "fa": "بوده است",
+            "en": "been; past of be"
+          }
+        },
+        {
+          "surface": "delayed,",
+          "gloss": {
+            "fa": "به‌تأخیر افتاده",
+            "en": "delayed; made late"
+          }
+        },
+        {
+          "surface": "can",
+          "gloss": {
+            "fa": "می‌توانم",
+            "en": "be able"
+          }
+        },
+        {
+          "surface": "you",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "tell",
+          "gloss": {
+            "fa": "گفتن",
+            "en": "say to someone"
+          }
+        },
+        {
+          "surface": "me",
+          "gloss": {
+            "fa": "به من",
+            "en": "this speaker"
+          }
+        },
+        {
+          "surface": "how",
+          "gloss": {
+            "fa": "چقدر، چطور",
+            "en": "in what way"
+          }
+        },
+        {
+          "surface": "long",
+          "gloss": {
+            "fa": "طولانی",
+            "en": "not short"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "delay",
+          "gloss": {
+            "fa": "تأخیر",
+            "en": "a wait longer than planned"
+          }
+        },
+        {
+          "surface": "will",
+          "gloss": {
+            "fa": "خواهم",
+            "en": "future word"
+          }
+        },
+        {
+          "surface": "be?",
+          "gloss": {
+            "fa": "بودن",
+            "en": "exist; become"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "agent",
+      "text": "I am sorry, the flight is delayed by two hours because of weather conditions.",
+      "translation": {
+        "en": "I am sorry, the flight is delayed by two hours because of weather conditions.",
+        "fa": "متأسفم، پرواز به‌خاطر شرایط آب‌وهوایی دو ساعت تأخیر دارد."
+      },
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "am",
+          "gloss": {
+            "fa": "هستم",
+            "en": "I am"
+          }
+        },
+        {
+          "surface": "sorry,",
+          "gloss": {
+            "fa": "متأسف",
+            "en": "feeling bad; excuse"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "flight",
+          "gloss": {
+            "fa": "پرواز",
+            "en": "a trip by plane"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "delayed",
+          "gloss": {
+            "fa": "به‌تأخیر افتاده",
+            "en": "delayed; made late"
+          }
+        },
+        {
+          "surface": "by",
+          "gloss": {
+            "fa": "تا؛ توسط",
+            "en": "not later than; through"
+          }
+        },
+        {
+          "surface": "two",
+          "gloss": {
+            "fa": "دو",
+            "en": "the number 2"
+          }
+        },
+        {
+          "surface": "hours",
+          "gloss": {
+            "fa": "ساعت‌ها",
+            "en": "hours; periods of time"
+          }
+        },
+        {
+          "surface": "because",
+          "gloss": {
+            "fa": "چون",
+            "en": "for the reason that"
+          }
+        },
+        {
+          "surface": "of",
+          "gloss": {
+            "fa": "از",
+            "en": "belonging to; part of"
+          }
+        },
+        {
+          "surface": "weather",
+          "gloss": {
+            "fa": "هوا",
+            "en": "sun, rain, temperature"
+          }
+        },
+        {
+          "surface": "conditions.",
+          "gloss": {
+            "fa": "شرایط",
+            "en": "rules of an agreement"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "traveler",
+      "text": "Two hours is a long time, will the departure time change again?",
+      "translation": {
+        "en": "Two hours is a long time, will the departure time change again?",
+        "fa": "دو ساعت زمان زیادی است، زمان حرکت باز هم تغییر می‌کند؟"
+      },
+      "tokens": [
+        {
+          "surface": "Two",
+          "gloss": {
+            "fa": "دو",
+            "en": "the number 2"
+          }
+        },
+        {
+          "surface": "hours",
+          "gloss": {
+            "fa": "ساعت‌ها",
+            "en": "hours; periods of time"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "یک",
+            "en": "one; any"
+          }
+        },
+        {
+          "surface": "long",
+          "gloss": {
+            "fa": "طولانی",
+            "en": "not short"
+          }
+        },
+        {
+          "surface": "time,",
+          "gloss": {
+            "fa": "وقت",
+            "en": "hours and minutes"
+          }
+        },
+        {
+          "surface": "will",
+          "gloss": {
+            "fa": "خواهم",
+            "en": "future word"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "departure",
+          "gloss": {
+            "fa": "حرکت؛ پرواز",
+            "en": "the act of leaving"
+          }
+        },
+        {
+          "surface": "time",
+          "gloss": {
+            "fa": "وقت",
+            "en": "hours and minutes"
+          }
+        },
+        {
+          "surface": "change",
+          "gloss": {
+            "fa": "تغییر دادن؛ تغییر",
+            "en": "make or become different"
+          }
+        },
+        {
+          "surface": "again?",
+          "gloss": {
+            "fa": "دوباره",
+            "en": "one more time"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "agent",
+      "text": "We will inform you of any change, the new departure time is now eight in the evening.",
+      "translation": {
+        "en": "We will inform you of any change, the new departure time is now eight in the evening.",
+        "fa": "هر تغییری را به شما اطلاع می‌دهیم، زمان جدید حرکت اکنون ساعت هشت عصر است."
+      },
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": {
+            "fa": "ما",
+            "en": "you and I"
+          }
+        },
+        {
+          "surface": "will",
+          "gloss": {
+            "fa": "خواهم",
+            "en": "future word"
+          }
+        },
+        {
+          "surface": "inform",
+          "gloss": {
+            "fa": "اطلاع دادن",
+            "en": "tell officially"
+          }
+        },
+        {
+          "surface": "you",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "of",
+          "gloss": {
+            "fa": "از",
+            "en": "belonging to; part of"
+          }
+        },
+        {
+          "surface": "any",
+          "gloss": {
+            "fa": "هیچ، هر",
+            "en": "some; no matter which"
+          }
+        },
+        {
+          "surface": "change,",
+          "gloss": {
+            "fa": "تغییر دادن؛ تغییر",
+            "en": "make or become different"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "new",
+          "gloss": {
+            "fa": "نو",
+            "en": "recently made"
+          }
+        },
+        {
+          "surface": "departure",
+          "gloss": {
+            "fa": "حرکت؛ پرواز",
+            "en": "the act of leaving"
+          }
+        },
+        {
+          "surface": "time",
+          "gloss": {
+            "fa": "وقت",
+            "en": "hours and minutes"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "now",
+          "gloss": {
+            "fa": "الان",
+            "en": "at this time"
+          }
+        },
+        {
+          "surface": "eight",
+          "gloss": {
+            "fa": "هشت",
+            "en": "the number 8"
+          }
+        },
+        {
+          "surface": "in",
+          "gloss": {
+            "fa": "در",
+            "en": "inside"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "evening.",
+          "gloss": {
+            "fa": "عصر",
+            "en": "late part of the day"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "traveler",
+      "text": "Is there any service for the waiting passengers, like food or refreshments?",
+      "translation": {
+        "en": "Is there any service for the waiting passengers, like food or refreshments?",
+        "fa": "برای مسافران منتظر خدماتی مثل غذا یا نوشیدنی هست؟"
+      },
+      "tokens": [
+        {
+          "surface": "Is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "there",
+          "gloss": {
+            "fa": "آنجا",
+            "en": "in that place"
+          }
+        },
+        {
+          "surface": "any",
+          "gloss": {
+            "fa": "هیچ، هر",
+            "en": "some; no matter which"
+          }
+        },
+        {
+          "surface": "service",
+          "gloss": {
+            "fa": "خدمت؛ سرویس",
+            "en": "help offered to customers"
+          }
+        },
+        {
+          "surface": "for",
+          "gloss": {
+            "fa": "برای",
+            "en": "intended for"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "waiting",
+          "gloss": {
+            "fa": "منتظر ماندن",
+            "en": "staying until something comes"
+          }
+        },
+        {
+          "surface": "passengers,",
+          "gloss": {
+            "fa": "مسافران",
+            "en": "people who travel"
+          }
+        },
+        {
+          "surface": "like",
+          "gloss": {
+            "fa": "دوست داشتن؛ مانند",
+            "en": "enjoy; similar to"
+          }
+        },
+        {
+          "surface": "food",
+          "gloss": {
+            "fa": "غذا",
+            "en": "food; what we eat"
+          }
+        },
+        {
+          "surface": "or",
+          "gloss": {
+            "fa": "یا",
+            "en": "one of two"
+          }
+        },
+        {
+          "surface": "refreshments?",
+          "gloss": {
+            "fa": "خوراکی و نوشیدنی سبک",
+            "en": "light food and drinks"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "agent",
+      "text": "Yes, the airline provides light refreshments and drinks for passengers during the delay.",
+      "translation": {
+        "en": "Yes, the airline provides light refreshments and drinks for passengers during the delay.",
+        "fa": "بله، شرکت هواپیمایی در مدت تأخیر خوراکی سبک و نوشیدنی برای مسافران فراهم می‌کند."
+      },
+      "tokens": [
+        {
+          "surface": "Yes,",
+          "gloss": {
+            "fa": "بله",
+            "en": "positive answer"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "airline",
+          "gloss": {
+            "fa": "شرکت هواپیمایی",
+            "en": "a company that flies planes"
+          }
+        },
+        {
+          "surface": "provides",
+          "gloss": {
+            "fa": "فراهم می‌کند",
+            "en": "gives"
+          }
+        },
+        {
+          "surface": "light",
+          "gloss": {
+            "fa": "سبک (کم‌بار)",
+            "en": "with little luggage (travel light)"
+          }
+        },
+        {
+          "surface": "refreshments",
+          "gloss": {
+            "fa": "خوراکی و نوشیدنی سبک",
+            "en": "light food and drinks"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "drinks",
+          "gloss": {
+            "fa": "نوشیدنی‌ها",
+            "en": "drinks; beverages"
+          }
+        },
+        {
+          "surface": "for",
+          "gloss": {
+            "fa": "برای",
+            "en": "intended for"
+          }
+        },
+        {
+          "surface": "passengers",
+          "gloss": {
+            "fa": "مسافران",
+            "en": "people who travel"
+          }
+        },
+        {
+          "surface": "during",
+          "gloss": {
+            "fa": "در طول",
+            "en": "while something happens"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "delay.",
+          "gloss": {
+            "fa": "تأخیر",
+            "en": "a wait longer than planned"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "traveler",
+      "text": "That is good, where can I get them, and will the gate number change?",
+      "translation": {
+        "en": "That is good, where can I get them, and will the gate number change?",
+        "fa": "خوب است، کجا می‌توانم بگیرمشان؟ شمارهٔ گیت هم تغییر می‌کند؟"
+      },
+      "tokens": [
+        {
+          "surface": "That",
+          "gloss": {
+            "fa": "که؛ آن",
+            "en": "the one mentioned"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "good,",
+          "gloss": {
+            "fa": "خوب",
+            "en": "fine; nice"
+          }
+        },
+        {
+          "surface": "where",
+          "gloss": {
+            "fa": "کجا",
+            "en": "where; at what place"
+          }
+        },
+        {
+          "surface": "can",
+          "gloss": {
+            "fa": "می‌توانم",
+            "en": "be able"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "get",
+          "gloss": {
+            "fa": "گرفتن",
+            "en": "receive"
+          }
+        },
+        {
+          "surface": "them,",
+          "gloss": {
+            "fa": "آن‌ها را",
+            "en": "those people or things"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "will",
+          "gloss": {
+            "fa": "خواهم",
+            "en": "future word"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "gate",
+          "gloss": {
+            "fa": "گیت پرواز",
+            "en": "the door where you board a plane"
+          }
+        },
+        {
+          "surface": "number",
+          "gloss": {
+            "fa": "شماره",
+            "en": "a code made of figures"
+          }
+        },
+        {
+          "surface": "change?",
+          "gloss": {
+            "fa": "تغییر دادن؛ تغییر",
+            "en": "make or become different"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "agent",
+      "text": "The refreshments are served in the waiting area next to gate five, and the gate is still the same.",
+      "translation": {
+        "en": "The refreshments are served in the waiting area next to gate five, and the gate is still the same.",
+        "fa": "خوراکی‌ها در سالن انتظار کنار گیت پنج سرو می‌شوند و گیت همان است."
+      },
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "refreshments",
+          "gloss": {
+            "fa": "خوراکی و نوشیدنی سبک",
+            "en": "light food and drinks"
+          }
+        },
+        {
+          "surface": "are",
+          "gloss": {
+            "fa": "هستید/هستند",
+            "en": "you/they are"
+          }
+        },
+        {
+          "surface": "served",
+          "gloss": {
+            "fa": "سرو می‌شود",
+            "en": "given to people"
+          }
+        },
+        {
+          "surface": "in",
+          "gloss": {
+            "fa": "در",
+            "en": "inside"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "waiting",
+          "gloss": {
+            "fa": "منتظر ماندن",
+            "en": "staying until something comes"
+          }
+        },
+        {
+          "surface": "area",
+          "gloss": {
+            "fa": "محدوده؛ منطقه",
+            "en": "a part of a place"
+          }
+        },
+        {
+          "surface": "next",
+          "gloss": {
+            "fa": "بعدی",
+            "en": "the one after"
+          }
+        },
+        {
+          "surface": "to",
+          "gloss": {
+            "fa": "به",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "gate",
+          "gloss": {
+            "fa": "گیت پرواز",
+            "en": "the door where you board a plane"
+          }
+        },
+        {
+          "surface": "five,",
+          "gloss": {
+            "fa": "پنج",
+            "en": "the number 5"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "gate",
+          "gloss": {
+            "fa": "گیت پرواز",
+            "en": "the door where you board a plane"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "still",
+          "gloss": {
+            "fa": "هنوز",
+            "en": "still; even now"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "same.",
+          "gloss": {
+            "fa": "همان",
+            "en": "not different"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "traveler",
+      "text": "Thank you for the information, I will wait there and follow the announcements.",
+      "translation": {
+        "en": "Thank you for the information, I will wait there and follow the announcements.",
+        "fa": "ممنون از اطلاعات، آنجا منتظر می‌مانم و اعلام‌ها را دنبال می‌کنم."
+      },
+      "tokens": [
+        {
+          "surface": "Thank",
+          "gloss": {
+            "fa": "تشکر",
+            "en": "say thanks"
+          }
+        },
+        {
+          "surface": "you",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "for",
+          "gloss": {
+            "fa": "برای",
+            "en": "intended for"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "information,",
+          "gloss": {
+            "fa": "اطلاعات",
+            "en": "facts, details"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "will",
+          "gloss": {
+            "fa": "خواهم",
+            "en": "future word"
+          }
+        },
+        {
+          "surface": "wait",
+          "gloss": {
+            "fa": "صبر کردن",
+            "en": "stay until"
+          }
+        },
+        {
+          "surface": "there",
+          "gloss": {
+            "fa": "آنجا",
+            "en": "in that place"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "follow",
+          "gloss": {
+            "fa": "دنبال کردن",
+            "en": "go in the direction of"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "announcements.",
+          "gloss": {
+            "fa": "اعلام‌ها",
+            "en": "public messages"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "agent",
+      "text": "You are welcome, we will make an announcement as soon as there is any update.",
+      "translation": {
+        "en": "You are welcome, we will make an announcement as soon as there is any update.",
+        "fa": "خواهش می‌کنم، به محض اینکه خبر تازه‌ای باشد اعلام می‌کنیم."
+      },
+      "tokens": [
+        {
+          "surface": "You",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "are",
+          "gloss": {
+            "fa": "هستید/هستند",
+            "en": "you/they are"
+          }
+        },
+        {
+          "surface": "welcome,",
+          "gloss": {
+            "fa": "خواهش می‌کنم",
+            "en": "polite reply to thanks"
+          }
+        },
+        {
+          "surface": "we",
+          "gloss": {
+            "fa": "ما",
+            "en": "you and I"
+          }
+        },
+        {
+          "surface": "will",
+          "gloss": {
+            "fa": "خواهم",
+            "en": "future word"
+          }
+        },
+        {
+          "surface": "make",
+          "gloss": {
+            "fa": "ساختن",
+            "en": "build; produce"
+          }
+        },
+        {
+          "surface": "an",
+          "gloss": {
+            "fa": "یک",
+            "en": "one (before a vowel)"
+          }
+        },
+        {
+          "surface": "announcement",
+          "gloss": {
+            "fa": "اعلام؛ اطلاعیه",
+            "en": "a public message"
+          }
+        },
+        {
+          "surface": "as",
+          "gloss": {
+            "fa": "همان‌طور که",
+            "en": "in the way that"
+          }
+        },
+        {
+          "surface": "soon",
+          "gloss": {
+            "fa": "به‌زودی",
+            "en": "in a short time"
+          }
+        },
+        {
+          "surface": "as",
+          "gloss": {
+            "fa": "همان‌طور که",
+            "en": "in the way that"
+          }
+        },
+        {
+          "surface": "there",
+          "gloss": {
+            "fa": "آنجا",
+            "en": "in that place"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "any",
+          "gloss": {
+            "fa": "هیچ، هر",
+            "en": "some; no matter which"
+          }
+        },
+        {
+          "surface": "update.",
+          "gloss": {
+            "fa": "به‌روزرسانی",
+            "en": "update; new information"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "speakerId": "traveler",
+      "text": "I hope the weather improves quickly, and the flight departs on time.",
+      "translation": {
+        "en": "I hope the weather improves quickly, and the flight departs on time.",
+        "fa": "امیدوارم هوا زود بهتر شود و پرواز به‌موقع حرکت کند."
+      },
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "hope",
+          "gloss": {
+            "fa": "امید داشتن",
+            "en": "want it to happen"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "weather",
+          "gloss": {
+            "fa": "هوا",
+            "en": "sun, rain, temperature"
+          }
+        },
+        {
+          "surface": "improves",
+          "gloss": {
+            "fa": "بهتر می‌شود",
+            "en": "gets better"
+          }
+        },
+        {
+          "surface": "quickly,",
+          "gloss": {
+            "fa": "به‌سرعت",
+            "en": "in a fast way"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "flight",
+          "gloss": {
+            "fa": "پرواز",
+            "en": "a trip by plane"
+          }
+        },
+        {
+          "surface": "departs",
+          "gloss": {
+            "fa": "حرکت می‌کند",
+            "en": "leaves"
+          }
+        },
+        {
+          "surface": "on",
+          "gloss": {
+            "fa": "روی",
+            "en": "touching the top"
+          }
+        },
+        {
+          "surface": "time.",
+          "gloss": {
+            "fa": "وقت",
+            "en": "hours and minutes"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "speakerId": "agent",
+      "text": "We hope so too, and we are sorry again for the inconvenience.",
+      "translation": {
+        "en": "We hope so too, and we are sorry again for the inconvenience.",
+        "fa": "ما هم امیدواریم، و باز هم بابت ناراحتی پیش‌آمده متأسفیم."
+      },
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": {
+            "fa": "ما",
+            "en": "you and I"
+          }
+        },
+        {
+          "surface": "hope",
+          "gloss": {
+            "fa": "امید داشتن",
+            "en": "want it to happen"
+          }
+        },
+        {
+          "surface": "so",
+          "gloss": {
+            "fa": "پس",
+            "en": "therefore"
+          }
+        },
+        {
+          "surface": "too,",
+          "gloss": {
+            "fa": "خیلی؛ هم",
+            "en": "more than needed; also"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "we",
+          "gloss": {
+            "fa": "ما",
+            "en": "you and I"
+          }
+        },
+        {
+          "surface": "are",
+          "gloss": {
+            "fa": "هستید/هستند",
+            "en": "you/they are"
+          }
+        },
+        {
+          "surface": "sorry",
+          "gloss": {
+            "fa": "متأسف",
+            "en": "feeling bad; excuse"
+          }
+        },
+        {
+          "surface": "again",
+          "gloss": {
+            "fa": "دوباره",
+            "en": "one more time"
+          }
+        },
+        {
+          "surface": "for",
+          "gloss": {
+            "fa": "برای",
+            "en": "intended for"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "inconvenience.",
+          "gloss": {
+            "fa": "ناراحتی",
+            "en": "inconvenience; trouble caused"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "my",
+        "text": "my",
+        "pronunciation": {
+          "faReading": "مای",
+          "ipa": "/maɪ/"
+        },
+        "meaning": {
+          "fa": "مال من",
+          "en": "belonging to me"
+        },
+        "example": {
+          "text": "My flight has been delayed, can you tell me how long the delay will be?",
+          "translation": {
+            "en": "My flight has been delayed, can you tell me how long the delay will be?",
+            "fa": "پروازم تأخیر خورده، می‌توانید بگویید تأخیر چقدر است؟"
+          }
+        }
+      },
+      {
+        "id": "flight",
+        "text": "flight",
+        "pronunciation": {
+          "faReading": "فلایت",
+          "ipa": "/flaɪt/"
+        },
+        "meaning": {
+          "fa": "پرواز",
+          "en": "a trip by plane"
+        },
+        "example": {
+          "text": "My flight has been delayed, can you tell me how long the delay will be?",
+          "translation": {
+            "en": "My flight has been delayed, can you tell me how long the delay will be?",
+            "fa": "پروازم تأخیر خورده، می‌توانید بگویید تأخیر چقدر است؟"
+          }
+        }
+      },
+      {
+        "id": "has",
+        "text": "has",
+        "pronunciation": {
+          "faReading": "هَز",
+          "ipa": "/hæz/"
+        },
+        "meaning": {
+          "fa": "دارد",
+          "en": "owns (he/she/it)"
+        },
+        "example": {
+          "text": "My flight has been delayed, can you tell me how long the delay will be?",
+          "translation": {
+            "en": "My flight has been delayed, can you tell me how long the delay will be?",
+            "fa": "پروازم تأخیر خورده، می‌توانید بگویید تأخیر چقدر است؟"
+          }
+        }
+      },
+      {
+        "id": "been",
+        "text": "been",
+        "pronunciation": {
+          "faReading": "بین",
+          "ipa": "/bɪn/"
+        },
+        "meaning": {
+          "fa": "بوده است",
+          "en": "been; past of be"
+        },
+        "example": {
+          "text": "My flight has been delayed, can you tell me how long the delay will be?",
+          "translation": {
+            "en": "My flight has been delayed, can you tell me how long the delay will be?",
+            "fa": "پروازم تأخیر خورده، می‌توانید بگویید تأخیر چقدر است؟"
+          }
+        }
+      },
+      {
+        "id": "delayed",
+        "text": "delayed",
+        "pronunciation": {
+          "faReading": "دیلِید",
+          "ipa": "/dɪˈleɪd/"
+        },
+        "meaning": {
+          "fa": "به‌تأخیر افتاده",
+          "en": "delayed; made late"
+        },
+        "example": {
+          "text": "My flight has been delayed, can you tell me how long the delay will be?",
+          "translation": {
+            "en": "My flight has been delayed, can you tell me how long the delay will be?",
+            "fa": "پروازم تأخیر خورده، می‌توانید بگویید تأخیر چقدر است؟"
+          }
+        }
+      },
+      {
+        "id": "can",
+        "text": "can",
+        "pronunciation": {
+          "faReading": "کَن",
+          "ipa": "/kæn/"
+        },
+        "meaning": {
+          "fa": "می‌توانم",
+          "en": "be able"
+        },
+        "example": {
+          "text": "My flight has been delayed, can you tell me how long the delay will be?",
+          "translation": {
+            "en": "My flight has been delayed, can you tell me how long the delay will be?",
+            "fa": "پروازم تأخیر خورده، می‌توانید بگویید تأخیر چقدر است؟"
+          }
+        }
+      },
+      {
+        "id": "you",
+        "text": "you",
+        "pronunciation": {
+          "faReading": "یو",
+          "ipa": "/juː/"
+        },
+        "meaning": {
+          "fa": "تو/شما",
+          "en": "the listener"
+        },
+        "example": {
+          "text": "My flight has been delayed, can you tell me how long the delay will be?",
+          "translation": {
+            "en": "My flight has been delayed, can you tell me how long the delay will be?",
+            "fa": "پروازم تأخیر خورده، می‌توانید بگویید تأخیر چقدر است؟"
+          }
+        }
+      },
+      {
+        "id": "tell",
+        "text": "tell",
+        "pronunciation": {
+          "faReading": "تِل",
+          "ipa": "/tel/"
+        },
+        "meaning": {
+          "fa": "گفتن",
+          "en": "say to someone"
+        },
+        "example": {
+          "text": "My flight has been delayed, can you tell me how long the delay will be?",
+          "translation": {
+            "en": "My flight has been delayed, can you tell me how long the delay will be?",
+            "fa": "پروازم تأخیر خورده، می‌توانید بگویید تأخیر چقدر است؟"
+          }
+        }
+      },
+      {
+        "id": "me",
+        "text": "me",
+        "pronunciation": {
+          "faReading": "می",
+          "ipa": "/miː/"
+        },
+        "meaning": {
+          "fa": "به من",
+          "en": "this speaker"
+        },
+        "example": {
+          "text": "My flight has been delayed, can you tell me how long the delay will be?",
+          "translation": {
+            "en": "My flight has been delayed, can you tell me how long the delay will be?",
+            "fa": "پروازم تأخیر خورده، می‌توانید بگویید تأخیر چقدر است؟"
+          }
+        }
+      },
+      {
+        "id": "how",
+        "text": "how",
+        "pronunciation": {
+          "faReading": "هاو",
+          "ipa": "/haʊ/"
+        },
+        "meaning": {
+          "fa": "چقدر، چطور",
+          "en": "in what way"
+        },
+        "example": {
+          "text": "My flight has been delayed, can you tell me how long the delay will be?",
+          "translation": {
+            "en": "My flight has been delayed, can you tell me how long the delay will be?",
+            "fa": "پروازم تأخیر خورده، می‌توانید بگویید تأخیر چقدر است؟"
+          }
+        }
+      },
+      {
+        "id": "long",
+        "text": "long",
+        "pronunciation": {
+          "faReading": "لُنگ",
+          "ipa": "/lɔːŋ/"
+        },
+        "meaning": {
+          "fa": "طولانی",
+          "en": "not short"
+        },
+        "example": {
+          "text": "My flight has been delayed, can you tell me how long the delay will be?",
+          "translation": {
+            "en": "My flight has been delayed, can you tell me how long the delay will be?",
+            "fa": "پروازم تأخیر خورده، می‌توانید بگویید تأخیر چقدر است؟"
+          }
+        }
+      },
+      {
+        "id": "the",
+        "text": "the",
+        "pronunciation": {
+          "faReading": "ذِ",
+          "ipa": "/ðə/"
+        },
+        "meaning": {
+          "fa": "ذی",
+          "en": "definite article"
+        },
+        "example": {
+          "text": "My flight has been delayed, can you tell me how long the delay will be?",
+          "translation": {
+            "en": "My flight has been delayed, can you tell me how long the delay will be?",
+            "fa": "پروازم تأخیر خورده، می‌توانید بگویید تأخیر چقدر است؟"
+          }
+        }
+      },
+      {
+        "id": "delay",
+        "text": "delay",
+        "pronunciation": {
+          "faReading": "دیلِی",
+          "ipa": "/dɪˈleɪ/"
+        },
+        "meaning": {
+          "fa": "تأخیر",
+          "en": "a wait longer than planned"
+        },
+        "example": {
+          "text": "My flight has been delayed, can you tell me how long the delay will be?",
+          "translation": {
+            "en": "My flight has been delayed, can you tell me how long the delay will be?",
+            "fa": "پروازم تأخیر خورده، می‌توانید بگویید تأخیر چقدر است؟"
+          }
+        }
+      },
+      {
+        "id": "will",
+        "text": "will",
+        "pronunciation": {
+          "faReading": "ویل",
+          "ipa": "/wɪl/"
+        },
+        "meaning": {
+          "fa": "خواهم",
+          "en": "future word"
+        },
+        "example": {
+          "text": "My flight has been delayed, can you tell me how long the delay will be?",
+          "translation": {
+            "en": "My flight has been delayed, can you tell me how long the delay will be?",
+            "fa": "پروازم تأخیر خورده، می‌توانید بگویید تأخیر چقدر است؟"
+          }
+        }
+      },
+      {
+        "id": "be",
+        "text": "be",
+        "pronunciation": {
+          "faReading": "بی",
+          "ipa": "/biː/"
+        },
+        "meaning": {
+          "fa": "بودن",
+          "en": "exist; become"
+        },
+        "example": {
+          "text": "My flight has been delayed, can you tell me how long the delay will be?",
+          "translation": {
+            "en": "My flight has been delayed, can you tell me how long the delay will be?",
+            "fa": "پروازم تأخیر خورده، می‌توانید بگویید تأخیر چقدر است؟"
+          }
+        }
+      },
+      {
+        "id": "i",
+        "text": "i",
+        "pronunciation": {
+          "faReading": "آی",
+          "ipa": "/aɪ/"
+        },
+        "meaning": {
+          "fa": "من",
+          "en": "the speaker"
+        },
+        "example": {
+          "text": "I am sorry, the flight is delayed by two hours because of weather conditions.",
+          "translation": {
+            "en": "I am sorry, the flight is delayed by two hours because of weather conditions.",
+            "fa": "متأسفم، پرواز به‌خاطر شرایط آب‌وهوایی دو ساعت تأخیر دارد."
+          }
+        }
+      },
+      {
+        "id": "am",
+        "text": "am",
+        "pronunciation": {
+          "faReading": "اَم",
+          "ipa": "/æm/"
+        },
+        "meaning": {
+          "fa": "هستم",
+          "en": "I am"
+        },
+        "example": {
+          "text": "I am sorry, the flight is delayed by two hours because of weather conditions.",
+          "translation": {
+            "en": "I am sorry, the flight is delayed by two hours because of weather conditions.",
+            "fa": "متأسفم، پرواز به‌خاطر شرایط آب‌وهوایی دو ساعت تأخیر دارد."
+          }
+        }
+      },
+      {
+        "id": "sorry",
+        "text": "sorry",
+        "pronunciation": {
+          "faReading": "ساری",
+          "ipa": "/ˈsɑːri/"
+        },
+        "meaning": {
+          "fa": "متأسف",
+          "en": "feeling bad; excuse"
+        },
+        "example": {
+          "text": "I am sorry, the flight is delayed by two hours because of weather conditions.",
+          "translation": {
+            "en": "I am sorry, the flight is delayed by two hours because of weather conditions.",
+            "fa": "متأسفم، پرواز به‌خاطر شرایط آب‌وهوایی دو ساعت تأخیر دارد."
+          }
+        }
+      },
+      {
+        "id": "is",
+        "text": "is",
+        "pronunciation": {
+          "faReading": "اِز",
+          "ipa": "/ɪz/"
+        },
+        "meaning": {
+          "fa": "است",
+          "en": "he/she/it is"
+        },
+        "example": {
+          "text": "I am sorry, the flight is delayed by two hours because of weather conditions.",
+          "translation": {
+            "en": "I am sorry, the flight is delayed by two hours because of weather conditions.",
+            "fa": "متأسفم، پرواز به‌خاطر شرایط آب‌وهوایی دو ساعت تأخیر دارد."
+          }
+        }
+      },
+      {
+        "id": "by",
+        "text": "by",
+        "pronunciation": {
+          "faReading": "بای",
+          "ipa": "/baɪ/"
+        },
+        "meaning": {
+          "fa": "تا؛ توسط",
+          "en": "not later than; through"
+        },
+        "example": {
+          "text": "I am sorry, the flight is delayed by two hours because of weather conditions.",
+          "translation": {
+            "en": "I am sorry, the flight is delayed by two hours because of weather conditions.",
+            "fa": "متأسفم، پرواز به‌خاطر شرایط آب‌وهوایی دو ساعت تأخیر دارد."
+          }
+        }
+      },
+      {
+        "id": "two",
+        "text": "two",
+        "pronunciation": {
+          "faReading": "تو",
+          "ipa": "/tuː/"
+        },
+        "meaning": {
+          "fa": "دو",
+          "en": "the number 2"
+        },
+        "example": {
+          "text": "I am sorry, the flight is delayed by two hours because of weather conditions.",
+          "translation": {
+            "en": "I am sorry, the flight is delayed by two hours because of weather conditions.",
+            "fa": "متأسفم، پرواز به‌خاطر شرایط آب‌وهوایی دو ساعت تأخیر دارد."
+          }
+        }
+      },
+      {
+        "id": "hours",
+        "text": "hours",
+        "pronunciation": {
+          "faReading": "آورز",
+          "ipa": "/aʊərz/"
+        },
+        "meaning": {
+          "fa": "ساعت‌ها",
+          "en": "hours; periods of time"
+        },
+        "example": {
+          "text": "I am sorry, the flight is delayed by two hours because of weather conditions.",
+          "translation": {
+            "en": "I am sorry, the flight is delayed by two hours because of weather conditions.",
+            "fa": "متأسفم، پرواز به‌خاطر شرایط آب‌وهوایی دو ساعت تأخیر دارد."
+          }
+        }
+      },
+      {
+        "id": "because",
+        "text": "because",
+        "pronunciation": {
+          "faReading": "بیکاز",
+          "ipa": "/bɪˈkɔːz/"
+        },
+        "meaning": {
+          "fa": "چون",
+          "en": "for the reason that"
+        },
+        "example": {
+          "text": "I am sorry, the flight is delayed by two hours because of weather conditions.",
+          "translation": {
+            "en": "I am sorry, the flight is delayed by two hours because of weather conditions.",
+            "fa": "متأسفم، پرواز به‌خاطر شرایط آب‌وهوایی دو ساعت تأخیر دارد."
+          }
+        }
+      },
+      {
+        "id": "of",
+        "text": "of",
+        "pronunciation": {
+          "faReading": "اَو",
+          "ipa": "/əv/"
+        },
+        "meaning": {
+          "fa": "از",
+          "en": "belonging to; part of"
+        },
+        "example": {
+          "text": "I am sorry, the flight is delayed by two hours because of weather conditions.",
+          "translation": {
+            "en": "I am sorry, the flight is delayed by two hours because of weather conditions.",
+            "fa": "متأسفم، پرواز به‌خاطر شرایط آب‌وهوایی دو ساعت تأخیر دارد."
+          }
+        }
+      },
+      {
+        "id": "weather",
+        "text": "weather",
+        "pronunciation": {
+          "faReading": "وِذِر",
+          "ipa": "/ˈweðər/"
+        },
+        "meaning": {
+          "fa": "هوا",
+          "en": "sun, rain, temperature"
+        },
+        "example": {
+          "text": "I am sorry, the flight is delayed by two hours because of weather conditions.",
+          "translation": {
+            "en": "I am sorry, the flight is delayed by two hours because of weather conditions.",
+            "fa": "متأسفم، پرواز به‌خاطر شرایط آب‌وهوایی دو ساعت تأخیر دارد."
+          }
+        }
+      },
+      {
+        "id": "conditions",
+        "text": "conditions",
+        "pronunciation": {
+          "faReading": "کاندیشنز",
+          "ipa": "/kənˈdɪʃnz/"
+        },
+        "meaning": {
+          "fa": "شرایط",
+          "en": "rules of an agreement"
+        },
+        "example": {
+          "text": "I am sorry, the flight is delayed by two hours because of weather conditions.",
+          "translation": {
+            "en": "I am sorry, the flight is delayed by two hours because of weather conditions.",
+            "fa": "متأسفم، پرواز به‌خاطر شرایط آب‌وهوایی دو ساعت تأخیر دارد."
+          }
+        }
+      },
+      {
+        "id": "a",
+        "text": "a",
+        "pronunciation": {
+          "faReading": "اَ",
+          "ipa": "/ə/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "one; any"
+        },
+        "example": {
+          "text": "Two hours is a long time, will the departure time change again?",
+          "translation": {
+            "en": "Two hours is a long time, will the departure time change again?",
+            "fa": "دو ساعت زمان زیادی است، زمان حرکت باز هم تغییر می‌کند؟"
+          }
+        }
+      },
+      {
+        "id": "time",
+        "text": "time",
+        "pronunciation": {
+          "faReading": "تایم",
+          "ipa": "/taɪm/"
+        },
+        "meaning": {
+          "fa": "وقت",
+          "en": "hours and minutes"
+        },
+        "example": {
+          "text": "Two hours is a long time, will the departure time change again?",
+          "translation": {
+            "en": "Two hours is a long time, will the departure time change again?",
+            "fa": "دو ساعت زمان زیادی است، زمان حرکت باز هم تغییر می‌کند؟"
+          }
+        }
+      },
+      {
+        "id": "departure",
+        "text": "departure",
+        "pronunciation": {
+          "faReading": "دیپارچِر",
+          "ipa": "/dɪˈpɑːrtʃər/"
+        },
+        "meaning": {
+          "fa": "حرکت؛ پرواز",
+          "en": "the act of leaving"
+        },
+        "example": {
+          "text": "Two hours is a long time, will the departure time change again?",
+          "translation": {
+            "en": "Two hours is a long time, will the departure time change again?",
+            "fa": "دو ساعت زمان زیادی است، زمان حرکت باز هم تغییر می‌کند؟"
+          }
+        }
+      },
+      {
+        "id": "change",
+        "text": "change",
+        "pronunciation": {
+          "faReading": "چِینج",
+          "ipa": "/tʃeɪndʒ/"
+        },
+        "meaning": {
+          "fa": "تغییر دادن؛ تغییر",
+          "en": "make or become different"
+        },
+        "example": {
+          "text": "Two hours is a long time, will the departure time change again?",
+          "translation": {
+            "en": "Two hours is a long time, will the departure time change again?",
+            "fa": "دو ساعت زمان زیادی است، زمان حرکت باز هم تغییر می‌کند؟"
+          }
+        }
+      },
+      {
+        "id": "again",
+        "text": "again",
+        "pronunciation": {
+          "faReading": "اَگِن",
+          "ipa": "/əˈɡen/"
+        },
+        "meaning": {
+          "fa": "دوباره",
+          "en": "one more time"
+        },
+        "example": {
+          "text": "Two hours is a long time, will the departure time change again?",
+          "translation": {
+            "en": "Two hours is a long time, will the departure time change again?",
+            "fa": "دو ساعت زمان زیادی است، زمان حرکت باز هم تغییر می‌کند؟"
+          }
+        }
+      },
+      {
+        "id": "we",
+        "text": "we",
+        "pronunciation": {
+          "faReading": "وی",
+          "ipa": "/wiː/"
+        },
+        "meaning": {
+          "fa": "ما",
+          "en": "you and I"
+        },
+        "example": {
+          "text": "We will inform you of any change, the new departure time is now eight in the evening.",
+          "translation": {
+            "en": "We will inform you of any change, the new departure time is now eight in the evening.",
+            "fa": "هر تغییری را به شما اطلاع می‌دهیم، زمان جدید حرکت اکنون ساعت هشت عصر است."
+          }
+        }
+      },
+      {
+        "id": "inform",
+        "text": "inform",
+        "pronunciation": {
+          "faReading": "اینفُرم",
+          "ipa": "/ɪnˈfɔːrm/"
+        },
+        "meaning": {
+          "fa": "اطلاع دادن",
+          "en": "tell officially"
+        },
+        "example": {
+          "text": "We will inform you of any change, the new departure time is now eight in the evening.",
+          "translation": {
+            "en": "We will inform you of any change, the new departure time is now eight in the evening.",
+            "fa": "هر تغییری را به شما اطلاع می‌دهیم، زمان جدید حرکت اکنون ساعت هشت عصر است."
+          }
+        }
+      },
+      {
+        "id": "any",
+        "text": "any",
+        "pronunciation": {
+          "faReading": "اِنی",
+          "ipa": "/ˈeni/"
+        },
+        "meaning": {
+          "fa": "هیچ، هر",
+          "en": "some; no matter which"
+        },
+        "example": {
+          "text": "We will inform you of any change, the new departure time is now eight in the evening.",
+          "translation": {
+            "en": "We will inform you of any change, the new departure time is now eight in the evening.",
+            "fa": "هر تغییری را به شما اطلاع می‌دهیم، زمان جدید حرکت اکنون ساعت هشت عصر است."
+          }
+        }
+      },
+      {
+        "id": "new",
+        "text": "new",
+        "pronunciation": {
+          "faReading": "نو",
+          "ipa": "/nuː/"
+        },
+        "meaning": {
+          "fa": "نو",
+          "en": "recently made"
+        },
+        "example": {
+          "text": "We will inform you of any change, the new departure time is now eight in the evening.",
+          "translation": {
+            "en": "We will inform you of any change, the new departure time is now eight in the evening.",
+            "fa": "هر تغییری را به شما اطلاع می‌دهیم، زمان جدید حرکت اکنون ساعت هشت عصر است."
+          }
+        }
+      },
+      {
+        "id": "now",
+        "text": "now",
+        "pronunciation": {
+          "faReading": "ناو",
+          "ipa": "/naʊ/"
+        },
+        "meaning": {
+          "fa": "الان",
+          "en": "at this time"
+        },
+        "example": {
+          "text": "We will inform you of any change, the new departure time is now eight in the evening.",
+          "translation": {
+            "en": "We will inform you of any change, the new departure time is now eight in the evening.",
+            "fa": "هر تغییری را به شما اطلاع می‌دهیم، زمان جدید حرکت اکنون ساعت هشت عصر است."
+          }
+        }
+      },
+      {
+        "id": "eight",
+        "text": "eight",
+        "pronunciation": {
+          "faReading": "اِیت",
+          "ipa": "/eɪt/"
+        },
+        "meaning": {
+          "fa": "هشت",
+          "en": "the number 8"
+        },
+        "example": {
+          "text": "We will inform you of any change, the new departure time is now eight in the evening.",
+          "translation": {
+            "en": "We will inform you of any change, the new departure time is now eight in the evening.",
+            "fa": "هر تغییری را به شما اطلاع می‌دهیم، زمان جدید حرکت اکنون ساعت هشت عصر است."
+          }
+        }
+      },
+      {
+        "id": "in",
+        "text": "in",
+        "pronunciation": {
+          "faReading": "اِن",
+          "ipa": "/ɪn/"
+        },
+        "meaning": {
+          "fa": "در",
+          "en": "inside"
+        },
+        "example": {
+          "text": "We will inform you of any change, the new departure time is now eight in the evening.",
+          "translation": {
+            "en": "We will inform you of any change, the new departure time is now eight in the evening.",
+            "fa": "هر تغییری را به شما اطلاع می‌دهیم، زمان جدید حرکت اکنون ساعت هشت عصر است."
+          }
+        }
+      },
+      {
+        "id": "evening",
+        "text": "evening",
+        "pronunciation": {
+          "faReading": "ایونینگ",
+          "ipa": "/ˈiːvnɪŋ/"
+        },
+        "meaning": {
+          "fa": "عصر",
+          "en": "late part of the day"
+        },
+        "example": {
+          "text": "We will inform you of any change, the new departure time is now eight in the evening.",
+          "translation": {
+            "en": "We will inform you of any change, the new departure time is now eight in the evening.",
+            "fa": "هر تغییری را به شما اطلاع می‌دهیم، زمان جدید حرکت اکنون ساعت هشت عصر است."
+          }
+        }
+      },
+      {
+        "id": "there",
+        "text": "there",
+        "pronunciation": {
+          "faReading": "ذِر",
+          "ipa": "/ðer/"
+        },
+        "meaning": {
+          "fa": "آنجا",
+          "en": "in that place"
+        },
+        "example": {
+          "text": "Is there any service for the waiting passengers, like food or refreshments?",
+          "translation": {
+            "en": "Is there any service for the waiting passengers, like food or refreshments?",
+            "fa": "برای مسافران منتظر خدماتی مثل غذا یا نوشیدنی هست؟"
+          }
+        }
+      },
+      {
+        "id": "service",
+        "text": "service",
+        "pronunciation": {
+          "faReading": "سِرویس",
+          "ipa": "/ˈsɜːrvɪs/"
+        },
+        "meaning": {
+          "fa": "خدمت؛ سرویس",
+          "en": "help offered to customers"
+        },
+        "example": {
+          "text": "Is there any service for the waiting passengers, like food or refreshments?",
+          "translation": {
+            "en": "Is there any service for the waiting passengers, like food or refreshments?",
+            "fa": "برای مسافران منتظر خدماتی مثل غذا یا نوشیدنی هست؟"
+          }
+        }
+      },
+      {
+        "id": "for",
+        "text": "for",
+        "pronunciation": {
+          "faReading": "فُر",
+          "ipa": "/fɔːr/"
+        },
+        "meaning": {
+          "fa": "برای",
+          "en": "intended for"
+        },
+        "example": {
+          "text": "Is there any service for the waiting passengers, like food or refreshments?",
+          "translation": {
+            "en": "Is there any service for the waiting passengers, like food or refreshments?",
+            "fa": "برای مسافران منتظر خدماتی مثل غذا یا نوشیدنی هست؟"
+          }
+        }
+      },
+      {
+        "id": "waiting",
+        "text": "waiting",
+        "pronunciation": {
+          "faReading": "وِیتینگ",
+          "ipa": "/ˈweɪtɪŋ/"
+        },
+        "meaning": {
+          "fa": "منتظر ماندن",
+          "en": "staying until something comes"
+        },
+        "example": {
+          "text": "Is there any service for the waiting passengers, like food or refreshments?",
+          "translation": {
+            "en": "Is there any service for the waiting passengers, like food or refreshments?",
+            "fa": "برای مسافران منتظر خدماتی مثل غذا یا نوشیدنی هست؟"
+          }
+        }
+      },
+      {
+        "id": "passengers",
+        "text": "passengers",
+        "pronunciation": {
+          "faReading": "پَسِنجِرز",
+          "ipa": "/ˈpæsɪndʒərz/"
+        },
+        "meaning": {
+          "fa": "مسافران",
+          "en": "people who travel"
+        },
+        "example": {
+          "text": "Is there any service for the waiting passengers, like food or refreshments?",
+          "translation": {
+            "en": "Is there any service for the waiting passengers, like food or refreshments?",
+            "fa": "برای مسافران منتظر خدماتی مثل غذا یا نوشیدنی هست؟"
+          }
+        }
+      },
+      {
+        "id": "like",
+        "text": "like",
+        "pronunciation": {
+          "faReading": "لایک",
+          "ipa": "/laɪk/"
+        },
+        "meaning": {
+          "fa": "دوست داشتن؛ مانند",
+          "en": "enjoy; similar to"
+        },
+        "example": {
+          "text": "Is there any service for the waiting passengers, like food or refreshments?",
+          "translation": {
+            "en": "Is there any service for the waiting passengers, like food or refreshments?",
+            "fa": "برای مسافران منتظر خدماتی مثل غذا یا نوشیدنی هست؟"
+          }
+        }
+      },
+      {
+        "id": "food",
+        "text": "food",
+        "pronunciation": {
+          "faReading": "فود",
+          "ipa": "/fuːd/"
+        },
+        "meaning": {
+          "fa": "غذا",
+          "en": "food; what we eat"
+        },
+        "example": {
+          "text": "Is there any service for the waiting passengers, like food or refreshments?",
+          "translation": {
+            "en": "Is there any service for the waiting passengers, like food or refreshments?",
+            "fa": "برای مسافران منتظر خدماتی مثل غذا یا نوشیدنی هست؟"
+          }
+        }
+      },
+      {
+        "id": "or",
+        "text": "or",
+        "pronunciation": {
+          "faReading": "اُر",
+          "ipa": "/ɔːr/"
+        },
+        "meaning": {
+          "fa": "یا",
+          "en": "one of two"
+        },
+        "example": {
+          "text": "Is there any service for the waiting passengers, like food or refreshments?",
+          "translation": {
+            "en": "Is there any service for the waiting passengers, like food or refreshments?",
+            "fa": "برای مسافران منتظر خدماتی مثل غذا یا نوشیدنی هست؟"
+          }
+        }
+      },
+      {
+        "id": "refreshments",
+        "text": "refreshments",
+        "pronunciation": {
+          "faReading": "ری‌فرِشمِنتس",
+          "ipa": "/rɪˈfreʃmənts/"
+        },
+        "meaning": {
+          "fa": "خوراکی و نوشیدنی سبک",
+          "en": "light food and drinks"
+        },
+        "example": {
+          "text": "Is there any service for the waiting passengers, like food or refreshments?",
+          "translation": {
+            "en": "Is there any service for the waiting passengers, like food or refreshments?",
+            "fa": "برای مسافران منتظر خدماتی مثل غذا یا نوشیدنی هست؟"
+          }
+        }
+      },
+      {
+        "id": "yes",
+        "text": "yes",
+        "pronunciation": {
+          "faReading": "یِس",
+          "ipa": "/jes/"
+        },
+        "meaning": {
+          "fa": "بله",
+          "en": "positive answer"
+        },
+        "example": {
+          "text": "Yes, the airline provides light refreshments and drinks for passengers during the delay.",
+          "translation": {
+            "en": "Yes, the airline provides light refreshments and drinks for passengers during the delay.",
+            "fa": "بله، شرکت هواپیمایی در مدت تأخیر خوراکی سبک و نوشیدنی برای مسافران فراهم می‌کند."
+          }
+        }
+      },
+      {
+        "id": "airline",
+        "text": "airline",
+        "pronunciation": {
+          "faReading": "اِرلاین",
+          "ipa": "/ˈerlaɪn/"
+        },
+        "meaning": {
+          "fa": "شرکت هواپیمایی",
+          "en": "a company that flies planes"
+        },
+        "example": {
+          "text": "Yes, the airline provides light refreshments and drinks for passengers during the delay.",
+          "translation": {
+            "en": "Yes, the airline provides light refreshments and drinks for passengers during the delay.",
+            "fa": "بله، شرکت هواپیمایی در مدت تأخیر خوراکی سبک و نوشیدنی برای مسافران فراهم می‌کند."
+          }
+        }
+      },
+      {
+        "id": "provides",
+        "text": "provides",
+        "pronunciation": {
+          "faReading": "پرووایْدز",
+          "ipa": "/prəˈvaɪdz/"
+        },
+        "meaning": {
+          "fa": "فراهم می‌کند",
+          "en": "gives"
+        },
+        "example": {
+          "text": "Yes, the airline provides light refreshments and drinks for passengers during the delay.",
+          "translation": {
+            "en": "Yes, the airline provides light refreshments and drinks for passengers during the delay.",
+            "fa": "بله، شرکت هواپیمایی در مدت تأخیر خوراکی سبک و نوشیدنی برای مسافران فراهم می‌کند."
+          }
+        }
+      },
+      {
+        "id": "light",
+        "text": "light",
+        "pronunciation": {
+          "faReading": "لایت",
+          "ipa": "/laɪt/"
+        },
+        "meaning": {
+          "fa": "سبک (کم‌بار)",
+          "en": "with little luggage (travel light)"
+        },
+        "example": {
+          "text": "Yes, the airline provides light refreshments and drinks for passengers during the delay.",
+          "translation": {
+            "en": "Yes, the airline provides light refreshments and drinks for passengers during the delay.",
+            "fa": "بله، شرکت هواپیمایی در مدت تأخیر خوراکی سبک و نوشیدنی برای مسافران فراهم می‌کند."
+          }
+        }
+      },
+      {
+        "id": "and",
+        "text": "and",
+        "pronunciation": {
+          "faReading": "اَند",
+          "ipa": "/ænd/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "plus; with"
+        },
+        "example": {
+          "text": "Yes, the airline provides light refreshments and drinks for passengers during the delay.",
+          "translation": {
+            "en": "Yes, the airline provides light refreshments and drinks for passengers during the delay.",
+            "fa": "بله، شرکت هواپیمایی در مدت تأخیر خوراکی سبک و نوشیدنی برای مسافران فراهم می‌کند."
+          }
+        }
+      },
+      {
+        "id": "drinks",
+        "text": "drinks",
+        "pronunciation": {
+          "faReading": "درینکس",
+          "ipa": "/drɪŋks/"
+        },
+        "meaning": {
+          "fa": "نوشیدنی‌ها",
+          "en": "drinks; beverages"
+        },
+        "example": {
+          "text": "Yes, the airline provides light refreshments and drinks for passengers during the delay.",
+          "translation": {
+            "en": "Yes, the airline provides light refreshments and drinks for passengers during the delay.",
+            "fa": "بله، شرکت هواپیمایی در مدت تأخیر خوراکی سبک و نوشیدنی برای مسافران فراهم می‌کند."
+          }
+        }
+      },
+      {
+        "id": "during",
+        "text": "during",
+        "pronunciation": {
+          "faReading": "دورینگ",
+          "ipa": "/ˈdʊrɪŋ/"
+        },
+        "meaning": {
+          "fa": "در طول",
+          "en": "while something happens"
+        },
+        "example": {
+          "text": "Yes, the airline provides light refreshments and drinks for passengers during the delay.",
+          "translation": {
+            "en": "Yes, the airline provides light refreshments and drinks for passengers during the delay.",
+            "fa": "بله، شرکت هواپیمایی در مدت تأخیر خوراکی سبک و نوشیدنی برای مسافران فراهم می‌کند."
+          }
+        }
+      },
+      {
+        "id": "that",
+        "text": "that",
+        "pronunciation": {
+          "faReading": "ذَت",
+          "ipa": "/ðæt/"
+        },
+        "meaning": {
+          "fa": "که؛ آن",
+          "en": "the one mentioned"
+        },
+        "example": {
+          "text": "That is good, where can I get them, and will the gate number change?",
+          "translation": {
+            "en": "That is good, where can I get them, and will the gate number change?",
+            "fa": "خوب است، کجا می‌توانم بگیرمشان؟ شمارهٔ گیت هم تغییر می‌کند؟"
+          }
+        }
+      },
+      {
+        "id": "good",
+        "text": "good",
+        "pronunciation": {
+          "faReading": "گود",
+          "ipa": "/ɡʊd/"
+        },
+        "meaning": {
+          "fa": "خوب",
+          "en": "fine; nice"
+        },
+        "example": {
+          "text": "That is good, where can I get them, and will the gate number change?",
+          "translation": {
+            "en": "That is good, where can I get them, and will the gate number change?",
+            "fa": "خوب است، کجا می‌توانم بگیرمشان؟ شمارهٔ گیت هم تغییر می‌کند؟"
+          }
+        }
+      },
+      {
+        "id": "where",
+        "text": "where",
+        "pronunciation": {
+          "faReading": "وِر",
+          "ipa": "/wɛr/"
+        },
+        "meaning": {
+          "fa": "کجا",
+          "en": "where; at what place"
+        },
+        "example": {
+          "text": "That is good, where can I get them, and will the gate number change?",
+          "translation": {
+            "en": "That is good, where can I get them, and will the gate number change?",
+            "fa": "خوب است، کجا می‌توانم بگیرمشان؟ شمارهٔ گیت هم تغییر می‌کند؟"
+          }
+        }
+      },
+      {
+        "id": "get",
+        "text": "get",
+        "pronunciation": {
+          "faReading": "گِت",
+          "ipa": "/ɡet/"
+        },
+        "meaning": {
+          "fa": "گرفتن",
+          "en": "receive"
+        },
+        "example": {
+          "text": "That is good, where can I get them, and will the gate number change?",
+          "translation": {
+            "en": "That is good, where can I get them, and will the gate number change?",
+            "fa": "خوب است، کجا می‌توانم بگیرمشان؟ شمارهٔ گیت هم تغییر می‌کند؟"
+          }
+        }
+      },
+      {
+        "id": "them",
+        "text": "them",
+        "pronunciation": {
+          "faReading": "ذِم",
+          "ipa": "/ðem/"
+        },
+        "meaning": {
+          "fa": "آن‌ها را",
+          "en": "those people or things"
+        },
+        "example": {
+          "text": "That is good, where can I get them, and will the gate number change?",
+          "translation": {
+            "en": "That is good, where can I get them, and will the gate number change?",
+            "fa": "خوب است، کجا می‌توانم بگیرمشان؟ شمارهٔ گیت هم تغییر می‌کند؟"
+          }
+        }
+      },
+      {
+        "id": "gate",
+        "text": "gate",
+        "pronunciation": {
+          "faReading": "گِیت",
+          "ipa": "/ɡeɪt/"
+        },
+        "meaning": {
+          "fa": "گیت پرواز",
+          "en": "the door where you board a plane"
+        },
+        "example": {
+          "text": "That is good, where can I get them, and will the gate number change?",
+          "translation": {
+            "en": "That is good, where can I get them, and will the gate number change?",
+            "fa": "خوب است، کجا می‌توانم بگیرمشان؟ شمارهٔ گیت هم تغییر می‌کند؟"
+          }
+        }
+      },
+      {
+        "id": "number",
+        "text": "number",
+        "pronunciation": {
+          "faReading": "نَمبر",
+          "ipa": "/ˈnʌmbər/"
+        },
+        "meaning": {
+          "fa": "شماره",
+          "en": "a code made of figures"
+        },
+        "example": {
+          "text": "That is good, where can I get them, and will the gate number change?",
+          "translation": {
+            "en": "That is good, where can I get them, and will the gate number change?",
+            "fa": "خوب است، کجا می‌توانم بگیرمشان؟ شمارهٔ گیت هم تغییر می‌کند؟"
+          }
+        }
+      },
+      {
+        "id": "are",
+        "text": "are",
+        "pronunciation": {
+          "faReading": "آر",
+          "ipa": "/ɑːr/"
+        },
+        "meaning": {
+          "fa": "هستید/هستند",
+          "en": "you/they are"
+        },
+        "example": {
+          "text": "The refreshments are served in the waiting area next to gate five, and the gate is still the same.",
+          "translation": {
+            "en": "The refreshments are served in the waiting area next to gate five, and the gate is still the same.",
+            "fa": "خوراکی‌ها در سالن انتظار کنار گیت پنج سرو می‌شوند و گیت همان است."
+          }
+        }
+      },
+      {
+        "id": "served",
+        "text": "served",
+        "pronunciation": {
+          "faReading": "سِرود",
+          "ipa": "/sɜːrvd/"
+        },
+        "meaning": {
+          "fa": "سرو می‌شود",
+          "en": "given to people"
+        },
+        "example": {
+          "text": "The refreshments are served in the waiting area next to gate five, and the gate is still the same.",
+          "translation": {
+            "en": "The refreshments are served in the waiting area next to gate five, and the gate is still the same.",
+            "fa": "خوراکی‌ها در سالن انتظار کنار گیت پنج سرو می‌شوند و گیت همان است."
+          }
+        }
+      },
+      {
+        "id": "area",
+        "text": "area",
+        "pronunciation": {
+          "faReading": "اِریا",
+          "ipa": "/ˈeriə/"
+        },
+        "meaning": {
+          "fa": "محدوده؛ منطقه",
+          "en": "a part of a place"
+        },
+        "example": {
+          "text": "The refreshments are served in the waiting area next to gate five, and the gate is still the same.",
+          "translation": {
+            "en": "The refreshments are served in the waiting area next to gate five, and the gate is still the same.",
+            "fa": "خوراکی‌ها در سالن انتظار کنار گیت پنج سرو می‌شوند و گیت همان است."
+          }
+        }
+      },
+      {
+        "id": "next",
+        "text": "next",
+        "pronunciation": {
+          "faReading": "نِکست",
+          "ipa": "/nekst/"
+        },
+        "meaning": {
+          "fa": "بعدی",
+          "en": "the one after"
+        },
+        "example": {
+          "text": "The refreshments are served in the waiting area next to gate five, and the gate is still the same.",
+          "translation": {
+            "en": "The refreshments are served in the waiting area next to gate five, and the gate is still the same.",
+            "fa": "خوراکی‌ها در سالن انتظار کنار گیت پنج سرو می‌شوند و گیت همان است."
+          }
+        }
+      },
+      {
+        "id": "to",
+        "text": "to",
+        "pronunciation": {
+          "faReading": "تو",
+          "ipa": "/tuː/"
+        },
+        "meaning": {
+          "fa": "به",
+          "en": "toward"
+        },
+        "example": {
+          "text": "The refreshments are served in the waiting area next to gate five, and the gate is still the same.",
+          "translation": {
+            "en": "The refreshments are served in the waiting area next to gate five, and the gate is still the same.",
+            "fa": "خوراکی‌ها در سالن انتظار کنار گیت پنج سرو می‌شوند و گیت همان است."
+          }
+        }
+      },
+      {
+        "id": "five",
+        "text": "five",
+        "pronunciation": {
+          "faReading": "فایو",
+          "ipa": "/faɪv/"
+        },
+        "meaning": {
+          "fa": "پنج",
+          "en": "the number 5"
+        },
+        "example": {
+          "text": "The refreshments are served in the waiting area next to gate five, and the gate is still the same.",
+          "translation": {
+            "en": "The refreshments are served in the waiting area next to gate five, and the gate is still the same.",
+            "fa": "خوراکی‌ها در سالن انتظار کنار گیت پنج سرو می‌شوند و گیت همان است."
+          }
+        }
+      },
+      {
+        "id": "still",
+        "text": "still",
+        "pronunciation": {
+          "faReading": "اِستیل",
+          "ipa": "/stɪl/"
+        },
+        "meaning": {
+          "fa": "هنوز",
+          "en": "still; even now"
+        },
+        "example": {
+          "text": "The refreshments are served in the waiting area next to gate five, and the gate is still the same.",
+          "translation": {
+            "en": "The refreshments are served in the waiting area next to gate five, and the gate is still the same.",
+            "fa": "خوراکی‌ها در سالن انتظار کنار گیت پنج سرو می‌شوند و گیت همان است."
+          }
+        }
+      },
+      {
+        "id": "same",
+        "text": "same",
+        "pronunciation": {
+          "faReading": "سِیم",
+          "ipa": "/seɪm/"
+        },
+        "meaning": {
+          "fa": "همان",
+          "en": "not different"
+        },
+        "example": {
+          "text": "The refreshments are served in the waiting area next to gate five, and the gate is still the same.",
+          "translation": {
+            "en": "The refreshments are served in the waiting area next to gate five, and the gate is still the same.",
+            "fa": "خوراکی‌ها در سالن انتظار کنار گیت پنج سرو می‌شوند و گیت همان است."
+          }
+        }
+      },
+      {
+        "id": "thank",
+        "text": "thank",
+        "pronunciation": {
+          "faReading": "ثَنک",
+          "ipa": "/θæŋk/"
+        },
+        "meaning": {
+          "fa": "تشکر",
+          "en": "say thanks"
+        },
+        "example": {
+          "text": "Thank you for the information, I will wait there and follow the announcements.",
+          "translation": {
+            "en": "Thank you for the information, I will wait there and follow the announcements.",
+            "fa": "ممنون از اطلاعات، آنجا منتظر می‌مانم و اعلام‌ها را دنبال می‌کنم."
+          }
+        }
+      },
+      {
+        "id": "information",
+        "text": "information",
+        "pronunciation": {
+          "faReading": "اینفُرمِیشن",
+          "ipa": "/ˌɪnfərˈmeɪʃn/"
+        },
+        "meaning": {
+          "fa": "اطلاعات",
+          "en": "facts, details"
+        },
+        "example": {
+          "text": "Thank you for the information, I will wait there and follow the announcements.",
+          "translation": {
+            "en": "Thank you for the information, I will wait there and follow the announcements.",
+            "fa": "ممنون از اطلاعات، آنجا منتظر می‌مانم و اعلام‌ها را دنبال می‌کنم."
+          }
+        }
+      },
+      {
+        "id": "wait",
+        "text": "wait",
+        "pronunciation": {
+          "faReading": "وِیت",
+          "ipa": "/weɪt/"
+        },
+        "meaning": {
+          "fa": "صبر کردن",
+          "en": "stay until"
+        },
+        "example": {
+          "text": "Thank you for the information, I will wait there and follow the announcements.",
+          "translation": {
+            "en": "Thank you for the information, I will wait there and follow the announcements.",
+            "fa": "ممنون از اطلاعات، آنجا منتظر می‌مانم و اعلام‌ها را دنبال می‌کنم."
+          }
+        }
+      },
+      {
+        "id": "follow",
+        "text": "follow",
+        "pronunciation": {
+          "faReading": "فالو",
+          "ipa": "/ˈfɑːloʊ/"
+        },
+        "meaning": {
+          "fa": "دنبال کردن",
+          "en": "go in the direction of"
+        },
+        "example": {
+          "text": "Thank you for the information, I will wait there and follow the announcements.",
+          "translation": {
+            "en": "Thank you for the information, I will wait there and follow the announcements.",
+            "fa": "ممنون از اطلاعات، آنجا منتظر می‌مانم و اعلام‌ها را دنبال می‌کنم."
+          }
+        }
+      },
+      {
+        "id": "announcements",
+        "text": "announcements",
+        "pronunciation": {
+          "faReading": "اَناونسمِنتس",
+          "ipa": "/əˈnaʊnsmənts/"
+        },
+        "meaning": {
+          "fa": "اعلام‌ها",
+          "en": "public messages"
+        },
+        "example": {
+          "text": "Thank you for the information, I will wait there and follow the announcements.",
+          "translation": {
+            "en": "Thank you for the information, I will wait there and follow the announcements.",
+            "fa": "ممنون از اطلاعات، آنجا منتظر می‌مانم و اعلام‌ها را دنبال می‌کنم."
+          }
+        }
+      },
+      {
+        "id": "welcome",
+        "text": "welcome",
+        "pronunciation": {
+          "faReading": "وِلکِم",
+          "ipa": "/ˈwelkəm/"
+        },
+        "meaning": {
+          "fa": "خواهش می‌کنم",
+          "en": "polite reply to thanks"
+        },
+        "example": {
+          "text": "You are welcome, we will make an announcement as soon as there is any update.",
+          "translation": {
+            "en": "You are welcome, we will make an announcement as soon as there is any update.",
+            "fa": "خواهش می‌کنم، به محض اینکه خبر تازه‌ای باشد اعلام می‌کنیم."
+          }
+        }
+      },
+      {
+        "id": "make",
+        "text": "make",
+        "pronunciation": {
+          "faReading": "مِیک",
+          "ipa": "/meɪk/"
+        },
+        "meaning": {
+          "fa": "ساختن",
+          "en": "build; produce"
+        },
+        "example": {
+          "text": "You are welcome, we will make an announcement as soon as there is any update.",
+          "translation": {
+            "en": "You are welcome, we will make an announcement as soon as there is any update.",
+            "fa": "خواهش می‌کنم، به محض اینکه خبر تازه‌ای باشد اعلام می‌کنیم."
+          }
+        }
+      },
+      {
+        "id": "an",
+        "text": "an",
+        "pronunciation": {
+          "faReading": "اَن",
+          "ipa": "/ən/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "one (before a vowel)"
+        },
+        "example": {
+          "text": "You are welcome, we will make an announcement as soon as there is any update.",
+          "translation": {
+            "en": "You are welcome, we will make an announcement as soon as there is any update.",
+            "fa": "خواهش می‌کنم، به محض اینکه خبر تازه‌ای باشد اعلام می‌کنیم."
+          }
+        }
+      },
+      {
+        "id": "announcement",
+        "text": "announcement",
+        "pronunciation": {
+          "faReading": "اَناونسمِنت",
+          "ipa": "/əˈnaʊnsmənt/"
+        },
+        "meaning": {
+          "fa": "اعلام؛ اطلاعیه",
+          "en": "a public message"
+        },
+        "example": {
+          "text": "You are welcome, we will make an announcement as soon as there is any update.",
+          "translation": {
+            "en": "You are welcome, we will make an announcement as soon as there is any update.",
+            "fa": "خواهش می‌کنم، به محض اینکه خبر تازه‌ای باشد اعلام می‌کنیم."
+          }
+        }
+      },
+      {
+        "id": "as",
+        "text": "as",
+        "pronunciation": {
+          "faReading": "اَز",
+          "ipa": "/æz/"
+        },
+        "meaning": {
+          "fa": "همان‌طور که",
+          "en": "in the way that"
+        },
+        "example": {
+          "text": "You are welcome, we will make an announcement as soon as there is any update.",
+          "translation": {
+            "en": "You are welcome, we will make an announcement as soon as there is any update.",
+            "fa": "خواهش می‌کنم، به محض اینکه خبر تازه‌ای باشد اعلام می‌کنیم."
+          }
+        }
+      },
+      {
+        "id": "soon",
+        "text": "soon",
+        "pronunciation": {
+          "faReading": "سون",
+          "ipa": "/suːn/"
+        },
+        "meaning": {
+          "fa": "به‌زودی",
+          "en": "in a short time"
+        },
+        "example": {
+          "text": "You are welcome, we will make an announcement as soon as there is any update.",
+          "translation": {
+            "en": "You are welcome, we will make an announcement as soon as there is any update.",
+            "fa": "خواهش می‌کنم، به محض اینکه خبر تازه‌ای باشد اعلام می‌کنیم."
+          }
+        }
+      },
+      {
+        "id": "update",
+        "text": "update",
+        "pronunciation": {
+          "faReading": "آپ‌دِیت",
+          "ipa": "/ʌpˈdeɪt/"
+        },
+        "meaning": {
+          "fa": "به‌روزرسانی",
+          "en": "update; new information"
+        },
+        "example": {
+          "text": "You are welcome, we will make an announcement as soon as there is any update.",
+          "translation": {
+            "en": "You are welcome, we will make an announcement as soon as there is any update.",
+            "fa": "خواهش می‌کنم، به محض اینکه خبر تازه‌ای باشد اعلام می‌کنیم."
+          }
+        }
+      },
+      {
+        "id": "hope",
+        "text": "hope",
+        "pronunciation": {
+          "faReading": "هوپ",
+          "ipa": "/hoʊp/"
+        },
+        "meaning": {
+          "fa": "امید داشتن",
+          "en": "want it to happen"
+        },
+        "example": {
+          "text": "I hope the weather improves quickly, and the flight departs on time.",
+          "translation": {
+            "en": "I hope the weather improves quickly, and the flight departs on time.",
+            "fa": "امیدوارم هوا زود بهتر شود و پرواز به‌موقع حرکت کند."
+          }
+        }
+      },
+      {
+        "id": "improves",
+        "text": "improves",
+        "pronunciation": {
+          "faReading": "ایمپروز",
+          "ipa": "/ɪmˈpruːvz/"
+        },
+        "meaning": {
+          "fa": "بهتر می‌شود",
+          "en": "gets better"
+        },
+        "example": {
+          "text": "I hope the weather improves quickly, and the flight departs on time.",
+          "translation": {
+            "en": "I hope the weather improves quickly, and the flight departs on time.",
+            "fa": "امیدوارم هوا زود بهتر شود و پرواز به‌موقع حرکت کند."
+          }
+        }
+      },
+      {
+        "id": "quickly",
+        "text": "quickly",
+        "pronunciation": {
+          "faReading": "کوییکلی",
+          "ipa": "/ˈkwɪkli/"
+        },
+        "meaning": {
+          "fa": "به‌سرعت",
+          "en": "in a fast way"
+        },
+        "example": {
+          "text": "I hope the weather improves quickly, and the flight departs on time.",
+          "translation": {
+            "en": "I hope the weather improves quickly, and the flight departs on time.",
+            "fa": "امیدوارم هوا زود بهتر شود و پرواز به‌موقع حرکت کند."
+          }
+        }
+      },
+      {
+        "id": "departs",
+        "text": "departs",
+        "pronunciation": {
+          "faReading": "دیپارتس",
+          "ipa": "/dɪˈpɑːrts/"
+        },
+        "meaning": {
+          "fa": "حرکت می‌کند",
+          "en": "leaves"
+        },
+        "example": {
+          "text": "I hope the weather improves quickly, and the flight departs on time.",
+          "translation": {
+            "en": "I hope the weather improves quickly, and the flight departs on time.",
+            "fa": "امیدوارم هوا زود بهتر شود و پرواز به‌موقع حرکت کند."
+          }
+        }
+      },
+      {
+        "id": "on",
+        "text": "on",
+        "pronunciation": {
+          "faReading": "آن",
+          "ipa": "/ɑːn/"
+        },
+        "meaning": {
+          "fa": "روی",
+          "en": "touching the top"
+        },
+        "example": {
+          "text": "I hope the weather improves quickly, and the flight departs on time.",
+          "translation": {
+            "en": "I hope the weather improves quickly, and the flight departs on time.",
+            "fa": "امیدوارم هوا زود بهتر شود و پرواز به‌موقع حرکت کند."
+          }
+        }
+      },
+      {
+        "id": "so",
+        "text": "so",
+        "pronunciation": {
+          "faReading": "سو",
+          "ipa": "/soʊ/"
+        },
+        "meaning": {
+          "fa": "پس",
+          "en": "therefore"
+        },
+        "example": {
+          "text": "We hope so too, and we are sorry again for the inconvenience.",
+          "translation": {
+            "en": "We hope so too, and we are sorry again for the inconvenience.",
+            "fa": "ما هم امیدواریم، و باز هم بابت ناراحتی پیش‌آمده متأسفیم."
+          }
+        }
+      },
+      {
+        "id": "too",
+        "text": "too",
+        "pronunciation": {
+          "faReading": "تو",
+          "ipa": "/tuː/"
+        },
+        "meaning": {
+          "fa": "خیلی؛ هم",
+          "en": "more than needed; also"
+        },
+        "example": {
+          "text": "We hope so too, and we are sorry again for the inconvenience.",
+          "translation": {
+            "en": "We hope so too, and we are sorry again for the inconvenience.",
+            "fa": "ما هم امیدواریم، و باز هم بابت ناراحتی پیش‌آمده متأسفیم."
+          }
+        }
+      },
+      {
+        "id": "inconvenience",
+        "text": "inconvenience",
+        "pronunciation": {
+          "faReading": "اِنکان‌وینیِنس",
+          "ipa": "/ˌɪnkənˈvinjəns/"
+        },
+        "meaning": {
+          "fa": "ناراحتی",
+          "en": "inconvenience; trouble caused"
+        },
+        "example": {
+          "text": "We hope so too, and we are sorry again for the inconvenience.",
+          "translation": {
+            "en": "We hope so too, and we are sorry again for the inconvenience.",
+            "fa": "ما هم امیدواریم، و باز هم بابت ناراحتی پیش‌آمده متأسفیم."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "has-been-delayed",
+        "title": {
+          "en": "My flight has been delayed.",
+          "fa": "پروازم تأخیر خورده است."
+        },
+        "explanation": {
+          "en": "Present perfect passive (has been + past participle) reports a recent change with present effect.",
+          "fa": "حال کامل مجهول (has been + قسمت سوم) تغییری تازه با اثر فعلی را گزارش می‌کند."
+        },
+        "example": {
+          "text": "My flight has been delayed, can you tell me how long the delay will be?",
+          "translation": {
+            "en": "My flight has been delayed, can you tell me how long the delay will be?",
+            "fa": "پروازم تأخیر خورده، می‌توانید بگویید تأخیر چقدر است؟"
+          }
+        },
+        "takeaway": {
+          "en": "Use 'my flight has been delayed' to report news.",
+          "fa": "برای گزارش خبر از my flight has been delayed استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Present perfect passive",
+              "fa": "حال کامل مجهول"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "my flight has been delayed , can you tell me how long the delay will be"
+                },
+                {
+                  "en": "has been + past participle",
+                  "fa": "… شده است"
+                },
+                {
+                  "en": "Report news",
+                  "fa": "گزارش خبر"
+                }
+              ],
+              [
+                {
+                  "text": "can you tell me how long the delay will be"
+                },
+                {
+                  "en": "Can you tell me + how long + subject + will be?",
+                  "fa": "می‌توانید بگویید … چقدر …؟"
+                },
+                {
+                  "en": "Indirect question",
+                  "fa": "پرسش غیرمستقیم"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "delayed-by-because-of",
+        "title": {
+          "en": "The flight is delayed by two hours because of weather conditions.",
+          "fa": "پرواز به‌خاطر شرایط آب‌وهوایی دو ساعت تأخیر دارد."
+        },
+        "explanation": {
+          "en": "Delayed by + time gives the size of a delay. Because of + noun gives the reason.",
+          "fa": "Delayed by + زمان اندازهٔ تأخیر و because of + اسم دلیل آن را می‌گوید."
+        },
+        "example": {
+          "text": "I am sorry, the flight is delayed by two hours because of weather conditions.",
+          "translation": {
+            "en": "I am sorry, the flight is delayed by two hours because of weather conditions.",
+            "fa": "متأسفم، پرواز به‌خاطر شرایط آب‌وهوایی دو ساعت تأخیر دارد."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'delayed by … because of …' to explain a delay.",
+          "fa": "برای توضیح تأخیر از delayed by … because of … استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Giving size and reason",
+              "fa": "اندازه و دلیل"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "the flight is delayed by two hours because of weather conditions"
+                },
+                {
+                  "en": "delayed by + time + because of + noun",
+                  "fa": "به‌خاطر … ، … تأخیر"
+                },
+                {
+                  "en": "Explain",
+                  "fa": "توضیح"
+                }
+              ],
+              [
+                {
+                  "text": "two hours is a long time"
+                },
+                {
+                  "en": "time + is a long time",
+                  "fa": "… زمان زیادی است"
+                },
+                {
+                  "en": "React",
+                  "fa": "واکنش"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "we-will-inform-you",
+        "title": {
+          "en": "We will inform you of any change.",
+          "fa": "هر تغییری را به شما اطلاع می‌دهیم."
+        },
+        "explanation": {
+          "en": "Inform + person + of + noun means officially tell someone about something.",
+          "fa": "Inform + شخص + of + اسم یعنی رسماً چیزی را به کسی اطلاع دادن."
+        },
+        "example": {
+          "text": "We will inform you of any change, the new departure time is now eight in the evening.",
+          "translation": {
+            "en": "We will inform you of any change, the new departure time is now eight in the evening.",
+            "fa": "هر تغییری را به شما اطلاع می‌دهیم، زمان جدید حرکت اکنون ساعت هشت عصر است."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'we will inform you of …' in formal service language.",
+          "fa": "در زبان رسمی خدمات از we will inform you of … استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Formal promises",
+              "fa": "قول رسمی"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "we will inform you of any change"
+                },
+                {
+                  "en": "will inform + you + of + noun",
+                  "fa": "… را به شما اطلاع می‌دهیم"
+                },
+                {
+                  "en": "Promise information",
+                  "fa": "قول اطلاع‌رسانی"
+                }
+              ],
+              [
+                {
+                  "text": "we will make an announcement as soon as there is any update"
+                },
+                {
+                  "en": "as soon as + there is",
+                  "fa": "به محض اینکه …"
+                },
+                {
+                  "en": "Promise timing",
+                  "fa": "قول زمانی"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "like-for-examples",
+        "title": {
+          "en": "Is there any service for the waiting passengers, like food or refreshments?",
+          "fa": "برای مسافران منتظر خدماتی مثل غذا یا نوشیدنی هست؟"
+        },
+        "explanation": {
+          "en": "Like + noun introduces examples. Any is used in questions.",
+          "fa": "Like + اسم مثال می‌آورد و any در پرسش به‌کار می‌رود."
+        },
+        "example": {
+          "text": "Is there any service for the waiting passengers, like food or refreshments?",
+          "translation": {
+            "en": "Is there any service for the waiting passengers, like food or refreshments?",
+            "fa": "برای مسافران منتظر خدماتی مثل غذا یا نوشیدنی هست؟"
+          }
+        },
+        "takeaway": {
+          "en": "Use '…, like A or B?' to give examples in a question.",
+          "fa": "برای آوردن مثال در پرسش از …, like A or B? استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Giving examples with like",
+              "fa": "مثال آوردن با like"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "is there any service for the waiting passengers , like food or refreshments"
+                },
+                {
+                  "en": "Is there any + noun , like A or B?",
+                  "fa": "… مثل A یا B هست؟"
+                },
+                {
+                  "en": "Ask with examples",
+                  "fa": "پرسش با مثال"
+                }
+              ],
+              [
+                {
+                  "text": "the airline provides light refreshments and drinks"
+                },
+                {
+                  "en": "X provides + noun + and + noun",
+                  "fa": "X … و … فراهم می‌کند"
+                },
+                {
+                  "en": "Answer",
+                  "fa": "پاسخ"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "passive-present-served",
+        "title": {
+          "en": "The refreshments are served in the waiting area.",
+          "fa": "خوراکی‌ها در سالن انتظار سرو می‌شوند."
+        },
+        "explanation": {
+          "en": "Present simple passive (are served) describes a regular service without naming who does it.",
+          "fa": "حال سادهٔ مجهول (are served) خدمتی منظم را بدون نام بردن انجام‌دهنده توصیف می‌کند."
+        },
+        "example": {
+          "text": "The refreshments are served in the waiting area next to gate five, and the gate is still the same.",
+          "translation": {
+            "en": "The refreshments are served in the waiting area next to gate five, and the gate is still the same.",
+            "fa": "خوراکی‌ها در سالن انتظار کنار گیت پنج سرو می‌شوند و گیت همان است."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'are served in …' to say where services happen.",
+          "fa": "برای گفتن محل خدمات از are served in … استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Present passive",
+              "fa": "مجهول حال"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "the refreshments are served in the waiting area next to gate five"
+                },
+                {
+                  "en": "are + past participle + in + place",
+                  "fa": "در … … می‌شوند"
+                },
+                {
+                  "en": "Describe a service",
+                  "fa": "توصیف خدمت"
+                }
+              ],
+              [
+                {
+                  "text": "the gate is still the same"
+                },
+                {
+                  "en": "X is still the same",
+                  "fa": "X هنوز همان است"
+                },
+                {
+                  "en": "Confirm no change",
+                  "fa": "تأیید عدم تغییر"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sorry-for-the",
+        "title": {
+          "en": "We are sorry again for the inconvenience.",
+          "fa": "باز هم بابت ناراحتی پیش‌آمده متأسفیم."
+        },
+        "explanation": {
+          "en": "Be sorry for + noun is a formal apology. Again shows it is repeated.",
+          "fa": "Be sorry for + اسم عذرخواهی رسمی است و again نشان می‌دهد تکرار شده."
+        },
+        "example": {
+          "text": "We hope so too, and we are sorry again for the inconvenience.",
+          "translation": {
+            "en": "We hope so too, and we are sorry again for the inconvenience.",
+            "fa": "ما هم امیدواریم، و باز هم بابت ناراحتی پیش‌آمده متأسفیم."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'we are sorry for the inconvenience' in customer service.",
+          "fa": "در خدمات مشتری از we are sorry for the inconvenience استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Formal apologies",
+              "fa": "عذرخواهی رسمی"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "we hope so too , and we are sorry again for the inconvenience"
+                },
+                {
+                  "en": "we are sorry + for + the + noun",
+                  "fa": "بابت … متأسفیم"
+                },
+                {
+                  "en": "Apologize",
+                  "fa": "عذرخواهی"
+                }
+              ],
+              [
+                {
+                  "text": "i hope the weather improves quickly"
+                },
+                {
+                  "en": "I hope + present",
+                  "fa": "امیدوارم …"
+                },
+                {
+                  "en": "Express hope",
+                  "fa": "ابراز امید"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "delayed-by-two-hours",
+        "text": "delayed by two hours",
+        "pronunciation": {
+          "faReading": "دیلِید بای تو آوِرز",
+          "ipa": "/dɪˈleɪd baɪ tuː ˈaʊərz/"
+        },
+        "meaning": {
+          "en": "two hours late",
+          "fa": "دو ساعت تأخیر"
+        },
+        "context": {
+          "en": "The size of the delay.",
+          "fa": "اندازهٔ تأخیر."
+        },
+        "example": {
+          "text": "I am sorry, the flight is delayed by two hours because of weather conditions.",
+          "translation": {
+            "en": "I am sorry, the flight is delayed by two hours because of weather conditions.",
+            "fa": "متأسفم، پرواز به‌خاطر شرایط آب‌وهوایی دو ساعت تأخیر دارد."
+          }
+        }
+      },
+      {
+        "id": "weather-conditions",
+        "text": "weather conditions",
+        "pronunciation": {
+          "faReading": "وِذِر کاندیشِنز",
+          "ipa": "/ˈweðər kənˈdɪʃnz/"
+        },
+        "meaning": {
+          "en": "the state of the weather",
+          "fa": "شرایط آب‌وهوایی"
+        },
+        "context": {
+          "en": "The reason for the delay.",
+          "fa": "دلیل تأخیر."
+        },
+        "example": {
+          "text": "I am sorry, the flight is delayed by two hours because of weather conditions.",
+          "translation": {
+            "en": "I am sorry, the flight is delayed by two hours because of weather conditions.",
+            "fa": "متأسفم، پرواز به‌خاطر شرایط آب‌وهوایی دو ساعت تأخیر دارد."
+          }
+        }
+      },
+      {
+        "id": "departure-time",
+        "text": "departure time",
+        "pronunciation": {
+          "faReading": "دیپارچِر تایم",
+          "ipa": "/dɪˈpɑːrtʃər taɪm/"
+        },
+        "meaning": {
+          "en": "the time the plane leaves",
+          "fa": "زمان حرکت"
+        },
+        "context": {
+          "en": "Now eight in the evening.",
+          "fa": "اکنون هشت عصر."
+        },
+        "example": {
+          "text": "Two hours is a long time, will the departure time change again?",
+          "translation": {
+            "en": "Two hours is a long time, will the departure time change again?",
+            "fa": "دو ساعت زمان زیادی است، زمان حرکت باز هم تغییر می‌کند؟"
+          }
+        }
+      },
+      {
+        "id": "light-refreshments",
+        "text": "light refreshments",
+        "pronunciation": {
+          "faReading": "لایت ری‌فرِشمِنتس",
+          "ipa": "/laɪt rɪˈfreʃmənts/"
+        },
+        "meaning": {
+          "en": "small snacks and drinks",
+          "fa": "خوراکی سبک"
+        },
+        "context": {
+          "en": "What the airline provides.",
+          "fa": "آنچه شرکت هواپیمایی فراهم می‌کند."
+        },
+        "example": {
+          "text": "Yes, the airline provides light refreshments and drinks for passengers during the delay.",
+          "translation": {
+            "en": "Yes, the airline provides light refreshments and drinks for passengers during the delay.",
+            "fa": "بله، شرکت هواپیمایی در مدت تأخیر خوراکی سبک و نوشیدنی برای مسافران فراهم می‌کند."
+          }
+        }
+      },
+      {
+        "id": "waiting-area",
+        "text": "waiting area",
+        "pronunciation": {
+          "faReading": "وِیتینگ اِریا",
+          "ipa": "/ˈweɪtɪŋ ˈeriə/"
+        },
+        "meaning": {
+          "en": "a place where passengers wait",
+          "fa": "سالن انتظار"
+        },
+        "context": {
+          "en": "Where refreshments are served.",
+          "fa": "جای سرو خوراکی."
+        },
+        "example": {
+          "text": "The refreshments are served in the waiting area next to gate five, and the gate is still the same.",
+          "translation": {
+            "en": "The refreshments are served in the waiting area next to gate five, and the gate is still the same.",
+            "fa": "خوراکی‌ها در سالن انتظار کنار گیت پنج سرو می‌شوند و گیت همان است."
+          }
+        }
+      },
+      {
+        "id": "the-inconvenience",
+        "text": "the inconvenience",
+        "pronunciation": {
+          "faReading": "ذی اینکانوینیِنس",
+          "ipa": "/ði ˌɪnkənˈviːniəns/"
+        },
+        "meaning": {
+          "en": "the trouble caused",
+          "fa": "ناراحتی پیش‌آمده"
+        },
+        "context": {
+          "en": "The agent apologizes.",
+          "fa": "کارمند عذرخواهی می‌کند."
+        },
+        "example": {
+          "text": "We hope so too, and we are sorry again for the inconvenience.",
+          "translation": {
+            "en": "We hope so too, and we are sorry again for the inconvenience.",
+            "fa": "ما هم امیدواریم، و باز هم بابت ناراحتی پیش‌آمده متأسفیم."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "gist-problem",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "What is the traveler's problem?",
+          "fa": "مشکل مسافر چیست؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "the flight has been delayed",
+              "fa": "پرواز تأخیر خورده"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "the flight is canceled",
+              "fa": "پرواز لغو شده"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "the bag is lost",
+              "fa": "کیف گم شده"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "the ticket is wrong",
+              "fa": "بلیت اشتباه است"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "My flight has been delayed.",
+          "fa": "پروازم تأخیر خورده است."
+        },
+        "evidenceTurnIds": [
+          "t01"
+        ]
+      },
+      {
+        "id": "detail-reason",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "Why is the flight delayed?",
+          "fa": "چرا پرواز تأخیر دارد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "because of weather conditions",
+              "fa": "به‌خاطر شرایط آب‌وهوایی"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "a technical problem",
+              "fa": "مشکل فنی"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "a strike",
+              "fa": "اعتصاب"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "a missing pilot",
+              "fa": "نبود خلبان"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "Delayed by two hours because of weather conditions.",
+          "fa": "به‌خاطر شرایط آب‌وهوایی دو ساعت تأخیر."
+        },
+        "evidenceTurnIds": [
+          "t02"
+        ]
+      },
+      {
+        "id": "detail-new-time",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "What is the new departure time?",
+          "fa": "زمان جدید حرکت چیست؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "eight in the evening",
+              "fa": "هشت عصر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "six in the evening",
+              "fa": "شش عصر"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "midnight",
+              "fa": "نیمه‌شب"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "tomorrow morning",
+              "fa": "فردا صبح"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "The new departure time is now eight in the evening.",
+          "fa": "زمان جدید حرکت ساعت هشت عصر است."
+        },
+        "evidenceTurnIds": [
+          "t04"
+        ]
+      },
+      {
+        "id": "detail-service",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "What does the airline provide?",
+          "fa": "شرکت هواپیمایی چه فراهم می‌کند؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "light refreshments and drinks",
+              "fa": "خوراکی سبک و نوشیدنی"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "a hotel room",
+              "fa": "اتاق هتل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "a refund",
+              "fa": "بازپرداخت"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "nothing",
+              "fa": "هیچ"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "Light refreshments and drinks for passengers.",
+          "fa": "خوراکی سبک و نوشیدنی برای مسافران."
+        },
+        "evidenceTurnIds": [
+          "t06"
+        ]
+      },
+      {
+        "id": "detail-where",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "Where are the refreshments served?",
+          "fa": "خوراکی‌ها کجا سرو می‌شوند؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "in the waiting area next to gate five",
+              "fa": "در سالن انتظار کنار گیت پنج"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "at the check-in counter",
+              "fa": "در باجهٔ پذیرش"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "on the plane",
+              "fa": "در هواپیما"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "at the hotel",
+              "fa": "در هتل"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "In the waiting area next to gate five.",
+          "fa": "در سالن انتظار کنار گیت پنج."
+        },
+        "evidenceTurnIds": [
+          "t08"
+        ]
+      },
+      {
+        "id": "review-gate",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "Does the gate number change?",
+          "fa": "شمارهٔ گیت تغییر می‌کند؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "no, it is still the same",
+              "fa": "نه، همان است"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "yes, to gate fourteen",
+              "fa": "بله، به گیت چهارده"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "yes, to another terminal",
+              "fa": "بله، به ترمینال دیگر"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "nobody knows",
+              "fa": "کسی نمی‌داند"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "The gate is still the same.",
+          "fa": "گیت همان است."
+        },
+        "evidenceTurnIds": [
+          "t08"
+        ]
+      }
+    ]
+  }
+}

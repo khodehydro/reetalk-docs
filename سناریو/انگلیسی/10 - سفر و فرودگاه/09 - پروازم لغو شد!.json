@@ -1,0 +1,4367 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "en-t10-s09",
+  "categoryId": "travel-and-airport",
+  "targetLanguage": "en",
+  "locale": "en-US",
+  "level": "B2",
+  "title": {
+    "fa": "پروازم لغو شد!",
+    "en": "My Flight Was Canceled!"
+  },
+  "objective": {
+    "fa": "لغو پرواز و درخواست غرامت",
+    "en": "Rebook a canceled flight and ask about the hotel and luggage."
+  },
+  "speakers": [
+    {
+      "id": "elham",
+      "name": "Elham",
+      "gender": "woman"
+    },
+    {
+      "id": "agent",
+      "name": "Agent",
+      "gender": "man"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "elham",
+      "text": "My flight was canceled, and I need to rebook, what should I do?",
+      "translation": {
+        "en": "My flight was canceled, and I need to rebook, what should I do?",
+        "fa": "پروازم لغو شد و باید دوباره رزرو کنم، چه کار کنم؟"
+      },
+      "tokens": [
+        {
+          "surface": "My",
+          "gloss": {
+            "fa": "مال من",
+            "en": "belonging to me"
+          }
+        },
+        {
+          "surface": "flight",
+          "gloss": {
+            "fa": "پرواز",
+            "en": "a trip by plane"
+          }
+        },
+        {
+          "surface": "was",
+          "gloss": {
+            "fa": "بود",
+            "en": "past of is"
+          }
+        },
+        {
+          "surface": "canceled,",
+          "gloss": {
+            "fa": "لغو شد",
+            "en": "stopped, will not happen"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "need",
+          "gloss": {
+            "fa": "لازم داشتن",
+            "en": "must have"
+          }
+        },
+        {
+          "surface": "to",
+          "gloss": {
+            "fa": "به",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "rebook,",
+          "gloss": {
+            "fa": "رزرو دوباره",
+            "en": "book again"
+          }
+        },
+        {
+          "surface": "what",
+          "gloss": {
+            "fa": "چه",
+            "en": "which thing"
+          }
+        },
+        {
+          "surface": "should",
+          "gloss": {
+            "fa": "باید",
+            "en": "advice word"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "do?",
+          "gloss": {
+            "fa": "انجام دادن",
+            "en": "perform an action"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "agent",
+      "text": "I am sorry about the cancellation, let me check the available flights for you.",
+      "translation": {
+        "en": "I am sorry about the cancellation, let me check the available flights for you.",
+        "fa": "بابت لغو متأسفم، بگذارید پروازهای موجود را برایتان بررسی کنم."
+      },
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "am",
+          "gloss": {
+            "fa": "هستم",
+            "en": "I am"
+          }
+        },
+        {
+          "surface": "sorry",
+          "gloss": {
+            "fa": "متأسف",
+            "en": "feeling bad; excuse"
+          }
+        },
+        {
+          "surface": "about",
+          "gloss": {
+            "fa": "دربارهٔ",
+            "en": "on the subject of"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "cancellation,",
+          "gloss": {
+            "fa": "لغو",
+            "en": "the act of canceling"
+          }
+        },
+        {
+          "surface": "let",
+          "gloss": {
+            "fa": "بگذارید",
+            "en": "allow"
+          }
+        },
+        {
+          "surface": "me",
+          "gloss": {
+            "fa": "به من",
+            "en": "this speaker"
+          }
+        },
+        {
+          "surface": "check",
+          "gloss": {
+            "fa": "بررسی کردن",
+            "en": "look to be sure"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "available",
+          "gloss": {
+            "fa": "در دسترس؛ موجود",
+            "en": "ready to use"
+          }
+        },
+        {
+          "surface": "flights",
+          "gloss": {
+            "fa": "پروازها",
+            "en": "trips by plane"
+          }
+        },
+        {
+          "surface": "for",
+          "gloss": {
+            "fa": "برای",
+            "en": "intended for"
+          }
+        },
+        {
+          "surface": "you.",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "elham",
+      "text": "I need to reach my destination today, are there any other flights today?",
+      "translation": {
+        "en": "I need to reach my destination today, are there any other flights today?",
+        "fa": "باید امروز به مقصدم برسم، امروز پرواز دیگری هست؟"
+      },
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "need",
+          "gloss": {
+            "fa": "لازم داشتن",
+            "en": "must have"
+          }
+        },
+        {
+          "surface": "to",
+          "gloss": {
+            "fa": "به",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "reach",
+          "gloss": {
+            "fa": "رسیدن به",
+            "en": "arrive at"
+          }
+        },
+        {
+          "surface": "my",
+          "gloss": {
+            "fa": "مال من",
+            "en": "belonging to me"
+          }
+        },
+        {
+          "surface": "destination",
+          "gloss": {
+            "fa": "مقصد",
+            "en": "the place you travel to"
+          }
+        },
+        {
+          "surface": "today,",
+          "gloss": {
+            "fa": "امروز",
+            "en": "this day"
+          }
+        },
+        {
+          "surface": "are",
+          "gloss": {
+            "fa": "هستید/هستند",
+            "en": "you/they are"
+          }
+        },
+        {
+          "surface": "there",
+          "gloss": {
+            "fa": "آنجا",
+            "en": "in that place"
+          }
+        },
+        {
+          "surface": "any",
+          "gloss": {
+            "fa": "هیچ، هر",
+            "en": "some; no matter which"
+          }
+        },
+        {
+          "surface": "other",
+          "gloss": {
+            "fa": "دیگر",
+            "en": "different one"
+          }
+        },
+        {
+          "surface": "flights",
+          "gloss": {
+            "fa": "پروازها",
+            "en": "trips by plane"
+          }
+        },
+        {
+          "surface": "today?",
+          "gloss": {
+            "fa": "امروز",
+            "en": "this day"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "agent",
+      "text": "There is one flight tonight at nine, with a few seats still available.",
+      "translation": {
+        "en": "There is one flight tonight at nine, with a few seats still available.",
+        "fa": "یک پرواز امشب ساعت نه هست که هنوز چند صندلی خالی دارد."
+      },
+      "tokens": [
+        {
+          "surface": "There",
+          "gloss": {
+            "fa": "آنجا",
+            "en": "in that place"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "one",
+          "gloss": {
+            "fa": "یک",
+            "en": "single"
+          }
+        },
+        {
+          "surface": "flight",
+          "gloss": {
+            "fa": "پرواز",
+            "en": "a trip by plane"
+          }
+        },
+        {
+          "surface": "tonight",
+          "gloss": {
+            "fa": "امشب",
+            "en": "tonight; this evening"
+          }
+        },
+        {
+          "surface": "at",
+          "gloss": {
+            "fa": "در",
+            "en": "in a place"
+          }
+        },
+        {
+          "surface": "nine,",
+          "gloss": {
+            "fa": "نه",
+            "en": "the number 9"
+          }
+        },
+        {
+          "surface": "with",
+          "gloss": {
+            "fa": "با",
+            "en": "together"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "یک",
+            "en": "one; any"
+          }
+        },
+        {
+          "surface": "few",
+          "gloss": {
+            "fa": "چند",
+            "en": "not many"
+          }
+        },
+        {
+          "surface": "seats",
+          "gloss": {
+            "fa": "صندلی‌ها",
+            "en": "places to sit"
+          }
+        },
+        {
+          "surface": "still",
+          "gloss": {
+            "fa": "هنوز",
+            "en": "still; even now"
+          }
+        },
+        {
+          "surface": "available.",
+          "gloss": {
+            "fa": "در دسترس؛ موجود",
+            "en": "ready to use"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "elham",
+      "text": "I will take that flight, will the airline arrange the new ticket automatically?",
+      "translation": {
+        "en": "I will take that flight, will the airline arrange the new ticket automatically?",
+        "fa": "همان پرواز را می‌گیرم، شرکت هواپیمایی بلیت جدید را خودکار صادر می‌کند؟"
+      },
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "will",
+          "gloss": {
+            "fa": "خواهم",
+            "en": "future word"
+          }
+        },
+        {
+          "surface": "take",
+          "gloss": {
+            "fa": "بردن؛ سوار شدن؛ طول کشیدن",
+            "en": "carry someone; use (a line); need (time)"
+          }
+        },
+        {
+          "surface": "that",
+          "gloss": {
+            "fa": "که؛ آن",
+            "en": "the one mentioned"
+          }
+        },
+        {
+          "surface": "flight,",
+          "gloss": {
+            "fa": "پرواز",
+            "en": "a trip by plane"
+          }
+        },
+        {
+          "surface": "will",
+          "gloss": {
+            "fa": "خواهم",
+            "en": "future word"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "airline",
+          "gloss": {
+            "fa": "شرکت هواپیمایی",
+            "en": "a company that flies planes"
+          }
+        },
+        {
+          "surface": "arrange",
+          "gloss": {
+            "fa": "مرتب کردن",
+            "en": "put in order"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "new",
+          "gloss": {
+            "fa": "نو",
+            "en": "recently made"
+          }
+        },
+        {
+          "surface": "ticket",
+          "gloss": {
+            "fa": "بلیت",
+            "en": "a paper or card to travel"
+          }
+        },
+        {
+          "surface": "automatically?",
+          "gloss": {
+            "fa": "به‌طور خودکار",
+            "en": "by itself, without action"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "agent",
+      "text": "Yes, since the cancellation was due to operational reasons, the rebooking is free of charge.",
+      "translation": {
+        "en": "Yes, since the cancellation was due to operational reasons, the rebooking is free of charge.",
+        "fa": "بله، چون لغو به دلایل عملیاتی بود، رزرو دوباره رایگان است."
+      },
+      "tokens": [
+        {
+          "surface": "Yes,",
+          "gloss": {
+            "fa": "بله",
+            "en": "positive answer"
+          }
+        },
+        {
+          "surface": "since",
+          "gloss": {
+            "fa": "چون",
+            "en": "because; from when"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "cancellation",
+          "gloss": {
+            "fa": "لغو",
+            "en": "the act of canceling"
+          }
+        },
+        {
+          "surface": "was",
+          "gloss": {
+            "fa": "بود",
+            "en": "past of is"
+          }
+        },
+        {
+          "surface": "due",
+          "gloss": {
+            "fa": "به خاطرِ (due to)",
+            "en": "because of (due to)"
+          }
+        },
+        {
+          "surface": "to",
+          "gloss": {
+            "fa": "به",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "operational",
+          "gloss": {
+            "fa": "عملیاتی",
+            "en": "related to how a service runs"
+          }
+        },
+        {
+          "surface": "reasons,",
+          "gloss": {
+            "fa": "دلایل",
+            "en": "causes"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "rebooking",
+          "gloss": {
+            "fa": "رزرو دوباره",
+            "en": "booking again"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "free",
+          "gloss": {
+            "fa": "رایگان",
+            "en": "costing nothing"
+          }
+        },
+        {
+          "surface": "of",
+          "gloss": {
+            "fa": "از",
+            "en": "belonging to; part of"
+          }
+        },
+        {
+          "surface": "charge.",
+          "gloss": {
+            "fa": "هزینه؛ کارمزد",
+            "en": "money asked for a service"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "elham",
+      "text": "Do I need to pay for the hotel, because of the delay in my arrival?",
+      "translation": {
+        "en": "Do I need to pay for the hotel, because of the delay in my arrival?",
+        "fa": "به‌خاطر تأخیر در رسیدنم، هزینهٔ هتل را باید بپردازم؟"
+      },
+      "tokens": [
+        {
+          "surface": "Do",
+          "gloss": {
+            "fa": "انجام دادن",
+            "en": "perform an action"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "need",
+          "gloss": {
+            "fa": "لازم داشتن",
+            "en": "must have"
+          }
+        },
+        {
+          "surface": "to",
+          "gloss": {
+            "fa": "به",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "pay",
+          "gloss": {
+            "fa": "پرداخت کردن",
+            "en": "give money"
+          }
+        },
+        {
+          "surface": "for",
+          "gloss": {
+            "fa": "برای",
+            "en": "intended for"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "hotel,",
+          "gloss": {
+            "fa": "هتل",
+            "en": "a building where travelers stay"
+          }
+        },
+        {
+          "surface": "because",
+          "gloss": {
+            "fa": "چون",
+            "en": "for the reason that"
+          }
+        },
+        {
+          "surface": "of",
+          "gloss": {
+            "fa": "از",
+            "en": "belonging to; part of"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "delay",
+          "gloss": {
+            "fa": "تأخیر",
+            "en": "a wait longer than planned"
+          }
+        },
+        {
+          "surface": "in",
+          "gloss": {
+            "fa": "در",
+            "en": "inside"
+          }
+        },
+        {
+          "surface": "my",
+          "gloss": {
+            "fa": "مال من",
+            "en": "belonging to me"
+          }
+        },
+        {
+          "surface": "arrival?",
+          "gloss": {
+            "fa": "رسیدن؛ ورود",
+            "en": "the act of arriving"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "agent",
+      "text": "The airline will provide a hotel voucher for passengers affected by the cancellation.",
+      "translation": {
+        "en": "The airline will provide a hotel voucher for passengers affected by the cancellation.",
+        "fa": "شرکت هواپیمایی برای مسافرانی که لغو شامل حالشان شده حوالهٔ هتل می‌دهد."
+      },
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "airline",
+          "gloss": {
+            "fa": "شرکت هواپیمایی",
+            "en": "a company that flies planes"
+          }
+        },
+        {
+          "surface": "will",
+          "gloss": {
+            "fa": "خواهم",
+            "en": "future word"
+          }
+        },
+        {
+          "surface": "provide",
+          "gloss": {
+            "fa": "فراهم کردن",
+            "en": "give"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "یک",
+            "en": "one; any"
+          }
+        },
+        {
+          "surface": "hotel",
+          "gloss": {
+            "fa": "هتل",
+            "en": "a building where travelers stay"
+          }
+        },
+        {
+          "surface": "voucher",
+          "gloss": {
+            "fa": "کوپن؛ حواله",
+            "en": "a paper you exchange for a service"
+          }
+        },
+        {
+          "surface": "for",
+          "gloss": {
+            "fa": "برای",
+            "en": "intended for"
+          }
+        },
+        {
+          "surface": "passengers",
+          "gloss": {
+            "fa": "مسافران",
+            "en": "people who travel"
+          }
+        },
+        {
+          "surface": "affected",
+          "gloss": {
+            "fa": "آسیب‌دیده؛ تحت تأثیر",
+            "en": "influenced, hurt by something"
+          }
+        },
+        {
+          "surface": "by",
+          "gloss": {
+            "fa": "تا؛ توسط",
+            "en": "not later than; through"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "cancellation.",
+          "gloss": {
+            "fa": "لغو",
+            "en": "the act of canceling"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "elham",
+      "text": "That is fair, and what about my luggage, is it included in the new booking?",
+      "translation": {
+        "en": "That is fair, and what about my luggage, is it included in the new booking?",
+        "fa": "منصفانه است، بارم چه می‌شود، در رزرو جدید هست؟"
+      },
+      "tokens": [
+        {
+          "surface": "That",
+          "gloss": {
+            "fa": "که؛ آن",
+            "en": "the one mentioned"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "fair,",
+          "gloss": {
+            "fa": "منصفانه",
+            "en": "right and equal"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "what",
+          "gloss": {
+            "fa": "چه",
+            "en": "which thing"
+          }
+        },
+        {
+          "surface": "about",
+          "gloss": {
+            "fa": "دربارهٔ",
+            "en": "on the subject of"
+          }
+        },
+        {
+          "surface": "my",
+          "gloss": {
+            "fa": "مال من",
+            "en": "belonging to me"
+          }
+        },
+        {
+          "surface": "luggage,",
+          "gloss": {
+            "fa": "چمدان و بار",
+            "en": "bags for travel"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "it",
+          "gloss": {
+            "fa": "آن",
+            "en": "a thing"
+          }
+        },
+        {
+          "surface": "included",
+          "gloss": {
+            "fa": "شامل‌شده",
+            "en": "part of the package"
+          }
+        },
+        {
+          "surface": "in",
+          "gloss": {
+            "fa": "در",
+            "en": "inside"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "new",
+          "gloss": {
+            "fa": "نو",
+            "en": "recently made"
+          }
+        },
+        {
+          "surface": "booking?",
+          "gloss": {
+            "fa": "رزرو",
+            "en": "a reservation"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "agent",
+      "text": "Your luggage is already tagged for the new flight, no need to do anything.",
+      "translation": {
+        "en": "Your luggage is already tagged for the new flight, no need to do anything.",
+        "fa": "بارتان از قبل برای پرواز جدید برچسب خورده، لازم نیست کاری کنید."
+      },
+      "tokens": [
+        {
+          "surface": "Your",
+          "gloss": {
+            "fa": "مال شما",
+            "en": "belonging to you"
+          }
+        },
+        {
+          "surface": "luggage",
+          "gloss": {
+            "fa": "چمدان و بار",
+            "en": "bags for travel"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "already",
+          "gloss": {
+            "fa": "از قبل؛ هم‌اکنون",
+            "en": "already; by this time"
+          }
+        },
+        {
+          "surface": "tagged",
+          "gloss": {
+            "fa": "برچسب‌خورده",
+            "en": "labelled"
+          }
+        },
+        {
+          "surface": "for",
+          "gloss": {
+            "fa": "برای",
+            "en": "intended for"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "new",
+          "gloss": {
+            "fa": "نو",
+            "en": "recently made"
+          }
+        },
+        {
+          "surface": "flight,",
+          "gloss": {
+            "fa": "پرواز",
+            "en": "a trip by plane"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه",
+            "en": "not any"
+          }
+        },
+        {
+          "surface": "need",
+          "gloss": {
+            "fa": "لازم داشتن",
+            "en": "must have"
+          }
+        },
+        {
+          "surface": "to",
+          "gloss": {
+            "fa": "به",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "do",
+          "gloss": {
+            "fa": "انجام دادن",
+            "en": "perform an action"
+          }
+        },
+        {
+          "surface": "anything.",
+          "gloss": {
+            "fa": "هر چیزی",
+            "en": "some thing"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "speakerId": "elham",
+      "text": "Thank you, I feel much better now, the situation is under control.",
+      "translation": {
+        "en": "Thank you, I feel much better now, the situation is under control.",
+        "fa": "ممنون، حالا خیلی بهترم، اوضاع تحت کنترل است."
+      },
+      "tokens": [
+        {
+          "surface": "Thank",
+          "gloss": {
+            "fa": "تشکر",
+            "en": "say thanks"
+          }
+        },
+        {
+          "surface": "you,",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "feel",
+          "gloss": {
+            "fa": "حس کردن",
+            "en": "touch; sense"
+          }
+        },
+        {
+          "surface": "much",
+          "gloss": {
+            "fa": "چقدر",
+            "en": "how much; a lot"
+          }
+        },
+        {
+          "surface": "better",
+          "gloss": {
+            "fa": "بهتر",
+            "en": "more good"
+          }
+        },
+        {
+          "surface": "now,",
+          "gloss": {
+            "fa": "الان",
+            "en": "at this time"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "situation",
+          "gloss": {
+            "fa": "وضعیت",
+            "en": "what is happening"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "under",
+          "gloss": {
+            "fa": "تحتِ",
+            "en": "below; controlled by"
+          }
+        },
+        {
+          "surface": "control.",
+          "gloss": {
+            "fa": "کنترل کردن",
+            "en": "manage, limit"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "speakerId": "agent",
+      "text": "You are welcome, I will send the new ticket to your phone, please keep it handy.",
+      "translation": {
+        "en": "You are welcome, I will send the new ticket to your phone, please keep it handy.",
+        "fa": "خواهش می‌کنم، بلیت جدید را به گوشی‌تان می‌فرستم، لطفاً دم دست نگهش دارید."
+      },
+      "tokens": [
+        {
+          "surface": "You",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "are",
+          "gloss": {
+            "fa": "هستید/هستند",
+            "en": "you/they are"
+          }
+        },
+        {
+          "surface": "welcome,",
+          "gloss": {
+            "fa": "خواهش می‌کنم",
+            "en": "polite reply to thanks"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "will",
+          "gloss": {
+            "fa": "خواهم",
+            "en": "future word"
+          }
+        },
+        {
+          "surface": "send",
+          "gloss": {
+            "fa": "فرستادن",
+            "en": "make it go"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "new",
+          "gloss": {
+            "fa": "نو",
+            "en": "recently made"
+          }
+        },
+        {
+          "surface": "ticket",
+          "gloss": {
+            "fa": "بلیت",
+            "en": "a paper or card to travel"
+          }
+        },
+        {
+          "surface": "to",
+          "gloss": {
+            "fa": "به",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "your",
+          "gloss": {
+            "fa": "مال شما",
+            "en": "belonging to you"
+          }
+        },
+        {
+          "surface": "phone,",
+          "gloss": {
+            "fa": "گوشی",
+            "en": "a mobile telephone"
+          }
+        },
+        {
+          "surface": "please",
+          "gloss": {
+            "fa": "لطفاً",
+            "en": "polite word"
+          }
+        },
+        {
+          "surface": "keep",
+          "gloss": {
+            "fa": "نگه داشتن؛ ادامه دادن",
+            "en": "hold; continue"
+          }
+        },
+        {
+          "surface": "it",
+          "gloss": {
+            "fa": "آن",
+            "en": "a thing"
+          }
+        },
+        {
+          "surface": "handy.",
+          "gloss": {
+            "fa": "دم دست",
+            "en": "close and easy to use"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t13",
+      "speakerId": "elham",
+      "text": "I will, and I will go to the waiting area and wait for the new flight.",
+      "translation": {
+        "en": "I will, and I will go to the waiting area and wait for the new flight.",
+        "fa": "حتماً، به سالن انتظار می‌روم و منتظر پرواز جدید می‌مانم."
+      },
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "will,",
+          "gloss": {
+            "fa": "خواهم",
+            "en": "future word"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "will",
+          "gloss": {
+            "fa": "خواهم",
+            "en": "future word"
+          }
+        },
+        {
+          "surface": "go",
+          "gloss": {
+            "fa": "رفتن",
+            "en": "move away"
+          }
+        },
+        {
+          "surface": "to",
+          "gloss": {
+            "fa": "به",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "waiting",
+          "gloss": {
+            "fa": "منتظر ماندن",
+            "en": "staying until something comes"
+          }
+        },
+        {
+          "surface": "area",
+          "gloss": {
+            "fa": "محدوده؛ منطقه",
+            "en": "a part of a place"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "wait",
+          "gloss": {
+            "fa": "صبر کردن",
+            "en": "stay until"
+          }
+        },
+        {
+          "surface": "for",
+          "gloss": {
+            "fa": "برای",
+            "en": "intended for"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "new",
+          "gloss": {
+            "fa": "نو",
+            "en": "recently made"
+          }
+        },
+        {
+          "surface": "flight.",
+          "gloss": {
+            "fa": "پرواز",
+            "en": "a trip by plane"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t14",
+      "speakerId": "agent",
+      "text": "Perfect, we wish you a smooth journey despite the disruption.",
+      "translation": {
+        "en": "Perfect, we wish you a smooth journey despite the disruption.",
+        "fa": "عالی، با وجود این اختلال، سفری بی‌دردسر برایتان آرزو می‌کنیم."
+      },
+      "tokens": [
+        {
+          "surface": "Perfect,",
+          "gloss": {
+            "fa": "بی‌نقص",
+            "en": "without fault"
+          }
+        },
+        {
+          "surface": "we",
+          "gloss": {
+            "fa": "ما",
+            "en": "you and I"
+          }
+        },
+        {
+          "surface": "wish",
+          "gloss": {
+            "fa": "آرزو کردن",
+            "en": "hope for someone"
+          }
+        },
+        {
+          "surface": "you",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "یک",
+            "en": "one; any"
+          }
+        },
+        {
+          "surface": "smooth",
+          "gloss": {
+            "fa": "روان؛ بی‌دردسر",
+            "en": "without problems"
+          }
+        },
+        {
+          "surface": "journey",
+          "gloss": {
+            "fa": "سفر",
+            "en": "a trip from one place to another"
+          }
+        },
+        {
+          "surface": "despite",
+          "gloss": {
+            "fa": "با وجودِ",
+            "en": "even though there is"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "disruption.",
+          "gloss": {
+            "fa": "اختلال",
+            "en": "a break in the normal plan"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "my",
+        "text": "my",
+        "pronunciation": {
+          "faReading": "مای",
+          "ipa": "/maɪ/"
+        },
+        "meaning": {
+          "fa": "مال من",
+          "en": "belonging to me"
+        },
+        "example": {
+          "text": "My flight was canceled, and I need to rebook, what should I do?",
+          "translation": {
+            "en": "My flight was canceled, and I need to rebook, what should I do?",
+            "fa": "پروازم لغو شد و باید دوباره رزرو کنم، چه کار کنم؟"
+          }
+        }
+      },
+      {
+        "id": "flight",
+        "text": "flight",
+        "pronunciation": {
+          "faReading": "فلایت",
+          "ipa": "/flaɪt/"
+        },
+        "meaning": {
+          "fa": "پرواز",
+          "en": "a trip by plane"
+        },
+        "example": {
+          "text": "My flight was canceled, and I need to rebook, what should I do?",
+          "translation": {
+            "en": "My flight was canceled, and I need to rebook, what should I do?",
+            "fa": "پروازم لغو شد و باید دوباره رزرو کنم، چه کار کنم؟"
+          }
+        }
+      },
+      {
+        "id": "was",
+        "text": "was",
+        "pronunciation": {
+          "faReading": "وَز",
+          "ipa": "/wʌz/"
+        },
+        "meaning": {
+          "fa": "بود",
+          "en": "past of is"
+        },
+        "example": {
+          "text": "My flight was canceled, and I need to rebook, what should I do?",
+          "translation": {
+            "en": "My flight was canceled, and I need to rebook, what should I do?",
+            "fa": "پروازم لغو شد و باید دوباره رزرو کنم، چه کار کنم؟"
+          }
+        }
+      },
+      {
+        "id": "canceled",
+        "text": "canceled",
+        "pronunciation": {
+          "faReading": "کَنسِلد",
+          "ipa": "/ˈkænsld/"
+        },
+        "meaning": {
+          "fa": "لغو شد",
+          "en": "stopped, will not happen"
+        },
+        "example": {
+          "text": "My flight was canceled, and I need to rebook, what should I do?",
+          "translation": {
+            "en": "My flight was canceled, and I need to rebook, what should I do?",
+            "fa": "پروازم لغو شد و باید دوباره رزرو کنم، چه کار کنم؟"
+          }
+        }
+      },
+      {
+        "id": "and",
+        "text": "and",
+        "pronunciation": {
+          "faReading": "اَند",
+          "ipa": "/ænd/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "plus; with"
+        },
+        "example": {
+          "text": "My flight was canceled, and I need to rebook, what should I do?",
+          "translation": {
+            "en": "My flight was canceled, and I need to rebook, what should I do?",
+            "fa": "پروازم لغو شد و باید دوباره رزرو کنم، چه کار کنم؟"
+          }
+        }
+      },
+      {
+        "id": "i",
+        "text": "i",
+        "pronunciation": {
+          "faReading": "آی",
+          "ipa": "/aɪ/"
+        },
+        "meaning": {
+          "fa": "من",
+          "en": "the speaker"
+        },
+        "example": {
+          "text": "My flight was canceled, and I need to rebook, what should I do?",
+          "translation": {
+            "en": "My flight was canceled, and I need to rebook, what should I do?",
+            "fa": "پروازم لغو شد و باید دوباره رزرو کنم، چه کار کنم؟"
+          }
+        }
+      },
+      {
+        "id": "need",
+        "text": "need",
+        "pronunciation": {
+          "faReading": "نید",
+          "ipa": "/niːd/"
+        },
+        "meaning": {
+          "fa": "لازم داشتن",
+          "en": "must have"
+        },
+        "example": {
+          "text": "My flight was canceled, and I need to rebook, what should I do?",
+          "translation": {
+            "en": "My flight was canceled, and I need to rebook, what should I do?",
+            "fa": "پروازم لغو شد و باید دوباره رزرو کنم، چه کار کنم؟"
+          }
+        }
+      },
+      {
+        "id": "to",
+        "text": "to",
+        "pronunciation": {
+          "faReading": "تو",
+          "ipa": "/tuː/"
+        },
+        "meaning": {
+          "fa": "به",
+          "en": "toward"
+        },
+        "example": {
+          "text": "My flight was canceled, and I need to rebook, what should I do?",
+          "translation": {
+            "en": "My flight was canceled, and I need to rebook, what should I do?",
+            "fa": "پروازم لغو شد و باید دوباره رزرو کنم، چه کار کنم؟"
+          }
+        }
+      },
+      {
+        "id": "rebook",
+        "text": "rebook",
+        "pronunciation": {
+          "faReading": "ری‌بوک",
+          "ipa": "/ˌriːˈbʊk/"
+        },
+        "meaning": {
+          "fa": "رزرو دوباره",
+          "en": "book again"
+        },
+        "example": {
+          "text": "My flight was canceled, and I need to rebook, what should I do?",
+          "translation": {
+            "en": "My flight was canceled, and I need to rebook, what should I do?",
+            "fa": "پروازم لغو شد و باید دوباره رزرو کنم، چه کار کنم؟"
+          }
+        }
+      },
+      {
+        "id": "what",
+        "text": "what",
+        "pronunciation": {
+          "faReading": "وات",
+          "ipa": "/wɑːt/"
+        },
+        "meaning": {
+          "fa": "چه",
+          "en": "which thing"
+        },
+        "example": {
+          "text": "My flight was canceled, and I need to rebook, what should I do?",
+          "translation": {
+            "en": "My flight was canceled, and I need to rebook, what should I do?",
+            "fa": "پروازم لغو شد و باید دوباره رزرو کنم، چه کار کنم؟"
+          }
+        }
+      },
+      {
+        "id": "should",
+        "text": "should",
+        "pronunciation": {
+          "faReading": "شود",
+          "ipa": "/ʃʊd/"
+        },
+        "meaning": {
+          "fa": "باید",
+          "en": "advice word"
+        },
+        "example": {
+          "text": "My flight was canceled, and I need to rebook, what should I do?",
+          "translation": {
+            "en": "My flight was canceled, and I need to rebook, what should I do?",
+            "fa": "پروازم لغو شد و باید دوباره رزرو کنم، چه کار کنم؟"
+          }
+        }
+      },
+      {
+        "id": "do",
+        "text": "do",
+        "pronunciation": {
+          "faReading": "دو",
+          "ipa": "/duː/"
+        },
+        "meaning": {
+          "fa": "انجام دادن",
+          "en": "perform an action"
+        },
+        "example": {
+          "text": "My flight was canceled, and I need to rebook, what should I do?",
+          "translation": {
+            "en": "My flight was canceled, and I need to rebook, what should I do?",
+            "fa": "پروازم لغو شد و باید دوباره رزرو کنم، چه کار کنم؟"
+          }
+        }
+      },
+      {
+        "id": "am",
+        "text": "am",
+        "pronunciation": {
+          "faReading": "اَم",
+          "ipa": "/æm/"
+        },
+        "meaning": {
+          "fa": "هستم",
+          "en": "I am"
+        },
+        "example": {
+          "text": "I am sorry about the cancellation, let me check the available flights for you.",
+          "translation": {
+            "en": "I am sorry about the cancellation, let me check the available flights for you.",
+            "fa": "بابت لغو متأسفم، بگذارید پروازهای موجود را برایتان بررسی کنم."
+          }
+        }
+      },
+      {
+        "id": "sorry",
+        "text": "sorry",
+        "pronunciation": {
+          "faReading": "ساری",
+          "ipa": "/ˈsɑːri/"
+        },
+        "meaning": {
+          "fa": "متأسف",
+          "en": "feeling bad; excuse"
+        },
+        "example": {
+          "text": "I am sorry about the cancellation, let me check the available flights for you.",
+          "translation": {
+            "en": "I am sorry about the cancellation, let me check the available flights for you.",
+            "fa": "بابت لغو متأسفم، بگذارید پروازهای موجود را برایتان بررسی کنم."
+          }
+        }
+      },
+      {
+        "id": "about",
+        "text": "about",
+        "pronunciation": {
+          "faReading": "اَباوت",
+          "ipa": "/əˈbaʊt/"
+        },
+        "meaning": {
+          "fa": "دربارهٔ",
+          "en": "on the subject of"
+        },
+        "example": {
+          "text": "I am sorry about the cancellation, let me check the available flights for you.",
+          "translation": {
+            "en": "I am sorry about the cancellation, let me check the available flights for you.",
+            "fa": "بابت لغو متأسفم، بگذارید پروازهای موجود را برایتان بررسی کنم."
+          }
+        }
+      },
+      {
+        "id": "the",
+        "text": "the",
+        "pronunciation": {
+          "faReading": "ذِ",
+          "ipa": "/ðə/"
+        },
+        "meaning": {
+          "fa": "ذی",
+          "en": "definite article"
+        },
+        "example": {
+          "text": "I am sorry about the cancellation, let me check the available flights for you.",
+          "translation": {
+            "en": "I am sorry about the cancellation, let me check the available flights for you.",
+            "fa": "بابت لغو متأسفم، بگذارید پروازهای موجود را برایتان بررسی کنم."
+          }
+        }
+      },
+      {
+        "id": "cancellation",
+        "text": "cancellation",
+        "pronunciation": {
+          "faReading": "کَنسِلِیشِن",
+          "ipa": "/ˌkænsəˈleɪʃn/"
+        },
+        "meaning": {
+          "fa": "لغو",
+          "en": "the act of canceling"
+        },
+        "example": {
+          "text": "I am sorry about the cancellation, let me check the available flights for you.",
+          "translation": {
+            "en": "I am sorry about the cancellation, let me check the available flights for you.",
+            "fa": "بابت لغو متأسفم، بگذارید پروازهای موجود را برایتان بررسی کنم."
+          }
+        }
+      },
+      {
+        "id": "let",
+        "text": "let",
+        "pronunciation": {
+          "faReading": "لِت",
+          "ipa": "/let/"
+        },
+        "meaning": {
+          "fa": "بگذارید",
+          "en": "allow"
+        },
+        "example": {
+          "text": "I am sorry about the cancellation, let me check the available flights for you.",
+          "translation": {
+            "en": "I am sorry about the cancellation, let me check the available flights for you.",
+            "fa": "بابت لغو متأسفم، بگذارید پروازهای موجود را برایتان بررسی کنم."
+          }
+        }
+      },
+      {
+        "id": "me",
+        "text": "me",
+        "pronunciation": {
+          "faReading": "می",
+          "ipa": "/miː/"
+        },
+        "meaning": {
+          "fa": "به من",
+          "en": "this speaker"
+        },
+        "example": {
+          "text": "I am sorry about the cancellation, let me check the available flights for you.",
+          "translation": {
+            "en": "I am sorry about the cancellation, let me check the available flights for you.",
+            "fa": "بابت لغو متأسفم، بگذارید پروازهای موجود را برایتان بررسی کنم."
+          }
+        }
+      },
+      {
+        "id": "check",
+        "text": "check",
+        "pronunciation": {
+          "faReading": "چِک",
+          "ipa": "/tʃek/"
+        },
+        "meaning": {
+          "fa": "بررسی کردن",
+          "en": "look to be sure"
+        },
+        "example": {
+          "text": "I am sorry about the cancellation, let me check the available flights for you.",
+          "translation": {
+            "en": "I am sorry about the cancellation, let me check the available flights for you.",
+            "fa": "بابت لغو متأسفم، بگذارید پروازهای موجود را برایتان بررسی کنم."
+          }
+        }
+      },
+      {
+        "id": "available",
+        "text": "available",
+        "pronunciation": {
+          "faReading": "اَوِیلِبِل",
+          "ipa": "/əˈveɪləbl/"
+        },
+        "meaning": {
+          "fa": "در دسترس؛ موجود",
+          "en": "ready to use"
+        },
+        "example": {
+          "text": "I am sorry about the cancellation, let me check the available flights for you.",
+          "translation": {
+            "en": "I am sorry about the cancellation, let me check the available flights for you.",
+            "fa": "بابت لغو متأسفم، بگذارید پروازهای موجود را برایتان بررسی کنم."
+          }
+        }
+      },
+      {
+        "id": "flights",
+        "text": "flights",
+        "pronunciation": {
+          "faReading": "فلایتس",
+          "ipa": "/flaɪts/"
+        },
+        "meaning": {
+          "fa": "پروازها",
+          "en": "trips by plane"
+        },
+        "example": {
+          "text": "I am sorry about the cancellation, let me check the available flights for you.",
+          "translation": {
+            "en": "I am sorry about the cancellation, let me check the available flights for you.",
+            "fa": "بابت لغو متأسفم، بگذارید پروازهای موجود را برایتان بررسی کنم."
+          }
+        }
+      },
+      {
+        "id": "for",
+        "text": "for",
+        "pronunciation": {
+          "faReading": "فُر",
+          "ipa": "/fɔːr/"
+        },
+        "meaning": {
+          "fa": "برای",
+          "en": "intended for"
+        },
+        "example": {
+          "text": "I am sorry about the cancellation, let me check the available flights for you.",
+          "translation": {
+            "en": "I am sorry about the cancellation, let me check the available flights for you.",
+            "fa": "بابت لغو متأسفم، بگذارید پروازهای موجود را برایتان بررسی کنم."
+          }
+        }
+      },
+      {
+        "id": "you",
+        "text": "you",
+        "pronunciation": {
+          "faReading": "یو",
+          "ipa": "/juː/"
+        },
+        "meaning": {
+          "fa": "تو/شما",
+          "en": "the listener"
+        },
+        "example": {
+          "text": "I am sorry about the cancellation, let me check the available flights for you.",
+          "translation": {
+            "en": "I am sorry about the cancellation, let me check the available flights for you.",
+            "fa": "بابت لغو متأسفم، بگذارید پروازهای موجود را برایتان بررسی کنم."
+          }
+        }
+      },
+      {
+        "id": "reach",
+        "text": "reach",
+        "pronunciation": {
+          "faReading": "ریچ",
+          "ipa": "/riːtʃ/"
+        },
+        "meaning": {
+          "fa": "رسیدن به",
+          "en": "arrive at"
+        },
+        "example": {
+          "text": "I need to reach my destination today, are there any other flights today?",
+          "translation": {
+            "en": "I need to reach my destination today, are there any other flights today?",
+            "fa": "باید امروز به مقصدم برسم، امروز پرواز دیگری هست؟"
+          }
+        }
+      },
+      {
+        "id": "destination",
+        "text": "destination",
+        "pronunciation": {
+          "faReading": "دِستینِیشِن",
+          "ipa": "/ˌdestɪˈneɪʃn/"
+        },
+        "meaning": {
+          "fa": "مقصد",
+          "en": "the place you travel to"
+        },
+        "example": {
+          "text": "I need to reach my destination today, are there any other flights today?",
+          "translation": {
+            "en": "I need to reach my destination today, are there any other flights today?",
+            "fa": "باید امروز به مقصدم برسم، امروز پرواز دیگری هست؟"
+          }
+        }
+      },
+      {
+        "id": "today",
+        "text": "today",
+        "pronunciation": {
+          "faReading": "تودِی",
+          "ipa": "/təˈdeɪ/"
+        },
+        "meaning": {
+          "fa": "امروز",
+          "en": "this day"
+        },
+        "example": {
+          "text": "I need to reach my destination today, are there any other flights today?",
+          "translation": {
+            "en": "I need to reach my destination today, are there any other flights today?",
+            "fa": "باید امروز به مقصدم برسم، امروز پرواز دیگری هست؟"
+          }
+        }
+      },
+      {
+        "id": "are",
+        "text": "are",
+        "pronunciation": {
+          "faReading": "آر",
+          "ipa": "/ɑːr/"
+        },
+        "meaning": {
+          "fa": "هستید/هستند",
+          "en": "you/they are"
+        },
+        "example": {
+          "text": "I need to reach my destination today, are there any other flights today?",
+          "translation": {
+            "en": "I need to reach my destination today, are there any other flights today?",
+            "fa": "باید امروز به مقصدم برسم، امروز پرواز دیگری هست؟"
+          }
+        }
+      },
+      {
+        "id": "there",
+        "text": "there",
+        "pronunciation": {
+          "faReading": "ذِر",
+          "ipa": "/ðer/"
+        },
+        "meaning": {
+          "fa": "آنجا",
+          "en": "in that place"
+        },
+        "example": {
+          "text": "I need to reach my destination today, are there any other flights today?",
+          "translation": {
+            "en": "I need to reach my destination today, are there any other flights today?",
+            "fa": "باید امروز به مقصدم برسم، امروز پرواز دیگری هست؟"
+          }
+        }
+      },
+      {
+        "id": "any",
+        "text": "any",
+        "pronunciation": {
+          "faReading": "اِنی",
+          "ipa": "/ˈeni/"
+        },
+        "meaning": {
+          "fa": "هیچ، هر",
+          "en": "some; no matter which"
+        },
+        "example": {
+          "text": "I need to reach my destination today, are there any other flights today?",
+          "translation": {
+            "en": "I need to reach my destination today, are there any other flights today?",
+            "fa": "باید امروز به مقصدم برسم، امروز پرواز دیگری هست؟"
+          }
+        }
+      },
+      {
+        "id": "other",
+        "text": "other",
+        "pronunciation": {
+          "faReading": "اَذِر",
+          "ipa": "/ˈʌðər/"
+        },
+        "meaning": {
+          "fa": "دیگر",
+          "en": "different one"
+        },
+        "example": {
+          "text": "I need to reach my destination today, are there any other flights today?",
+          "translation": {
+            "en": "I need to reach my destination today, are there any other flights today?",
+            "fa": "باید امروز به مقصدم برسم، امروز پرواز دیگری هست؟"
+          }
+        }
+      },
+      {
+        "id": "is",
+        "text": "is",
+        "pronunciation": {
+          "faReading": "اِز",
+          "ipa": "/ɪz/"
+        },
+        "meaning": {
+          "fa": "است",
+          "en": "he/she/it is"
+        },
+        "example": {
+          "text": "There is one flight tonight at nine, with a few seats still available.",
+          "translation": {
+            "en": "There is one flight tonight at nine, with a few seats still available.",
+            "fa": "یک پرواز امشب ساعت نه هست که هنوز چند صندلی خالی دارد."
+          }
+        }
+      },
+      {
+        "id": "one",
+        "text": "one",
+        "pronunciation": {
+          "faReading": "وَن",
+          "ipa": "/wʌn/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "single"
+        },
+        "example": {
+          "text": "There is one flight tonight at nine, with a few seats still available.",
+          "translation": {
+            "en": "There is one flight tonight at nine, with a few seats still available.",
+            "fa": "یک پرواز امشب ساعت نه هست که هنوز چند صندلی خالی دارد."
+          }
+        }
+      },
+      {
+        "id": "tonight",
+        "text": "tonight",
+        "pronunciation": {
+          "faReading": "تُنایت",
+          "ipa": "/təˈnaɪt/"
+        },
+        "meaning": {
+          "fa": "امشب",
+          "en": "tonight; this evening"
+        },
+        "example": {
+          "text": "There is one flight tonight at nine, with a few seats still available.",
+          "translation": {
+            "en": "There is one flight tonight at nine, with a few seats still available.",
+            "fa": "یک پرواز امشب ساعت نه هست که هنوز چند صندلی خالی دارد."
+          }
+        }
+      },
+      {
+        "id": "at",
+        "text": "at",
+        "pronunciation": {
+          "faReading": "اَت",
+          "ipa": "/æt/"
+        },
+        "meaning": {
+          "fa": "در",
+          "en": "in a place"
+        },
+        "example": {
+          "text": "There is one flight tonight at nine, with a few seats still available.",
+          "translation": {
+            "en": "There is one flight tonight at nine, with a few seats still available.",
+            "fa": "یک پرواز امشب ساعت نه هست که هنوز چند صندلی خالی دارد."
+          }
+        }
+      },
+      {
+        "id": "nine",
+        "text": "nine",
+        "pronunciation": {
+          "faReading": "ناین",
+          "ipa": "/naɪn/"
+        },
+        "meaning": {
+          "fa": "نه",
+          "en": "the number 9"
+        },
+        "example": {
+          "text": "There is one flight tonight at nine, with a few seats still available.",
+          "translation": {
+            "en": "There is one flight tonight at nine, with a few seats still available.",
+            "fa": "یک پرواز امشب ساعت نه هست که هنوز چند صندلی خالی دارد."
+          }
+        }
+      },
+      {
+        "id": "with",
+        "text": "with",
+        "pronunciation": {
+          "faReading": "وید",
+          "ipa": "/wɪð/"
+        },
+        "meaning": {
+          "fa": "با",
+          "en": "together"
+        },
+        "example": {
+          "text": "There is one flight tonight at nine, with a few seats still available.",
+          "translation": {
+            "en": "There is one flight tonight at nine, with a few seats still available.",
+            "fa": "یک پرواز امشب ساعت نه هست که هنوز چند صندلی خالی دارد."
+          }
+        }
+      },
+      {
+        "id": "a",
+        "text": "a",
+        "pronunciation": {
+          "faReading": "اَ",
+          "ipa": "/ə/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "one; any"
+        },
+        "example": {
+          "text": "There is one flight tonight at nine, with a few seats still available.",
+          "translation": {
+            "en": "There is one flight tonight at nine, with a few seats still available.",
+            "fa": "یک پرواز امشب ساعت نه هست که هنوز چند صندلی خالی دارد."
+          }
+        }
+      },
+      {
+        "id": "few",
+        "text": "few",
+        "pronunciation": {
+          "faReading": "فیو",
+          "ipa": "/fjuː/"
+        },
+        "meaning": {
+          "fa": "چند",
+          "en": "not many"
+        },
+        "example": {
+          "text": "There is one flight tonight at nine, with a few seats still available.",
+          "translation": {
+            "en": "There is one flight tonight at nine, with a few seats still available.",
+            "fa": "یک پرواز امشب ساعت نه هست که هنوز چند صندلی خالی دارد."
+          }
+        }
+      },
+      {
+        "id": "seats",
+        "text": "seats",
+        "pronunciation": {
+          "faReading": "سیتس",
+          "ipa": "/siːts/"
+        },
+        "meaning": {
+          "fa": "صندلی‌ها",
+          "en": "places to sit"
+        },
+        "example": {
+          "text": "There is one flight tonight at nine, with a few seats still available.",
+          "translation": {
+            "en": "There is one flight tonight at nine, with a few seats still available.",
+            "fa": "یک پرواز امشب ساعت نه هست که هنوز چند صندلی خالی دارد."
+          }
+        }
+      },
+      {
+        "id": "still",
+        "text": "still",
+        "pronunciation": {
+          "faReading": "اِستیل",
+          "ipa": "/stɪl/"
+        },
+        "meaning": {
+          "fa": "هنوز",
+          "en": "still; even now"
+        },
+        "example": {
+          "text": "There is one flight tonight at nine, with a few seats still available.",
+          "translation": {
+            "en": "There is one flight tonight at nine, with a few seats still available.",
+            "fa": "یک پرواز امشب ساعت نه هست که هنوز چند صندلی خالی دارد."
+          }
+        }
+      },
+      {
+        "id": "will",
+        "text": "will",
+        "pronunciation": {
+          "faReading": "ویل",
+          "ipa": "/wɪl/"
+        },
+        "meaning": {
+          "fa": "خواهم",
+          "en": "future word"
+        },
+        "example": {
+          "text": "I will take that flight, will the airline arrange the new ticket automatically?",
+          "translation": {
+            "en": "I will take that flight, will the airline arrange the new ticket automatically?",
+            "fa": "همان پرواز را می‌گیرم، شرکت هواپیمایی بلیت جدید را خودکار صادر می‌کند؟"
+          }
+        }
+      },
+      {
+        "id": "take",
+        "text": "take",
+        "pronunciation": {
+          "faReading": "تِیک",
+          "ipa": "/teɪk/"
+        },
+        "meaning": {
+          "fa": "بردن؛ سوار شدن؛ طول کشیدن",
+          "en": "carry someone; use (a line); need (time)"
+        },
+        "example": {
+          "text": "I will take that flight, will the airline arrange the new ticket automatically?",
+          "translation": {
+            "en": "I will take that flight, will the airline arrange the new ticket automatically?",
+            "fa": "همان پرواز را می‌گیرم، شرکت هواپیمایی بلیت جدید را خودکار صادر می‌کند؟"
+          }
+        }
+      },
+      {
+        "id": "that",
+        "text": "that",
+        "pronunciation": {
+          "faReading": "ذَت",
+          "ipa": "/ðæt/"
+        },
+        "meaning": {
+          "fa": "که؛ آن",
+          "en": "the one mentioned"
+        },
+        "example": {
+          "text": "I will take that flight, will the airline arrange the new ticket automatically?",
+          "translation": {
+            "en": "I will take that flight, will the airline arrange the new ticket automatically?",
+            "fa": "همان پرواز را می‌گیرم، شرکت هواپیمایی بلیت جدید را خودکار صادر می‌کند؟"
+          }
+        }
+      },
+      {
+        "id": "airline",
+        "text": "airline",
+        "pronunciation": {
+          "faReading": "اِرلاین",
+          "ipa": "/ˈerlaɪn/"
+        },
+        "meaning": {
+          "fa": "شرکت هواپیمایی",
+          "en": "a company that flies planes"
+        },
+        "example": {
+          "text": "I will take that flight, will the airline arrange the new ticket automatically?",
+          "translation": {
+            "en": "I will take that flight, will the airline arrange the new ticket automatically?",
+            "fa": "همان پرواز را می‌گیرم، شرکت هواپیمایی بلیت جدید را خودکار صادر می‌کند؟"
+          }
+        }
+      },
+      {
+        "id": "arrange",
+        "text": "arrange",
+        "pronunciation": {
+          "faReading": "اَرِینج",
+          "ipa": "/əˈreɪndʒ/"
+        },
+        "meaning": {
+          "fa": "مرتب کردن",
+          "en": "put in order"
+        },
+        "example": {
+          "text": "I will take that flight, will the airline arrange the new ticket automatically?",
+          "translation": {
+            "en": "I will take that flight, will the airline arrange the new ticket automatically?",
+            "fa": "همان پرواز را می‌گیرم، شرکت هواپیمایی بلیت جدید را خودکار صادر می‌کند؟"
+          }
+        }
+      },
+      {
+        "id": "new",
+        "text": "new",
+        "pronunciation": {
+          "faReading": "نو",
+          "ipa": "/nuː/"
+        },
+        "meaning": {
+          "fa": "نو",
+          "en": "recently made"
+        },
+        "example": {
+          "text": "I will take that flight, will the airline arrange the new ticket automatically?",
+          "translation": {
+            "en": "I will take that flight, will the airline arrange the new ticket automatically?",
+            "fa": "همان پرواز را می‌گیرم، شرکت هواپیمایی بلیت جدید را خودکار صادر می‌کند؟"
+          }
+        }
+      },
+      {
+        "id": "ticket",
+        "text": "ticket",
+        "pronunciation": {
+          "faReading": "تیکِت",
+          "ipa": "/ˈtɪkɪt/"
+        },
+        "meaning": {
+          "fa": "بلیت",
+          "en": "a paper or card to travel"
+        },
+        "example": {
+          "text": "I will take that flight, will the airline arrange the new ticket automatically?",
+          "translation": {
+            "en": "I will take that flight, will the airline arrange the new ticket automatically?",
+            "fa": "همان پرواز را می‌گیرم، شرکت هواپیمایی بلیت جدید را خودکار صادر می‌کند؟"
+          }
+        }
+      },
+      {
+        "id": "automatically",
+        "text": "automatically",
+        "pronunciation": {
+          "faReading": "اُتومَتیکلی",
+          "ipa": "/ˌɔːtəˈmætɪkli/"
+        },
+        "meaning": {
+          "fa": "به‌طور خودکار",
+          "en": "by itself, without action"
+        },
+        "example": {
+          "text": "I will take that flight, will the airline arrange the new ticket automatically?",
+          "translation": {
+            "en": "I will take that flight, will the airline arrange the new ticket automatically?",
+            "fa": "همان پرواز را می‌گیرم، شرکت هواپیمایی بلیت جدید را خودکار صادر می‌کند؟"
+          }
+        }
+      },
+      {
+        "id": "yes",
+        "text": "yes",
+        "pronunciation": {
+          "faReading": "یِس",
+          "ipa": "/jes/"
+        },
+        "meaning": {
+          "fa": "بله",
+          "en": "positive answer"
+        },
+        "example": {
+          "text": "Yes, since the cancellation was due to operational reasons, the rebooking is free of charge.",
+          "translation": {
+            "en": "Yes, since the cancellation was due to operational reasons, the rebooking is free of charge.",
+            "fa": "بله، چون لغو به دلایل عملیاتی بود، رزرو دوباره رایگان است."
+          }
+        }
+      },
+      {
+        "id": "since",
+        "text": "since",
+        "pronunciation": {
+          "faReading": "سینس",
+          "ipa": "/sɪns/"
+        },
+        "meaning": {
+          "fa": "چون",
+          "en": "because; from when"
+        },
+        "example": {
+          "text": "Yes, since the cancellation was due to operational reasons, the rebooking is free of charge.",
+          "translation": {
+            "en": "Yes, since the cancellation was due to operational reasons, the rebooking is free of charge.",
+            "fa": "بله، چون لغو به دلایل عملیاتی بود، رزرو دوباره رایگان است."
+          }
+        }
+      },
+      {
+        "id": "due",
+        "text": "due",
+        "pronunciation": {
+          "faReading": "دو",
+          "ipa": "/duː/"
+        },
+        "meaning": {
+          "fa": "به خاطرِ (due to)",
+          "en": "because of (due to)"
+        },
+        "example": {
+          "text": "Yes, since the cancellation was due to operational reasons, the rebooking is free of charge.",
+          "translation": {
+            "en": "Yes, since the cancellation was due to operational reasons, the rebooking is free of charge.",
+            "fa": "بله، چون لغو به دلایل عملیاتی بود، رزرو دوباره رایگان است."
+          }
+        }
+      },
+      {
+        "id": "operational",
+        "text": "operational",
+        "pronunciation": {
+          "faReading": "آپِرِیشِنال",
+          "ipa": "/ˌɑːpəˈreɪʃənl/"
+        },
+        "meaning": {
+          "fa": "عملیاتی",
+          "en": "related to how a service runs"
+        },
+        "example": {
+          "text": "Yes, since the cancellation was due to operational reasons, the rebooking is free of charge.",
+          "translation": {
+            "en": "Yes, since the cancellation was due to operational reasons, the rebooking is free of charge.",
+            "fa": "بله، چون لغو به دلایل عملیاتی بود، رزرو دوباره رایگان است."
+          }
+        }
+      },
+      {
+        "id": "reasons",
+        "text": "reasons",
+        "pronunciation": {
+          "faReading": "ریزِنز",
+          "ipa": "/ˈriːznz/"
+        },
+        "meaning": {
+          "fa": "دلایل",
+          "en": "causes"
+        },
+        "example": {
+          "text": "Yes, since the cancellation was due to operational reasons, the rebooking is free of charge.",
+          "translation": {
+            "en": "Yes, since the cancellation was due to operational reasons, the rebooking is free of charge.",
+            "fa": "بله، چون لغو به دلایل عملیاتی بود، رزرو دوباره رایگان است."
+          }
+        }
+      },
+      {
+        "id": "rebooking",
+        "text": "rebooking",
+        "pronunciation": {
+          "faReading": "ری‌بوکینگ",
+          "ipa": "/ˌriːˈbʊkɪŋ/"
+        },
+        "meaning": {
+          "fa": "رزرو دوباره",
+          "en": "booking again"
+        },
+        "example": {
+          "text": "Yes, since the cancellation was due to operational reasons, the rebooking is free of charge.",
+          "translation": {
+            "en": "Yes, since the cancellation was due to operational reasons, the rebooking is free of charge.",
+            "fa": "بله، چون لغو به دلایل عملیاتی بود، رزرو دوباره رایگان است."
+          }
+        }
+      },
+      {
+        "id": "free",
+        "text": "free",
+        "pronunciation": {
+          "faReading": "فری",
+          "ipa": "/friː/"
+        },
+        "meaning": {
+          "fa": "رایگان",
+          "en": "costing nothing"
+        },
+        "example": {
+          "text": "Yes, since the cancellation was due to operational reasons, the rebooking is free of charge.",
+          "translation": {
+            "en": "Yes, since the cancellation was due to operational reasons, the rebooking is free of charge.",
+            "fa": "بله، چون لغو به دلایل عملیاتی بود، رزرو دوباره رایگان است."
+          }
+        }
+      },
+      {
+        "id": "of",
+        "text": "of",
+        "pronunciation": {
+          "faReading": "اَو",
+          "ipa": "/əv/"
+        },
+        "meaning": {
+          "fa": "از",
+          "en": "belonging to; part of"
+        },
+        "example": {
+          "text": "Yes, since the cancellation was due to operational reasons, the rebooking is free of charge.",
+          "translation": {
+            "en": "Yes, since the cancellation was due to operational reasons, the rebooking is free of charge.",
+            "fa": "بله، چون لغو به دلایل عملیاتی بود، رزرو دوباره رایگان است."
+          }
+        }
+      },
+      {
+        "id": "charge",
+        "text": "charge",
+        "pronunciation": {
+          "faReading": "چارج",
+          "ipa": "/tʃɑːrdʒ/"
+        },
+        "meaning": {
+          "fa": "هزینه؛ کارمزد",
+          "en": "money asked for a service"
+        },
+        "example": {
+          "text": "Yes, since the cancellation was due to operational reasons, the rebooking is free of charge.",
+          "translation": {
+            "en": "Yes, since the cancellation was due to operational reasons, the rebooking is free of charge.",
+            "fa": "بله، چون لغو به دلایل عملیاتی بود، رزرو دوباره رایگان است."
+          }
+        }
+      },
+      {
+        "id": "pay",
+        "text": "pay",
+        "pronunciation": {
+          "faReading": "پِی",
+          "ipa": "/peɪ/"
+        },
+        "meaning": {
+          "fa": "پرداخت کردن",
+          "en": "give money"
+        },
+        "example": {
+          "text": "Do I need to pay for the hotel, because of the delay in my arrival?",
+          "translation": {
+            "en": "Do I need to pay for the hotel, because of the delay in my arrival?",
+            "fa": "به‌خاطر تأخیر در رسیدنم، هزینهٔ هتل را باید بپردازم؟"
+          }
+        }
+      },
+      {
+        "id": "hotel",
+        "text": "hotel",
+        "pronunciation": {
+          "faReading": "هوتِل",
+          "ipa": "/hoʊˈtel/"
+        },
+        "meaning": {
+          "fa": "هتل",
+          "en": "a building where travelers stay"
+        },
+        "example": {
+          "text": "Do I need to pay for the hotel, because of the delay in my arrival?",
+          "translation": {
+            "en": "Do I need to pay for the hotel, because of the delay in my arrival?",
+            "fa": "به‌خاطر تأخیر در رسیدنم، هزینهٔ هتل را باید بپردازم؟"
+          }
+        }
+      },
+      {
+        "id": "because",
+        "text": "because",
+        "pronunciation": {
+          "faReading": "بیکاز",
+          "ipa": "/bɪˈkɔːz/"
+        },
+        "meaning": {
+          "fa": "چون",
+          "en": "for the reason that"
+        },
+        "example": {
+          "text": "Do I need to pay for the hotel, because of the delay in my arrival?",
+          "translation": {
+            "en": "Do I need to pay for the hotel, because of the delay in my arrival?",
+            "fa": "به‌خاطر تأخیر در رسیدنم، هزینهٔ هتل را باید بپردازم؟"
+          }
+        }
+      },
+      {
+        "id": "delay",
+        "text": "delay",
+        "pronunciation": {
+          "faReading": "دیلِی",
+          "ipa": "/dɪˈleɪ/"
+        },
+        "meaning": {
+          "fa": "تأخیر",
+          "en": "a wait longer than planned"
+        },
+        "example": {
+          "text": "Do I need to pay for the hotel, because of the delay in my arrival?",
+          "translation": {
+            "en": "Do I need to pay for the hotel, because of the delay in my arrival?",
+            "fa": "به‌خاطر تأخیر در رسیدنم، هزینهٔ هتل را باید بپردازم؟"
+          }
+        }
+      },
+      {
+        "id": "in",
+        "text": "in",
+        "pronunciation": {
+          "faReading": "اِن",
+          "ipa": "/ɪn/"
+        },
+        "meaning": {
+          "fa": "در",
+          "en": "inside"
+        },
+        "example": {
+          "text": "Do I need to pay for the hotel, because of the delay in my arrival?",
+          "translation": {
+            "en": "Do I need to pay for the hotel, because of the delay in my arrival?",
+            "fa": "به‌خاطر تأخیر در رسیدنم، هزینهٔ هتل را باید بپردازم؟"
+          }
+        }
+      },
+      {
+        "id": "arrival",
+        "text": "arrival",
+        "pronunciation": {
+          "faReading": "اَرایوِل",
+          "ipa": "/əˈraɪvl/"
+        },
+        "meaning": {
+          "fa": "رسیدن؛ ورود",
+          "en": "the act of arriving"
+        },
+        "example": {
+          "text": "Do I need to pay for the hotel, because of the delay in my arrival?",
+          "translation": {
+            "en": "Do I need to pay for the hotel, because of the delay in my arrival?",
+            "fa": "به‌خاطر تأخیر در رسیدنم، هزینهٔ هتل را باید بپردازم؟"
+          }
+        }
+      },
+      {
+        "id": "provide",
+        "text": "provide",
+        "pronunciation": {
+          "faReading": "پرووایْد",
+          "ipa": "/prəˈvaɪd/"
+        },
+        "meaning": {
+          "fa": "فراهم کردن",
+          "en": "give"
+        },
+        "example": {
+          "text": "The airline will provide a hotel voucher for passengers affected by the cancellation.",
+          "translation": {
+            "en": "The airline will provide a hotel voucher for passengers affected by the cancellation.",
+            "fa": "شرکت هواپیمایی برای مسافرانی که لغو شامل حالشان شده حوالهٔ هتل می‌دهد."
+          }
+        }
+      },
+      {
+        "id": "voucher",
+        "text": "voucher",
+        "pronunciation": {
+          "faReading": "واچِر",
+          "ipa": "/ˈvaʊtʃər/"
+        },
+        "meaning": {
+          "fa": "کوپن؛ حواله",
+          "en": "a paper you exchange for a service"
+        },
+        "example": {
+          "text": "The airline will provide a hotel voucher for passengers affected by the cancellation.",
+          "translation": {
+            "en": "The airline will provide a hotel voucher for passengers affected by the cancellation.",
+            "fa": "شرکت هواپیمایی برای مسافرانی که لغو شامل حالشان شده حوالهٔ هتل می‌دهد."
+          }
+        }
+      },
+      {
+        "id": "passengers",
+        "text": "passengers",
+        "pronunciation": {
+          "faReading": "پَسِنجِرز",
+          "ipa": "/ˈpæsɪndʒərz/"
+        },
+        "meaning": {
+          "fa": "مسافران",
+          "en": "people who travel"
+        },
+        "example": {
+          "text": "The airline will provide a hotel voucher for passengers affected by the cancellation.",
+          "translation": {
+            "en": "The airline will provide a hotel voucher for passengers affected by the cancellation.",
+            "fa": "شرکت هواپیمایی برای مسافرانی که لغو شامل حالشان شده حوالهٔ هتل می‌دهد."
+          }
+        }
+      },
+      {
+        "id": "affected",
+        "text": "affected",
+        "pronunciation": {
+          "faReading": "اَفِکتِد",
+          "ipa": "/əˈfektɪd/"
+        },
+        "meaning": {
+          "fa": "آسیب‌دیده؛ تحت تأثیر",
+          "en": "influenced, hurt by something"
+        },
+        "example": {
+          "text": "The airline will provide a hotel voucher for passengers affected by the cancellation.",
+          "translation": {
+            "en": "The airline will provide a hotel voucher for passengers affected by the cancellation.",
+            "fa": "شرکت هواپیمایی برای مسافرانی که لغو شامل حالشان شده حوالهٔ هتل می‌دهد."
+          }
+        }
+      },
+      {
+        "id": "by",
+        "text": "by",
+        "pronunciation": {
+          "faReading": "بای",
+          "ipa": "/baɪ/"
+        },
+        "meaning": {
+          "fa": "تا؛ توسط",
+          "en": "not later than; through"
+        },
+        "example": {
+          "text": "The airline will provide a hotel voucher for passengers affected by the cancellation.",
+          "translation": {
+            "en": "The airline will provide a hotel voucher for passengers affected by the cancellation.",
+            "fa": "شرکت هواپیمایی برای مسافرانی که لغو شامل حالشان شده حوالهٔ هتل می‌دهد."
+          }
+        }
+      },
+      {
+        "id": "fair",
+        "text": "fair",
+        "pronunciation": {
+          "faReading": "فِر",
+          "ipa": "/fer/"
+        },
+        "meaning": {
+          "fa": "منصفانه",
+          "en": "right and equal"
+        },
+        "example": {
+          "text": "That is fair, and what about my luggage, is it included in the new booking?",
+          "translation": {
+            "en": "That is fair, and what about my luggage, is it included in the new booking?",
+            "fa": "منصفانه است، بارم چه می‌شود، در رزرو جدید هست؟"
+          }
+        }
+      },
+      {
+        "id": "luggage",
+        "text": "luggage",
+        "pronunciation": {
+          "faReading": "لاگیج",
+          "ipa": "/ˈlʌɡɪdʒ/"
+        },
+        "meaning": {
+          "fa": "چمدان و بار",
+          "en": "bags for travel"
+        },
+        "example": {
+          "text": "That is fair, and what about my luggage, is it included in the new booking?",
+          "translation": {
+            "en": "That is fair, and what about my luggage, is it included in the new booking?",
+            "fa": "منصفانه است، بارم چه می‌شود، در رزرو جدید هست؟"
+          }
+        }
+      },
+      {
+        "id": "it",
+        "text": "it",
+        "pronunciation": {
+          "faReading": "اِت",
+          "ipa": "/ɪt/"
+        },
+        "meaning": {
+          "fa": "آن",
+          "en": "a thing"
+        },
+        "example": {
+          "text": "That is fair, and what about my luggage, is it included in the new booking?",
+          "translation": {
+            "en": "That is fair, and what about my luggage, is it included in the new booking?",
+            "fa": "منصفانه است، بارم چه می‌شود، در رزرو جدید هست؟"
+          }
+        }
+      },
+      {
+        "id": "included",
+        "text": "included",
+        "pronunciation": {
+          "faReading": "اینکلودِد",
+          "ipa": "/ɪnˈkluːdɪd/"
+        },
+        "meaning": {
+          "fa": "شامل‌شده",
+          "en": "part of the package"
+        },
+        "example": {
+          "text": "That is fair, and what about my luggage, is it included in the new booking?",
+          "translation": {
+            "en": "That is fair, and what about my luggage, is it included in the new booking?",
+            "fa": "منصفانه است، بارم چه می‌شود، در رزرو جدید هست؟"
+          }
+        }
+      },
+      {
+        "id": "booking",
+        "text": "booking",
+        "pronunciation": {
+          "faReading": "بوکینگ",
+          "ipa": "/ˈbʊkɪŋ/"
+        },
+        "meaning": {
+          "fa": "رزرو",
+          "en": "a reservation"
+        },
+        "example": {
+          "text": "That is fair, and what about my luggage, is it included in the new booking?",
+          "translation": {
+            "en": "That is fair, and what about my luggage, is it included in the new booking?",
+            "fa": "منصفانه است، بارم چه می‌شود، در رزرو جدید هست؟"
+          }
+        }
+      },
+      {
+        "id": "your",
+        "text": "your",
+        "pronunciation": {
+          "faReading": "یور",
+          "ipa": "/jʊr/"
+        },
+        "meaning": {
+          "fa": "مال شما",
+          "en": "belonging to you"
+        },
+        "example": {
+          "text": "Your luggage is already tagged for the new flight, no need to do anything.",
+          "translation": {
+            "en": "Your luggage is already tagged for the new flight, no need to do anything.",
+            "fa": "بارتان از قبل برای پرواز جدید برچسب خورده، لازم نیست کاری کنید."
+          }
+        }
+      },
+      {
+        "id": "already",
+        "text": "already",
+        "pronunciation": {
+          "faReading": "آل‌رِدی",
+          "ipa": "/ɔlˈrɛdi/"
+        },
+        "meaning": {
+          "fa": "از قبل؛ هم‌اکنون",
+          "en": "already; by this time"
+        },
+        "example": {
+          "text": "Your luggage is already tagged for the new flight, no need to do anything.",
+          "translation": {
+            "en": "Your luggage is already tagged for the new flight, no need to do anything.",
+            "fa": "بارتان از قبل برای پرواز جدید برچسب خورده، لازم نیست کاری کنید."
+          }
+        }
+      },
+      {
+        "id": "tagged",
+        "text": "tagged",
+        "pronunciation": {
+          "faReading": "تَگد",
+          "ipa": "/tæɡd/"
+        },
+        "meaning": {
+          "fa": "برچسب‌خورده",
+          "en": "labelled"
+        },
+        "example": {
+          "text": "Your luggage is already tagged for the new flight, no need to do anything.",
+          "translation": {
+            "en": "Your luggage is already tagged for the new flight, no need to do anything.",
+            "fa": "بارتان از قبل برای پرواز جدید برچسب خورده، لازم نیست کاری کنید."
+          }
+        }
+      },
+      {
+        "id": "no",
+        "text": "no",
+        "pronunciation": {
+          "faReading": "نو",
+          "ipa": "/noʊ/"
+        },
+        "meaning": {
+          "fa": "نه",
+          "en": "not any"
+        },
+        "example": {
+          "text": "Your luggage is already tagged for the new flight, no need to do anything.",
+          "translation": {
+            "en": "Your luggage is already tagged for the new flight, no need to do anything.",
+            "fa": "بارتان از قبل برای پرواز جدید برچسب خورده، لازم نیست کاری کنید."
+          }
+        }
+      },
+      {
+        "id": "anything",
+        "text": "anything",
+        "pronunciation": {
+          "faReading": "اِنی‌ثینگ",
+          "ipa": "/ˈeniθɪŋ/"
+        },
+        "meaning": {
+          "fa": "هر چیزی",
+          "en": "some thing"
+        },
+        "example": {
+          "text": "Your luggage is already tagged for the new flight, no need to do anything.",
+          "translation": {
+            "en": "Your luggage is already tagged for the new flight, no need to do anything.",
+            "fa": "بارتان از قبل برای پرواز جدید برچسب خورده، لازم نیست کاری کنید."
+          }
+        }
+      },
+      {
+        "id": "thank",
+        "text": "thank",
+        "pronunciation": {
+          "faReading": "ثَنک",
+          "ipa": "/θæŋk/"
+        },
+        "meaning": {
+          "fa": "تشکر",
+          "en": "say thanks"
+        },
+        "example": {
+          "text": "Thank you, I feel much better now, the situation is under control.",
+          "translation": {
+            "en": "Thank you, I feel much better now, the situation is under control.",
+            "fa": "ممنون، حالا خیلی بهترم، اوضاع تحت کنترل است."
+          }
+        }
+      },
+      {
+        "id": "feel",
+        "text": "feel",
+        "pronunciation": {
+          "faReading": "فیل",
+          "ipa": "/fiːl/"
+        },
+        "meaning": {
+          "fa": "حس کردن",
+          "en": "touch; sense"
+        },
+        "example": {
+          "text": "Thank you, I feel much better now, the situation is under control.",
+          "translation": {
+            "en": "Thank you, I feel much better now, the situation is under control.",
+            "fa": "ممنون، حالا خیلی بهترم، اوضاع تحت کنترل است."
+          }
+        }
+      },
+      {
+        "id": "much",
+        "text": "much",
+        "pronunciation": {
+          "faReading": "ماچ",
+          "ipa": "/mʌtʃ/"
+        },
+        "meaning": {
+          "fa": "چقدر",
+          "en": "how much; a lot"
+        },
+        "example": {
+          "text": "Thank you, I feel much better now, the situation is under control.",
+          "translation": {
+            "en": "Thank you, I feel much better now, the situation is under control.",
+            "fa": "ممنون، حالا خیلی بهترم، اوضاع تحت کنترل است."
+          }
+        }
+      },
+      {
+        "id": "better",
+        "text": "better",
+        "pronunciation": {
+          "faReading": "بِتِر",
+          "ipa": "/ˈbetər/"
+        },
+        "meaning": {
+          "fa": "بهتر",
+          "en": "more good"
+        },
+        "example": {
+          "text": "Thank you, I feel much better now, the situation is under control.",
+          "translation": {
+            "en": "Thank you, I feel much better now, the situation is under control.",
+            "fa": "ممنون، حالا خیلی بهترم، اوضاع تحت کنترل است."
+          }
+        }
+      },
+      {
+        "id": "now",
+        "text": "now",
+        "pronunciation": {
+          "faReading": "ناو",
+          "ipa": "/naʊ/"
+        },
+        "meaning": {
+          "fa": "الان",
+          "en": "at this time"
+        },
+        "example": {
+          "text": "Thank you, I feel much better now, the situation is under control.",
+          "translation": {
+            "en": "Thank you, I feel much better now, the situation is under control.",
+            "fa": "ممنون، حالا خیلی بهترم، اوضاع تحت کنترل است."
+          }
+        }
+      },
+      {
+        "id": "situation",
+        "text": "situation",
+        "pronunciation": {
+          "faReading": "سیچواِیش‌ن",
+          "ipa": "/ˌsɪtʃuˈeɪʃn/"
+        },
+        "meaning": {
+          "fa": "وضعیت",
+          "en": "what is happening"
+        },
+        "example": {
+          "text": "Thank you, I feel much better now, the situation is under control.",
+          "translation": {
+            "en": "Thank you, I feel much better now, the situation is under control.",
+            "fa": "ممنون، حالا خیلی بهترم، اوضاع تحت کنترل است."
+          }
+        }
+      },
+      {
+        "id": "under",
+        "text": "under",
+        "pronunciation": {
+          "faReading": "آندِر",
+          "ipa": "/ˈʌndər/"
+        },
+        "meaning": {
+          "fa": "تحتِ",
+          "en": "below; controlled by"
+        },
+        "example": {
+          "text": "Thank you, I feel much better now, the situation is under control.",
+          "translation": {
+            "en": "Thank you, I feel much better now, the situation is under control.",
+            "fa": "ممنون، حالا خیلی بهترم، اوضاع تحت کنترل است."
+          }
+        }
+      },
+      {
+        "id": "control",
+        "text": "control",
+        "pronunciation": {
+          "faReading": "کانترول",
+          "ipa": "/kənˈtroʊl/"
+        },
+        "meaning": {
+          "fa": "کنترل کردن",
+          "en": "manage, limit"
+        },
+        "example": {
+          "text": "Thank you, I feel much better now, the situation is under control.",
+          "translation": {
+            "en": "Thank you, I feel much better now, the situation is under control.",
+            "fa": "ممنون، حالا خیلی بهترم، اوضاع تحت کنترل است."
+          }
+        }
+      },
+      {
+        "id": "welcome",
+        "text": "welcome",
+        "pronunciation": {
+          "faReading": "وِلکِم",
+          "ipa": "/ˈwelkəm/"
+        },
+        "meaning": {
+          "fa": "خواهش می‌کنم",
+          "en": "polite reply to thanks"
+        },
+        "example": {
+          "text": "You are welcome, I will send the new ticket to your phone, please keep it handy.",
+          "translation": {
+            "en": "You are welcome, I will send the new ticket to your phone, please keep it handy.",
+            "fa": "خواهش می‌کنم، بلیت جدید را به گوشی‌تان می‌فرستم، لطفاً دم دست نگهش دارید."
+          }
+        }
+      },
+      {
+        "id": "send",
+        "text": "send",
+        "pronunciation": {
+          "faReading": "سِند",
+          "ipa": "/send/"
+        },
+        "meaning": {
+          "fa": "فرستادن",
+          "en": "make it go"
+        },
+        "example": {
+          "text": "You are welcome, I will send the new ticket to your phone, please keep it handy.",
+          "translation": {
+            "en": "You are welcome, I will send the new ticket to your phone, please keep it handy.",
+            "fa": "خواهش می‌کنم، بلیت جدید را به گوشی‌تان می‌فرستم، لطفاً دم دست نگهش دارید."
+          }
+        }
+      },
+      {
+        "id": "phone",
+        "text": "phone",
+        "pronunciation": {
+          "faReading": "فون",
+          "ipa": "/foʊn/"
+        },
+        "meaning": {
+          "fa": "گوشی",
+          "en": "a mobile telephone"
+        },
+        "example": {
+          "text": "You are welcome, I will send the new ticket to your phone, please keep it handy.",
+          "translation": {
+            "en": "You are welcome, I will send the new ticket to your phone, please keep it handy.",
+            "fa": "خواهش می‌کنم، بلیت جدید را به گوشی‌تان می‌فرستم، لطفاً دم دست نگهش دارید."
+          }
+        }
+      },
+      {
+        "id": "please",
+        "text": "please",
+        "pronunciation": {
+          "faReading": "پلیز",
+          "ipa": "/pliːz/"
+        },
+        "meaning": {
+          "fa": "لطفاً",
+          "en": "polite word"
+        },
+        "example": {
+          "text": "You are welcome, I will send the new ticket to your phone, please keep it handy.",
+          "translation": {
+            "en": "You are welcome, I will send the new ticket to your phone, please keep it handy.",
+            "fa": "خواهش می‌کنم، بلیت جدید را به گوشی‌تان می‌فرستم، لطفاً دم دست نگهش دارید."
+          }
+        }
+      },
+      {
+        "id": "keep",
+        "text": "keep",
+        "pronunciation": {
+          "faReading": "کیپ",
+          "ipa": "/kiːp/"
+        },
+        "meaning": {
+          "fa": "نگه داشتن؛ ادامه دادن",
+          "en": "hold; continue"
+        },
+        "example": {
+          "text": "You are welcome, I will send the new ticket to your phone, please keep it handy.",
+          "translation": {
+            "en": "You are welcome, I will send the new ticket to your phone, please keep it handy.",
+            "fa": "خواهش می‌کنم، بلیت جدید را به گوشی‌تان می‌فرستم، لطفاً دم دست نگهش دارید."
+          }
+        }
+      },
+      {
+        "id": "handy",
+        "text": "handy",
+        "pronunciation": {
+          "faReading": "هَندی",
+          "ipa": "/ˈhændi/"
+        },
+        "meaning": {
+          "fa": "دم دست",
+          "en": "close and easy to use"
+        },
+        "example": {
+          "text": "You are welcome, I will send the new ticket to your phone, please keep it handy.",
+          "translation": {
+            "en": "You are welcome, I will send the new ticket to your phone, please keep it handy.",
+            "fa": "خواهش می‌کنم، بلیت جدید را به گوشی‌تان می‌فرستم، لطفاً دم دست نگهش دارید."
+          }
+        }
+      },
+      {
+        "id": "go",
+        "text": "go",
+        "pronunciation": {
+          "faReading": "گو",
+          "ipa": "/ɡoʊ/"
+        },
+        "meaning": {
+          "fa": "رفتن",
+          "en": "move away"
+        },
+        "example": {
+          "text": "I will, and I will go to the waiting area and wait for the new flight.",
+          "translation": {
+            "en": "I will, and I will go to the waiting area and wait for the new flight.",
+            "fa": "حتماً، به سالن انتظار می‌روم و منتظر پرواز جدید می‌مانم."
+          }
+        }
+      },
+      {
+        "id": "waiting",
+        "text": "waiting",
+        "pronunciation": {
+          "faReading": "وِیتینگ",
+          "ipa": "/ˈweɪtɪŋ/"
+        },
+        "meaning": {
+          "fa": "منتظر ماندن",
+          "en": "staying until something comes"
+        },
+        "example": {
+          "text": "I will, and I will go to the waiting area and wait for the new flight.",
+          "translation": {
+            "en": "I will, and I will go to the waiting area and wait for the new flight.",
+            "fa": "حتماً، به سالن انتظار می‌روم و منتظر پرواز جدید می‌مانم."
+          }
+        }
+      },
+      {
+        "id": "area",
+        "text": "area",
+        "pronunciation": {
+          "faReading": "اِریا",
+          "ipa": "/ˈeriə/"
+        },
+        "meaning": {
+          "fa": "محدوده؛ منطقه",
+          "en": "a part of a place"
+        },
+        "example": {
+          "text": "I will, and I will go to the waiting area and wait for the new flight.",
+          "translation": {
+            "en": "I will, and I will go to the waiting area and wait for the new flight.",
+            "fa": "حتماً، به سالن انتظار می‌روم و منتظر پرواز جدید می‌مانم."
+          }
+        }
+      },
+      {
+        "id": "wait",
+        "text": "wait",
+        "pronunciation": {
+          "faReading": "وِیت",
+          "ipa": "/weɪt/"
+        },
+        "meaning": {
+          "fa": "صبر کردن",
+          "en": "stay until"
+        },
+        "example": {
+          "text": "I will, and I will go to the waiting area and wait for the new flight.",
+          "translation": {
+            "en": "I will, and I will go to the waiting area and wait for the new flight.",
+            "fa": "حتماً، به سالن انتظار می‌روم و منتظر پرواز جدید می‌مانم."
+          }
+        }
+      },
+      {
+        "id": "perfect",
+        "text": "perfect",
+        "pronunciation": {
+          "faReading": "پِرفِکت",
+          "ipa": "/ˈpɜːrfɪkt/"
+        },
+        "meaning": {
+          "fa": "بی‌نقص",
+          "en": "without fault"
+        },
+        "example": {
+          "text": "Perfect, we wish you a smooth journey despite the disruption.",
+          "translation": {
+            "en": "Perfect, we wish you a smooth journey despite the disruption.",
+            "fa": "عالی، با وجود این اختلال، سفری بی‌دردسر برایتان آرزو می‌کنیم."
+          }
+        }
+      },
+      {
+        "id": "we",
+        "text": "we",
+        "pronunciation": {
+          "faReading": "وی",
+          "ipa": "/wiː/"
+        },
+        "meaning": {
+          "fa": "ما",
+          "en": "you and I"
+        },
+        "example": {
+          "text": "Perfect, we wish you a smooth journey despite the disruption.",
+          "translation": {
+            "en": "Perfect, we wish you a smooth journey despite the disruption.",
+            "fa": "عالی، با وجود این اختلال، سفری بی‌دردسر برایتان آرزو می‌کنیم."
+          }
+        }
+      },
+      {
+        "id": "wish",
+        "text": "wish",
+        "pronunciation": {
+          "faReading": "ویش",
+          "ipa": "/wɪʃ/"
+        },
+        "meaning": {
+          "fa": "آرزو کردن",
+          "en": "hope for someone"
+        },
+        "example": {
+          "text": "Perfect, we wish you a smooth journey despite the disruption.",
+          "translation": {
+            "en": "Perfect, we wish you a smooth journey despite the disruption.",
+            "fa": "عالی، با وجود این اختلال، سفری بی‌دردسر برایتان آرزو می‌کنیم."
+          }
+        }
+      },
+      {
+        "id": "smooth",
+        "text": "smooth",
+        "pronunciation": {
+          "faReading": "اِسموذ",
+          "ipa": "/smuːð/"
+        },
+        "meaning": {
+          "fa": "روان؛ بی‌دردسر",
+          "en": "without problems"
+        },
+        "example": {
+          "text": "Perfect, we wish you a smooth journey despite the disruption.",
+          "translation": {
+            "en": "Perfect, we wish you a smooth journey despite the disruption.",
+            "fa": "عالی، با وجود این اختلال، سفری بی‌دردسر برایتان آرزو می‌کنیم."
+          }
+        }
+      },
+      {
+        "id": "journey",
+        "text": "journey",
+        "pronunciation": {
+          "faReading": "جِرنی",
+          "ipa": "/ˈdʒɜːrni/"
+        },
+        "meaning": {
+          "fa": "سفر",
+          "en": "a trip from one place to another"
+        },
+        "example": {
+          "text": "Perfect, we wish you a smooth journey despite the disruption.",
+          "translation": {
+            "en": "Perfect, we wish you a smooth journey despite the disruption.",
+            "fa": "عالی، با وجود این اختلال، سفری بی‌دردسر برایتان آرزو می‌کنیم."
+          }
+        }
+      },
+      {
+        "id": "despite",
+        "text": "despite",
+        "pronunciation": {
+          "faReading": "دیسپایت",
+          "ipa": "/dɪˈspaɪt/"
+        },
+        "meaning": {
+          "fa": "با وجودِ",
+          "en": "even though there is"
+        },
+        "example": {
+          "text": "Perfect, we wish you a smooth journey despite the disruption.",
+          "translation": {
+            "en": "Perfect, we wish you a smooth journey despite the disruption.",
+            "fa": "عالی، با وجود این اختلال، سفری بی‌دردسر برایتان آرزو می‌کنیم."
+          }
+        }
+      },
+      {
+        "id": "disruption",
+        "text": "disruption",
+        "pronunciation": {
+          "faReading": "دیسراپشِن",
+          "ipa": "/dɪsˈrʌpʃn/"
+        },
+        "meaning": {
+          "fa": "اختلال",
+          "en": "a break in the normal plan"
+        },
+        "example": {
+          "text": "Perfect, we wish you a smooth journey despite the disruption.",
+          "translation": {
+            "en": "Perfect, we wish you a smooth journey despite the disruption.",
+            "fa": "عالی، با وجود این اختلال، سفری بی‌دردسر برایتان آرزو می‌کنیم."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "past-passive-canceled",
+        "title": {
+          "en": "My flight was canceled.",
+          "fa": "پروازم لغو شد."
+        },
+        "explanation": {
+          "en": "Past simple passive (was + past participle) reports what happened without saying who did it.",
+          "fa": "گذشتهٔ سادهٔ مجهول (was + قسمت سوم) رخداد را بدون نام بردن انجام‌دهنده گزارش می‌کند."
+        },
+        "example": {
+          "text": "My flight was canceled, and I need to rebook, what should I do?",
+          "translation": {
+            "en": "My flight was canceled, and I need to rebook, what should I do?",
+            "fa": "پروازم لغو شد و باید دوباره رزرو کنم، چه کار کنم؟"
+          }
+        },
+        "takeaway": {
+          "en": "Use 'my flight was canceled' to report the problem.",
+          "fa": "برای گزارش مشکل از my flight was canceled استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Past passive",
+              "fa": "مجهول گذشته"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "my flight was canceled , and i need to rebook"
+                },
+                {
+                  "en": "X was + past participle",
+                  "fa": "X … شد"
+                },
+                {
+                  "en": "Report the problem",
+                  "fa": "گزارش مشکل"
+                }
+              ],
+              [
+                {
+                  "text": "what should i do"
+                },
+                {
+                  "en": "What should I do?",
+                  "fa": "چه کار کنم؟"
+                },
+                {
+                  "en": "Ask for advice",
+                  "fa": "درخواست راهنمایی"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "let-me-check-for-you",
+        "title": {
+          "en": "Let me check the available flights for you.",
+          "fa": "بگذارید پروازهای موجود را برایتان بررسی کنم."
+        },
+        "explanation": {
+          "en": "Let me + verb + for you offers to do something for the customer.",
+          "fa": "Let me + فعل + for you پیشنهاد انجام کاری برای مشتری است."
+        },
+        "example": {
+          "text": "I am sorry about the cancellation, let me check the available flights for you.",
+          "translation": {
+            "en": "I am sorry about the cancellation, let me check the available flights for you.",
+            "fa": "بابت لغو متأسفم، بگذارید پروازهای موجود را برایتان بررسی کنم."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'let me check … for you' in service situations.",
+          "fa": "در موقعیت‌های خدماتی از let me check … for you استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Offering to help",
+              "fa": "پیشنهاد کمک"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "i am sorry about the cancellation , let me check the available flights for you"
+                },
+                {
+                  "en": "apology , let me + verb + for you",
+                  "fa": "عذرخواهی ، بگذارید برایتان …"
+                },
+                {
+                  "en": "Apologize and help",
+                  "fa": "عذرخواهی و کمک"
+                }
+              ],
+              [
+                {
+                  "text": "there is one flight tonight at nine"
+                },
+                {
+                  "en": "There is + noun + time",
+                  "fa": "یک … ساعت … هست"
+                },
+                {
+                  "en": "Give an option",
+                  "fa": "دادن گزینه"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "since-due-to",
+        "title": {
+          "en": "Since the cancellation was due to operational reasons, the rebooking is free of charge.",
+          "fa": "چون لغو به دلایل عملیاتی بود، رزرو دوباره رایگان است."
+        },
+        "explanation": {
+          "en": "Since + clause gives a reason (= because). Due to + noun also means because of.",
+          "fa": "Since + بند دلیل می‌آورد (= because) و due to + اسم هم یعنی به‌خاطرِ."
+        },
+        "example": {
+          "text": "Yes, since the cancellation was due to operational reasons, the rebooking is free of charge.",
+          "translation": {
+            "en": "Yes, since the cancellation was due to operational reasons, the rebooking is free of charge.",
+            "fa": "بله، چون لغو به دلایل عملیاتی بود، رزرو دوباره رایگان است."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'since … was due to …, …' to explain a decision formally.",
+          "fa": "برای توضیح رسمی یک تصمیم از since … was due to …, … استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Formal reasons",
+              "fa": "دلیل رسمی"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "since the cancellation was due to operational reasons , the rebooking is free of charge"
+                },
+                {
+                  "en": "Since + X was due to + noun , result",
+                  "fa": "چون … به دلیل … بود ، …"
+                },
+                {
+                  "en": "Explain formally",
+                  "fa": "توضیح رسمی"
+                }
+              ],
+              [
+                {
+                  "text": "the rebooking is free of charge"
+                },
+                {
+                  "en": "X is free of charge",
+                  "fa": "X رایگان است"
+                },
+                {
+                  "en": "State cost",
+                  "fa": "بیان هزینه"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "affected-by",
+        "title": {
+          "en": "passengers affected by the cancellation",
+          "fa": "مسافرانی که تحت تأثیر لغو قرار گرفته‌اند"
+        },
+        "explanation": {
+          "en": "A past participle phrase (affected by …) after a noun works like a short relative clause.",
+          "fa": "عبارت قسمت سوم (affected by …) پس از اسم مانند بند موصولی کوتاه عمل می‌کند."
+        },
+        "example": {
+          "text": "The airline will provide a hotel voucher for passengers affected by the cancellation.",
+          "translation": {
+            "en": "The airline will provide a hotel voucher for passengers affected by the cancellation.",
+            "fa": "شرکت هواپیمایی برای مسافرانی که لغو شامل حالشان شده حوالهٔ هتل می‌دهد."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'noun + affected by …' to describe who is included.",
+          "fa": "برای توصیف افراد مشمول از اسم + affected by … استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Reduced relative clauses",
+              "fa": "بند موصولی کوتاه‌شده"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "the airline will provide a hotel voucher for passengers affected by the cancellation"
+                },
+                {
+                  "en": "noun + past participle + by + noun",
+                  "fa": "… که تحت تأثیر … هستند"
+                },
+                {
+                  "en": "Define a group",
+                  "fa": "تعریف گروه"
+                }
+              ],
+              [
+                {
+                  "text": "your luggage is already tagged for the new flight"
+                },
+                {
+                  "en": "is already + past participle",
+                  "fa": "از قبل … شده"
+                },
+                {
+                  "en": "Describe a state",
+                  "fa": "توصیف وضعیت"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "under-control",
+        "title": {
+          "en": "The situation is under control.",
+          "fa": "اوضاع تحت کنترل است."
+        },
+        "explanation": {
+          "en": "Under control is a fixed phrase meaning managed and not a problem.",
+          "fa": "Under control عبارتی ثابت به معنی مدیریت‌شده و بی‌مشکل است."
+        },
+        "example": {
+          "text": "Thank you, I feel much better now, the situation is under control.",
+          "translation": {
+            "en": "Thank you, I feel much better now, the situation is under control.",
+            "fa": "ممنون، حالا خیلی بهترم، اوضاع تحت کنترل است."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'the situation is under control' to show relief.",
+          "fa": "برای نشان دادن آسودگی از the situation is under control استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Fixed expressions",
+              "fa": "عبارت ثابت"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "thank you , i feel much better now , the situation is under control"
+                },
+                {
+                  "en": "I feel much better now , X is under control",
+                  "fa": "خیلی بهترم ، … تحت کنترل است"
+                },
+                {
+                  "en": "Show relief",
+                  "fa": "نشان دادن آسودگی"
+                }
+              ],
+              [
+                {
+                  "text": "please keep it handy"
+                },
+                {
+                  "en": "keep + it + adj",
+                  "fa": "آن را … نگه دارید"
+                },
+                {
+                  "en": "Give advice",
+                  "fa": "توصیه"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "despite-noun",
+        "title": {
+          "en": "We wish you a smooth journey despite the disruption.",
+          "fa": "با وجود این اختلال، سفری بی‌دردسر برایتان آرزو می‌کنیم."
+        },
+        "explanation": {
+          "en": "Despite + noun shows contrast: something good happens even with a problem.",
+          "fa": "Despite + اسم تضاد را نشان می‌دهد: چیزی خوب با وجود مشکل رخ می‌دهد."
+        },
+        "example": {
+          "text": "Perfect, we wish you a smooth journey despite the disruption.",
+          "translation": {
+            "en": "Perfect, we wish you a smooth journey despite the disruption.",
+            "fa": "عالی، با وجود این اختلال، سفری بی‌دردسر برایتان آرزو می‌کنیم."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'despite the …' to contrast a problem with a hope.",
+          "fa": "برای تضاد میان مشکل و امید از despite the … استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Contrast with despite",
+              "fa": "تضاد با despite"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "we wish you a smooth journey despite the disruption"
+                },
+                {
+                  "en": "wish + person + noun + despite + noun",
+                  "fa": "با وجود … ، … آرزو می‌کنیم"
+                },
+                {
+                  "en": "Contrast",
+                  "fa": "تضاد"
+                }
+              ],
+              [
+                {
+                  "text": "i will go to the waiting area"
+                },
+                {
+                  "en": "I will go to + place",
+                  "fa": "به … می‌روم"
+                },
+                {
+                  "en": "State a plan",
+                  "fa": "بیان برنامه"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "need-to-rebook",
+        "text": "I need to rebook",
+        "pronunciation": {
+          "faReading": "آی نید تو ری‌بوک",
+          "ipa": "/aɪ niːd tuː ˌriːˈbʊk/"
+        },
+        "meaning": {
+          "en": "I must book again",
+          "fa": "باید دوباره رزرو کنم"
+        },
+        "context": {
+          "en": "Elham's need.",
+          "fa": "نیاز الهام."
+        },
+        "example": {
+          "text": "My flight was canceled, and I need to rebook, what should I do?",
+          "translation": {
+            "en": "My flight was canceled, and I need to rebook, what should I do?",
+            "fa": "پروازم لغو شد و باید دوباره رزرو کنم، چه کار کنم؟"
+          }
+        }
+      },
+      {
+        "id": "available-flights",
+        "text": "available flights",
+        "pronunciation": {
+          "faReading": "اِوِیلِبِل فلایتس",
+          "ipa": "/əˈveɪləbl flaɪts/"
+        },
+        "meaning": {
+          "en": "flights you can still book",
+          "fa": "پروازهای موجود"
+        },
+        "context": {
+          "en": "What the agent checks.",
+          "fa": "آنچه کارمند بررسی می‌کند."
+        },
+        "example": {
+          "text": "I am sorry about the cancellation, let me check the available flights for you.",
+          "translation": {
+            "en": "I am sorry about the cancellation, let me check the available flights for you.",
+            "fa": "بابت لغو متأسفم، بگذارید پروازهای موجود را برایتان بررسی کنم."
+          }
+        }
+      },
+      {
+        "id": "free-of-charge",
+        "text": "free of charge",
+        "pronunciation": {
+          "faReading": "فری اَو چارج",
+          "ipa": "/friː əv tʃɑːrdʒ/"
+        },
+        "meaning": {
+          "en": "costing nothing",
+          "fa": "رایگان"
+        },
+        "context": {
+          "en": "The rebooking cost.",
+          "fa": "هزینهٔ رزرو دوباره."
+        },
+        "example": {
+          "text": "Yes, since the cancellation was due to operational reasons, the rebooking is free of charge.",
+          "translation": {
+            "en": "Yes, since the cancellation was due to operational reasons, the rebooking is free of charge.",
+            "fa": "بله، چون لغو به دلایل عملیاتی بود، رزرو دوباره رایگان است."
+          }
+        }
+      },
+      {
+        "id": "hotel-voucher",
+        "text": "hotel voucher",
+        "pronunciation": {
+          "faReading": "هوتِل واچِر",
+          "ipa": "/hoʊˈtel ˈvaʊtʃər/"
+        },
+        "meaning": {
+          "en": "a paper that pays for a hotel",
+          "fa": "حوالهٔ هتل"
+        },
+        "context": {
+          "en": "What the airline provides.",
+          "fa": "آنچه شرکت هواپیمایی می‌دهد."
+        },
+        "example": {
+          "text": "The airline will provide a hotel voucher for passengers affected by the cancellation.",
+          "translation": {
+            "en": "The airline will provide a hotel voucher for passengers affected by the cancellation.",
+            "fa": "شرکت هواپیمایی برای مسافرانی که لغو شامل حالشان شده حوالهٔ هتل می‌دهد."
+          }
+        }
+      },
+      {
+        "id": "keep-it-handy",
+        "text": "keep it handy",
+        "pronunciation": {
+          "faReading": "کیپ ایت هَندی",
+          "ipa": "/kiːp ɪt ˈhændi/"
+        },
+        "meaning": {
+          "en": "keep it where you can reach it",
+          "fa": "دم دست نگهش دارید"
+        },
+        "context": {
+          "en": "Advice about the new ticket.",
+          "fa": "توصیه دربارهٔ بلیت جدید."
+        },
+        "example": {
+          "text": "You are welcome, I will send the new ticket to your phone, please keep it handy.",
+          "translation": {
+            "en": "You are welcome, I will send the new ticket to your phone, please keep it handy.",
+            "fa": "خواهش می‌کنم، بلیت جدید را به گوشی‌تان می‌فرستم، لطفاً دم دست نگهش دارید."
+          }
+        }
+      },
+      {
+        "id": "despite-the-disruption",
+        "text": "despite the disruption",
+        "pronunciation": {
+          "faReading": "دیسپایت ذِ دیسراپشِن",
+          "ipa": "/dɪˈspaɪt ðə dɪsˈrʌpʃn/"
+        },
+        "meaning": {
+          "en": "even with the problem",
+          "fa": "با وجود این اختلال"
+        },
+        "context": {
+          "en": "The agent's final wish.",
+          "fa": "آرزوی پایانی کارمند."
+        },
+        "example": {
+          "text": "Perfect, we wish you a smooth journey despite the disruption.",
+          "translation": {
+            "en": "Perfect, we wish you a smooth journey despite the disruption.",
+            "fa": "عالی، با وجود این اختلال، سفری بی‌دردسر برایتان آرزو می‌کنیم."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "gist-problem",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "What happened to Elham's flight?",
+          "fa": "برای پرواز الهام چه اتفاقی افتاد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "it was canceled",
+              "fa": "لغو شد"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "it was delayed one hour",
+              "fa": "یک ساعت تأخیر داشت"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "it left early",
+              "fa": "زودتر رفت"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "nothing",
+              "fa": "هیچ"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "My flight was canceled.",
+          "fa": "پروازم لغو شد."
+        },
+        "evidenceTurnIds": [
+          "t01"
+        ]
+      },
+      {
+        "id": "detail-new-flight",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "When is the new flight?",
+          "fa": "پرواز جدید کی است؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "tonight at nine",
+              "fa": "امشب ساعت نه"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "tomorrow morning",
+              "fa": "فردا صبح"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "next week",
+              "fa": "هفتهٔ بعد"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "in one hour",
+              "fa": "یک ساعت دیگر"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "There is one flight tonight at nine.",
+          "fa": "یک پرواز امشب ساعت نه هست."
+        },
+        "evidenceTurnIds": [
+          "t04"
+        ]
+      },
+      {
+        "id": "detail-cost",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "How much is the rebooking?",
+          "fa": "رزرو دوباره چقدر هزینه دارد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "free of charge",
+              "fa": "رایگان"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "five units",
+              "fa": "پنج واحد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "the full ticket price",
+              "fa": "قیمت کامل بلیت"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "half price",
+              "fa": "نصف قیمت"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "The rebooking is free of charge.",
+          "fa": "رزرو دوباره رایگان است."
+        },
+        "evidenceTurnIds": [
+          "t06"
+        ]
+      },
+      {
+        "id": "detail-hotel",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "What does the airline provide for the hotel?",
+          "fa": "شرکت هواپیمایی برای هتل چه می‌دهد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "a hotel voucher",
+              "fa": "حوالهٔ هتل"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "nothing",
+              "fa": "هیچ"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "a taxi",
+              "fa": "تاکسی"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "cash",
+              "fa": "پول نقد"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "A hotel voucher for affected passengers.",
+          "fa": "حوالهٔ هتل برای مسافران آسیب‌دیده."
+        },
+        "evidenceTurnIds": [
+          "t08"
+        ]
+      },
+      {
+        "id": "detail-luggage",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "What about Elham's luggage?",
+          "fa": "وضعیت بار الهام چیست؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "already tagged for the new flight",
+              "fa": "از قبل برای پرواز جدید برچسب خورده"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "lost",
+              "fa": "گم شده"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "she must collect it",
+              "fa": "باید آن را بگیرد"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "sent home",
+              "fa": "به خانه فرستاده شده"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "Your luggage is already tagged for the new flight.",
+          "fa": "بارتان از قبل برای پرواز جدید برچسب خورده."
+        },
+        "evidenceTurnIds": [
+          "t10"
+        ]
+      },
+      {
+        "id": "review-ticket",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "How will Elham get the new ticket?",
+          "fa": "الهام بلیت جدید را چطور می‌گیرد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "on her phone",
+              "fa": "روی گوشی‌اش"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "by post",
+              "fa": "با پست"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "at the hotel",
+              "fa": "در هتل"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "on paper at the gate",
+              "fa": "کاغذی در گیت"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "I will send the new ticket to your phone.",
+          "fa": "بلیت جدید را به گوشی‌تان می‌فرستم."
+        },
+        "evidenceTurnIds": [
+          "t12"
+        ]
+      }
+    ]
+  }
+}
