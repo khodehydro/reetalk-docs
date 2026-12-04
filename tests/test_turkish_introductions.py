@@ -50,7 +50,7 @@ class TurkishIntroductionsTests(unittest.TestCase):
     def test_exactly_twelve_json_txt_pairs(self):
         self.assertEqual(len(self.paths), 12)
         self.assertEqual({p.stem for p in self.paths}, {p.stem for p in CHAPTER.glob("*.txt")})
-        self.assertEqual(len(lesson_paths(TURKISH, "json")), 12)
+        self.assertEqual(len(lesson_paths(CHAPTER, "json")), 12)
 
     def test_reviewed_source_snapshot(self):
         for p in sorted(CHAPTER.glob("*.txt")):
