@@ -1,0 +1,2221 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "tr-t06-s03",
+  "categoryId": "grocery-and-daily-shopping",
+  "targetLanguage": "tr",
+  "locale": "tr-TR",
+  "level": "A1",
+  "title": {
+    "fa": "در صف صندوق",
+    "en": "At the Checkout"
+  },
+  "objective": {
+    "fa": "تعداد کالاها، تخفیف، روش پرداخت و دریافت رسید را دنبال کن.",
+    "en": "Follow item counts, discounts, payment method, and the receipt."
+  },
+  "speakers": [
+    {
+      "id": "customer",
+      "name": "Customer",
+      "gender": "woman"
+    },
+    {
+      "id": "cashier",
+      "name": "Cashier",
+      "gender": "man"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "customer",
+      "text": "Merhaba, ürünleri buraya koyabilir miyim?",
+      "translation": {
+        "fa": "سلام؛ می‌توانم کالاها را اینجا بگذارم؟",
+        "en": "Hello; may I put the items here?"
+      },
+      "tokens": [
+        {
+          "surface": "Merhaba,",
+          "gloss": {
+            "fa": "سلام",
+            "en": "hello"
+          }
+        },
+        {
+          "surface": "ürünleri",
+          "gloss": {
+            "fa": "کالاها را",
+            "en": "the items (object)"
+          }
+        },
+        {
+          "surface": "buraya",
+          "gloss": {
+            "fa": "به اینجا",
+            "en": "to here"
+          }
+        },
+        {
+          "surface": "koyabilir",
+          "gloss": {
+            "fa": "می‌تواند بگذارد",
+            "en": "can put"
+          }
+        },
+        {
+          "surface": "miyim?",
+          "gloss": {
+            "fa": "آیا من ...؟؛ جزء پرسشی",
+            "en": "first-person question ending"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "cashier",
+      "text": "Tabii, lütfen banda koyun, tek tek okutacağım.",
+      "translation": {
+        "fa": "البته؛ لطفاً روی نوار بگذارید؛ تک‌تک اسکن می‌کنم.",
+        "en": "Of course; please put them on the belt; I will scan them one by one."
+      },
+      "tokens": [
+        {
+          "surface": "Tabii,",
+          "gloss": {
+            "fa": "البته",
+            "en": "of course"
+          }
+        },
+        {
+          "surface": "lütfen",
+          "gloss": {
+            "fa": "لطفاً",
+            "en": "please"
+          }
+        },
+        {
+          "surface": "banda",
+          "gloss": {
+            "fa": "روی نوار صندوق",
+            "en": "on the checkout belt (dative)"
+          }
+        },
+        {
+          "surface": "koyun,",
+          "gloss": {
+            "fa": "بگذارید",
+            "en": "put (polite imperative)"
+          }
+        },
+        {
+          "surface": "tek",
+          "gloss": {
+            "fa": "تک؛ با تکرار: تک‌تک",
+            "en": "one; repeated: one by one"
+          }
+        },
+        {
+          "surface": "tek",
+          "gloss": {
+            "fa": "تک؛ با تکرار: تک‌تک",
+            "en": "one; repeated: one by one"
+          }
+        },
+        {
+          "surface": "okutacağım.",
+          "gloss": {
+            "fa": "اسکن خواهم کرد؛ می‌دهم دستگاه بخواند",
+            "en": "I will scan (have the machine read)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "customer",
+      "text": "Sekiz ürün var, ikisi indirimde.",
+      "translation": {
+        "fa": "هشت کالا هست؛ دوتایش تخفیف دارد.",
+        "en": "There are eight items; two are discounted."
+      },
+      "tokens": [
+        {
+          "surface": "Sekiz",
+          "gloss": {
+            "fa": "هشت",
+            "en": "eight"
+          }
+        },
+        {
+          "surface": "ürün",
+          "gloss": {
+            "fa": "محصول",
+            "en": "product"
+          }
+        },
+        {
+          "surface": "var,",
+          "gloss": {
+            "fa": "هست؛ وجود دارد",
+            "en": "there is; have"
+          }
+        },
+        {
+          "surface": "ikisi",
+          "gloss": {
+            "fa": "دوتا از آنها",
+            "en": "two of them"
+          }
+        },
+        {
+          "surface": "indirimde.",
+          "gloss": {
+            "fa": "دارای تخفیف",
+            "en": "on sale"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "cashier",
+      "text": "Evet, indirim ekranda görünüyor, uygulandı.",
+      "translation": {
+        "fa": "بله؛ تخفیف روی صفحه دیده می‌شود و اعمال شده است.",
+        "en": "Yes; the discount is showing on the screen and has been applied."
+      },
+      "tokens": [
+        {
+          "surface": "Evet,",
+          "gloss": {
+            "fa": "بله",
+            "en": "yes"
+          }
+        },
+        {
+          "surface": "indirim",
+          "gloss": {
+            "fa": "تخفیف",
+            "en": "discount"
+          }
+        },
+        {
+          "surface": "ekranda",
+          "gloss": {
+            "fa": "روی صفحه",
+            "en": "on the screen"
+          }
+        },
+        {
+          "surface": "görünüyor,",
+          "gloss": {
+            "fa": "به نظر می‌رسد",
+            "en": "looks; seems"
+          }
+        },
+        {
+          "surface": "uygulandı.",
+          "gloss": {
+            "fa": "اعمال شد",
+            "en": "has been applied"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "customer",
+      "text": "Kartla ödeme yapabilir miyim?",
+      "translation": {
+        "fa": "می‌توانم با کارت پرداخت کنم؟",
+        "en": "May I pay by card?"
+      },
+      "tokens": [
+        {
+          "surface": "Kartla",
+          "gloss": {
+            "fa": "با کارت",
+            "en": "by card"
+          }
+        },
+        {
+          "surface": "ödeme",
+          "gloss": {
+            "fa": "پرداخت",
+            "en": "payment"
+          }
+        },
+        {
+          "surface": "yapabilir",
+          "gloss": {
+            "fa": "می‌تواند انجام بدهد",
+            "en": "can do"
+          }
+        },
+        {
+          "surface": "miyim?",
+          "gloss": {
+            "fa": "آیا من ...؟؛ جزء پرسشی",
+            "en": "first-person question ending"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "cashier",
+      "text": "Evet, isterseniz nakit de ödeyebilirsiniz.",
+      "translation": {
+        "fa": "بله؛ اگر بخواهید نقد هم می‌توانید بپردازید.",
+        "en": "Yes; you can also pay cash if you prefer."
+      },
+      "tokens": [
+        {
+          "surface": "Evet,",
+          "gloss": {
+            "fa": "بله",
+            "en": "yes"
+          }
+        },
+        {
+          "surface": "isterseniz",
+          "gloss": {
+            "fa": "اگر بخواهید",
+            "en": "if you would like"
+          }
+        },
+        {
+          "surface": "nakit",
+          "gloss": {
+            "fa": "نقد",
+            "en": "cash"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "ödeyebilirsiniz.",
+          "gloss": {
+            "fa": "می‌توانید بپردازید",
+            "en": "you can pay (polite)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "customer",
+      "text": "Kartla ödeyeceğim, indirimden sonra toplam ne kadar?",
+      "translation": {
+        "fa": "با کارت می‌پردازم؛ پس از تخفیف جمعش چقدر است؟",
+        "en": "I will pay by card; what is the total after the discount?"
+      },
+      "tokens": [
+        {
+          "surface": "Kartla",
+          "gloss": {
+            "fa": "با کارت",
+            "en": "by card"
+          }
+        },
+        {
+          "surface": "ödeyeceğim,",
+          "gloss": {
+            "fa": "خواهم پرداخت",
+            "en": "I will pay"
+          }
+        },
+        {
+          "surface": "indirimden",
+          "gloss": {
+            "fa": "از تخفیف؛ با sonra: پس از تخفیف",
+            "en": "discount (with sonra: after discount)"
+          }
+        },
+        {
+          "surface": "sonra",
+          "gloss": {
+            "fa": "پس از",
+            "en": "after"
+          }
+        },
+        {
+          "surface": "toplam",
+          "gloss": {
+            "fa": "کل؛ مجموع",
+            "en": "total"
+          }
+        },
+        {
+          "surface": "ne",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "kadar?",
+          "gloss": {
+            "fa": "تا؛ در ne kadar: چقدر",
+            "en": "up to; with ne: how much or how long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "cashier",
+      "text": "On iki avro, ödeme tamamlanınca fişinizi vereceğim.",
+      "translation": {
+        "fa": "دوازده یورو؛ وقتی پرداخت کامل شد رسیدتان را می‌دهم.",
+        "en": "Twelve euros; I will give you the receipt once payment is complete."
+      },
+      "tokens": [
+        {
+          "surface": "On",
+          "gloss": {
+            "fa": "ده",
+            "en": "ten"
+          }
+        },
+        {
+          "surface": "iki",
+          "gloss": {
+            "fa": "دو",
+            "en": "two"
+          }
+        },
+        {
+          "surface": "avro,",
+          "gloss": {
+            "fa": "یورو",
+            "en": "euros"
+          }
+        },
+        {
+          "surface": "ödeme",
+          "gloss": {
+            "fa": "پرداخت",
+            "en": "payment"
+          }
+        },
+        {
+          "surface": "tamamlanınca",
+          "gloss": {
+            "fa": "وقتی کامل شد",
+            "en": "once it is complete"
+          }
+        },
+        {
+          "surface": "fişinizi",
+          "gloss": {
+            "fa": "رسیدتان را",
+            "en": "your receipt (object)"
+          }
+        },
+        {
+          "surface": "vereceğim.",
+          "gloss": {
+            "fa": "خواهم داد",
+            "en": "I will give"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "customer",
+      "text": "Ödeme tamam, fişi de aldım, beklettiğim için özür dilerim.",
+      "translation": {
+        "fa": "پرداخت انجام شد؛ رسید را هم گرفتم؛ ببخشید که معطلتان کردم.",
+        "en": "Payment is complete and I have the receipt; sorry for keeping you waiting."
+      },
+      "tokens": [
+        {
+          "surface": "Ödeme",
+          "gloss": {
+            "fa": "پرداخت",
+            "en": "payment"
+          }
+        },
+        {
+          "surface": "tamam,",
+          "gloss": {
+            "fa": "تمام؛ کامل‌شده",
+            "en": "complete"
+          }
+        },
+        {
+          "surface": "fişi",
+          "gloss": {
+            "fa": "رسید را",
+            "en": "the receipt (object)"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "aldım,",
+          "gloss": {
+            "fa": "گرفتم",
+            "en": "I have taken; I received"
+          }
+        },
+        {
+          "surface": "beklettiğim",
+          "gloss": {
+            "fa": "معطل‌کردنِ من",
+            "en": "my keeping someone waiting"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "özür",
+          "gloss": {
+            "fa": "عذرخواهی؛ همراه dilemek",
+            "en": "apology (with dilemek)"
+          }
+        },
+        {
+          "surface": "dilerim.",
+          "gloss": {
+            "fa": "می‌خواهم؛ در Özür dilerim: عذر می‌خواهم",
+            "en": "I ask; with özür: I apologize"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "cashier",
+      "text": "Sorun değil, alışverişiniz için teşekkürler, iyi günler.",
+      "translation": {
+        "fa": "مشکلی نیست؛ از خریدتان ممنون، روز خوبی داشته باشید.",
+        "en": "No problem; thank you for shopping with us; have a good day."
+      },
+      "tokens": [
+        {
+          "surface": "Sorun",
+          "gloss": {
+            "fa": "مشکل",
+            "en": "problem"
+          }
+        },
+        {
+          "surface": "değil,",
+          "gloss": {
+            "fa": "نیست",
+            "en": "not"
+          }
+        },
+        {
+          "surface": "alışverişiniz",
+          "gloss": {
+            "fa": "خرید شما",
+            "en": "your shopping"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "teşekkürler,",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        },
+        {
+          "surface": "iyi",
+          "gloss": {
+            "fa": "خوب",
+            "en": "good"
+          }
+        },
+        {
+          "surface": "günler.",
+          "gloss": {
+            "fa": "روزها؛ در احوالپرسی",
+            "en": "days (in a greeting)"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "merhaba",
+        "pronunciation": {
+          "faReading": "مِرحابا",
+          "ipa": "/meɾhaba/"
+        },
+        "meaning": {
+          "fa": "سلام",
+          "en": "hello"
+        },
+        "example": {
+          "text": "Merhaba, ürünleri buraya koyabilir miyim?",
+          "translation": {
+            "fa": "سلام؛ می‌توانم کالاها را اینجا بگذارم؟",
+            "en": "Hello; may I put the items here?"
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "ürünleri",
+        "pronunciation": {
+          "faReading": "وْروْنلِری",
+          "ipa": "/yɾynleɾi/"
+        },
+        "meaning": {
+          "fa": "کالاها را",
+          "en": "the items (object)"
+        },
+        "example": {
+          "text": "Merhaba, ürünleri buraya koyabilir miyim?",
+          "translation": {
+            "fa": "سلام؛ می‌توانم کالاها را اینجا بگذارم؟",
+            "en": "Hello; may I put the items here?"
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "buraya",
+        "pronunciation": {
+          "faReading": "بورایا",
+          "ipa": "/buɾaja/"
+        },
+        "meaning": {
+          "fa": "به اینجا",
+          "en": "to here"
+        },
+        "example": {
+          "text": "Merhaba, ürünleri buraya koyabilir miyim?",
+          "translation": {
+            "fa": "سلام؛ می‌توانم کالاها را اینجا بگذارم؟",
+            "en": "Hello; may I put the items here?"
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "koyabilir",
+        "pronunciation": {
+          "faReading": "کُیابیلیر",
+          "ipa": "/kojabiliɾ/"
+        },
+        "meaning": {
+          "fa": "می‌تواند بگذارد",
+          "en": "can put"
+        },
+        "example": {
+          "text": "Merhaba, ürünleri buraya koyabilir miyim?",
+          "translation": {
+            "fa": "سلام؛ می‌توانم کالاها را اینجا بگذارم؟",
+            "en": "Hello; may I put the items here?"
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "miyim",
+        "pronunciation": {
+          "faReading": "میییم",
+          "ipa": "/mijim/"
+        },
+        "meaning": {
+          "fa": "آیا من ...؟؛ جزء پرسشی",
+          "en": "first-person question ending"
+        },
+        "example": {
+          "text": "Merhaba, ürünleri buraya koyabilir miyim?",
+          "translation": {
+            "fa": "سلام؛ می‌توانم کالاها را اینجا بگذارم؟",
+            "en": "Hello; may I put the items here?"
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "tabii",
+        "pronunciation": {
+          "faReading": "تابیی",
+          "ipa": "/tabii/"
+        },
+        "meaning": {
+          "fa": "البته",
+          "en": "of course"
+        },
+        "example": {
+          "text": "Tabii, lütfen banda koyun, tek tek okutacağım.",
+          "translation": {
+            "fa": "البته؛ لطفاً روی نوار بگذارید؛ تک‌تک اسکن می‌کنم.",
+            "en": "Of course; please put them on the belt; I will scan them one by one."
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "lütfen",
+        "pronunciation": {
+          "faReading": "لوْتفِن",
+          "ipa": "/lytfen/"
+        },
+        "meaning": {
+          "fa": "لطفاً",
+          "en": "please"
+        },
+        "example": {
+          "text": "Tabii, lütfen banda koyun, tek tek okutacağım.",
+          "translation": {
+            "fa": "البته؛ لطفاً روی نوار بگذارید؛ تک‌تک اسکن می‌کنم.",
+            "en": "Of course; please put them on the belt; I will scan them one by one."
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "banda",
+        "pronunciation": {
+          "faReading": "باندا",
+          "ipa": "/banda/"
+        },
+        "meaning": {
+          "fa": "روی نوار صندوق",
+          "en": "on the checkout belt (dative)"
+        },
+        "example": {
+          "text": "Tabii, lütfen banda koyun, tek tek okutacağım.",
+          "translation": {
+            "fa": "البته؛ لطفاً روی نوار بگذارید؛ تک‌تک اسکن می‌کنم.",
+            "en": "Of course; please put them on the belt; I will scan them one by one."
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "koyun",
+        "pronunciation": {
+          "faReading": "کُیون",
+          "ipa": "/kojun/"
+        },
+        "meaning": {
+          "fa": "بگذارید",
+          "en": "put (polite imperative)"
+        },
+        "example": {
+          "text": "Tabii, lütfen banda koyun, tek tek okutacağım.",
+          "translation": {
+            "fa": "البته؛ لطفاً روی نوار بگذارید؛ تک‌تک اسکن می‌کنم.",
+            "en": "Of course; please put them on the belt; I will scan them one by one."
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "tek",
+        "pronunciation": {
+          "faReading": "تِک",
+          "ipa": "/tek/"
+        },
+        "meaning": {
+          "fa": "تک؛ با تکرار: تک‌تک",
+          "en": "one; repeated: one by one"
+        },
+        "example": {
+          "text": "Tabii, lütfen banda koyun, tek tek okutacağım.",
+          "translation": {
+            "fa": "البته؛ لطفاً روی نوار بگذارید؛ تک‌تک اسکن می‌کنم.",
+            "en": "Of course; please put them on the belt; I will scan them one by one."
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "okutacağım",
+        "pronunciation": {
+          "faReading": "اُکوتاجااِم",
+          "ipa": "/okutadʒaɯm/"
+        },
+        "meaning": {
+          "fa": "اسکن خواهم کرد؛ می‌دهم دستگاه بخواند",
+          "en": "I will scan (have the machine read)"
+        },
+        "example": {
+          "text": "Tabii, lütfen banda koyun, tek tek okutacağım.",
+          "translation": {
+            "fa": "البته؛ لطفاً روی نوار بگذارید؛ تک‌تک اسکن می‌کنم.",
+            "en": "Of course; please put them on the belt; I will scan them one by one."
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "sekiz",
+        "pronunciation": {
+          "faReading": "سِکیز",
+          "ipa": "/sekiz/"
+        },
+        "meaning": {
+          "fa": "هشت",
+          "en": "eight"
+        },
+        "example": {
+          "text": "Sekiz ürün var, ikisi indirimde.",
+          "translation": {
+            "fa": "هشت کالا هست؛ دوتایش تخفیف دارد.",
+            "en": "There are eight items; two are discounted."
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "ürün",
+        "pronunciation": {
+          "faReading": "وْروْن",
+          "ipa": "/yɾyn/"
+        },
+        "meaning": {
+          "fa": "محصول",
+          "en": "product"
+        },
+        "example": {
+          "text": "Sekiz ürün var, ikisi indirimde.",
+          "translation": {
+            "fa": "هشت کالا هست؛ دوتایش تخفیف دارد.",
+            "en": "There are eight items; two are discounted."
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "var",
+        "pronunciation": {
+          "faReading": "وار",
+          "ipa": "/vaɾ/"
+        },
+        "meaning": {
+          "fa": "هست؛ وجود دارد",
+          "en": "there is; have"
+        },
+        "example": {
+          "text": "Sekiz ürün var, ikisi indirimde.",
+          "translation": {
+            "fa": "هشت کالا هست؛ دوتایش تخفیف دارد.",
+            "en": "There are eight items; two are discounted."
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "ikisi",
+        "pronunciation": {
+          "faReading": "یکیسی",
+          "ipa": "/ikisi/"
+        },
+        "meaning": {
+          "fa": "دوتا از آنها",
+          "en": "two of them"
+        },
+        "example": {
+          "text": "Sekiz ürün var, ikisi indirimde.",
+          "translation": {
+            "fa": "هشت کالا هست؛ دوتایش تخفیف دارد.",
+            "en": "There are eight items; two are discounted."
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "indirimde",
+        "pronunciation": {
+          "faReading": "یندیریمدِ",
+          "ipa": "/indiɾimde/"
+        },
+        "meaning": {
+          "fa": "دارای تخفیف",
+          "en": "on sale"
+        },
+        "example": {
+          "text": "Sekiz ürün var, ikisi indirimde.",
+          "translation": {
+            "fa": "هشت کالا هست؛ دوتایش تخفیف دارد.",
+            "en": "There are eight items; two are discounted."
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "evet",
+        "pronunciation": {
+          "faReading": "اِوِت",
+          "ipa": "/evet/"
+        },
+        "meaning": {
+          "fa": "بله",
+          "en": "yes"
+        },
+        "example": {
+          "text": "Evet, indirim ekranda görünüyor, uygulandı.",
+          "translation": {
+            "fa": "بله؛ تخفیف روی صفحه دیده می‌شود و اعمال شده است.",
+            "en": "Yes; the discount is showing on the screen and has been applied."
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "indirim",
+        "pronunciation": {
+          "faReading": "یندیریم",
+          "ipa": "/indiɾim/"
+        },
+        "meaning": {
+          "fa": "تخفیف",
+          "en": "discount"
+        },
+        "example": {
+          "text": "Evet, indirim ekranda görünüyor, uygulandı.",
+          "translation": {
+            "fa": "بله؛ تخفیف روی صفحه دیده می‌شود و اعمال شده است.",
+            "en": "Yes; the discount is showing on the screen and has been applied."
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "ekranda",
+        "pronunciation": {
+          "faReading": "اِکراندا",
+          "ipa": "/ekɾanda/"
+        },
+        "meaning": {
+          "fa": "روی صفحه",
+          "en": "on the screen"
+        },
+        "example": {
+          "text": "Evet, indirim ekranda görünüyor, uygulandı.",
+          "translation": {
+            "fa": "بله؛ تخفیف روی صفحه دیده می‌شود و اعمال شده است.",
+            "en": "Yes; the discount is showing on the screen and has been applied."
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "görünüyor",
+        "pronunciation": {
+          "faReading": "گؤروْنوْیُر",
+          "ipa": "/ɡøɾynyjoɾ/"
+        },
+        "meaning": {
+          "fa": "به نظر می‌رسد",
+          "en": "looks; seems"
+        },
+        "example": {
+          "text": "Evet, indirim ekranda görünüyor, uygulandı.",
+          "translation": {
+            "fa": "بله؛ تخفیف روی صفحه دیده می‌شود و اعمال شده است.",
+            "en": "Yes; the discount is showing on the screen and has been applied."
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "uygulandı",
+        "pronunciation": {
+          "faReading": "ویگولانداِ",
+          "ipa": "/ujɡulandɯ/"
+        },
+        "meaning": {
+          "fa": "اعمال شد",
+          "en": "has been applied"
+        },
+        "example": {
+          "text": "Evet, indirim ekranda görünüyor, uygulandı.",
+          "translation": {
+            "fa": "بله؛ تخفیف روی صفحه دیده می‌شود و اعمال شده است.",
+            "en": "Yes; the discount is showing on the screen and has been applied."
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "kartla",
+        "pronunciation": {
+          "faReading": "کارتلا",
+          "ipa": "/kaɾtla/"
+        },
+        "meaning": {
+          "fa": "با کارت",
+          "en": "by card"
+        },
+        "example": {
+          "text": "Kartla ödeme yapabilir miyim?",
+          "translation": {
+            "fa": "می‌توانم با کارت پرداخت کنم؟",
+            "en": "May I pay by card?"
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "ödeme",
+        "pronunciation": {
+          "faReading": "ؤدِمِ",
+          "ipa": "/ødeme/"
+        },
+        "meaning": {
+          "fa": "پرداخت",
+          "en": "payment"
+        },
+        "example": {
+          "text": "Kartla ödeme yapabilir miyim?",
+          "translation": {
+            "fa": "می‌توانم با کارت پرداخت کنم؟",
+            "en": "May I pay by card?"
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "yapabilir",
+        "pronunciation": {
+          "faReading": "یاپابیلیر",
+          "ipa": "/japabiliɾ/"
+        },
+        "meaning": {
+          "fa": "می‌تواند انجام بدهد",
+          "en": "can do"
+        },
+        "example": {
+          "text": "Kartla ödeme yapabilir miyim?",
+          "translation": {
+            "fa": "می‌توانم با کارت پرداخت کنم؟",
+            "en": "May I pay by card?"
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "isterseniz",
+        "pronunciation": {
+          "faReading": "یستِرسِنیز",
+          "ipa": "/isteɾseniz/"
+        },
+        "meaning": {
+          "fa": "اگر بخواهید",
+          "en": "if you would like"
+        },
+        "example": {
+          "text": "Evet, isterseniz nakit de ödeyebilirsiniz.",
+          "translation": {
+            "fa": "بله؛ اگر بخواهید نقد هم می‌توانید بپردازید.",
+            "en": "Yes; you can also pay cash if you prefer."
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "nakit",
+        "pronunciation": {
+          "faReading": "ناکیت",
+          "ipa": "/nakit/"
+        },
+        "meaning": {
+          "fa": "نقد",
+          "en": "cash"
+        },
+        "example": {
+          "text": "Evet, isterseniz nakit de ödeyebilirsiniz.",
+          "translation": {
+            "fa": "بله؛ اگر بخواهید نقد هم می‌توانید بپردازید.",
+            "en": "Yes; you can also pay cash if you prefer."
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "de",
+        "pronunciation": {
+          "faReading": "دِ",
+          "ipa": "/de/"
+        },
+        "meaning": {
+          "fa": "هم؛ نیز",
+          "en": "also; too"
+        },
+        "example": {
+          "text": "Evet, isterseniz nakit de ödeyebilirsiniz.",
+          "translation": {
+            "fa": "بله؛ اگر بخواهید نقد هم می‌توانید بپردازید.",
+            "en": "Yes; you can also pay cash if you prefer."
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "ödeyebilirsiniz",
+        "pronunciation": {
+          "faReading": "ؤدِیِبیلیرسینیز",
+          "ipa": "/ødejebiliɾsiniz/"
+        },
+        "meaning": {
+          "fa": "می‌توانید بپردازید",
+          "en": "you can pay (polite)"
+        },
+        "example": {
+          "text": "Evet, isterseniz nakit de ödeyebilirsiniz.",
+          "translation": {
+            "fa": "بله؛ اگر بخواهید نقد هم می‌توانید بپردازید.",
+            "en": "Yes; you can also pay cash if you prefer."
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "ödeyeceğim",
+        "pronunciation": {
+          "faReading": "ؤدِیِجِژیم",
+          "ipa": "/ødejedʒeʒim/"
+        },
+        "meaning": {
+          "fa": "خواهم پرداخت",
+          "en": "I will pay"
+        },
+        "example": {
+          "text": "Kartla ödeyeceğim, indirimden sonra toplam ne kadar?",
+          "translation": {
+            "fa": "با کارت می‌پردازم؛ پس از تخفیف جمعش چقدر است؟",
+            "en": "I will pay by card; what is the total after the discount?"
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "indirimden",
+        "pronunciation": {
+          "faReading": "یندیریمدِن",
+          "ipa": "/indiɾimden/"
+        },
+        "meaning": {
+          "fa": "از تخفیف؛ با sonra: پس از تخفیف",
+          "en": "discount (with sonra: after discount)"
+        },
+        "example": {
+          "text": "Kartla ödeyeceğim, indirimden sonra toplam ne kadar?",
+          "translation": {
+            "fa": "با کارت می‌پردازم؛ پس از تخفیف جمعش چقدر است؟",
+            "en": "I will pay by card; what is the total after the discount?"
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "sonra",
+        "pronunciation": {
+          "faReading": "سُنرا",
+          "ipa": "/sonɾa/"
+        },
+        "meaning": {
+          "fa": "پس از",
+          "en": "after"
+        },
+        "example": {
+          "text": "Kartla ödeyeceğim, indirimden sonra toplam ne kadar?",
+          "translation": {
+            "fa": "با کارت می‌پردازم؛ پس از تخفیف جمعش چقدر است؟",
+            "en": "I will pay by card; what is the total after the discount?"
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "toplam",
+        "pronunciation": {
+          "faReading": "تُپلام",
+          "ipa": "/toplam/"
+        },
+        "meaning": {
+          "fa": "کل؛ مجموع",
+          "en": "total"
+        },
+        "example": {
+          "text": "Kartla ödeyeceğim, indirimden sonra toplam ne kadar?",
+          "translation": {
+            "fa": "با کارت می‌پردازم؛ پس از تخفیف جمعش چقدر است؟",
+            "en": "I will pay by card; what is the total after the discount?"
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "ne",
+        "pronunciation": {
+          "faReading": "نِ",
+          "ipa": "/ne/"
+        },
+        "meaning": {
+          "fa": "چه",
+          "en": "what"
+        },
+        "example": {
+          "text": "Kartla ödeyeceğim, indirimden sonra toplam ne kadar?",
+          "translation": {
+            "fa": "با کارت می‌پردازم؛ پس از تخفیف جمعش چقدر است؟",
+            "en": "I will pay by card; what is the total after the discount?"
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "kadar",
+        "pronunciation": {
+          "faReading": "کادار",
+          "ipa": "/kadaɾ/"
+        },
+        "meaning": {
+          "fa": "تا؛ در ne kadar: چقدر",
+          "en": "up to; with ne: how much or how long"
+        },
+        "example": {
+          "text": "Kartla ödeyeceğim, indirimden sonra toplam ne kadar?",
+          "translation": {
+            "fa": "با کارت می‌پردازم؛ پس از تخفیف جمعش چقدر است؟",
+            "en": "I will pay by card; what is the total after the discount?"
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "on",
+        "pronunciation": {
+          "faReading": "اُن",
+          "ipa": "/on/"
+        },
+        "meaning": {
+          "fa": "ده",
+          "en": "ten"
+        },
+        "example": {
+          "text": "On iki avro, ödeme tamamlanınca fişinizi vereceğim.",
+          "translation": {
+            "fa": "دوازده یورو؛ وقتی پرداخت کامل شد رسیدتان را می‌دهم.",
+            "en": "Twelve euros; I will give you the receipt once payment is complete."
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "iki",
+        "pronunciation": {
+          "faReading": "یکی",
+          "ipa": "/iki/"
+        },
+        "meaning": {
+          "fa": "دو",
+          "en": "two"
+        },
+        "example": {
+          "text": "On iki avro, ödeme tamamlanınca fişinizi vereceğim.",
+          "translation": {
+            "fa": "دوازده یورو؛ وقتی پرداخت کامل شد رسیدتان را می‌دهم.",
+            "en": "Twelve euros; I will give you the receipt once payment is complete."
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "avro",
+        "pronunciation": {
+          "faReading": "اَورُ",
+          "ipa": "/avɾo/"
+        },
+        "meaning": {
+          "fa": "یورو",
+          "en": "euros"
+        },
+        "example": {
+          "text": "On iki avro, ödeme tamamlanınca fişinizi vereceğim.",
+          "translation": {
+            "fa": "دوازده یورو؛ وقتی پرداخت کامل شد رسیدتان را می‌دهم.",
+            "en": "Twelve euros; I will give you the receipt once payment is complete."
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "tamamlanınca",
+        "pronunciation": {
+          "faReading": "تاماملاناِنجا",
+          "ipa": "/tamamlanɯndʒa/"
+        },
+        "meaning": {
+          "fa": "وقتی کامل شد",
+          "en": "once it is complete"
+        },
+        "example": {
+          "text": "On iki avro, ödeme tamamlanınca fişinizi vereceğim.",
+          "translation": {
+            "fa": "دوازده یورو؛ وقتی پرداخت کامل شد رسیدتان را می‌دهم.",
+            "en": "Twelve euros; I will give you the receipt once payment is complete."
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "fişinizi",
+        "pronunciation": {
+          "faReading": "فیشینیزی",
+          "ipa": "/fiʃinizi/"
+        },
+        "meaning": {
+          "fa": "رسیدتان را",
+          "en": "your receipt (object)"
+        },
+        "example": {
+          "text": "On iki avro, ödeme tamamlanınca fişinizi vereceğim.",
+          "translation": {
+            "fa": "دوازده یورو؛ وقتی پرداخت کامل شد رسیدتان را می‌دهم.",
+            "en": "Twelve euros; I will give you the receipt once payment is complete."
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "vereceğim",
+        "pronunciation": {
+          "faReading": "وِرِجِژیم",
+          "ipa": "/veɾedʒeʒim/"
+        },
+        "meaning": {
+          "fa": "خواهم داد",
+          "en": "I will give"
+        },
+        "example": {
+          "text": "On iki avro, ödeme tamamlanınca fişinizi vereceğim.",
+          "translation": {
+            "fa": "دوازده یورو؛ وقتی پرداخت کامل شد رسیدتان را می‌دهم.",
+            "en": "Twelve euros; I will give you the receipt once payment is complete."
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "tamam",
+        "pronunciation": {
+          "faReading": "تامام",
+          "ipa": "/tamam/"
+        },
+        "meaning": {
+          "fa": "تمام؛ کامل‌شده",
+          "en": "complete"
+        },
+        "example": {
+          "text": "Ödeme tamam, fişi de aldım, beklettiğim için özür dilerim.",
+          "translation": {
+            "fa": "پرداخت انجام شد؛ رسید را هم گرفتم؛ ببخشید که معطلتان کردم.",
+            "en": "Payment is complete and I have the receipt; sorry for keeping you waiting."
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "fişi",
+        "pronunciation": {
+          "faReading": "فیشی",
+          "ipa": "/fiʃi/"
+        },
+        "meaning": {
+          "fa": "رسید را",
+          "en": "the receipt (object)"
+        },
+        "example": {
+          "text": "Ödeme tamam, fişi de aldım, beklettiğim için özür dilerim.",
+          "translation": {
+            "fa": "پرداخت انجام شد؛ رسید را هم گرفتم؛ ببخشید که معطلتان کردم.",
+            "en": "Payment is complete and I have the receipt; sorry for keeping you waiting."
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "aldım",
+        "pronunciation": {
+          "faReading": "الداِم",
+          "ipa": "/aldɯm/"
+        },
+        "meaning": {
+          "fa": "گرفتم",
+          "en": "I have taken; I received"
+        },
+        "example": {
+          "text": "Ödeme tamam, fişi de aldım, beklettiğim için özür dilerim.",
+          "translation": {
+            "fa": "پرداخت انجام شد؛ رسید را هم گرفتم؛ ببخشید که معطلتان کردم.",
+            "en": "Payment is complete and I have the receipt; sorry for keeping you waiting."
+          }
+        }
+      },
+      {
+        "id": "w044",
+        "text": "beklettiğim",
+        "pronunciation": {
+          "faReading": "بِکلِتتی:م",
+          "ipa": "/beklettiːm/"
+        },
+        "meaning": {
+          "fa": "معطل‌کردنِ من",
+          "en": "my keeping someone waiting"
+        },
+        "example": {
+          "text": "Ödeme tamam, fişi de aldım, beklettiğim için özür dilerim.",
+          "translation": {
+            "fa": "پرداخت انجام شد؛ رسید را هم گرفتم؛ ببخشید که معطلتان کردم.",
+            "en": "Payment is complete and I have the receipt; sorry for keeping you waiting."
+          }
+        }
+      },
+      {
+        "id": "w045",
+        "text": "için",
+        "pronunciation": {
+          "faReading": "یچین",
+          "ipa": "/itʃin/"
+        },
+        "meaning": {
+          "fa": "برای؛ به‌خاطر",
+          "en": "for; because of"
+        },
+        "example": {
+          "text": "Ödeme tamam, fişi de aldım, beklettiğim için özür dilerim.",
+          "translation": {
+            "fa": "پرداخت انجام شد؛ رسید را هم گرفتم؛ ببخشید که معطلتان کردم.",
+            "en": "Payment is complete and I have the receipt; sorry for keeping you waiting."
+          }
+        }
+      },
+      {
+        "id": "w046",
+        "text": "özür",
+        "pronunciation": {
+          "faReading": "ؤزوْر",
+          "ipa": "/øzyɾ/"
+        },
+        "meaning": {
+          "fa": "عذرخواهی؛ همراه dilemek",
+          "en": "apology (with dilemek)"
+        },
+        "example": {
+          "text": "Ödeme tamam, fişi de aldım, beklettiğim için özür dilerim.",
+          "translation": {
+            "fa": "پرداخت انجام شد؛ رسید را هم گرفتم؛ ببخشید که معطلتان کردم.",
+            "en": "Payment is complete and I have the receipt; sorry for keeping you waiting."
+          }
+        }
+      },
+      {
+        "id": "w047",
+        "text": "dilerim",
+        "pronunciation": {
+          "faReading": "دیلِریم",
+          "ipa": "/dileɾim/"
+        },
+        "meaning": {
+          "fa": "می‌خواهم؛ در Özür dilerim: عذر می‌خواهم",
+          "en": "I ask; with özür: I apologize"
+        },
+        "example": {
+          "text": "Ödeme tamam, fişi de aldım, beklettiğim için özür dilerim.",
+          "translation": {
+            "fa": "پرداخت انجام شد؛ رسید را هم گرفتم؛ ببخشید که معطلتان کردم.",
+            "en": "Payment is complete and I have the receipt; sorry for keeping you waiting."
+          }
+        }
+      },
+      {
+        "id": "w048",
+        "text": "sorun",
+        "pronunciation": {
+          "faReading": "سُرون",
+          "ipa": "/soɾun/"
+        },
+        "meaning": {
+          "fa": "مشکل",
+          "en": "problem"
+        },
+        "example": {
+          "text": "Sorun değil, alışverişiniz için teşekkürler, iyi günler.",
+          "translation": {
+            "fa": "مشکلی نیست؛ از خریدتان ممنون، روز خوبی داشته باشید.",
+            "en": "No problem; thank you for shopping with us; have a good day."
+          }
+        }
+      },
+      {
+        "id": "w049",
+        "text": "değil",
+        "pronunciation": {
+          "faReading": "دِییل",
+          "ipa": "/dejil/"
+        },
+        "meaning": {
+          "fa": "نیست",
+          "en": "not"
+        },
+        "example": {
+          "text": "Sorun değil, alışverişiniz için teşekkürler, iyi günler.",
+          "translation": {
+            "fa": "مشکلی نیست؛ از خریدتان ممنون، روز خوبی داشته باشید.",
+            "en": "No problem; thank you for shopping with us; have a good day."
+          }
+        }
+      },
+      {
+        "id": "w050",
+        "text": "alışverişiniz",
+        "pronunciation": {
+          "faReading": "الاِشوِریشینیز",
+          "ipa": "/alɯʃveɾiʃiniz/"
+        },
+        "meaning": {
+          "fa": "خرید شما",
+          "en": "your shopping"
+        },
+        "example": {
+          "text": "Sorun değil, alışverişiniz için teşekkürler, iyi günler.",
+          "translation": {
+            "fa": "مشکلی نیست؛ از خریدتان ممنون، روز خوبی داشته باشید.",
+            "en": "No problem; thank you for shopping with us; have a good day."
+          }
+        }
+      },
+      {
+        "id": "w051",
+        "text": "teşekkürler",
+        "pronunciation": {
+          "faReading": "تِشِکّوْرلِر",
+          "ipa": "/teʃekkyɾleɾ/"
+        },
+        "meaning": {
+          "fa": "ممنون",
+          "en": "thanks"
+        },
+        "example": {
+          "text": "Sorun değil, alışverişiniz için teşekkürler, iyi günler.",
+          "translation": {
+            "fa": "مشکلی نیست؛ از خریدتان ممنون، روز خوبی داشته باشید.",
+            "en": "No problem; thank you for shopping with us; have a good day."
+          }
+        }
+      },
+      {
+        "id": "w052",
+        "text": "iyi",
+        "pronunciation": {
+          "faReading": "ای‌یی",
+          "ipa": "/iji/"
+        },
+        "meaning": {
+          "fa": "خوب",
+          "en": "good"
+        },
+        "example": {
+          "text": "Sorun değil, alışverişiniz için teşekkürler, iyi günler.",
+          "translation": {
+            "fa": "مشکلی نیست؛ از خریدتان ممنون، روز خوبی داشته باشید.",
+            "en": "No problem; thank you for shopping with us; have a good day."
+          }
+        }
+      },
+      {
+        "id": "w053",
+        "text": "günler",
+        "pronunciation": {
+          "faReading": "گوْنلِر",
+          "ipa": "/ɡynleɾ/"
+        },
+        "meaning": {
+          "fa": "روزها؛ در احوالپرسی",
+          "en": "days (in a greeting)"
+        },
+        "example": {
+          "text": "Sorun değil, alışverişiniz için teşekkürler, iyi günler.",
+          "translation": {
+            "fa": "مشکلی نیست؛ از خریدتان ممنون، روز خوبی داشته باشید.",
+            "en": "No problem; thank you for shopping with us; have a good day."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "اجازه برای گذاشتن کالا",
+          "en": "Asking permission to put items down"
+        },
+        "explanation": {
+          "fa": "buraya مقصد است و koyabilir miyim درخواست اجازهٔ اول‌شخص. پاسخ روی banda تأکید می‌کند، یعنی نوار صندوق نه میز معمولی.",
+          "en": "Buraya marks destination and koyabilir miyim asks first-person permission. The reply specifies banda, the checkout belt rather than an ordinary table."
+        },
+        "example": {
+          "text": "Merhaba, ürünleri buraya koyabilir miyim?",
+          "translation": {
+            "fa": "سلام؛ می‌توانم کالاها را اینجا بگذارم؟",
+            "en": "Hello; may I put the items here?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: مکان جهتی + امکان پرسشی",
+          "en": "Use: مکان جهتی + امکان پرسشی"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "buraya koyabilir miyim"
+                },
+                {
+                  "text": "مکان جهتی + امکان پرسشی"
+                },
+                {
+                  "fa": "می‌توانم اینجا بگذارم؟",
+                  "en": "May I put them here?"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "اسکن تک‌تک کالاها",
+          "en": "Scanning items one by one"
+        },
+        "explanation": {
+          "fa": "okutmak یعنی به دستگاه دادن تا بخواند، در صندوق اسکن‌کردن. تک‌تک روش پردازش است و تعداد هشت کالا در نوبت بعد می‌آید.",
+          "en": "Okutmak means having something read by a device, here scanning. Tek tek gives the method; the eight-item count follows in the next turn."
+        },
+        "example": {
+          "text": "Tabii, lütfen banda koyun, tek tek okutacağım.",
+          "translation": {
+            "fa": "البته؛ لطفاً روی نوار بگذارید؛ تک‌تک اسکن می‌کنم.",
+            "en": "Of course; please put them on the belt; I will scan them one by one."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: tek tek + فعل سببی آینده",
+          "en": "Use: tek tek + فعل سببی آینده"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "tek tek okutacağım"
+                },
+                {
+                  "text": "tek tek + فعل سببی آینده"
+                },
+                {
+                  "fa": "تک‌تک اسکن می‌کنم",
+                  "en": "I will scan them one by one"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "تعداد کالای تخفیف‌دار",
+          "en": "Counting discounted items"
+        },
+        "explanation": {
+          "fa": "ikisi به دو مورد از هشت کالا برمی‌گردد. indirimde وضعیت فروش است و نرخ تخفیف یا قیمت تک‌قلم مشخص نشده.",
+          "en": "İkisi refers to two of the eight items. İndirimde marks sale status; neither discount percentage nor individual price is given."
+        },
+        "example": {
+          "text": "Sekiz ürün var, ikisi indirimde.",
+          "translation": {
+            "fa": "هشت کالا هست؛ دوتایش تخفیف دارد.",
+            "en": "There are eight items; two are discounted."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: عدد ملکی + indirimde",
+          "en": "Use: عدد ملکی + indirimde"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "ikisi indirimde"
+                },
+                {
+                  "text": "عدد ملکی + indirimde"
+                },
+                {
+                  "fa": "دوتایش تخفیف دارد",
+                  "en": "Two of them are discounted"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "اعمال تخفیف",
+          "en": "Discount applied"
+        },
+        "explanation": {
+          "fa": "uygulandı مجهولِ اعمال‌کردن است. جمع دوازده یورو در ادامه پس از همین تخفیف است، نه پیش از آن.",
+          "en": "Uygulandı is passive applied. The later twelve-euro total is after this discount, not before it."
+        },
+        "example": {
+          "text": "Evet, indirim ekranda görünüyor, uygulandı.",
+          "translation": {
+            "fa": "بله؛ تخفیف روی صفحه دیده می‌شود و اعمال شده است.",
+            "en": "Yes; the discount is showing on the screen and has been applied."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: گزارش نمایش + مجهول گذشته",
+          "en": "Use: گزارش نمایش + مجهول گذشته"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "indirim ekranda görünüyor, uygulandı"
+                },
+                {
+                  "text": "گزارش نمایش + مجهول گذشته"
+                },
+                {
+                  "fa": "تخفیف دیده می‌شود و اعمال شد",
+                  "en": "The discount shows and has been applied"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "پس از کامل‌شدن پرداخت",
+          "en": "Once payment is complete"
+        },
+        "explanation": {
+          "fa": "قید زمانی ترتیب پرداخت و رسید را روشن می‌کند. در نوبت بعد مشتری هم تکمیل پرداخت و هم گرفتن رسید را گزارش می‌کند.",
+          "en": "The time clause orders payment before the receipt. The customer then reports both payment completion and receipt collection."
+        },
+        "example": {
+          "text": "On iki avro, ödeme tamamlanınca fişinizi vereceğim.",
+          "translation": {
+            "fa": "دوازده یورو؛ وقتی پرداخت کامل شد رسیدتان را می‌دهم.",
+            "en": "Twelve euros; I will give you the receipt once payment is complete."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: فعل -ınca",
+          "en": "Use: فعل -ınca"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "ödeme tamamlanınca"
+                },
+                {
+                  "text": "فعل -ınca"
+                },
+                {
+                  "fa": "وقتی پرداخت کامل شد",
+                  "en": "Once payment is complete"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "buraya koyabilir miyim",
+        "pronunciation": {
+          "faReading": "بورایا کُیابیلیر میییم",
+          "ipa": "/buɾaja kojabiliɾ mijim/"
+        },
+        "meaning": {
+          "fa": "می‌توانم اینجا بگذارم؟",
+          "en": "May I put them here?"
+        },
+        "context": {
+          "fa": "درخواست اجازه در صندوق.",
+          "en": "Asks permission at the checkout."
+        },
+        "example": {
+          "text": "Merhaba, ürünleri buraya koyabilir miyim?",
+          "translation": {
+            "fa": "سلام؛ می‌توانم کالاها را اینجا بگذارم؟",
+            "en": "Hello; may I put the items here?"
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "lütfen banda koyun",
+        "pronunciation": {
+          "faReading": "لوْتفِن باندا کُیون",
+          "ipa": "/lytfen banda kojun/"
+        },
+        "meaning": {
+          "fa": "لطفاً روی نوار بگذارید",
+          "en": "Please put them on the belt"
+        },
+        "context": {
+          "fa": "درخواست صندوق‌دار.",
+          "en": "The cashier’s request."
+        },
+        "example": {
+          "text": "Tabii, lütfen banda koyun, tek tek okutacağım.",
+          "translation": {
+            "fa": "البته؛ لطفاً روی نوار بگذارید؛ تک‌تک اسکن می‌کنم.",
+            "en": "Of course; please put them on the belt; I will scan them one by one."
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "ikisi indirimde",
+        "pronunciation": {
+          "faReading": "یکیسی یندیریمدِ",
+          "ipa": "/ikisi indiɾimde/"
+        },
+        "meaning": {
+          "fa": "دوتایش تخفیف دارد",
+          "en": "Two of them are on sale"
+        },
+        "context": {
+          "fa": "دو مورد از هشت کالا.",
+          "en": "Two of the eight items."
+        },
+        "example": {
+          "text": "Sekiz ürün var, ikisi indirimde.",
+          "translation": {
+            "fa": "هشت کالا هست؛ دوتایش تخفیف دارد.",
+            "en": "There are eight items; two are discounted."
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "indirimden sonra toplam ne kadar",
+        "pronunciation": {
+          "faReading": "یندیریمدِن سُنرا تُپلام نِ کادار",
+          "ipa": "/indiɾimden sonɾa toplam ne kadaɾ/"
+        },
+        "meaning": {
+          "fa": "پس از تخفیف جمعش چقدر است؟",
+          "en": "What is the total after the discount?"
+        },
+        "context": {
+          "fa": "جمع پس از اعمال تخفیف.",
+          "en": "The discounted total."
+        },
+        "example": {
+          "text": "Kartla ödeyeceğim, indirimden sonra toplam ne kadar?",
+          "translation": {
+            "fa": "با کارت می‌پردازم؛ پس از تخفیف جمعش چقدر است؟",
+            "en": "I will pay by card; what is the total after the discount?"
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "ödeme tamamlanınca",
+        "pronunciation": {
+          "faReading": "ؤدِمِ تاماملاناِنجا",
+          "ipa": "/ødeme tamamlanɯndʒa/"
+        },
+        "meaning": {
+          "fa": "وقتی پرداخت کامل شد",
+          "en": "Once payment is complete"
+        },
+        "context": {
+          "fa": "مرحلهٔ پیش از رسید.",
+          "en": "The step before the receipt."
+        },
+        "example": {
+          "text": "On iki avro, ödeme tamamlanınca fişinizi vereceğim.",
+          "translation": {
+            "fa": "دوازده یورو؛ وقتی پرداخت کامل شد رسیدتان را می‌دهم.",
+            "en": "Twelve euros; I will give you the receipt once payment is complete."
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "beklettiğim için özür dilerim",
+        "pronunciation": {
+          "faReading": "بِکلِتتی:م یچین ؤزوْر دیلِریم",
+          "ipa": "/beklettiːm itʃin øzyɾ dileɾim/"
+        },
+        "meaning": {
+          "fa": "ببخشید که معطلتان کردم",
+          "en": "Sorry for keeping you waiting"
+        },
+        "context": {
+          "fa": "عذرخواهی بابت انتظار دیگری.",
+          "en": "Apologizes for another person’s wait."
+        },
+        "example": {
+          "text": "Ödeme tamam, fişi de aldım, beklettiğim için özür dilerim.",
+          "translation": {
+            "fa": "پرداخت انجام شد؛ رسید را هم گرفتم؛ ببخشید که معطلتان کردم.",
+            "en": "Payment is complete and I have the receipt; sorry for keeping you waiting."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "در صندوق چه اتفاقی می‌افتد؟",
+          "en": "What happens at checkout?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "کالاها پس داده می‌شوند",
+              "en": "Items are returned"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "کالاها اسکن و تخفیف بررسی می‌شود، سپس پرداخت انجام می‌شود",
+              "en": "Items are scanned, the discount checked, and payment completed"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "رزرو نان فردا",
+              "en": "Bread is reserved for tomorrow"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "گفت‌وگو از نوار صندوق به تخفیف، پرداخت و رسید می‌رسد.",
+          "en": "The exchange moves from the belt to discount, payment, and receipt."
+        },
+        "evidenceTurnIds": [
+          "t01",
+          "t02",
+          "t04",
+          "t09"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "چند کالا هست و چند تا تخفیف دارد؟",
+          "en": "How many items are there and how many are discounted?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "دو کالا، هشت تخفیف",
+              "en": "Two items, eight discounts"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "ده کالا، هیچ تخفیف",
+              "en": "Ten items, none discounted"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "هشت کالا، دوتا تخفیف‌دار",
+              "en": "Eight items, two discounted"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "Sekiz محصول کل و ikisi زیرمجموعهٔ دو مورد است.",
+          "en": "Sekiz is the total and ikisi a subset of two."
+        },
+        "evidenceTurnIds": [
+          "t03"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "جمع پس از تخفیف چقدر است؟",
+          "en": "What is the total after the discount?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "دوازده یورو",
+              "en": "Twelve euros"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "دو یورو",
+              "en": "Two euros"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "هشت یورو",
+              "en": "Eight euros"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "تخفیف اعمال شده و پاسخ On iki avro به سؤال پس از تخفیف است.",
+          "en": "The discount is applied; On iki avro answers the after-discount question."
+        },
+        "evidenceTurnIds": [
+          "t04",
+          "t07",
+          "t08"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "مشتری کدام روش پرداخت را انتخاب می‌کند؟",
+          "en": "Which payment method does the customer choose?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "هیچ پرداختی نمی‌کند",
+              "en": "No payment"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "کارت",
+              "en": "Card"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "نقد",
+              "en": "Cash"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "نقد هم پذیرفته می‌شود اما انتخاب Kartla ödeyeceğim است.",
+          "en": "Cash is also accepted, but the choice is Kartla ödeyeceğim."
+        },
+        "evidenceTurnIds": [
+          "t05",
+          "t06",
+          "t07"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "آیا رسید پیش از کامل‌شدن پرداخت وعده داده شده؟",
+          "en": "Is the receipt promised before payment is complete?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "بله؛ پیش از اسکن",
+              "en": "Yes; before scanning"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "بله؛ به جای پرداخت",
+              "en": "Yes; instead of payment"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "نه؛ پس از تکمیل پرداخت و در پایان دریافت‌شده است",
+              "en": "No; it follows completed payment and is received by the end"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "tamamlanınca ترتیب را مشخص و مشتری گرفتن رسید را تأیید می‌کند.",
+          "en": "Tamamlanınca sets the order and the customer confirms receiving it."
+        },
+        "evidenceTurnIds": [
+          "t08",
+          "t09"
+        ]
+      }
+    ]
+  }
+}

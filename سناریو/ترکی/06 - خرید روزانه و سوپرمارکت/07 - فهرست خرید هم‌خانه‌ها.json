@@ -1,0 +1,2718 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "tr-t06-s07",
+  "categoryId": "grocery-and-daily-shopping",
+  "targetLanguage": "tr",
+  "locale": "tr-TR",
+  "level": "A2",
+  "title": {
+    "fa": "فهرست خرید هم‌خانه‌ها",
+    "en": "Roommates’ Shopping List"
+  },
+  "objective": {
+    "fa": "فهرست خرید و شرط اضافه‌کردن آب‌پرتقال را دنبال کن.",
+    "en": "Follow a shopping list and the condition for adding orange juice."
+  },
+  "speakers": [
+    {
+      "id": "hossein",
+      "name": "Hossein",
+      "gender": "man"
+    },
+    {
+      "id": "mina",
+      "name": "Mina",
+      "gender": "woman"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "hossein",
+      "text": "Ev için alışveriş listesi yapalım, ne gerekiyor?",
+      "translation": {
+        "fa": "برای خانه فهرست خرید بنویسیم؛ چه لازم داریم؟",
+        "en": "Let us make a shopping list for home; what do we need?"
+      },
+      "tokens": [
+        {
+          "surface": "Ev",
+          "gloss": {
+            "fa": "خانه",
+            "en": "home"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "alışveriş",
+          "gloss": {
+            "fa": "خرید",
+            "en": "shopping"
+          }
+        },
+        {
+          "surface": "listesi",
+          "gloss": {
+            "fa": "فهرست؛ در ترکیب خرید",
+            "en": "list (compound form)"
+          }
+        },
+        {
+          "surface": "yapalım,",
+          "gloss": {
+            "fa": "انجام بدهیم",
+            "en": "let us do"
+          }
+        },
+        {
+          "surface": "ne",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "gerekiyor?",
+          "gloss": {
+            "fa": "لازم است",
+            "en": "is necessary"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "mina",
+      "text": "Pirinç, yağ, çay ve birkaç temizlik ürünü lazım.",
+      "translation": {
+        "fa": "برنج، روغن، چای و چند محصول نظافت لازم داریم.",
+        "en": "We need rice, oil, tea, and a few cleaning products."
+      },
+      "tokens": [
+        {
+          "surface": "Pirinç,",
+          "gloss": {
+            "fa": "برنج؛ مادهٔ اولیه",
+            "en": "rice (ingredient)"
+          }
+        },
+        {
+          "surface": "yağ,",
+          "gloss": {
+            "fa": "روغن",
+            "en": "oil"
+          }
+        },
+        {
+          "surface": "çay",
+          "gloss": {
+            "fa": "چای",
+            "en": "tea"
+          }
+        },
+        {
+          "surface": "ve",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "birkaç",
+          "gloss": {
+            "fa": "چند",
+            "en": "a few"
+          }
+        },
+        {
+          "surface": "temizlik",
+          "gloss": {
+            "fa": "نظافت",
+            "en": "cleaning"
+          }
+        },
+        {
+          "surface": "ürünü",
+          "gloss": {
+            "fa": "محصول؛ جزء ترکیب نظافت",
+            "en": "product (compound form)"
+          }
+        },
+        {
+          "surface": "lazım.",
+          "gloss": {
+            "fa": "لازم",
+            "en": "needed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "hossein",
+      "text": "Sebzemiz yeterli mi, listeye ekleyelim mi?",
+      "translation": {
+        "fa": "سبزیجاتمان کافی است؟ به فهرست اضافه کنیم؟",
+        "en": "Do we have enough vegetables? Shall we add some to the list?"
+      },
+      "tokens": [
+        {
+          "surface": "Sebzemiz",
+          "gloss": {
+            "fa": "سبزیجات ما",
+            "en": "our vegetables"
+          }
+        },
+        {
+          "surface": "yeterli",
+          "gloss": {
+            "fa": "کافی",
+            "en": "enough"
+          }
+        },
+        {
+          "surface": "mi,",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        },
+        {
+          "surface": "listeye",
+          "gloss": {
+            "fa": "در فهرست؛ به فهرست",
+            "en": "on the list"
+          }
+        },
+        {
+          "surface": "ekleyelim",
+          "gloss": {
+            "fa": "اضافه کنیم",
+            "en": "let us add"
+          }
+        },
+        {
+          "surface": "mi?",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "mina",
+      "text": "Sadece soğan ve patates var, domates ve salatalık ekleyelim.",
+      "translation": {
+        "fa": "فقط پیاز و سیب‌زمینی داریم؛ گوجه و خیار اضافه کنیم.",
+        "en": "We only have onions and potatoes; let us add tomatoes and cucumbers."
+      },
+      "tokens": [
+        {
+          "surface": "Sadece",
+          "gloss": {
+            "fa": "فقط",
+            "en": "only"
+          }
+        },
+        {
+          "surface": "soğan",
+          "gloss": {
+            "fa": "پیاز",
+            "en": "onions"
+          }
+        },
+        {
+          "surface": "ve",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "patates",
+          "gloss": {
+            "fa": "سیب‌زمینی",
+            "en": "potatoes"
+          }
+        },
+        {
+          "surface": "var,",
+          "gloss": {
+            "fa": "هست؛ وجود دارد",
+            "en": "there is; have"
+          }
+        },
+        {
+          "surface": "domates",
+          "gloss": {
+            "fa": "گوجه‌فرنگی",
+            "en": "tomatoes"
+          }
+        },
+        {
+          "surface": "ve",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "salatalık",
+          "gloss": {
+            "fa": "خیار",
+            "en": "cucumbers"
+          }
+        },
+        {
+          "surface": "ekleyelim.",
+          "gloss": {
+            "fa": "اضافه کنیم",
+            "en": "let us add"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "hossein",
+      "text": "İçecek olarak ne alalım, meyve suyu da gerekiyor mu?",
+      "translation": {
+        "fa": "چه نوشیدنی بگیریم؟ آب‌میوه هم لازم است؟",
+        "en": "What shall we get to drink? Do we need juice too?"
+      },
+      "tokens": [
+        {
+          "surface": "İçecek",
+          "gloss": {
+            "fa": "نوشیدنی",
+            "en": "drink"
+          }
+        },
+        {
+          "surface": "olarak",
+          "gloss": {
+            "fa": "به‌عنوان",
+            "en": "as"
+          }
+        },
+        {
+          "surface": "ne",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "alalım,",
+          "gloss": {
+            "fa": "بخریم؛ بگیریم",
+            "en": "let us buy; let us get"
+          }
+        },
+        {
+          "surface": "meyve",
+          "gloss": {
+            "fa": "میوه",
+            "en": "fruit"
+          }
+        },
+        {
+          "surface": "suyu",
+          "gloss": {
+            "fa": "آبِ؛ در ترکیب آب‌میوه",
+            "en": "juice (compound form with fruit)"
+          }
+        },
+        {
+          "surface": "da",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "gerekiyor",
+          "gloss": {
+            "fa": "لازم است",
+            "en": "is necessary"
+          }
+        },
+        {
+          "surface": "mu?",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "mina",
+      "text": "Büyük bir şişe su yaz, portakal suyu indirimdeyse onu da ekle.",
+      "translation": {
+        "fa": "یک بطری بزرگ آب بنویس؛ آب‌پرتقال اگر تخفیف داشت آن را هم اضافه کن.",
+        "en": "Write down a large bottle of water; add orange juice too if it is on sale."
+      },
+      "tokens": [
+        {
+          "surface": "Büyük",
+          "gloss": {
+            "fa": "بزرگ",
+            "en": "large; big"
+          }
+        },
+        {
+          "surface": "bir",
+          "gloss": {
+            "fa": "یک",
+            "en": "a; one"
+          }
+        },
+        {
+          "surface": "şişe",
+          "gloss": {
+            "fa": "بطری",
+            "en": "bottle"
+          }
+        },
+        {
+          "surface": "su",
+          "gloss": {
+            "fa": "آب",
+            "en": "water"
+          }
+        },
+        {
+          "surface": "yaz,",
+          "gloss": {
+            "fa": "بنویس",
+            "en": "write down (informal)"
+          }
+        },
+        {
+          "surface": "portakal",
+          "gloss": {
+            "fa": "پرتقال؛ در آب‌پرتقال",
+            "en": "orange"
+          }
+        },
+        {
+          "surface": "suyu",
+          "gloss": {
+            "fa": "آبِ؛ در ترکیب آب‌میوه",
+            "en": "juice (compound form with fruit)"
+          }
+        },
+        {
+          "surface": "indirimdeyse",
+          "gloss": {
+            "fa": "اگر تخفیف داشته باشد",
+            "en": "if it is on sale"
+          }
+        },
+        {
+          "surface": "onu",
+          "gloss": {
+            "fa": "آن را",
+            "en": "it (object)"
+          }
+        },
+        {
+          "surface": "da",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "ekle.",
+          "gloss": {
+            "fa": "اضافه کن",
+            "en": "add (informal)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "hossein",
+      "text": "Tamam, pazardaki fiyatları da kontrol edebiliriz.",
+      "translation": {
+        "fa": "باشد؛ قیمت‌های بازار را هم می‌توانیم بررسی کنیم.",
+        "en": "All right; we can check prices at the market too."
+      },
+      "tokens": [
+        {
+          "surface": "Tamam,",
+          "gloss": {
+            "fa": "باشد",
+            "en": "all right"
+          }
+        },
+        {
+          "surface": "pazardaki",
+          "gloss": {
+            "fa": "در بازار؛ متعلق به بازار",
+            "en": "at the market"
+          }
+        },
+        {
+          "surface": "fiyatları",
+          "gloss": {
+            "fa": "قیمت‌ها را",
+            "en": "the prices (object)"
+          }
+        },
+        {
+          "surface": "da",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "kontrol",
+          "gloss": {
+            "fa": "بررسی؛ همراه etmek",
+            "en": "checking (with etmek)"
+          }
+        },
+        {
+          "surface": "edebiliriz.",
+          "gloss": {
+            "fa": "می‌توانیم بکنیم؛ با kontrol: بررسی کنیم",
+            "en": "we can do; with kontrol: we can check"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "mina",
+      "text": "İyi fikir, cuma sabahları orada uygun fiyatlar bulabiliyoruz.",
+      "translation": {
+        "fa": "فکر خوبی است؛ جمعه‌صبح‌ها آنجا قیمت‌های مناسبی پیدا می‌کنیم.",
+        "en": "Good idea; we can find reasonable prices there on Friday mornings."
+      },
+      "tokens": [
+        {
+          "surface": "İyi",
+          "gloss": {
+            "fa": "خوب",
+            "en": "good"
+          }
+        },
+        {
+          "surface": "fikir,",
+          "gloss": {
+            "fa": "فکر؛ ایده",
+            "en": "idea"
+          }
+        },
+        {
+          "surface": "cuma",
+          "gloss": {
+            "fa": "جمعه",
+            "en": "Friday"
+          }
+        },
+        {
+          "surface": "sabahları",
+          "gloss": {
+            "fa": "صبح‌ها",
+            "en": "in the mornings"
+          }
+        },
+        {
+          "surface": "orada",
+          "gloss": {
+            "fa": "آنجا",
+            "en": "there"
+          }
+        },
+        {
+          "surface": "uygun",
+          "gloss": {
+            "fa": "مناسب؛ دربارهٔ قیمت",
+            "en": "reasonable (of prices)"
+          }
+        },
+        {
+          "surface": "fiyatlar",
+          "gloss": {
+            "fa": "قیمت‌ها",
+            "en": "prices"
+          }
+        },
+        {
+          "surface": "bulabiliyoruz.",
+          "gloss": {
+            "fa": "می‌توانیم پیدا کنیم",
+            "en": "we can find"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "hossein",
+      "text": "O zaman cuma gidelim, hepsini tek seferde almaya çalışalım.",
+      "translation": {
+        "fa": "پس جمعه برویم و سعی کنیم همه را یک‌جا بخریم.",
+        "en": "Then let us go on Friday and try to get everything in one trip."
+      },
+      "tokens": [
+        {
+          "surface": "O",
+          "gloss": {
+            "fa": "آن؛ در o zaman: پس",
+            "en": "that; with zaman: then"
+          }
+        },
+        {
+          "surface": "zaman",
+          "gloss": {
+            "fa": "زمان؛ با o: پس",
+            "en": "time; with o: then"
+          }
+        },
+        {
+          "surface": "cuma",
+          "gloss": {
+            "fa": "جمعه",
+            "en": "Friday"
+          }
+        },
+        {
+          "surface": "gidelim,",
+          "gloss": {
+            "fa": "برویم",
+            "en": "let us go"
+          }
+        },
+        {
+          "surface": "hepsini",
+          "gloss": {
+            "fa": "همه را",
+            "en": "all of them (object)"
+          }
+        },
+        {
+          "surface": "tek",
+          "gloss": {
+            "fa": "یک؛ فقط یک نوبت",
+            "en": "single; one"
+          }
+        },
+        {
+          "surface": "seferde",
+          "gloss": {
+            "fa": "در یک نوبت؛ با tek: یک‌جا",
+            "en": "in one trip (with tek)"
+          }
+        },
+        {
+          "surface": "almaya",
+          "gloss": {
+            "fa": "به خریدن؛ برای خریدن",
+            "en": "to buy (with trying)"
+          }
+        },
+        {
+          "surface": "çalışalım.",
+          "gloss": {
+            "fa": "سعی کنیم",
+            "en": "let us try"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "mina",
+      "text": "Olur, liste unutma riskini azaltır ve zaman kazandırır.",
+      "translation": {
+        "fa": "باشد؛ فهرست خطر فراموش‌کردن را کم می‌کند و وقت صرفه‌جویی می‌شود.",
+        "en": "All right; a list reduces the risk of forgetting and saves time."
+      },
+      "tokens": [
+        {
+          "surface": "Olur,",
+          "gloss": {
+            "fa": "می‌شود؛ خواهد بود",
+            "en": "would be; will be"
+          }
+        },
+        {
+          "surface": "liste",
+          "gloss": {
+            "fa": "فهرست",
+            "en": "list"
+          }
+        },
+        {
+          "surface": "unutma",
+          "gloss": {
+            "fa": "فراموش‌کردن؛ در ترکیب خطر فراموش‌کردن",
+            "en": "forgetting (verbal noun here)"
+          }
+        },
+        {
+          "surface": "riskini",
+          "gloss": {
+            "fa": "خطرِ آن را",
+            "en": "its risk (object)"
+          }
+        },
+        {
+          "surface": "azaltır",
+          "gloss": {
+            "fa": "کم می‌کند",
+            "en": "reduces"
+          }
+        },
+        {
+          "surface": "ve",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "zaman",
+          "gloss": {
+            "fa": "زمان؛ با o: پس",
+            "en": "time; with o: then"
+          }
+        },
+        {
+          "surface": "kazandırır.",
+          "gloss": {
+            "fa": "صرفه‌جویی می‌کند؛ با زمان",
+            "en": "saves (time)"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "ev",
+        "pronunciation": {
+          "faReading": "اِو",
+          "ipa": "/ev/"
+        },
+        "meaning": {
+          "fa": "خانه",
+          "en": "home"
+        },
+        "example": {
+          "text": "Ev için alışveriş listesi yapalım, ne gerekiyor?",
+          "translation": {
+            "fa": "برای خانه فهرست خرید بنویسیم؛ چه لازم داریم؟",
+            "en": "Let us make a shopping list for home; what do we need?"
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "için",
+        "pronunciation": {
+          "faReading": "یچین",
+          "ipa": "/itʃin/"
+        },
+        "meaning": {
+          "fa": "برای؛ به‌خاطر",
+          "en": "for; because of"
+        },
+        "example": {
+          "text": "Ev için alışveriş listesi yapalım, ne gerekiyor?",
+          "translation": {
+            "fa": "برای خانه فهرست خرید بنویسیم؛ چه لازم داریم؟",
+            "en": "Let us make a shopping list for home; what do we need?"
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "alışveriş",
+        "pronunciation": {
+          "faReading": "الاِشوِریش",
+          "ipa": "/alɯʃveɾiʃ/"
+        },
+        "meaning": {
+          "fa": "خرید",
+          "en": "shopping"
+        },
+        "example": {
+          "text": "Ev için alışveriş listesi yapalım, ne gerekiyor?",
+          "translation": {
+            "fa": "برای خانه فهرست خرید بنویسیم؛ چه لازم داریم؟",
+            "en": "Let us make a shopping list for home; what do we need?"
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "listesi",
+        "pronunciation": {
+          "faReading": "لیستِسی",
+          "ipa": "/listesi/"
+        },
+        "meaning": {
+          "fa": "فهرست؛ در ترکیب خرید",
+          "en": "list (compound form)"
+        },
+        "example": {
+          "text": "Ev için alışveriş listesi yapalım, ne gerekiyor?",
+          "translation": {
+            "fa": "برای خانه فهرست خرید بنویسیم؛ چه لازم داریم؟",
+            "en": "Let us make a shopping list for home; what do we need?"
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "yapalım",
+        "pronunciation": {
+          "faReading": "یاپالاِم",
+          "ipa": "/japalɯm/"
+        },
+        "meaning": {
+          "fa": "انجام بدهیم",
+          "en": "let us do"
+        },
+        "example": {
+          "text": "Ev için alışveriş listesi yapalım, ne gerekiyor?",
+          "translation": {
+            "fa": "برای خانه فهرست خرید بنویسیم؛ چه لازم داریم؟",
+            "en": "Let us make a shopping list for home; what do we need?"
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "ne",
+        "pronunciation": {
+          "faReading": "نِ",
+          "ipa": "/ne/"
+        },
+        "meaning": {
+          "fa": "چه",
+          "en": "what"
+        },
+        "example": {
+          "text": "Ev için alışveriş listesi yapalım, ne gerekiyor?",
+          "translation": {
+            "fa": "برای خانه فهرست خرید بنویسیم؛ چه لازم داریم؟",
+            "en": "Let us make a shopping list for home; what do we need?"
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "gerekiyor",
+        "pronunciation": {
+          "faReading": "گِرِکییُر",
+          "ipa": "/ɡeɾekijoɾ/"
+        },
+        "meaning": {
+          "fa": "لازم است",
+          "en": "is necessary"
+        },
+        "example": {
+          "text": "Ev için alışveriş listesi yapalım, ne gerekiyor?",
+          "translation": {
+            "fa": "برای خانه فهرست خرید بنویسیم؛ چه لازم داریم؟",
+            "en": "Let us make a shopping list for home; what do we need?"
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "pirinç",
+        "pronunciation": {
+          "faReading": "پیرینچ",
+          "ipa": "/piɾintʃ/"
+        },
+        "meaning": {
+          "fa": "برنج؛ مادهٔ اولیه",
+          "en": "rice (ingredient)"
+        },
+        "example": {
+          "text": "Pirinç, yağ, çay ve birkaç temizlik ürünü lazım.",
+          "translation": {
+            "fa": "برنج، روغن، چای و چند محصول نظافت لازم داریم.",
+            "en": "We need rice, oil, tea, and a few cleaning products."
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "yağ",
+        "pronunciation": {
+          "faReading": "یا:",
+          "ipa": "/jaː/"
+        },
+        "meaning": {
+          "fa": "روغن",
+          "en": "oil"
+        },
+        "example": {
+          "text": "Pirinç, yağ, çay ve birkaç temizlik ürünü lazım.",
+          "translation": {
+            "fa": "برنج، روغن، چای و چند محصول نظافت لازم داریم.",
+            "en": "We need rice, oil, tea, and a few cleaning products."
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "çay",
+        "pronunciation": {
+          "faReading": "چای",
+          "ipa": "/tʃaj/"
+        },
+        "meaning": {
+          "fa": "چای",
+          "en": "tea"
+        },
+        "example": {
+          "text": "Pirinç, yağ, çay ve birkaç temizlik ürünü lazım.",
+          "translation": {
+            "fa": "برنج، روغن، چای و چند محصول نظافت لازم داریم.",
+            "en": "We need rice, oil, tea, and a few cleaning products."
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "ve",
+        "pronunciation": {
+          "faReading": "وِ",
+          "ipa": "/ve/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "and"
+        },
+        "example": {
+          "text": "Pirinç, yağ, çay ve birkaç temizlik ürünü lazım.",
+          "translation": {
+            "fa": "برنج، روغن، چای و چند محصول نظافت لازم داریم.",
+            "en": "We need rice, oil, tea, and a few cleaning products."
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "birkaç",
+        "pronunciation": {
+          "faReading": "بیرکاچ",
+          "ipa": "/biɾkatʃ/"
+        },
+        "meaning": {
+          "fa": "چند",
+          "en": "a few"
+        },
+        "example": {
+          "text": "Pirinç, yağ, çay ve birkaç temizlik ürünü lazım.",
+          "translation": {
+            "fa": "برنج، روغن، چای و چند محصول نظافت لازم داریم.",
+            "en": "We need rice, oil, tea, and a few cleaning products."
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "temizlik",
+        "pronunciation": {
+          "faReading": "تِمیزلیک",
+          "ipa": "/temizlik/"
+        },
+        "meaning": {
+          "fa": "نظافت",
+          "en": "cleaning"
+        },
+        "example": {
+          "text": "Pirinç, yağ, çay ve birkaç temizlik ürünü lazım.",
+          "translation": {
+            "fa": "برنج، روغن، چای و چند محصول نظافت لازم داریم.",
+            "en": "We need rice, oil, tea, and a few cleaning products."
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "ürünü",
+        "pronunciation": {
+          "faReading": "وْروْنوْ",
+          "ipa": "/yɾyny/"
+        },
+        "meaning": {
+          "fa": "محصول؛ جزء ترکیب نظافت",
+          "en": "product (compound form)"
+        },
+        "example": {
+          "text": "Pirinç, yağ, çay ve birkaç temizlik ürünü lazım.",
+          "translation": {
+            "fa": "برنج، روغن، چای و چند محصول نظافت لازم داریم.",
+            "en": "We need rice, oil, tea, and a few cleaning products."
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "lazım",
+        "pronunciation": {
+          "faReading": "لازاِم",
+          "ipa": "/lazɯm/"
+        },
+        "meaning": {
+          "fa": "لازم",
+          "en": "needed"
+        },
+        "example": {
+          "text": "Pirinç, yağ, çay ve birkaç temizlik ürünü lazım.",
+          "translation": {
+            "fa": "برنج، روغن، چای و چند محصول نظافت لازم داریم.",
+            "en": "We need rice, oil, tea, and a few cleaning products."
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "sebzemiz",
+        "pronunciation": {
+          "faReading": "سِبزِمیز",
+          "ipa": "/sebzemiz/"
+        },
+        "meaning": {
+          "fa": "سبزیجات ما",
+          "en": "our vegetables"
+        },
+        "example": {
+          "text": "Sebzemiz yeterli mi, listeye ekleyelim mi?",
+          "translation": {
+            "fa": "سبزیجاتمان کافی است؟ به فهرست اضافه کنیم؟",
+            "en": "Do we have enough vegetables? Shall we add some to the list?"
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "yeterli",
+        "pronunciation": {
+          "faReading": "یِتِرلی",
+          "ipa": "/jeteɾli/"
+        },
+        "meaning": {
+          "fa": "کافی",
+          "en": "enough"
+        },
+        "example": {
+          "text": "Sebzemiz yeterli mi, listeye ekleyelim mi?",
+          "translation": {
+            "fa": "سبزیجاتمان کافی است؟ به فهرست اضافه کنیم؟",
+            "en": "Do we have enough vegetables? Shall we add some to the list?"
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "mi",
+        "pronunciation": {
+          "faReading": "می",
+          "ipa": "/mi/"
+        },
+        "meaning": {
+          "fa": "آیا؛ جزء پرسشی",
+          "en": "question particle"
+        },
+        "example": {
+          "text": "Sebzemiz yeterli mi, listeye ekleyelim mi?",
+          "translation": {
+            "fa": "سبزیجاتمان کافی است؟ به فهرست اضافه کنیم؟",
+            "en": "Do we have enough vegetables? Shall we add some to the list?"
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "listeye",
+        "pronunciation": {
+          "faReading": "لیستِیِ",
+          "ipa": "/listeje/"
+        },
+        "meaning": {
+          "fa": "در فهرست؛ به فهرست",
+          "en": "on the list"
+        },
+        "example": {
+          "text": "Sebzemiz yeterli mi, listeye ekleyelim mi?",
+          "translation": {
+            "fa": "سبزیجاتمان کافی است؟ به فهرست اضافه کنیم؟",
+            "en": "Do we have enough vegetables? Shall we add some to the list?"
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "ekleyelim",
+        "pronunciation": {
+          "faReading": "اِکلِیِلیم",
+          "ipa": "/eklejelim/"
+        },
+        "meaning": {
+          "fa": "اضافه کنیم",
+          "en": "let us add"
+        },
+        "example": {
+          "text": "Sebzemiz yeterli mi, listeye ekleyelim mi?",
+          "translation": {
+            "fa": "سبزیجاتمان کافی است؟ به فهرست اضافه کنیم؟",
+            "en": "Do we have enough vegetables? Shall we add some to the list?"
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "sadece",
+        "pronunciation": {
+          "faReading": "سادِجِ",
+          "ipa": "/sadedʒe/"
+        },
+        "meaning": {
+          "fa": "فقط",
+          "en": "only"
+        },
+        "example": {
+          "text": "Sadece soğan ve patates var, domates ve salatalık ekleyelim.",
+          "translation": {
+            "fa": "فقط پیاز و سیب‌زمینی داریم؛ گوجه و خیار اضافه کنیم.",
+            "en": "We only have onions and potatoes; let us add tomatoes and cucumbers."
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "soğan",
+        "pronunciation": {
+          "faReading": "سُان",
+          "ipa": "/soan/"
+        },
+        "meaning": {
+          "fa": "پیاز",
+          "en": "onions"
+        },
+        "example": {
+          "text": "Sadece soğan ve patates var, domates ve salatalık ekleyelim.",
+          "translation": {
+            "fa": "فقط پیاز و سیب‌زمینی داریم؛ گوجه و خیار اضافه کنیم.",
+            "en": "We only have onions and potatoes; let us add tomatoes and cucumbers."
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "patates",
+        "pronunciation": {
+          "faReading": "پاتاتِس",
+          "ipa": "/patates/"
+        },
+        "meaning": {
+          "fa": "سیب‌زمینی",
+          "en": "potatoes"
+        },
+        "example": {
+          "text": "Sadece soğan ve patates var, domates ve salatalık ekleyelim.",
+          "translation": {
+            "fa": "فقط پیاز و سیب‌زمینی داریم؛ گوجه و خیار اضافه کنیم.",
+            "en": "We only have onions and potatoes; let us add tomatoes and cucumbers."
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "var",
+        "pronunciation": {
+          "faReading": "وار",
+          "ipa": "/vaɾ/"
+        },
+        "meaning": {
+          "fa": "هست؛ وجود دارد",
+          "en": "there is; have"
+        },
+        "example": {
+          "text": "Sadece soğan ve patates var, domates ve salatalık ekleyelim.",
+          "translation": {
+            "fa": "فقط پیاز و سیب‌زمینی داریم؛ گوجه و خیار اضافه کنیم.",
+            "en": "We only have onions and potatoes; let us add tomatoes and cucumbers."
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "domates",
+        "pronunciation": {
+          "faReading": "دُماتِس",
+          "ipa": "/domates/"
+        },
+        "meaning": {
+          "fa": "گوجه‌فرنگی",
+          "en": "tomatoes"
+        },
+        "example": {
+          "text": "Sadece soğan ve patates var, domates ve salatalık ekleyelim.",
+          "translation": {
+            "fa": "فقط پیاز و سیب‌زمینی داریم؛ گوجه و خیار اضافه کنیم.",
+            "en": "We only have onions and potatoes; let us add tomatoes and cucumbers."
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "salatalık",
+        "pronunciation": {
+          "faReading": "سالاتالاِک",
+          "ipa": "/salatalɯk/"
+        },
+        "meaning": {
+          "fa": "خیار",
+          "en": "cucumbers"
+        },
+        "example": {
+          "text": "Sadece soğan ve patates var, domates ve salatalık ekleyelim.",
+          "translation": {
+            "fa": "فقط پیاز و سیب‌زمینی داریم؛ گوجه و خیار اضافه کنیم.",
+            "en": "We only have onions and potatoes; let us add tomatoes and cucumbers."
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "içecek",
+        "pronunciation": {
+          "faReading": "یچِجِک",
+          "ipa": "/itʃedʒek/"
+        },
+        "meaning": {
+          "fa": "نوشیدنی",
+          "en": "drink"
+        },
+        "example": {
+          "text": "İçecek olarak ne alalım, meyve suyu da gerekiyor mu?",
+          "translation": {
+            "fa": "چه نوشیدنی بگیریم؟ آب‌میوه هم لازم است؟",
+            "en": "What shall we get to drink? Do we need juice too?"
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "olarak",
+        "pronunciation": {
+          "faReading": "اُلاراک",
+          "ipa": "/olaɾak/"
+        },
+        "meaning": {
+          "fa": "به‌عنوان",
+          "en": "as"
+        },
+        "example": {
+          "text": "İçecek olarak ne alalım, meyve suyu da gerekiyor mu?",
+          "translation": {
+            "fa": "چه نوشیدنی بگیریم؟ آب‌میوه هم لازم است؟",
+            "en": "What shall we get to drink? Do we need juice too?"
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "alalım",
+        "pronunciation": {
+          "faReading": "الالاِم",
+          "ipa": "/alalɯm/"
+        },
+        "meaning": {
+          "fa": "بخریم؛ بگیریم",
+          "en": "let us buy; let us get"
+        },
+        "example": {
+          "text": "İçecek olarak ne alalım, meyve suyu da gerekiyor mu?",
+          "translation": {
+            "fa": "چه نوشیدنی بگیریم؟ آب‌میوه هم لازم است؟",
+            "en": "What shall we get to drink? Do we need juice too?"
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "meyve",
+        "pronunciation": {
+          "faReading": "مِیوِ",
+          "ipa": "/mejve/"
+        },
+        "meaning": {
+          "fa": "میوه",
+          "en": "fruit"
+        },
+        "example": {
+          "text": "İçecek olarak ne alalım, meyve suyu da gerekiyor mu?",
+          "translation": {
+            "fa": "چه نوشیدنی بگیریم؟ آب‌میوه هم لازم است؟",
+            "en": "What shall we get to drink? Do we need juice too?"
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "suyu",
+        "pronunciation": {
+          "faReading": "سویو",
+          "ipa": "/suju/"
+        },
+        "meaning": {
+          "fa": "آبِ؛ در ترکیب آب‌میوه",
+          "en": "juice (compound form with fruit)"
+        },
+        "example": {
+          "text": "İçecek olarak ne alalım, meyve suyu da gerekiyor mu?",
+          "translation": {
+            "fa": "چه نوشیدنی بگیریم؟ آب‌میوه هم لازم است؟",
+            "en": "What shall we get to drink? Do we need juice too?"
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "da",
+        "pronunciation": {
+          "faReading": "دا",
+          "ipa": "/da/"
+        },
+        "meaning": {
+          "fa": "هم؛ نیز",
+          "en": "also; too"
+        },
+        "example": {
+          "text": "İçecek olarak ne alalım, meyve suyu da gerekiyor mu?",
+          "translation": {
+            "fa": "چه نوشیدنی بگیریم؟ آب‌میوه هم لازم است؟",
+            "en": "What shall we get to drink? Do we need juice too?"
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "mu",
+        "pronunciation": {
+          "faReading": "مو",
+          "ipa": "/mu/"
+        },
+        "meaning": {
+          "fa": "آیا؛ جزء پرسشی",
+          "en": "question particle"
+        },
+        "example": {
+          "text": "İçecek olarak ne alalım, meyve suyu da gerekiyor mu?",
+          "translation": {
+            "fa": "چه نوشیدنی بگیریم؟ آب‌میوه هم لازم است؟",
+            "en": "What shall we get to drink? Do we need juice too?"
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "büyük",
+        "pronunciation": {
+          "faReading": "بوْیوْک",
+          "ipa": "/byjyk/"
+        },
+        "meaning": {
+          "fa": "بزرگ",
+          "en": "large; big"
+        },
+        "example": {
+          "text": "Büyük bir şişe su yaz, portakal suyu indirimdeyse onu da ekle.",
+          "translation": {
+            "fa": "یک بطری بزرگ آب بنویس؛ آب‌پرتقال اگر تخفیف داشت آن را هم اضافه کن.",
+            "en": "Write down a large bottle of water; add orange juice too if it is on sale."
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "bir",
+        "pronunciation": {
+          "faReading": "بیر",
+          "ipa": "/biɾ/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "a; one"
+        },
+        "example": {
+          "text": "Büyük bir şişe su yaz, portakal suyu indirimdeyse onu da ekle.",
+          "translation": {
+            "fa": "یک بطری بزرگ آب بنویس؛ آب‌پرتقال اگر تخفیف داشت آن را هم اضافه کن.",
+            "en": "Write down a large bottle of water; add orange juice too if it is on sale."
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "şişe",
+        "pronunciation": {
+          "faReading": "شیشِ",
+          "ipa": "/ʃiʃe/"
+        },
+        "meaning": {
+          "fa": "بطری",
+          "en": "bottle"
+        },
+        "example": {
+          "text": "Büyük bir şişe su yaz, portakal suyu indirimdeyse onu da ekle.",
+          "translation": {
+            "fa": "یک بطری بزرگ آب بنویس؛ آب‌پرتقال اگر تخفیف داشت آن را هم اضافه کن.",
+            "en": "Write down a large bottle of water; add orange juice too if it is on sale."
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "su",
+        "pronunciation": {
+          "faReading": "سو",
+          "ipa": "/su/"
+        },
+        "meaning": {
+          "fa": "آب",
+          "en": "water"
+        },
+        "example": {
+          "text": "Büyük bir şişe su yaz, portakal suyu indirimdeyse onu da ekle.",
+          "translation": {
+            "fa": "یک بطری بزرگ آب بنویس؛ آب‌پرتقال اگر تخفیف داشت آن را هم اضافه کن.",
+            "en": "Write down a large bottle of water; add orange juice too if it is on sale."
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "yaz",
+        "pronunciation": {
+          "faReading": "یاز",
+          "ipa": "/jaz/"
+        },
+        "meaning": {
+          "fa": "بنویس",
+          "en": "write down (informal)"
+        },
+        "example": {
+          "text": "Büyük bir şişe su yaz, portakal suyu indirimdeyse onu da ekle.",
+          "translation": {
+            "fa": "یک بطری بزرگ آب بنویس؛ آب‌پرتقال اگر تخفیف داشت آن را هم اضافه کن.",
+            "en": "Write down a large bottle of water; add orange juice too if it is on sale."
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "portakal",
+        "pronunciation": {
+          "faReading": "پُرتاکال",
+          "ipa": "/poɾtakal/"
+        },
+        "meaning": {
+          "fa": "پرتقال؛ در آب‌پرتقال",
+          "en": "orange"
+        },
+        "example": {
+          "text": "Büyük bir şişe su yaz, portakal suyu indirimdeyse onu da ekle.",
+          "translation": {
+            "fa": "یک بطری بزرگ آب بنویس؛ آب‌پرتقال اگر تخفیف داشت آن را هم اضافه کن.",
+            "en": "Write down a large bottle of water; add orange juice too if it is on sale."
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "indirimdeyse",
+        "pronunciation": {
+          "faReading": "یندیریمدِیسِ",
+          "ipa": "/indiɾimdejse/"
+        },
+        "meaning": {
+          "fa": "اگر تخفیف داشته باشد",
+          "en": "if it is on sale"
+        },
+        "example": {
+          "text": "Büyük bir şişe su yaz, portakal suyu indirimdeyse onu da ekle.",
+          "translation": {
+            "fa": "یک بطری بزرگ آب بنویس؛ آب‌پرتقال اگر تخفیف داشت آن را هم اضافه کن.",
+            "en": "Write down a large bottle of water; add orange juice too if it is on sale."
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "onu",
+        "pronunciation": {
+          "faReading": "اُنو",
+          "ipa": "/onu/"
+        },
+        "meaning": {
+          "fa": "آن را",
+          "en": "it (object)"
+        },
+        "example": {
+          "text": "Büyük bir şişe su yaz, portakal suyu indirimdeyse onu da ekle.",
+          "translation": {
+            "fa": "یک بطری بزرگ آب بنویس؛ آب‌پرتقال اگر تخفیف داشت آن را هم اضافه کن.",
+            "en": "Write down a large bottle of water; add orange juice too if it is on sale."
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "ekle",
+        "pronunciation": {
+          "faReading": "اِکلِ",
+          "ipa": "/ekle/"
+        },
+        "meaning": {
+          "fa": "اضافه کن",
+          "en": "add (informal)"
+        },
+        "example": {
+          "text": "Büyük bir şişe su yaz, portakal suyu indirimdeyse onu da ekle.",
+          "translation": {
+            "fa": "یک بطری بزرگ آب بنویس؛ آب‌پرتقال اگر تخفیف داشت آن را هم اضافه کن.",
+            "en": "Write down a large bottle of water; add orange juice too if it is on sale."
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "tamam",
+        "pronunciation": {
+          "faReading": "تامام",
+          "ipa": "/tamam/"
+        },
+        "meaning": {
+          "fa": "باشد",
+          "en": "all right"
+        },
+        "example": {
+          "text": "Tamam, pazardaki fiyatları da kontrol edebiliriz.",
+          "translation": {
+            "fa": "باشد؛ قیمت‌های بازار را هم می‌توانیم بررسی کنیم.",
+            "en": "All right; we can check prices at the market too."
+          }
+        }
+      },
+      {
+        "id": "w044",
+        "text": "pazardaki",
+        "pronunciation": {
+          "faReading": "پازارداکی",
+          "ipa": "/pazaɾdaki/"
+        },
+        "meaning": {
+          "fa": "در بازار؛ متعلق به بازار",
+          "en": "at the market"
+        },
+        "example": {
+          "text": "Tamam, pazardaki fiyatları da kontrol edebiliriz.",
+          "translation": {
+            "fa": "باشد؛ قیمت‌های بازار را هم می‌توانیم بررسی کنیم.",
+            "en": "All right; we can check prices at the market too."
+          }
+        }
+      },
+      {
+        "id": "w045",
+        "text": "fiyatları",
+        "pronunciation": {
+          "faReading": "فییاتلاراِ",
+          "ipa": "/fijatlaɾɯ/"
+        },
+        "meaning": {
+          "fa": "قیمت‌ها را",
+          "en": "the prices (object)"
+        },
+        "example": {
+          "text": "Tamam, pazardaki fiyatları da kontrol edebiliriz.",
+          "translation": {
+            "fa": "باشد؛ قیمت‌های بازار را هم می‌توانیم بررسی کنیم.",
+            "en": "All right; we can check prices at the market too."
+          }
+        }
+      },
+      {
+        "id": "w046",
+        "text": "kontrol",
+        "pronunciation": {
+          "faReading": "کُنترُل",
+          "ipa": "/kontɾol/"
+        },
+        "meaning": {
+          "fa": "بررسی؛ همراه etmek",
+          "en": "checking (with etmek)"
+        },
+        "example": {
+          "text": "Tamam, pazardaki fiyatları da kontrol edebiliriz.",
+          "translation": {
+            "fa": "باشد؛ قیمت‌های بازار را هم می‌توانیم بررسی کنیم.",
+            "en": "All right; we can check prices at the market too."
+          }
+        }
+      },
+      {
+        "id": "w047",
+        "text": "edebiliriz",
+        "pronunciation": {
+          "faReading": "اِدِبیلیریز",
+          "ipa": "/edebiliɾiz/"
+        },
+        "meaning": {
+          "fa": "می‌توانیم بکنیم؛ با kontrol: بررسی کنیم",
+          "en": "we can do; with kontrol: we can check"
+        },
+        "example": {
+          "text": "Tamam, pazardaki fiyatları da kontrol edebiliriz.",
+          "translation": {
+            "fa": "باشد؛ قیمت‌های بازار را هم می‌توانیم بررسی کنیم.",
+            "en": "All right; we can check prices at the market too."
+          }
+        }
+      },
+      {
+        "id": "w048",
+        "text": "iyi",
+        "pronunciation": {
+          "faReading": "ای‌یی",
+          "ipa": "/iji/"
+        },
+        "meaning": {
+          "fa": "خوب",
+          "en": "good"
+        },
+        "example": {
+          "text": "İyi fikir, cuma sabahları orada uygun fiyatlar bulabiliyoruz.",
+          "translation": {
+            "fa": "فکر خوبی است؛ جمعه‌صبح‌ها آنجا قیمت‌های مناسبی پیدا می‌کنیم.",
+            "en": "Good idea; we can find reasonable prices there on Friday mornings."
+          }
+        }
+      },
+      {
+        "id": "w049",
+        "text": "fikir",
+        "pronunciation": {
+          "faReading": "فیکیر",
+          "ipa": "/fikiɾ/"
+        },
+        "meaning": {
+          "fa": "فکر؛ ایده",
+          "en": "idea"
+        },
+        "example": {
+          "text": "İyi fikir, cuma sabahları orada uygun fiyatlar bulabiliyoruz.",
+          "translation": {
+            "fa": "فکر خوبی است؛ جمعه‌صبح‌ها آنجا قیمت‌های مناسبی پیدا می‌کنیم.",
+            "en": "Good idea; we can find reasonable prices there on Friday mornings."
+          }
+        }
+      },
+      {
+        "id": "w050",
+        "text": "cuma",
+        "pronunciation": {
+          "faReading": "جوما",
+          "ipa": "/dʒuma/"
+        },
+        "meaning": {
+          "fa": "جمعه",
+          "en": "Friday"
+        },
+        "example": {
+          "text": "İyi fikir, cuma sabahları orada uygun fiyatlar bulabiliyoruz.",
+          "translation": {
+            "fa": "فکر خوبی است؛ جمعه‌صبح‌ها آنجا قیمت‌های مناسبی پیدا می‌کنیم.",
+            "en": "Good idea; we can find reasonable prices there on Friday mornings."
+          }
+        }
+      },
+      {
+        "id": "w051",
+        "text": "sabahları",
+        "pronunciation": {
+          "faReading": "ساباهلاراِ",
+          "ipa": "/sabahlaɾɯ/"
+        },
+        "meaning": {
+          "fa": "صبح‌ها",
+          "en": "in the mornings"
+        },
+        "example": {
+          "text": "İyi fikir, cuma sabahları orada uygun fiyatlar bulabiliyoruz.",
+          "translation": {
+            "fa": "فکر خوبی است؛ جمعه‌صبح‌ها آنجا قیمت‌های مناسبی پیدا می‌کنیم.",
+            "en": "Good idea; we can find reasonable prices there on Friday mornings."
+          }
+        }
+      },
+      {
+        "id": "w052",
+        "text": "orada",
+        "pronunciation": {
+          "faReading": "اُرادا",
+          "ipa": "/oɾada/"
+        },
+        "meaning": {
+          "fa": "آنجا",
+          "en": "there"
+        },
+        "example": {
+          "text": "İyi fikir, cuma sabahları orada uygun fiyatlar bulabiliyoruz.",
+          "translation": {
+            "fa": "فکر خوبی است؛ جمعه‌صبح‌ها آنجا قیمت‌های مناسبی پیدا می‌کنیم.",
+            "en": "Good idea; we can find reasonable prices there on Friday mornings."
+          }
+        }
+      },
+      {
+        "id": "w053",
+        "text": "uygun",
+        "pronunciation": {
+          "faReading": "ویگون",
+          "ipa": "/ujɡun/"
+        },
+        "meaning": {
+          "fa": "مناسب؛ دربارهٔ قیمت",
+          "en": "reasonable (of prices)"
+        },
+        "example": {
+          "text": "İyi fikir, cuma sabahları orada uygun fiyatlar bulabiliyoruz.",
+          "translation": {
+            "fa": "فکر خوبی است؛ جمعه‌صبح‌ها آنجا قیمت‌های مناسبی پیدا می‌کنیم.",
+            "en": "Good idea; we can find reasonable prices there on Friday mornings."
+          }
+        }
+      },
+      {
+        "id": "w054",
+        "text": "fiyatlar",
+        "pronunciation": {
+          "faReading": "فییاتلار",
+          "ipa": "/fijatlaɾ/"
+        },
+        "meaning": {
+          "fa": "قیمت‌ها",
+          "en": "prices"
+        },
+        "example": {
+          "text": "İyi fikir, cuma sabahları orada uygun fiyatlar bulabiliyoruz.",
+          "translation": {
+            "fa": "فکر خوبی است؛ جمعه‌صبح‌ها آنجا قیمت‌های مناسبی پیدا می‌کنیم.",
+            "en": "Good idea; we can find reasonable prices there on Friday mornings."
+          }
+        }
+      },
+      {
+        "id": "w055",
+        "text": "bulabiliyoruz",
+        "pronunciation": {
+          "faReading": "بولابیلییُروز",
+          "ipa": "/bulabilijoɾuz/"
+        },
+        "meaning": {
+          "fa": "می‌توانیم پیدا کنیم",
+          "en": "we can find"
+        },
+        "example": {
+          "text": "İyi fikir, cuma sabahları orada uygun fiyatlar bulabiliyoruz.",
+          "translation": {
+            "fa": "فکر خوبی است؛ جمعه‌صبح‌ها آنجا قیمت‌های مناسبی پیدا می‌کنیم.",
+            "en": "Good idea; we can find reasonable prices there on Friday mornings."
+          }
+        }
+      },
+      {
+        "id": "w056",
+        "text": "o",
+        "pronunciation": {
+          "faReading": "اُ",
+          "ipa": "/o/"
+        },
+        "meaning": {
+          "fa": "آن؛ در o zaman: پس",
+          "en": "that; with zaman: then"
+        },
+        "example": {
+          "text": "O zaman cuma gidelim, hepsini tek seferde almaya çalışalım.",
+          "translation": {
+            "fa": "پس جمعه برویم و سعی کنیم همه را یک‌جا بخریم.",
+            "en": "Then let us go on Friday and try to get everything in one trip."
+          }
+        }
+      },
+      {
+        "id": "w057",
+        "text": "zaman",
+        "pronunciation": {
+          "faReading": "زامان",
+          "ipa": "/zaman/"
+        },
+        "meaning": {
+          "fa": "زمان؛ با o: پس",
+          "en": "time; with o: then"
+        },
+        "example": {
+          "text": "O zaman cuma gidelim, hepsini tek seferde almaya çalışalım.",
+          "translation": {
+            "fa": "پس جمعه برویم و سعی کنیم همه را یک‌جا بخریم.",
+            "en": "Then let us go on Friday and try to get everything in one trip."
+          }
+        }
+      },
+      {
+        "id": "w058",
+        "text": "gidelim",
+        "pronunciation": {
+          "faReading": "گیدِلیم",
+          "ipa": "/ɡidelim/"
+        },
+        "meaning": {
+          "fa": "برویم",
+          "en": "let us go"
+        },
+        "example": {
+          "text": "O zaman cuma gidelim, hepsini tek seferde almaya çalışalım.",
+          "translation": {
+            "fa": "پس جمعه برویم و سعی کنیم همه را یک‌جا بخریم.",
+            "en": "Then let us go on Friday and try to get everything in one trip."
+          }
+        }
+      },
+      {
+        "id": "w059",
+        "text": "hepsini",
+        "pronunciation": {
+          "faReading": "هِپسینی",
+          "ipa": "/hepsini/"
+        },
+        "meaning": {
+          "fa": "همه را",
+          "en": "all of them (object)"
+        },
+        "example": {
+          "text": "O zaman cuma gidelim, hepsini tek seferde almaya çalışalım.",
+          "translation": {
+            "fa": "پس جمعه برویم و سعی کنیم همه را یک‌جا بخریم.",
+            "en": "Then let us go on Friday and try to get everything in one trip."
+          }
+        }
+      },
+      {
+        "id": "w060",
+        "text": "tek",
+        "pronunciation": {
+          "faReading": "تِک",
+          "ipa": "/tek/"
+        },
+        "meaning": {
+          "fa": "یک؛ فقط یک نوبت",
+          "en": "single; one"
+        },
+        "example": {
+          "text": "O zaman cuma gidelim, hepsini tek seferde almaya çalışalım.",
+          "translation": {
+            "fa": "پس جمعه برویم و سعی کنیم همه را یک‌جا بخریم.",
+            "en": "Then let us go on Friday and try to get everything in one trip."
+          }
+        }
+      },
+      {
+        "id": "w061",
+        "text": "seferde",
+        "pronunciation": {
+          "faReading": "سِفِردِ",
+          "ipa": "/sefeɾde/"
+        },
+        "meaning": {
+          "fa": "در یک نوبت؛ با tek: یک‌جا",
+          "en": "in one trip (with tek)"
+        },
+        "example": {
+          "text": "O zaman cuma gidelim, hepsini tek seferde almaya çalışalım.",
+          "translation": {
+            "fa": "پس جمعه برویم و سعی کنیم همه را یک‌جا بخریم.",
+            "en": "Then let us go on Friday and try to get everything in one trip."
+          }
+        }
+      },
+      {
+        "id": "w062",
+        "text": "almaya",
+        "pronunciation": {
+          "faReading": "المایا",
+          "ipa": "/almaja/"
+        },
+        "meaning": {
+          "fa": "به خریدن؛ برای خریدن",
+          "en": "to buy (with trying)"
+        },
+        "example": {
+          "text": "O zaman cuma gidelim, hepsini tek seferde almaya çalışalım.",
+          "translation": {
+            "fa": "پس جمعه برویم و سعی کنیم همه را یک‌جا بخریم.",
+            "en": "Then let us go on Friday and try to get everything in one trip."
+          }
+        }
+      },
+      {
+        "id": "w063",
+        "text": "çalışalım",
+        "pronunciation": {
+          "faReading": "چالاِشالاِم",
+          "ipa": "/tʃalɯʃalɯm/"
+        },
+        "meaning": {
+          "fa": "سعی کنیم",
+          "en": "let us try"
+        },
+        "example": {
+          "text": "O zaman cuma gidelim, hepsini tek seferde almaya çalışalım.",
+          "translation": {
+            "fa": "پس جمعه برویم و سعی کنیم همه را یک‌جا بخریم.",
+            "en": "Then let us go on Friday and try to get everything in one trip."
+          }
+        }
+      },
+      {
+        "id": "w064",
+        "text": "olur",
+        "pronunciation": {
+          "faReading": "اُلور",
+          "ipa": "/oluɾ/"
+        },
+        "meaning": {
+          "fa": "می‌شود؛ خواهد بود",
+          "en": "would be; will be"
+        },
+        "example": {
+          "text": "Olur, liste unutma riskini azaltır ve zaman kazandırır.",
+          "translation": {
+            "fa": "باشد؛ فهرست خطر فراموش‌کردن را کم می‌کند و وقت صرفه‌جویی می‌شود.",
+            "en": "All right; a list reduces the risk of forgetting and saves time."
+          }
+        }
+      },
+      {
+        "id": "w065",
+        "text": "liste",
+        "pronunciation": {
+          "faReading": "لیستِ",
+          "ipa": "/liste/"
+        },
+        "meaning": {
+          "fa": "فهرست",
+          "en": "list"
+        },
+        "example": {
+          "text": "Olur, liste unutma riskini azaltır ve zaman kazandırır.",
+          "translation": {
+            "fa": "باشد؛ فهرست خطر فراموش‌کردن را کم می‌کند و وقت صرفه‌جویی می‌شود.",
+            "en": "All right; a list reduces the risk of forgetting and saves time."
+          }
+        }
+      },
+      {
+        "id": "w066",
+        "text": "unutma",
+        "pronunciation": {
+          "faReading": "ونوتما",
+          "ipa": "/unutma/"
+        },
+        "meaning": {
+          "fa": "فراموش‌کردن؛ در ترکیب خطر فراموش‌کردن",
+          "en": "forgetting (verbal noun here)"
+        },
+        "example": {
+          "text": "Olur, liste unutma riskini azaltır ve zaman kazandırır.",
+          "translation": {
+            "fa": "باشد؛ فهرست خطر فراموش‌کردن را کم می‌کند و وقت صرفه‌جویی می‌شود.",
+            "en": "All right; a list reduces the risk of forgetting and saves time."
+          }
+        }
+      },
+      {
+        "id": "w067",
+        "text": "riskini",
+        "pronunciation": {
+          "faReading": "ریسکینی",
+          "ipa": "/ɾiskini/"
+        },
+        "meaning": {
+          "fa": "خطرِ آن را",
+          "en": "its risk (object)"
+        },
+        "example": {
+          "text": "Olur, liste unutma riskini azaltır ve zaman kazandırır.",
+          "translation": {
+            "fa": "باشد؛ فهرست خطر فراموش‌کردن را کم می‌کند و وقت صرفه‌جویی می‌شود.",
+            "en": "All right; a list reduces the risk of forgetting and saves time."
+          }
+        }
+      },
+      {
+        "id": "w068",
+        "text": "azaltır",
+        "pronunciation": {
+          "faReading": "ازالتاِر",
+          "ipa": "/azaltɯɾ/"
+        },
+        "meaning": {
+          "fa": "کم می‌کند",
+          "en": "reduces"
+        },
+        "example": {
+          "text": "Olur, liste unutma riskini azaltır ve zaman kazandırır.",
+          "translation": {
+            "fa": "باشد؛ فهرست خطر فراموش‌کردن را کم می‌کند و وقت صرفه‌جویی می‌شود.",
+            "en": "All right; a list reduces the risk of forgetting and saves time."
+          }
+        }
+      },
+      {
+        "id": "w069",
+        "text": "kazandırır",
+        "pronunciation": {
+          "faReading": "کازانداِراِر",
+          "ipa": "/kazandɯɾɯɾ/"
+        },
+        "meaning": {
+          "fa": "صرفه‌جویی می‌کند؛ با زمان",
+          "en": "saves (time)"
+        },
+        "example": {
+          "text": "Olur, liste unutma riskini azaltır ve zaman kazandırır.",
+          "translation": {
+            "fa": "باشد؛ فهرست خطر فراموش‌کردن را کم می‌کند و وقت صرفه‌جویی می‌شود.",
+            "en": "All right; a list reduces the risk of forgetting and saves time."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "پیشنهاد فهرست مشترک",
+          "en": "Suggesting a shared list"
+        },
+        "explanation": {
+          "fa": "yapalım خواستی اول‌شخص جمع است؛ خرید هنوز آینده است. listesi اسم مرکب فهرست خرید است، نه لزوماً فهرست متعلق به شخص سوم.",
+          "en": "Yapalım is first-person plural optative; shopping is still future. Listesi forms the compound shopping list, not necessarily a third person’s list."
+        },
+        "example": {
+          "text": "Ev için alışveriş listesi yapalım, ne gerekiyor?",
+          "translation": {
+            "fa": "برای خانه فهرست خرید بنویسیم؛ چه لازم داریم؟",
+            "en": "Let us make a shopping list for home; what do we need?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: اسم مرکب + خواستی جمع",
+          "en": "Use: اسم مرکب + خواستی جمع"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "alışveriş listesi yapalım"
+                },
+                {
+                  "text": "اسم مرکب + خواستی جمع"
+                },
+                {
+                  "fa": "فهرست خرید بنویسیم",
+                  "en": "Let us make a shopping list"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "چند محصول نظافت",
+          "en": "A few cleaning products"
+        },
+        "explanation": {
+          "fa": "پس از birkaç اسم معمولاً مفرد می‌ماند. برنج، روغن و چای جدا از این دستهٔ کالا هستند و تعداد دقیق شوینده‌ها گفته نشده.",
+          "en": "After birkaç the noun normally stays singular. Rice, oil, and tea are separate items; no exact cleaning-product count is stated."
+        },
+        "example": {
+          "text": "Pirinç, yağ, çay ve birkaç temizlik ürünü lazım.",
+          "translation": {
+            "fa": "برنج، روغن، چای و چند محصول نظافت لازم داریم.",
+            "en": "We need rice, oil, tea, and a few cleaning products."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: birkaç + اسم مفرد",
+          "en": "Use: birkaç + اسم مفرد"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "birkaç temizlik ürünü"
+                },
+                {
+                  "text": "birkaç + اسم مفرد"
+                },
+                {
+                  "fa": "چند محصول نظافت",
+                  "en": "A few cleaning products"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "افزودن به فهرست",
+          "en": "Adding to a list"
+        },
+        "explanation": {
+          "fa": "این دو باید خریده شوند؛ فقط پیاز و سیب‌زمینی اکنون موجودند. ekleyelim اضافه‌کردن به فهرست است، نه تأیید خرید انجام‌شده.",
+          "en": "These two are to be bought; only onions and potatoes are already available. Ekleyelim adds to the list, not to a completed purchase."
+        },
+        "example": {
+          "text": "Sadece soğan ve patates var, domates ve salatalık ekleyelim.",
+          "translation": {
+            "fa": "فقط پیاز و سیب‌زمینی داریم؛ گوجه و خیار اضافه کنیم.",
+            "en": "We only have onions and potatoes; let us add tomatoes and cucumbers."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: اسم‌ها + خواستی جمع",
+          "en": "Use: اسم‌ها + خواستی جمع"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "domates ve salatalık ekleyelim"
+                },
+                {
+                  "text": "اسم‌ها + خواستی جمع"
+                },
+                {
+                  "fa": "گوجه و خیار اضافه کنیم",
+                  "en": "Let us add tomatoes and cucumbers"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "شرط آب‌پرتقال",
+          "en": "The orange-juice condition"
+        },
+        "explanation": {
+          "fa": "شرط فقط آب‌پرتقال را محدود می‌کند؛ بطری بزرگ آب بدون آن شرط نوشته می‌شود. ekle و yaz خطاب خودمانی به هم‌خانه‌اند.",
+          "en": "The condition limits orange juice only; the large water bottle has no such condition. Ekle and yaz are informal commands to a roommate."
+        },
+        "example": {
+          "text": "Büyük bir şişe su yaz, portakal suyu indirimdeyse onu da ekle.",
+          "translation": {
+            "fa": "یک بطری بزرگ آب بنویس؛ آب‌پرتقال اگر تخفیف داشت آن را هم اضافه کن.",
+            "en": "Write down a large bottle of water; add orange juice too if it is on sale."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: اسم + وضعیت -deyse",
+          "en": "Use: اسم + وضعیت -deyse"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "portakal suyu indirimdeyse"
+                },
+                {
+                  "text": "اسم + وضعیت -deyse"
+                },
+                {
+                  "fa": "اگر آب‌پرتقال تخفیف داشت",
+                  "en": "If orange juice is on sale"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "تلاش برای خرید یک‌جا",
+          "en": "Trying to buy in one trip"
+        },
+        "explanation": {
+          "fa": "çalışmak اینجا تلاش‌کردن است، نه شغل‌داشتن. برنامه جمعه است ولی تمام‌شدن خرید در یک نوبت تضمین نشده.",
+          "en": "Çalışmak here means try, not have a job. Friday is planned, but completing all shopping in one trip is not guaranteed."
+        },
+        "example": {
+          "text": "O zaman cuma gidelim, hepsini tek seferde almaya çalışalım.",
+          "translation": {
+            "fa": "پس جمعه برویم و سعی کنیم همه را یک‌جا بخریم.",
+            "en": "Then let us go on Friday and try to get everything in one trip."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: tek seferde + مصدر جهتی + çalışmak",
+          "en": "Use: tek seferde + مصدر جهتی + çalışmak"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "tek seferde almaya çalışalım"
+                },
+                {
+                  "text": "tek seferde + مصدر جهتی + çalışmak"
+                },
+                {
+                  "fa": "سعی کنیم یک‌جا بخریم",
+                  "en": "Let us try to buy in one trip"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g06",
+        "title": {
+          "fa": "کاهش خطر، نه حذف قطعی",
+          "en": "Reducing rather than eliminating risk"
+        },
+        "explanation": {
+          "fa": "unutma اینجا اسم فعالیت است، نه امر «فراموش نکن». فهرست کمک می‌کند و zaman kazandırır صرفه‌جویی وقت است؛ قولِ هرگز فراموش‌نکردن داده نشده.",
+          "en": "Unutma is a verbal noun here, not the command do not forget. A list helps and zaman kazandırır saves time; it is no promise never to forget."
+        },
+        "example": {
+          "text": "Olur, liste unutma riskini azaltır ve zaman kazandırır.",
+          "translation": {
+            "fa": "باشد؛ فهرست خطر فراموش‌کردن را کم می‌کند و وقت صرفه‌جویی می‌شود.",
+            "en": "All right; a list reduces the risk of forgetting and saves time."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: اسم فعالیت + riskini + فعل",
+          "en": "Use: اسم فعالیت + riskini + فعل"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "unutma riskini azaltır"
+                },
+                {
+                  "text": "اسم فعالیت + riskini + فعل"
+                },
+                {
+                  "fa": "خطر فراموش‌کردن را کم می‌کند",
+                  "en": "Reduces the risk of forgetting"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "alışveriş listesi yapalım",
+        "pronunciation": {
+          "faReading": "الاِشوِریش لیستِسی یاپالاِم",
+          "ipa": "/alɯʃveɾiʃ listesi japalɯm/"
+        },
+        "meaning": {
+          "fa": "فهرست خرید بنویسیم",
+          "en": "Let us make a shopping list"
+        },
+        "context": {
+          "fa": "پیشنهاد مشترک هم‌خانه‌ها.",
+          "en": "The roommates’ shared proposal."
+        },
+        "example": {
+          "text": "Ev için alışveriş listesi yapalım, ne gerekiyor?",
+          "translation": {
+            "fa": "برای خانه فهرست خرید بنویسیم؛ چه لازم داریم؟",
+            "en": "Let us make a shopping list for home; what do we need?"
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "birkaç temizlik ürünü",
+        "pronunciation": {
+          "faReading": "بیرکاچ تِمیزلیک وْروْنوْ",
+          "ipa": "/biɾkatʃ temizlik yɾyny/"
+        },
+        "meaning": {
+          "fa": "چند محصول نظافت",
+          "en": "A few cleaning products"
+        },
+        "context": {
+          "fa": "اقلام غیرخوراکی فهرست.",
+          "en": "Non-food items on the list."
+        },
+        "example": {
+          "text": "Pirinç, yağ, çay ve birkaç temizlik ürünü lazım.",
+          "translation": {
+            "fa": "برنج، روغن، چای و چند محصول نظافت لازم داریم.",
+            "en": "We need rice, oil, tea, and a few cleaning products."
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "domates ve salatalık ekleyelim",
+        "pronunciation": {
+          "faReading": "دُماتِس وِ سالاتالاِک اِکلِیِلیم",
+          "ipa": "/domates ve salatalɯk eklejelim/"
+        },
+        "meaning": {
+          "fa": "گوجه و خیار اضافه کنیم",
+          "en": "Let us add tomatoes and cucumbers"
+        },
+        "context": {
+          "fa": "این دو هنوز باید خریده شوند.",
+          "en": "These two still need buying."
+        },
+        "example": {
+          "text": "Sadece soğan ve patates var, domates ve salatalık ekleyelim.",
+          "translation": {
+            "fa": "فقط پیاز و سیب‌زمینی داریم؛ گوجه و خیار اضافه کنیم.",
+            "en": "We only have onions and potatoes; let us add tomatoes and cucumbers."
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "portakal suyu indirimdeyse",
+        "pronunciation": {
+          "faReading": "پُرتاکال سویو یندیریمدِیسِ",
+          "ipa": "/poɾtakal suju indiɾimdejse/"
+        },
+        "meaning": {
+          "fa": "اگر آب‌پرتقال تخفیف داشت",
+          "en": "If orange juice is on sale"
+        },
+        "context": {
+          "fa": "شرط فقط افزودن آب‌پرتقال.",
+          "en": "Conditions adding orange juice only."
+        },
+        "example": {
+          "text": "Büyük bir şişe su yaz, portakal suyu indirimdeyse onu da ekle.",
+          "translation": {
+            "fa": "یک بطری بزرگ آب بنویس؛ آب‌پرتقال اگر تخفیف داشت آن را هم اضافه کن.",
+            "en": "Write down a large bottle of water; add orange juice too if it is on sale."
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "tek seferde almaya çalışalım",
+        "pronunciation": {
+          "faReading": "تِک سِفِردِ المایا چالاِشالاِم",
+          "ipa": "/tek sefeɾde almaja tʃalɯʃalɯm/"
+        },
+        "meaning": {
+          "fa": "سعی کنیم یک‌جا بخریم",
+          "en": "Let us try to get it in one trip"
+        },
+        "context": {
+          "fa": "قصد همراه تلاش، نه تضمین.",
+          "en": "An intention to try, not a guarantee."
+        },
+        "example": {
+          "text": "O zaman cuma gidelim, hepsini tek seferde almaya çalışalım.",
+          "translation": {
+            "fa": "پس جمعه برویم و سعی کنیم همه را یک‌جا بخریم.",
+            "en": "Then let us go on Friday and try to get everything in one trip."
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "unutma riskini azaltır",
+        "pronunciation": {
+          "faReading": "ونوتما ریسکینی ازالتاِر",
+          "ipa": "/unutma ɾiskini azaltɯɾ/"
+        },
+        "meaning": {
+          "fa": "خطر فراموش‌کردن را کم می‌کند",
+          "en": "Reduces the risk of forgetting"
+        },
+        "context": {
+          "fa": "فایدهٔ فهرست، نه حذف قطعی خطا.",
+          "en": "A list’s benefit, not guaranteed perfection."
+        },
+        "example": {
+          "text": "Olur, liste unutma riskini azaltır ve zaman kazandırır.",
+          "translation": {
+            "fa": "باشد؛ فهرست خطر فراموش‌کردن را کم می‌کند و وقت صرفه‌جویی می‌شود.",
+            "en": "All right; a list reduces the risk of forgetting and saves time."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "دو هم‌خانه چه می‌کنند؟",
+          "en": "What are the roommates doing?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "گزارش خرید تمام‌شده می‌دهند",
+              "en": "Reporting completed shopping"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "برای رستوران شکایت می‌نویسند",
+              "en": "Writing a restaurant complaint"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "فهرست و برنامهٔ خرید می‌ریزند",
+              "en": "Making a shopping list and plan"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "فعل‌های پیشنهادی و برنامهٔ جمعه آینده‌اند.",
+          "en": "The proposals and Friday plan concern future shopping."
+        },
+        "evidenceTurnIds": [
+          "t01",
+          "t09"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "کدام سبزیجات اکنون موجودند و کدام باید اضافه شوند؟",
+          "en": "Which vegetables are available and which should be added?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "پیاز و سیب‌زمینی موجود؛ گوجه و خیار برای خرید",
+              "en": "Onions and potatoes available; tomatoes and cucumbers to buy"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "گوجه و خیار موجود؛ پیاز برای خرید",
+              "en": "Tomatoes and cucumbers available; onions to buy"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "هیچ سبزیجاتی نیست",
+              "en": "No vegetables available"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "Sadece محدود به پیاز و سیب‌زمینی است و ekleyelim دو مورد جدید را می‌آورد.",
+          "en": "Sadece limits stock to onions and potatoes; ekleyelim adds two others."
+        },
+        "evidenceTurnIds": [
+          "t03",
+          "t04"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "شرط آب‌پرتقال چیست؟",
+          "en": "What is the orange-juice condition?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "همیشه بدون شرط خریده شود",
+              "en": "Always buy it unconditionally"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "اگر تخفیف داشته باشد اضافه شود",
+              "en": "Add it if it is on sale"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "فقط اگر آب نباشد",
+              "en": "Only if water is unavailable"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "indirimdeyse فقط به آب‌پرتقال مربوط است؛ بطری بزرگ آب جدا خواسته شده.",
+          "en": "İndirimdeyse concerns orange juice only; a large water bottle is separate."
+        },
+        "evidenceTurnIds": [
+          "t06"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "برای چه روزی و با چه هدفی برنامه دارند؟",
+          "en": "What day and shopping approach are planned?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "دوشنبه؛ خرید هر قلم جدا",
+              "en": "Monday; one trip per item"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "امروز؛ خرید آنلاین قطعی",
+              "en": "Today; a confirmed online purchase"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "جمعه؛ تلاش برای خرید در یک نوبت",
+              "en": "Friday; try to buy everything in one trip"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "cuma روز و tek seferde almaya çalışalım هدفِ تلاش است.",
+          "en": "Cuma gives the day and tek seferde almaya çalışalım the intended effort."
+        },
+        "evidenceTurnIds": [
+          "t08",
+          "t09"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "فهرست تضمین می‌کند چیزی فراموش نشود؟",
+          "en": "Does the list guarantee nothing is forgotten?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "نه؛ خطر را کم می‌کند",
+              "en": "No; it reduces the risk"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "بله؛ هرگز چیزی فراموش نمی‌شود",
+              "en": "Yes; nothing can ever be forgotten"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "متن می‌گوید هیچ فایده‌ای ندارد",
+              "en": "The text says it is useless"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "azaltır کاهش است و با حذف کامل خطر یکی نیست.",
+          "en": "Azaltır means reduction, not elimination of risk."
+        },
+        "evidenceTurnIds": [
+          "t10"
+        ]
+      }
+    ]
+  }
+}

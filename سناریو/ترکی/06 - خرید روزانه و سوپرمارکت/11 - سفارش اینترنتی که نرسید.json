@@ -1,0 +1,4206 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "tr-t06-s11",
+  "categoryId": "grocery-and-daily-shopping",
+  "targetLanguage": "tr",
+  "locale": "tr-TR",
+  "level": "B2",
+  "title": {
+    "fa": "سفارش اینترنتی که نرسید",
+    "en": "The Online Order That Has Not Arrived"
+  },
+  "objective": {
+    "fa": "مهلت تحویل، زمان خبررسانی و راه‌حل مشروطِ سفارش را از هم جدا کن.",
+    "en": "Distinguish delivery window, update time, and a conditional order resolution."
+  },
+  "speakers": [
+    {
+      "id": "elham",
+      "name": "Elham",
+      "gender": "woman"
+    },
+    {
+      "id": "agent",
+      "name": "Agent",
+      "gender": "man"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "elham",
+      "text": "Üç gün önce internetten sipariş verdim, paket henüz gelmedi.",
+      "translation": {
+        "fa": "سه روز پیش اینترنتی سفارش دادم؛ بسته هنوز نرسیده.",
+        "en": "I ordered online three days ago; the parcel has not arrived yet."
+      },
+      "tokens": [
+        {
+          "surface": "Üç",
+          "gloss": {
+            "fa": "سه",
+            "en": "three"
+          }
+        },
+        {
+          "surface": "gün",
+          "gloss": {
+            "fa": "روز",
+            "en": "day"
+          }
+        },
+        {
+          "surface": "önce",
+          "gloss": {
+            "fa": "پیش؛ با گذشته: پیش، با bitmeden: پیش از",
+            "en": "ago; before"
+          }
+        },
+        {
+          "surface": "internetten",
+          "gloss": {
+            "fa": "از اینترنت؛ اینترنتی",
+            "en": "online"
+          }
+        },
+        {
+          "surface": "sipariş",
+          "gloss": {
+            "fa": "سفارش؛ با etmek یا vermek: سفارش‌دادن",
+            "en": "order (with etmek or vermek)"
+          }
+        },
+        {
+          "surface": "verdim,",
+          "gloss": {
+            "fa": "دادم؛ با sipariş: سفارش دادم",
+            "en": "I gave; with sipariş: I ordered"
+          }
+        },
+        {
+          "surface": "paket",
+          "gloss": {
+            "fa": "بسته؛ مرسوله",
+            "en": "parcel"
+          }
+        },
+        {
+          "surface": "henüz",
+          "gloss": {
+            "fa": "هنوز؛ در منفی: هنوز نه",
+            "en": "yet (in a negative statement)"
+          }
+        },
+        {
+          "surface": "gelmedi.",
+          "gloss": {
+            "fa": "نیامده؛ نرسیده",
+            "en": "has not arrived"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "agent",
+      "text": "Kontrol edeyim, sipariş numaranızı alabilir miyim?",
+      "translation": {
+        "fa": "بررسی کنم؛ شمارهٔ سفارشتان را می‌فرمایید؟",
+        "en": "Let me check; may I have your order number?"
+      },
+      "tokens": [
+        {
+          "surface": "Kontrol",
+          "gloss": {
+            "fa": "بررسی؛ همراه etmek",
+            "en": "checking (with etmek)"
+          }
+        },
+        {
+          "surface": "edeyim,",
+          "gloss": {
+            "fa": "بگذار انجام دهم؛ با kontrol: بگذار بررسی کنم",
+            "en": "let me do; with kontrol: let me check"
+          }
+        },
+        {
+          "surface": "sipariş",
+          "gloss": {
+            "fa": "سفارش؛ با etmek یا vermek: سفارش‌دادن",
+            "en": "order (with etmek or vermek)"
+          }
+        },
+        {
+          "surface": "numaranızı",
+          "gloss": {
+            "fa": "شماره‌تان را",
+            "en": "your number (object)"
+          }
+        },
+        {
+          "surface": "alabilir",
+          "gloss": {
+            "fa": "می‌تواند بگیرد",
+            "en": "can have; can take"
+          }
+        },
+        {
+          "surface": "miyim?",
+          "gloss": {
+            "fa": "آیا من ...؟؛ جزء پرسشی",
+            "en": "first-person question ending"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "elham",
+      "text": "Yedi sekiz dokuz, sıfır iki üç dört.",
+      "translation": {
+        "fa": "هفت هشت نه، صفر دو سه چهار.",
+        "en": "Seven eight nine, zero two three four."
+      },
+      "tokens": [
+        {
+          "surface": "Yedi",
+          "gloss": {
+            "fa": "هفت",
+            "en": "seven"
+          }
+        },
+        {
+          "surface": "sekiz",
+          "gloss": {
+            "fa": "هشت",
+            "en": "eight"
+          }
+        },
+        {
+          "surface": "dokuz,",
+          "gloss": {
+            "fa": "نه",
+            "en": "nine"
+          }
+        },
+        {
+          "surface": "sıfır",
+          "gloss": {
+            "fa": "صفر",
+            "en": "zero"
+          }
+        },
+        {
+          "surface": "iki",
+          "gloss": {
+            "fa": "دو",
+            "en": "two"
+          }
+        },
+        {
+          "surface": "üç",
+          "gloss": {
+            "fa": "سه",
+            "en": "three"
+          }
+        },
+        {
+          "surface": "dört.",
+          "gloss": {
+            "fa": "چهار",
+            "en": "four"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "agent",
+      "text": "Teşekkürler, siparişte beş günlük teslimat süresi görünüyor.",
+      "translation": {
+        "fa": "ممنون؛ در سفارش بازهٔ تحویل پنج‌روزه دیده می‌شود.",
+        "en": "Thank you; the order shows a five-day delivery window."
+      },
+      "tokens": [
+        {
+          "surface": "Teşekkürler,",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        },
+        {
+          "surface": "siparişte",
+          "gloss": {
+            "fa": "در سفارش",
+            "en": "in the order"
+          }
+        },
+        {
+          "surface": "beş",
+          "gloss": {
+            "fa": "پنج",
+            "en": "five"
+          }
+        },
+        {
+          "surface": "günlük",
+          "gloss": {
+            "fa": "روزه؛ در بازهٔ پنج‌روزه",
+            "en": "-day (a five-day window)"
+          }
+        },
+        {
+          "surface": "teslimat",
+          "gloss": {
+            "fa": "تحویل",
+            "en": "delivery"
+          }
+        },
+        {
+          "surface": "süresi",
+          "gloss": {
+            "fa": "مدت آن؛ بازهٔ آن",
+            "en": "its period; window"
+          }
+        },
+        {
+          "surface": "görünüyor.",
+          "gloss": {
+            "fa": "به نظر می‌رسد",
+            "en": "looks; seems"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "elham",
+      "text": "Üç gün geçti ama takip sayfası güncellenmedi, ürünlere bu hafta ihtiyacım var.",
+      "translation": {
+        "fa": "سه روز گذشته، اما صفحهٔ رهگیری به‌روز نشده؛ این هفته کالاها را لازم دارم.",
+        "en": "Three days have passed, but tracking has not been updated; I need the items this week."
+      },
+      "tokens": [
+        {
+          "surface": "Üç",
+          "gloss": {
+            "fa": "سه",
+            "en": "three"
+          }
+        },
+        {
+          "surface": "gün",
+          "gloss": {
+            "fa": "روز",
+            "en": "day"
+          }
+        },
+        {
+          "surface": "geçti",
+          "gloss": {
+            "fa": "گذشت؛ گذشته است",
+            "en": "has passed"
+          }
+        },
+        {
+          "surface": "ama",
+          "gloss": {
+            "fa": "اما",
+            "en": "but"
+          }
+        },
+        {
+          "surface": "takip",
+          "gloss": {
+            "fa": "رهگیری؛ پیگیری",
+            "en": "tracking"
+          }
+        },
+        {
+          "surface": "sayfası",
+          "gloss": {
+            "fa": "صفحه؛ در ترکیب رهگیری",
+            "en": "page (compound form)"
+          }
+        },
+        {
+          "surface": "güncellenmedi,",
+          "gloss": {
+            "fa": "به‌روز نشده",
+            "en": "has not been updated"
+          }
+        },
+        {
+          "surface": "ürünlere",
+          "gloss": {
+            "fa": "به کالاها؛ با ihtiyacım var: کالاها را لازم دارم",
+            "en": "items (dative, with need)"
+          }
+        },
+        {
+          "surface": "bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "hafta",
+          "gloss": {
+            "fa": "هفته",
+            "en": "week"
+          }
+        },
+        {
+          "surface": "ihtiyacım",
+          "gloss": {
+            "fa": "نیاز من؛ با var: نیاز دارم",
+            "en": "my need; with var: I need"
+          }
+        },
+        {
+          "surface": "var.",
+          "gloss": {
+            "fa": "هست؛ وجود دارد",
+            "en": "there is; have"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "agent",
+      "text": "Anlıyorum, henüz belirtilen süre dolmamış, yine de kargo firmasıyla kontrol edeceğim.",
+      "translation": {
+        "fa": "می‌فهمم؛ بازهٔ اعلام‌شده هنوز تمام نشده، بااین‌حال با شرکت حمل بررسی می‌کنم.",
+        "en": "I understand; the stated window has not expired yet, but I will still check with the carrier."
+      },
+      "tokens": [
+        {
+          "surface": "Anlıyorum,",
+          "gloss": {
+            "fa": "می‌فهمم",
+            "en": "I understand"
+          }
+        },
+        {
+          "surface": "henüz",
+          "gloss": {
+            "fa": "هنوز؛ در منفی: هنوز نه",
+            "en": "yet (in a negative statement)"
+          }
+        },
+        {
+          "surface": "belirtilen",
+          "gloss": {
+            "fa": "اعلام‌شده؛ ذکرشده",
+            "en": "stated; specified"
+          }
+        },
+        {
+          "surface": "süre",
+          "gloss": {
+            "fa": "مدت",
+            "en": "period of time"
+          }
+        },
+        {
+          "surface": "dolmamış,",
+          "gloss": {
+            "fa": "هنوز تمام نشده؛ دربارهٔ مهلت",
+            "en": "has not expired (of a window)"
+          }
+        },
+        {
+          "surface": "yine",
+          "gloss": {
+            "fa": "بااین‌حال؛ در yine de",
+            "en": "still (with de)"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "kargo",
+          "gloss": {
+            "fa": "حمل بار؛ شرکت حمل در ترکیب",
+            "en": "cargo; parcel carrier (in the compound)"
+          }
+        },
+        {
+          "surface": "firmasıyla",
+          "gloss": {
+            "fa": "با شرکتِ",
+            "en": "with the company (compound form)"
+          }
+        },
+        {
+          "surface": "kontrol",
+          "gloss": {
+            "fa": "بررسی؛ همراه etmek",
+            "en": "checking (with etmek)"
+          }
+        },
+        {
+          "surface": "edeceğim.",
+          "gloss": {
+            "fa": "خواهم کرد؛ با kontrol: بررسی خواهم کرد",
+            "en": "I will do; with kontrol: I will check"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "elham",
+      "text": "Ne zaman bilgi alabilirim?",
+      "translation": {
+        "fa": "چه زمانی می‌توانم خبر بگیرم؟",
+        "en": "When can I get an update?"
+      },
+      "tokens": [
+        {
+          "surface": "Ne",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "zaman",
+          "gloss": {
+            "fa": "زمان؛ با o: پس",
+            "en": "time; with o: then"
+          }
+        },
+        {
+          "surface": "bilgi",
+          "gloss": {
+            "fa": "اطلاعات؛ خبر",
+            "en": "information; an update"
+          }
+        },
+        {
+          "surface": "alabilirim?",
+          "gloss": {
+            "fa": "می‌توانم بگیرم؛ خبر دریافت کنم در این بافت",
+            "en": "I can get (an update)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "agent",
+      "text": "Şimdi bir inceleme talebi açacağım, iki saat içinde size durum bilgisi vermeyi planlıyorum, teslimat saatini henüz doğrulayamıyorum.",
+      "translation": {
+        "fa": "حالا درخواست پیگیری باز می‌کنم؛ قصد دارم ظرف دو ساعت وضعیت را به شما اطلاع بدهم؛ هنوز زمان تحویل را نمی‌توانم تأیید کنم.",
+        "en": "I will open an inquiry now and plan to update you within two hours; I cannot confirm a delivery time yet."
+      },
+      "tokens": [
+        {
+          "surface": "Şimdi",
+          "gloss": {
+            "fa": "اکنون",
+            "en": "now"
+          }
+        },
+        {
+          "surface": "bir",
+          "gloss": {
+            "fa": "یک",
+            "en": "a; one"
+          }
+        },
+        {
+          "surface": "inceleme",
+          "gloss": {
+            "fa": "بررسی؛ پیگیری",
+            "en": "inquiry; investigation"
+          }
+        },
+        {
+          "surface": "talebi",
+          "gloss": {
+            "fa": "درخواست؛ در ترکیب درخواست پیگیری",
+            "en": "request (compound form)"
+          }
+        },
+        {
+          "surface": "açacağım,",
+          "gloss": {
+            "fa": "باز خواهم کرد؛ درخواست پیگیری ثبت می‌کنم",
+            "en": "I will open (an inquiry)"
+          }
+        },
+        {
+          "surface": "iki",
+          "gloss": {
+            "fa": "دو",
+            "en": "two"
+          }
+        },
+        {
+          "surface": "saat",
+          "gloss": {
+            "fa": "ساعت؛ مدت",
+            "en": "hours (duration)"
+          }
+        },
+        {
+          "surface": "içinde",
+          "gloss": {
+            "fa": "در طولِ؛ درونِ",
+            "en": "during; within"
+          }
+        },
+        {
+          "surface": "size",
+          "gloss": {
+            "fa": "به شما؛ برای شما",
+            "en": "to you"
+          }
+        },
+        {
+          "surface": "durum",
+          "gloss": {
+            "fa": "وضعیت",
+            "en": "status"
+          }
+        },
+        {
+          "surface": "bilgisi",
+          "gloss": {
+            "fa": "اطلاعاتِ؛ در ترکیب وضعیت",
+            "en": "information (compound form)"
+          }
+        },
+        {
+          "surface": "vermeyi",
+          "gloss": {
+            "fa": "دادن را",
+            "en": "giving (object)"
+          }
+        },
+        {
+          "surface": "planlıyorum,",
+          "gloss": {
+            "fa": "قصد دارم؛ برنامه دارم",
+            "en": "I plan"
+          }
+        },
+        {
+          "surface": "teslimat",
+          "gloss": {
+            "fa": "تحویل",
+            "en": "delivery"
+          }
+        },
+        {
+          "surface": "saatini",
+          "gloss": {
+            "fa": "زمان آن را",
+            "en": "its time (object)"
+          }
+        },
+        {
+          "surface": "henüz",
+          "gloss": {
+            "fa": "هنوز؛ در منفی: هنوز نه",
+            "en": "yet (in a negative statement)"
+          }
+        },
+        {
+          "surface": "doğrulayamıyorum.",
+          "gloss": {
+            "fa": "نمی‌توانم تأیید کنم",
+            "en": "I cannot confirm"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "elham",
+      "text": "Peki, paket daha da gecikirse iade veya yeniden gönderim mümkün mü?",
+      "translation": {
+        "fa": "خب، اگر بسته بیشتر تأخیر کرد بازپرداخت یا ارسال مجدد ممکن است؟",
+        "en": "If the parcel is delayed further, is a refund or reshipment possible?"
+      },
+      "tokens": [
+        {
+          "surface": "Peki,",
+          "gloss": {
+            "fa": "خب",
+            "en": "well"
+          }
+        },
+        {
+          "surface": "paket",
+          "gloss": {
+            "fa": "بسته؛ مرسوله",
+            "en": "parcel"
+          }
+        },
+        {
+          "surface": "daha",
+          "gloss": {
+            "fa": "بیشتر؛ نشان مقایسه",
+            "en": "more (comparative)"
+          }
+        },
+        {
+          "surface": "da",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "gecikirse",
+          "gloss": {
+            "fa": "اگر تأخیر کند",
+            "en": "if it is delayed"
+          }
+        },
+        {
+          "surface": "iade",
+          "gloss": {
+            "fa": "بازگرداندن؛ بازپرداخت",
+            "en": "return; repayment"
+          }
+        },
+        {
+          "surface": "veya",
+          "gloss": {
+            "fa": "یا",
+            "en": "or"
+          }
+        },
+        {
+          "surface": "yeniden",
+          "gloss": {
+            "fa": "دوباره",
+            "en": "again; re-"
+          }
+        },
+        {
+          "surface": "gönderim",
+          "gloss": {
+            "fa": "ارسال؛ فرستادن",
+            "en": "shipment; sending"
+          }
+        },
+        {
+          "surface": "mümkün",
+          "gloss": {
+            "fa": "ممکن",
+            "en": "possible"
+          }
+        },
+        {
+          "surface": "mü?",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "agent",
+      "text": "Bu sipariş için sunduğumuz çözüme göre, iki gün daha geçip paket gelmezse tam iade veya yeniden gönderim seçebilirsiniz, ayrıntıları yazılı ileteceğim.",
+      "translation": {
+        "fa": "طبق راه‌حلی که برای این سفارش ارائه می‌کنیم، اگر دو روز دیگر هم بگذرد و بسته نرسد می‌توانید بازپرداخت کامل یا ارسال مجدد را انتخاب کنید؛ جزئیات را کتبی می‌فرستم.",
+        "en": "Under the resolution we offer for this order, if two more days pass without arrival you can choose a full refund or reshipment; I will send the details in writing."
+      },
+      "tokens": [
+        {
+          "surface": "Bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "sipariş",
+          "gloss": {
+            "fa": "سفارش؛ با etmek یا vermek: سفارش‌دادن",
+            "en": "order (with etmek or vermek)"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "sunduğumuz",
+          "gloss": {
+            "fa": "که ارائه می‌کنیم",
+            "en": "that we offer"
+          }
+        },
+        {
+          "surface": "çözüme",
+          "gloss": {
+            "fa": "به راه‌حل؛ بر اساس راه‌حل با göre",
+            "en": "resolution (dative)"
+          }
+        },
+        {
+          "surface": "göre,",
+          "gloss": {
+            "fa": "طبق؛ بر اساس؛ متناسب با",
+            "en": "according to; based on"
+          }
+        },
+        {
+          "surface": "iki",
+          "gloss": {
+            "fa": "دو",
+            "en": "two"
+          }
+        },
+        {
+          "surface": "gün",
+          "gloss": {
+            "fa": "روز",
+            "en": "day"
+          }
+        },
+        {
+          "surface": "daha",
+          "gloss": {
+            "fa": "بیشتر؛ نشان مقایسه",
+            "en": "more (comparative)"
+          }
+        },
+        {
+          "surface": "geçip",
+          "gloss": {
+            "fa": "گذشته و سپس",
+            "en": "passing and then"
+          }
+        },
+        {
+          "surface": "paket",
+          "gloss": {
+            "fa": "بسته؛ مرسوله",
+            "en": "parcel"
+          }
+        },
+        {
+          "surface": "gelmezse",
+          "gloss": {
+            "fa": "اگر نرسد",
+            "en": "if it does not arrive"
+          }
+        },
+        {
+          "surface": "tam",
+          "gloss": {
+            "fa": "دقیقاً؛ کامل",
+            "en": "exactly; full"
+          }
+        },
+        {
+          "surface": "iade",
+          "gloss": {
+            "fa": "بازپرداخت پول",
+            "en": "refund"
+          }
+        },
+        {
+          "surface": "veya",
+          "gloss": {
+            "fa": "یا",
+            "en": "or"
+          }
+        },
+        {
+          "surface": "yeniden",
+          "gloss": {
+            "fa": "دوباره",
+            "en": "again; re-"
+          }
+        },
+        {
+          "surface": "gönderim",
+          "gloss": {
+            "fa": "ارسال؛ فرستادن",
+            "en": "shipment; sending"
+          }
+        },
+        {
+          "surface": "seçebilirsiniz,",
+          "gloss": {
+            "fa": "می‌توانید انتخاب کنید",
+            "en": "you can choose (polite)"
+          }
+        },
+        {
+          "surface": "ayrıntıları",
+          "gloss": {
+            "fa": "جزئیات را",
+            "en": "the details (object)"
+          }
+        },
+        {
+          "surface": "yazılı",
+          "gloss": {
+            "fa": "نوشته‌شده",
+            "en": "written"
+          }
+        },
+        {
+          "surface": "ileteceğim.",
+          "gloss": {
+            "fa": "خواهم رساند",
+            "en": "I will pass on"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "speakerId": "elham",
+      "text": "Yani iki saat içinde teslimat değil, durum güncellemesi beklemeliyim.",
+      "translation": {
+        "fa": "یعنی باید ظرف دو ساعت منتظر خبر وضعیت باشم، نه تحویل.",
+        "en": "So I should expect a status update within two hours, not delivery."
+      },
+      "tokens": [
+        {
+          "surface": "Yani",
+          "gloss": {
+            "fa": "یعنی",
+            "en": "so; that means"
+          }
+        },
+        {
+          "surface": "iki",
+          "gloss": {
+            "fa": "دو",
+            "en": "two"
+          }
+        },
+        {
+          "surface": "saat",
+          "gloss": {
+            "fa": "ساعت؛ مدت",
+            "en": "hours (duration)"
+          }
+        },
+        {
+          "surface": "içinde",
+          "gloss": {
+            "fa": "در طولِ؛ درونِ",
+            "en": "during; within"
+          }
+        },
+        {
+          "surface": "teslimat",
+          "gloss": {
+            "fa": "تحویل",
+            "en": "delivery"
+          }
+        },
+        {
+          "surface": "değil,",
+          "gloss": {
+            "fa": "نیست",
+            "en": "not"
+          }
+        },
+        {
+          "surface": "durum",
+          "gloss": {
+            "fa": "وضعیت",
+            "en": "status"
+          }
+        },
+        {
+          "surface": "güncellemesi",
+          "gloss": {
+            "fa": "به‌روزرسانیِ؛ خبر جدیدِ",
+            "en": "update (compound form)"
+          }
+        },
+        {
+          "surface": "beklemeliyim.",
+          "gloss": {
+            "fa": "باید منتظر باشم",
+            "en": "I should expect; I need to wait"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "speakerId": "agent",
+      "text": "Evet, ayrıca yerel tüketici haklarınız ve sipariş koşulları da geçerlidir.",
+      "translation": {
+        "fa": "بله؛ حقوق محلی مصرف‌کننده و شرایط سفارش هم معتبرند.",
+        "en": "Yes; your local consumer rights and order terms also apply."
+      },
+      "tokens": [
+        {
+          "surface": "Evet,",
+          "gloss": {
+            "fa": "بله",
+            "en": "yes"
+          }
+        },
+        {
+          "surface": "ayrıca",
+          "gloss": {
+            "fa": "همچنین؛ جداگانه",
+            "en": "also; additionally"
+          }
+        },
+        {
+          "surface": "yerel",
+          "gloss": {
+            "fa": "محلی",
+            "en": "local"
+          }
+        },
+        {
+          "surface": "tüketici",
+          "gloss": {
+            "fa": "مصرف‌کننده",
+            "en": "consumer"
+          }
+        },
+        {
+          "surface": "haklarınız",
+          "gloss": {
+            "fa": "حقوق شما",
+            "en": "your rights"
+          }
+        },
+        {
+          "surface": "ve",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "sipariş",
+          "gloss": {
+            "fa": "سفارش؛ با etmek یا vermek: سفارش‌دادن",
+            "en": "order (with etmek or vermek)"
+          }
+        },
+        {
+          "surface": "koşulları",
+          "gloss": {
+            "fa": "شرایط؛ جزء ترکیب سفارش",
+            "en": "terms (compound form)"
+          }
+        },
+        {
+          "surface": "da",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "geçerlidir.",
+          "gloss": {
+            "fa": "معتبر است؛ برقرار است",
+            "en": "applies; remains valid"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t13",
+      "speakerId": "elham",
+      "text": "Anladım, yazılı açıklamayı bekleyeceğim, gerekirse tekrar ulaşırım.",
+      "translation": {
+        "fa": "فهمیدم؛ منتظر توضیح کتبی می‌مانم و اگر لازم شد دوباره تماس می‌گیرم.",
+        "en": "I understand; I will wait for the written explanation and contact you again if needed."
+      },
+      "tokens": [
+        {
+          "surface": "Anladım,",
+          "gloss": {
+            "fa": "فهمیدم",
+            "en": "I understood"
+          }
+        },
+        {
+          "surface": "yazılı",
+          "gloss": {
+            "fa": "نوشته‌شده",
+            "en": "written"
+          }
+        },
+        {
+          "surface": "açıklamayı",
+          "gloss": {
+            "fa": "توضیح را",
+            "en": "the explanation (object)"
+          }
+        },
+        {
+          "surface": "bekleyeceğim,",
+          "gloss": {
+            "fa": "منتظر خواهم ماند",
+            "en": "I will wait"
+          }
+        },
+        {
+          "surface": "gerekirse",
+          "gloss": {
+            "fa": "اگر لازم شد",
+            "en": "if needed"
+          }
+        },
+        {
+          "surface": "tekrar",
+          "gloss": {
+            "fa": "دوباره",
+            "en": "again"
+          }
+        },
+        {
+          "surface": "ulaşırım.",
+          "gloss": {
+            "fa": "تماس می‌گیرم؛ دوباره دسترسی می‌یابم",
+            "en": "I will contact; I can reach out"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t14",
+      "speakerId": "agent",
+      "text": "Elbette, gelişmeleri bildireceğim, belirsizlik için özür dilerim.",
+      "translation": {
+        "fa": "حتماً؛ تحولات را خبر می‌دهم؛ بابت ابهام عذر می‌خواهم.",
+        "en": "Of course; I will keep you informed; I apologize for the uncertainty."
+      },
+      "tokens": [
+        {
+          "surface": "Elbette,",
+          "gloss": {
+            "fa": "البته",
+            "en": "certainly"
+          }
+        },
+        {
+          "surface": "gelişmeleri",
+          "gloss": {
+            "fa": "تحولات را",
+            "en": "the developments (object)"
+          }
+        },
+        {
+          "surface": "bildireceğim,",
+          "gloss": {
+            "fa": "اطلاع خواهم داد",
+            "en": "I will inform"
+          }
+        },
+        {
+          "surface": "belirsizlik",
+          "gloss": {
+            "fa": "ابهام؛ نامعلومی",
+            "en": "uncertainty"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "özür",
+          "gloss": {
+            "fa": "عذرخواهی؛ همراه dilemek",
+            "en": "apology (with dilemek)"
+          }
+        },
+        {
+          "surface": "dilerim.",
+          "gloss": {
+            "fa": "می‌خواهم؛ در Özür dilerim: عذر می‌خواهم",
+            "en": "I ask; with özür: I apologize"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t15",
+      "speakerId": "elham",
+      "text": "Teşekkürler, henüz sonuçlanmadığını biliyorum ama sonraki adım netleşti.",
+      "translation": {
+        "fa": "ممنون؛ می‌دانم هنوز حل نشده، اما گام بعد روشن شد.",
+        "en": "Thank you; I know it is not resolved yet, but the next step is clear."
+      },
+      "tokens": [
+        {
+          "surface": "Teşekkürler,",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        },
+        {
+          "surface": "henüz",
+          "gloss": {
+            "fa": "هنوز؛ در منفی: هنوز نه",
+            "en": "yet (in a negative statement)"
+          }
+        },
+        {
+          "surface": "sonuçlanmadığını",
+          "gloss": {
+            "fa": "اینکه هنوز حل نشده",
+            "en": "that it is not resolved"
+          }
+        },
+        {
+          "surface": "biliyorum",
+          "gloss": {
+            "fa": "می‌شناسم؛ می‌دانم",
+            "en": "I know"
+          }
+        },
+        {
+          "surface": "ama",
+          "gloss": {
+            "fa": "اما",
+            "en": "but"
+          }
+        },
+        {
+          "surface": "sonraki",
+          "gloss": {
+            "fa": "پس از آن؛ بعدی",
+            "en": "afterwards; following"
+          }
+        },
+        {
+          "surface": "adım",
+          "gloss": {
+            "fa": "قدم؛ گام",
+            "en": "step"
+          }
+        },
+        {
+          "surface": "netleşti.",
+          "gloss": {
+            "fa": "روشن شد",
+            "en": "has become clear"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "üç",
+        "pronunciation": {
+          "faReading": "وْچ",
+          "ipa": "/ytʃ/"
+        },
+        "meaning": {
+          "fa": "سه",
+          "en": "three"
+        },
+        "example": {
+          "text": "Üç gün önce internetten sipariş verdim, paket henüz gelmedi.",
+          "translation": {
+            "fa": "سه روز پیش اینترنتی سفارش دادم؛ بسته هنوز نرسیده.",
+            "en": "I ordered online three days ago; the parcel has not arrived yet."
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "gün",
+        "pronunciation": {
+          "faReading": "گوْن",
+          "ipa": "/ɡyn/"
+        },
+        "meaning": {
+          "fa": "روز",
+          "en": "day"
+        },
+        "example": {
+          "text": "Üç gün önce internetten sipariş verdim, paket henüz gelmedi.",
+          "translation": {
+            "fa": "سه روز پیش اینترنتی سفارش دادم؛ بسته هنوز نرسیده.",
+            "en": "I ordered online three days ago; the parcel has not arrived yet."
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "önce",
+        "pronunciation": {
+          "faReading": "ؤنجِ",
+          "ipa": "/øndʒe/"
+        },
+        "meaning": {
+          "fa": "پیش؛ با گذشته: پیش، با bitmeden: پیش از",
+          "en": "ago; before"
+        },
+        "example": {
+          "text": "Üç gün önce internetten sipariş verdim, paket henüz gelmedi.",
+          "translation": {
+            "fa": "سه روز پیش اینترنتی سفارش دادم؛ بسته هنوز نرسیده.",
+            "en": "I ordered online three days ago; the parcel has not arrived yet."
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "internetten",
+        "pronunciation": {
+          "faReading": "ینتِرنِتتِن",
+          "ipa": "/inteɾnetten/"
+        },
+        "meaning": {
+          "fa": "از اینترنت؛ اینترنتی",
+          "en": "online"
+        },
+        "example": {
+          "text": "Üç gün önce internetten sipariş verdim, paket henüz gelmedi.",
+          "translation": {
+            "fa": "سه روز پیش اینترنتی سفارش دادم؛ بسته هنوز نرسیده.",
+            "en": "I ordered online three days ago; the parcel has not arrived yet."
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "sipariş",
+        "pronunciation": {
+          "faReading": "سیپاریش",
+          "ipa": "/sipaɾiʃ/"
+        },
+        "meaning": {
+          "fa": "سفارش؛ با etmek یا vermek: سفارش‌دادن",
+          "en": "order (with etmek or vermek)"
+        },
+        "example": {
+          "text": "Üç gün önce internetten sipariş verdim, paket henüz gelmedi.",
+          "translation": {
+            "fa": "سه روز پیش اینترنتی سفارش دادم؛ بسته هنوز نرسیده.",
+            "en": "I ordered online three days ago; the parcel has not arrived yet."
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "verdim",
+        "pronunciation": {
+          "faReading": "وِردیم",
+          "ipa": "/veɾdim/"
+        },
+        "meaning": {
+          "fa": "دادم؛ با sipariş: سفارش دادم",
+          "en": "I gave; with sipariş: I ordered"
+        },
+        "example": {
+          "text": "Üç gün önce internetten sipariş verdim, paket henüz gelmedi.",
+          "translation": {
+            "fa": "سه روز پیش اینترنتی سفارش دادم؛ بسته هنوز نرسیده.",
+            "en": "I ordered online three days ago; the parcel has not arrived yet."
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "paket",
+        "pronunciation": {
+          "faReading": "پاکِت",
+          "ipa": "/paket/"
+        },
+        "meaning": {
+          "fa": "بسته؛ مرسوله",
+          "en": "parcel"
+        },
+        "example": {
+          "text": "Üç gün önce internetten sipariş verdim, paket henüz gelmedi.",
+          "translation": {
+            "fa": "سه روز پیش اینترنتی سفارش دادم؛ بسته هنوز نرسیده.",
+            "en": "I ordered online three days ago; the parcel has not arrived yet."
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "henüz",
+        "pronunciation": {
+          "faReading": "هِنوْز",
+          "ipa": "/henyz/"
+        },
+        "meaning": {
+          "fa": "هنوز؛ در منفی: هنوز نه",
+          "en": "yet (in a negative statement)"
+        },
+        "example": {
+          "text": "Üç gün önce internetten sipariş verdim, paket henüz gelmedi.",
+          "translation": {
+            "fa": "سه روز پیش اینترنتی سفارش دادم؛ بسته هنوز نرسیده.",
+            "en": "I ordered online three days ago; the parcel has not arrived yet."
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "gelmedi",
+        "pronunciation": {
+          "faReading": "گِلمِدی",
+          "ipa": "/ɡelmedi/"
+        },
+        "meaning": {
+          "fa": "نیامده؛ نرسیده",
+          "en": "has not arrived"
+        },
+        "example": {
+          "text": "Üç gün önce internetten sipariş verdim, paket henüz gelmedi.",
+          "translation": {
+            "fa": "سه روز پیش اینترنتی سفارش دادم؛ بسته هنوز نرسیده.",
+            "en": "I ordered online three days ago; the parcel has not arrived yet."
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "kontrol",
+        "pronunciation": {
+          "faReading": "کُنترُل",
+          "ipa": "/kontɾol/"
+        },
+        "meaning": {
+          "fa": "بررسی؛ همراه etmek",
+          "en": "checking (with etmek)"
+        },
+        "example": {
+          "text": "Kontrol edeyim, sipariş numaranızı alabilir miyim?",
+          "translation": {
+            "fa": "بررسی کنم؛ شمارهٔ سفارشتان را می‌فرمایید؟",
+            "en": "Let me check; may I have your order number?"
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "edeyim",
+        "pronunciation": {
+          "faReading": "اِدِییم",
+          "ipa": "/edejim/"
+        },
+        "meaning": {
+          "fa": "بگذار انجام دهم؛ با kontrol: بگذار بررسی کنم",
+          "en": "let me do; with kontrol: let me check"
+        },
+        "example": {
+          "text": "Kontrol edeyim, sipariş numaranızı alabilir miyim?",
+          "translation": {
+            "fa": "بررسی کنم؛ شمارهٔ سفارشتان را می‌فرمایید؟",
+            "en": "Let me check; may I have your order number?"
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "numaranızı",
+        "pronunciation": {
+          "faReading": "نوماراناِزاِ",
+          "ipa": "/numaɾanɯzɯ/"
+        },
+        "meaning": {
+          "fa": "شماره‌تان را",
+          "en": "your number (object)"
+        },
+        "example": {
+          "text": "Kontrol edeyim, sipariş numaranızı alabilir miyim?",
+          "translation": {
+            "fa": "بررسی کنم؛ شمارهٔ سفارشتان را می‌فرمایید؟",
+            "en": "Let me check; may I have your order number?"
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "alabilir",
+        "pronunciation": {
+          "faReading": "الابیلیر",
+          "ipa": "/alabiliɾ/"
+        },
+        "meaning": {
+          "fa": "می‌تواند بگیرد",
+          "en": "can have; can take"
+        },
+        "example": {
+          "text": "Kontrol edeyim, sipariş numaranızı alabilir miyim?",
+          "translation": {
+            "fa": "بررسی کنم؛ شمارهٔ سفارشتان را می‌فرمایید؟",
+            "en": "Let me check; may I have your order number?"
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "miyim",
+        "pronunciation": {
+          "faReading": "میییم",
+          "ipa": "/mijim/"
+        },
+        "meaning": {
+          "fa": "آیا من ...؟؛ جزء پرسشی",
+          "en": "first-person question ending"
+        },
+        "example": {
+          "text": "Kontrol edeyim, sipariş numaranızı alabilir miyim?",
+          "translation": {
+            "fa": "بررسی کنم؛ شمارهٔ سفارشتان را می‌فرمایید؟",
+            "en": "Let me check; may I have your order number?"
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "yedi",
+        "pronunciation": {
+          "faReading": "یِدی",
+          "ipa": "/jedi/"
+        },
+        "meaning": {
+          "fa": "هفت",
+          "en": "seven"
+        },
+        "example": {
+          "text": "Yedi sekiz dokuz, sıfır iki üç dört.",
+          "translation": {
+            "fa": "هفت هشت نه، صفر دو سه چهار.",
+            "en": "Seven eight nine, zero two three four."
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "sekiz",
+        "pronunciation": {
+          "faReading": "سِکیز",
+          "ipa": "/sekiz/"
+        },
+        "meaning": {
+          "fa": "هشت",
+          "en": "eight"
+        },
+        "example": {
+          "text": "Yedi sekiz dokuz, sıfır iki üç dört.",
+          "translation": {
+            "fa": "هفت هشت نه، صفر دو سه چهار.",
+            "en": "Seven eight nine, zero two three four."
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "dokuz",
+        "pronunciation": {
+          "faReading": "دُکوز",
+          "ipa": "/dokuz/"
+        },
+        "meaning": {
+          "fa": "نه",
+          "en": "nine"
+        },
+        "example": {
+          "text": "Yedi sekiz dokuz, sıfır iki üç dört.",
+          "translation": {
+            "fa": "هفت هشت نه، صفر دو سه چهار.",
+            "en": "Seven eight nine, zero two three four."
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "sıfır",
+        "pronunciation": {
+          "faReading": "ساِفاِر",
+          "ipa": "/sɯfɯɾ/"
+        },
+        "meaning": {
+          "fa": "صفر",
+          "en": "zero"
+        },
+        "example": {
+          "text": "Yedi sekiz dokuz, sıfır iki üç dört.",
+          "translation": {
+            "fa": "هفت هشت نه، صفر دو سه چهار.",
+            "en": "Seven eight nine, zero two three four."
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "iki",
+        "pronunciation": {
+          "faReading": "یکی",
+          "ipa": "/iki/"
+        },
+        "meaning": {
+          "fa": "دو",
+          "en": "two"
+        },
+        "example": {
+          "text": "Yedi sekiz dokuz, sıfır iki üç dört.",
+          "translation": {
+            "fa": "هفت هشت نه، صفر دو سه چهار.",
+            "en": "Seven eight nine, zero two three four."
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "dört",
+        "pronunciation": {
+          "faReading": "دؤرت",
+          "ipa": "/døɾt/"
+        },
+        "meaning": {
+          "fa": "چهار",
+          "en": "four"
+        },
+        "example": {
+          "text": "Yedi sekiz dokuz, sıfır iki üç dört.",
+          "translation": {
+            "fa": "هفت هشت نه، صفر دو سه چهار.",
+            "en": "Seven eight nine, zero two three four."
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "teşekkürler",
+        "pronunciation": {
+          "faReading": "تِشِکّوْرلِر",
+          "ipa": "/teʃekkyɾleɾ/"
+        },
+        "meaning": {
+          "fa": "ممنون",
+          "en": "thanks"
+        },
+        "example": {
+          "text": "Teşekkürler, siparişte beş günlük teslimat süresi görünüyor.",
+          "translation": {
+            "fa": "ممنون؛ در سفارش بازهٔ تحویل پنج‌روزه دیده می‌شود.",
+            "en": "Thank you; the order shows a five-day delivery window."
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "siparişte",
+        "pronunciation": {
+          "faReading": "سیپاریشتِ",
+          "ipa": "/sipaɾiʃte/"
+        },
+        "meaning": {
+          "fa": "در سفارش",
+          "en": "in the order"
+        },
+        "example": {
+          "text": "Teşekkürler, siparişte beş günlük teslimat süresi görünüyor.",
+          "translation": {
+            "fa": "ممنون؛ در سفارش بازهٔ تحویل پنج‌روزه دیده می‌شود.",
+            "en": "Thank you; the order shows a five-day delivery window."
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "beş",
+        "pronunciation": {
+          "faReading": "بِش",
+          "ipa": "/beʃ/"
+        },
+        "meaning": {
+          "fa": "پنج",
+          "en": "five"
+        },
+        "example": {
+          "text": "Teşekkürler, siparişte beş günlük teslimat süresi görünüyor.",
+          "translation": {
+            "fa": "ممنون؛ در سفارش بازهٔ تحویل پنج‌روزه دیده می‌شود.",
+            "en": "Thank you; the order shows a five-day delivery window."
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "günlük",
+        "pronunciation": {
+          "faReading": "گوْنلوْک",
+          "ipa": "/ɡynlyk/"
+        },
+        "meaning": {
+          "fa": "روزه؛ در بازهٔ پنج‌روزه",
+          "en": "-day (a five-day window)"
+        },
+        "example": {
+          "text": "Teşekkürler, siparişte beş günlük teslimat süresi görünüyor.",
+          "translation": {
+            "fa": "ممنون؛ در سفارش بازهٔ تحویل پنج‌روزه دیده می‌شود.",
+            "en": "Thank you; the order shows a five-day delivery window."
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "teslimat",
+        "pronunciation": {
+          "faReading": "تِسلیمات",
+          "ipa": "/teslimat/"
+        },
+        "meaning": {
+          "fa": "تحویل",
+          "en": "delivery"
+        },
+        "example": {
+          "text": "Teşekkürler, siparişte beş günlük teslimat süresi görünüyor.",
+          "translation": {
+            "fa": "ممنون؛ در سفارش بازهٔ تحویل پنج‌روزه دیده می‌شود.",
+            "en": "Thank you; the order shows a five-day delivery window."
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "süresi",
+        "pronunciation": {
+          "faReading": "سوْرِسی",
+          "ipa": "/syɾesi/"
+        },
+        "meaning": {
+          "fa": "مدت آن؛ بازهٔ آن",
+          "en": "its period; window"
+        },
+        "example": {
+          "text": "Teşekkürler, siparişte beş günlük teslimat süresi görünüyor.",
+          "translation": {
+            "fa": "ممنون؛ در سفارش بازهٔ تحویل پنج‌روزه دیده می‌شود.",
+            "en": "Thank you; the order shows a five-day delivery window."
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "görünüyor",
+        "pronunciation": {
+          "faReading": "گؤروْنوْیُر",
+          "ipa": "/ɡøɾynyjoɾ/"
+        },
+        "meaning": {
+          "fa": "به نظر می‌رسد",
+          "en": "looks; seems"
+        },
+        "example": {
+          "text": "Teşekkürler, siparişte beş günlük teslimat süresi görünüyor.",
+          "translation": {
+            "fa": "ممنون؛ در سفارش بازهٔ تحویل پنج‌روزه دیده می‌شود.",
+            "en": "Thank you; the order shows a five-day delivery window."
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "geçti",
+        "pronunciation": {
+          "faReading": "گِچتی",
+          "ipa": "/ɡetʃti/"
+        },
+        "meaning": {
+          "fa": "گذشت؛ گذشته است",
+          "en": "has passed"
+        },
+        "example": {
+          "text": "Üç gün geçti ama takip sayfası güncellenmedi, ürünlere bu hafta ihtiyacım var.",
+          "translation": {
+            "fa": "سه روز گذشته، اما صفحهٔ رهگیری به‌روز نشده؛ این هفته کالاها را لازم دارم.",
+            "en": "Three days have passed, but tracking has not been updated; I need the items this week."
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "ama",
+        "pronunciation": {
+          "faReading": "اما",
+          "ipa": "/ama/"
+        },
+        "meaning": {
+          "fa": "اما",
+          "en": "but"
+        },
+        "example": {
+          "text": "Üç gün geçti ama takip sayfası güncellenmedi, ürünlere bu hafta ihtiyacım var.",
+          "translation": {
+            "fa": "سه روز گذشته، اما صفحهٔ رهگیری به‌روز نشده؛ این هفته کالاها را لازم دارم.",
+            "en": "Three days have passed, but tracking has not been updated; I need the items this week."
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "takip",
+        "pronunciation": {
+          "faReading": "تاکیپ",
+          "ipa": "/takip/"
+        },
+        "meaning": {
+          "fa": "رهگیری؛ پیگیری",
+          "en": "tracking"
+        },
+        "example": {
+          "text": "Üç gün geçti ama takip sayfası güncellenmedi, ürünlere bu hafta ihtiyacım var.",
+          "translation": {
+            "fa": "سه روز گذشته، اما صفحهٔ رهگیری به‌روز نشده؛ این هفته کالاها را لازم دارم.",
+            "en": "Three days have passed, but tracking has not been updated; I need the items this week."
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "sayfası",
+        "pronunciation": {
+          "faReading": "سایفاساِ",
+          "ipa": "/sajfasɯ/"
+        },
+        "meaning": {
+          "fa": "صفحه؛ در ترکیب رهگیری",
+          "en": "page (compound form)"
+        },
+        "example": {
+          "text": "Üç gün geçti ama takip sayfası güncellenmedi, ürünlere bu hafta ihtiyacım var.",
+          "translation": {
+            "fa": "سه روز گذشته، اما صفحهٔ رهگیری به‌روز نشده؛ این هفته کالاها را لازم دارم.",
+            "en": "Three days have passed, but tracking has not been updated; I need the items this week."
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "güncellenmedi",
+        "pronunciation": {
+          "faReading": "گوْنجِللِنمِدی",
+          "ipa": "/ɡyndʒellenmedi/"
+        },
+        "meaning": {
+          "fa": "به‌روز نشده",
+          "en": "has not been updated"
+        },
+        "example": {
+          "text": "Üç gün geçti ama takip sayfası güncellenmedi, ürünlere bu hafta ihtiyacım var.",
+          "translation": {
+            "fa": "سه روز گذشته، اما صفحهٔ رهگیری به‌روز نشده؛ این هفته کالاها را لازم دارم.",
+            "en": "Three days have passed, but tracking has not been updated; I need the items this week."
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "ürünlere",
+        "pronunciation": {
+          "faReading": "وْروْنلِرِ",
+          "ipa": "/yɾynleɾe/"
+        },
+        "meaning": {
+          "fa": "به کالاها؛ با ihtiyacım var: کالاها را لازم دارم",
+          "en": "items (dative, with need)"
+        },
+        "example": {
+          "text": "Üç gün geçti ama takip sayfası güncellenmedi, ürünlere bu hafta ihtiyacım var.",
+          "translation": {
+            "fa": "سه روز گذشته، اما صفحهٔ رهگیری به‌روز نشده؛ این هفته کالاها را لازم دارم.",
+            "en": "Three days have passed, but tracking has not been updated; I need the items this week."
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "bu",
+        "pronunciation": {
+          "faReading": "بو",
+          "ipa": "/bu/"
+        },
+        "meaning": {
+          "fa": "این",
+          "en": "this"
+        },
+        "example": {
+          "text": "Üç gün geçti ama takip sayfası güncellenmedi, ürünlere bu hafta ihtiyacım var.",
+          "translation": {
+            "fa": "سه روز گذشته، اما صفحهٔ رهگیری به‌روز نشده؛ این هفته کالاها را لازم دارم.",
+            "en": "Three days have passed, but tracking has not been updated; I need the items this week."
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "hafta",
+        "pronunciation": {
+          "faReading": "هافتا",
+          "ipa": "/hafta/"
+        },
+        "meaning": {
+          "fa": "هفته",
+          "en": "week"
+        },
+        "example": {
+          "text": "Üç gün geçti ama takip sayfası güncellenmedi, ürünlere bu hafta ihtiyacım var.",
+          "translation": {
+            "fa": "سه روز گذشته، اما صفحهٔ رهگیری به‌روز نشده؛ این هفته کالاها را لازم دارم.",
+            "en": "Three days have passed, but tracking has not been updated; I need the items this week."
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "ihtiyacım",
+        "pronunciation": {
+          "faReading": "یهتییاجاِم",
+          "ipa": "/ihtijadʒɯm/"
+        },
+        "meaning": {
+          "fa": "نیاز من؛ با var: نیاز دارم",
+          "en": "my need; with var: I need"
+        },
+        "example": {
+          "text": "Üç gün geçti ama takip sayfası güncellenmedi, ürünlere bu hafta ihtiyacım var.",
+          "translation": {
+            "fa": "سه روز گذشته، اما صفحهٔ رهگیری به‌روز نشده؛ این هفته کالاها را لازم دارم.",
+            "en": "Three days have passed, but tracking has not been updated; I need the items this week."
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "var",
+        "pronunciation": {
+          "faReading": "وار",
+          "ipa": "/vaɾ/"
+        },
+        "meaning": {
+          "fa": "هست؛ وجود دارد",
+          "en": "there is; have"
+        },
+        "example": {
+          "text": "Üç gün geçti ama takip sayfası güncellenmedi, ürünlere bu hafta ihtiyacım var.",
+          "translation": {
+            "fa": "سه روز گذشته، اما صفحهٔ رهگیری به‌روز نشده؛ این هفته کالاها را لازم دارم.",
+            "en": "Three days have passed, but tracking has not been updated; I need the items this week."
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "anlıyorum",
+        "pronunciation": {
+          "faReading": "انلاِیُروم",
+          "ipa": "/anlɯjoɾum/"
+        },
+        "meaning": {
+          "fa": "می‌فهمم",
+          "en": "I understand"
+        },
+        "example": {
+          "text": "Anlıyorum, henüz belirtilen süre dolmamış, yine de kargo firmasıyla kontrol edeceğim.",
+          "translation": {
+            "fa": "می‌فهمم؛ بازهٔ اعلام‌شده هنوز تمام نشده، بااین‌حال با شرکت حمل بررسی می‌کنم.",
+            "en": "I understand; the stated window has not expired yet, but I will still check with the carrier."
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "belirtilen",
+        "pronunciation": {
+          "faReading": "بِلیرتیلِن",
+          "ipa": "/beliɾtilen/"
+        },
+        "meaning": {
+          "fa": "اعلام‌شده؛ ذکرشده",
+          "en": "stated; specified"
+        },
+        "example": {
+          "text": "Anlıyorum, henüz belirtilen süre dolmamış, yine de kargo firmasıyla kontrol edeceğim.",
+          "translation": {
+            "fa": "می‌فهمم؛ بازهٔ اعلام‌شده هنوز تمام نشده، بااین‌حال با شرکت حمل بررسی می‌کنم.",
+            "en": "I understand; the stated window has not expired yet, but I will still check with the carrier."
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "süre",
+        "pronunciation": {
+          "faReading": "سوْرِ",
+          "ipa": "/syɾe/"
+        },
+        "meaning": {
+          "fa": "مدت",
+          "en": "period of time"
+        },
+        "example": {
+          "text": "Anlıyorum, henüz belirtilen süre dolmamış, yine de kargo firmasıyla kontrol edeceğim.",
+          "translation": {
+            "fa": "می‌فهمم؛ بازهٔ اعلام‌شده هنوز تمام نشده، بااین‌حال با شرکت حمل بررسی می‌کنم.",
+            "en": "I understand; the stated window has not expired yet, but I will still check with the carrier."
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "dolmamış",
+        "pronunciation": {
+          "faReading": "دُلماماِش",
+          "ipa": "/dolmamɯʃ/"
+        },
+        "meaning": {
+          "fa": "هنوز تمام نشده؛ دربارهٔ مهلت",
+          "en": "has not expired (of a window)"
+        },
+        "example": {
+          "text": "Anlıyorum, henüz belirtilen süre dolmamış, yine de kargo firmasıyla kontrol edeceğim.",
+          "translation": {
+            "fa": "می‌فهمم؛ بازهٔ اعلام‌شده هنوز تمام نشده، بااین‌حال با شرکت حمل بررسی می‌کنم.",
+            "en": "I understand; the stated window has not expired yet, but I will still check with the carrier."
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "yine",
+        "pronunciation": {
+          "faReading": "یینِ",
+          "ipa": "/jine/"
+        },
+        "meaning": {
+          "fa": "بااین‌حال؛ در yine de",
+          "en": "still (with de)"
+        },
+        "example": {
+          "text": "Anlıyorum, henüz belirtilen süre dolmamış, yine de kargo firmasıyla kontrol edeceğim.",
+          "translation": {
+            "fa": "می‌فهمم؛ بازهٔ اعلام‌شده هنوز تمام نشده، بااین‌حال با شرکت حمل بررسی می‌کنم.",
+            "en": "I understand; the stated window has not expired yet, but I will still check with the carrier."
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "de",
+        "pronunciation": {
+          "faReading": "دِ",
+          "ipa": "/de/"
+        },
+        "meaning": {
+          "fa": "هم؛ نیز",
+          "en": "also; too"
+        },
+        "example": {
+          "text": "Anlıyorum, henüz belirtilen süre dolmamış, yine de kargo firmasıyla kontrol edeceğim.",
+          "translation": {
+            "fa": "می‌فهمم؛ بازهٔ اعلام‌شده هنوز تمام نشده، بااین‌حال با شرکت حمل بررسی می‌کنم.",
+            "en": "I understand; the stated window has not expired yet, but I will still check with the carrier."
+          }
+        }
+      },
+      {
+        "id": "w044",
+        "text": "kargo",
+        "pronunciation": {
+          "faReading": "کارگُ",
+          "ipa": "/kaɾɡo/"
+        },
+        "meaning": {
+          "fa": "حمل بار؛ شرکت حمل در ترکیب",
+          "en": "cargo; parcel carrier (in the compound)"
+        },
+        "example": {
+          "text": "Anlıyorum, henüz belirtilen süre dolmamış, yine de kargo firmasıyla kontrol edeceğim.",
+          "translation": {
+            "fa": "می‌فهمم؛ بازهٔ اعلام‌شده هنوز تمام نشده، بااین‌حال با شرکت حمل بررسی می‌کنم.",
+            "en": "I understand; the stated window has not expired yet, but I will still check with the carrier."
+          }
+        }
+      },
+      {
+        "id": "w045",
+        "text": "firmasıyla",
+        "pronunciation": {
+          "faReading": "فیرماساِیلا",
+          "ipa": "/fiɾmasɯjla/"
+        },
+        "meaning": {
+          "fa": "با شرکتِ",
+          "en": "with the company (compound form)"
+        },
+        "example": {
+          "text": "Anlıyorum, henüz belirtilen süre dolmamış, yine de kargo firmasıyla kontrol edeceğim.",
+          "translation": {
+            "fa": "می‌فهمم؛ بازهٔ اعلام‌شده هنوز تمام نشده، بااین‌حال با شرکت حمل بررسی می‌کنم.",
+            "en": "I understand; the stated window has not expired yet, but I will still check with the carrier."
+          }
+        }
+      },
+      {
+        "id": "w046",
+        "text": "edeceğim",
+        "pronunciation": {
+          "faReading": "اِدِجِژیم",
+          "ipa": "/ededʒeʒim/"
+        },
+        "meaning": {
+          "fa": "خواهم کرد؛ با kontrol: بررسی خواهم کرد",
+          "en": "I will do; with kontrol: I will check"
+        },
+        "example": {
+          "text": "Anlıyorum, henüz belirtilen süre dolmamış, yine de kargo firmasıyla kontrol edeceğim.",
+          "translation": {
+            "fa": "می‌فهمم؛ بازهٔ اعلام‌شده هنوز تمام نشده، بااین‌حال با شرکت حمل بررسی می‌کنم.",
+            "en": "I understand; the stated window has not expired yet, but I will still check with the carrier."
+          }
+        }
+      },
+      {
+        "id": "w047",
+        "text": "ne",
+        "pronunciation": {
+          "faReading": "نِ",
+          "ipa": "/ne/"
+        },
+        "meaning": {
+          "fa": "چه",
+          "en": "what"
+        },
+        "example": {
+          "text": "Ne zaman bilgi alabilirim?",
+          "translation": {
+            "fa": "چه زمانی می‌توانم خبر بگیرم؟",
+            "en": "When can I get an update?"
+          }
+        }
+      },
+      {
+        "id": "w048",
+        "text": "zaman",
+        "pronunciation": {
+          "faReading": "زامان",
+          "ipa": "/zaman/"
+        },
+        "meaning": {
+          "fa": "زمان؛ با o: پس",
+          "en": "time; with o: then"
+        },
+        "example": {
+          "text": "Ne zaman bilgi alabilirim?",
+          "translation": {
+            "fa": "چه زمانی می‌توانم خبر بگیرم؟",
+            "en": "When can I get an update?"
+          }
+        }
+      },
+      {
+        "id": "w049",
+        "text": "bilgi",
+        "pronunciation": {
+          "faReading": "بیلگی",
+          "ipa": "/bilɡi/"
+        },
+        "meaning": {
+          "fa": "اطلاعات؛ خبر",
+          "en": "information; an update"
+        },
+        "example": {
+          "text": "Ne zaman bilgi alabilirim?",
+          "translation": {
+            "fa": "چه زمانی می‌توانم خبر بگیرم؟",
+            "en": "When can I get an update?"
+          }
+        }
+      },
+      {
+        "id": "w050",
+        "text": "alabilirim",
+        "pronunciation": {
+          "faReading": "الابیلیریم",
+          "ipa": "/alabiliɾim/"
+        },
+        "meaning": {
+          "fa": "می‌توانم بگیرم؛ خبر دریافت کنم در این بافت",
+          "en": "I can get (an update)"
+        },
+        "example": {
+          "text": "Ne zaman bilgi alabilirim?",
+          "translation": {
+            "fa": "چه زمانی می‌توانم خبر بگیرم؟",
+            "en": "When can I get an update?"
+          }
+        }
+      },
+      {
+        "id": "w051",
+        "text": "şimdi",
+        "pronunciation": {
+          "faReading": "شیمدی",
+          "ipa": "/ʃimdi/"
+        },
+        "meaning": {
+          "fa": "اکنون",
+          "en": "now"
+        },
+        "example": {
+          "text": "Şimdi bir inceleme talebi açacağım, iki saat içinde size durum bilgisi vermeyi planlıyorum, teslimat saatini henüz doğrulayamıyorum.",
+          "translation": {
+            "fa": "حالا درخواست پیگیری باز می‌کنم؛ قصد دارم ظرف دو ساعت وضعیت را به شما اطلاع بدهم؛ هنوز زمان تحویل را نمی‌توانم تأیید کنم.",
+            "en": "I will open an inquiry now and plan to update you within two hours; I cannot confirm a delivery time yet."
+          }
+        }
+      },
+      {
+        "id": "w052",
+        "text": "bir",
+        "pronunciation": {
+          "faReading": "بیر",
+          "ipa": "/biɾ/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "a; one"
+        },
+        "example": {
+          "text": "Şimdi bir inceleme talebi açacağım, iki saat içinde size durum bilgisi vermeyi planlıyorum, teslimat saatini henüz doğrulayamıyorum.",
+          "translation": {
+            "fa": "حالا درخواست پیگیری باز می‌کنم؛ قصد دارم ظرف دو ساعت وضعیت را به شما اطلاع بدهم؛ هنوز زمان تحویل را نمی‌توانم تأیید کنم.",
+            "en": "I will open an inquiry now and plan to update you within two hours; I cannot confirm a delivery time yet."
+          }
+        }
+      },
+      {
+        "id": "w053",
+        "text": "inceleme",
+        "pronunciation": {
+          "faReading": "ینجِلِمِ",
+          "ipa": "/indʒeleme/"
+        },
+        "meaning": {
+          "fa": "بررسی؛ پیگیری",
+          "en": "inquiry; investigation"
+        },
+        "example": {
+          "text": "Şimdi bir inceleme talebi açacağım, iki saat içinde size durum bilgisi vermeyi planlıyorum, teslimat saatini henüz doğrulayamıyorum.",
+          "translation": {
+            "fa": "حالا درخواست پیگیری باز می‌کنم؛ قصد دارم ظرف دو ساعت وضعیت را به شما اطلاع بدهم؛ هنوز زمان تحویل را نمی‌توانم تأیید کنم.",
+            "en": "I will open an inquiry now and plan to update you within two hours; I cannot confirm a delivery time yet."
+          }
+        }
+      },
+      {
+        "id": "w054",
+        "text": "talebi",
+        "pronunciation": {
+          "faReading": "تالِبی",
+          "ipa": "/talebi/"
+        },
+        "meaning": {
+          "fa": "درخواست؛ در ترکیب درخواست پیگیری",
+          "en": "request (compound form)"
+        },
+        "example": {
+          "text": "Şimdi bir inceleme talebi açacağım, iki saat içinde size durum bilgisi vermeyi planlıyorum, teslimat saatini henüz doğrulayamıyorum.",
+          "translation": {
+            "fa": "حالا درخواست پیگیری باز می‌کنم؛ قصد دارم ظرف دو ساعت وضعیت را به شما اطلاع بدهم؛ هنوز زمان تحویل را نمی‌توانم تأیید کنم.",
+            "en": "I will open an inquiry now and plan to update you within two hours; I cannot confirm a delivery time yet."
+          }
+        }
+      },
+      {
+        "id": "w055",
+        "text": "açacağım",
+        "pronunciation": {
+          "faReading": "اچاجااِم",
+          "ipa": "/atʃadʒaɯm/"
+        },
+        "meaning": {
+          "fa": "باز خواهم کرد؛ درخواست پیگیری ثبت می‌کنم",
+          "en": "I will open (an inquiry)"
+        },
+        "example": {
+          "text": "Şimdi bir inceleme talebi açacağım, iki saat içinde size durum bilgisi vermeyi planlıyorum, teslimat saatini henüz doğrulayamıyorum.",
+          "translation": {
+            "fa": "حالا درخواست پیگیری باز می‌کنم؛ قصد دارم ظرف دو ساعت وضعیت را به شما اطلاع بدهم؛ هنوز زمان تحویل را نمی‌توانم تأیید کنم.",
+            "en": "I will open an inquiry now and plan to update you within two hours; I cannot confirm a delivery time yet."
+          }
+        }
+      },
+      {
+        "id": "w056",
+        "text": "saat",
+        "pronunciation": {
+          "faReading": "ساآت",
+          "ipa": "/saːt/"
+        },
+        "meaning": {
+          "fa": "ساعت؛ مدت",
+          "en": "hours (duration)"
+        },
+        "example": {
+          "text": "Şimdi bir inceleme talebi açacağım, iki saat içinde size durum bilgisi vermeyi planlıyorum, teslimat saatini henüz doğrulayamıyorum.",
+          "translation": {
+            "fa": "حالا درخواست پیگیری باز می‌کنم؛ قصد دارم ظرف دو ساعت وضعیت را به شما اطلاع بدهم؛ هنوز زمان تحویل را نمی‌توانم تأیید کنم.",
+            "en": "I will open an inquiry now and plan to update you within two hours; I cannot confirm a delivery time yet."
+          }
+        }
+      },
+      {
+        "id": "w057",
+        "text": "içinde",
+        "pronunciation": {
+          "faReading": "یچیندِ",
+          "ipa": "/itʃinde/"
+        },
+        "meaning": {
+          "fa": "در طولِ؛ درونِ",
+          "en": "during; within"
+        },
+        "example": {
+          "text": "Şimdi bir inceleme talebi açacağım, iki saat içinde size durum bilgisi vermeyi planlıyorum, teslimat saatini henüz doğrulayamıyorum.",
+          "translation": {
+            "fa": "حالا درخواست پیگیری باز می‌کنم؛ قصد دارم ظرف دو ساعت وضعیت را به شما اطلاع بدهم؛ هنوز زمان تحویل را نمی‌توانم تأیید کنم.",
+            "en": "I will open an inquiry now and plan to update you within two hours; I cannot confirm a delivery time yet."
+          }
+        }
+      },
+      {
+        "id": "w058",
+        "text": "size",
+        "pronunciation": {
+          "faReading": "سیزِ",
+          "ipa": "/size/"
+        },
+        "meaning": {
+          "fa": "به شما؛ برای شما",
+          "en": "to you"
+        },
+        "example": {
+          "text": "Şimdi bir inceleme talebi açacağım, iki saat içinde size durum bilgisi vermeyi planlıyorum, teslimat saatini henüz doğrulayamıyorum.",
+          "translation": {
+            "fa": "حالا درخواست پیگیری باز می‌کنم؛ قصد دارم ظرف دو ساعت وضعیت را به شما اطلاع بدهم؛ هنوز زمان تحویل را نمی‌توانم تأیید کنم.",
+            "en": "I will open an inquiry now and plan to update you within two hours; I cannot confirm a delivery time yet."
+          }
+        }
+      },
+      {
+        "id": "w059",
+        "text": "durum",
+        "pronunciation": {
+          "faReading": "دوروم",
+          "ipa": "/duɾum/"
+        },
+        "meaning": {
+          "fa": "وضعیت",
+          "en": "status"
+        },
+        "example": {
+          "text": "Şimdi bir inceleme talebi açacağım, iki saat içinde size durum bilgisi vermeyi planlıyorum, teslimat saatini henüz doğrulayamıyorum.",
+          "translation": {
+            "fa": "حالا درخواست پیگیری باز می‌کنم؛ قصد دارم ظرف دو ساعت وضعیت را به شما اطلاع بدهم؛ هنوز زمان تحویل را نمی‌توانم تأیید کنم.",
+            "en": "I will open an inquiry now and plan to update you within two hours; I cannot confirm a delivery time yet."
+          }
+        }
+      },
+      {
+        "id": "w060",
+        "text": "bilgisi",
+        "pronunciation": {
+          "faReading": "بیلگیسی",
+          "ipa": "/bilɡisi/"
+        },
+        "meaning": {
+          "fa": "اطلاعاتِ؛ در ترکیب وضعیت",
+          "en": "information (compound form)"
+        },
+        "example": {
+          "text": "Şimdi bir inceleme talebi açacağım, iki saat içinde size durum bilgisi vermeyi planlıyorum, teslimat saatini henüz doğrulayamıyorum.",
+          "translation": {
+            "fa": "حالا درخواست پیگیری باز می‌کنم؛ قصد دارم ظرف دو ساعت وضعیت را به شما اطلاع بدهم؛ هنوز زمان تحویل را نمی‌توانم تأیید کنم.",
+            "en": "I will open an inquiry now and plan to update you within two hours; I cannot confirm a delivery time yet."
+          }
+        }
+      },
+      {
+        "id": "w061",
+        "text": "vermeyi",
+        "pronunciation": {
+          "faReading": "وِرمِیی",
+          "ipa": "/veɾmeji/"
+        },
+        "meaning": {
+          "fa": "دادن را",
+          "en": "giving (object)"
+        },
+        "example": {
+          "text": "Şimdi bir inceleme talebi açacağım, iki saat içinde size durum bilgisi vermeyi planlıyorum, teslimat saatini henüz doğrulayamıyorum.",
+          "translation": {
+            "fa": "حالا درخواست پیگیری باز می‌کنم؛ قصد دارم ظرف دو ساعت وضعیت را به شما اطلاع بدهم؛ هنوز زمان تحویل را نمی‌توانم تأیید کنم.",
+            "en": "I will open an inquiry now and plan to update you within two hours; I cannot confirm a delivery time yet."
+          }
+        }
+      },
+      {
+        "id": "w062",
+        "text": "planlıyorum",
+        "pronunciation": {
+          "faReading": "پلانلاِیُروم",
+          "ipa": "/planlɯjoɾum/"
+        },
+        "meaning": {
+          "fa": "قصد دارم؛ برنامه دارم",
+          "en": "I plan"
+        },
+        "example": {
+          "text": "Şimdi bir inceleme talebi açacağım, iki saat içinde size durum bilgisi vermeyi planlıyorum, teslimat saatini henüz doğrulayamıyorum.",
+          "translation": {
+            "fa": "حالا درخواست پیگیری باز می‌کنم؛ قصد دارم ظرف دو ساعت وضعیت را به شما اطلاع بدهم؛ هنوز زمان تحویل را نمی‌توانم تأیید کنم.",
+            "en": "I will open an inquiry now and plan to update you within two hours; I cannot confirm a delivery time yet."
+          }
+        }
+      },
+      {
+        "id": "w063",
+        "text": "saatini",
+        "pronunciation": {
+          "faReading": "سااتینی",
+          "ipa": "/saatini/"
+        },
+        "meaning": {
+          "fa": "زمان آن را",
+          "en": "its time (object)"
+        },
+        "example": {
+          "text": "Şimdi bir inceleme talebi açacağım, iki saat içinde size durum bilgisi vermeyi planlıyorum, teslimat saatini henüz doğrulayamıyorum.",
+          "translation": {
+            "fa": "حالا درخواست پیگیری باز می‌کنم؛ قصد دارم ظرف دو ساعت وضعیت را به شما اطلاع بدهم؛ هنوز زمان تحویل را نمی‌توانم تأیید کنم.",
+            "en": "I will open an inquiry now and plan to update you within two hours; I cannot confirm a delivery time yet."
+          }
+        }
+      },
+      {
+        "id": "w064",
+        "text": "doğrulayamıyorum",
+        "pronunciation": {
+          "faReading": "دُ:رولایاماِیُروم",
+          "ipa": "/doːɾulajamɯjoɾum/"
+        },
+        "meaning": {
+          "fa": "نمی‌توانم تأیید کنم",
+          "en": "I cannot confirm"
+        },
+        "example": {
+          "text": "Şimdi bir inceleme talebi açacağım, iki saat içinde size durum bilgisi vermeyi planlıyorum, teslimat saatini henüz doğrulayamıyorum.",
+          "translation": {
+            "fa": "حالا درخواست پیگیری باز می‌کنم؛ قصد دارم ظرف دو ساعت وضعیت را به شما اطلاع بدهم؛ هنوز زمان تحویل را نمی‌توانم تأیید کنم.",
+            "en": "I will open an inquiry now and plan to update you within two hours; I cannot confirm a delivery time yet."
+          }
+        }
+      },
+      {
+        "id": "w065",
+        "text": "peki",
+        "pronunciation": {
+          "faReading": "پِکی",
+          "ipa": "/peki/"
+        },
+        "meaning": {
+          "fa": "خب",
+          "en": "well"
+        },
+        "example": {
+          "text": "Peki, paket daha da gecikirse iade veya yeniden gönderim mümkün mü?",
+          "translation": {
+            "fa": "خب، اگر بسته بیشتر تأخیر کرد بازپرداخت یا ارسال مجدد ممکن است؟",
+            "en": "If the parcel is delayed further, is a refund or reshipment possible?"
+          }
+        }
+      },
+      {
+        "id": "w066",
+        "text": "daha",
+        "pronunciation": {
+          "faReading": "داها",
+          "ipa": "/daha/"
+        },
+        "meaning": {
+          "fa": "بیشتر؛ نشان مقایسه",
+          "en": "more (comparative)"
+        },
+        "example": {
+          "text": "Peki, paket daha da gecikirse iade veya yeniden gönderim mümkün mü?",
+          "translation": {
+            "fa": "خب، اگر بسته بیشتر تأخیر کرد بازپرداخت یا ارسال مجدد ممکن است؟",
+            "en": "If the parcel is delayed further, is a refund or reshipment possible?"
+          }
+        }
+      },
+      {
+        "id": "w067",
+        "text": "da",
+        "pronunciation": {
+          "faReading": "دا",
+          "ipa": "/da/"
+        },
+        "meaning": {
+          "fa": "هم؛ نیز",
+          "en": "also; too"
+        },
+        "example": {
+          "text": "Peki, paket daha da gecikirse iade veya yeniden gönderim mümkün mü?",
+          "translation": {
+            "fa": "خب، اگر بسته بیشتر تأخیر کرد بازپرداخت یا ارسال مجدد ممکن است؟",
+            "en": "If the parcel is delayed further, is a refund or reshipment possible?"
+          }
+        }
+      },
+      {
+        "id": "w068",
+        "text": "gecikirse",
+        "pronunciation": {
+          "faReading": "گِجیکیرسِ",
+          "ipa": "/ɡedʒikiɾse/"
+        },
+        "meaning": {
+          "fa": "اگر تأخیر کند",
+          "en": "if it is delayed"
+        },
+        "example": {
+          "text": "Peki, paket daha da gecikirse iade veya yeniden gönderim mümkün mü?",
+          "translation": {
+            "fa": "خب، اگر بسته بیشتر تأخیر کرد بازپرداخت یا ارسال مجدد ممکن است؟",
+            "en": "If the parcel is delayed further, is a refund or reshipment possible?"
+          }
+        }
+      },
+      {
+        "id": "w069",
+        "text": "iade",
+        "pronunciation": {
+          "faReading": "ای‌آدِ",
+          "ipa": "/i.aːde/"
+        },
+        "meaning": {
+          "fa": "بازگرداندن؛ بازپرداخت",
+          "en": "return; repayment"
+        },
+        "example": {
+          "text": "Peki, paket daha da gecikirse iade veya yeniden gönderim mümkün mü?",
+          "translation": {
+            "fa": "خب، اگر بسته بیشتر تأخیر کرد بازپرداخت یا ارسال مجدد ممکن است؟",
+            "en": "If the parcel is delayed further, is a refund or reshipment possible?"
+          }
+        }
+      },
+      {
+        "id": "w070",
+        "text": "veya",
+        "pronunciation": {
+          "faReading": "وِیا",
+          "ipa": "/veja/"
+        },
+        "meaning": {
+          "fa": "یا",
+          "en": "or"
+        },
+        "example": {
+          "text": "Peki, paket daha da gecikirse iade veya yeniden gönderim mümkün mü?",
+          "translation": {
+            "fa": "خب، اگر بسته بیشتر تأخیر کرد بازپرداخت یا ارسال مجدد ممکن است؟",
+            "en": "If the parcel is delayed further, is a refund or reshipment possible?"
+          }
+        }
+      },
+      {
+        "id": "w071",
+        "text": "yeniden",
+        "pronunciation": {
+          "faReading": "یِنیدِن",
+          "ipa": "/jeniden/"
+        },
+        "meaning": {
+          "fa": "دوباره",
+          "en": "again; re-"
+        },
+        "example": {
+          "text": "Peki, paket daha da gecikirse iade veya yeniden gönderim mümkün mü?",
+          "translation": {
+            "fa": "خب، اگر بسته بیشتر تأخیر کرد بازپرداخت یا ارسال مجدد ممکن است؟",
+            "en": "If the parcel is delayed further, is a refund or reshipment possible?"
+          }
+        }
+      },
+      {
+        "id": "w072",
+        "text": "gönderim",
+        "pronunciation": {
+          "faReading": "گؤندِریم",
+          "ipa": "/ɡøndeɾim/"
+        },
+        "meaning": {
+          "fa": "ارسال؛ فرستادن",
+          "en": "shipment; sending"
+        },
+        "example": {
+          "text": "Peki, paket daha da gecikirse iade veya yeniden gönderim mümkün mü?",
+          "translation": {
+            "fa": "خب، اگر بسته بیشتر تأخیر کرد بازپرداخت یا ارسال مجدد ممکن است؟",
+            "en": "If the parcel is delayed further, is a refund or reshipment possible?"
+          }
+        }
+      },
+      {
+        "id": "w073",
+        "text": "mümkün",
+        "pronunciation": {
+          "faReading": "موْمکوْن",
+          "ipa": "/mymkyn/"
+        },
+        "meaning": {
+          "fa": "ممکن",
+          "en": "possible"
+        },
+        "example": {
+          "text": "Peki, paket daha da gecikirse iade veya yeniden gönderim mümkün mü?",
+          "translation": {
+            "fa": "خب، اگر بسته بیشتر تأخیر کرد بازپرداخت یا ارسال مجدد ممکن است؟",
+            "en": "If the parcel is delayed further, is a refund or reshipment possible?"
+          }
+        }
+      },
+      {
+        "id": "w074",
+        "text": "mü",
+        "pronunciation": {
+          "faReading": "موْ",
+          "ipa": "/my/"
+        },
+        "meaning": {
+          "fa": "آیا؛ جزء پرسشی",
+          "en": "question particle"
+        },
+        "example": {
+          "text": "Peki, paket daha da gecikirse iade veya yeniden gönderim mümkün mü?",
+          "translation": {
+            "fa": "خب، اگر بسته بیشتر تأخیر کرد بازپرداخت یا ارسال مجدد ممکن است؟",
+            "en": "If the parcel is delayed further, is a refund or reshipment possible?"
+          }
+        }
+      },
+      {
+        "id": "w075",
+        "text": "için",
+        "pronunciation": {
+          "faReading": "یچین",
+          "ipa": "/itʃin/"
+        },
+        "meaning": {
+          "fa": "برای؛ به‌خاطر",
+          "en": "for; because of"
+        },
+        "example": {
+          "text": "Bu sipariş için sunduğumuz çözüme göre, iki gün daha geçip paket gelmezse tam iade veya yeniden gönderim seçebilirsiniz, ayrıntıları yazılı ileteceğim.",
+          "translation": {
+            "fa": "طبق راه‌حلی که برای این سفارش ارائه می‌کنیم، اگر دو روز دیگر هم بگذرد و بسته نرسد می‌توانید بازپرداخت کامل یا ارسال مجدد را انتخاب کنید؛ جزئیات را کتبی می‌فرستم.",
+            "en": "Under the resolution we offer for this order, if two more days pass without arrival you can choose a full refund or reshipment; I will send the details in writing."
+          }
+        }
+      },
+      {
+        "id": "w076",
+        "text": "sunduğumuz",
+        "pronunciation": {
+          "faReading": "سوندو:موز",
+          "ipa": "/sunduːmuz/"
+        },
+        "meaning": {
+          "fa": "که ارائه می‌کنیم",
+          "en": "that we offer"
+        },
+        "example": {
+          "text": "Bu sipariş için sunduğumuz çözüme göre, iki gün daha geçip paket gelmezse tam iade veya yeniden gönderim seçebilirsiniz, ayrıntıları yazılı ileteceğim.",
+          "translation": {
+            "fa": "طبق راه‌حلی که برای این سفارش ارائه می‌کنیم، اگر دو روز دیگر هم بگذرد و بسته نرسد می‌توانید بازپرداخت کامل یا ارسال مجدد را انتخاب کنید؛ جزئیات را کتبی می‌فرستم.",
+            "en": "Under the resolution we offer for this order, if two more days pass without arrival you can choose a full refund or reshipment; I will send the details in writing."
+          }
+        }
+      },
+      {
+        "id": "w077",
+        "text": "çözüme",
+        "pronunciation": {
+          "faReading": "چؤزوْمِ",
+          "ipa": "/tʃøzyme/"
+        },
+        "meaning": {
+          "fa": "به راه‌حل؛ بر اساس راه‌حل با göre",
+          "en": "resolution (dative)"
+        },
+        "example": {
+          "text": "Bu sipariş için sunduğumuz çözüme göre, iki gün daha geçip paket gelmezse tam iade veya yeniden gönderim seçebilirsiniz, ayrıntıları yazılı ileteceğim.",
+          "translation": {
+            "fa": "طبق راه‌حلی که برای این سفارش ارائه می‌کنیم، اگر دو روز دیگر هم بگذرد و بسته نرسد می‌توانید بازپرداخت کامل یا ارسال مجدد را انتخاب کنید؛ جزئیات را کتبی می‌فرستم.",
+            "en": "Under the resolution we offer for this order, if two more days pass without arrival you can choose a full refund or reshipment; I will send the details in writing."
+          }
+        }
+      },
+      {
+        "id": "w078",
+        "text": "göre",
+        "pronunciation": {
+          "faReading": "گؤرِ",
+          "ipa": "/ɡøɾe/"
+        },
+        "meaning": {
+          "fa": "طبق؛ بر اساس؛ متناسب با",
+          "en": "according to; based on"
+        },
+        "example": {
+          "text": "Bu sipariş için sunduğumuz çözüme göre, iki gün daha geçip paket gelmezse tam iade veya yeniden gönderim seçebilirsiniz, ayrıntıları yazılı ileteceğim.",
+          "translation": {
+            "fa": "طبق راه‌حلی که برای این سفارش ارائه می‌کنیم، اگر دو روز دیگر هم بگذرد و بسته نرسد می‌توانید بازپرداخت کامل یا ارسال مجدد را انتخاب کنید؛ جزئیات را کتبی می‌فرستم.",
+            "en": "Under the resolution we offer for this order, if two more days pass without arrival you can choose a full refund or reshipment; I will send the details in writing."
+          }
+        }
+      },
+      {
+        "id": "w079",
+        "text": "geçip",
+        "pronunciation": {
+          "faReading": "گِچیپ",
+          "ipa": "/ɡetʃip/"
+        },
+        "meaning": {
+          "fa": "گذشته و سپس",
+          "en": "passing and then"
+        },
+        "example": {
+          "text": "Bu sipariş için sunduğumuz çözüme göre, iki gün daha geçip paket gelmezse tam iade veya yeniden gönderim seçebilirsiniz, ayrıntıları yazılı ileteceğim.",
+          "translation": {
+            "fa": "طبق راه‌حلی که برای این سفارش ارائه می‌کنیم، اگر دو روز دیگر هم بگذرد و بسته نرسد می‌توانید بازپرداخت کامل یا ارسال مجدد را انتخاب کنید؛ جزئیات را کتبی می‌فرستم.",
+            "en": "Under the resolution we offer for this order, if two more days pass without arrival you can choose a full refund or reshipment; I will send the details in writing."
+          }
+        }
+      },
+      {
+        "id": "w080",
+        "text": "gelmezse",
+        "pronunciation": {
+          "faReading": "گِلمِزسِ",
+          "ipa": "/ɡelmezse/"
+        },
+        "meaning": {
+          "fa": "اگر نرسد",
+          "en": "if it does not arrive"
+        },
+        "example": {
+          "text": "Bu sipariş için sunduğumuz çözüme göre, iki gün daha geçip paket gelmezse tam iade veya yeniden gönderim seçebilirsiniz, ayrıntıları yazılı ileteceğim.",
+          "translation": {
+            "fa": "طبق راه‌حلی که برای این سفارش ارائه می‌کنیم، اگر دو روز دیگر هم بگذرد و بسته نرسد می‌توانید بازپرداخت کامل یا ارسال مجدد را انتخاب کنید؛ جزئیات را کتبی می‌فرستم.",
+            "en": "Under the resolution we offer for this order, if two more days pass without arrival you can choose a full refund or reshipment; I will send the details in writing."
+          }
+        }
+      },
+      {
+        "id": "w081",
+        "text": "tam",
+        "pronunciation": {
+          "faReading": "تام",
+          "ipa": "/tam/"
+        },
+        "meaning": {
+          "fa": "دقیقاً؛ کامل",
+          "en": "exactly; full"
+        },
+        "example": {
+          "text": "Bu sipariş için sunduğumuz çözüme göre, iki gün daha geçip paket gelmezse tam iade veya yeniden gönderim seçebilirsiniz, ayrıntıları yazılı ileteceğim.",
+          "translation": {
+            "fa": "طبق راه‌حلی که برای این سفارش ارائه می‌کنیم، اگر دو روز دیگر هم بگذرد و بسته نرسد می‌توانید بازپرداخت کامل یا ارسال مجدد را انتخاب کنید؛ جزئیات را کتبی می‌فرستم.",
+            "en": "Under the resolution we offer for this order, if two more days pass without arrival you can choose a full refund or reshipment; I will send the details in writing."
+          }
+        }
+      },
+      {
+        "id": "w082",
+        "text": "iade",
+        "pronunciation": {
+          "faReading": "ای‌آدِ",
+          "ipa": "/i.aːde/"
+        },
+        "meaning": {
+          "fa": "بازپرداخت پول",
+          "en": "refund"
+        },
+        "example": {
+          "text": "Bu sipariş için sunduğumuz çözüme göre, iki gün daha geçip paket gelmezse tam iade veya yeniden gönderim seçebilirsiniz, ayrıntıları yazılı ileteceğim.",
+          "translation": {
+            "fa": "طبق راه‌حلی که برای این سفارش ارائه می‌کنیم، اگر دو روز دیگر هم بگذرد و بسته نرسد می‌توانید بازپرداخت کامل یا ارسال مجدد را انتخاب کنید؛ جزئیات را کتبی می‌فرستم.",
+            "en": "Under the resolution we offer for this order, if two more days pass without arrival you can choose a full refund or reshipment; I will send the details in writing."
+          }
+        }
+      },
+      {
+        "id": "w083",
+        "text": "seçebilirsiniz",
+        "pronunciation": {
+          "faReading": "سِچِبیلیرسینیز",
+          "ipa": "/setʃebiliɾsiniz/"
+        },
+        "meaning": {
+          "fa": "می‌توانید انتخاب کنید",
+          "en": "you can choose (polite)"
+        },
+        "example": {
+          "text": "Bu sipariş için sunduğumuz çözüme göre, iki gün daha geçip paket gelmezse tam iade veya yeniden gönderim seçebilirsiniz, ayrıntıları yazılı ileteceğim.",
+          "translation": {
+            "fa": "طبق راه‌حلی که برای این سفارش ارائه می‌کنیم، اگر دو روز دیگر هم بگذرد و بسته نرسد می‌توانید بازپرداخت کامل یا ارسال مجدد را انتخاب کنید؛ جزئیات را کتبی می‌فرستم.",
+            "en": "Under the resolution we offer for this order, if two more days pass without arrival you can choose a full refund or reshipment; I will send the details in writing."
+          }
+        }
+      },
+      {
+        "id": "w084",
+        "text": "ayrıntıları",
+        "pronunciation": {
+          "faReading": "ایراِنتاِلاراِ",
+          "ipa": "/ajɾɯntɯlaɾɯ/"
+        },
+        "meaning": {
+          "fa": "جزئیات را",
+          "en": "the details (object)"
+        },
+        "example": {
+          "text": "Bu sipariş için sunduğumuz çözüme göre, iki gün daha geçip paket gelmezse tam iade veya yeniden gönderim seçebilirsiniz, ayrıntıları yazılı ileteceğim.",
+          "translation": {
+            "fa": "طبق راه‌حلی که برای این سفارش ارائه می‌کنیم، اگر دو روز دیگر هم بگذرد و بسته نرسد می‌توانید بازپرداخت کامل یا ارسال مجدد را انتخاب کنید؛ جزئیات را کتبی می‌فرستم.",
+            "en": "Under the resolution we offer for this order, if two more days pass without arrival you can choose a full refund or reshipment; I will send the details in writing."
+          }
+        }
+      },
+      {
+        "id": "w085",
+        "text": "yazılı",
+        "pronunciation": {
+          "faReading": "یازاِلاِ",
+          "ipa": "/jazɯlɯ/"
+        },
+        "meaning": {
+          "fa": "نوشته‌شده",
+          "en": "written"
+        },
+        "example": {
+          "text": "Bu sipariş için sunduğumuz çözüme göre, iki gün daha geçip paket gelmezse tam iade veya yeniden gönderim seçebilirsiniz, ayrıntıları yazılı ileteceğim.",
+          "translation": {
+            "fa": "طبق راه‌حلی که برای این سفارش ارائه می‌کنیم، اگر دو روز دیگر هم بگذرد و بسته نرسد می‌توانید بازپرداخت کامل یا ارسال مجدد را انتخاب کنید؛ جزئیات را کتبی می‌فرستم.",
+            "en": "Under the resolution we offer for this order, if two more days pass without arrival you can choose a full refund or reshipment; I will send the details in writing."
+          }
+        }
+      },
+      {
+        "id": "w086",
+        "text": "ileteceğim",
+        "pronunciation": {
+          "faReading": "یلِتِجِژیم",
+          "ipa": "/iletedʒeʒim/"
+        },
+        "meaning": {
+          "fa": "خواهم رساند",
+          "en": "I will pass on"
+        },
+        "example": {
+          "text": "Bu sipariş için sunduğumuz çözüme göre, iki gün daha geçip paket gelmezse tam iade veya yeniden gönderim seçebilirsiniz, ayrıntıları yazılı ileteceğim.",
+          "translation": {
+            "fa": "طبق راه‌حلی که برای این سفارش ارائه می‌کنیم، اگر دو روز دیگر هم بگذرد و بسته نرسد می‌توانید بازپرداخت کامل یا ارسال مجدد را انتخاب کنید؛ جزئیات را کتبی می‌فرستم.",
+            "en": "Under the resolution we offer for this order, if two more days pass without arrival you can choose a full refund or reshipment; I will send the details in writing."
+          }
+        }
+      },
+      {
+        "id": "w087",
+        "text": "yani",
+        "pronunciation": {
+          "faReading": "یانی",
+          "ipa": "/jani/"
+        },
+        "meaning": {
+          "fa": "یعنی",
+          "en": "so; that means"
+        },
+        "example": {
+          "text": "Yani iki saat içinde teslimat değil, durum güncellemesi beklemeliyim.",
+          "translation": {
+            "fa": "یعنی باید ظرف دو ساعت منتظر خبر وضعیت باشم، نه تحویل.",
+            "en": "So I should expect a status update within two hours, not delivery."
+          }
+        }
+      },
+      {
+        "id": "w088",
+        "text": "değil",
+        "pronunciation": {
+          "faReading": "دِییل",
+          "ipa": "/dejil/"
+        },
+        "meaning": {
+          "fa": "نیست",
+          "en": "not"
+        },
+        "example": {
+          "text": "Yani iki saat içinde teslimat değil, durum güncellemesi beklemeliyim.",
+          "translation": {
+            "fa": "یعنی باید ظرف دو ساعت منتظر خبر وضعیت باشم، نه تحویل.",
+            "en": "So I should expect a status update within two hours, not delivery."
+          }
+        }
+      },
+      {
+        "id": "w089",
+        "text": "güncellemesi",
+        "pronunciation": {
+          "faReading": "گوْنجِللِمِسی",
+          "ipa": "/ɡyndʒellemesi/"
+        },
+        "meaning": {
+          "fa": "به‌روزرسانیِ؛ خبر جدیدِ",
+          "en": "update (compound form)"
+        },
+        "example": {
+          "text": "Yani iki saat içinde teslimat değil, durum güncellemesi beklemeliyim.",
+          "translation": {
+            "fa": "یعنی باید ظرف دو ساعت منتظر خبر وضعیت باشم، نه تحویل.",
+            "en": "So I should expect a status update within two hours, not delivery."
+          }
+        }
+      },
+      {
+        "id": "w090",
+        "text": "beklemeliyim",
+        "pronunciation": {
+          "faReading": "بِکلِمِلیییم",
+          "ipa": "/beklemelijim/"
+        },
+        "meaning": {
+          "fa": "باید منتظر باشم",
+          "en": "I should expect; I need to wait"
+        },
+        "example": {
+          "text": "Yani iki saat içinde teslimat değil, durum güncellemesi beklemeliyim.",
+          "translation": {
+            "fa": "یعنی باید ظرف دو ساعت منتظر خبر وضعیت باشم، نه تحویل.",
+            "en": "So I should expect a status update within two hours, not delivery."
+          }
+        }
+      },
+      {
+        "id": "w091",
+        "text": "evet",
+        "pronunciation": {
+          "faReading": "اِوِت",
+          "ipa": "/evet/"
+        },
+        "meaning": {
+          "fa": "بله",
+          "en": "yes"
+        },
+        "example": {
+          "text": "Evet, ayrıca yerel tüketici haklarınız ve sipariş koşulları da geçerlidir.",
+          "translation": {
+            "fa": "بله؛ حقوق محلی مصرف‌کننده و شرایط سفارش هم معتبرند.",
+            "en": "Yes; your local consumer rights and order terms also apply."
+          }
+        }
+      },
+      {
+        "id": "w092",
+        "text": "ayrıca",
+        "pronunciation": {
+          "faReading": "ایراِجا",
+          "ipa": "/ajɾɯdʒa/"
+        },
+        "meaning": {
+          "fa": "همچنین؛ جداگانه",
+          "en": "also; additionally"
+        },
+        "example": {
+          "text": "Evet, ayrıca yerel tüketici haklarınız ve sipariş koşulları da geçerlidir.",
+          "translation": {
+            "fa": "بله؛ حقوق محلی مصرف‌کننده و شرایط سفارش هم معتبرند.",
+            "en": "Yes; your local consumer rights and order terms also apply."
+          }
+        }
+      },
+      {
+        "id": "w093",
+        "text": "yerel",
+        "pronunciation": {
+          "faReading": "یِرِل",
+          "ipa": "/jeɾel/"
+        },
+        "meaning": {
+          "fa": "محلی",
+          "en": "local"
+        },
+        "example": {
+          "text": "Evet, ayrıca yerel tüketici haklarınız ve sipariş koşulları da geçerlidir.",
+          "translation": {
+            "fa": "بله؛ حقوق محلی مصرف‌کننده و شرایط سفارش هم معتبرند.",
+            "en": "Yes; your local consumer rights and order terms also apply."
+          }
+        }
+      },
+      {
+        "id": "w094",
+        "text": "tüketici",
+        "pronunciation": {
+          "faReading": "توْکِتیجی",
+          "ipa": "/tyketidʒi/"
+        },
+        "meaning": {
+          "fa": "مصرف‌کننده",
+          "en": "consumer"
+        },
+        "example": {
+          "text": "Evet, ayrıca yerel tüketici haklarınız ve sipariş koşulları da geçerlidir.",
+          "translation": {
+            "fa": "بله؛ حقوق محلی مصرف‌کننده و شرایط سفارش هم معتبرند.",
+            "en": "Yes; your local consumer rights and order terms also apply."
+          }
+        }
+      },
+      {
+        "id": "w095",
+        "text": "haklarınız",
+        "pronunciation": {
+          "faReading": "هاکلاراِناِز",
+          "ipa": "/haklaɾɯnɯz/"
+        },
+        "meaning": {
+          "fa": "حقوق شما",
+          "en": "your rights"
+        },
+        "example": {
+          "text": "Evet, ayrıca yerel tüketici haklarınız ve sipariş koşulları da geçerlidir.",
+          "translation": {
+            "fa": "بله؛ حقوق محلی مصرف‌کننده و شرایط سفارش هم معتبرند.",
+            "en": "Yes; your local consumer rights and order terms also apply."
+          }
+        }
+      },
+      {
+        "id": "w096",
+        "text": "ve",
+        "pronunciation": {
+          "faReading": "وِ",
+          "ipa": "/ve/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "and"
+        },
+        "example": {
+          "text": "Evet, ayrıca yerel tüketici haklarınız ve sipariş koşulları da geçerlidir.",
+          "translation": {
+            "fa": "بله؛ حقوق محلی مصرف‌کننده و شرایط سفارش هم معتبرند.",
+            "en": "Yes; your local consumer rights and order terms also apply."
+          }
+        }
+      },
+      {
+        "id": "w097",
+        "text": "koşulları",
+        "pronunciation": {
+          "faReading": "کُشوللاراِ",
+          "ipa": "/koʃullaɾɯ/"
+        },
+        "meaning": {
+          "fa": "شرایط؛ جزء ترکیب سفارش",
+          "en": "terms (compound form)"
+        },
+        "example": {
+          "text": "Evet, ayrıca yerel tüketici haklarınız ve sipariş koşulları da geçerlidir.",
+          "translation": {
+            "fa": "بله؛ حقوق محلی مصرف‌کننده و شرایط سفارش هم معتبرند.",
+            "en": "Yes; your local consumer rights and order terms also apply."
+          }
+        }
+      },
+      {
+        "id": "w098",
+        "text": "geçerlidir",
+        "pronunciation": {
+          "faReading": "گِچِرلیدیر",
+          "ipa": "/ɡetʃeɾlidiɾ/"
+        },
+        "meaning": {
+          "fa": "معتبر است؛ برقرار است",
+          "en": "applies; remains valid"
+        },
+        "example": {
+          "text": "Evet, ayrıca yerel tüketici haklarınız ve sipariş koşulları da geçerlidir.",
+          "translation": {
+            "fa": "بله؛ حقوق محلی مصرف‌کننده و شرایط سفارش هم معتبرند.",
+            "en": "Yes; your local consumer rights and order terms also apply."
+          }
+        }
+      },
+      {
+        "id": "w099",
+        "text": "anladım",
+        "pronunciation": {
+          "faReading": "انلاداِم",
+          "ipa": "/anladɯm/"
+        },
+        "meaning": {
+          "fa": "فهمیدم",
+          "en": "I understood"
+        },
+        "example": {
+          "text": "Anladım, yazılı açıklamayı bekleyeceğim, gerekirse tekrar ulaşırım.",
+          "translation": {
+            "fa": "فهمیدم؛ منتظر توضیح کتبی می‌مانم و اگر لازم شد دوباره تماس می‌گیرم.",
+            "en": "I understand; I will wait for the written explanation and contact you again if needed."
+          }
+        }
+      },
+      {
+        "id": "w100",
+        "text": "açıklamayı",
+        "pronunciation": {
+          "faReading": "اچاِکلامایاِ",
+          "ipa": "/atʃɯklamajɯ/"
+        },
+        "meaning": {
+          "fa": "توضیح را",
+          "en": "the explanation (object)"
+        },
+        "example": {
+          "text": "Anladım, yazılı açıklamayı bekleyeceğim, gerekirse tekrar ulaşırım.",
+          "translation": {
+            "fa": "فهمیدم؛ منتظر توضیح کتبی می‌مانم و اگر لازم شد دوباره تماس می‌گیرم.",
+            "en": "I understand; I will wait for the written explanation and contact you again if needed."
+          }
+        }
+      },
+      {
+        "id": "w101",
+        "text": "bekleyeceğim",
+        "pronunciation": {
+          "faReading": "بِکلِیِجِژیم",
+          "ipa": "/beklejedʒeʒim/"
+        },
+        "meaning": {
+          "fa": "منتظر خواهم ماند",
+          "en": "I will wait"
+        },
+        "example": {
+          "text": "Anladım, yazılı açıklamayı bekleyeceğim, gerekirse tekrar ulaşırım.",
+          "translation": {
+            "fa": "فهمیدم؛ منتظر توضیح کتبی می‌مانم و اگر لازم شد دوباره تماس می‌گیرم.",
+            "en": "I understand; I will wait for the written explanation and contact you again if needed."
+          }
+        }
+      },
+      {
+        "id": "w102",
+        "text": "gerekirse",
+        "pronunciation": {
+          "faReading": "گِرِکیرسِ",
+          "ipa": "/ɡeɾekiɾse/"
+        },
+        "meaning": {
+          "fa": "اگر لازم شد",
+          "en": "if needed"
+        },
+        "example": {
+          "text": "Anladım, yazılı açıklamayı bekleyeceğim, gerekirse tekrar ulaşırım.",
+          "translation": {
+            "fa": "فهمیدم؛ منتظر توضیح کتبی می‌مانم و اگر لازم شد دوباره تماس می‌گیرم.",
+            "en": "I understand; I will wait for the written explanation and contact you again if needed."
+          }
+        }
+      },
+      {
+        "id": "w103",
+        "text": "tekrar",
+        "pronunciation": {
+          "faReading": "تِکرار",
+          "ipa": "/tekɾaɾ/"
+        },
+        "meaning": {
+          "fa": "دوباره",
+          "en": "again"
+        },
+        "example": {
+          "text": "Anladım, yazılı açıklamayı bekleyeceğim, gerekirse tekrar ulaşırım.",
+          "translation": {
+            "fa": "فهمیدم؛ منتظر توضیح کتبی می‌مانم و اگر لازم شد دوباره تماس می‌گیرم.",
+            "en": "I understand; I will wait for the written explanation and contact you again if needed."
+          }
+        }
+      },
+      {
+        "id": "w104",
+        "text": "ulaşırım",
+        "pronunciation": {
+          "faReading": "ولاشاِراِم",
+          "ipa": "/ulaʃɯɾɯm/"
+        },
+        "meaning": {
+          "fa": "تماس می‌گیرم؛ دوباره دسترسی می‌یابم",
+          "en": "I will contact; I can reach out"
+        },
+        "example": {
+          "text": "Anladım, yazılı açıklamayı bekleyeceğim, gerekirse tekrar ulaşırım.",
+          "translation": {
+            "fa": "فهمیدم؛ منتظر توضیح کتبی می‌مانم و اگر لازم شد دوباره تماس می‌گیرم.",
+            "en": "I understand; I will wait for the written explanation and contact you again if needed."
+          }
+        }
+      },
+      {
+        "id": "w105",
+        "text": "elbette",
+        "pronunciation": {
+          "faReading": "اِلبِتتِ",
+          "ipa": "/elbette/"
+        },
+        "meaning": {
+          "fa": "البته",
+          "en": "certainly"
+        },
+        "example": {
+          "text": "Elbette, gelişmeleri bildireceğim, belirsizlik için özür dilerim.",
+          "translation": {
+            "fa": "حتماً؛ تحولات را خبر می‌دهم؛ بابت ابهام عذر می‌خواهم.",
+            "en": "Of course; I will keep you informed; I apologize for the uncertainty."
+          }
+        }
+      },
+      {
+        "id": "w106",
+        "text": "gelişmeleri",
+        "pronunciation": {
+          "faReading": "گِلیشمِلِری",
+          "ipa": "/ɡeliʃmeleɾi/"
+        },
+        "meaning": {
+          "fa": "تحولات را",
+          "en": "the developments (object)"
+        },
+        "example": {
+          "text": "Elbette, gelişmeleri bildireceğim, belirsizlik için özür dilerim.",
+          "translation": {
+            "fa": "حتماً؛ تحولات را خبر می‌دهم؛ بابت ابهام عذر می‌خواهم.",
+            "en": "Of course; I will keep you informed; I apologize for the uncertainty."
+          }
+        }
+      },
+      {
+        "id": "w107",
+        "text": "bildireceğim",
+        "pronunciation": {
+          "faReading": "بیلدیرِجِژیم",
+          "ipa": "/bildiɾedʒeʒim/"
+        },
+        "meaning": {
+          "fa": "اطلاع خواهم داد",
+          "en": "I will inform"
+        },
+        "example": {
+          "text": "Elbette, gelişmeleri bildireceğim, belirsizlik için özür dilerim.",
+          "translation": {
+            "fa": "حتماً؛ تحولات را خبر می‌دهم؛ بابت ابهام عذر می‌خواهم.",
+            "en": "Of course; I will keep you informed; I apologize for the uncertainty."
+          }
+        }
+      },
+      {
+        "id": "w108",
+        "text": "belirsizlik",
+        "pronunciation": {
+          "faReading": "بِلیرسیزلیک",
+          "ipa": "/beliɾsizlik/"
+        },
+        "meaning": {
+          "fa": "ابهام؛ نامعلومی",
+          "en": "uncertainty"
+        },
+        "example": {
+          "text": "Elbette, gelişmeleri bildireceğim, belirsizlik için özür dilerim.",
+          "translation": {
+            "fa": "حتماً؛ تحولات را خبر می‌دهم؛ بابت ابهام عذر می‌خواهم.",
+            "en": "Of course; I will keep you informed; I apologize for the uncertainty."
+          }
+        }
+      },
+      {
+        "id": "w109",
+        "text": "özür",
+        "pronunciation": {
+          "faReading": "ؤزوْر",
+          "ipa": "/øzyɾ/"
+        },
+        "meaning": {
+          "fa": "عذرخواهی؛ همراه dilemek",
+          "en": "apology (with dilemek)"
+        },
+        "example": {
+          "text": "Elbette, gelişmeleri bildireceğim, belirsizlik için özür dilerim.",
+          "translation": {
+            "fa": "حتماً؛ تحولات را خبر می‌دهم؛ بابت ابهام عذر می‌خواهم.",
+            "en": "Of course; I will keep you informed; I apologize for the uncertainty."
+          }
+        }
+      },
+      {
+        "id": "w110",
+        "text": "dilerim",
+        "pronunciation": {
+          "faReading": "دیلِریم",
+          "ipa": "/dileɾim/"
+        },
+        "meaning": {
+          "fa": "می‌خواهم؛ در Özür dilerim: عذر می‌خواهم",
+          "en": "I ask; with özür: I apologize"
+        },
+        "example": {
+          "text": "Elbette, gelişmeleri bildireceğim, belirsizlik için özür dilerim.",
+          "translation": {
+            "fa": "حتماً؛ تحولات را خبر می‌دهم؛ بابت ابهام عذر می‌خواهم.",
+            "en": "Of course; I will keep you informed; I apologize for the uncertainty."
+          }
+        }
+      },
+      {
+        "id": "w111",
+        "text": "sonuçlanmadığını",
+        "pronunciation": {
+          "faReading": "سُنوچلانماداِ:ناِ",
+          "ipa": "/sonutʃlanmadɯːnɯ/"
+        },
+        "meaning": {
+          "fa": "اینکه هنوز حل نشده",
+          "en": "that it is not resolved"
+        },
+        "example": {
+          "text": "Teşekkürler, henüz sonuçlanmadığını biliyorum ama sonraki adım netleşti.",
+          "translation": {
+            "fa": "ممنون؛ می‌دانم هنوز حل نشده، اما گام بعد روشن شد.",
+            "en": "Thank you; I know it is not resolved yet, but the next step is clear."
+          }
+        }
+      },
+      {
+        "id": "w112",
+        "text": "biliyorum",
+        "pronunciation": {
+          "faReading": "بیلییُروم",
+          "ipa": "/bilijoɾum/"
+        },
+        "meaning": {
+          "fa": "می‌شناسم؛ می‌دانم",
+          "en": "I know"
+        },
+        "example": {
+          "text": "Teşekkürler, henüz sonuçlanmadığını biliyorum ama sonraki adım netleşti.",
+          "translation": {
+            "fa": "ممنون؛ می‌دانم هنوز حل نشده، اما گام بعد روشن شد.",
+            "en": "Thank you; I know it is not resolved yet, but the next step is clear."
+          }
+        }
+      },
+      {
+        "id": "w113",
+        "text": "sonraki",
+        "pronunciation": {
+          "faReading": "سُنراکی",
+          "ipa": "/sonɾaki/"
+        },
+        "meaning": {
+          "fa": "پس از آن؛ بعدی",
+          "en": "afterwards; following"
+        },
+        "example": {
+          "text": "Teşekkürler, henüz sonuçlanmadığını biliyorum ama sonraki adım netleşti.",
+          "translation": {
+            "fa": "ممنون؛ می‌دانم هنوز حل نشده، اما گام بعد روشن شد.",
+            "en": "Thank you; I know it is not resolved yet, but the next step is clear."
+          }
+        }
+      },
+      {
+        "id": "w114",
+        "text": "adım",
+        "pronunciation": {
+          "faReading": "اداِم",
+          "ipa": "/adɯm/"
+        },
+        "meaning": {
+          "fa": "قدم؛ گام",
+          "en": "step"
+        },
+        "example": {
+          "text": "Teşekkürler, henüz sonuçlanmadığını biliyorum ama sonraki adım netleşti.",
+          "translation": {
+            "fa": "ممنون؛ می‌دانم هنوز حل نشده، اما گام بعد روشن شد.",
+            "en": "Thank you; I know it is not resolved yet, but the next step is clear."
+          }
+        }
+      },
+      {
+        "id": "w115",
+        "text": "netleşti",
+        "pronunciation": {
+          "faReading": "نِتلِشتی",
+          "ipa": "/netleʃti/"
+        },
+        "meaning": {
+          "fa": "روشن شد",
+          "en": "has become clear"
+        },
+        "example": {
+          "text": "Teşekkürler, henüz sonuçlanmadığını biliyorum ama sonraki adım netleşti.",
+          "translation": {
+            "fa": "ممنون؛ می‌دانم هنوز حل نشده، اما گام بعد روشن شد.",
+            "en": "Thank you; I know it is not resolved yet, but the next step is clear."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "هنوز نرسیده",
+          "en": "Has not arrived yet"
+        },
+        "explanation": {
+          "fa": "henüz زمانِ هنوز نه را می‌رساند. سه روز از سفارش گذشته و بازهٔ اعلام‌شده پنج روز است؛ نرسیدن فعلی به‌تنهایی عبور از بازه نیست.",
+          "en": "Henüz marks not yet. Three days have passed since ordering and the stated window is five days; non-arrival alone does not mean it has expired."
+        },
+        "example": {
+          "text": "Üç gün önce internetten sipariş verdim, paket henüz gelmedi.",
+          "translation": {
+            "fa": "سه روز پیش اینترنتی سفارش دادم؛ بسته هنوز نرسیده.",
+            "en": "I ordered online three days ago; the parcel has not arrived yet."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: henüz + منفی گذشته",
+          "en": "Use: henüz + منفی گذشته"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "henüz gelmedi"
+                },
+                {
+                  "text": "henüz + منفی گذشته"
+                },
+                {
+                  "fa": "هنوز نیامده",
+                  "en": "Has not arrived yet"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "بازه هنوز تمام نشده",
+          "en": "The window has not expired"
+        },
+        "explanation": {
+          "fa": "belirtilen وصف مدت است و dolmamış نتیجهٔ بررسی را بیان می‌کند. yine de کارمند را با وجود بازبودن بازه به پیگیری متعهد می‌کند.",
+          "en": "Belirtilen modifies the period and dolmamış reports the checked status. Yine de commits the agent to checking despite the open window."
+        },
+        "example": {
+          "text": "Anlıyorum, henüz belirtilen süre dolmamış, yine de kargo firmasıyla kontrol edeceğim.",
+          "translation": {
+            "fa": "می‌فهمم؛ بازهٔ اعلام‌شده هنوز تمام نشده، بااین‌حال با شرکت حمل بررسی می‌کنم.",
+            "en": "I understand; the stated window has not expired yet, but I will still check with the carrier."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: وصف مجهول + مدت + منفی",
+          "en": "Use: وصف مجهول + مدت + منفی"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "henüz belirtilen süre dolmamış"
+                },
+                {
+                  "text": "وصف مجهول + مدت + منفی"
+                },
+                {
+                  "fa": "مدت اعلام‌شده هنوز تمام نشده",
+                  "en": "The stated window has not expired"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "قصد خبررسانی",
+          "en": "Planning an update"
+        },
+        "explanation": {
+          "fa": "مفعولِ برنامه‌ریزی خبر وضعیت است، نه تحویل بسته. دو ساعت هدفِ خبررسانی است و doğrulayamıyorum ناتوانی فعلی در تأیید زمان تحویل را صریح می‌کند.",
+          "en": "The planned action is a status update, not parcel delivery. Two hours is the update target; doğrulayamıyorum explicitly denies current ability to confirm delivery time."
+        },
+        "example": {
+          "text": "Şimdi bir inceleme talebi açacağım, iki saat içinde size durum bilgisi vermeyi planlıyorum, teslimat saatini henüz doğrulayamıyorum.",
+          "translation": {
+            "fa": "حالا درخواست پیگیری باز می‌کنم؛ قصد دارم ظرف دو ساعت وضعیت را به شما اطلاع بدهم؛ هنوز زمان تحویل را نمی‌توانم تأیید کنم.",
+            "en": "I will open an inquiry now and plan to update you within two hours; I cannot confirm a delivery time yet."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: مصدر مفعولی + planlamak",
+          "en": "Use: مصدر مفعولی + planlamak"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "bilgisi vermeyi planlıyorum"
+                },
+                {
+                  "text": "مصدر مفعولی + planlamak"
+                },
+                {
+                  "fa": "قصد دارم خبر وضعیت بدهم",
+                  "en": "I plan to provide a status update"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "راه‌حل مشروط پس از دو روز دیگر",
+          "en": "A remedy after two more days if needed"
+        },
+        "explanation": {
+          "fa": "دو روز دیگر به سه روز گذشته اضافه می‌شود؛ جمع پنج روز است. حق انتخابِ بازپرداخت یا ارسال مجدد راه‌حلِ همین سفارش است، نه سیاست جهانی یا تغییرِ انجام‌شده.",
+          "en": "Two more days add to the three elapsed, totaling five. Refund or reshipment is this order’s offered resolution, not a global policy or a completed remedy."
+        },
+        "example": {
+          "text": "Bu sipariş için sunduğumuz çözüme göre, iki gün daha geçip paket gelmezse tam iade veya yeniden gönderim seçebilirsiniz, ayrıntıları yazılı ileteceğim.",
+          "translation": {
+            "fa": "طبق راه‌حلی که برای این سفارش ارائه می‌کنیم، اگر دو روز دیگر هم بگذرد و بسته نرسد می‌توانید بازپرداخت کامل یا ارسال مجدد را انتخاب کنید؛ جزئیات را کتبی می‌فرستم.",
+            "en": "Under the resolution we offer for this order, if two more days pass without arrival you can choose a full refund or reshipment; I will send the details in writing."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: -ip + شرط منفی -mezse",
+          "en": "Use: -ip + شرط منفی -mezse"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "iki gün daha geçip paket gelmezse"
+                },
+                {
+                  "text": "-ip + شرط منفی -mezse"
+                },
+                {
+                  "fa": "اگر دو روز دیگر بگذرد و نرسد",
+                  "en": "If two more days pass without arrival"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "خبر، نه تحویل",
+          "en": "An update, not delivery"
+        },
+        "explanation": {
+          "fa": "بازگویی الهام برداشت را کنترل می‌کند و کارمند Evet می‌گوید. انتظار دو ساعته را نباید به وعدهٔ رسیدن کالا تبدیل کرد.",
+          "en": "Elham checks her understanding and the agent confirms. The two-hour expectation must not become a promise that the goods will arrive."
+        },
+        "example": {
+          "text": "Yani iki saat içinde teslimat değil, durum güncellemesi beklemeliyim.",
+          "translation": {
+            "fa": "یعنی باید ظرف دو ساعت منتظر خبر وضعیت باشم، نه تحویل.",
+            "en": "So I should expect a status update within two hours, not delivery."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: اسم + değil، اسم",
+          "en": "Use: اسم + değil، اسم"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "teslimat değil, durum güncellemesi"
+                },
+                {
+                  "text": "اسم + değil، اسم"
+                },
+                {
+                  "fa": "تحویل نه، خبر وضعیت",
+                  "en": "A status update, not delivery"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g06",
+        "title": {
+          "fa": "حفظ حقوق محلی و شروط سفارش",
+          "en": "Local rights and order terms also apply"
+        },
+        "explanation": {
+          "fa": "پیشنهاد فروشنده جای همهٔ حقوق محلی مصرف‌کننده را نمی‌گیرد. این درس مهلت قانونیِ ثابت برای همهٔ کشورها تعیین نمی‌کند.",
+          "en": "The seller’s offer does not replace local consumer rights. The lesson sets no uniform statutory deadline for every country."
+        },
+        "example": {
+          "text": "Evet, ayrıca yerel tüketici haklarınız ve sipariş koşulları da geçerlidir.",
+          "translation": {
+            "fa": "بله؛ حقوق محلی مصرف‌کننده و شرایط سفارش هم معتبرند.",
+            "en": "Yes; your local consumer rights and order terms also apply."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: دو اسم + da + مسند",
+          "en": "Use: دو اسم + da + مسند"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "haklarınız ve sipariş koşulları da geçerlidir"
+                },
+                {
+                  "text": "دو اسم + da + مسند"
+                },
+                {
+                  "fa": "حقوق و شرایط هم برقرارند",
+                  "en": "Rights and terms also apply"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g07",
+        "title": {
+          "fa": "دانستن حل‌نشدن فعلی",
+          "en": "Knowing it is still unresolved"
+        },
+        "explanation": {
+          "fa": "منفی به نتیجه‌گرفتنِ پرونده تعلق دارد؛ روشن‌شدن گام بعد با تحویل، بازپرداخت یا ارسال مجددِ انجام‌شده فرق دارد.",
+          "en": "The negation concerns resolving the case. A clear next step differs from completed delivery, refund, or reshipment."
+        },
+        "example": {
+          "text": "Teşekkürler, henüz sonuçlanmadığını biliyorum ama sonraki adım netleşti.",
+          "translation": {
+            "fa": "ممنون؛ می‌دانم هنوز حل نشده، اما گام بعد روشن شد.",
+            "en": "Thank you; I know it is not resolved yet, but the next step is clear."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: بند اسمی منفی + bilmek",
+          "en": "Use: بند اسمی منفی + bilmek"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "henüz sonuçlanmadığını biliyorum"
+                },
+                {
+                  "text": "بند اسمی منفی + bilmek"
+                },
+                {
+                  "fa": "می‌دانم هنوز حل نشده",
+                  "en": "I know it is not resolved yet"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "sipariş numaranızı alabilir miyim",
+        "pronunciation": {
+          "faReading": "سیپاریش نوماراناِزاِ الابیلیر میییم",
+          "ipa": "/sipaɾiʃ numaɾanɯzɯ alabiliɾ mijim/"
+        },
+        "meaning": {
+          "fa": "شمارهٔ سفارشتان را می‌فرمایید؟",
+          "en": "May I have your order number?"
+        },
+        "context": {
+          "fa": "پرسش برای پیگیری سفارش.",
+          "en": "Asks for an order lookup."
+        },
+        "example": {
+          "text": "Kontrol edeyim, sipariş numaranızı alabilir miyim?",
+          "translation": {
+            "fa": "بررسی کنم؛ شمارهٔ سفارشتان را می‌فرمایید؟",
+            "en": "Let me check; may I have your order number?"
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "henüz belirtilen süre dolmamış",
+        "pronunciation": {
+          "faReading": "هِنوْز بِلیرتیلِن سوْرِ دُلماماِش",
+          "ipa": "/henyz beliɾtilen syɾe dolmamɯʃ/"
+        },
+        "meaning": {
+          "fa": "بازهٔ اعلام‌شده هنوز تمام نشده",
+          "en": "The stated window has not expired yet"
+        },
+        "context": {
+          "fa": "سه روز از بازهٔ پنج‌روزه گذشته.",
+          "en": "Three days into a five-day window."
+        },
+        "example": {
+          "text": "Anlıyorum, henüz belirtilen süre dolmamış, yine de kargo firmasıyla kontrol edeceğim.",
+          "translation": {
+            "fa": "می‌فهمم؛ بازهٔ اعلام‌شده هنوز تمام نشده، بااین‌حال با شرکت حمل بررسی می‌کنم.",
+            "en": "I understand; the stated window has not expired yet, but I will still check with the carrier."
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "teslimat saatini henüz doğrulayamıyorum",
+        "pronunciation": {
+          "faReading": "تِسلیمات سااتینی هِنوْز دُ:رولایاماِیُروم",
+          "ipa": "/teslimat saatini henyz doːɾulajamɯjoɾum/"
+        },
+        "meaning": {
+          "fa": "هنوز زمان تحویل را نمی‌توانم تأیید کنم",
+          "en": "I cannot confirm a delivery time yet"
+        },
+        "context": {
+          "fa": "بیان صریح محدودیت اطلاعات.",
+          "en": "Explicitly limits current information."
+        },
+        "example": {
+          "text": "Şimdi bir inceleme talebi açacağım, iki saat içinde size durum bilgisi vermeyi planlıyorum, teslimat saatini henüz doğrulayamıyorum.",
+          "translation": {
+            "fa": "حالا درخواست پیگیری باز می‌کنم؛ قصد دارم ظرف دو ساعت وضعیت را به شما اطلاع بدهم؛ هنوز زمان تحویل را نمی‌توانم تأیید کنم.",
+            "en": "I will open an inquiry now and plan to update you within two hours; I cannot confirm a delivery time yet."
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "tam iade veya yeniden gönderim",
+        "pronunciation": {
+          "faReading": "تام ای‌آدِ وِیا یِنیدِن گؤندِریم",
+          "ipa": "/tam i.aːde veja jeniden ɡøndeɾim/"
+        },
+        "meaning": {
+          "fa": "بازپرداخت کامل یا ارسال مجدد",
+          "en": "A full refund or reshipment"
+        },
+        "context": {
+          "fa": "راه‌حل مشروط همین سفارش.",
+          "en": "A conditional remedy for this order."
+        },
+        "example": {
+          "text": "Bu sipariş için sunduğumuz çözüme göre, iki gün daha geçip paket gelmezse tam iade veya yeniden gönderim seçebilirsiniz, ayrıntıları yazılı ileteceğim.",
+          "translation": {
+            "fa": "طبق راه‌حلی که برای این سفارش ارائه می‌کنیم، اگر دو روز دیگر هم بگذرد و بسته نرسد می‌توانید بازپرداخت کامل یا ارسال مجدد را انتخاب کنید؛ جزئیات را کتبی می‌فرستم.",
+            "en": "Under the resolution we offer for this order, if two more days pass without arrival you can choose a full refund or reshipment; I will send the details in writing."
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "teslimat değil, durum güncellemesi",
+        "pronunciation": {
+          "faReading": "تِسلیمات دِییل دوروم گوْنجِللِمِسی",
+          "ipa": "/teslimat dejil duɾum ɡyndʒellemesi/"
+        },
+        "meaning": {
+          "fa": "تحویل نه، خبر وضعیت",
+          "en": "A status update, not delivery"
+        },
+        "context": {
+          "fa": "تأیید تفاوت دو زمان.",
+          "en": "Checks the difference between two times."
+        },
+        "example": {
+          "text": "Yani iki saat içinde teslimat değil, durum güncellemesi beklemeliyim.",
+          "translation": {
+            "fa": "یعنی باید ظرف دو ساعت منتظر خبر وضعیت باشم، نه تحویل.",
+            "en": "So I should expect a status update within two hours, not delivery."
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "sonraki adım netleşti",
+        "pronunciation": {
+          "faReading": "سُنراکی اداِم نِتلِشتی",
+          "ipa": "/sonɾaki adɯm netleʃti/"
+        },
+        "meaning": {
+          "fa": "گام بعد روشن شد",
+          "en": "The next step is clear"
+        },
+        "context": {
+          "fa": "حل نهایی هنوز گزارش نشده.",
+          "en": "Final resolution is not yet reported."
+        },
+        "example": {
+          "text": "Teşekkürler, henüz sonuçlanmadığını biliyorum ama sonraki adım netleşti.",
+          "translation": {
+            "fa": "ممنون؛ می‌دانم هنوز حل نشده، اما گام بعد روشن شد.",
+            "en": "Thank you; I know it is not resolved yet, but the next step is clear."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "وضعیت سفارش چیست؟",
+          "en": "What is the order’s status?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "هنوز نرسیده و پرونده حل نشده",
+              "en": "Not yet arrived and unresolved"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "تحویل و بازپرداخت هر دو انجام شده",
+              "en": "Both delivered and refunded"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "از ابتدا سفارش ثبت نشده",
+              "en": "No order was ever placed"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "آغاز نرسیدن و پایان حل‌نشدن را می‌گویند، حتی اگر گام بعد روشن باشد.",
+          "en": "The opening states non-arrival and the ending non-resolution, despite a clear next step."
+        },
+        "evidenceTurnIds": [
+          "t01",
+          "t15"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "شمارهٔ سفارش چیست؟",
+          "en": "What is the order number?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "۷۸۰۹۲۳۴",
+              "en": "7809234"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "۷۸۹۰۲۳۴",
+              "en": "7890234"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "۷۸۹۲۳۴۰",
+              "en": "7892340"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "صفر بعد از هفت هشت نه آمده و نباید حذف یا جابه‌جا شود.",
+          "en": "Zero follows seven eight nine and must not be dropped or moved."
+        },
+        "evidenceTurnIds": [
+          "t03"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "چقدر گذشته و بازهٔ اعلام‌شده چقدر است؟",
+          "en": "How long has elapsed and what is the stated window?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "پنج روز گذشته از بازهٔ سه‌روزه",
+              "en": "Five days into a three-day window"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "دو ساعت از بازهٔ دو روز",
+              "en": "Two hours into two days"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "سه روز گذشته از بازهٔ پنج‌روزه",
+              "en": "Three days into a five-day window"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "هنوز بازه تمام نشده؛ نبود به‌روزرسانی به معنی عبور قطعی از پنج روز نیست.",
+          "en": "The window has not expired; no tracking update does not mean five days have elapsed."
+        },
+        "evidenceTurnIds": [
+          "t01",
+          "t04",
+          "t05",
+          "t06"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "هدف دو ساعت مربوط به چیست؟",
+          "en": "What is the two-hour target for?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "خبر وضعیت، نه تحویل",
+              "en": "A status update, not delivery"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "رسیدن حتمی بسته",
+              "en": "Guaranteed parcel arrival"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "بازپرداخت کامل انجام‌شده",
+              "en": "A completed full refund"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "کارمند زمان تحویل را نمی‌تواند تأیید کند و الهام تفاوت را بازگو می‌کند.",
+          "en": "The agent cannot confirm delivery time; Elham restates the distinction."
+        },
+        "evidenceTurnIds": [
+          "t08",
+          "t11",
+          "t12"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "راه‌حل پیشنهادی چه شرطی دارد؟",
+          "en": "What condition applies to the offered remedy?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "فقط اگر ده روز دیگر بگذرد",
+              "en": "Only after ten more days"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "اگر دو روز دیگر بگذرد و نرسد، بازپرداخت کامل یا ارسال مجدد",
+              "en": "If two more days pass without arrival, full refund or reshipment"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "همین حالا بدون شرط هر دو انجام می‌شود",
+              "en": "Both happen now unconditionally"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "راه‌حل به همین سفارش نسبت داده و جزئیات کتبی هنوز آینده است؛ حقوق محلی هم معتبرند.",
+          "en": "The remedy belongs to this order and written details are still future; local rights also apply."
+        },
+        "evidenceTurnIds": [
+          "t10",
+          "t12"
+        ]
+      },
+      {
+        "id": "q06",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "در پایان کدام نتیجه قطعی نیست؟",
+          "en": "Which result is not yet established at the end?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "روشن‌شدن گام بعد",
+              "en": "A clear next step"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "وجود بازهٔ پنج‌روزه در سفارش",
+              "en": "A five-day window in the order"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "تحویل، بازپرداخت یا ارسال مجددِ انجام‌شده",
+              "en": "Completed delivery, refund, or reshipment"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "هنوز نتیجه نهایی رخ نداده و فقط مسیر بعد روشن شده است.",
+          "en": "No final resolution has occurred; only the next step is clear."
+        },
+        "evidenceTurnIds": [
+          "t13",
+          "t14",
+          "t15"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,4808 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "tr-t06-s12",
+  "categoryId": "grocery-and-daily-shopping",
+  "targetLanguage": "tr",
+  "locale": "tr-TR",
+  "level": "C1",
+  "title": {
+    "fa": "غذاهایی که دور می‌ریزیم",
+    "en": "The Food We Throw Away"
+  },
+  "objective": {
+    "fa": "پیشنهادهای کاهش دورریز، نگهداری ایمن و سنجش نتیجهٔ آینده را تحلیل کن.",
+    "en": "Analyze waste-reduction suggestions, safe storage, and future review."
+  },
+  "speakers": [
+    {
+      "id": "farzad",
+      "name": "Farzad",
+      "gender": "man"
+    },
+    {
+      "id": "leila",
+      "name": "Leila",
+      "gender": "woman"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "farzad",
+      "text": "Evde çok yiyecek çöpe atıyorum, bu beni rahatsız ediyor.",
+      "translation": {
+        "fa": "در خانه غذای زیادی دور می‌ریزم؛ این ناراحتم می‌کند.",
+        "en": "I throw away a lot of food at home, and it bothers me."
+      },
+      "tokens": [
+        {
+          "surface": "Evde",
+          "gloss": {
+            "fa": "در خانه",
+            "en": "at home"
+          }
+        },
+        {
+          "surface": "çok",
+          "gloss": {
+            "fa": "خیلی",
+            "en": "very; much"
+          }
+        },
+        {
+          "surface": "yiyecek",
+          "gloss": {
+            "fa": "خوراک؛ غذا",
+            "en": "food"
+          }
+        },
+        {
+          "surface": "çöpe",
+          "gloss": {
+            "fa": "به زباله؛ در دورریختن",
+            "en": "into the bin"
+          }
+        },
+        {
+          "surface": "atıyorum,",
+          "gloss": {
+            "fa": "می‌اندازم؛ با çöpe: دور می‌ریزم",
+            "en": "I throw; with çöpe: I throw away"
+          }
+        },
+        {
+          "surface": "bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "beni",
+          "gloss": {
+            "fa": "مرا",
+            "en": "me (object)"
+          }
+        },
+        {
+          "surface": "rahatsız",
+          "gloss": {
+            "fa": "ناراحت؛ با etmek: اذیت‌کردن",
+            "en": "uncomfortable; with etmek: bother"
+          }
+        },
+        {
+          "surface": "ediyor.",
+          "gloss": {
+            "fa": "می‌کند؛ با rahatsız: ناراحت می‌کند",
+            "en": "does; with rahatsız: bothers"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "leila",
+      "text": "Yaygın bir sorun, alışverişten önce neye ihtiyacın olduğunu planlamak yardımcı olabilir.",
+      "translation": {
+        "fa": "مشکل رایجی است؛ برنامه‌ریزی نیازها پیش از خرید ممکن است کمک کند.",
+        "en": "It is a common problem; planning what you need before shopping may help."
+      },
+      "tokens": [
+        {
+          "surface": "Yaygın",
+          "gloss": {
+            "fa": "رایج",
+            "en": "common"
+          }
+        },
+        {
+          "surface": "bir",
+          "gloss": {
+            "fa": "یک",
+            "en": "a; one"
+          }
+        },
+        {
+          "surface": "sorun,",
+          "gloss": {
+            "fa": "مشکل",
+            "en": "problem"
+          }
+        },
+        {
+          "surface": "alışverişten",
+          "gloss": {
+            "fa": "از خرید؛ با önce: پیش از خرید",
+            "en": "shopping (with önce: before shopping)"
+          }
+        },
+        {
+          "surface": "önce",
+          "gloss": {
+            "fa": "پیش؛ با گذشته: پیش، با bitmeden: پیش از",
+            "en": "ago; before"
+          }
+        },
+        {
+          "surface": "neye",
+          "gloss": {
+            "fa": "به چه؛ چه چیزی را با نیاز",
+            "en": "what (dative)"
+          }
+        },
+        {
+          "surface": "ihtiyacın",
+          "gloss": {
+            "fa": "نیازت",
+            "en": "your need (informal)"
+          }
+        },
+        {
+          "surface": "olduğunu",
+          "gloss": {
+            "fa": "اینکه چیست؛ در پرسش وابسته",
+            "en": "what it is (in an embedded question)"
+          }
+        },
+        {
+          "surface": "planlamak",
+          "gloss": {
+            "fa": "برنامه‌ریزی‌کردن",
+            "en": "to plan"
+          }
+        },
+        {
+          "surface": "yardımcı",
+          "gloss": {
+            "fa": "کمک‌کننده",
+            "en": "helpful"
+          }
+        },
+        {
+          "surface": "olabilir.",
+          "gloss": {
+            "fa": "می‌تواند باشد؛ با yardımcı: می‌تواند کمک کند",
+            "en": "can be; with yardımcı: can help"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "farzad",
+      "text": "Plansız alışveriş yapınca bazı ürünler kullanılmadan bozuluyor.",
+      "translation": {
+        "fa": "وقتی بی‌برنامه خرید می‌کنم بعضی کالاها پیش از مصرف خراب می‌شوند.",
+        "en": "When I shop without a plan, some items spoil before being used."
+      },
+      "tokens": [
+        {
+          "surface": "Plansız",
+          "gloss": {
+            "fa": "بی‌برنامه",
+            "en": "without a plan"
+          }
+        },
+        {
+          "surface": "alışveriş",
+          "gloss": {
+            "fa": "خرید",
+            "en": "shopping"
+          }
+        },
+        {
+          "surface": "yapınca",
+          "gloss": {
+            "fa": "وقتی انجام می‌دهم؛ با alışveriş: وقتی خرید می‌کنم",
+            "en": "when doing; with alışveriş: when I shop"
+          }
+        },
+        {
+          "surface": "bazı",
+          "gloss": {
+            "fa": "بعضی",
+            "en": "some"
+          }
+        },
+        {
+          "surface": "ürünler",
+          "gloss": {
+            "fa": "کالاها",
+            "en": "items; products"
+          }
+        },
+        {
+          "surface": "kullanılmadan",
+          "gloss": {
+            "fa": "پیش از استفاده‌شدن",
+            "en": "before being used"
+          }
+        },
+        {
+          "surface": "bozuluyor.",
+          "gloss": {
+            "fa": "خراب می‌شود",
+            "en": "spoils"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "leila",
+      "text": "Önce evdekileri kontrol et, sonra haftalık yemek planına göre liste yap.",
+      "translation": {
+        "fa": "اول موجودی خانه را بررسی کن؛ بعد بر اساس برنامهٔ غذای هفتگی فهرست بنویس.",
+        "en": "Check what is at home first, then make a list based on a weekly meal plan."
+      },
+      "tokens": [
+        {
+          "surface": "Önce",
+          "gloss": {
+            "fa": "اول؛ ابتدا",
+            "en": "first"
+          }
+        },
+        {
+          "surface": "evdekileri",
+          "gloss": {
+            "fa": "آنچه در خانه است را",
+            "en": "what is at home (object)"
+          }
+        },
+        {
+          "surface": "kontrol",
+          "gloss": {
+            "fa": "بررسی؛ همراه etmek",
+            "en": "checking (with etmek)"
+          }
+        },
+        {
+          "surface": "et,",
+          "gloss": {
+            "fa": "بکن؛ با kontrol: بررسی کن",
+            "en": "do; with kontrol: check (informal imperative)"
+          }
+        },
+        {
+          "surface": "sonra",
+          "gloss": {
+            "fa": "پس از",
+            "en": "after"
+          }
+        },
+        {
+          "surface": "haftalık",
+          "gloss": {
+            "fa": "هفتگی",
+            "en": "weekly"
+          }
+        },
+        {
+          "surface": "yemek",
+          "gloss": {
+            "fa": "غذا؛ خوردن در yemek yemek",
+            "en": "food; eating in yemek yemek"
+          }
+        },
+        {
+          "surface": "planına",
+          "gloss": {
+            "fa": "به برنامهٔ؛ بر اساس برنامه با göre",
+            "en": "the plan (dative)"
+          }
+        },
+        {
+          "surface": "göre",
+          "gloss": {
+            "fa": "طبق؛ بر اساس؛ متناسب با",
+            "en": "according to; based on"
+          }
+        },
+        {
+          "surface": "liste",
+          "gloss": {
+            "fa": "فهرست",
+            "en": "list"
+          }
+        },
+        {
+          "surface": "yap.",
+          "gloss": {
+            "fa": "انجام بده؛ با liste: فهرست بنویس",
+            "en": "do; with liste: make a list (informal)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "farzad",
+      "text": "Sebzeler için ne yapayım, bazen planlasam da çabuk bozuluyorlar.",
+      "translation": {
+        "fa": "برای سبزیجات چه کنم؟ گاهی با وجود برنامه هم زود خراب می‌شوند.",
+        "en": "What should I do about vegetables? Sometimes they spoil quickly even when I plan."
+      },
+      "tokens": [
+        {
+          "surface": "Sebzeler",
+          "gloss": {
+            "fa": "سبزیجات",
+            "en": "vegetables"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "ne",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "yapayım,",
+          "gloss": {
+            "fa": "انجام بدهم",
+            "en": "let me do; what shall I do?"
+          }
+        },
+        {
+          "surface": "bazen",
+          "gloss": {
+            "fa": "گاهی",
+            "en": "sometimes"
+          }
+        },
+        {
+          "surface": "planlasam",
+          "gloss": {
+            "fa": "اگر برنامه بریزم؛ با da: حتی اگر برنامه بریزم",
+            "en": "if I plan; with da: even when I plan"
+          }
+        },
+        {
+          "surface": "da",
+          "gloss": {
+            "fa": "هم؛ در planlasam da: حتی با برنامه",
+            "en": "even (in planlasam da)"
+          }
+        },
+        {
+          "surface": "çabuk",
+          "gloss": {
+            "fa": "زود؛ سریع",
+            "en": "quickly"
+          }
+        },
+        {
+          "surface": "bozuluyorlar.",
+          "gloss": {
+            "fa": "خراب می‌شوند",
+            "en": "they spoil"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "leila",
+      "text": "İlk birkaç gün için ihtiyacın kadar taze al, sonrası için uygun dondurulmuş seçenekleri düşünebilirsin.",
+      "translation": {
+        "fa": "برای چند روز اول به اندازهٔ نیازت تازه بخر؛ برای بعد می‌توانی گزینه‌های منجمد مناسب را در نظر بگیری.",
+        "en": "Buy only the fresh amount you need for the first few days; consider suitable frozen options for later."
+      },
+      "tokens": [
+        {
+          "surface": "İlk",
+          "gloss": {
+            "fa": "اولین",
+            "en": "first"
+          }
+        },
+        {
+          "surface": "birkaç",
+          "gloss": {
+            "fa": "چند",
+            "en": "a few"
+          }
+        },
+        {
+          "surface": "gün",
+          "gloss": {
+            "fa": "روز",
+            "en": "day"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "ihtiyacın",
+          "gloss": {
+            "fa": "نیازت",
+            "en": "your need (informal)"
+          }
+        },
+        {
+          "surface": "kadar",
+          "gloss": {
+            "fa": "تا؛ در ne kadar: چقدر",
+            "en": "up to; with ne: how much or how long"
+          }
+        },
+        {
+          "surface": "taze",
+          "gloss": {
+            "fa": "تازه",
+            "en": "fresh"
+          }
+        },
+        {
+          "surface": "al,",
+          "gloss": {
+            "fa": "بخر؛ بگیر",
+            "en": "buy; take (informal imperative)"
+          }
+        },
+        {
+          "surface": "sonrası",
+          "gloss": {
+            "fa": "بعد؛ برای بعد",
+            "en": "later; for later"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "uygun",
+          "gloss": {
+            "fa": "مناسب",
+            "en": "suitable"
+          }
+        },
+        {
+          "surface": "dondurulmuş",
+          "gloss": {
+            "fa": "منجمدشده",
+            "en": "frozen"
+          }
+        },
+        {
+          "surface": "seçenekleri",
+          "gloss": {
+            "fa": "گزینه‌ها را",
+            "en": "the choices (object)"
+          }
+        },
+        {
+          "surface": "düşünebilirsin.",
+          "gloss": {
+            "fa": "می‌توانی در نظر بگیری",
+            "en": "you can consider (informal)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "farzad",
+      "text": "Daha fazla pişirip uygun porsiyonları dondurmak da işe yarayabilir.",
+      "translation": {
+        "fa": "بیشتر پختن و منجمدکردن وعده‌های مناسب هم ممکن است مفید باشد.",
+        "en": "Cooking more and freezing suitable portions might help too."
+      },
+      "tokens": [
+        {
+          "surface": "Daha",
+          "gloss": {
+            "fa": "بیشتر؛ نشان مقایسه",
+            "en": "more (comparative)"
+          }
+        },
+        {
+          "surface": "fazla",
+          "gloss": {
+            "fa": "بیشتر",
+            "en": "more"
+          }
+        },
+        {
+          "surface": "pişirip",
+          "gloss": {
+            "fa": "پخته و سپس",
+            "en": "cooking and then"
+          }
+        },
+        {
+          "surface": "uygun",
+          "gloss": {
+            "fa": "مناسب",
+            "en": "suitable"
+          }
+        },
+        {
+          "surface": "porsiyonları",
+          "gloss": {
+            "fa": "وعده‌ها را",
+            "en": "the portions (object)"
+          }
+        },
+        {
+          "surface": "dondurmak",
+          "gloss": {
+            "fa": "منجمدکردن",
+            "en": "to freeze"
+          }
+        },
+        {
+          "surface": "da",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "işe",
+          "gloss": {
+            "fa": "به کار؛ با yarar: مفید است",
+            "en": "to work; with yarar: helps"
+          }
+        },
+        {
+          "surface": "yarayabilir.",
+          "gloss": {
+            "fa": "ممکن است مؤثر باشد؛ با işe",
+            "en": "may help (with işe)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "leila",
+      "text": "Evet, ama soğutma, dondurma ve yeniden ısıtma için güvenli saklama talimatlarına uymak gerekir.",
+      "translation": {
+        "fa": "بله؛ اما برای سردکردن، انجماد و گرم‌کردن دوباره باید دستورهای نگهداری ایمن را رعایت کرد.",
+        "en": "Yes, but safe storage instructions for cooling, freezing, and reheating must be followed."
+      },
+      "tokens": [
+        {
+          "surface": "Evet,",
+          "gloss": {
+            "fa": "بله",
+            "en": "yes"
+          }
+        },
+        {
+          "surface": "ama",
+          "gloss": {
+            "fa": "اما",
+            "en": "but"
+          }
+        },
+        {
+          "surface": "soğutma,",
+          "gloss": {
+            "fa": "سردکردن",
+            "en": "cooling"
+          }
+        },
+        {
+          "surface": "dondurma",
+          "gloss": {
+            "fa": "انجماد؛ منجمدکردن",
+            "en": "freezing"
+          }
+        },
+        {
+          "surface": "ve",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "yeniden",
+          "gloss": {
+            "fa": "دوباره",
+            "en": "again; re-"
+          }
+        },
+        {
+          "surface": "ısıtma",
+          "gloss": {
+            "fa": "گرم‌کردن",
+            "en": "heating"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "güvenli",
+          "gloss": {
+            "fa": "امن",
+            "en": "safe"
+          }
+        },
+        {
+          "surface": "saklama",
+          "gloss": {
+            "fa": "نگهداری",
+            "en": "storage"
+          }
+        },
+        {
+          "surface": "talimatlarına",
+          "gloss": {
+            "fa": "به دستورها؛ در رعایت‌کردن",
+            "en": "the instructions (dative)"
+          }
+        },
+        {
+          "surface": "uymak",
+          "gloss": {
+            "fa": "رعایت‌کردن؛ پیروی‌کردن",
+            "en": "to follow; to comply"
+          }
+        },
+        {
+          "surface": "gerekir.",
+          "gloss": {
+            "fa": "لازم است",
+            "en": "is necessary"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "farzad",
+      "text": "Ekmek ve süt ürünlerini de gereğinden fazla alıyorum.",
+      "translation": {
+        "fa": "نان و لبنیات را هم بیش از نیاز می‌خرم.",
+        "en": "I also buy more bread and dairy products than I need."
+      },
+      "tokens": [
+        {
+          "surface": "Ekmek",
+          "gloss": {
+            "fa": "نان",
+            "en": "bread"
+          }
+        },
+        {
+          "surface": "ve",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "süt",
+          "gloss": {
+            "fa": "شیر",
+            "en": "milk"
+          }
+        },
+        {
+          "surface": "ürünlerini",
+          "gloss": {
+            "fa": "محصولات را؛ جزء ترکیب",
+            "en": "the products (compound object)"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "gereğinden",
+          "gloss": {
+            "fa": "از حد نیاز",
+            "en": "than needed"
+          }
+        },
+        {
+          "surface": "fazla",
+          "gloss": {
+            "fa": "بیشتر",
+            "en": "more"
+          }
+        },
+        {
+          "surface": "alıyorum.",
+          "gloss": {
+            "fa": "می‌خرم",
+            "en": "I buy"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "leila",
+      "text": "Tüketimine göre daha küçük miktarlar alabilirsin, etiketleri ve açıldıktan sonraki saklama koşullarını kontrol et.",
+      "translation": {
+        "fa": "می‌توانی بر اساس مصرفت مقدار کمتری بخری؛ برچسب و شرایط نگهداری پس از بازشدن را بررسی کن.",
+        "en": "You can buy smaller amounts based on your consumption; check labels and storage conditions after opening."
+      },
+      "tokens": [
+        {
+          "surface": "Tüketimine",
+          "gloss": {
+            "fa": "به مصرفت؛ بر اساس مصرفت",
+            "en": "your consumption (dative, informal)"
+          }
+        },
+        {
+          "surface": "göre",
+          "gloss": {
+            "fa": "طبق؛ بر اساس؛ متناسب با",
+            "en": "according to; based on"
+          }
+        },
+        {
+          "surface": "daha",
+          "gloss": {
+            "fa": "بیشتر؛ نشان مقایسه",
+            "en": "more (comparative)"
+          }
+        },
+        {
+          "surface": "küçük",
+          "gloss": {
+            "fa": "کوچک",
+            "en": "small"
+          }
+        },
+        {
+          "surface": "miktarlar",
+          "gloss": {
+            "fa": "مقدارها",
+            "en": "amounts"
+          }
+        },
+        {
+          "surface": "alabilirsin,",
+          "gloss": {
+            "fa": "می‌توانی بخری",
+            "en": "you can buy (informal)"
+          }
+        },
+        {
+          "surface": "etiketleri",
+          "gloss": {
+            "fa": "برچسب‌ها را",
+            "en": "the labels (object)"
+          }
+        },
+        {
+          "surface": "ve",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "açıldıktan",
+          "gloss": {
+            "fa": "پس از بازشدن؛ با sonra/sonraki",
+            "en": "after opening (with sonra or sonraki)"
+          }
+        },
+        {
+          "surface": "sonraki",
+          "gloss": {
+            "fa": "پس از آن؛ بعدی",
+            "en": "afterwards; following"
+          }
+        },
+        {
+          "surface": "saklama",
+          "gloss": {
+            "fa": "نگهداری",
+            "en": "storage"
+          }
+        },
+        {
+          "surface": "koşullarını",
+          "gloss": {
+            "fa": "شرایط را؛ در ترکیب نگهداری",
+            "en": "the conditions (compound object)"
+          }
+        },
+        {
+          "surface": "kontrol",
+          "gloss": {
+            "fa": "بررسی؛ همراه etmek",
+            "en": "checking (with etmek)"
+          }
+        },
+        {
+          "surface": "et.",
+          "gloss": {
+            "fa": "بکن؛ با kontrol: بررسی کن",
+            "en": "do; with kontrol: check (informal imperative)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "speakerId": "farzad",
+      "text": "Bu hafta alışkanlıklarımı değiştirmeyi deneyeceğim, ne kadar attığımı da not edeceğim.",
+      "translation": {
+        "fa": "این هفته تغییر عادت‌هایم را امتحان می‌کنم؛ مقدار دورریز را هم یادداشت می‌کنم.",
+        "en": "This week I will try changing my habits and note how much I throw away."
+      },
+      "tokens": [
+        {
+          "surface": "Bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "hafta",
+          "gloss": {
+            "fa": "هفته",
+            "en": "week"
+          }
+        },
+        {
+          "surface": "alışkanlıklarımı",
+          "gloss": {
+            "fa": "عادت‌هایم را",
+            "en": "my habits (object)"
+          }
+        },
+        {
+          "surface": "değiştirmeyi",
+          "gloss": {
+            "fa": "تغییردادن را",
+            "en": "changing (object)"
+          }
+        },
+        {
+          "surface": "deneyeceğim,",
+          "gloss": {
+            "fa": "امتحان خواهم کرد",
+            "en": "I will try"
+          }
+        },
+        {
+          "surface": "ne",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "kadar",
+          "gloss": {
+            "fa": "تا؛ در ne kadar: چقدر",
+            "en": "up to; with ne: how much or how long"
+          }
+        },
+        {
+          "surface": "attığımı",
+          "gloss": {
+            "fa": "اینکه چقدر دور می‌ریزم؛ با ne kadar",
+            "en": "how much I throw away (with ne kadar)"
+          }
+        },
+        {
+          "surface": "da",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "not",
+          "gloss": {
+            "fa": "یادداشت",
+            "en": "note"
+          }
+        },
+        {
+          "surface": "edeceğim.",
+          "gloss": {
+            "fa": "خواهم کرد؛ با not: یادداشت خواهم کرد",
+            "en": "I will do; with not: I will note"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "speakerId": "leila",
+      "text": "İyi fikir, böylece işe yarayan değişiklikleri görebilirsin, ama bir anda kusursuz olmayı bekleme.",
+      "translation": {
+        "fa": "فکر خوبی است؛ این‌طوری می‌توانی تغییرهای مفید را ببینی، اما انتظار نداشته باش یک‌باره بی‌نقص شوی.",
+        "en": "Good idea; that way you can see what helps, but do not expect perfection at once."
+      },
+      "tokens": [
+        {
+          "surface": "İyi",
+          "gloss": {
+            "fa": "خوب",
+            "en": "good"
+          }
+        },
+        {
+          "surface": "fikir,",
+          "gloss": {
+            "fa": "فکر؛ ایده",
+            "en": "idea"
+          }
+        },
+        {
+          "surface": "böylece",
+          "gloss": {
+            "fa": "این‌طوری؛ بدین ترتیب",
+            "en": "so; this way"
+          }
+        },
+        {
+          "surface": "işe",
+          "gloss": {
+            "fa": "به کار؛ با yarar: مفید است",
+            "en": "to work; with yarar: helps"
+          }
+        },
+        {
+          "surface": "yarayan",
+          "gloss": {
+            "fa": "که مفید است؛ با işe",
+            "en": "that helps (with işe)"
+          }
+        },
+        {
+          "surface": "değişiklikleri",
+          "gloss": {
+            "fa": "تغییرها را",
+            "en": "the changes (object)"
+          }
+        },
+        {
+          "surface": "görebilirsin,",
+          "gloss": {
+            "fa": "می‌توانی ببینی",
+            "en": "you can see (informal)"
+          }
+        },
+        {
+          "surface": "ama",
+          "gloss": {
+            "fa": "اما",
+            "en": "but"
+          }
+        },
+        {
+          "surface": "bir",
+          "gloss": {
+            "fa": "یک",
+            "en": "a; one"
+          }
+        },
+        {
+          "surface": "anda",
+          "gloss": {
+            "fa": "در لحظه؛ با bir: یک‌باره",
+            "en": "at a moment; with bir: at once"
+          }
+        },
+        {
+          "surface": "kusursuz",
+          "gloss": {
+            "fa": "بی‌نقص",
+            "en": "perfect"
+          }
+        },
+        {
+          "surface": "olmayı",
+          "gloss": {
+            "fa": "بودن را",
+            "en": "being (object)"
+          }
+        },
+        {
+          "surface": "bekleme.",
+          "gloss": {
+            "fa": "انتظار نداشته باش",
+            "en": "do not expect (informal)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t13",
+      "speakerId": "farzad",
+      "text": "Daha az israf bütçeye de çevreye de katkı sağlayabilir.",
+      "translation": {
+        "fa": "دورریز کمتر ممکن است هم به بودجه و هم به محیط‌زیست کمک کند.",
+        "en": "Less waste may help both the budget and the environment."
+      },
+      "tokens": [
+        {
+          "surface": "Daha",
+          "gloss": {
+            "fa": "بیشتر؛ نشان مقایسه",
+            "en": "more (comparative)"
+          }
+        },
+        {
+          "surface": "az",
+          "gloss": {
+            "fa": "کم",
+            "en": "little; few"
+          }
+        },
+        {
+          "surface": "israf",
+          "gloss": {
+            "fa": "اسراف؛ دورریز",
+            "en": "waste"
+          }
+        },
+        {
+          "surface": "bütçeye",
+          "gloss": {
+            "fa": "به بودجه",
+            "en": "to the budget"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "çevreye",
+          "gloss": {
+            "fa": "به محیط‌زیست",
+            "en": "to the environment"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "katkı",
+          "gloss": {
+            "fa": "کمک؛ سهم",
+            "en": "contribution"
+          }
+        },
+        {
+          "surface": "sağlayabilir.",
+          "gloss": {
+            "fa": "ممکن است فراهم کند؛ با katkı: کمک کند",
+            "en": "may provide; with katkı: may contribute"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t14",
+      "speakerId": "leila",
+      "text": "Evet, küçük değişiklikler zamanla birikebilir, önemli olan sürdürebileceğin bir düzen bulmak.",
+      "translation": {
+        "fa": "بله؛ تغییرهای کوچک ممکن است به‌مرور جمع شوند؛ مهم پیداکردن روالی است که بتوانی ادامه بدهی.",
+        "en": "Yes; small changes can add up over time; what matters is finding a routine you can sustain."
+      },
+      "tokens": [
+        {
+          "surface": "Evet,",
+          "gloss": {
+            "fa": "بله",
+            "en": "yes"
+          }
+        },
+        {
+          "surface": "küçük",
+          "gloss": {
+            "fa": "کوچک",
+            "en": "small"
+          }
+        },
+        {
+          "surface": "değişiklikler",
+          "gloss": {
+            "fa": "تغییرها",
+            "en": "changes"
+          }
+        },
+        {
+          "surface": "zamanla",
+          "gloss": {
+            "fa": "به‌مرور زمان",
+            "en": "over time"
+          }
+        },
+        {
+          "surface": "birikebilir,",
+          "gloss": {
+            "fa": "ممکن است جمع شود",
+            "en": "can add up"
+          }
+        },
+        {
+          "surface": "önemli",
+          "gloss": {
+            "fa": "مهم",
+            "en": "important"
+          }
+        },
+        {
+          "surface": "olan",
+          "gloss": {
+            "fa": "که هست؛ در önemli olan: آنچه مهم است",
+            "en": "that is; in önemli olan: what matters"
+          }
+        },
+        {
+          "surface": "sürdürebileceğin",
+          "gloss": {
+            "fa": "که بتوانی ادامه بدهی",
+            "en": "that you can sustain (informal)"
+          }
+        },
+        {
+          "surface": "bir",
+          "gloss": {
+            "fa": "یک",
+            "en": "a; one"
+          }
+        },
+        {
+          "surface": "düzen",
+          "gloss": {
+            "fa": "نظم",
+            "en": "structure; order"
+          }
+        },
+        {
+          "surface": "bulmak.",
+          "gloss": {
+            "fa": "پیداکردن",
+            "en": "to find"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t15",
+      "speakerId": "farzad",
+      "text": "Pratik önerilerin için teşekkürler, bu haftaki sonucu sana anlatacağım.",
+      "translation": {
+        "fa": "ممنون از پیشنهادهای کاربردی‌ات؛ نتیجهٔ این هفته را به تو می‌گویم.",
+        "en": "Thank you for the practical suggestions; I will tell you this week’s result."
+      },
+      "tokens": [
+        {
+          "surface": "Pratik",
+          "gloss": {
+            "fa": "کاربردی؛ عملی",
+            "en": "practical"
+          }
+        },
+        {
+          "surface": "önerilerin",
+          "gloss": {
+            "fa": "پیشنهادهایت",
+            "en": "your suggestions (informal)"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "teşekkürler,",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        },
+        {
+          "surface": "bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "haftaki",
+          "gloss": {
+            "fa": "مربوط به هفته؛ همراه bu",
+            "en": "of this week (with bu)"
+          }
+        },
+        {
+          "surface": "sonucu",
+          "gloss": {
+            "fa": "نتیجه را",
+            "en": "the result (object)"
+          }
+        },
+        {
+          "surface": "sana",
+          "gloss": {
+            "fa": "به تو",
+            "en": "to you (informal)"
+          }
+        },
+        {
+          "surface": "anlatacağım.",
+          "gloss": {
+            "fa": "خواهم گفت؛ توضیح خواهم داد",
+            "en": "I will tell"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t16",
+      "speakerId": "leila",
+      "text": "Rica ederim, nelerin işe yaradığını birlikte değerlendiririz.",
+      "translation": {
+        "fa": "خواهش می‌کنم؛ با هم بررسی می‌کنیم چه چیزهایی مفید بوده‌اند.",
+        "en": "You are welcome; we can review what worked together."
+      },
+      "tokens": [
+        {
+          "surface": "Rica",
+          "gloss": {
+            "fa": "درخواست؛ در پاسخ تشکر",
+            "en": "request (in a polite exchange)"
+          }
+        },
+        {
+          "surface": "ederim,",
+          "gloss": {
+            "fa": "می‌کنم؛ در تشکر یا پاسخ آن",
+            "en": "I do (in thanking or responding)"
+          }
+        },
+        {
+          "surface": "nelerin",
+          "gloss": {
+            "fa": "چه چیزهایی؛ در پرسش وابسته",
+            "en": "what things (in an embedded question)"
+          }
+        },
+        {
+          "surface": "işe",
+          "gloss": {
+            "fa": "به کار؛ با yarar: مفید است",
+            "en": "to work; with yarar: helps"
+          }
+        },
+        {
+          "surface": "yaradığını",
+          "gloss": {
+            "fa": "اینکه مفید بوده؛ با işe",
+            "en": "what worked (with işe)"
+          }
+        },
+        {
+          "surface": "birlikte",
+          "gloss": {
+            "fa": "با هم",
+            "en": "together"
+          }
+        },
+        {
+          "surface": "değerlendiririz.",
+          "gloss": {
+            "fa": "بررسی می‌کنیم؛ می‌توانیم بسنجیم",
+            "en": "we can review"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "evde",
+        "pronunciation": {
+          "faReading": "اِودِ",
+          "ipa": "/evde/"
+        },
+        "meaning": {
+          "fa": "در خانه",
+          "en": "at home"
+        },
+        "example": {
+          "text": "Evde çok yiyecek çöpe atıyorum, bu beni rahatsız ediyor.",
+          "translation": {
+            "fa": "در خانه غذای زیادی دور می‌ریزم؛ این ناراحتم می‌کند.",
+            "en": "I throw away a lot of food at home, and it bothers me."
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "çok",
+        "pronunciation": {
+          "faReading": "چُک",
+          "ipa": "/tʃok/"
+        },
+        "meaning": {
+          "fa": "خیلی",
+          "en": "very; much"
+        },
+        "example": {
+          "text": "Evde çok yiyecek çöpe atıyorum, bu beni rahatsız ediyor.",
+          "translation": {
+            "fa": "در خانه غذای زیادی دور می‌ریزم؛ این ناراحتم می‌کند.",
+            "en": "I throw away a lot of food at home, and it bothers me."
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "yiyecek",
+        "pronunciation": {
+          "faReading": "یییِجِک",
+          "ipa": "/jijedʒek/"
+        },
+        "meaning": {
+          "fa": "خوراک؛ غذا",
+          "en": "food"
+        },
+        "example": {
+          "text": "Evde çok yiyecek çöpe atıyorum, bu beni rahatsız ediyor.",
+          "translation": {
+            "fa": "در خانه غذای زیادی دور می‌ریزم؛ این ناراحتم می‌کند.",
+            "en": "I throw away a lot of food at home, and it bothers me."
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "çöpe",
+        "pronunciation": {
+          "faReading": "چؤپِ",
+          "ipa": "/tʃøpe/"
+        },
+        "meaning": {
+          "fa": "به زباله؛ در دورریختن",
+          "en": "into the bin"
+        },
+        "example": {
+          "text": "Evde çok yiyecek çöpe atıyorum, bu beni rahatsız ediyor.",
+          "translation": {
+            "fa": "در خانه غذای زیادی دور می‌ریزم؛ این ناراحتم می‌کند.",
+            "en": "I throw away a lot of food at home, and it bothers me."
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "atıyorum",
+        "pronunciation": {
+          "faReading": "اتاِیُروم",
+          "ipa": "/atɯjoɾum/"
+        },
+        "meaning": {
+          "fa": "می‌اندازم؛ با çöpe: دور می‌ریزم",
+          "en": "I throw; with çöpe: I throw away"
+        },
+        "example": {
+          "text": "Evde çok yiyecek çöpe atıyorum, bu beni rahatsız ediyor.",
+          "translation": {
+            "fa": "در خانه غذای زیادی دور می‌ریزم؛ این ناراحتم می‌کند.",
+            "en": "I throw away a lot of food at home, and it bothers me."
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "bu",
+        "pronunciation": {
+          "faReading": "بو",
+          "ipa": "/bu/"
+        },
+        "meaning": {
+          "fa": "این",
+          "en": "this"
+        },
+        "example": {
+          "text": "Evde çok yiyecek çöpe atıyorum, bu beni rahatsız ediyor.",
+          "translation": {
+            "fa": "در خانه غذای زیادی دور می‌ریزم؛ این ناراحتم می‌کند.",
+            "en": "I throw away a lot of food at home, and it bothers me."
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "beni",
+        "pronunciation": {
+          "faReading": "بِنی",
+          "ipa": "/beni/"
+        },
+        "meaning": {
+          "fa": "مرا",
+          "en": "me (object)"
+        },
+        "example": {
+          "text": "Evde çok yiyecek çöpe atıyorum, bu beni rahatsız ediyor.",
+          "translation": {
+            "fa": "در خانه غذای زیادی دور می‌ریزم؛ این ناراحتم می‌کند.",
+            "en": "I throw away a lot of food at home, and it bothers me."
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "rahatsız",
+        "pronunciation": {
+          "faReading": "راهاتساِز",
+          "ipa": "/ɾahatsɯz/"
+        },
+        "meaning": {
+          "fa": "ناراحت؛ با etmek: اذیت‌کردن",
+          "en": "uncomfortable; with etmek: bother"
+        },
+        "example": {
+          "text": "Evde çok yiyecek çöpe atıyorum, bu beni rahatsız ediyor.",
+          "translation": {
+            "fa": "در خانه غذای زیادی دور می‌ریزم؛ این ناراحتم می‌کند.",
+            "en": "I throw away a lot of food at home, and it bothers me."
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "ediyor",
+        "pronunciation": {
+          "faReading": "اِدییُر",
+          "ipa": "/edijoɾ/"
+        },
+        "meaning": {
+          "fa": "می‌کند؛ با rahatsız: ناراحت می‌کند",
+          "en": "does; with rahatsız: bothers"
+        },
+        "example": {
+          "text": "Evde çok yiyecek çöpe atıyorum, bu beni rahatsız ediyor.",
+          "translation": {
+            "fa": "در خانه غذای زیادی دور می‌ریزم؛ این ناراحتم می‌کند.",
+            "en": "I throw away a lot of food at home, and it bothers me."
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "yaygın",
+        "pronunciation": {
+          "faReading": "یایگاِن",
+          "ipa": "/jajɡɯn/"
+        },
+        "meaning": {
+          "fa": "رایج",
+          "en": "common"
+        },
+        "example": {
+          "text": "Yaygın bir sorun, alışverişten önce neye ihtiyacın olduğunu planlamak yardımcı olabilir.",
+          "translation": {
+            "fa": "مشکل رایجی است؛ برنامه‌ریزی نیازها پیش از خرید ممکن است کمک کند.",
+            "en": "It is a common problem; planning what you need before shopping may help."
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "bir",
+        "pronunciation": {
+          "faReading": "بیر",
+          "ipa": "/biɾ/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "a; one"
+        },
+        "example": {
+          "text": "Yaygın bir sorun, alışverişten önce neye ihtiyacın olduğunu planlamak yardımcı olabilir.",
+          "translation": {
+            "fa": "مشکل رایجی است؛ برنامه‌ریزی نیازها پیش از خرید ممکن است کمک کند.",
+            "en": "It is a common problem; planning what you need before shopping may help."
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "sorun",
+        "pronunciation": {
+          "faReading": "سُرون",
+          "ipa": "/soɾun/"
+        },
+        "meaning": {
+          "fa": "مشکل",
+          "en": "problem"
+        },
+        "example": {
+          "text": "Yaygın bir sorun, alışverişten önce neye ihtiyacın olduğunu planlamak yardımcı olabilir.",
+          "translation": {
+            "fa": "مشکل رایجی است؛ برنامه‌ریزی نیازها پیش از خرید ممکن است کمک کند.",
+            "en": "It is a common problem; planning what you need before shopping may help."
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "alışverişten",
+        "pronunciation": {
+          "faReading": "الاِشوِریشتِن",
+          "ipa": "/alɯʃveɾiʃten/"
+        },
+        "meaning": {
+          "fa": "از خرید؛ با önce: پیش از خرید",
+          "en": "shopping (with önce: before shopping)"
+        },
+        "example": {
+          "text": "Yaygın bir sorun, alışverişten önce neye ihtiyacın olduğunu planlamak yardımcı olabilir.",
+          "translation": {
+            "fa": "مشکل رایجی است؛ برنامه‌ریزی نیازها پیش از خرید ممکن است کمک کند.",
+            "en": "It is a common problem; planning what you need before shopping may help."
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "önce",
+        "pronunciation": {
+          "faReading": "ؤنجِ",
+          "ipa": "/øndʒe/"
+        },
+        "meaning": {
+          "fa": "پیش؛ با گذشته: پیش، با bitmeden: پیش از",
+          "en": "ago; before"
+        },
+        "example": {
+          "text": "Yaygın bir sorun, alışverişten önce neye ihtiyacın olduğunu planlamak yardımcı olabilir.",
+          "translation": {
+            "fa": "مشکل رایجی است؛ برنامه‌ریزی نیازها پیش از خرید ممکن است کمک کند.",
+            "en": "It is a common problem; planning what you need before shopping may help."
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "neye",
+        "pronunciation": {
+          "faReading": "نِیِ",
+          "ipa": "/neje/"
+        },
+        "meaning": {
+          "fa": "به چه؛ چه چیزی را با نیاز",
+          "en": "what (dative)"
+        },
+        "example": {
+          "text": "Yaygın bir sorun, alışverişten önce neye ihtiyacın olduğunu planlamak yardımcı olabilir.",
+          "translation": {
+            "fa": "مشکل رایجی است؛ برنامه‌ریزی نیازها پیش از خرید ممکن است کمک کند.",
+            "en": "It is a common problem; planning what you need before shopping may help."
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "ihtiyacın",
+        "pronunciation": {
+          "faReading": "یهتییاجاِن",
+          "ipa": "/ihtijadʒɯn/"
+        },
+        "meaning": {
+          "fa": "نیازت",
+          "en": "your need (informal)"
+        },
+        "example": {
+          "text": "Yaygın bir sorun, alışverişten önce neye ihtiyacın olduğunu planlamak yardımcı olabilir.",
+          "translation": {
+            "fa": "مشکل رایجی است؛ برنامه‌ریزی نیازها پیش از خرید ممکن است کمک کند.",
+            "en": "It is a common problem; planning what you need before shopping may help."
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "olduğunu",
+        "pronunciation": {
+          "faReading": "اُلدو:نو",
+          "ipa": "/olduːnu/"
+        },
+        "meaning": {
+          "fa": "اینکه چیست؛ در پرسش وابسته",
+          "en": "what it is (in an embedded question)"
+        },
+        "example": {
+          "text": "Yaygın bir sorun, alışverişten önce neye ihtiyacın olduğunu planlamak yardımcı olabilir.",
+          "translation": {
+            "fa": "مشکل رایجی است؛ برنامه‌ریزی نیازها پیش از خرید ممکن است کمک کند.",
+            "en": "It is a common problem; planning what you need before shopping may help."
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "planlamak",
+        "pronunciation": {
+          "faReading": "پلانلاماک",
+          "ipa": "/planlamak/"
+        },
+        "meaning": {
+          "fa": "برنامه‌ریزی‌کردن",
+          "en": "to plan"
+        },
+        "example": {
+          "text": "Yaygın bir sorun, alışverişten önce neye ihtiyacın olduğunu planlamak yardımcı olabilir.",
+          "translation": {
+            "fa": "مشکل رایجی است؛ برنامه‌ریزی نیازها پیش از خرید ممکن است کمک کند.",
+            "en": "It is a common problem; planning what you need before shopping may help."
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "yardımcı",
+        "pronunciation": {
+          "faReading": "یارداِمجاِ",
+          "ipa": "/jaɾdɯmdʒɯ/"
+        },
+        "meaning": {
+          "fa": "کمک‌کننده",
+          "en": "helpful"
+        },
+        "example": {
+          "text": "Yaygın bir sorun, alışverişten önce neye ihtiyacın olduğunu planlamak yardımcı olabilir.",
+          "translation": {
+            "fa": "مشکل رایجی است؛ برنامه‌ریزی نیازها پیش از خرید ممکن است کمک کند.",
+            "en": "It is a common problem; planning what you need before shopping may help."
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "olabilir",
+        "pronunciation": {
+          "faReading": "اُلابیلیر",
+          "ipa": "/olabiliɾ/"
+        },
+        "meaning": {
+          "fa": "می‌تواند باشد؛ با yardımcı: می‌تواند کمک کند",
+          "en": "can be; with yardımcı: can help"
+        },
+        "example": {
+          "text": "Yaygın bir sorun, alışverişten önce neye ihtiyacın olduğunu planlamak yardımcı olabilir.",
+          "translation": {
+            "fa": "مشکل رایجی است؛ برنامه‌ریزی نیازها پیش از خرید ممکن است کمک کند.",
+            "en": "It is a common problem; planning what you need before shopping may help."
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "plansız",
+        "pronunciation": {
+          "faReading": "پلانساِز",
+          "ipa": "/plansɯz/"
+        },
+        "meaning": {
+          "fa": "بی‌برنامه",
+          "en": "without a plan"
+        },
+        "example": {
+          "text": "Plansız alışveriş yapınca bazı ürünler kullanılmadan bozuluyor.",
+          "translation": {
+            "fa": "وقتی بی‌برنامه خرید می‌کنم بعضی کالاها پیش از مصرف خراب می‌شوند.",
+            "en": "When I shop without a plan, some items spoil before being used."
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "alışveriş",
+        "pronunciation": {
+          "faReading": "الاِشوِریش",
+          "ipa": "/alɯʃveɾiʃ/"
+        },
+        "meaning": {
+          "fa": "خرید",
+          "en": "shopping"
+        },
+        "example": {
+          "text": "Plansız alışveriş yapınca bazı ürünler kullanılmadan bozuluyor.",
+          "translation": {
+            "fa": "وقتی بی‌برنامه خرید می‌کنم بعضی کالاها پیش از مصرف خراب می‌شوند.",
+            "en": "When I shop without a plan, some items spoil before being used."
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "yapınca",
+        "pronunciation": {
+          "faReading": "یاپاِنجا",
+          "ipa": "/japɯndʒa/"
+        },
+        "meaning": {
+          "fa": "وقتی انجام می‌دهم؛ با alışveriş: وقتی خرید می‌کنم",
+          "en": "when doing; with alışveriş: when I shop"
+        },
+        "example": {
+          "text": "Plansız alışveriş yapınca bazı ürünler kullanılmadan bozuluyor.",
+          "translation": {
+            "fa": "وقتی بی‌برنامه خرید می‌کنم بعضی کالاها پیش از مصرف خراب می‌شوند.",
+            "en": "When I shop without a plan, some items spoil before being used."
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "bazı",
+        "pronunciation": {
+          "faReading": "بازاِ",
+          "ipa": "/bazɯ/"
+        },
+        "meaning": {
+          "fa": "بعضی",
+          "en": "some"
+        },
+        "example": {
+          "text": "Plansız alışveriş yapınca bazı ürünler kullanılmadan bozuluyor.",
+          "translation": {
+            "fa": "وقتی بی‌برنامه خرید می‌کنم بعضی کالاها پیش از مصرف خراب می‌شوند.",
+            "en": "When I shop without a plan, some items spoil before being used."
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "ürünler",
+        "pronunciation": {
+          "faReading": "وْروْنلِر",
+          "ipa": "/yɾynleɾ/"
+        },
+        "meaning": {
+          "fa": "کالاها",
+          "en": "items; products"
+        },
+        "example": {
+          "text": "Plansız alışveriş yapınca bazı ürünler kullanılmadan bozuluyor.",
+          "translation": {
+            "fa": "وقتی بی‌برنامه خرید می‌کنم بعضی کالاها پیش از مصرف خراب می‌شوند.",
+            "en": "When I shop without a plan, some items spoil before being used."
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "kullanılmadan",
+        "pronunciation": {
+          "faReading": "کوللاناِلمادان",
+          "ipa": "/kullanɯlmadan/"
+        },
+        "meaning": {
+          "fa": "پیش از استفاده‌شدن",
+          "en": "before being used"
+        },
+        "example": {
+          "text": "Plansız alışveriş yapınca bazı ürünler kullanılmadan bozuluyor.",
+          "translation": {
+            "fa": "وقتی بی‌برنامه خرید می‌کنم بعضی کالاها پیش از مصرف خراب می‌شوند.",
+            "en": "When I shop without a plan, some items spoil before being used."
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "bozuluyor",
+        "pronunciation": {
+          "faReading": "بُزولویُر",
+          "ipa": "/bozulujoɾ/"
+        },
+        "meaning": {
+          "fa": "خراب می‌شود",
+          "en": "spoils"
+        },
+        "example": {
+          "text": "Plansız alışveriş yapınca bazı ürünler kullanılmadan bozuluyor.",
+          "translation": {
+            "fa": "وقتی بی‌برنامه خرید می‌کنم بعضی کالاها پیش از مصرف خراب می‌شوند.",
+            "en": "When I shop without a plan, some items spoil before being used."
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "önce",
+        "pronunciation": {
+          "faReading": "ؤنجِ",
+          "ipa": "/øndʒe/"
+        },
+        "meaning": {
+          "fa": "اول؛ ابتدا",
+          "en": "first"
+        },
+        "example": {
+          "text": "Önce evdekileri kontrol et, sonra haftalık yemek planına göre liste yap.",
+          "translation": {
+            "fa": "اول موجودی خانه را بررسی کن؛ بعد بر اساس برنامهٔ غذای هفتگی فهرست بنویس.",
+            "en": "Check what is at home first, then make a list based on a weekly meal plan."
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "evdekileri",
+        "pronunciation": {
+          "faReading": "اِودِکیلِری",
+          "ipa": "/evdekileɾi/"
+        },
+        "meaning": {
+          "fa": "آنچه در خانه است را",
+          "en": "what is at home (object)"
+        },
+        "example": {
+          "text": "Önce evdekileri kontrol et, sonra haftalık yemek planına göre liste yap.",
+          "translation": {
+            "fa": "اول موجودی خانه را بررسی کن؛ بعد بر اساس برنامهٔ غذای هفتگی فهرست بنویس.",
+            "en": "Check what is at home first, then make a list based on a weekly meal plan."
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "kontrol",
+        "pronunciation": {
+          "faReading": "کُنترُل",
+          "ipa": "/kontɾol/"
+        },
+        "meaning": {
+          "fa": "بررسی؛ همراه etmek",
+          "en": "checking (with etmek)"
+        },
+        "example": {
+          "text": "Önce evdekileri kontrol et, sonra haftalık yemek planına göre liste yap.",
+          "translation": {
+            "fa": "اول موجودی خانه را بررسی کن؛ بعد بر اساس برنامهٔ غذای هفتگی فهرست بنویس.",
+            "en": "Check what is at home first, then make a list based on a weekly meal plan."
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "et",
+        "pronunciation": {
+          "faReading": "اِت",
+          "ipa": "/et/"
+        },
+        "meaning": {
+          "fa": "بکن؛ با kontrol: بررسی کن",
+          "en": "do; with kontrol: check (informal imperative)"
+        },
+        "example": {
+          "text": "Önce evdekileri kontrol et, sonra haftalık yemek planına göre liste yap.",
+          "translation": {
+            "fa": "اول موجودی خانه را بررسی کن؛ بعد بر اساس برنامهٔ غذای هفتگی فهرست بنویس.",
+            "en": "Check what is at home first, then make a list based on a weekly meal plan."
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "sonra",
+        "pronunciation": {
+          "faReading": "سُنرا",
+          "ipa": "/sonɾa/"
+        },
+        "meaning": {
+          "fa": "پس از",
+          "en": "after"
+        },
+        "example": {
+          "text": "Önce evdekileri kontrol et, sonra haftalık yemek planına göre liste yap.",
+          "translation": {
+            "fa": "اول موجودی خانه را بررسی کن؛ بعد بر اساس برنامهٔ غذای هفتگی فهرست بنویس.",
+            "en": "Check what is at home first, then make a list based on a weekly meal plan."
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "haftalık",
+        "pronunciation": {
+          "faReading": "هافتالاِک",
+          "ipa": "/haftalɯk/"
+        },
+        "meaning": {
+          "fa": "هفتگی",
+          "en": "weekly"
+        },
+        "example": {
+          "text": "Önce evdekileri kontrol et, sonra haftalık yemek planına göre liste yap.",
+          "translation": {
+            "fa": "اول موجودی خانه را بررسی کن؛ بعد بر اساس برنامهٔ غذای هفتگی فهرست بنویس.",
+            "en": "Check what is at home first, then make a list based on a weekly meal plan."
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "yemek",
+        "pronunciation": {
+          "faReading": "یِمِک",
+          "ipa": "/jemek/"
+        },
+        "meaning": {
+          "fa": "غذا؛ خوردن در yemek yemek",
+          "en": "food; eating in yemek yemek"
+        },
+        "example": {
+          "text": "Önce evdekileri kontrol et, sonra haftalık yemek planına göre liste yap.",
+          "translation": {
+            "fa": "اول موجودی خانه را بررسی کن؛ بعد بر اساس برنامهٔ غذای هفتگی فهرست بنویس.",
+            "en": "Check what is at home first, then make a list based on a weekly meal plan."
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "planına",
+        "pronunciation": {
+          "faReading": "پلاناِنا",
+          "ipa": "/planɯna/"
+        },
+        "meaning": {
+          "fa": "به برنامهٔ؛ بر اساس برنامه با göre",
+          "en": "the plan (dative)"
+        },
+        "example": {
+          "text": "Önce evdekileri kontrol et, sonra haftalık yemek planına göre liste yap.",
+          "translation": {
+            "fa": "اول موجودی خانه را بررسی کن؛ بعد بر اساس برنامهٔ غذای هفتگی فهرست بنویس.",
+            "en": "Check what is at home first, then make a list based on a weekly meal plan."
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "göre",
+        "pronunciation": {
+          "faReading": "گؤرِ",
+          "ipa": "/ɡøɾe/"
+        },
+        "meaning": {
+          "fa": "طبق؛ بر اساس؛ متناسب با",
+          "en": "according to; based on"
+        },
+        "example": {
+          "text": "Önce evdekileri kontrol et, sonra haftalık yemek planına göre liste yap.",
+          "translation": {
+            "fa": "اول موجودی خانه را بررسی کن؛ بعد بر اساس برنامهٔ غذای هفتگی فهرست بنویس.",
+            "en": "Check what is at home first, then make a list based on a weekly meal plan."
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "liste",
+        "pronunciation": {
+          "faReading": "لیستِ",
+          "ipa": "/liste/"
+        },
+        "meaning": {
+          "fa": "فهرست",
+          "en": "list"
+        },
+        "example": {
+          "text": "Önce evdekileri kontrol et, sonra haftalık yemek planına göre liste yap.",
+          "translation": {
+            "fa": "اول موجودی خانه را بررسی کن؛ بعد بر اساس برنامهٔ غذای هفتگی فهرست بنویس.",
+            "en": "Check what is at home first, then make a list based on a weekly meal plan."
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "yap",
+        "pronunciation": {
+          "faReading": "یاپ",
+          "ipa": "/jap/"
+        },
+        "meaning": {
+          "fa": "انجام بده؛ با liste: فهرست بنویس",
+          "en": "do; with liste: make a list (informal)"
+        },
+        "example": {
+          "text": "Önce evdekileri kontrol et, sonra haftalık yemek planına göre liste yap.",
+          "translation": {
+            "fa": "اول موجودی خانه را بررسی کن؛ بعد بر اساس برنامهٔ غذای هفتگی فهرست بنویس.",
+            "en": "Check what is at home first, then make a list based on a weekly meal plan."
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "sebzeler",
+        "pronunciation": {
+          "faReading": "سِبزِلِر",
+          "ipa": "/sebzeleɾ/"
+        },
+        "meaning": {
+          "fa": "سبزیجات",
+          "en": "vegetables"
+        },
+        "example": {
+          "text": "Sebzeler için ne yapayım, bazen planlasam da çabuk bozuluyorlar.",
+          "translation": {
+            "fa": "برای سبزیجات چه کنم؟ گاهی با وجود برنامه هم زود خراب می‌شوند.",
+            "en": "What should I do about vegetables? Sometimes they spoil quickly even when I plan."
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "için",
+        "pronunciation": {
+          "faReading": "یچین",
+          "ipa": "/itʃin/"
+        },
+        "meaning": {
+          "fa": "برای؛ به‌خاطر",
+          "en": "for; because of"
+        },
+        "example": {
+          "text": "Sebzeler için ne yapayım, bazen planlasam da çabuk bozuluyorlar.",
+          "translation": {
+            "fa": "برای سبزیجات چه کنم؟ گاهی با وجود برنامه هم زود خراب می‌شوند.",
+            "en": "What should I do about vegetables? Sometimes they spoil quickly even when I plan."
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "ne",
+        "pronunciation": {
+          "faReading": "نِ",
+          "ipa": "/ne/"
+        },
+        "meaning": {
+          "fa": "چه",
+          "en": "what"
+        },
+        "example": {
+          "text": "Sebzeler için ne yapayım, bazen planlasam da çabuk bozuluyorlar.",
+          "translation": {
+            "fa": "برای سبزیجات چه کنم؟ گاهی با وجود برنامه هم زود خراب می‌شوند.",
+            "en": "What should I do about vegetables? Sometimes they spoil quickly even when I plan."
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "yapayım",
+        "pronunciation": {
+          "faReading": "یاپایاِم",
+          "ipa": "/japajɯm/"
+        },
+        "meaning": {
+          "fa": "انجام بدهم",
+          "en": "let me do; what shall I do?"
+        },
+        "example": {
+          "text": "Sebzeler için ne yapayım, bazen planlasam da çabuk bozuluyorlar.",
+          "translation": {
+            "fa": "برای سبزیجات چه کنم؟ گاهی با وجود برنامه هم زود خراب می‌شوند.",
+            "en": "What should I do about vegetables? Sometimes they spoil quickly even when I plan."
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "bazen",
+        "pronunciation": {
+          "faReading": "بازِن",
+          "ipa": "/bazen/"
+        },
+        "meaning": {
+          "fa": "گاهی",
+          "en": "sometimes"
+        },
+        "example": {
+          "text": "Sebzeler için ne yapayım, bazen planlasam da çabuk bozuluyorlar.",
+          "translation": {
+            "fa": "برای سبزیجات چه کنم؟ گاهی با وجود برنامه هم زود خراب می‌شوند.",
+            "en": "What should I do about vegetables? Sometimes they spoil quickly even when I plan."
+          }
+        }
+      },
+      {
+        "id": "w044",
+        "text": "planlasam",
+        "pronunciation": {
+          "faReading": "پلانلاسام",
+          "ipa": "/planlasam/"
+        },
+        "meaning": {
+          "fa": "اگر برنامه بریزم؛ با da: حتی اگر برنامه بریزم",
+          "en": "if I plan; with da: even when I plan"
+        },
+        "example": {
+          "text": "Sebzeler için ne yapayım, bazen planlasam da çabuk bozuluyorlar.",
+          "translation": {
+            "fa": "برای سبزیجات چه کنم؟ گاهی با وجود برنامه هم زود خراب می‌شوند.",
+            "en": "What should I do about vegetables? Sometimes they spoil quickly even when I plan."
+          }
+        }
+      },
+      {
+        "id": "w045",
+        "text": "da",
+        "pronunciation": {
+          "faReading": "دا",
+          "ipa": "/da/"
+        },
+        "meaning": {
+          "fa": "هم؛ در planlasam da: حتی با برنامه",
+          "en": "even (in planlasam da)"
+        },
+        "example": {
+          "text": "Sebzeler için ne yapayım, bazen planlasam da çabuk bozuluyorlar.",
+          "translation": {
+            "fa": "برای سبزیجات چه کنم؟ گاهی با وجود برنامه هم زود خراب می‌شوند.",
+            "en": "What should I do about vegetables? Sometimes they spoil quickly even when I plan."
+          }
+        }
+      },
+      {
+        "id": "w046",
+        "text": "çabuk",
+        "pronunciation": {
+          "faReading": "چابوک",
+          "ipa": "/tʃabuk/"
+        },
+        "meaning": {
+          "fa": "زود؛ سریع",
+          "en": "quickly"
+        },
+        "example": {
+          "text": "Sebzeler için ne yapayım, bazen planlasam da çabuk bozuluyorlar.",
+          "translation": {
+            "fa": "برای سبزیجات چه کنم؟ گاهی با وجود برنامه هم زود خراب می‌شوند.",
+            "en": "What should I do about vegetables? Sometimes they spoil quickly even when I plan."
+          }
+        }
+      },
+      {
+        "id": "w047",
+        "text": "bozuluyorlar",
+        "pronunciation": {
+          "faReading": "بُزولویُرلار",
+          "ipa": "/bozulujoɾlaɾ/"
+        },
+        "meaning": {
+          "fa": "خراب می‌شوند",
+          "en": "they spoil"
+        },
+        "example": {
+          "text": "Sebzeler için ne yapayım, bazen planlasam da çabuk bozuluyorlar.",
+          "translation": {
+            "fa": "برای سبزیجات چه کنم؟ گاهی با وجود برنامه هم زود خراب می‌شوند.",
+            "en": "What should I do about vegetables? Sometimes they spoil quickly even when I plan."
+          }
+        }
+      },
+      {
+        "id": "w048",
+        "text": "ilk",
+        "pronunciation": {
+          "faReading": "یلک",
+          "ipa": "/ilk/"
+        },
+        "meaning": {
+          "fa": "اولین",
+          "en": "first"
+        },
+        "example": {
+          "text": "İlk birkaç gün için ihtiyacın kadar taze al, sonrası için uygun dondurulmuş seçenekleri düşünebilirsin.",
+          "translation": {
+            "fa": "برای چند روز اول به اندازهٔ نیازت تازه بخر؛ برای بعد می‌توانی گزینه‌های منجمد مناسب را در نظر بگیری.",
+            "en": "Buy only the fresh amount you need for the first few days; consider suitable frozen options for later."
+          }
+        }
+      },
+      {
+        "id": "w049",
+        "text": "birkaç",
+        "pronunciation": {
+          "faReading": "بیرکاچ",
+          "ipa": "/biɾkatʃ/"
+        },
+        "meaning": {
+          "fa": "چند",
+          "en": "a few"
+        },
+        "example": {
+          "text": "İlk birkaç gün için ihtiyacın kadar taze al, sonrası için uygun dondurulmuş seçenekleri düşünebilirsin.",
+          "translation": {
+            "fa": "برای چند روز اول به اندازهٔ نیازت تازه بخر؛ برای بعد می‌توانی گزینه‌های منجمد مناسب را در نظر بگیری.",
+            "en": "Buy only the fresh amount you need for the first few days; consider suitable frozen options for later."
+          }
+        }
+      },
+      {
+        "id": "w050",
+        "text": "gün",
+        "pronunciation": {
+          "faReading": "گوْن",
+          "ipa": "/ɡyn/"
+        },
+        "meaning": {
+          "fa": "روز",
+          "en": "day"
+        },
+        "example": {
+          "text": "İlk birkaç gün için ihtiyacın kadar taze al, sonrası için uygun dondurulmuş seçenekleri düşünebilirsin.",
+          "translation": {
+            "fa": "برای چند روز اول به اندازهٔ نیازت تازه بخر؛ برای بعد می‌توانی گزینه‌های منجمد مناسب را در نظر بگیری.",
+            "en": "Buy only the fresh amount you need for the first few days; consider suitable frozen options for later."
+          }
+        }
+      },
+      {
+        "id": "w051",
+        "text": "kadar",
+        "pronunciation": {
+          "faReading": "کادار",
+          "ipa": "/kadaɾ/"
+        },
+        "meaning": {
+          "fa": "تا؛ در ne kadar: چقدر",
+          "en": "up to; with ne: how much or how long"
+        },
+        "example": {
+          "text": "İlk birkaç gün için ihtiyacın kadar taze al, sonrası için uygun dondurulmuş seçenekleri düşünebilirsin.",
+          "translation": {
+            "fa": "برای چند روز اول به اندازهٔ نیازت تازه بخر؛ برای بعد می‌توانی گزینه‌های منجمد مناسب را در نظر بگیری.",
+            "en": "Buy only the fresh amount you need for the first few days; consider suitable frozen options for later."
+          }
+        }
+      },
+      {
+        "id": "w052",
+        "text": "taze",
+        "pronunciation": {
+          "faReading": "تازِ",
+          "ipa": "/taze/"
+        },
+        "meaning": {
+          "fa": "تازه",
+          "en": "fresh"
+        },
+        "example": {
+          "text": "İlk birkaç gün için ihtiyacın kadar taze al, sonrası için uygun dondurulmuş seçenekleri düşünebilirsin.",
+          "translation": {
+            "fa": "برای چند روز اول به اندازهٔ نیازت تازه بخر؛ برای بعد می‌توانی گزینه‌های منجمد مناسب را در نظر بگیری.",
+            "en": "Buy only the fresh amount you need for the first few days; consider suitable frozen options for later."
+          }
+        }
+      },
+      {
+        "id": "w053",
+        "text": "al",
+        "pronunciation": {
+          "faReading": "ال",
+          "ipa": "/al/"
+        },
+        "meaning": {
+          "fa": "بخر؛ بگیر",
+          "en": "buy; take (informal imperative)"
+        },
+        "example": {
+          "text": "İlk birkaç gün için ihtiyacın kadar taze al, sonrası için uygun dondurulmuş seçenekleri düşünebilirsin.",
+          "translation": {
+            "fa": "برای چند روز اول به اندازهٔ نیازت تازه بخر؛ برای بعد می‌توانی گزینه‌های منجمد مناسب را در نظر بگیری.",
+            "en": "Buy only the fresh amount you need for the first few days; consider suitable frozen options for later."
+          }
+        }
+      },
+      {
+        "id": "w054",
+        "text": "sonrası",
+        "pronunciation": {
+          "faReading": "سُنراساِ",
+          "ipa": "/sonɾasɯ/"
+        },
+        "meaning": {
+          "fa": "بعد؛ برای بعد",
+          "en": "later; for later"
+        },
+        "example": {
+          "text": "İlk birkaç gün için ihtiyacın kadar taze al, sonrası için uygun dondurulmuş seçenekleri düşünebilirsin.",
+          "translation": {
+            "fa": "برای چند روز اول به اندازهٔ نیازت تازه بخر؛ برای بعد می‌توانی گزینه‌های منجمد مناسب را در نظر بگیری.",
+            "en": "Buy only the fresh amount you need for the first few days; consider suitable frozen options for later."
+          }
+        }
+      },
+      {
+        "id": "w055",
+        "text": "uygun",
+        "pronunciation": {
+          "faReading": "ویگون",
+          "ipa": "/ujɡun/"
+        },
+        "meaning": {
+          "fa": "مناسب",
+          "en": "suitable"
+        },
+        "example": {
+          "text": "İlk birkaç gün için ihtiyacın kadar taze al, sonrası için uygun dondurulmuş seçenekleri düşünebilirsin.",
+          "translation": {
+            "fa": "برای چند روز اول به اندازهٔ نیازت تازه بخر؛ برای بعد می‌توانی گزینه‌های منجمد مناسب را در نظر بگیری.",
+            "en": "Buy only the fresh amount you need for the first few days; consider suitable frozen options for later."
+          }
+        }
+      },
+      {
+        "id": "w056",
+        "text": "dondurulmuş",
+        "pronunciation": {
+          "faReading": "دُندورولموش",
+          "ipa": "/donduɾulmuʃ/"
+        },
+        "meaning": {
+          "fa": "منجمدشده",
+          "en": "frozen"
+        },
+        "example": {
+          "text": "İlk birkaç gün için ihtiyacın kadar taze al, sonrası için uygun dondurulmuş seçenekleri düşünebilirsin.",
+          "translation": {
+            "fa": "برای چند روز اول به اندازهٔ نیازت تازه بخر؛ برای بعد می‌توانی گزینه‌های منجمد مناسب را در نظر بگیری.",
+            "en": "Buy only the fresh amount you need for the first few days; consider suitable frozen options for later."
+          }
+        }
+      },
+      {
+        "id": "w057",
+        "text": "seçenekleri",
+        "pronunciation": {
+          "faReading": "سِچِنِکلِری",
+          "ipa": "/setʃenekleɾi/"
+        },
+        "meaning": {
+          "fa": "گزینه‌ها را",
+          "en": "the choices (object)"
+        },
+        "example": {
+          "text": "İlk birkaç gün için ihtiyacın kadar taze al, sonrası için uygun dondurulmuş seçenekleri düşünebilirsin.",
+          "translation": {
+            "fa": "برای چند روز اول به اندازهٔ نیازت تازه بخر؛ برای بعد می‌توانی گزینه‌های منجمد مناسب را در نظر بگیری.",
+            "en": "Buy only the fresh amount you need for the first few days; consider suitable frozen options for later."
+          }
+        }
+      },
+      {
+        "id": "w058",
+        "text": "düşünebilirsin",
+        "pronunciation": {
+          "faReading": "دوْشوْنِبیلیرسین",
+          "ipa": "/dyʃynebiliɾsin/"
+        },
+        "meaning": {
+          "fa": "می‌توانی در نظر بگیری",
+          "en": "you can consider (informal)"
+        },
+        "example": {
+          "text": "İlk birkaç gün için ihtiyacın kadar taze al, sonrası için uygun dondurulmuş seçenekleri düşünebilirsin.",
+          "translation": {
+            "fa": "برای چند روز اول به اندازهٔ نیازت تازه بخر؛ برای بعد می‌توانی گزینه‌های منجمد مناسب را در نظر بگیری.",
+            "en": "Buy only the fresh amount you need for the first few days; consider suitable frozen options for later."
+          }
+        }
+      },
+      {
+        "id": "w059",
+        "text": "daha",
+        "pronunciation": {
+          "faReading": "داها",
+          "ipa": "/daha/"
+        },
+        "meaning": {
+          "fa": "بیشتر؛ نشان مقایسه",
+          "en": "more (comparative)"
+        },
+        "example": {
+          "text": "Daha fazla pişirip uygun porsiyonları dondurmak da işe yarayabilir.",
+          "translation": {
+            "fa": "بیشتر پختن و منجمدکردن وعده‌های مناسب هم ممکن است مفید باشد.",
+            "en": "Cooking more and freezing suitable portions might help too."
+          }
+        }
+      },
+      {
+        "id": "w060",
+        "text": "fazla",
+        "pronunciation": {
+          "faReading": "فازلا",
+          "ipa": "/fazla/"
+        },
+        "meaning": {
+          "fa": "بیشتر",
+          "en": "more"
+        },
+        "example": {
+          "text": "Daha fazla pişirip uygun porsiyonları dondurmak da işe yarayabilir.",
+          "translation": {
+            "fa": "بیشتر پختن و منجمدکردن وعده‌های مناسب هم ممکن است مفید باشد.",
+            "en": "Cooking more and freezing suitable portions might help too."
+          }
+        }
+      },
+      {
+        "id": "w061",
+        "text": "pişirip",
+        "pronunciation": {
+          "faReading": "پیشیریپ",
+          "ipa": "/piʃiɾip/"
+        },
+        "meaning": {
+          "fa": "پخته و سپس",
+          "en": "cooking and then"
+        },
+        "example": {
+          "text": "Daha fazla pişirip uygun porsiyonları dondurmak da işe yarayabilir.",
+          "translation": {
+            "fa": "بیشتر پختن و منجمدکردن وعده‌های مناسب هم ممکن است مفید باشد.",
+            "en": "Cooking more and freezing suitable portions might help too."
+          }
+        }
+      },
+      {
+        "id": "w062",
+        "text": "porsiyonları",
+        "pronunciation": {
+          "faReading": "پُرسییُنلاراِ",
+          "ipa": "/poɾsijonlaɾɯ/"
+        },
+        "meaning": {
+          "fa": "وعده‌ها را",
+          "en": "the portions (object)"
+        },
+        "example": {
+          "text": "Daha fazla pişirip uygun porsiyonları dondurmak da işe yarayabilir.",
+          "translation": {
+            "fa": "بیشتر پختن و منجمدکردن وعده‌های مناسب هم ممکن است مفید باشد.",
+            "en": "Cooking more and freezing suitable portions might help too."
+          }
+        }
+      },
+      {
+        "id": "w063",
+        "text": "dondurmak",
+        "pronunciation": {
+          "faReading": "دُندورماک",
+          "ipa": "/donduɾmak/"
+        },
+        "meaning": {
+          "fa": "منجمدکردن",
+          "en": "to freeze"
+        },
+        "example": {
+          "text": "Daha fazla pişirip uygun porsiyonları dondurmak da işe yarayabilir.",
+          "translation": {
+            "fa": "بیشتر پختن و منجمدکردن وعده‌های مناسب هم ممکن است مفید باشد.",
+            "en": "Cooking more and freezing suitable portions might help too."
+          }
+        }
+      },
+      {
+        "id": "w064",
+        "text": "da",
+        "pronunciation": {
+          "faReading": "دا",
+          "ipa": "/da/"
+        },
+        "meaning": {
+          "fa": "هم؛ نیز",
+          "en": "also; too"
+        },
+        "example": {
+          "text": "Daha fazla pişirip uygun porsiyonları dondurmak da işe yarayabilir.",
+          "translation": {
+            "fa": "بیشتر پختن و منجمدکردن وعده‌های مناسب هم ممکن است مفید باشد.",
+            "en": "Cooking more and freezing suitable portions might help too."
+          }
+        }
+      },
+      {
+        "id": "w065",
+        "text": "işe",
+        "pronunciation": {
+          "faReading": "یشِ",
+          "ipa": "/iʃe/"
+        },
+        "meaning": {
+          "fa": "به کار؛ با yarar: مفید است",
+          "en": "to work; with yarar: helps"
+        },
+        "example": {
+          "text": "Daha fazla pişirip uygun porsiyonları dondurmak da işe yarayabilir.",
+          "translation": {
+            "fa": "بیشتر پختن و منجمدکردن وعده‌های مناسب هم ممکن است مفید باشد.",
+            "en": "Cooking more and freezing suitable portions might help too."
+          }
+        }
+      },
+      {
+        "id": "w066",
+        "text": "yarayabilir",
+        "pronunciation": {
+          "faReading": "یارایابیلیر",
+          "ipa": "/jaɾajabiliɾ/"
+        },
+        "meaning": {
+          "fa": "ممکن است مؤثر باشد؛ با işe",
+          "en": "may help (with işe)"
+        },
+        "example": {
+          "text": "Daha fazla pişirip uygun porsiyonları dondurmak da işe yarayabilir.",
+          "translation": {
+            "fa": "بیشتر پختن و منجمدکردن وعده‌های مناسب هم ممکن است مفید باشد.",
+            "en": "Cooking more and freezing suitable portions might help too."
+          }
+        }
+      },
+      {
+        "id": "w067",
+        "text": "evet",
+        "pronunciation": {
+          "faReading": "اِوِت",
+          "ipa": "/evet/"
+        },
+        "meaning": {
+          "fa": "بله",
+          "en": "yes"
+        },
+        "example": {
+          "text": "Evet, ama soğutma, dondurma ve yeniden ısıtma için güvenli saklama talimatlarına uymak gerekir.",
+          "translation": {
+            "fa": "بله؛ اما برای سردکردن، انجماد و گرم‌کردن دوباره باید دستورهای نگهداری ایمن را رعایت کرد.",
+            "en": "Yes, but safe storage instructions for cooling, freezing, and reheating must be followed."
+          }
+        }
+      },
+      {
+        "id": "w068",
+        "text": "ama",
+        "pronunciation": {
+          "faReading": "اما",
+          "ipa": "/ama/"
+        },
+        "meaning": {
+          "fa": "اما",
+          "en": "but"
+        },
+        "example": {
+          "text": "Evet, ama soğutma, dondurma ve yeniden ısıtma için güvenli saklama talimatlarına uymak gerekir.",
+          "translation": {
+            "fa": "بله؛ اما برای سردکردن، انجماد و گرم‌کردن دوباره باید دستورهای نگهداری ایمن را رعایت کرد.",
+            "en": "Yes, but safe storage instructions for cooling, freezing, and reheating must be followed."
+          }
+        }
+      },
+      {
+        "id": "w069",
+        "text": "soğutma",
+        "pronunciation": {
+          "faReading": "سُوتما",
+          "ipa": "/soutma/"
+        },
+        "meaning": {
+          "fa": "سردکردن",
+          "en": "cooling"
+        },
+        "example": {
+          "text": "Evet, ama soğutma, dondurma ve yeniden ısıtma için güvenli saklama talimatlarına uymak gerekir.",
+          "translation": {
+            "fa": "بله؛ اما برای سردکردن، انجماد و گرم‌کردن دوباره باید دستورهای نگهداری ایمن را رعایت کرد.",
+            "en": "Yes, but safe storage instructions for cooling, freezing, and reheating must be followed."
+          }
+        }
+      },
+      {
+        "id": "w070",
+        "text": "dondurma",
+        "pronunciation": {
+          "faReading": "دُندورما",
+          "ipa": "/donduɾma/"
+        },
+        "meaning": {
+          "fa": "انجماد؛ منجمدکردن",
+          "en": "freezing"
+        },
+        "example": {
+          "text": "Evet, ama soğutma, dondurma ve yeniden ısıtma için güvenli saklama talimatlarına uymak gerekir.",
+          "translation": {
+            "fa": "بله؛ اما برای سردکردن، انجماد و گرم‌کردن دوباره باید دستورهای نگهداری ایمن را رعایت کرد.",
+            "en": "Yes, but safe storage instructions for cooling, freezing, and reheating must be followed."
+          }
+        }
+      },
+      {
+        "id": "w071",
+        "text": "ve",
+        "pronunciation": {
+          "faReading": "وِ",
+          "ipa": "/ve/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "and"
+        },
+        "example": {
+          "text": "Evet, ama soğutma, dondurma ve yeniden ısıtma için güvenli saklama talimatlarına uymak gerekir.",
+          "translation": {
+            "fa": "بله؛ اما برای سردکردن، انجماد و گرم‌کردن دوباره باید دستورهای نگهداری ایمن را رعایت کرد.",
+            "en": "Yes, but safe storage instructions for cooling, freezing, and reheating must be followed."
+          }
+        }
+      },
+      {
+        "id": "w072",
+        "text": "yeniden",
+        "pronunciation": {
+          "faReading": "یِنیدِن",
+          "ipa": "/jeniden/"
+        },
+        "meaning": {
+          "fa": "دوباره",
+          "en": "again; re-"
+        },
+        "example": {
+          "text": "Evet, ama soğutma, dondurma ve yeniden ısıtma için güvenli saklama talimatlarına uymak gerekir.",
+          "translation": {
+            "fa": "بله؛ اما برای سردکردن، انجماد و گرم‌کردن دوباره باید دستورهای نگهداری ایمن را رعایت کرد.",
+            "en": "Yes, but safe storage instructions for cooling, freezing, and reheating must be followed."
+          }
+        }
+      },
+      {
+        "id": "w073",
+        "text": "ısıtma",
+        "pronunciation": {
+          "faReading": "اِساِتما",
+          "ipa": "/ɯsɯtma/"
+        },
+        "meaning": {
+          "fa": "گرم‌کردن",
+          "en": "heating"
+        },
+        "example": {
+          "text": "Evet, ama soğutma, dondurma ve yeniden ısıtma için güvenli saklama talimatlarına uymak gerekir.",
+          "translation": {
+            "fa": "بله؛ اما برای سردکردن، انجماد و گرم‌کردن دوباره باید دستورهای نگهداری ایمن را رعایت کرد.",
+            "en": "Yes, but safe storage instructions for cooling, freezing, and reheating must be followed."
+          }
+        }
+      },
+      {
+        "id": "w074",
+        "text": "güvenli",
+        "pronunciation": {
+          "faReading": "گوْوِنلی",
+          "ipa": "/ɡyvenli/"
+        },
+        "meaning": {
+          "fa": "امن",
+          "en": "safe"
+        },
+        "example": {
+          "text": "Evet, ama soğutma, dondurma ve yeniden ısıtma için güvenli saklama talimatlarına uymak gerekir.",
+          "translation": {
+            "fa": "بله؛ اما برای سردکردن، انجماد و گرم‌کردن دوباره باید دستورهای نگهداری ایمن را رعایت کرد.",
+            "en": "Yes, but safe storage instructions for cooling, freezing, and reheating must be followed."
+          }
+        }
+      },
+      {
+        "id": "w075",
+        "text": "saklama",
+        "pronunciation": {
+          "faReading": "ساکلاما",
+          "ipa": "/saklama/"
+        },
+        "meaning": {
+          "fa": "نگهداری",
+          "en": "storage"
+        },
+        "example": {
+          "text": "Evet, ama soğutma, dondurma ve yeniden ısıtma için güvenli saklama talimatlarına uymak gerekir.",
+          "translation": {
+            "fa": "بله؛ اما برای سردکردن، انجماد و گرم‌کردن دوباره باید دستورهای نگهداری ایمن را رعایت کرد.",
+            "en": "Yes, but safe storage instructions for cooling, freezing, and reheating must be followed."
+          }
+        }
+      },
+      {
+        "id": "w076",
+        "text": "talimatlarına",
+        "pronunciation": {
+          "faReading": "تالیماتلاراِنا",
+          "ipa": "/talimatlaɾɯna/"
+        },
+        "meaning": {
+          "fa": "به دستورها؛ در رعایت‌کردن",
+          "en": "the instructions (dative)"
+        },
+        "example": {
+          "text": "Evet, ama soğutma, dondurma ve yeniden ısıtma için güvenli saklama talimatlarına uymak gerekir.",
+          "translation": {
+            "fa": "بله؛ اما برای سردکردن، انجماد و گرم‌کردن دوباره باید دستورهای نگهداری ایمن را رعایت کرد.",
+            "en": "Yes, but safe storage instructions for cooling, freezing, and reheating must be followed."
+          }
+        }
+      },
+      {
+        "id": "w077",
+        "text": "uymak",
+        "pronunciation": {
+          "faReading": "ویماک",
+          "ipa": "/ujmak/"
+        },
+        "meaning": {
+          "fa": "رعایت‌کردن؛ پیروی‌کردن",
+          "en": "to follow; to comply"
+        },
+        "example": {
+          "text": "Evet, ama soğutma, dondurma ve yeniden ısıtma için güvenli saklama talimatlarına uymak gerekir.",
+          "translation": {
+            "fa": "بله؛ اما برای سردکردن، انجماد و گرم‌کردن دوباره باید دستورهای نگهداری ایمن را رعایت کرد.",
+            "en": "Yes, but safe storage instructions for cooling, freezing, and reheating must be followed."
+          }
+        }
+      },
+      {
+        "id": "w078",
+        "text": "gerekir",
+        "pronunciation": {
+          "faReading": "گِرِکیر",
+          "ipa": "/ɡeɾekiɾ/"
+        },
+        "meaning": {
+          "fa": "لازم است",
+          "en": "is necessary"
+        },
+        "example": {
+          "text": "Evet, ama soğutma, dondurma ve yeniden ısıtma için güvenli saklama talimatlarına uymak gerekir.",
+          "translation": {
+            "fa": "بله؛ اما برای سردکردن، انجماد و گرم‌کردن دوباره باید دستورهای نگهداری ایمن را رعایت کرد.",
+            "en": "Yes, but safe storage instructions for cooling, freezing, and reheating must be followed."
+          }
+        }
+      },
+      {
+        "id": "w079",
+        "text": "ekmek",
+        "pronunciation": {
+          "faReading": "اِکمِک",
+          "ipa": "/ekmek/"
+        },
+        "meaning": {
+          "fa": "نان",
+          "en": "bread"
+        },
+        "example": {
+          "text": "Ekmek ve süt ürünlerini de gereğinden fazla alıyorum.",
+          "translation": {
+            "fa": "نان و لبنیات را هم بیش از نیاز می‌خرم.",
+            "en": "I also buy more bread and dairy products than I need."
+          }
+        }
+      },
+      {
+        "id": "w080",
+        "text": "süt",
+        "pronunciation": {
+          "faReading": "سوْت",
+          "ipa": "/syt/"
+        },
+        "meaning": {
+          "fa": "شیر",
+          "en": "milk"
+        },
+        "example": {
+          "text": "Ekmek ve süt ürünlerini de gereğinden fazla alıyorum.",
+          "translation": {
+            "fa": "نان و لبنیات را هم بیش از نیاز می‌خرم.",
+            "en": "I also buy more bread and dairy products than I need."
+          }
+        }
+      },
+      {
+        "id": "w081",
+        "text": "ürünlerini",
+        "pronunciation": {
+          "faReading": "وْروْنلِرینی",
+          "ipa": "/yɾynleɾini/"
+        },
+        "meaning": {
+          "fa": "محصولات را؛ جزء ترکیب",
+          "en": "the products (compound object)"
+        },
+        "example": {
+          "text": "Ekmek ve süt ürünlerini de gereğinden fazla alıyorum.",
+          "translation": {
+            "fa": "نان و لبنیات را هم بیش از نیاز می‌خرم.",
+            "en": "I also buy more bread and dairy products than I need."
+          }
+        }
+      },
+      {
+        "id": "w082",
+        "text": "de",
+        "pronunciation": {
+          "faReading": "دِ",
+          "ipa": "/de/"
+        },
+        "meaning": {
+          "fa": "هم؛ نیز",
+          "en": "also; too"
+        },
+        "example": {
+          "text": "Ekmek ve süt ürünlerini de gereğinden fazla alıyorum.",
+          "translation": {
+            "fa": "نان و لبنیات را هم بیش از نیاز می‌خرم.",
+            "en": "I also buy more bread and dairy products than I need."
+          }
+        }
+      },
+      {
+        "id": "w083",
+        "text": "gereğinden",
+        "pronunciation": {
+          "faReading": "گِرِژیندِن",
+          "ipa": "/ɡeɾeʒinden/"
+        },
+        "meaning": {
+          "fa": "از حد نیاز",
+          "en": "than needed"
+        },
+        "example": {
+          "text": "Ekmek ve süt ürünlerini de gereğinden fazla alıyorum.",
+          "translation": {
+            "fa": "نان و لبنیات را هم بیش از نیاز می‌خرم.",
+            "en": "I also buy more bread and dairy products than I need."
+          }
+        }
+      },
+      {
+        "id": "w084",
+        "text": "alıyorum",
+        "pronunciation": {
+          "faReading": "الاِیُروم",
+          "ipa": "/alɯjoɾum/"
+        },
+        "meaning": {
+          "fa": "می‌خرم",
+          "en": "I buy"
+        },
+        "example": {
+          "text": "Ekmek ve süt ürünlerini de gereğinden fazla alıyorum.",
+          "translation": {
+            "fa": "نان و لبنیات را هم بیش از نیاز می‌خرم.",
+            "en": "I also buy more bread and dairy products than I need."
+          }
+        }
+      },
+      {
+        "id": "w085",
+        "text": "tüketimine",
+        "pronunciation": {
+          "faReading": "توْکِتیمینِ",
+          "ipa": "/tyketimine/"
+        },
+        "meaning": {
+          "fa": "به مصرفت؛ بر اساس مصرفت",
+          "en": "your consumption (dative, informal)"
+        },
+        "example": {
+          "text": "Tüketimine göre daha küçük miktarlar alabilirsin, etiketleri ve açıldıktan sonraki saklama koşullarını kontrol et.",
+          "translation": {
+            "fa": "می‌توانی بر اساس مصرفت مقدار کمتری بخری؛ برچسب و شرایط نگهداری پس از بازشدن را بررسی کن.",
+            "en": "You can buy smaller amounts based on your consumption; check labels and storage conditions after opening."
+          }
+        }
+      },
+      {
+        "id": "w086",
+        "text": "küçük",
+        "pronunciation": {
+          "faReading": "کوْچوْک",
+          "ipa": "/kytʃyk/"
+        },
+        "meaning": {
+          "fa": "کوچک",
+          "en": "small"
+        },
+        "example": {
+          "text": "Tüketimine göre daha küçük miktarlar alabilirsin, etiketleri ve açıldıktan sonraki saklama koşullarını kontrol et.",
+          "translation": {
+            "fa": "می‌توانی بر اساس مصرفت مقدار کمتری بخری؛ برچسب و شرایط نگهداری پس از بازشدن را بررسی کن.",
+            "en": "You can buy smaller amounts based on your consumption; check labels and storage conditions after opening."
+          }
+        }
+      },
+      {
+        "id": "w087",
+        "text": "miktarlar",
+        "pronunciation": {
+          "faReading": "میکتارلار",
+          "ipa": "/miktaɾlaɾ/"
+        },
+        "meaning": {
+          "fa": "مقدارها",
+          "en": "amounts"
+        },
+        "example": {
+          "text": "Tüketimine göre daha küçük miktarlar alabilirsin, etiketleri ve açıldıktan sonraki saklama koşullarını kontrol et.",
+          "translation": {
+            "fa": "می‌توانی بر اساس مصرفت مقدار کمتری بخری؛ برچسب و شرایط نگهداری پس از بازشدن را بررسی کن.",
+            "en": "You can buy smaller amounts based on your consumption; check labels and storage conditions after opening."
+          }
+        }
+      },
+      {
+        "id": "w088",
+        "text": "alabilirsin",
+        "pronunciation": {
+          "faReading": "الابیلیرسین",
+          "ipa": "/alabiliɾsin/"
+        },
+        "meaning": {
+          "fa": "می‌توانی بخری",
+          "en": "you can buy (informal)"
+        },
+        "example": {
+          "text": "Tüketimine göre daha küçük miktarlar alabilirsin, etiketleri ve açıldıktan sonraki saklama koşullarını kontrol et.",
+          "translation": {
+            "fa": "می‌توانی بر اساس مصرفت مقدار کمتری بخری؛ برچسب و شرایط نگهداری پس از بازشدن را بررسی کن.",
+            "en": "You can buy smaller amounts based on your consumption; check labels and storage conditions after opening."
+          }
+        }
+      },
+      {
+        "id": "w089",
+        "text": "etiketleri",
+        "pronunciation": {
+          "faReading": "اِتیکِتلِری",
+          "ipa": "/etiketleɾi/"
+        },
+        "meaning": {
+          "fa": "برچسب‌ها را",
+          "en": "the labels (object)"
+        },
+        "example": {
+          "text": "Tüketimine göre daha küçük miktarlar alabilirsin, etiketleri ve açıldıktan sonraki saklama koşullarını kontrol et.",
+          "translation": {
+            "fa": "می‌توانی بر اساس مصرفت مقدار کمتری بخری؛ برچسب و شرایط نگهداری پس از بازشدن را بررسی کن.",
+            "en": "You can buy smaller amounts based on your consumption; check labels and storage conditions after opening."
+          }
+        }
+      },
+      {
+        "id": "w090",
+        "text": "açıldıktan",
+        "pronunciation": {
+          "faReading": "اچاِلداِکتان",
+          "ipa": "/atʃɯldɯktan/"
+        },
+        "meaning": {
+          "fa": "پس از بازشدن؛ با sonra/sonraki",
+          "en": "after opening (with sonra or sonraki)"
+        },
+        "example": {
+          "text": "Tüketimine göre daha küçük miktarlar alabilirsin, etiketleri ve açıldıktan sonraki saklama koşullarını kontrol et.",
+          "translation": {
+            "fa": "می‌توانی بر اساس مصرفت مقدار کمتری بخری؛ برچسب و شرایط نگهداری پس از بازشدن را بررسی کن.",
+            "en": "You can buy smaller amounts based on your consumption; check labels and storage conditions after opening."
+          }
+        }
+      },
+      {
+        "id": "w091",
+        "text": "sonraki",
+        "pronunciation": {
+          "faReading": "سُنراکی",
+          "ipa": "/sonɾaki/"
+        },
+        "meaning": {
+          "fa": "پس از آن؛ بعدی",
+          "en": "afterwards; following"
+        },
+        "example": {
+          "text": "Tüketimine göre daha küçük miktarlar alabilirsin, etiketleri ve açıldıktan sonraki saklama koşullarını kontrol et.",
+          "translation": {
+            "fa": "می‌توانی بر اساس مصرفت مقدار کمتری بخری؛ برچسب و شرایط نگهداری پس از بازشدن را بررسی کن.",
+            "en": "You can buy smaller amounts based on your consumption; check labels and storage conditions after opening."
+          }
+        }
+      },
+      {
+        "id": "w092",
+        "text": "koşullarını",
+        "pronunciation": {
+          "faReading": "کُشوللاراِناِ",
+          "ipa": "/koʃullaɾɯnɯ/"
+        },
+        "meaning": {
+          "fa": "شرایط را؛ در ترکیب نگهداری",
+          "en": "the conditions (compound object)"
+        },
+        "example": {
+          "text": "Tüketimine göre daha küçük miktarlar alabilirsin, etiketleri ve açıldıktan sonraki saklama koşullarını kontrol et.",
+          "translation": {
+            "fa": "می‌توانی بر اساس مصرفت مقدار کمتری بخری؛ برچسب و شرایط نگهداری پس از بازشدن را بررسی کن.",
+            "en": "You can buy smaller amounts based on your consumption; check labels and storage conditions after opening."
+          }
+        }
+      },
+      {
+        "id": "w093",
+        "text": "hafta",
+        "pronunciation": {
+          "faReading": "هافتا",
+          "ipa": "/hafta/"
+        },
+        "meaning": {
+          "fa": "هفته",
+          "en": "week"
+        },
+        "example": {
+          "text": "Bu hafta alışkanlıklarımı değiştirmeyi deneyeceğim, ne kadar attığımı da not edeceğim.",
+          "translation": {
+            "fa": "این هفته تغییر عادت‌هایم را امتحان می‌کنم؛ مقدار دورریز را هم یادداشت می‌کنم.",
+            "en": "This week I will try changing my habits and note how much I throw away."
+          }
+        }
+      },
+      {
+        "id": "w094",
+        "text": "alışkanlıklarımı",
+        "pronunciation": {
+          "faReading": "الاِشکانلاِکلاراِماِ",
+          "ipa": "/alɯʃkanlɯklaɾɯmɯ/"
+        },
+        "meaning": {
+          "fa": "عادت‌هایم را",
+          "en": "my habits (object)"
+        },
+        "example": {
+          "text": "Bu hafta alışkanlıklarımı değiştirmeyi deneyeceğim, ne kadar attığımı da not edeceğim.",
+          "translation": {
+            "fa": "این هفته تغییر عادت‌هایم را امتحان می‌کنم؛ مقدار دورریز را هم یادداشت می‌کنم.",
+            "en": "This week I will try changing my habits and note how much I throw away."
+          }
+        }
+      },
+      {
+        "id": "w095",
+        "text": "değiştirmeyi",
+        "pronunciation": {
+          "faReading": "دِژیشتیرمِیی",
+          "ipa": "/deʒiʃtiɾmeji/"
+        },
+        "meaning": {
+          "fa": "تغییردادن را",
+          "en": "changing (object)"
+        },
+        "example": {
+          "text": "Bu hafta alışkanlıklarımı değiştirmeyi deneyeceğim, ne kadar attığımı da not edeceğim.",
+          "translation": {
+            "fa": "این هفته تغییر عادت‌هایم را امتحان می‌کنم؛ مقدار دورریز را هم یادداشت می‌کنم.",
+            "en": "This week I will try changing my habits and note how much I throw away."
+          }
+        }
+      },
+      {
+        "id": "w096",
+        "text": "deneyeceğim",
+        "pronunciation": {
+          "faReading": "دِنِیِجِژیم",
+          "ipa": "/denejedʒeʒim/"
+        },
+        "meaning": {
+          "fa": "امتحان خواهم کرد",
+          "en": "I will try"
+        },
+        "example": {
+          "text": "Bu hafta alışkanlıklarımı değiştirmeyi deneyeceğim, ne kadar attığımı da not edeceğim.",
+          "translation": {
+            "fa": "این هفته تغییر عادت‌هایم را امتحان می‌کنم؛ مقدار دورریز را هم یادداشت می‌کنم.",
+            "en": "This week I will try changing my habits and note how much I throw away."
+          }
+        }
+      },
+      {
+        "id": "w097",
+        "text": "attığımı",
+        "pronunciation": {
+          "faReading": "اتتاِ:ماِ",
+          "ipa": "/attɯːmɯ/"
+        },
+        "meaning": {
+          "fa": "اینکه چقدر دور می‌ریزم؛ با ne kadar",
+          "en": "how much I throw away (with ne kadar)"
+        },
+        "example": {
+          "text": "Bu hafta alışkanlıklarımı değiştirmeyi deneyeceğim, ne kadar attığımı da not edeceğim.",
+          "translation": {
+            "fa": "این هفته تغییر عادت‌هایم را امتحان می‌کنم؛ مقدار دورریز را هم یادداشت می‌کنم.",
+            "en": "This week I will try changing my habits and note how much I throw away."
+          }
+        }
+      },
+      {
+        "id": "w098",
+        "text": "not",
+        "pronunciation": {
+          "faReading": "نُت",
+          "ipa": "/not/"
+        },
+        "meaning": {
+          "fa": "یادداشت",
+          "en": "note"
+        },
+        "example": {
+          "text": "Bu hafta alışkanlıklarımı değiştirmeyi deneyeceğim, ne kadar attığımı da not edeceğim.",
+          "translation": {
+            "fa": "این هفته تغییر عادت‌هایم را امتحان می‌کنم؛ مقدار دورریز را هم یادداشت می‌کنم.",
+            "en": "This week I will try changing my habits and note how much I throw away."
+          }
+        }
+      },
+      {
+        "id": "w099",
+        "text": "edeceğim",
+        "pronunciation": {
+          "faReading": "اِدِجِژیم",
+          "ipa": "/ededʒeʒim/"
+        },
+        "meaning": {
+          "fa": "خواهم کرد؛ با not: یادداشت خواهم کرد",
+          "en": "I will do; with not: I will note"
+        },
+        "example": {
+          "text": "Bu hafta alışkanlıklarımı değiştirmeyi deneyeceğim, ne kadar attığımı da not edeceğim.",
+          "translation": {
+            "fa": "این هفته تغییر عادت‌هایم را امتحان می‌کنم؛ مقدار دورریز را هم یادداشت می‌کنم.",
+            "en": "This week I will try changing my habits and note how much I throw away."
+          }
+        }
+      },
+      {
+        "id": "w100",
+        "text": "iyi",
+        "pronunciation": {
+          "faReading": "ای‌یی",
+          "ipa": "/iji/"
+        },
+        "meaning": {
+          "fa": "خوب",
+          "en": "good"
+        },
+        "example": {
+          "text": "İyi fikir, böylece işe yarayan değişiklikleri görebilirsin, ama bir anda kusursuz olmayı bekleme.",
+          "translation": {
+            "fa": "فکر خوبی است؛ این‌طوری می‌توانی تغییرهای مفید را ببینی، اما انتظار نداشته باش یک‌باره بی‌نقص شوی.",
+            "en": "Good idea; that way you can see what helps, but do not expect perfection at once."
+          }
+        }
+      },
+      {
+        "id": "w101",
+        "text": "fikir",
+        "pronunciation": {
+          "faReading": "فیکیر",
+          "ipa": "/fikiɾ/"
+        },
+        "meaning": {
+          "fa": "فکر؛ ایده",
+          "en": "idea"
+        },
+        "example": {
+          "text": "İyi fikir, böylece işe yarayan değişiklikleri görebilirsin, ama bir anda kusursuz olmayı bekleme.",
+          "translation": {
+            "fa": "فکر خوبی است؛ این‌طوری می‌توانی تغییرهای مفید را ببینی، اما انتظار نداشته باش یک‌باره بی‌نقص شوی.",
+            "en": "Good idea; that way you can see what helps, but do not expect perfection at once."
+          }
+        }
+      },
+      {
+        "id": "w102",
+        "text": "böylece",
+        "pronunciation": {
+          "faReading": "بؤیلِجِ",
+          "ipa": "/bøjledʒe/"
+        },
+        "meaning": {
+          "fa": "این‌طوری؛ بدین ترتیب",
+          "en": "so; this way"
+        },
+        "example": {
+          "text": "İyi fikir, böylece işe yarayan değişiklikleri görebilirsin, ama bir anda kusursuz olmayı bekleme.",
+          "translation": {
+            "fa": "فکر خوبی است؛ این‌طوری می‌توانی تغییرهای مفید را ببینی، اما انتظار نداشته باش یک‌باره بی‌نقص شوی.",
+            "en": "Good idea; that way you can see what helps, but do not expect perfection at once."
+          }
+        }
+      },
+      {
+        "id": "w103",
+        "text": "yarayan",
+        "pronunciation": {
+          "faReading": "یارایان",
+          "ipa": "/jaɾajan/"
+        },
+        "meaning": {
+          "fa": "که مفید است؛ با işe",
+          "en": "that helps (with işe)"
+        },
+        "example": {
+          "text": "İyi fikir, böylece işe yarayan değişiklikleri görebilirsin, ama bir anda kusursuz olmayı bekleme.",
+          "translation": {
+            "fa": "فکر خوبی است؛ این‌طوری می‌توانی تغییرهای مفید را ببینی، اما انتظار نداشته باش یک‌باره بی‌نقص شوی.",
+            "en": "Good idea; that way you can see what helps, but do not expect perfection at once."
+          }
+        }
+      },
+      {
+        "id": "w104",
+        "text": "değişiklikleri",
+        "pronunciation": {
+          "faReading": "دِژیشیکلیکلِری",
+          "ipa": "/deʒiʃiklikleɾi/"
+        },
+        "meaning": {
+          "fa": "تغییرها را",
+          "en": "the changes (object)"
+        },
+        "example": {
+          "text": "İyi fikir, böylece işe yarayan değişiklikleri görebilirsin, ama bir anda kusursuz olmayı bekleme.",
+          "translation": {
+            "fa": "فکر خوبی است؛ این‌طوری می‌توانی تغییرهای مفید را ببینی، اما انتظار نداشته باش یک‌باره بی‌نقص شوی.",
+            "en": "Good idea; that way you can see what helps, but do not expect perfection at once."
+          }
+        }
+      },
+      {
+        "id": "w105",
+        "text": "görebilirsin",
+        "pronunciation": {
+          "faReading": "گؤرِبیلیرسین",
+          "ipa": "/ɡøɾebiliɾsin/"
+        },
+        "meaning": {
+          "fa": "می‌توانی ببینی",
+          "en": "you can see (informal)"
+        },
+        "example": {
+          "text": "İyi fikir, böylece işe yarayan değişiklikleri görebilirsin, ama bir anda kusursuz olmayı bekleme.",
+          "translation": {
+            "fa": "فکر خوبی است؛ این‌طوری می‌توانی تغییرهای مفید را ببینی، اما انتظار نداشته باش یک‌باره بی‌نقص شوی.",
+            "en": "Good idea; that way you can see what helps, but do not expect perfection at once."
+          }
+        }
+      },
+      {
+        "id": "w106",
+        "text": "anda",
+        "pronunciation": {
+          "faReading": "اندا",
+          "ipa": "/anda/"
+        },
+        "meaning": {
+          "fa": "در لحظه؛ با bir: یک‌باره",
+          "en": "at a moment; with bir: at once"
+        },
+        "example": {
+          "text": "İyi fikir, böylece işe yarayan değişiklikleri görebilirsin, ama bir anda kusursuz olmayı bekleme.",
+          "translation": {
+            "fa": "فکر خوبی است؛ این‌طوری می‌توانی تغییرهای مفید را ببینی، اما انتظار نداشته باش یک‌باره بی‌نقص شوی.",
+            "en": "Good idea; that way you can see what helps, but do not expect perfection at once."
+          }
+        }
+      },
+      {
+        "id": "w107",
+        "text": "kusursuz",
+        "pronunciation": {
+          "faReading": "کوسورسوز",
+          "ipa": "/kusuɾsuz/"
+        },
+        "meaning": {
+          "fa": "بی‌نقص",
+          "en": "perfect"
+        },
+        "example": {
+          "text": "İyi fikir, böylece işe yarayan değişiklikleri görebilirsin, ama bir anda kusursuz olmayı bekleme.",
+          "translation": {
+            "fa": "فکر خوبی است؛ این‌طوری می‌توانی تغییرهای مفید را ببینی، اما انتظار نداشته باش یک‌باره بی‌نقص شوی.",
+            "en": "Good idea; that way you can see what helps, but do not expect perfection at once."
+          }
+        }
+      },
+      {
+        "id": "w108",
+        "text": "olmayı",
+        "pronunciation": {
+          "faReading": "اُلمایاِ",
+          "ipa": "/olmajɯ/"
+        },
+        "meaning": {
+          "fa": "بودن را",
+          "en": "being (object)"
+        },
+        "example": {
+          "text": "İyi fikir, böylece işe yarayan değişiklikleri görebilirsin, ama bir anda kusursuz olmayı bekleme.",
+          "translation": {
+            "fa": "فکر خوبی است؛ این‌طوری می‌توانی تغییرهای مفید را ببینی، اما انتظار نداشته باش یک‌باره بی‌نقص شوی.",
+            "en": "Good idea; that way you can see what helps, but do not expect perfection at once."
+          }
+        }
+      },
+      {
+        "id": "w109",
+        "text": "bekleme",
+        "pronunciation": {
+          "faReading": "بِکلِمِ",
+          "ipa": "/bekleme/"
+        },
+        "meaning": {
+          "fa": "انتظار نداشته باش",
+          "en": "do not expect (informal)"
+        },
+        "example": {
+          "text": "İyi fikir, böylece işe yarayan değişiklikleri görebilirsin, ama bir anda kusursuz olmayı bekleme.",
+          "translation": {
+            "fa": "فکر خوبی است؛ این‌طوری می‌توانی تغییرهای مفید را ببینی، اما انتظار نداشته باش یک‌باره بی‌نقص شوی.",
+            "en": "Good idea; that way you can see what helps, but do not expect perfection at once."
+          }
+        }
+      },
+      {
+        "id": "w110",
+        "text": "az",
+        "pronunciation": {
+          "faReading": "از",
+          "ipa": "/az/"
+        },
+        "meaning": {
+          "fa": "کم",
+          "en": "little; few"
+        },
+        "example": {
+          "text": "Daha az israf bütçeye de çevreye de katkı sağlayabilir.",
+          "translation": {
+            "fa": "دورریز کمتر ممکن است هم به بودجه و هم به محیط‌زیست کمک کند.",
+            "en": "Less waste may help both the budget and the environment."
+          }
+        }
+      },
+      {
+        "id": "w111",
+        "text": "israf",
+        "pronunciation": {
+          "faReading": "یسراف",
+          "ipa": "/isɾaf/"
+        },
+        "meaning": {
+          "fa": "اسراف؛ دورریز",
+          "en": "waste"
+        },
+        "example": {
+          "text": "Daha az israf bütçeye de çevreye de katkı sağlayabilir.",
+          "translation": {
+            "fa": "دورریز کمتر ممکن است هم به بودجه و هم به محیط‌زیست کمک کند.",
+            "en": "Less waste may help both the budget and the environment."
+          }
+        }
+      },
+      {
+        "id": "w112",
+        "text": "bütçeye",
+        "pronunciation": {
+          "faReading": "بوْتچِیِ",
+          "ipa": "/byttʃeje/"
+        },
+        "meaning": {
+          "fa": "به بودجه",
+          "en": "to the budget"
+        },
+        "example": {
+          "text": "Daha az israf bütçeye de çevreye de katkı sağlayabilir.",
+          "translation": {
+            "fa": "دورریز کمتر ممکن است هم به بودجه و هم به محیط‌زیست کمک کند.",
+            "en": "Less waste may help both the budget and the environment."
+          }
+        }
+      },
+      {
+        "id": "w113",
+        "text": "çevreye",
+        "pronunciation": {
+          "faReading": "چِورِیِ",
+          "ipa": "/tʃevɾeje/"
+        },
+        "meaning": {
+          "fa": "به محیط‌زیست",
+          "en": "to the environment"
+        },
+        "example": {
+          "text": "Daha az israf bütçeye de çevreye de katkı sağlayabilir.",
+          "translation": {
+            "fa": "دورریز کمتر ممکن است هم به بودجه و هم به محیط‌زیست کمک کند.",
+            "en": "Less waste may help both the budget and the environment."
+          }
+        }
+      },
+      {
+        "id": "w114",
+        "text": "katkı",
+        "pronunciation": {
+          "faReading": "کاتکاِ",
+          "ipa": "/katkɯ/"
+        },
+        "meaning": {
+          "fa": "کمک؛ سهم",
+          "en": "contribution"
+        },
+        "example": {
+          "text": "Daha az israf bütçeye de çevreye de katkı sağlayabilir.",
+          "translation": {
+            "fa": "دورریز کمتر ممکن است هم به بودجه و هم به محیط‌زیست کمک کند.",
+            "en": "Less waste may help both the budget and the environment."
+          }
+        }
+      },
+      {
+        "id": "w115",
+        "text": "sağlayabilir",
+        "pronunciation": {
+          "faReading": "سا:لایابیلیر",
+          "ipa": "/saːlajabiliɾ/"
+        },
+        "meaning": {
+          "fa": "ممکن است فراهم کند؛ با katkı: کمک کند",
+          "en": "may provide; with katkı: may contribute"
+        },
+        "example": {
+          "text": "Daha az israf bütçeye de çevreye de katkı sağlayabilir.",
+          "translation": {
+            "fa": "دورریز کمتر ممکن است هم به بودجه و هم به محیط‌زیست کمک کند.",
+            "en": "Less waste may help both the budget and the environment."
+          }
+        }
+      },
+      {
+        "id": "w116",
+        "text": "değişiklikler",
+        "pronunciation": {
+          "faReading": "دِژیشیکلیکلِر",
+          "ipa": "/deʒiʃiklikleɾ/"
+        },
+        "meaning": {
+          "fa": "تغییرها",
+          "en": "changes"
+        },
+        "example": {
+          "text": "Evet, küçük değişiklikler zamanla birikebilir, önemli olan sürdürebileceğin bir düzen bulmak.",
+          "translation": {
+            "fa": "بله؛ تغییرهای کوچک ممکن است به‌مرور جمع شوند؛ مهم پیداکردن روالی است که بتوانی ادامه بدهی.",
+            "en": "Yes; small changes can add up over time; what matters is finding a routine you can sustain."
+          }
+        }
+      },
+      {
+        "id": "w117",
+        "text": "zamanla",
+        "pronunciation": {
+          "faReading": "زامانلا",
+          "ipa": "/zamanla/"
+        },
+        "meaning": {
+          "fa": "به‌مرور زمان",
+          "en": "over time"
+        },
+        "example": {
+          "text": "Evet, küçük değişiklikler zamanla birikebilir, önemli olan sürdürebileceğin bir düzen bulmak.",
+          "translation": {
+            "fa": "بله؛ تغییرهای کوچک ممکن است به‌مرور جمع شوند؛ مهم پیداکردن روالی است که بتوانی ادامه بدهی.",
+            "en": "Yes; small changes can add up over time; what matters is finding a routine you can sustain."
+          }
+        }
+      },
+      {
+        "id": "w118",
+        "text": "birikebilir",
+        "pronunciation": {
+          "faReading": "بیریکِبیلیر",
+          "ipa": "/biɾikebiliɾ/"
+        },
+        "meaning": {
+          "fa": "ممکن است جمع شود",
+          "en": "can add up"
+        },
+        "example": {
+          "text": "Evet, küçük değişiklikler zamanla birikebilir, önemli olan sürdürebileceğin bir düzen bulmak.",
+          "translation": {
+            "fa": "بله؛ تغییرهای کوچک ممکن است به‌مرور جمع شوند؛ مهم پیداکردن روالی است که بتوانی ادامه بدهی.",
+            "en": "Yes; small changes can add up over time; what matters is finding a routine you can sustain."
+          }
+        }
+      },
+      {
+        "id": "w119",
+        "text": "önemli",
+        "pronunciation": {
+          "faReading": "ؤنِملی",
+          "ipa": "/ønemli/"
+        },
+        "meaning": {
+          "fa": "مهم",
+          "en": "important"
+        },
+        "example": {
+          "text": "Evet, küçük değişiklikler zamanla birikebilir, önemli olan sürdürebileceğin bir düzen bulmak.",
+          "translation": {
+            "fa": "بله؛ تغییرهای کوچک ممکن است به‌مرور جمع شوند؛ مهم پیداکردن روالی است که بتوانی ادامه بدهی.",
+            "en": "Yes; small changes can add up over time; what matters is finding a routine you can sustain."
+          }
+        }
+      },
+      {
+        "id": "w120",
+        "text": "olan",
+        "pronunciation": {
+          "faReading": "اُلان",
+          "ipa": "/olan/"
+        },
+        "meaning": {
+          "fa": "که هست؛ در önemli olan: آنچه مهم است",
+          "en": "that is; in önemli olan: what matters"
+        },
+        "example": {
+          "text": "Evet, küçük değişiklikler zamanla birikebilir, önemli olan sürdürebileceğin bir düzen bulmak.",
+          "translation": {
+            "fa": "بله؛ تغییرهای کوچک ممکن است به‌مرور جمع شوند؛ مهم پیداکردن روالی است که بتوانی ادامه بدهی.",
+            "en": "Yes; small changes can add up over time; what matters is finding a routine you can sustain."
+          }
+        }
+      },
+      {
+        "id": "w121",
+        "text": "sürdürebileceğin",
+        "pronunciation": {
+          "faReading": "سوْردوْرِبیلِجِژین",
+          "ipa": "/syɾdyɾebiledʒeʒin/"
+        },
+        "meaning": {
+          "fa": "که بتوانی ادامه بدهی",
+          "en": "that you can sustain (informal)"
+        },
+        "example": {
+          "text": "Evet, küçük değişiklikler zamanla birikebilir, önemli olan sürdürebileceğin bir düzen bulmak.",
+          "translation": {
+            "fa": "بله؛ تغییرهای کوچک ممکن است به‌مرور جمع شوند؛ مهم پیداکردن روالی است که بتوانی ادامه بدهی.",
+            "en": "Yes; small changes can add up over time; what matters is finding a routine you can sustain."
+          }
+        }
+      },
+      {
+        "id": "w122",
+        "text": "düzen",
+        "pronunciation": {
+          "faReading": "دوْزِن",
+          "ipa": "/dyzen/"
+        },
+        "meaning": {
+          "fa": "نظم",
+          "en": "structure; order"
+        },
+        "example": {
+          "text": "Evet, küçük değişiklikler zamanla birikebilir, önemli olan sürdürebileceğin bir düzen bulmak.",
+          "translation": {
+            "fa": "بله؛ تغییرهای کوچک ممکن است به‌مرور جمع شوند؛ مهم پیداکردن روالی است که بتوانی ادامه بدهی.",
+            "en": "Yes; small changes can add up over time; what matters is finding a routine you can sustain."
+          }
+        }
+      },
+      {
+        "id": "w123",
+        "text": "bulmak",
+        "pronunciation": {
+          "faReading": "بولماک",
+          "ipa": "/bulmak/"
+        },
+        "meaning": {
+          "fa": "پیداکردن",
+          "en": "to find"
+        },
+        "example": {
+          "text": "Evet, küçük değişiklikler zamanla birikebilir, önemli olan sürdürebileceğin bir düzen bulmak.",
+          "translation": {
+            "fa": "بله؛ تغییرهای کوچک ممکن است به‌مرور جمع شوند؛ مهم پیداکردن روالی است که بتوانی ادامه بدهی.",
+            "en": "Yes; small changes can add up over time; what matters is finding a routine you can sustain."
+          }
+        }
+      },
+      {
+        "id": "w124",
+        "text": "pratik",
+        "pronunciation": {
+          "faReading": "پراتیک",
+          "ipa": "/pɾatik/"
+        },
+        "meaning": {
+          "fa": "کاربردی؛ عملی",
+          "en": "practical"
+        },
+        "example": {
+          "text": "Pratik önerilerin için teşekkürler, bu haftaki sonucu sana anlatacağım.",
+          "translation": {
+            "fa": "ممنون از پیشنهادهای کاربردی‌ات؛ نتیجهٔ این هفته را به تو می‌گویم.",
+            "en": "Thank you for the practical suggestions; I will tell you this week’s result."
+          }
+        }
+      },
+      {
+        "id": "w125",
+        "text": "önerilerin",
+        "pronunciation": {
+          "faReading": "ؤنِریلِرین",
+          "ipa": "/øneɾileɾin/"
+        },
+        "meaning": {
+          "fa": "پیشنهادهایت",
+          "en": "your suggestions (informal)"
+        },
+        "example": {
+          "text": "Pratik önerilerin için teşekkürler, bu haftaki sonucu sana anlatacağım.",
+          "translation": {
+            "fa": "ممنون از پیشنهادهای کاربردی‌ات؛ نتیجهٔ این هفته را به تو می‌گویم.",
+            "en": "Thank you for the practical suggestions; I will tell you this week’s result."
+          }
+        }
+      },
+      {
+        "id": "w126",
+        "text": "teşekkürler",
+        "pronunciation": {
+          "faReading": "تِشِکّوْرلِر",
+          "ipa": "/teʃekkyɾleɾ/"
+        },
+        "meaning": {
+          "fa": "ممنون",
+          "en": "thanks"
+        },
+        "example": {
+          "text": "Pratik önerilerin için teşekkürler, bu haftaki sonucu sana anlatacağım.",
+          "translation": {
+            "fa": "ممنون از پیشنهادهای کاربردی‌ات؛ نتیجهٔ این هفته را به تو می‌گویم.",
+            "en": "Thank you for the practical suggestions; I will tell you this week’s result."
+          }
+        }
+      },
+      {
+        "id": "w127",
+        "text": "haftaki",
+        "pronunciation": {
+          "faReading": "هافتاکی",
+          "ipa": "/haftaki/"
+        },
+        "meaning": {
+          "fa": "مربوط به هفته؛ همراه bu",
+          "en": "of this week (with bu)"
+        },
+        "example": {
+          "text": "Pratik önerilerin için teşekkürler, bu haftaki sonucu sana anlatacağım.",
+          "translation": {
+            "fa": "ممنون از پیشنهادهای کاربردی‌ات؛ نتیجهٔ این هفته را به تو می‌گویم.",
+            "en": "Thank you for the practical suggestions; I will tell you this week’s result."
+          }
+        }
+      },
+      {
+        "id": "w128",
+        "text": "sonucu",
+        "pronunciation": {
+          "faReading": "سُنوجو",
+          "ipa": "/sonudʒu/"
+        },
+        "meaning": {
+          "fa": "نتیجه را",
+          "en": "the result (object)"
+        },
+        "example": {
+          "text": "Pratik önerilerin için teşekkürler, bu haftaki sonucu sana anlatacağım.",
+          "translation": {
+            "fa": "ممنون از پیشنهادهای کاربردی‌ات؛ نتیجهٔ این هفته را به تو می‌گویم.",
+            "en": "Thank you for the practical suggestions; I will tell you this week’s result."
+          }
+        }
+      },
+      {
+        "id": "w129",
+        "text": "sana",
+        "pronunciation": {
+          "faReading": "سانا",
+          "ipa": "/sana/"
+        },
+        "meaning": {
+          "fa": "به تو",
+          "en": "to you (informal)"
+        },
+        "example": {
+          "text": "Pratik önerilerin için teşekkürler, bu haftaki sonucu sana anlatacağım.",
+          "translation": {
+            "fa": "ممنون از پیشنهادهای کاربردی‌ات؛ نتیجهٔ این هفته را به تو می‌گویم.",
+            "en": "Thank you for the practical suggestions; I will tell you this week’s result."
+          }
+        }
+      },
+      {
+        "id": "w130",
+        "text": "anlatacağım",
+        "pronunciation": {
+          "faReading": "انلاتاجااِم",
+          "ipa": "/anlatadʒaɯm/"
+        },
+        "meaning": {
+          "fa": "خواهم گفت؛ توضیح خواهم داد",
+          "en": "I will tell"
+        },
+        "example": {
+          "text": "Pratik önerilerin için teşekkürler, bu haftaki sonucu sana anlatacağım.",
+          "translation": {
+            "fa": "ممنون از پیشنهادهای کاربردی‌ات؛ نتیجهٔ این هفته را به تو می‌گویم.",
+            "en": "Thank you for the practical suggestions; I will tell you this week’s result."
+          }
+        }
+      },
+      {
+        "id": "w131",
+        "text": "rica",
+        "pronunciation": {
+          "faReading": "ریجا",
+          "ipa": "/ɾidʒaː/"
+        },
+        "meaning": {
+          "fa": "درخواست؛ در پاسخ تشکر",
+          "en": "request (in a polite exchange)"
+        },
+        "example": {
+          "text": "Rica ederim, nelerin işe yaradığını birlikte değerlendiririz.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ با هم بررسی می‌کنیم چه چیزهایی مفید بوده‌اند.",
+            "en": "You are welcome; we can review what worked together."
+          }
+        }
+      },
+      {
+        "id": "w132",
+        "text": "ederim",
+        "pronunciation": {
+          "faReading": "اِدِریم",
+          "ipa": "/edeɾim/"
+        },
+        "meaning": {
+          "fa": "می‌کنم؛ در تشکر یا پاسخ آن",
+          "en": "I do (in thanking or responding)"
+        },
+        "example": {
+          "text": "Rica ederim, nelerin işe yaradığını birlikte değerlendiririz.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ با هم بررسی می‌کنیم چه چیزهایی مفید بوده‌اند.",
+            "en": "You are welcome; we can review what worked together."
+          }
+        }
+      },
+      {
+        "id": "w133",
+        "text": "nelerin",
+        "pronunciation": {
+          "faReading": "نِلِرین",
+          "ipa": "/neleɾin/"
+        },
+        "meaning": {
+          "fa": "چه چیزهایی؛ در پرسش وابسته",
+          "en": "what things (in an embedded question)"
+        },
+        "example": {
+          "text": "Rica ederim, nelerin işe yaradığını birlikte değerlendiririz.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ با هم بررسی می‌کنیم چه چیزهایی مفید بوده‌اند.",
+            "en": "You are welcome; we can review what worked together."
+          }
+        }
+      },
+      {
+        "id": "w134",
+        "text": "yaradığını",
+        "pronunciation": {
+          "faReading": "یاراداِ:ناِ",
+          "ipa": "/jaɾadɯːnɯ/"
+        },
+        "meaning": {
+          "fa": "اینکه مفید بوده؛ با işe",
+          "en": "what worked (with işe)"
+        },
+        "example": {
+          "text": "Rica ederim, nelerin işe yaradığını birlikte değerlendiririz.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ با هم بررسی می‌کنیم چه چیزهایی مفید بوده‌اند.",
+            "en": "You are welcome; we can review what worked together."
+          }
+        }
+      },
+      {
+        "id": "w135",
+        "text": "birlikte",
+        "pronunciation": {
+          "faReading": "بیرلیکتِ",
+          "ipa": "/biɾlikte/"
+        },
+        "meaning": {
+          "fa": "با هم",
+          "en": "together"
+        },
+        "example": {
+          "text": "Rica ederim, nelerin işe yaradığını birlikte değerlendiririz.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ با هم بررسی می‌کنیم چه چیزهایی مفید بوده‌اند.",
+            "en": "You are welcome; we can review what worked together."
+          }
+        }
+      },
+      {
+        "id": "w136",
+        "text": "değerlendiririz",
+        "pronunciation": {
+          "faReading": "دِ:رلِندیریریز",
+          "ipa": "/deːɾlendiɾiɾiz/"
+        },
+        "meaning": {
+          "fa": "بررسی می‌کنیم؛ می‌توانیم بسنجیم",
+          "en": "we can review"
+        },
+        "example": {
+          "text": "Rica ederim, nelerin işe yaradığını birlikte değerlendiririz.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ با هم بررسی می‌کنیم چه چیزهایی مفید بوده‌اند.",
+            "en": "You are welcome; we can review what worked together."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "برنامه‌ریزی نیاز خودت",
+          "en": "Planning what you need"
+        },
+        "explanation": {
+          "fa": "مخاطب در این درس یکدست خودمانی است: ihtiyacın نیاز تو و sana به تو. planlamak موضوعِ پیشنهاد است و olabilir آن را کمک احتمالی می‌داند.",
+          "en": "Address is consistently informal: ihtiyacın is your need and sana to you. Planlamak is the suggested action and olabilir keeps help tentative."
+        },
+        "example": {
+          "text": "Yaygın bir sorun, alışverişten önce neye ihtiyacın olduğunu planlamak yardımcı olabilir.",
+          "translation": {
+            "fa": "مشکل رایجی است؛ برنامه‌ریزی نیازها پیش از خرید ممکن است کمک کند.",
+            "en": "It is a common problem; planning what you need before shopping may help."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: پرسش وابسته + نیاز ملکی",
+          "en": "Use: پرسش وابسته + نیاز ملکی"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "neye ihtiyacın olduğunu"
+                },
+                {
+                  "text": "پرسش وابسته + نیاز ملکی"
+                },
+                {
+                  "fa": "اینکه چه لازم داری",
+                  "en": "What you need"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "خراب‌شدن پیش از مصرف",
+          "en": "Spoiling before use"
+        },
+        "explanation": {
+          "fa": "kullanılmadan تقدم زمانی و plansız علتِ تجربهٔ فرزاد را می‌دهد. تمام دورریزها به تاریخ مصرف محدود نشده؛ مقدار خرید و استفاده هم موضوع‌اند.",
+          "en": "Kullanılmadan gives precedence and plansız describes Farzad’s experience. Waste is not limited to dates; purchase amounts and use also matter."
+        },
+        "example": {
+          "text": "Plansız alışveriş yapınca bazı ürünler kullanılmadan bozuluyor.",
+          "translation": {
+            "fa": "وقتی بی‌برنامه خرید می‌کنم بعضی کالاها پیش از مصرف خراب می‌شوند.",
+            "en": "When I shop without a plan, some items spoil before being used."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: مجهول -madan + فعل",
+          "en": "Use: مجهول -madan + فعل"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "kullanılmadan bozuluyor"
+                },
+                {
+                  "text": "مجهول -madan + فعل"
+                },
+                {
+                  "fa": "پیش از استفاده خراب می‌شود",
+                  "en": "Spoils before being used"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "بررسی موجودی خانه",
+          "en": "Checking what is at home"
+        },
+        "explanation": {
+          "fa": "evdekileri اسم‌سازیِ آنچه در خانه است و مفعول کنترل است. önce و sonra ترتیب بررسی موجودی و نوشتن فهرست را می‌دهند.",
+          "en": "Evdekileri nominalizes what is at home and makes it an object. Önce and sonra order inventory checking before list-making."
+        },
+        "example": {
+          "text": "Önce evdekileri kontrol et, sonra haftalık yemek planına göre liste yap.",
+          "translation": {
+            "fa": "اول موجودی خانه را بررسی کن؛ بعد بر اساس برنامهٔ غذای هفتگی فهرست بنویس.",
+            "en": "Check what is at home first, then make a list based on a weekly meal plan."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: مکان -deki + جمع مفعولی",
+          "en": "Use: مکان -deki + جمع مفعولی"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "evdekileri kontrol et"
+                },
+                {
+                  "text": "مکان -deki + جمع مفعولی"
+                },
+                {
+                  "fa": "چیزهای خانه را بررسی کن",
+                  "en": "Check what is at home"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "حتی با وجود برنامه",
+          "en": "Even when I plan"
+        },
+        "explanation": {
+          "fa": "شرط به کمک da معنای امتیازی می‌گیرد: برنامه همیشه مانع خراب‌شدن نمی‌شود. پیشنهادهای بعدی گزینه‌اند، نه تضمینِ دورریز صفر.",
+          "en": "With da the condition becomes concessive: planning does not always prevent spoilage. The suggestions are options, not a zero-waste guarantee."
+        },
+        "example": {
+          "text": "Sebzeler için ne yapayım, bazen planlasam da çabuk bozuluyorlar.",
+          "translation": {
+            "fa": "برای سبزیجات چه کنم؟ گاهی با وجود برنامه هم زود خراب می‌شوند.",
+            "en": "What should I do about vegetables? Sometimes they spoil quickly even when I plan."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: شرط + da",
+          "en": "Use: شرط + da"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "planlasam da"
+                },
+                {
+                  "text": "شرط + da"
+                },
+                {
+                  "fa": "حتی اگر برنامه بریزم",
+                  "en": "Even when I plan"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "خرید به اندازهٔ نیاز",
+          "en": "Buying only what is needed"
+        },
+        "explanation": {
+          "fa": "kadar مقدار را به نیاز شخص محدود می‌کند؛ birkaç gün عدد ثابت سه روز نیست. منجمد برای بعد پیشنهاد می‌شود، نه اینکه همهٔ غذاها را می‌توان یکسان منجمد کرد.",
+          "en": "Kadar bounds the amount by personal need; birkaç gün is not a fixed three days. Frozen options are suggested for later, not identical freezing suitability for all foods."
+        },
+        "example": {
+          "text": "İlk birkaç gün için ihtiyacın kadar taze al, sonrası için uygun dondurulmuş seçenekleri düşünebilirsin.",
+          "translation": {
+            "fa": "برای چند روز اول به اندازهٔ نیازت تازه بخر؛ برای بعد می‌توانی گزینه‌های منجمد مناسب را در نظر بگیری.",
+            "en": "Buy only the fresh amount you need for the first few days; consider suitable frozen options for later."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: نیاز ملکی + kadar + امر",
+          "en": "Use: نیاز ملکی + kadar + امر"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "ihtiyacın kadar taze al"
+                },
+                {
+                  "text": "نیاز ملکی + kadar + امر"
+                },
+                {
+                  "fa": "به اندازهٔ نیازت تازه بخر",
+                  "en": "Buy only the fresh amount you need"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g06",
+        "title": {
+          "fa": "لزوم رعایت دستورهای ایمن",
+          "en": "Following safe instructions"
+        },
+        "explanation": {
+          "fa": "خنک‌کردن، انجماد و گرم‌کردن دوباره سه فرایندند. dondurma در این فهرست انجماد است، نه بستنی؛ جزئیات دما و زمان از دستور معتبرِ غذا پیروی می‌کند و اینجا ساخته نشده.",
+          "en": "Cooling, freezing, and reheating are three processes. Dondurma in this list is freezing, not ice cream; the lesson invents no time or temperature instructions."
+        },
+        "example": {
+          "text": "Evet, ama soğutma, dondurma ve yeniden ısıtma için güvenli saklama talimatlarına uymak gerekir.",
+          "translation": {
+            "fa": "بله؛ اما برای سردکردن، انجماد و گرم‌کردن دوباره باید دستورهای نگهداری ایمن را رعایت کرد.",
+            "en": "Yes, but safe storage instructions for cooling, freezing, and reheating must be followed."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: اسم جهتی + مصدر + gerekir",
+          "en": "Use: اسم جهتی + مصدر + gerekir"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "talimatlarına uymak gerekir"
+                },
+                {
+                  "text": "اسم جهتی + مصدر + gerekir"
+                },
+                {
+                  "fa": "باید دستورها را رعایت کرد",
+                  "en": "Safe instructions must be followed"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g07",
+        "title": {
+          "fa": "ثبت دورریز آینده",
+          "en": "Recording future waste"
+        },
+        "explanation": {
+          "fa": "برنامهٔ همین هفته با deneyeceğim و edeceğim هنوز آینده است؛ دادهٔ کاهش دورریز یا مقدار صرفه‌جویی گزارش نشده.",
+          "en": "Deneyeceğim and edeceğim make this week’s experiment future. No measured waste reduction or savings are reported yet."
+        },
+        "example": {
+          "text": "Bu hafta alışkanlıklarımı değiştirmeyi deneyeceğim, ne kadar attığımı da not edeceğim.",
+          "translation": {
+            "fa": "این هفته تغییر عادت‌هایم را امتحان می‌کنم؛ مقدار دورریز را هم یادداشت می‌کنم.",
+            "en": "This week I will try changing my habits and note how much I throw away."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: پرسش مقداری وابسته + آینده",
+          "en": "Use: پرسش مقداری وابسته + آینده"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "ne kadar attığımı da not edeceğim"
+                },
+                {
+                  "text": "پرسش مقداری وابسته + آینده"
+                },
+                {
+                  "fa": "مقدار دورریز را یادداشت خواهم کرد",
+                  "en": "I will note how much I throw away"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g08",
+        "title": {
+          "fa": "روال قابل‌ادامه",
+          "en": "A sustainable personal routine"
+        },
+        "explanation": {
+          "fa": "تواناییِ مخاطب در بند وصفی حفظ می‌شود. birikebilir امکانِ جمع‌شدن اثر تغییرها و با هم بررسی‌کردن در پایان قصد آینده است؛ نتیجهٔ قطعی وعده داده نشده.",
+          "en": "The modifier retains the listener’s ability. Birikebilir allows changes to add up; the final joint review is future, not a guaranteed result."
+        },
+        "example": {
+          "text": "Evet, küçük değişiklikler zamanla birikebilir, önemli olan sürdürebileceğin bir düzen bulmak.",
+          "translation": {
+            "fa": "بله؛ تغییرهای کوچک ممکن است به‌مرور جمع شوند؛ مهم پیداکردن روالی است که بتوانی ادامه بدهی.",
+            "en": "Yes; small changes can add up over time; what matters is finding a routine you can sustain."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: وصف امکان ملکی + اسم",
+          "en": "Use: وصف امکان ملکی + اسم"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "sürdürebileceğin bir düzen"
+                },
+                {
+                  "text": "وصف امکان ملکی + اسم"
+                },
+                {
+                  "fa": "روالی که بتوانی ادامه بدهی",
+                  "en": "A routine you can sustain"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "Plansız alışveriş yapınca",
+        "pronunciation": {
+          "faReading": "پلانساِز الاِشوِریش یاپاِنجا",
+          "ipa": "/plansɯz alɯʃveɾiʃ japɯndʒa/"
+        },
+        "meaning": {
+          "fa": "وقتی بی‌برنامه خرید می‌کنم",
+          "en": "When I shop without a plan"
+        },
+        "context": {
+          "fa": "شرح تجربهٔ فرزاد.",
+          "en": "Describes Farzad’s experience."
+        },
+        "example": {
+          "text": "Plansız alışveriş yapınca bazı ürünler kullanılmadan bozuluyor.",
+          "translation": {
+            "fa": "وقتی بی‌برنامه خرید می‌کنم بعضی کالاها پیش از مصرف خراب می‌شوند.",
+            "en": "When I shop without a plan, some items spoil before being used."
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "evdekileri kontrol et",
+        "pronunciation": {
+          "faReading": "اِودِکیلِری کُنترُل اِت",
+          "ipa": "/evdekileɾi kontɾol et/"
+        },
+        "meaning": {
+          "fa": "موجودی خانه را بررسی کن",
+          "en": "Check what is at home"
+        },
+        "context": {
+          "fa": "خطاب خودمانی یکدست.",
+          "en": "Consistent informal address."
+        },
+        "example": {
+          "text": "Önce evdekileri kontrol et, sonra haftalık yemek planına göre liste yap.",
+          "translation": {
+            "fa": "اول موجودی خانه را بررسی کن؛ بعد بر اساس برنامهٔ غذای هفتگی فهرست بنویس.",
+            "en": "Check what is at home first, then make a list based on a weekly meal plan."
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "ihtiyacın kadar taze al",
+        "pronunciation": {
+          "faReading": "یهتییاجاِن کادار تازِ ال",
+          "ipa": "/ihtijadʒɯn kadaɾ taze al/"
+        },
+        "meaning": {
+          "fa": "به اندازهٔ نیازت تازه بخر",
+          "en": "Buy only the fresh amount you need"
+        },
+        "context": {
+          "fa": "پیشنهاد مقدار متناسب.",
+          "en": "Suggests a needs-based amount."
+        },
+        "example": {
+          "text": "İlk birkaç gün için ihtiyacın kadar taze al, sonrası için uygun dondurulmuş seçenekleri düşünebilirsin.",
+          "translation": {
+            "fa": "برای چند روز اول به اندازهٔ نیازت تازه بخر؛ برای بعد می‌توانی گزینه‌های منجمد مناسب را در نظر بگیری.",
+            "en": "Buy only the fresh amount you need for the first few days; consider suitable frozen options for later."
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "güvenli saklama talimatlarına uymak gerekir",
+        "pronunciation": {
+          "faReading": "گوْوِنلی ساکلاما تالیماتلاراِنا ویماک گِرِکیر",
+          "ipa": "/ɡyvenli saklama talimatlaɾɯna ujmak ɡeɾekiɾ/"
+        },
+        "meaning": {
+          "fa": "باید دستورهای نگهداری ایمن را رعایت کرد",
+          "en": "Safe storage instructions must be followed"
+        },
+        "context": {
+          "fa": "کنار پیشنهاد انجماد و گرم‌کردن دوباره.",
+          "en": "Accompanies freezing and reheating suggestions."
+        },
+        "example": {
+          "text": "Evet, ama soğutma, dondurma ve yeniden ısıtma için güvenli saklama talimatlarına uymak gerekir.",
+          "translation": {
+            "fa": "بله؛ اما برای سردکردن، انجماد و گرم‌کردن دوباره باید دستورهای نگهداری ایمن را رعایت کرد.",
+            "en": "Yes, but safe storage instructions for cooling, freezing, and reheating must be followed."
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "bir anda kusursuz olmayı bekleme",
+        "pronunciation": {
+          "faReading": "بیر اندا کوسورسوز اُلمایاِ بِکلِمِ",
+          "ipa": "/biɾ anda kusuɾsuz olmajɯ bekleme/"
+        },
+        "meaning": {
+          "fa": "انتظار نداشته باش یک‌باره بی‌نقص شوی",
+          "en": "Do not expect perfection at once"
+        },
+        "context": {
+          "fa": "پرهیز از انتظار نتیجهٔ فوری.",
+          "en": "Avoids expecting immediate perfection."
+        },
+        "example": {
+          "text": "İyi fikir, böylece işe yarayan değişiklikleri görebilirsin, ama bir anda kusursuz olmayı bekleme.",
+          "translation": {
+            "fa": "فکر خوبی است؛ این‌طوری می‌توانی تغییرهای مفید را ببینی، اما انتظار نداشته باش یک‌باره بی‌نقص شوی.",
+            "en": "Good idea; that way you can see what helps, but do not expect perfection at once."
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "sürdürebileceğin bir düzen",
+        "pronunciation": {
+          "faReading": "سوْردوْرِبیلِجِژین بیر دوْزِن",
+          "ipa": "/syɾdyɾebiledʒeʒin biɾ dyzen/"
+        },
+        "meaning": {
+          "fa": "روالی که بتوانی ادامه بدهی",
+          "en": "A routine you can sustain"
+        },
+        "context": {
+          "fa": "هدف پیشنهادهای کاهش دورریز.",
+          "en": "The aim of the waste-reduction suggestions."
+        },
+        "example": {
+          "text": "Evet, küçük değişiklikler zamanla birikebilir, önemli olan sürdürebileceğin bir düzen bulmak.",
+          "translation": {
+            "fa": "بله؛ تغییرهای کوچک ممکن است به‌مرور جمع شوند؛ مهم پیداکردن روالی است که بتوانی ادامه بدهی.",
+            "en": "Yes; small changes can add up over time; what matters is finding a routine you can sustain."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "هدف فرزاد چیست؟",
+          "en": "What is Farzad’s goal?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "خرید همیشه بیشتر",
+              "en": "Always buy more"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "کاهش دورریز با تغییر عادت و بررسی نتیجه",
+              "en": "Reduce food waste by changing habits and reviewing results"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "تضمین دورریز صفر از فردا",
+              "en": "Guarantee zero waste tomorrow"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "مشکل آغازین دورریز و برنامهٔ پایان آزمودن و گزارش نتیجه است.",
+          "en": "The opening problem is waste and the later plan is to try and report results."
+        },
+        "evidenceTurnIds": [
+          "t01",
+          "t11",
+          "t15"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "پیش از نوشتن فهرست چه باید کند؟",
+          "en": "What should he do before writing the list?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "همهٔ غذاها را دور بریزد",
+              "en": "Throw all food away"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "فقط قیمت‌ها را حدس بزند",
+              "en": "Guess prices only"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "موجودی خانه را بررسی کند",
+              "en": "Check what is at home"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "Önce evdekileri و sonra liste ترتیب را مشخص می‌کنند.",
+          "en": "Önce evdekileri and sonra liste set the sequence."
+        },
+        "evidenceTurnIds": [
+          "t04"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "برای سبزیجات چه پیشنهاد می‌شود؟",
+          "en": "What is suggested for vegetables?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "تازه به اندازهٔ نیاز چند روز اول و گزینهٔ منجمد مناسب برای بعد",
+              "en": "Fresh as needed for the first few days, suitable frozen options later"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "تازه همیشه در هر مقدار بهتر است",
+              "en": "Fresh is always better in any amount"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "دقیقاً همهٔ سبزیجات برای سه روز یکسان‌اند",
+              "en": "Every vegetable lasts exactly three days"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "چند روز و به اندازهٔ نیاز شخص است؛ قانون ثابت ماندگاری ساخته نشده.",
+          "en": "It says a few days and personal need, not a fixed shelf-life rule."
+        },
+        "evidenceTurnIds": [
+          "t05",
+          "t06"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "همراه پیشنهاد انجماد چه قیدی آمده؟",
+          "en": "What qualification accompanies freezing?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "دستور نگهداری لازم نیست",
+              "en": "No storage instructions are needed"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "رعایت دستورهای ایمن سردکردن، انجماد و گرم‌کردن دوباره",
+              "en": "Follow safe cooling, freezing, and reheating instructions"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "هر چیزی را بی‌قید منجمد کنید",
+              "en": "Freeze anything without conditions"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "پیشنهاد با اما و لزوم رعایت دستور محدود شده؛ هیچ دما یا مدت ساختگی داده نشده.",
+          "en": "The suggestion is qualified by but and safe instructions; no invented time or temperature is given."
+        },
+        "evidenceTurnIds": [
+          "t07",
+          "t08",
+          "t10"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "آیا نتیجهٔ کاهش دورریز اندازه‌گیری شده؟",
+          "en": "Has waste reduction already been measured?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "بله؛ نصف شده",
+              "en": "Yes; it has halved"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "بله؛ کاملاً صفر شده",
+              "en": "Yes; it is zero"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "نه؛ این هفته امتحان و یادداشت خواهد کرد",
+              "en": "No; he will try and record it this week"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "افعال deneyeceğim، not edeceğim و anlatacağım آینده‌اند؛ عدد صرفه‌جویی داده نشده.",
+          "en": "Deneyeceğim, not edeceğim, and anlatacağım are future; no savings figure is given."
+        },
+        "evidenceTurnIds": [
+          "t11",
+          "t15"
+        ]
+      },
+      {
+        "id": "q06",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "انتظار نتیجه و خطاب چگونه‌اند؟",
+          "en": "How are expectations and address framed?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "انتظار تدریجی و روال قابل‌ادامه؛ خطاب خودمانی",
+              "en": "Gradual expectations and a sustainable routine; informal address"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "کمال فوری و خطاب رسمیِ یکدست",
+              "en": "Immediate perfection and formal address"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "ضمانت نتیجهٔ مالی مشخص",
+              "en": "A guaranteed financial result"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "bekleme کمال فوری را رد می‌کند و ihtiyacın، sana، et و پیشنهادهای پایانی خودمانی‌اند.",
+          "en": "Bekleme rejects instant perfection; ihtiyacın, sana, and et maintain informal address."
+        },
+        "evidenceTurnIds": [
+          "t02",
+          "t04",
+          "t12",
+          "t14",
+          "t15"
+        ]
+      }
+    ]
+  }
+}

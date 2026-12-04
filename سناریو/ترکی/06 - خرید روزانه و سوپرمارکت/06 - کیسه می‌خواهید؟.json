@@ -1,0 +1,2535 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "tr-t06-s06",
+  "categoryId": "grocery-and-daily-shopping",
+  "targetLanguage": "tr",
+  "locale": "tr-TR",
+  "level": "A2",
+  "title": {
+    "fa": "کیسه می‌خواهید؟",
+    "en": "Do You Want a Bag?"
+  },
+  "objective": {
+    "fa": "نوع کیسه، هزینهٔ مخصوص فروشگاه و پیشنهاد کمک را تشخیص بده.",
+    "en": "Identify bag types, store-specific charges, and an offer of help."
+  },
+  "speakers": [
+    {
+      "id": "sara",
+      "name": "Sara",
+      "gender": "woman"
+    },
+    {
+      "id": "cashier",
+      "name": "Cashier",
+      "gender": "man"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "sara",
+      "text": "Poşetiniz var mı, yoksa kendi çantamı mı getirmeliyim?",
+      "translation": {
+        "fa": "کیسه دارید یا باید ساک خودم را بیاورم؟",
+        "en": "Do you have bags, or should I bring my own?"
+      },
+      "tokens": [
+        {
+          "surface": "Poşetiniz",
+          "gloss": {
+            "fa": "کیسهٔ شما",
+            "en": "your bag"
+          }
+        },
+        {
+          "surface": "var",
+          "gloss": {
+            "fa": "هست؛ وجود دارد",
+            "en": "there is; have"
+          }
+        },
+        {
+          "surface": "mı,",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        },
+        {
+          "surface": "yoksa",
+          "gloss": {
+            "fa": "یا؛ در انتخاب دو حالت",
+            "en": "or (between alternatives)"
+          }
+        },
+        {
+          "surface": "kendi",
+          "gloss": {
+            "fa": "خودش",
+            "en": "own"
+          }
+        },
+        {
+          "surface": "çantamı",
+          "gloss": {
+            "fa": "ساکم را",
+            "en": "my bag (object)"
+          }
+        },
+        {
+          "surface": "mı",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        },
+        {
+          "surface": "getirmeliyim?",
+          "gloss": {
+            "fa": "باید بیاورم",
+            "en": "I should bring"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "cashier",
+      "text": "İkisi de mümkün, bu mağazada bez çantalar ücretsiz, plastik poşetler ücretli.",
+      "translation": {
+        "fa": "هر دو ممکن است؛ در این فروشگاه ساک‌های پارچه‌ای رایگان و کیسه‌های پلاستیکی پولی‌اند.",
+        "en": "Either is possible; at this store cloth bags are free and plastic bags cost extra."
+      },
+      "tokens": [
+        {
+          "surface": "İkisi",
+          "gloss": {
+            "fa": "هر دو",
+            "en": "both"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "mümkün,",
+          "gloss": {
+            "fa": "ممکن",
+            "en": "possible"
+          }
+        },
+        {
+          "surface": "bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "mağazada",
+          "gloss": {
+            "fa": "در فروشگاه",
+            "en": "at the store"
+          }
+        },
+        {
+          "surface": "bez",
+          "gloss": {
+            "fa": "پارچه؛ با çanta: ساک پارچه‌ای",
+            "en": "cloth; with çanta: cloth bag"
+          }
+        },
+        {
+          "surface": "çantalar",
+          "gloss": {
+            "fa": "ساک‌ها؛ کیسه‌ها",
+            "en": "bags"
+          }
+        },
+        {
+          "surface": "ücretsiz,",
+          "gloss": {
+            "fa": "رایگان",
+            "en": "free of charge"
+          }
+        },
+        {
+          "surface": "plastik",
+          "gloss": {
+            "fa": "پلاستیکی",
+            "en": "plastic"
+          }
+        },
+        {
+          "surface": "poşetler",
+          "gloss": {
+            "fa": "کیسه‌ها",
+            "en": "bags"
+          }
+        },
+        {
+          "surface": "ücretli.",
+          "gloss": {
+            "fa": "پولی؛ دارای هزینه",
+            "en": "chargeable; costing extra"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "sara",
+      "text": "O zaman bez çanta alayım, tekrar kullanabilirim.",
+      "translation": {
+        "fa": "پس ساک پارچه‌ای می‌گیرم؛ می‌توانم دوباره از آن استفاده کنم.",
+        "en": "Then I will take a cloth bag; I can reuse it."
+      },
+      "tokens": [
+        {
+          "surface": "O",
+          "gloss": {
+            "fa": "آن؛ در o zaman: پس",
+            "en": "that; with zaman: then"
+          }
+        },
+        {
+          "surface": "zaman",
+          "gloss": {
+            "fa": "زمان؛ با o: پس",
+            "en": "time; with o: then"
+          }
+        },
+        {
+          "surface": "bez",
+          "gloss": {
+            "fa": "پارچه؛ با çanta: ساک پارچه‌ای",
+            "en": "cloth; with çanta: cloth bag"
+          }
+        },
+        {
+          "surface": "çanta",
+          "gloss": {
+            "fa": "ساک",
+            "en": "bag"
+          }
+        },
+        {
+          "surface": "alayım,",
+          "gloss": {
+            "fa": "بگیرم؛ انتخاب کنم",
+            "en": "let me have"
+          }
+        },
+        {
+          "surface": "tekrar",
+          "gloss": {
+            "fa": "دوباره",
+            "en": "again"
+          }
+        },
+        {
+          "surface": "kullanabilirim.",
+          "gloss": {
+            "fa": "می‌توانم استفاده کنم",
+            "en": "I can use"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "cashier",
+      "text": "Tabii, birçok müşterimiz onu tercih ediyor.",
+      "translation": {
+        "fa": "البته؛ خیلی از مشتری‌های ما آن را ترجیح می‌دهند.",
+        "en": "Of course; many of our customers prefer it."
+      },
+      "tokens": [
+        {
+          "surface": "Tabii,",
+          "gloss": {
+            "fa": "البته",
+            "en": "of course"
+          }
+        },
+        {
+          "surface": "birçok",
+          "gloss": {
+            "fa": "بسیاری از",
+            "en": "many"
+          }
+        },
+        {
+          "surface": "müşterimiz",
+          "gloss": {
+            "fa": "مشتری ما؛ مشتری‌های ما پس از کمیت",
+            "en": "our customer; our customers after a quantifier"
+          }
+        },
+        {
+          "surface": "onu",
+          "gloss": {
+            "fa": "آن را",
+            "en": "it (object)"
+          }
+        },
+        {
+          "surface": "tercih",
+          "gloss": {
+            "fa": "ترجیح؛ با etmek: ترجیح‌دادن",
+            "en": "preference; with etmek: prefer"
+          }
+        },
+        {
+          "surface": "ediyor.",
+          "gloss": {
+            "fa": "می‌کند؛ با tercih: ترجیح می‌دهد",
+            "en": "does; with tercih: prefers"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "sara",
+      "text": "Daha büyük bir çantanız var mı? Bugün çok ürün aldım.",
+      "translation": {
+        "fa": "ساک بزرگ‌تری دارید؟ امروز کالای زیادی خریده‌ام.",
+        "en": "Do you have a larger bag? I bought a lot today."
+      },
+      "tokens": [
+        {
+          "surface": "Daha",
+          "gloss": {
+            "fa": "بیشتر؛ نشان مقایسه",
+            "en": "more (comparative)"
+          }
+        },
+        {
+          "surface": "büyük",
+          "gloss": {
+            "fa": "بزرگ",
+            "en": "large; big"
+          }
+        },
+        {
+          "surface": "bir",
+          "gloss": {
+            "fa": "یک",
+            "en": "a; one"
+          }
+        },
+        {
+          "surface": "çantanız",
+          "gloss": {
+            "fa": "ساک شما",
+            "en": "your bag"
+          }
+        },
+        {
+          "surface": "var",
+          "gloss": {
+            "fa": "هست؛ وجود دارد",
+            "en": "there is; have"
+          }
+        },
+        {
+          "surface": "mı?",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        },
+        {
+          "surface": "Bugün",
+          "gloss": {
+            "fa": "امروز",
+            "en": "today"
+          }
+        },
+        {
+          "surface": "çok",
+          "gloss": {
+            "fa": "خیلی",
+            "en": "very; much"
+          }
+        },
+        {
+          "surface": "ürün",
+          "gloss": {
+            "fa": "محصول",
+            "en": "product"
+          }
+        },
+        {
+          "surface": "aldım.",
+          "gloss": {
+            "fa": "خریدم",
+            "en": "I bought"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "cashier",
+      "text": "Evet, büyük boy burada, bu da ücretsiz.",
+      "translation": {
+        "fa": "بله؛ اندازهٔ بزرگ اینجاست و این هم رایگان است.",
+        "en": "Yes; the large size is here and this one is free too."
+      },
+      "tokens": [
+        {
+          "surface": "Evet,",
+          "gloss": {
+            "fa": "بله",
+            "en": "yes"
+          }
+        },
+        {
+          "surface": "büyük",
+          "gloss": {
+            "fa": "بزرگ",
+            "en": "large; big"
+          }
+        },
+        {
+          "surface": "boy",
+          "gloss": {
+            "fa": "اندازه",
+            "en": "size"
+          }
+        },
+        {
+          "surface": "burada,",
+          "gloss": {
+            "fa": "اینجا",
+            "en": "here"
+          }
+        },
+        {
+          "surface": "bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "da",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "ücretsiz.",
+          "gloss": {
+            "fa": "رایگان",
+            "en": "free of charge"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "sara",
+      "text": "Güzel, hepsi buna sığar.",
+      "translation": {
+        "fa": "خوب است؛ همه‌اش در این جا می‌شود.",
+        "en": "Good; everything will fit in this one."
+      },
+      "tokens": [
+        {
+          "surface": "Güzel,",
+          "gloss": {
+            "fa": "خوب؛ زیبا",
+            "en": "nice; beautiful"
+          }
+        },
+        {
+          "surface": "hepsi",
+          "gloss": {
+            "fa": "همه‌اش",
+            "en": "all of it"
+          }
+        },
+        {
+          "surface": "buna",
+          "gloss": {
+            "fa": "در این؛ به این",
+            "en": "in this one; into this (with fit)"
+          }
+        },
+        {
+          "surface": "sığar.",
+          "gloss": {
+            "fa": "جا می‌شود",
+            "en": "fits; will fit"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "cashier",
+      "text": "Ürünleri içine koyayım, gerekirse kapıya kadar taşımanıza yardım edebilirim.",
+      "translation": {
+        "fa": "کالاها را داخلش بگذارم؛ اگر لازم شد می‌توانم تا در برای حملش کمک کنم.",
+        "en": "Let me put the items inside; I can help carry it to the door if needed."
+      },
+      "tokens": [
+        {
+          "surface": "Ürünleri",
+          "gloss": {
+            "fa": "کالاها را",
+            "en": "the items (object)"
+          }
+        },
+        {
+          "surface": "içine",
+          "gloss": {
+            "fa": "داخل آن",
+            "en": "inside it"
+          }
+        },
+        {
+          "surface": "koyayım,",
+          "gloss": {
+            "fa": "بگذارم",
+            "en": "let me put"
+          }
+        },
+        {
+          "surface": "gerekirse",
+          "gloss": {
+            "fa": "اگر لازم شد",
+            "en": "if needed"
+          }
+        },
+        {
+          "surface": "kapıya",
+          "gloss": {
+            "fa": "تا در؛ به در",
+            "en": "to the door"
+          }
+        },
+        {
+          "surface": "kadar",
+          "gloss": {
+            "fa": "تا؛ در ne kadar: چقدر",
+            "en": "up to; with ne: how much or how long"
+          }
+        },
+        {
+          "surface": "taşımanıza",
+          "gloss": {
+            "fa": "به حمل‌کردن شما؛ برای کمک در حمل",
+            "en": "your carrying (dative)"
+          }
+        },
+        {
+          "surface": "yardım",
+          "gloss": {
+            "fa": "کمک",
+            "en": "help"
+          }
+        },
+        {
+          "surface": "edebilirim.",
+          "gloss": {
+            "fa": "می‌توانم انجام دهم؛ در کمک‌کردن",
+            "en": "I can do (as part of helping)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "sara",
+      "text": "Çok naziksiniz, yardımınız için teşekkürler.",
+      "translation": {
+        "fa": "خیلی لطف دارید؛ ممنون از کمکتان.",
+        "en": "That is very kind; thank you for your help."
+      },
+      "tokens": [
+        {
+          "surface": "Çok",
+          "gloss": {
+            "fa": "خیلی",
+            "en": "very; much"
+          }
+        },
+        {
+          "surface": "naziksiniz,",
+          "gloss": {
+            "fa": "لطف دارید؛ مهربانید",
+            "en": "you are kind"
+          }
+        },
+        {
+          "surface": "yardımınız",
+          "gloss": {
+            "fa": "کمک شما",
+            "en": "your help"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "teşekkürler.",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "cashier",
+      "text": "Rica ederim, iyi günler.",
+      "translation": {
+        "fa": "خواهش می‌کنم؛ روز خوبی داشته باشید.",
+        "en": "You are welcome; have a good day."
+      },
+      "tokens": [
+        {
+          "surface": "Rica",
+          "gloss": {
+            "fa": "درخواست؛ در پاسخ تشکر",
+            "en": "request (in a polite exchange)"
+          }
+        },
+        {
+          "surface": "ederim,",
+          "gloss": {
+            "fa": "می‌کنم؛ در تشکر یا پاسخ آن",
+            "en": "I do (in thanking or responding)"
+          }
+        },
+        {
+          "surface": "iyi",
+          "gloss": {
+            "fa": "خوب",
+            "en": "good"
+          }
+        },
+        {
+          "surface": "günler.",
+          "gloss": {
+            "fa": "روزها؛ در احوالپرسی",
+            "en": "days (in a greeting)"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "poşetiniz",
+        "pronunciation": {
+          "faReading": "پُشِتینیز",
+          "ipa": "/poʃetiniz/"
+        },
+        "meaning": {
+          "fa": "کیسهٔ شما",
+          "en": "your bag"
+        },
+        "example": {
+          "text": "Poşetiniz var mı, yoksa kendi çantamı mı getirmeliyim?",
+          "translation": {
+            "fa": "کیسه دارید یا باید ساک خودم را بیاورم؟",
+            "en": "Do you have bags, or should I bring my own?"
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "var",
+        "pronunciation": {
+          "faReading": "وار",
+          "ipa": "/vaɾ/"
+        },
+        "meaning": {
+          "fa": "هست؛ وجود دارد",
+          "en": "there is; have"
+        },
+        "example": {
+          "text": "Poşetiniz var mı, yoksa kendi çantamı mı getirmeliyim?",
+          "translation": {
+            "fa": "کیسه دارید یا باید ساک خودم را بیاورم؟",
+            "en": "Do you have bags, or should I bring my own?"
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "mı",
+        "pronunciation": {
+          "faReading": "ماِ",
+          "ipa": "/mɯ/"
+        },
+        "meaning": {
+          "fa": "آیا؛ جزء پرسشی",
+          "en": "question particle"
+        },
+        "example": {
+          "text": "Poşetiniz var mı, yoksa kendi çantamı mı getirmeliyim?",
+          "translation": {
+            "fa": "کیسه دارید یا باید ساک خودم را بیاورم؟",
+            "en": "Do you have bags, or should I bring my own?"
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "yoksa",
+        "pronunciation": {
+          "faReading": "یُکسا",
+          "ipa": "/joksa/"
+        },
+        "meaning": {
+          "fa": "یا؛ در انتخاب دو حالت",
+          "en": "or (between alternatives)"
+        },
+        "example": {
+          "text": "Poşetiniz var mı, yoksa kendi çantamı mı getirmeliyim?",
+          "translation": {
+            "fa": "کیسه دارید یا باید ساک خودم را بیاورم؟",
+            "en": "Do you have bags, or should I bring my own?"
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "kendi",
+        "pronunciation": {
+          "faReading": "کِندی",
+          "ipa": "/kendi/"
+        },
+        "meaning": {
+          "fa": "خودش",
+          "en": "own"
+        },
+        "example": {
+          "text": "Poşetiniz var mı, yoksa kendi çantamı mı getirmeliyim?",
+          "translation": {
+            "fa": "کیسه دارید یا باید ساک خودم را بیاورم؟",
+            "en": "Do you have bags, or should I bring my own?"
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "çantamı",
+        "pronunciation": {
+          "faReading": "چانتاماِ",
+          "ipa": "/tʃantamɯ/"
+        },
+        "meaning": {
+          "fa": "ساکم را",
+          "en": "my bag (object)"
+        },
+        "example": {
+          "text": "Poşetiniz var mı, yoksa kendi çantamı mı getirmeliyim?",
+          "translation": {
+            "fa": "کیسه دارید یا باید ساک خودم را بیاورم؟",
+            "en": "Do you have bags, or should I bring my own?"
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "getirmeliyim",
+        "pronunciation": {
+          "faReading": "گِتیرمِلیییم",
+          "ipa": "/ɡetiɾmelijim/"
+        },
+        "meaning": {
+          "fa": "باید بیاورم",
+          "en": "I should bring"
+        },
+        "example": {
+          "text": "Poşetiniz var mı, yoksa kendi çantamı mı getirmeliyim?",
+          "translation": {
+            "fa": "کیسه دارید یا باید ساک خودم را بیاورم؟",
+            "en": "Do you have bags, or should I bring my own?"
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "ikisi",
+        "pronunciation": {
+          "faReading": "یکیسی",
+          "ipa": "/ikisi/"
+        },
+        "meaning": {
+          "fa": "هر دو",
+          "en": "both"
+        },
+        "example": {
+          "text": "İkisi de mümkün, bu mağazada bez çantalar ücretsiz, plastik poşetler ücretli.",
+          "translation": {
+            "fa": "هر دو ممکن است؛ در این فروشگاه ساک‌های پارچه‌ای رایگان و کیسه‌های پلاستیکی پولی‌اند.",
+            "en": "Either is possible; at this store cloth bags are free and plastic bags cost extra."
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "de",
+        "pronunciation": {
+          "faReading": "دِ",
+          "ipa": "/de/"
+        },
+        "meaning": {
+          "fa": "هم؛ نیز",
+          "en": "also; too"
+        },
+        "example": {
+          "text": "İkisi de mümkün, bu mağazada bez çantalar ücretsiz, plastik poşetler ücretli.",
+          "translation": {
+            "fa": "هر دو ممکن است؛ در این فروشگاه ساک‌های پارچه‌ای رایگان و کیسه‌های پلاستیکی پولی‌اند.",
+            "en": "Either is possible; at this store cloth bags are free and plastic bags cost extra."
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "mümkün",
+        "pronunciation": {
+          "faReading": "موْمکوْن",
+          "ipa": "/mymkyn/"
+        },
+        "meaning": {
+          "fa": "ممکن",
+          "en": "possible"
+        },
+        "example": {
+          "text": "İkisi de mümkün, bu mağazada bez çantalar ücretsiz, plastik poşetler ücretli.",
+          "translation": {
+            "fa": "هر دو ممکن است؛ در این فروشگاه ساک‌های پارچه‌ای رایگان و کیسه‌های پلاستیکی پولی‌اند.",
+            "en": "Either is possible; at this store cloth bags are free and plastic bags cost extra."
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "bu",
+        "pronunciation": {
+          "faReading": "بو",
+          "ipa": "/bu/"
+        },
+        "meaning": {
+          "fa": "این",
+          "en": "this"
+        },
+        "example": {
+          "text": "İkisi de mümkün, bu mağazada bez çantalar ücretsiz, plastik poşetler ücretli.",
+          "translation": {
+            "fa": "هر دو ممکن است؛ در این فروشگاه ساک‌های پارچه‌ای رایگان و کیسه‌های پلاستیکی پولی‌اند.",
+            "en": "Either is possible; at this store cloth bags are free and plastic bags cost extra."
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "mağazada",
+        "pronunciation": {
+          "faReading": "ما:زادا",
+          "ipa": "/maːzada/"
+        },
+        "meaning": {
+          "fa": "در فروشگاه",
+          "en": "at the store"
+        },
+        "example": {
+          "text": "İkisi de mümkün, bu mağazada bez çantalar ücretsiz, plastik poşetler ücretli.",
+          "translation": {
+            "fa": "هر دو ممکن است؛ در این فروشگاه ساک‌های پارچه‌ای رایگان و کیسه‌های پلاستیکی پولی‌اند.",
+            "en": "Either is possible; at this store cloth bags are free and plastic bags cost extra."
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "bez",
+        "pronunciation": {
+          "faReading": "بِز",
+          "ipa": "/bez/"
+        },
+        "meaning": {
+          "fa": "پارچه؛ با çanta: ساک پارچه‌ای",
+          "en": "cloth; with çanta: cloth bag"
+        },
+        "example": {
+          "text": "İkisi de mümkün, bu mağazada bez çantalar ücretsiz, plastik poşetler ücretli.",
+          "translation": {
+            "fa": "هر دو ممکن است؛ در این فروشگاه ساک‌های پارچه‌ای رایگان و کیسه‌های پلاستیکی پولی‌اند.",
+            "en": "Either is possible; at this store cloth bags are free and plastic bags cost extra."
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "çantalar",
+        "pronunciation": {
+          "faReading": "چانتالار",
+          "ipa": "/tʃantalaɾ/"
+        },
+        "meaning": {
+          "fa": "ساک‌ها؛ کیسه‌ها",
+          "en": "bags"
+        },
+        "example": {
+          "text": "İkisi de mümkün, bu mağazada bez çantalar ücretsiz, plastik poşetler ücretli.",
+          "translation": {
+            "fa": "هر دو ممکن است؛ در این فروشگاه ساک‌های پارچه‌ای رایگان و کیسه‌های پلاستیکی پولی‌اند.",
+            "en": "Either is possible; at this store cloth bags are free and plastic bags cost extra."
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "ücretsiz",
+        "pronunciation": {
+          "faReading": "وْجرِتسیز",
+          "ipa": "/ydʒɾetsiz/"
+        },
+        "meaning": {
+          "fa": "رایگان",
+          "en": "free of charge"
+        },
+        "example": {
+          "text": "İkisi de mümkün, bu mağazada bez çantalar ücretsiz, plastik poşetler ücretli.",
+          "translation": {
+            "fa": "هر دو ممکن است؛ در این فروشگاه ساک‌های پارچه‌ای رایگان و کیسه‌های پلاستیکی پولی‌اند.",
+            "en": "Either is possible; at this store cloth bags are free and plastic bags cost extra."
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "plastik",
+        "pronunciation": {
+          "faReading": "پلاستیک",
+          "ipa": "/plastik/"
+        },
+        "meaning": {
+          "fa": "پلاستیکی",
+          "en": "plastic"
+        },
+        "example": {
+          "text": "İkisi de mümkün, bu mağazada bez çantalar ücretsiz, plastik poşetler ücretli.",
+          "translation": {
+            "fa": "هر دو ممکن است؛ در این فروشگاه ساک‌های پارچه‌ای رایگان و کیسه‌های پلاستیکی پولی‌اند.",
+            "en": "Either is possible; at this store cloth bags are free and plastic bags cost extra."
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "poşetler",
+        "pronunciation": {
+          "faReading": "پُشِتلِر",
+          "ipa": "/poʃetleɾ/"
+        },
+        "meaning": {
+          "fa": "کیسه‌ها",
+          "en": "bags"
+        },
+        "example": {
+          "text": "İkisi de mümkün, bu mağazada bez çantalar ücretsiz, plastik poşetler ücretli.",
+          "translation": {
+            "fa": "هر دو ممکن است؛ در این فروشگاه ساک‌های پارچه‌ای رایگان و کیسه‌های پلاستیکی پولی‌اند.",
+            "en": "Either is possible; at this store cloth bags are free and plastic bags cost extra."
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "ücretli",
+        "pronunciation": {
+          "faReading": "وْجرِتلی",
+          "ipa": "/ydʒɾetli/"
+        },
+        "meaning": {
+          "fa": "پولی؛ دارای هزینه",
+          "en": "chargeable; costing extra"
+        },
+        "example": {
+          "text": "İkisi de mümkün, bu mağazada bez çantalar ücretsiz, plastik poşetler ücretli.",
+          "translation": {
+            "fa": "هر دو ممکن است؛ در این فروشگاه ساک‌های پارچه‌ای رایگان و کیسه‌های پلاستیکی پولی‌اند.",
+            "en": "Either is possible; at this store cloth bags are free and plastic bags cost extra."
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "o",
+        "pronunciation": {
+          "faReading": "اُ",
+          "ipa": "/o/"
+        },
+        "meaning": {
+          "fa": "آن؛ در o zaman: پس",
+          "en": "that; with zaman: then"
+        },
+        "example": {
+          "text": "O zaman bez çanta alayım, tekrar kullanabilirim.",
+          "translation": {
+            "fa": "پس ساک پارچه‌ای می‌گیرم؛ می‌توانم دوباره از آن استفاده کنم.",
+            "en": "Then I will take a cloth bag; I can reuse it."
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "zaman",
+        "pronunciation": {
+          "faReading": "زامان",
+          "ipa": "/zaman/"
+        },
+        "meaning": {
+          "fa": "زمان؛ با o: پس",
+          "en": "time; with o: then"
+        },
+        "example": {
+          "text": "O zaman bez çanta alayım, tekrar kullanabilirim.",
+          "translation": {
+            "fa": "پس ساک پارچه‌ای می‌گیرم؛ می‌توانم دوباره از آن استفاده کنم.",
+            "en": "Then I will take a cloth bag; I can reuse it."
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "çanta",
+        "pronunciation": {
+          "faReading": "چانتا",
+          "ipa": "/tʃanta/"
+        },
+        "meaning": {
+          "fa": "ساک",
+          "en": "bag"
+        },
+        "example": {
+          "text": "O zaman bez çanta alayım, tekrar kullanabilirim.",
+          "translation": {
+            "fa": "پس ساک پارچه‌ای می‌گیرم؛ می‌توانم دوباره از آن استفاده کنم.",
+            "en": "Then I will take a cloth bag; I can reuse it."
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "alayım",
+        "pronunciation": {
+          "faReading": "الایاِم",
+          "ipa": "/alajɯm/"
+        },
+        "meaning": {
+          "fa": "بگیرم؛ انتخاب کنم",
+          "en": "let me have"
+        },
+        "example": {
+          "text": "O zaman bez çanta alayım, tekrar kullanabilirim.",
+          "translation": {
+            "fa": "پس ساک پارچه‌ای می‌گیرم؛ می‌توانم دوباره از آن استفاده کنم.",
+            "en": "Then I will take a cloth bag; I can reuse it."
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "tekrar",
+        "pronunciation": {
+          "faReading": "تِکرار",
+          "ipa": "/tekɾaɾ/"
+        },
+        "meaning": {
+          "fa": "دوباره",
+          "en": "again"
+        },
+        "example": {
+          "text": "O zaman bez çanta alayım, tekrar kullanabilirim.",
+          "translation": {
+            "fa": "پس ساک پارچه‌ای می‌گیرم؛ می‌توانم دوباره از آن استفاده کنم.",
+            "en": "Then I will take a cloth bag; I can reuse it."
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "kullanabilirim",
+        "pronunciation": {
+          "faReading": "کوللانابیلیریم",
+          "ipa": "/kullanabiliɾim/"
+        },
+        "meaning": {
+          "fa": "می‌توانم استفاده کنم",
+          "en": "I can use"
+        },
+        "example": {
+          "text": "O zaman bez çanta alayım, tekrar kullanabilirim.",
+          "translation": {
+            "fa": "پس ساک پارچه‌ای می‌گیرم؛ می‌توانم دوباره از آن استفاده کنم.",
+            "en": "Then I will take a cloth bag; I can reuse it."
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "tabii",
+        "pronunciation": {
+          "faReading": "تابیی",
+          "ipa": "/tabii/"
+        },
+        "meaning": {
+          "fa": "البته",
+          "en": "of course"
+        },
+        "example": {
+          "text": "Tabii, birçok müşterimiz onu tercih ediyor.",
+          "translation": {
+            "fa": "البته؛ خیلی از مشتری‌های ما آن را ترجیح می‌دهند.",
+            "en": "Of course; many of our customers prefer it."
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "birçok",
+        "pronunciation": {
+          "faReading": "بیرچُک",
+          "ipa": "/biɾtʃok/"
+        },
+        "meaning": {
+          "fa": "بسیاری از",
+          "en": "many"
+        },
+        "example": {
+          "text": "Tabii, birçok müşterimiz onu tercih ediyor.",
+          "translation": {
+            "fa": "البته؛ خیلی از مشتری‌های ما آن را ترجیح می‌دهند.",
+            "en": "Of course; many of our customers prefer it."
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "müşterimiz",
+        "pronunciation": {
+          "faReading": "موْشتِریمیز",
+          "ipa": "/myʃteɾimiz/"
+        },
+        "meaning": {
+          "fa": "مشتری ما؛ مشتری‌های ما پس از کمیت",
+          "en": "our customer; our customers after a quantifier"
+        },
+        "example": {
+          "text": "Tabii, birçok müşterimiz onu tercih ediyor.",
+          "translation": {
+            "fa": "البته؛ خیلی از مشتری‌های ما آن را ترجیح می‌دهند.",
+            "en": "Of course; many of our customers prefer it."
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "onu",
+        "pronunciation": {
+          "faReading": "اُنو",
+          "ipa": "/onu/"
+        },
+        "meaning": {
+          "fa": "آن را",
+          "en": "it (object)"
+        },
+        "example": {
+          "text": "Tabii, birçok müşterimiz onu tercih ediyor.",
+          "translation": {
+            "fa": "البته؛ خیلی از مشتری‌های ما آن را ترجیح می‌دهند.",
+            "en": "Of course; many of our customers prefer it."
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "tercih",
+        "pronunciation": {
+          "faReading": "تِرجیه",
+          "ipa": "/teɾdʒih/"
+        },
+        "meaning": {
+          "fa": "ترجیح؛ با etmek: ترجیح‌دادن",
+          "en": "preference; with etmek: prefer"
+        },
+        "example": {
+          "text": "Tabii, birçok müşterimiz onu tercih ediyor.",
+          "translation": {
+            "fa": "البته؛ خیلی از مشتری‌های ما آن را ترجیح می‌دهند.",
+            "en": "Of course; many of our customers prefer it."
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "ediyor",
+        "pronunciation": {
+          "faReading": "اِدییُر",
+          "ipa": "/edijoɾ/"
+        },
+        "meaning": {
+          "fa": "می‌کند؛ با tercih: ترجیح می‌دهد",
+          "en": "does; with tercih: prefers"
+        },
+        "example": {
+          "text": "Tabii, birçok müşterimiz onu tercih ediyor.",
+          "translation": {
+            "fa": "البته؛ خیلی از مشتری‌های ما آن را ترجیح می‌دهند.",
+            "en": "Of course; many of our customers prefer it."
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "daha",
+        "pronunciation": {
+          "faReading": "داها",
+          "ipa": "/daha/"
+        },
+        "meaning": {
+          "fa": "بیشتر؛ نشان مقایسه",
+          "en": "more (comparative)"
+        },
+        "example": {
+          "text": "Daha büyük bir çantanız var mı? Bugün çok ürün aldım.",
+          "translation": {
+            "fa": "ساک بزرگ‌تری دارید؟ امروز کالای زیادی خریده‌ام.",
+            "en": "Do you have a larger bag? I bought a lot today."
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "büyük",
+        "pronunciation": {
+          "faReading": "بوْیوْک",
+          "ipa": "/byjyk/"
+        },
+        "meaning": {
+          "fa": "بزرگ",
+          "en": "large; big"
+        },
+        "example": {
+          "text": "Daha büyük bir çantanız var mı? Bugün çok ürün aldım.",
+          "translation": {
+            "fa": "ساک بزرگ‌تری دارید؟ امروز کالای زیادی خریده‌ام.",
+            "en": "Do you have a larger bag? I bought a lot today."
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "bir",
+        "pronunciation": {
+          "faReading": "بیر",
+          "ipa": "/biɾ/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "a; one"
+        },
+        "example": {
+          "text": "Daha büyük bir çantanız var mı? Bugün çok ürün aldım.",
+          "translation": {
+            "fa": "ساک بزرگ‌تری دارید؟ امروز کالای زیادی خریده‌ام.",
+            "en": "Do you have a larger bag? I bought a lot today."
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "çantanız",
+        "pronunciation": {
+          "faReading": "چانتاناِز",
+          "ipa": "/tʃantanɯz/"
+        },
+        "meaning": {
+          "fa": "ساک شما",
+          "en": "your bag"
+        },
+        "example": {
+          "text": "Daha büyük bir çantanız var mı? Bugün çok ürün aldım.",
+          "translation": {
+            "fa": "ساک بزرگ‌تری دارید؟ امروز کالای زیادی خریده‌ام.",
+            "en": "Do you have a larger bag? I bought a lot today."
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "bugün",
+        "pronunciation": {
+          "faReading": "بوگوْن",
+          "ipa": "/buɡyn/"
+        },
+        "meaning": {
+          "fa": "امروز",
+          "en": "today"
+        },
+        "example": {
+          "text": "Daha büyük bir çantanız var mı? Bugün çok ürün aldım.",
+          "translation": {
+            "fa": "ساک بزرگ‌تری دارید؟ امروز کالای زیادی خریده‌ام.",
+            "en": "Do you have a larger bag? I bought a lot today."
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "çok",
+        "pronunciation": {
+          "faReading": "چُک",
+          "ipa": "/tʃok/"
+        },
+        "meaning": {
+          "fa": "خیلی",
+          "en": "very; much"
+        },
+        "example": {
+          "text": "Daha büyük bir çantanız var mı? Bugün çok ürün aldım.",
+          "translation": {
+            "fa": "ساک بزرگ‌تری دارید؟ امروز کالای زیادی خریده‌ام.",
+            "en": "Do you have a larger bag? I bought a lot today."
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "ürün",
+        "pronunciation": {
+          "faReading": "وْروْن",
+          "ipa": "/yɾyn/"
+        },
+        "meaning": {
+          "fa": "محصول",
+          "en": "product"
+        },
+        "example": {
+          "text": "Daha büyük bir çantanız var mı? Bugün çok ürün aldım.",
+          "translation": {
+            "fa": "ساک بزرگ‌تری دارید؟ امروز کالای زیادی خریده‌ام.",
+            "en": "Do you have a larger bag? I bought a lot today."
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "aldım",
+        "pronunciation": {
+          "faReading": "الداِم",
+          "ipa": "/aldɯm/"
+        },
+        "meaning": {
+          "fa": "خریدم",
+          "en": "I bought"
+        },
+        "example": {
+          "text": "Daha büyük bir çantanız var mı? Bugün çok ürün aldım.",
+          "translation": {
+            "fa": "ساک بزرگ‌تری دارید؟ امروز کالای زیادی خریده‌ام.",
+            "en": "Do you have a larger bag? I bought a lot today."
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "evet",
+        "pronunciation": {
+          "faReading": "اِوِت",
+          "ipa": "/evet/"
+        },
+        "meaning": {
+          "fa": "بله",
+          "en": "yes"
+        },
+        "example": {
+          "text": "Evet, büyük boy burada, bu da ücretsiz.",
+          "translation": {
+            "fa": "بله؛ اندازهٔ بزرگ اینجاست و این هم رایگان است.",
+            "en": "Yes; the large size is here and this one is free too."
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "boy",
+        "pronunciation": {
+          "faReading": "بُی",
+          "ipa": "/boj/"
+        },
+        "meaning": {
+          "fa": "اندازه",
+          "en": "size"
+        },
+        "example": {
+          "text": "Evet, büyük boy burada, bu da ücretsiz.",
+          "translation": {
+            "fa": "بله؛ اندازهٔ بزرگ اینجاست و این هم رایگان است.",
+            "en": "Yes; the large size is here and this one is free too."
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "burada",
+        "pronunciation": {
+          "faReading": "بورادا",
+          "ipa": "/buɾada/"
+        },
+        "meaning": {
+          "fa": "اینجا",
+          "en": "here"
+        },
+        "example": {
+          "text": "Evet, büyük boy burada, bu da ücretsiz.",
+          "translation": {
+            "fa": "بله؛ اندازهٔ بزرگ اینجاست و این هم رایگان است.",
+            "en": "Yes; the large size is here and this one is free too."
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "da",
+        "pronunciation": {
+          "faReading": "دا",
+          "ipa": "/da/"
+        },
+        "meaning": {
+          "fa": "هم؛ نیز",
+          "en": "also; too"
+        },
+        "example": {
+          "text": "Evet, büyük boy burada, bu da ücretsiz.",
+          "translation": {
+            "fa": "بله؛ اندازهٔ بزرگ اینجاست و این هم رایگان است.",
+            "en": "Yes; the large size is here and this one is free too."
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "güzel",
+        "pronunciation": {
+          "faReading": "گوْزِل",
+          "ipa": "/ɡyzel/"
+        },
+        "meaning": {
+          "fa": "خوب؛ زیبا",
+          "en": "nice; beautiful"
+        },
+        "example": {
+          "text": "Güzel, hepsi buna sığar.",
+          "translation": {
+            "fa": "خوب است؛ همه‌اش در این جا می‌شود.",
+            "en": "Good; everything will fit in this one."
+          }
+        }
+      },
+      {
+        "id": "w044",
+        "text": "hepsi",
+        "pronunciation": {
+          "faReading": "هِپسی",
+          "ipa": "/hepsi/"
+        },
+        "meaning": {
+          "fa": "همه‌اش",
+          "en": "all of it"
+        },
+        "example": {
+          "text": "Güzel, hepsi buna sığar.",
+          "translation": {
+            "fa": "خوب است؛ همه‌اش در این جا می‌شود.",
+            "en": "Good; everything will fit in this one."
+          }
+        }
+      },
+      {
+        "id": "w045",
+        "text": "buna",
+        "pronunciation": {
+          "faReading": "بونا",
+          "ipa": "/buna/"
+        },
+        "meaning": {
+          "fa": "در این؛ به این",
+          "en": "in this one; into this (with fit)"
+        },
+        "example": {
+          "text": "Güzel, hepsi buna sığar.",
+          "translation": {
+            "fa": "خوب است؛ همه‌اش در این جا می‌شود.",
+            "en": "Good; everything will fit in this one."
+          }
+        }
+      },
+      {
+        "id": "w046",
+        "text": "sığar",
+        "pronunciation": {
+          "faReading": "ساِار",
+          "ipa": "/sɯaɾ/"
+        },
+        "meaning": {
+          "fa": "جا می‌شود",
+          "en": "fits; will fit"
+        },
+        "example": {
+          "text": "Güzel, hepsi buna sığar.",
+          "translation": {
+            "fa": "خوب است؛ همه‌اش در این جا می‌شود.",
+            "en": "Good; everything will fit in this one."
+          }
+        }
+      },
+      {
+        "id": "w047",
+        "text": "ürünleri",
+        "pronunciation": {
+          "faReading": "وْروْنلِری",
+          "ipa": "/yɾynleɾi/"
+        },
+        "meaning": {
+          "fa": "کالاها را",
+          "en": "the items (object)"
+        },
+        "example": {
+          "text": "Ürünleri içine koyayım, gerekirse kapıya kadar taşımanıza yardım edebilirim.",
+          "translation": {
+            "fa": "کالاها را داخلش بگذارم؛ اگر لازم شد می‌توانم تا در برای حملش کمک کنم.",
+            "en": "Let me put the items inside; I can help carry it to the door if needed."
+          }
+        }
+      },
+      {
+        "id": "w048",
+        "text": "içine",
+        "pronunciation": {
+          "faReading": "یچینِ",
+          "ipa": "/itʃine/"
+        },
+        "meaning": {
+          "fa": "داخل آن",
+          "en": "inside it"
+        },
+        "example": {
+          "text": "Ürünleri içine koyayım, gerekirse kapıya kadar taşımanıza yardım edebilirim.",
+          "translation": {
+            "fa": "کالاها را داخلش بگذارم؛ اگر لازم شد می‌توانم تا در برای حملش کمک کنم.",
+            "en": "Let me put the items inside; I can help carry it to the door if needed."
+          }
+        }
+      },
+      {
+        "id": "w049",
+        "text": "koyayım",
+        "pronunciation": {
+          "faReading": "کُیایاِم",
+          "ipa": "/kojajɯm/"
+        },
+        "meaning": {
+          "fa": "بگذارم",
+          "en": "let me put"
+        },
+        "example": {
+          "text": "Ürünleri içine koyayım, gerekirse kapıya kadar taşımanıza yardım edebilirim.",
+          "translation": {
+            "fa": "کالاها را داخلش بگذارم؛ اگر لازم شد می‌توانم تا در برای حملش کمک کنم.",
+            "en": "Let me put the items inside; I can help carry it to the door if needed."
+          }
+        }
+      },
+      {
+        "id": "w050",
+        "text": "gerekirse",
+        "pronunciation": {
+          "faReading": "گِرِکیرسِ",
+          "ipa": "/ɡeɾekiɾse/"
+        },
+        "meaning": {
+          "fa": "اگر لازم شد",
+          "en": "if needed"
+        },
+        "example": {
+          "text": "Ürünleri içine koyayım, gerekirse kapıya kadar taşımanıza yardım edebilirim.",
+          "translation": {
+            "fa": "کالاها را داخلش بگذارم؛ اگر لازم شد می‌توانم تا در برای حملش کمک کنم.",
+            "en": "Let me put the items inside; I can help carry it to the door if needed."
+          }
+        }
+      },
+      {
+        "id": "w051",
+        "text": "kapıya",
+        "pronunciation": {
+          "faReading": "کاپاِیا",
+          "ipa": "/kapɯja/"
+        },
+        "meaning": {
+          "fa": "تا در؛ به در",
+          "en": "to the door"
+        },
+        "example": {
+          "text": "Ürünleri içine koyayım, gerekirse kapıya kadar taşımanıza yardım edebilirim.",
+          "translation": {
+            "fa": "کالاها را داخلش بگذارم؛ اگر لازم شد می‌توانم تا در برای حملش کمک کنم.",
+            "en": "Let me put the items inside; I can help carry it to the door if needed."
+          }
+        }
+      },
+      {
+        "id": "w052",
+        "text": "kadar",
+        "pronunciation": {
+          "faReading": "کادار",
+          "ipa": "/kadaɾ/"
+        },
+        "meaning": {
+          "fa": "تا؛ در ne kadar: چقدر",
+          "en": "up to; with ne: how much or how long"
+        },
+        "example": {
+          "text": "Ürünleri içine koyayım, gerekirse kapıya kadar taşımanıza yardım edebilirim.",
+          "translation": {
+            "fa": "کالاها را داخلش بگذارم؛ اگر لازم شد می‌توانم تا در برای حملش کمک کنم.",
+            "en": "Let me put the items inside; I can help carry it to the door if needed."
+          }
+        }
+      },
+      {
+        "id": "w053",
+        "text": "taşımanıza",
+        "pronunciation": {
+          "faReading": "تاشاِماناِزا",
+          "ipa": "/taʃɯmanɯza/"
+        },
+        "meaning": {
+          "fa": "به حمل‌کردن شما؛ برای کمک در حمل",
+          "en": "your carrying (dative)"
+        },
+        "example": {
+          "text": "Ürünleri içine koyayım, gerekirse kapıya kadar taşımanıza yardım edebilirim.",
+          "translation": {
+            "fa": "کالاها را داخلش بگذارم؛ اگر لازم شد می‌توانم تا در برای حملش کمک کنم.",
+            "en": "Let me put the items inside; I can help carry it to the door if needed."
+          }
+        }
+      },
+      {
+        "id": "w054",
+        "text": "yardım",
+        "pronunciation": {
+          "faReading": "یارداِم",
+          "ipa": "/jaɾdɯm/"
+        },
+        "meaning": {
+          "fa": "کمک",
+          "en": "help"
+        },
+        "example": {
+          "text": "Ürünleri içine koyayım, gerekirse kapıya kadar taşımanıza yardım edebilirim.",
+          "translation": {
+            "fa": "کالاها را داخلش بگذارم؛ اگر لازم شد می‌توانم تا در برای حملش کمک کنم.",
+            "en": "Let me put the items inside; I can help carry it to the door if needed."
+          }
+        }
+      },
+      {
+        "id": "w055",
+        "text": "edebilirim",
+        "pronunciation": {
+          "faReading": "اِدِبیلیریم",
+          "ipa": "/edebiliɾim/"
+        },
+        "meaning": {
+          "fa": "می‌توانم انجام دهم؛ در کمک‌کردن",
+          "en": "I can do (as part of helping)"
+        },
+        "example": {
+          "text": "Ürünleri içine koyayım, gerekirse kapıya kadar taşımanıza yardım edebilirim.",
+          "translation": {
+            "fa": "کالاها را داخلش بگذارم؛ اگر لازم شد می‌توانم تا در برای حملش کمک کنم.",
+            "en": "Let me put the items inside; I can help carry it to the door if needed."
+          }
+        }
+      },
+      {
+        "id": "w056",
+        "text": "naziksiniz",
+        "pronunciation": {
+          "faReading": "نازیکسینیز",
+          "ipa": "/naziksiniz/"
+        },
+        "meaning": {
+          "fa": "لطف دارید؛ مهربانید",
+          "en": "you are kind"
+        },
+        "example": {
+          "text": "Çok naziksiniz, yardımınız için teşekkürler.",
+          "translation": {
+            "fa": "خیلی لطف دارید؛ ممنون از کمکتان.",
+            "en": "That is very kind; thank you for your help."
+          }
+        }
+      },
+      {
+        "id": "w057",
+        "text": "yardımınız",
+        "pronunciation": {
+          "faReading": "یارداِماِناِز",
+          "ipa": "/jaɾdɯmɯnɯz/"
+        },
+        "meaning": {
+          "fa": "کمک شما",
+          "en": "your help"
+        },
+        "example": {
+          "text": "Çok naziksiniz, yardımınız için teşekkürler.",
+          "translation": {
+            "fa": "خیلی لطف دارید؛ ممنون از کمکتان.",
+            "en": "That is very kind; thank you for your help."
+          }
+        }
+      },
+      {
+        "id": "w058",
+        "text": "için",
+        "pronunciation": {
+          "faReading": "یچین",
+          "ipa": "/itʃin/"
+        },
+        "meaning": {
+          "fa": "برای؛ به‌خاطر",
+          "en": "for; because of"
+        },
+        "example": {
+          "text": "Çok naziksiniz, yardımınız için teşekkürler.",
+          "translation": {
+            "fa": "خیلی لطف دارید؛ ممنون از کمکتان.",
+            "en": "That is very kind; thank you for your help."
+          }
+        }
+      },
+      {
+        "id": "w059",
+        "text": "teşekkürler",
+        "pronunciation": {
+          "faReading": "تِشِکّوْرلِر",
+          "ipa": "/teʃekkyɾleɾ/"
+        },
+        "meaning": {
+          "fa": "ممنون",
+          "en": "thanks"
+        },
+        "example": {
+          "text": "Çok naziksiniz, yardımınız için teşekkürler.",
+          "translation": {
+            "fa": "خیلی لطف دارید؛ ممنون از کمکتان.",
+            "en": "That is very kind; thank you for your help."
+          }
+        }
+      },
+      {
+        "id": "w060",
+        "text": "rica",
+        "pronunciation": {
+          "faReading": "ریجا",
+          "ipa": "/ɾidʒaː/"
+        },
+        "meaning": {
+          "fa": "درخواست؛ در پاسخ تشکر",
+          "en": "request (in a polite exchange)"
+        },
+        "example": {
+          "text": "Rica ederim, iyi günler.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ روز خوبی داشته باشید.",
+            "en": "You are welcome; have a good day."
+          }
+        }
+      },
+      {
+        "id": "w061",
+        "text": "ederim",
+        "pronunciation": {
+          "faReading": "اِدِریم",
+          "ipa": "/edeɾim/"
+        },
+        "meaning": {
+          "fa": "می‌کنم؛ در تشکر یا پاسخ آن",
+          "en": "I do (in thanking or responding)"
+        },
+        "example": {
+          "text": "Rica ederim, iyi günler.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ روز خوبی داشته باشید.",
+            "en": "You are welcome; have a good day."
+          }
+        }
+      },
+      {
+        "id": "w062",
+        "text": "iyi",
+        "pronunciation": {
+          "faReading": "ای‌یی",
+          "ipa": "/iji/"
+        },
+        "meaning": {
+          "fa": "خوب",
+          "en": "good"
+        },
+        "example": {
+          "text": "Rica ederim, iyi günler.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ روز خوبی داشته باشید.",
+            "en": "You are welcome; have a good day."
+          }
+        }
+      },
+      {
+        "id": "w063",
+        "text": "günler",
+        "pronunciation": {
+          "faReading": "گوْنلِر",
+          "ipa": "/ɡynleɾ/"
+        },
+        "meaning": {
+          "fa": "روزها؛ در احوالپرسی",
+          "en": "days (in a greeting)"
+        },
+        "example": {
+          "text": "Rica ederim, iyi günler.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ روز خوبی داشته باشید.",
+            "en": "You are welcome; have a good day."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "ساک خودم",
+          "en": "My own bag"
+        },
+        "explanation": {
+          "fa": "kendi بر مالِ خودبودن و -m مالکیت من را تأکید می‌کنند؛ -ı مفعول است. پرسش وجود کیسه را در برابر آوردن ساک شخصی قرار می‌دهد.",
+          "en": "Kendi emphasizes own and -m marks my, while -ı marks object. The question contrasts available bags with bringing a personal bag."
+        },
+        "example": {
+          "text": "Poşetiniz var mı, yoksa kendi çantamı mı getirmeliyim?",
+          "translation": {
+            "fa": "کیسه دارید یا باید ساک خودم را بیاورم؟",
+            "en": "Do you have bags, or should I bring my own?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: kendi + اسم ملکی مفعولی",
+          "en": "Use: kendi + اسم ملکی مفعولی"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "kendi çantamı"
+                },
+                {
+                  "text": "kendi + اسم ملکی مفعولی"
+                },
+                {
+                  "fa": "ساک خودم را",
+                  "en": "My own bag (object)"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "دامنهٔ سیاست فروشگاه",
+          "en": "Scoping a store policy"
+        },
+        "explanation": {
+          "fa": "رایگان‌بودن ساک پارچه‌ای به همین فروشگاه در داستان محدود است. ücretli و ücretsiz متضادند و هزینه یا قانونِ همهٔ کشورها گفته نشده.",
+          "en": "Free cloth bags are scoped to this fictional store. Ücretli and ücretsiz are opposites; no universal price or national law is asserted."
+        },
+        "example": {
+          "text": "İkisi de mümkün, bu mağazada bez çantalar ücretsiz, plastik poşetler ücretli.",
+          "translation": {
+            "fa": "هر دو ممکن است؛ در این فروشگاه ساک‌های پارچه‌ای رایگان و کیسه‌های پلاستیکی پولی‌اند.",
+            "en": "Either is possible; at this store cloth bags are free and plastic bags cost extra."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: bu + مکان -da",
+          "en": "Use: bu + مکان -da"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "bu mağazada"
+                },
+                {
+                  "text": "bu + مکان -da"
+                },
+                {
+                  "fa": "در این فروشگاه",
+                  "en": "At this store"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "قابلیت استفادهٔ دوباره",
+          "en": "Ability to reuse"
+        },
+        "explanation": {
+          "fa": "این تواناییِ استفادهٔ دوباره است، نه تضمین کلیِ برتری زیست‌محیطی هر کیسه. انتخاب سارا ساک پارچه‌ای است، نه کیسهٔ پلاستیکی.",
+          "en": "This is an ability to reuse, not a universal environmental comparison of all bags. Sara chooses cloth, not plastic."
+        },
+        "example": {
+          "text": "O zaman bez çanta alayım, tekrar kullanabilirim.",
+          "translation": {
+            "fa": "پس ساک پارچه‌ای می‌گیرم؛ می‌توانم دوباره از آن استفاده کنم.",
+            "en": "Then I will take a cloth bag; I can reuse it."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: قید + توانایی -abilirim",
+          "en": "Use: قید + توانایی -abilirim"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "tekrar kullanabilirim"
+                },
+                {
+                  "text": "قید + توانایی -abilirim"
+                },
+                {
+                  "fa": "می‌توانم دوباره استفاده کنم",
+                  "en": "I can reuse it"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "درخواست اندازهٔ بزرگ‌تر",
+          "en": "Requesting a larger size"
+        },
+        "explanation": {
+          "fa": "daha مقایسهٔ اندازه را می‌دهد. علت در ادامه خرید کالای زیاد است؛ زیادبودن خرید با کم‌بودنِ کالاها اشتباه نمی‌شود.",
+          "en": "Daha makes the size comparative. The following clause explains she bought many items, not a small amount."
+        },
+        "example": {
+          "text": "Daha büyük bir çantanız var mı? Bugün çok ürün aldım.",
+          "translation": {
+            "fa": "ساک بزرگ‌تری دارید؟ امروز کالای زیادی خریده‌ام.",
+            "en": "Do you have a larger bag? I bought a lot today."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: daha + صفت + اسم ملکی",
+          "en": "Use: daha + صفت + اسم ملکی"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Daha büyük bir çantanız"
+                },
+                {
+                  "text": "daha + صفت + اسم ملکی"
+                },
+                {
+                  "fa": "ساک بزرگ‌تری دارید؟",
+                  "en": "Do you have a larger bag?"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "جاگرفتن همه در ساک",
+          "en": "Everything fits in the bag"
+        },
+        "explanation": {
+          "fa": "hepsi همهٔ خریدهاست و buna به ساک بزرگ اشاره دارد. sığar جای کافی را بیان می‌کند؛ هنوز حمل تا در انجام نشده.",
+          "en": "Hepsi refers to all purchases and buna to the large bag. Sığar indicates capacity; carrying to the door has not happened yet."
+        },
+        "example": {
+          "text": "Güzel, hepsi buna sığar.",
+          "translation": {
+            "fa": "خوب است؛ همه‌اش در این جا می‌شود.",
+            "en": "Good; everything will fit in this one."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: فاعل + مکمل جهتی + sığmak",
+          "en": "Use: فاعل + مکمل جهتی + sığmak"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "hepsi buna sığar"
+                },
+                {
+                  "text": "فاعل + مکمل جهتی + sığmak"
+                },
+                {
+                  "fa": "همه‌اش در این جا می‌شود",
+                  "en": "Everything will fit in this one"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g06",
+        "title": {
+          "fa": "کمک مشروط تا در",
+          "en": "Conditional help to the door"
+        },
+        "explanation": {
+          "fa": "gerekirse شرط است و kadar حد مسیرِ کمک را مشخص می‌کند. edebilirim پیشنهاد کمک است، نه گزارش حمل انجام‌شده.",
+          "en": "Gerekirse sets a condition and kadar bounds the route. Edebilirim offers help rather than reporting completed carrying."
+        },
+        "example": {
+          "text": "Ürünleri içine koyayım, gerekirse kapıya kadar taşımanıza yardım edebilirim.",
+          "translation": {
+            "fa": "کالاها را داخلش بگذارم؛ اگر لازم شد می‌توانم تا در برای حملش کمک کنم.",
+            "en": "Let me put the items inside; I can help carry it to the door if needed."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: شرط + مقصد + kadar",
+          "en": "Use: شرط + مقصد + kadar"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "gerekirse kapıya kadar"
+                },
+                {
+                  "text": "شرط + مقصد + kadar"
+                },
+                {
+                  "fa": "اگر لازم شد تا در",
+                  "en": "To the door if needed"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "kendi çantamı mı getirmeliyim",
+        "pronunciation": {
+          "faReading": "کِندی چانتاماِ ماِ گِتیرمِلیییم",
+          "ipa": "/kendi tʃantamɯ mɯ ɡetiɾmelijim/"
+        },
+        "meaning": {
+          "fa": "باید ساک خودم را بیاورم؟",
+          "en": "Should I bring my own bag?"
+        },
+        "context": {
+          "fa": "پرسش دربارهٔ ساک شخصی.",
+          "en": "Asks about a personal bag."
+        },
+        "example": {
+          "text": "Poşetiniz var mı, yoksa kendi çantamı mı getirmeliyim?",
+          "translation": {
+            "fa": "کیسه دارید یا باید ساک خودم را بیاورم؟",
+            "en": "Do you have bags, or should I bring my own?"
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "bu mağazada bez çantalar ücretsiz",
+        "pronunciation": {
+          "faReading": "بو ما:زادا بِز چانتالار وْجرِتسیز",
+          "ipa": "/bu maːzada bez tʃantalaɾ ydʒɾetsiz/"
+        },
+        "meaning": {
+          "fa": "در این فروشگاه ساک پارچه‌ای رایگان است",
+          "en": "Cloth bags are free at this store"
+        },
+        "context": {
+          "fa": "سیاست همین فروشگاه فرضی.",
+          "en": "This fictional store’s policy."
+        },
+        "example": {
+          "text": "İkisi de mümkün, bu mağazada bez çantalar ücretsiz, plastik poşetler ücretli.",
+          "translation": {
+            "fa": "هر دو ممکن است؛ در این فروشگاه ساک‌های پارچه‌ای رایگان و کیسه‌های پلاستیکی پولی‌اند.",
+            "en": "Either is possible; at this store cloth bags are free and plastic bags cost extra."
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "tekrar kullanabilirim",
+        "pronunciation": {
+          "faReading": "تِکرار کوللانابیلیریم",
+          "ipa": "/tekɾaɾ kullanabiliɾim/"
+        },
+        "meaning": {
+          "fa": "می‌توانم دوباره استفاده کنم",
+          "en": "I can reuse it"
+        },
+        "context": {
+          "fa": "قابلیت استفادهٔ دوباره.",
+          "en": "An ability to reuse."
+        },
+        "example": {
+          "text": "O zaman bez çanta alayım, tekrar kullanabilirim.",
+          "translation": {
+            "fa": "پس ساک پارچه‌ای می‌گیرم؛ می‌توانم دوباره از آن استفاده کنم.",
+            "en": "Then I will take a cloth bag; I can reuse it."
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "Daha büyük bir çantanız var mı",
+        "pronunciation": {
+          "faReading": "داها بوْیوْک بیر چانتاناِز وار ماِ",
+          "ipa": "/daha byjyk biɾ tʃantanɯz vaɾ mɯ/"
+        },
+        "meaning": {
+          "fa": "ساک بزرگ‌تری دارید؟",
+          "en": "Do you have a larger bag?"
+        },
+        "context": {
+          "fa": "نیاز به ظرفیت بیشتر.",
+          "en": "Requests more capacity."
+        },
+        "example": {
+          "text": "Daha büyük bir çantanız var mı? Bugün çok ürün aldım.",
+          "translation": {
+            "fa": "ساک بزرگ‌تری دارید؟ امروز کالای زیادی خریده‌ام.",
+            "en": "Do you have a larger bag? I bought a lot today."
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "hepsi buna sığar",
+        "pronunciation": {
+          "faReading": "هِپسی بونا ساِار",
+          "ipa": "/hepsi buna sɯaɾ/"
+        },
+        "meaning": {
+          "fa": "همه‌اش در این جا می‌شود",
+          "en": "Everything will fit in this one"
+        },
+        "context": {
+          "fa": "اشاره به ساک بزرگ.",
+          "en": "Refers to the large bag."
+        },
+        "example": {
+          "text": "Güzel, hepsi buna sığar.",
+          "translation": {
+            "fa": "خوب است؛ همه‌اش در این جا می‌شود.",
+            "en": "Good; everything will fit in this one."
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "kapıya kadar",
+        "pronunciation": {
+          "faReading": "کاپاِیا کادار",
+          "ipa": "/kapɯja kadaɾ/"
+        },
+        "meaning": {
+          "fa": "تا در",
+          "en": "To the door"
+        },
+        "context": {
+          "fa": "حد مسیر کمک پیشنهادی.",
+          "en": "The extent of the offered help."
+        },
+        "example": {
+          "text": "Ürünleri içine koyayım, gerekirse kapıya kadar taşımanıza yardım edebilirim.",
+          "translation": {
+            "fa": "کالاها را داخلش بگذارم؛ اگر لازم شد می‌توانم تا در برای حملش کمک کنم.",
+            "en": "Let me put the items inside; I can help carry it to the door if needed."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "سارا چه نوع کیسه‌ای می‌گیرد؟",
+          "en": "What bag does Sara choose?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "هیچ کیسه‌ای نمی‌گیرد",
+              "en": "No bag"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "ساک پارچه‌ای بزرگ",
+              "en": "A large cloth bag"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "پلاستیکی کوچک",
+              "en": "A small plastic bag"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "ابتدا پارچه‌ای انتخاب می‌کند و سپس اندازهٔ بزرگ‌تر می‌خواهد.",
+          "en": "She first chooses cloth, then requests a larger size."
+        },
+        "evidenceTurnIds": [
+          "t03",
+          "t05",
+          "t06",
+          "t07"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "در همین فروشگاه هزینهٔ کیسه‌ها چگونه است؟",
+          "en": "What are the bag charges at this store?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "هر دو همیشه در همه‌جا رایگان",
+              "en": "Both always free everywhere"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "فقط بزرگ پولی",
+              "en": "Only the large bag chargeable"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "پارچه‌ای رایگان؛ پلاستیکی پولی",
+              "en": "Cloth free; plastic chargeable"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "bu mağazada دامنهٔ سیاست را همین فروشگاه می‌کند و بزرگ هم رایگان است.",
+          "en": "Bu mağazada scopes the policy to this store; large is free too."
+        },
+        "evidenceTurnIds": [
+          "t02",
+          "t06"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "چرا اندازهٔ بزرگ‌تر می‌خواهد؟",
+          "en": "Why does she request a larger size?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "امروز کالای زیادی خریده",
+              "en": "She bought many items today"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "فقط یک کالای کوچک دارد",
+              "en": "She has only one small item"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "برای رزرو نان هفتهٔ بعد",
+              "en": "To reserve next week’s bread"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "çok ürün aldım خرید زیاد را صریح می‌گوید.",
+          "en": "Çok ürün aldım explicitly states a large purchase."
+        },
+        "evidenceTurnIds": [
+          "t05"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "کمک پیشنهادی تا کجاست؟",
+          "en": "How far does the offered help extend?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "تا فرودگاه",
+              "en": "To the airport"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "در صورت نیاز تا در",
+              "en": "To the door if needed"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "حتماً تا خانه",
+              "en": "Definitely to her home"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "gerekirse شرط و kapıya kadar حد مسیر است.",
+          "en": "Gerekirse is conditional and kapıya kadar sets the limit."
+        },
+        "evidenceTurnIds": [
+          "t08"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "استفادهٔ دوباره چه جایگاهی دارد؟",
+          "en": "What is said about reuse?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "تضمین علمیِ برتری هر کیسه اعلام می‌شود",
+              "en": "A scientific guarantee about every bag is declared"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "استفادهٔ دوباره ممنوع است",
+              "en": "Reuse is forbidden"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "سارا می‌گوید می‌تواند ساک را دوباره استفاده کند",
+              "en": "Sara says she can reuse the bag"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "kullanabilirim توانایی شخصی است، نه ادعای قطعی دربارهٔ اثر همهٔ کیسه‌ها.",
+          "en": "Kullanabilirim is personal ability, not a categorical claim about every bag’s impact."
+        },
+        "evidenceTurnIds": [
+          "t03"
+        ]
+      }
+    ]
+  }
+}

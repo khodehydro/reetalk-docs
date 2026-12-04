@@ -1,0 +1,2201 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "tr-t06-s04",
+  "categoryId": "grocery-and-daily-shopping",
+  "targetLanguage": "tr",
+  "locale": "tr-TR",
+  "level": "A1",
+  "title": {
+    "fa": "نان تازه صبح",
+    "en": "Fresh Bread in the Morning"
+  },
+  "objective": {
+    "fa": "نوع و تعداد نان، جمع هزینه و ساعت شروع پخت را بفهم.",
+    "en": "Understand bread types, quantities, total, and baking start time."
+  },
+  "speakers": [
+    {
+      "id": "reza",
+      "name": "Reza",
+      "gender": "man"
+    },
+    {
+      "id": "baker",
+      "name": "Baker",
+      "gender": "woman"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "reza",
+      "text": "Kahvaltı için taze ekmek istiyorum, neler var?",
+      "translation": {
+        "fa": "برای صبحانه نان تازه می‌خواهم؛ چه دارید؟",
+        "en": "I would like fresh bread for breakfast; what do you have?"
+      },
+      "tokens": [
+        {
+          "surface": "Kahvaltı",
+          "gloss": {
+            "fa": "صبحانه",
+            "en": "breakfast"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "taze",
+          "gloss": {
+            "fa": "تازه",
+            "en": "fresh"
+          }
+        },
+        {
+          "surface": "ekmek",
+          "gloss": {
+            "fa": "نان",
+            "en": "bread"
+          }
+        },
+        {
+          "surface": "istiyorum,",
+          "gloss": {
+            "fa": "می‌خواهم",
+            "en": "I want"
+          }
+        },
+        {
+          "surface": "neler",
+          "gloss": {
+            "fa": "چه چیزهایی",
+            "en": "what things"
+          }
+        },
+        {
+          "surface": "var?",
+          "gloss": {
+            "fa": "هست؛ وجود دارد",
+            "en": "there is; have"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "baker",
+      "text": "Fırından yeni çıkan sıcak ekmeklerimiz ve baget var.",
+      "translation": {
+        "fa": "نان گرم تازه‌ازفر‌درآمده و باگت داریم.",
+        "en": "We have warm loaves fresh from the oven and baguettes."
+      },
+      "tokens": [
+        {
+          "surface": "Fırından",
+          "gloss": {
+            "fa": "از فر",
+            "en": "from the oven"
+          }
+        },
+        {
+          "surface": "yeni",
+          "gloss": {
+            "fa": "تازه؛ همین الان",
+            "en": "freshly; just"
+          }
+        },
+        {
+          "surface": "çıkan",
+          "gloss": {
+            "fa": "که بیرون آمده",
+            "en": "coming out; fresh out (of oven)"
+          }
+        },
+        {
+          "surface": "sıcak",
+          "gloss": {
+            "fa": "گرم؛ صمیمانه",
+            "en": "warm"
+          }
+        },
+        {
+          "surface": "ekmeklerimiz",
+          "gloss": {
+            "fa": "نان‌های ما",
+            "en": "our loaves"
+          }
+        },
+        {
+          "surface": "ve",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "baget",
+          "gloss": {
+            "fa": "باگت",
+            "en": "baguette"
+          }
+        },
+        {
+          "surface": "var.",
+          "gloss": {
+            "fa": "هست؛ وجود دارد",
+            "en": "there is; have"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "reza",
+      "text": "Çok güzel kokuyor, bir ekmek ne kadar?",
+      "translation": {
+        "fa": "بوی خیلی خوبی می‌دهد؛ یک نان چقدر است؟",
+        "en": "It smells lovely; how much is a loaf?"
+      },
+      "tokens": [
+        {
+          "surface": "Çok",
+          "gloss": {
+            "fa": "خیلی",
+            "en": "very; much"
+          }
+        },
+        {
+          "surface": "güzel",
+          "gloss": {
+            "fa": "خوب؛ خوشایند",
+            "en": "nice; pleasant"
+          }
+        },
+        {
+          "surface": "kokuyor,",
+          "gloss": {
+            "fa": "بو می‌دهد",
+            "en": "smells"
+          }
+        },
+        {
+          "surface": "bir",
+          "gloss": {
+            "fa": "یک",
+            "en": "a; one"
+          }
+        },
+        {
+          "surface": "ekmek",
+          "gloss": {
+            "fa": "نان",
+            "en": "bread"
+          }
+        },
+        {
+          "surface": "ne",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "kadar?",
+          "gloss": {
+            "fa": "تا؛ در ne kadar: چقدر",
+            "en": "up to; with ne: how much or how long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "baker",
+      "text": "Bir ekmek bir avro, baget bir buçuk avro.",
+      "translation": {
+        "fa": "یک نان یک یورو و باگت یک‌ونیم یورو.",
+        "en": "A loaf is one euro; a baguette is one euro fifty."
+      },
+      "tokens": [
+        {
+          "surface": "Bir",
+          "gloss": {
+            "fa": "یک",
+            "en": "a; one"
+          }
+        },
+        {
+          "surface": "ekmek",
+          "gloss": {
+            "fa": "نان",
+            "en": "bread"
+          }
+        },
+        {
+          "surface": "bir",
+          "gloss": {
+            "fa": "یک",
+            "en": "a; one"
+          }
+        },
+        {
+          "surface": "avro,",
+          "gloss": {
+            "fa": "یورو",
+            "en": "euros"
+          }
+        },
+        {
+          "surface": "baget",
+          "gloss": {
+            "fa": "باگت",
+            "en": "baguette"
+          }
+        },
+        {
+          "surface": "bir",
+          "gloss": {
+            "fa": "یک",
+            "en": "a; one"
+          }
+        },
+        {
+          "surface": "buçuk",
+          "gloss": {
+            "fa": "نیم",
+            "en": "half"
+          }
+        },
+        {
+          "surface": "avro.",
+          "gloss": {
+            "fa": "یورو",
+            "en": "euros"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "reza",
+      "text": "Sıcak ekmekten iki tane alayım, lütfen.",
+      "translation": {
+        "fa": "از نان گرم دو تا می‌گیرم لطفاً.",
+        "en": "I will have two of the warm loaves, please."
+      },
+      "tokens": [
+        {
+          "surface": "Sıcak",
+          "gloss": {
+            "fa": "گرم؛ صمیمانه",
+            "en": "warm"
+          }
+        },
+        {
+          "surface": "ekmekten",
+          "gloss": {
+            "fa": "از نان",
+            "en": "of the bread; of the loaves"
+          }
+        },
+        {
+          "surface": "iki",
+          "gloss": {
+            "fa": "دو",
+            "en": "two"
+          }
+        },
+        {
+          "surface": "tane",
+          "gloss": {
+            "fa": "عدد؛ واحد شمارش",
+            "en": "item; counting unit"
+          }
+        },
+        {
+          "surface": "alayım,",
+          "gloss": {
+            "fa": "بگیرم؛ انتخاب کنم",
+            "en": "let me have"
+          }
+        },
+        {
+          "surface": "lütfen.",
+          "gloss": {
+            "fa": "لطفاً",
+            "en": "please"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "baker",
+      "text": "Tabii, kâğıda sarayım, toplam iki avro.",
+      "translation": {
+        "fa": "البته؛ در کاغذ بپیچم؛ جمعاً دو یورو.",
+        "en": "Of course; let me wrap them in paper; that is two euros in total."
+      },
+      "tokens": [
+        {
+          "surface": "Tabii,",
+          "gloss": {
+            "fa": "البته",
+            "en": "of course"
+          }
+        },
+        {
+          "surface": "kâğıda",
+          "gloss": {
+            "fa": "در کاغذ؛ به کاغذ",
+            "en": "in paper (with wrap)"
+          }
+        },
+        {
+          "surface": "sarayım,",
+          "gloss": {
+            "fa": "بپیچم",
+            "en": "let me wrap"
+          }
+        },
+        {
+          "surface": "toplam",
+          "gloss": {
+            "fa": "کل؛ مجموع",
+            "en": "total"
+          }
+        },
+        {
+          "surface": "iki",
+          "gloss": {
+            "fa": "دو",
+            "en": "two"
+          }
+        },
+        {
+          "surface": "avro.",
+          "gloss": {
+            "fa": "یورو",
+            "en": "euros"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "reza",
+      "text": "Ekmekleri her sabah mı pişiriyorsunuz?",
+      "translation": {
+        "fa": "نان‌ها را هر صبح می‌پزید؟",
+        "en": "Do you bake the bread every morning?"
+      },
+      "tokens": [
+        {
+          "surface": "Ekmekleri",
+          "gloss": {
+            "fa": "نان‌ها را",
+            "en": "the loaves (object)"
+          }
+        },
+        {
+          "surface": "her",
+          "gloss": {
+            "fa": "هر",
+            "en": "every"
+          }
+        },
+        {
+          "surface": "sabah",
+          "gloss": {
+            "fa": "صبح",
+            "en": "morning"
+          }
+        },
+        {
+          "surface": "mı",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        },
+        {
+          "surface": "pişiriyorsunuz?",
+          "gloss": {
+            "fa": "می‌پزید",
+            "en": "you bake; you cook (polite)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "baker",
+      "text": "Evet, sabah dörtte başlıyoruz.",
+      "translation": {
+        "fa": "بله؛ ساعت چهار صبح شروع می‌کنیم.",
+        "en": "Yes; we start at four in the morning."
+      },
+      "tokens": [
+        {
+          "surface": "Evet,",
+          "gloss": {
+            "fa": "بله",
+            "en": "yes"
+          }
+        },
+        {
+          "surface": "sabah",
+          "gloss": {
+            "fa": "صبح",
+            "en": "morning"
+          }
+        },
+        {
+          "surface": "dörtte",
+          "gloss": {
+            "fa": "ساعت چهار",
+            "en": "at four o’clock"
+          }
+        },
+        {
+          "surface": "başlıyoruz.",
+          "gloss": {
+            "fa": "شروع می‌کنیم",
+            "en": "we start"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "reza",
+      "text": "Teşekkürler, bundan sonra sabahları uğramaya çalışacağım.",
+      "translation": {
+        "fa": "ممنون؛ از این به بعد سعی می‌کنم صبح‌ها سر بزنم.",
+        "en": "Thank you; I will try to stop by in the mornings from now on."
+      },
+      "tokens": [
+        {
+          "surface": "Teşekkürler,",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        },
+        {
+          "surface": "bundan",
+          "gloss": {
+            "fa": "از این؛ با sonra: از این به بعد",
+            "en": "from this; with sonra: from now on"
+          }
+        },
+        {
+          "surface": "sonra",
+          "gloss": {
+            "fa": "پس از",
+            "en": "after"
+          }
+        },
+        {
+          "surface": "sabahları",
+          "gloss": {
+            "fa": "صبح‌ها",
+            "en": "in the mornings"
+          }
+        },
+        {
+          "surface": "uğramaya",
+          "gloss": {
+            "fa": "به سرزدن؛ برای سرزدن",
+            "en": "to stop by"
+          }
+        },
+        {
+          "surface": "çalışacağım.",
+          "gloss": {
+            "fa": "تلاش خواهم کرد",
+            "en": "I will try"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "baker",
+      "text": "Rica ederim, isterseniz önceden arayıp ekmek ayırtabilirsiniz.",
+      "translation": {
+        "fa": "خواهش می‌کنم؛ اگر بخواهید می‌توانید از قبل زنگ بزنید و نان کنار بگذارید.",
+        "en": "You are welcome; you can call ahead and reserve bread if you wish."
+      },
+      "tokens": [
+        {
+          "surface": "Rica",
+          "gloss": {
+            "fa": "درخواست؛ در پاسخ تشکر",
+            "en": "request (in a polite exchange)"
+          }
+        },
+        {
+          "surface": "ederim,",
+          "gloss": {
+            "fa": "می‌کنم؛ در تشکر یا پاسخ آن",
+            "en": "I do (in thanking or responding)"
+          }
+        },
+        {
+          "surface": "isterseniz",
+          "gloss": {
+            "fa": "اگر بخواهید",
+            "en": "if you would like"
+          }
+        },
+        {
+          "surface": "önceden",
+          "gloss": {
+            "fa": "از قبل",
+            "en": "beforehand"
+          }
+        },
+        {
+          "surface": "arayıp",
+          "gloss": {
+            "fa": "زنگ زده و",
+            "en": "calling and then"
+          }
+        },
+        {
+          "surface": "ekmek",
+          "gloss": {
+            "fa": "نان",
+            "en": "bread"
+          }
+        },
+        {
+          "surface": "ayırtabilirsiniz.",
+          "gloss": {
+            "fa": "می‌توانید رزرو کنید؛ کنار بگذارید",
+            "en": "you can reserve"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "kahvaltı",
+        "pronunciation": {
+          "faReading": "کاهوالتاِ",
+          "ipa": "/kahvaltɯ/"
+        },
+        "meaning": {
+          "fa": "صبحانه",
+          "en": "breakfast"
+        },
+        "example": {
+          "text": "Kahvaltı için taze ekmek istiyorum, neler var?",
+          "translation": {
+            "fa": "برای صبحانه نان تازه می‌خواهم؛ چه دارید؟",
+            "en": "I would like fresh bread for breakfast; what do you have?"
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "için",
+        "pronunciation": {
+          "faReading": "یچین",
+          "ipa": "/itʃin/"
+        },
+        "meaning": {
+          "fa": "برای؛ به‌خاطر",
+          "en": "for; because of"
+        },
+        "example": {
+          "text": "Kahvaltı için taze ekmek istiyorum, neler var?",
+          "translation": {
+            "fa": "برای صبحانه نان تازه می‌خواهم؛ چه دارید؟",
+            "en": "I would like fresh bread for breakfast; what do you have?"
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "taze",
+        "pronunciation": {
+          "faReading": "تازِ",
+          "ipa": "/taze/"
+        },
+        "meaning": {
+          "fa": "تازه",
+          "en": "fresh"
+        },
+        "example": {
+          "text": "Kahvaltı için taze ekmek istiyorum, neler var?",
+          "translation": {
+            "fa": "برای صبحانه نان تازه می‌خواهم؛ چه دارید؟",
+            "en": "I would like fresh bread for breakfast; what do you have?"
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "ekmek",
+        "pronunciation": {
+          "faReading": "اِکمِک",
+          "ipa": "/ekmek/"
+        },
+        "meaning": {
+          "fa": "نان",
+          "en": "bread"
+        },
+        "example": {
+          "text": "Kahvaltı için taze ekmek istiyorum, neler var?",
+          "translation": {
+            "fa": "برای صبحانه نان تازه می‌خواهم؛ چه دارید؟",
+            "en": "I would like fresh bread for breakfast; what do you have?"
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "istiyorum",
+        "pronunciation": {
+          "faReading": "یستییُروم",
+          "ipa": "/istijoɾum/"
+        },
+        "meaning": {
+          "fa": "می‌خواهم",
+          "en": "I want"
+        },
+        "example": {
+          "text": "Kahvaltı için taze ekmek istiyorum, neler var?",
+          "translation": {
+            "fa": "برای صبحانه نان تازه می‌خواهم؛ چه دارید؟",
+            "en": "I would like fresh bread for breakfast; what do you have?"
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "neler",
+        "pronunciation": {
+          "faReading": "نِلِر",
+          "ipa": "/neleɾ/"
+        },
+        "meaning": {
+          "fa": "چه چیزهایی",
+          "en": "what things"
+        },
+        "example": {
+          "text": "Kahvaltı için taze ekmek istiyorum, neler var?",
+          "translation": {
+            "fa": "برای صبحانه نان تازه می‌خواهم؛ چه دارید؟",
+            "en": "I would like fresh bread for breakfast; what do you have?"
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "var",
+        "pronunciation": {
+          "faReading": "وار",
+          "ipa": "/vaɾ/"
+        },
+        "meaning": {
+          "fa": "هست؛ وجود دارد",
+          "en": "there is; have"
+        },
+        "example": {
+          "text": "Kahvaltı için taze ekmek istiyorum, neler var?",
+          "translation": {
+            "fa": "برای صبحانه نان تازه می‌خواهم؛ چه دارید؟",
+            "en": "I would like fresh bread for breakfast; what do you have?"
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "fırından",
+        "pronunciation": {
+          "faReading": "فاِراِندان",
+          "ipa": "/fɯɾɯndan/"
+        },
+        "meaning": {
+          "fa": "از فر",
+          "en": "from the oven"
+        },
+        "example": {
+          "text": "Fırından yeni çıkan sıcak ekmeklerimiz ve baget var.",
+          "translation": {
+            "fa": "نان گرم تازه‌ازفر‌درآمده و باگت داریم.",
+            "en": "We have warm loaves fresh from the oven and baguettes."
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "yeni",
+        "pronunciation": {
+          "faReading": "یِنی",
+          "ipa": "/jeni/"
+        },
+        "meaning": {
+          "fa": "تازه؛ همین الان",
+          "en": "freshly; just"
+        },
+        "example": {
+          "text": "Fırından yeni çıkan sıcak ekmeklerimiz ve baget var.",
+          "translation": {
+            "fa": "نان گرم تازه‌ازفر‌درآمده و باگت داریم.",
+            "en": "We have warm loaves fresh from the oven and baguettes."
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "çıkan",
+        "pronunciation": {
+          "faReading": "چاِکان",
+          "ipa": "/tʃɯkan/"
+        },
+        "meaning": {
+          "fa": "که بیرون آمده",
+          "en": "coming out; fresh out (of oven)"
+        },
+        "example": {
+          "text": "Fırından yeni çıkan sıcak ekmeklerimiz ve baget var.",
+          "translation": {
+            "fa": "نان گرم تازه‌ازفر‌درآمده و باگت داریم.",
+            "en": "We have warm loaves fresh from the oven and baguettes."
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "sıcak",
+        "pronunciation": {
+          "faReading": "ساِجاک",
+          "ipa": "/sɯdʒak/"
+        },
+        "meaning": {
+          "fa": "گرم؛ صمیمانه",
+          "en": "warm"
+        },
+        "example": {
+          "text": "Fırından yeni çıkan sıcak ekmeklerimiz ve baget var.",
+          "translation": {
+            "fa": "نان گرم تازه‌ازفر‌درآمده و باگت داریم.",
+            "en": "We have warm loaves fresh from the oven and baguettes."
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "ekmeklerimiz",
+        "pronunciation": {
+          "faReading": "اِکمِکلِریمیز",
+          "ipa": "/ekmekleɾimiz/"
+        },
+        "meaning": {
+          "fa": "نان‌های ما",
+          "en": "our loaves"
+        },
+        "example": {
+          "text": "Fırından yeni çıkan sıcak ekmeklerimiz ve baget var.",
+          "translation": {
+            "fa": "نان گرم تازه‌ازفر‌درآمده و باگت داریم.",
+            "en": "We have warm loaves fresh from the oven and baguettes."
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "ve",
+        "pronunciation": {
+          "faReading": "وِ",
+          "ipa": "/ve/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "and"
+        },
+        "example": {
+          "text": "Fırından yeni çıkan sıcak ekmeklerimiz ve baget var.",
+          "translation": {
+            "fa": "نان گرم تازه‌ازفر‌درآمده و باگت داریم.",
+            "en": "We have warm loaves fresh from the oven and baguettes."
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "baget",
+        "pronunciation": {
+          "faReading": "باگِت",
+          "ipa": "/baɡet/"
+        },
+        "meaning": {
+          "fa": "باگت",
+          "en": "baguette"
+        },
+        "example": {
+          "text": "Fırından yeni çıkan sıcak ekmeklerimiz ve baget var.",
+          "translation": {
+            "fa": "نان گرم تازه‌ازفر‌درآمده و باگت داریم.",
+            "en": "We have warm loaves fresh from the oven and baguettes."
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "çok",
+        "pronunciation": {
+          "faReading": "چُک",
+          "ipa": "/tʃok/"
+        },
+        "meaning": {
+          "fa": "خیلی",
+          "en": "very; much"
+        },
+        "example": {
+          "text": "Çok güzel kokuyor, bir ekmek ne kadar?",
+          "translation": {
+            "fa": "بوی خیلی خوبی می‌دهد؛ یک نان چقدر است؟",
+            "en": "It smells lovely; how much is a loaf?"
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "güzel",
+        "pronunciation": {
+          "faReading": "گوْزِل",
+          "ipa": "/ɡyzel/"
+        },
+        "meaning": {
+          "fa": "خوب؛ خوشایند",
+          "en": "nice; pleasant"
+        },
+        "example": {
+          "text": "Çok güzel kokuyor, bir ekmek ne kadar?",
+          "translation": {
+            "fa": "بوی خیلی خوبی می‌دهد؛ یک نان چقدر است؟",
+            "en": "It smells lovely; how much is a loaf?"
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "kokuyor",
+        "pronunciation": {
+          "faReading": "کُکویُر",
+          "ipa": "/kokujoɾ/"
+        },
+        "meaning": {
+          "fa": "بو می‌دهد",
+          "en": "smells"
+        },
+        "example": {
+          "text": "Çok güzel kokuyor, bir ekmek ne kadar?",
+          "translation": {
+            "fa": "بوی خیلی خوبی می‌دهد؛ یک نان چقدر است؟",
+            "en": "It smells lovely; how much is a loaf?"
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "bir",
+        "pronunciation": {
+          "faReading": "بیر",
+          "ipa": "/biɾ/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "a; one"
+        },
+        "example": {
+          "text": "Çok güzel kokuyor, bir ekmek ne kadar?",
+          "translation": {
+            "fa": "بوی خیلی خوبی می‌دهد؛ یک نان چقدر است؟",
+            "en": "It smells lovely; how much is a loaf?"
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "ne",
+        "pronunciation": {
+          "faReading": "نِ",
+          "ipa": "/ne/"
+        },
+        "meaning": {
+          "fa": "چه",
+          "en": "what"
+        },
+        "example": {
+          "text": "Çok güzel kokuyor, bir ekmek ne kadar?",
+          "translation": {
+            "fa": "بوی خیلی خوبی می‌دهد؛ یک نان چقدر است؟",
+            "en": "It smells lovely; how much is a loaf?"
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "kadar",
+        "pronunciation": {
+          "faReading": "کادار",
+          "ipa": "/kadaɾ/"
+        },
+        "meaning": {
+          "fa": "تا؛ در ne kadar: چقدر",
+          "en": "up to; with ne: how much or how long"
+        },
+        "example": {
+          "text": "Çok güzel kokuyor, bir ekmek ne kadar?",
+          "translation": {
+            "fa": "بوی خیلی خوبی می‌دهد؛ یک نان چقدر است؟",
+            "en": "It smells lovely; how much is a loaf?"
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "avro",
+        "pronunciation": {
+          "faReading": "اَورُ",
+          "ipa": "/avɾo/"
+        },
+        "meaning": {
+          "fa": "یورو",
+          "en": "euros"
+        },
+        "example": {
+          "text": "Bir ekmek bir avro, baget bir buçuk avro.",
+          "translation": {
+            "fa": "یک نان یک یورو و باگت یک‌ونیم یورو.",
+            "en": "A loaf is one euro; a baguette is one euro fifty."
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "buçuk",
+        "pronunciation": {
+          "faReading": "بوچوک",
+          "ipa": "/butʃuk/"
+        },
+        "meaning": {
+          "fa": "نیم",
+          "en": "half"
+        },
+        "example": {
+          "text": "Bir ekmek bir avro, baget bir buçuk avro.",
+          "translation": {
+            "fa": "یک نان یک یورو و باگت یک‌ونیم یورو.",
+            "en": "A loaf is one euro; a baguette is one euro fifty."
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "ekmekten",
+        "pronunciation": {
+          "faReading": "اِکمِکتِن",
+          "ipa": "/ekmekten/"
+        },
+        "meaning": {
+          "fa": "از نان",
+          "en": "of the bread; of the loaves"
+        },
+        "example": {
+          "text": "Sıcak ekmekten iki tane alayım, lütfen.",
+          "translation": {
+            "fa": "از نان گرم دو تا می‌گیرم لطفاً.",
+            "en": "I will have two of the warm loaves, please."
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "iki",
+        "pronunciation": {
+          "faReading": "یکی",
+          "ipa": "/iki/"
+        },
+        "meaning": {
+          "fa": "دو",
+          "en": "two"
+        },
+        "example": {
+          "text": "Sıcak ekmekten iki tane alayım, lütfen.",
+          "translation": {
+            "fa": "از نان گرم دو تا می‌گیرم لطفاً.",
+            "en": "I will have two of the warm loaves, please."
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "tane",
+        "pronunciation": {
+          "faReading": "تانِ",
+          "ipa": "/tane/"
+        },
+        "meaning": {
+          "fa": "عدد؛ واحد شمارش",
+          "en": "item; counting unit"
+        },
+        "example": {
+          "text": "Sıcak ekmekten iki tane alayım, lütfen.",
+          "translation": {
+            "fa": "از نان گرم دو تا می‌گیرم لطفاً.",
+            "en": "I will have two of the warm loaves, please."
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "alayım",
+        "pronunciation": {
+          "faReading": "الایاِم",
+          "ipa": "/alajɯm/"
+        },
+        "meaning": {
+          "fa": "بگیرم؛ انتخاب کنم",
+          "en": "let me have"
+        },
+        "example": {
+          "text": "Sıcak ekmekten iki tane alayım, lütfen.",
+          "translation": {
+            "fa": "از نان گرم دو تا می‌گیرم لطفاً.",
+            "en": "I will have two of the warm loaves, please."
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "lütfen",
+        "pronunciation": {
+          "faReading": "لوْتفِن",
+          "ipa": "/lytfen/"
+        },
+        "meaning": {
+          "fa": "لطفاً",
+          "en": "please"
+        },
+        "example": {
+          "text": "Sıcak ekmekten iki tane alayım, lütfen.",
+          "translation": {
+            "fa": "از نان گرم دو تا می‌گیرم لطفاً.",
+            "en": "I will have two of the warm loaves, please."
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "tabii",
+        "pronunciation": {
+          "faReading": "تابیی",
+          "ipa": "/tabii/"
+        },
+        "meaning": {
+          "fa": "البته",
+          "en": "of course"
+        },
+        "example": {
+          "text": "Tabii, kâğıda sarayım, toplam iki avro.",
+          "translation": {
+            "fa": "البته؛ در کاغذ بپیچم؛ جمعاً دو یورو.",
+            "en": "Of course; let me wrap them in paper; that is two euros in total."
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "kâğıda",
+        "pronunciation": {
+          "faReading": "کاآدا",
+          "ipa": "/caːɯda/"
+        },
+        "meaning": {
+          "fa": "در کاغذ؛ به کاغذ",
+          "en": "in paper (with wrap)"
+        },
+        "example": {
+          "text": "Tabii, kâğıda sarayım, toplam iki avro.",
+          "translation": {
+            "fa": "البته؛ در کاغذ بپیچم؛ جمعاً دو یورو.",
+            "en": "Of course; let me wrap them in paper; that is two euros in total."
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "sarayım",
+        "pronunciation": {
+          "faReading": "سارایاِم",
+          "ipa": "/saɾajɯm/"
+        },
+        "meaning": {
+          "fa": "بپیچم",
+          "en": "let me wrap"
+        },
+        "example": {
+          "text": "Tabii, kâğıda sarayım, toplam iki avro.",
+          "translation": {
+            "fa": "البته؛ در کاغذ بپیچم؛ جمعاً دو یورو.",
+            "en": "Of course; let me wrap them in paper; that is two euros in total."
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "toplam",
+        "pronunciation": {
+          "faReading": "تُپلام",
+          "ipa": "/toplam/"
+        },
+        "meaning": {
+          "fa": "کل؛ مجموع",
+          "en": "total"
+        },
+        "example": {
+          "text": "Tabii, kâğıda sarayım, toplam iki avro.",
+          "translation": {
+            "fa": "البته؛ در کاغذ بپیچم؛ جمعاً دو یورو.",
+            "en": "Of course; let me wrap them in paper; that is two euros in total."
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "ekmekleri",
+        "pronunciation": {
+          "faReading": "اِکمِکلِری",
+          "ipa": "/ekmekleɾi/"
+        },
+        "meaning": {
+          "fa": "نان‌ها را",
+          "en": "the loaves (object)"
+        },
+        "example": {
+          "text": "Ekmekleri her sabah mı pişiriyorsunuz?",
+          "translation": {
+            "fa": "نان‌ها را هر صبح می‌پزید؟",
+            "en": "Do you bake the bread every morning?"
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "her",
+        "pronunciation": {
+          "faReading": "هِر",
+          "ipa": "/heɾ/"
+        },
+        "meaning": {
+          "fa": "هر",
+          "en": "every"
+        },
+        "example": {
+          "text": "Ekmekleri her sabah mı pişiriyorsunuz?",
+          "translation": {
+            "fa": "نان‌ها را هر صبح می‌پزید؟",
+            "en": "Do you bake the bread every morning?"
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "sabah",
+        "pronunciation": {
+          "faReading": "ساباه",
+          "ipa": "/sabah/"
+        },
+        "meaning": {
+          "fa": "صبح",
+          "en": "morning"
+        },
+        "example": {
+          "text": "Ekmekleri her sabah mı pişiriyorsunuz?",
+          "translation": {
+            "fa": "نان‌ها را هر صبح می‌پزید؟",
+            "en": "Do you bake the bread every morning?"
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "mı",
+        "pronunciation": {
+          "faReading": "ماِ",
+          "ipa": "/mɯ/"
+        },
+        "meaning": {
+          "fa": "آیا؛ جزء پرسشی",
+          "en": "question particle"
+        },
+        "example": {
+          "text": "Ekmekleri her sabah mı pişiriyorsunuz?",
+          "translation": {
+            "fa": "نان‌ها را هر صبح می‌پزید؟",
+            "en": "Do you bake the bread every morning?"
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "pişiriyorsunuz",
+        "pronunciation": {
+          "faReading": "پیشیرییُرسونوز",
+          "ipa": "/piʃiɾijoɾsunuz/"
+        },
+        "meaning": {
+          "fa": "می‌پزید",
+          "en": "you bake; you cook (polite)"
+        },
+        "example": {
+          "text": "Ekmekleri her sabah mı pişiriyorsunuz?",
+          "translation": {
+            "fa": "نان‌ها را هر صبح می‌پزید؟",
+            "en": "Do you bake the bread every morning?"
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "evet",
+        "pronunciation": {
+          "faReading": "اِوِت",
+          "ipa": "/evet/"
+        },
+        "meaning": {
+          "fa": "بله",
+          "en": "yes"
+        },
+        "example": {
+          "text": "Evet, sabah dörtte başlıyoruz.",
+          "translation": {
+            "fa": "بله؛ ساعت چهار صبح شروع می‌کنیم.",
+            "en": "Yes; we start at four in the morning."
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "dörtte",
+        "pronunciation": {
+          "faReading": "دؤرتتِ",
+          "ipa": "/døɾtte/"
+        },
+        "meaning": {
+          "fa": "ساعت چهار",
+          "en": "at four o’clock"
+        },
+        "example": {
+          "text": "Evet, sabah dörtte başlıyoruz.",
+          "translation": {
+            "fa": "بله؛ ساعت چهار صبح شروع می‌کنیم.",
+            "en": "Yes; we start at four in the morning."
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "başlıyoruz",
+        "pronunciation": {
+          "faReading": "باشلاِیُروز",
+          "ipa": "/baʃlɯjoɾuz/"
+        },
+        "meaning": {
+          "fa": "شروع می‌کنیم",
+          "en": "we start"
+        },
+        "example": {
+          "text": "Evet, sabah dörtte başlıyoruz.",
+          "translation": {
+            "fa": "بله؛ ساعت چهار صبح شروع می‌کنیم.",
+            "en": "Yes; we start at four in the morning."
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "teşekkürler",
+        "pronunciation": {
+          "faReading": "تِشِکّوْرلِر",
+          "ipa": "/teʃekkyɾleɾ/"
+        },
+        "meaning": {
+          "fa": "ممنون",
+          "en": "thanks"
+        },
+        "example": {
+          "text": "Teşekkürler, bundan sonra sabahları uğramaya çalışacağım.",
+          "translation": {
+            "fa": "ممنون؛ از این به بعد سعی می‌کنم صبح‌ها سر بزنم.",
+            "en": "Thank you; I will try to stop by in the mornings from now on."
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "bundan",
+        "pronunciation": {
+          "faReading": "بوندان",
+          "ipa": "/bundan/"
+        },
+        "meaning": {
+          "fa": "از این؛ با sonra: از این به بعد",
+          "en": "from this; with sonra: from now on"
+        },
+        "example": {
+          "text": "Teşekkürler, bundan sonra sabahları uğramaya çalışacağım.",
+          "translation": {
+            "fa": "ممنون؛ از این به بعد سعی می‌کنم صبح‌ها سر بزنم.",
+            "en": "Thank you; I will try to stop by in the mornings from now on."
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "sonra",
+        "pronunciation": {
+          "faReading": "سُنرا",
+          "ipa": "/sonɾa/"
+        },
+        "meaning": {
+          "fa": "پس از",
+          "en": "after"
+        },
+        "example": {
+          "text": "Teşekkürler, bundan sonra sabahları uğramaya çalışacağım.",
+          "translation": {
+            "fa": "ممنون؛ از این به بعد سعی می‌کنم صبح‌ها سر بزنم.",
+            "en": "Thank you; I will try to stop by in the mornings from now on."
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "sabahları",
+        "pronunciation": {
+          "faReading": "ساباهلاراِ",
+          "ipa": "/sabahlaɾɯ/"
+        },
+        "meaning": {
+          "fa": "صبح‌ها",
+          "en": "in the mornings"
+        },
+        "example": {
+          "text": "Teşekkürler, bundan sonra sabahları uğramaya çalışacağım.",
+          "translation": {
+            "fa": "ممنون؛ از این به بعد سعی می‌کنم صبح‌ها سر بزنم.",
+            "en": "Thank you; I will try to stop by in the mornings from now on."
+          }
+        }
+      },
+      {
+        "id": "w044",
+        "text": "uğramaya",
+        "pronunciation": {
+          "faReading": "و:رامایا",
+          "ipa": "/uːɾamaja/"
+        },
+        "meaning": {
+          "fa": "به سرزدن؛ برای سرزدن",
+          "en": "to stop by"
+        },
+        "example": {
+          "text": "Teşekkürler, bundan sonra sabahları uğramaya çalışacağım.",
+          "translation": {
+            "fa": "ممنون؛ از این به بعد سعی می‌کنم صبح‌ها سر بزنم.",
+            "en": "Thank you; I will try to stop by in the mornings from now on."
+          }
+        }
+      },
+      {
+        "id": "w045",
+        "text": "çalışacağım",
+        "pronunciation": {
+          "faReading": "چالاِشاجااِم",
+          "ipa": "/tʃalɯʃadʒaɯm/"
+        },
+        "meaning": {
+          "fa": "تلاش خواهم کرد",
+          "en": "I will try"
+        },
+        "example": {
+          "text": "Teşekkürler, bundan sonra sabahları uğramaya çalışacağım.",
+          "translation": {
+            "fa": "ممنون؛ از این به بعد سعی می‌کنم صبح‌ها سر بزنم.",
+            "en": "Thank you; I will try to stop by in the mornings from now on."
+          }
+        }
+      },
+      {
+        "id": "w046",
+        "text": "rica",
+        "pronunciation": {
+          "faReading": "ریجا",
+          "ipa": "/ɾidʒaː/"
+        },
+        "meaning": {
+          "fa": "درخواست؛ در پاسخ تشکر",
+          "en": "request (in a polite exchange)"
+        },
+        "example": {
+          "text": "Rica ederim, isterseniz önceden arayıp ekmek ayırtabilirsiniz.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ اگر بخواهید می‌توانید از قبل زنگ بزنید و نان کنار بگذارید.",
+            "en": "You are welcome; you can call ahead and reserve bread if you wish."
+          }
+        }
+      },
+      {
+        "id": "w047",
+        "text": "ederim",
+        "pronunciation": {
+          "faReading": "اِدِریم",
+          "ipa": "/edeɾim/"
+        },
+        "meaning": {
+          "fa": "می‌کنم؛ در تشکر یا پاسخ آن",
+          "en": "I do (in thanking or responding)"
+        },
+        "example": {
+          "text": "Rica ederim, isterseniz önceden arayıp ekmek ayırtabilirsiniz.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ اگر بخواهید می‌توانید از قبل زنگ بزنید و نان کنار بگذارید.",
+            "en": "You are welcome; you can call ahead and reserve bread if you wish."
+          }
+        }
+      },
+      {
+        "id": "w048",
+        "text": "isterseniz",
+        "pronunciation": {
+          "faReading": "یستِرسِنیز",
+          "ipa": "/isteɾseniz/"
+        },
+        "meaning": {
+          "fa": "اگر بخواهید",
+          "en": "if you would like"
+        },
+        "example": {
+          "text": "Rica ederim, isterseniz önceden arayıp ekmek ayırtabilirsiniz.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ اگر بخواهید می‌توانید از قبل زنگ بزنید و نان کنار بگذارید.",
+            "en": "You are welcome; you can call ahead and reserve bread if you wish."
+          }
+        }
+      },
+      {
+        "id": "w049",
+        "text": "önceden",
+        "pronunciation": {
+          "faReading": "ؤنجِدِن",
+          "ipa": "/øndʒeden/"
+        },
+        "meaning": {
+          "fa": "از قبل",
+          "en": "beforehand"
+        },
+        "example": {
+          "text": "Rica ederim, isterseniz önceden arayıp ekmek ayırtabilirsiniz.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ اگر بخواهید می‌توانید از قبل زنگ بزنید و نان کنار بگذارید.",
+            "en": "You are welcome; you can call ahead and reserve bread if you wish."
+          }
+        }
+      },
+      {
+        "id": "w050",
+        "text": "arayıp",
+        "pronunciation": {
+          "faReading": "ارایاِپ",
+          "ipa": "/aɾajɯp/"
+        },
+        "meaning": {
+          "fa": "زنگ زده و",
+          "en": "calling and then"
+        },
+        "example": {
+          "text": "Rica ederim, isterseniz önceden arayıp ekmek ayırtabilirsiniz.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ اگر بخواهید می‌توانید از قبل زنگ بزنید و نان کنار بگذارید.",
+            "en": "You are welcome; you can call ahead and reserve bread if you wish."
+          }
+        }
+      },
+      {
+        "id": "w051",
+        "text": "ayırtabilirsiniz",
+        "pronunciation": {
+          "faReading": "ایاِرتابیلیرسینیز",
+          "ipa": "/ajɯɾtabiliɾsiniz/"
+        },
+        "meaning": {
+          "fa": "می‌توانید رزرو کنید؛ کنار بگذارید",
+          "en": "you can reserve"
+        },
+        "example": {
+          "text": "Rica ederim, isterseniz önceden arayıp ekmek ayırtabilirsiniz.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ اگر بخواهید می‌توانید از قبل زنگ بزنید و نان کنار بگذارید.",
+            "en": "You are welcome; you can call ahead and reserve bread if you wish."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "تازه‌ازفر‌درآمده",
+          "en": "Fresh out of the oven"
+        },
+        "explanation": {
+          "fa": "çıkan بند وصفی پیش از ekmeklerimiz است. اینجا fırın فر است؛ همین واژه در خرید از fırından می‌تواند نانوایی باشد.",
+          "en": "Çıkan modifies ekmeklerimiz. Fırın here is the oven; the same word in buying from fırından can mean a bakery."
+        },
+        "example": {
+          "text": "Fırından yeni çıkan sıcak ekmeklerimiz ve baget var.",
+          "translation": {
+            "fa": "نان گرم تازه‌ازفر‌درآمده و باگت داریم.",
+            "en": "We have warm loaves fresh from the oven and baguettes."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: مکان -dan + yeni + فعل -an",
+          "en": "Use: مکان -dan + yeni + فعل -an"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Fırından yeni çıkan"
+                },
+                {
+                  "text": "مکان -dan + yeni + فعل -an"
+                },
+                {
+                  "fa": "تازه از فر بیرون آمده",
+                  "en": "Fresh out of the oven"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "یک‌ونیم یورو",
+          "en": "One and a half euros"
+        },
+        "explanation": {
+          "fa": "buçuk نیم را به عدد پیشین اضافه می‌کند. این قیمت باگت است؛ رضا دو نان یک‌یورویی انتخاب می‌کند و جمع دو یورو می‌شود.",
+          "en": "Buçuk adds a half to the preceding number. This is the baguette price; Reza chooses two one-euro loaves, totaling two euros."
+        },
+        "example": {
+          "text": "Bir ekmek bir avro, baget bir buçuk avro.",
+          "translation": {
+            "fa": "یک نان یک یورو و باگت یک‌ونیم یورو.",
+            "en": "A loaf is one euro; a baguette is one euro fifty."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: عدد + buçuk + واحد",
+          "en": "Use: عدد + buçuk + واحد"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "bir buçuk avro"
+                },
+                {
+                  "text": "عدد + buçuk + واحد"
+                },
+                {
+                  "fa": "یک‌ونیم یورو",
+                  "en": "One euro fifty"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "تعداد از یک نوع نان",
+          "en": "A count of one bread type"
+        },
+        "explanation": {
+          "fa": "-ten انتخاب از نوع نان گرم است و tane شمارشِ عددی. با وزن دو کیلو یا خرید دو باگت اشتباه نشود.",
+          "en": "-ten selects the warm-loaf type and tane counts items. It is not two kilos or two baguettes."
+        },
+        "example": {
+          "text": "Sıcak ekmekten iki tane alayım, lütfen.",
+          "translation": {
+            "fa": "از نان گرم دو تا می‌گیرم لطفاً.",
+            "en": "I will have two of the warm loaves, please."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: اسم -ten + تعداد + tane",
+          "en": "Use: اسم -ten + تعداد + tane"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "ekmekten iki tane"
+                },
+                {
+                  "text": "اسم -ten + تعداد + tane"
+                },
+                {
+                  "fa": "از نان دو عدد",
+                  "en": "Two of the loaves"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "ساعت شروع پخت",
+          "en": "Baking start time"
+        },
+        "explanation": {
+          "fa": "dörtte زمان شروع است، نه تضمین آماده‌بودن همهٔ نان‌ها در چهار. پرسش قبلی پخت هر صبح را مشخص می‌کند.",
+          "en": "Dörtte gives the start, not a guarantee that every loaf is ready at four. The preceding question supplies the daily-baking context."
+        },
+        "example": {
+          "text": "Evet, sabah dörtte başlıyoruz.",
+          "translation": {
+            "fa": "بله؛ ساعت چهار صبح شروع می‌کنیم.",
+            "en": "Yes; we start at four in the morning."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: زمان + عدد -te + فعل",
+          "en": "Use: زمان + عدد -te + فعل"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "sabah dörtte başlıyoruz"
+                },
+                {
+                  "text": "زمان + عدد -te + فعل"
+                },
+                {
+                  "fa": "چهار صبح شروع می‌کنیم",
+                  "en": "We start at four in the morning"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "تماس قبلی در صورت تمایل",
+          "en": "Calling ahead if desired"
+        },
+        "explanation": {
+          "fa": "isterseniz شرط تمایل و arayıp عمل مقدم بر کنارگذاشتن نان است. خرید فعلی به رزرو آینده تبدیل نشده؛ رضا فقط سعی در سرزدن صبح‌ها را بیان کرده.",
+          "en": "İsterseniz conditions this on preference and arayıp precedes reserving bread. The current purchase is not a future booking; Reza only intends to try morning visits."
+        },
+        "example": {
+          "text": "Rica ederim, isterseniz önceden arayıp ekmek ayırtabilirsiniz.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ اگر بخواهید می‌توانید از قبل زنگ بزنید و نان کنار بگذارید.",
+            "en": "You are welcome; you can call ahead and reserve bread if you wish."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: شرط + -ıp",
+          "en": "Use: شرط + -ıp"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "isterseniz önceden arayıp"
+                },
+                {
+                  "text": "شرط + -ıp"
+                },
+                {
+                  "fa": "اگر بخواهید از قبل زنگ بزنید",
+                  "en": "If you wish, call ahead"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "Kahvaltı için taze ekmek",
+        "pronunciation": {
+          "faReading": "کاهوالتاِ یچین تازِ اِکمِک",
+          "ipa": "/kahvaltɯ itʃin taze ekmek/"
+        },
+        "meaning": {
+          "fa": "نان تازه برای صبحانه",
+          "en": "Fresh bread for breakfast"
+        },
+        "context": {
+          "fa": "هدف خرید صبح.",
+          "en": "The purpose of the morning purchase."
+        },
+        "example": {
+          "text": "Kahvaltı için taze ekmek istiyorum, neler var?",
+          "translation": {
+            "fa": "برای صبحانه نان تازه می‌خواهم؛ چه دارید؟",
+            "en": "I would like fresh bread for breakfast; what do you have?"
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "Fırından yeni çıkan",
+        "pronunciation": {
+          "faReading": "فاِراِندان یِنی چاِکان",
+          "ipa": "/fɯɾɯndan jeni tʃɯkan/"
+        },
+        "meaning": {
+          "fa": "تازه‌ازفر‌درآمده",
+          "en": "Fresh from the oven"
+        },
+        "context": {
+          "fa": "توصیف نان گرم.",
+          "en": "Describes warm bread."
+        },
+        "example": {
+          "text": "Fırından yeni çıkan sıcak ekmeklerimiz ve baget var.",
+          "translation": {
+            "fa": "نان گرم تازه‌ازفر‌درآمده و باگت داریم.",
+            "en": "We have warm loaves fresh from the oven and baguettes."
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "Çok güzel kokuyor",
+        "pronunciation": {
+          "faReading": "چُک گوْزِل کُکویُر",
+          "ipa": "/tʃok ɡyzel kokujoɾ/"
+        },
+        "meaning": {
+          "fa": "بوی خیلی خوبی می‌دهد",
+          "en": "It smells lovely"
+        },
+        "context": {
+          "fa": "برداشت حسی از بو.",
+          "en": "A sensory impression."
+        },
+        "example": {
+          "text": "Çok güzel kokuyor, bir ekmek ne kadar?",
+          "translation": {
+            "fa": "بوی خیلی خوبی می‌دهد؛ یک نان چقدر است؟",
+            "en": "It smells lovely; how much is a loaf?"
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "bir buçuk avro",
+        "pronunciation": {
+          "faReading": "بیر بوچوک اَورُ",
+          "ipa": "/biɾ butʃuk avɾo/"
+        },
+        "meaning": {
+          "fa": "یک‌ونیم یورو",
+          "en": "One euro fifty"
+        },
+        "context": {
+          "fa": "قیمت باگت، نه جمع نان‌های رضا.",
+          "en": "The baguette price, not Reza’s total."
+        },
+        "example": {
+          "text": "Bir ekmek bir avro, baget bir buçuk avro.",
+          "translation": {
+            "fa": "یک نان یک یورو و باگت یک‌ونیم یورو.",
+            "en": "A loaf is one euro; a baguette is one euro fifty."
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "kâğıda sarayım",
+        "pronunciation": {
+          "faReading": "کاآدا سارایاِم",
+          "ipa": "/caːɯda saɾajɯm/"
+        },
+        "meaning": {
+          "fa": "در کاغذ بپیچم",
+          "en": "Let me wrap them in paper"
+        },
+        "context": {
+          "fa": "پیشنهاد بسته‌بندی.",
+          "en": "An offer to wrap the bread."
+        },
+        "example": {
+          "text": "Tabii, kâğıda sarayım, toplam iki avro.",
+          "translation": {
+            "fa": "البته؛ در کاغذ بپیچم؛ جمعاً دو یورو.",
+            "en": "Of course; let me wrap them in paper; that is two euros in total."
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "önceden arayıp ekmek ayırtabilirsiniz",
+        "pronunciation": {
+          "faReading": "ؤنجِدِن ارایاِپ اِکمِک ایاِرتابیلیرسینیز",
+          "ipa": "/øndʒeden aɾajɯp ekmek ajɯɾtabiliɾsiniz/"
+        },
+        "meaning": {
+          "fa": "می‌توانید از قبل زنگ بزنید و نان رزرو کنید",
+          "en": "You can call ahead and reserve bread"
+        },
+        "context": {
+          "fa": "گزینهٔ آینده، نه رزرو انجام‌شده.",
+          "en": "A future option, not a completed reservation."
+        },
+        "example": {
+          "text": "Rica ederim, isterseniz önceden arayıp ekmek ayırtabilirsiniz.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ اگر بخواهید می‌توانید از قبل زنگ بزنید و نان کنار بگذارید.",
+            "en": "You are welcome; you can call ahead and reserve bread if you wish."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "رضا چه نانی انتخاب می‌کند؟",
+          "en": "What bread does Reza choose?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "دو باگت",
+              "en": "Two baguettes"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "نیم کیلو نان منجمد",
+              "en": "Half a kilo of frozen bread"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "دو نان گرم",
+              "en": "Two warm loaves"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "ekmekten iki tane انتخاب از نان گرم است، نه باگت.",
+          "en": "Ekmekten iki tane selects the warm loaves, not baguettes."
+        },
+        "evidenceTurnIds": [
+          "t02",
+          "t05"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "قیمت یک نان و یک باگت به‌ترتیب چیست؟",
+          "en": "What are a loaf’s and a baguette’s prices, respectively?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "یک یورو و یک‌ونیم یورو",
+              "en": "One euro and one euro fifty"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "یک‌ونیم و دو یورو",
+              "en": "One fifty and two euros"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "دو و سه یورو",
+              "en": "Two and three euros"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "buçuk نیم را به یک اضافه می‌کند.",
+          "en": "Buçuk adds half to one."
+        },
+        "evidenceTurnIds": [
+          "t04"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "جمع انتخاب رضا چقدر است؟",
+          "en": "What is Reza’s total?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "یک‌ونیم یورو",
+              "en": "One euro fifty"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "دو یورو",
+              "en": "Two euros"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "سه یورو",
+              "en": "Three euros"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "دو نان یک‌یورویی جمع دو یورو می‌شوند و فروشنده آن را می‌گوید.",
+          "en": "Two one-euro loaves total two euros, as the baker states."
+        },
+        "evidenceTurnIds": [
+          "t04",
+          "t05",
+          "t06"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "پخت چه زمانی شروع می‌شود؟",
+          "en": "When does baking start?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "چهار بعدازظهر",
+              "en": "Four in the afternoon"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "هفت شب",
+              "en": "Seven at night"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "چهار صبح",
+              "en": "Four in the morning"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "sabah dörtte زمان شروع است، نه زمان آماده‌بودن تمام نان‌ها.",
+          "en": "Sabah dörtte is the start time, not readiness of every loaf."
+        },
+        "evidenceTurnIds": [
+          "t07",
+          "t08"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "آیا رضا برای آینده نان رزرو کرده؟",
+          "en": "Has Reza reserved future bread?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "نه؛ فقط تماس قبلی پیشنهاد می‌شود و او سعی در سرزدن دارد",
+              "en": "No; calling ahead is offered and he will try to visit"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "بله؛ برای تمام صبح‌ها",
+              "en": "Yes; for every morning"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "بله؛ برای هفتهٔ آینده پول داده",
+              "en": "Yes; he paid for next week"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "çalışacağım قصدِ تلاش و ayırtabilirsiniz گزینهٔ آینده است.",
+          "en": "Çalışacağım expresses an intention to try and ayırtabilirsiniz a future option."
+        },
+        "evidenceTurnIds": [
+          "t09",
+          "t10"
+        ]
+      }
+    ]
+  }
+}
