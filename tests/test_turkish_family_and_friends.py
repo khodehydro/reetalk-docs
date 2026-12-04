@@ -284,7 +284,9 @@ class TurkishFamilyAndFriendsTests(unittest.TestCase):
         out = StringIO()
         with redirect_stdout(out):
             self.assertEqual(main(["--language", "tr"]), 0)
-        self.assertIn("24/360 drafts; 336 remaining; 0 errors", out.getvalue())
+        authored = len(lesson_paths(TURKISH, "json"))
+        total = len(lesson_paths(TURKISH, "txt"))
+        self.assertIn(f"{authored}/{total} drafts; {total - authored} remaining; 0 errors", out.getvalue())
         with redirect_stdout(StringIO()), redirect_stderr(StringIO()):
             self.assertEqual(main(["--language", "tr", "--require-complete"]), 1)
 
