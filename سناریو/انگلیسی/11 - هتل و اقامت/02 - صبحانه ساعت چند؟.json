@@ -1,0 +1,3929 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "en-t11-s02",
+  "categoryId": "hotels-and-accommodation",
+  "targetLanguage": "en",
+  "locale": "en-US",
+  "level": "A1",
+  "title": {
+    "fa": "صبحانه ساعت چند؟",
+    "en": "What Time Is Breakfast?"
+  },
+  "objective": {
+    "fa": "پرسیدن ساعت صبحانه",
+    "en": "Ask when and where breakfast is served, what it includes, and arrange an early breakfast."
+  },
+  "speakers": [
+    {
+      "id": "guest",
+      "name": "Guest",
+      "gender": "woman"
+    },
+    {
+      "id": "receptionist",
+      "name": "Receptionist",
+      "gender": "man"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "guest",
+      "text": "Could you tell me at what time breakfast is served, please?",
+      "translation": {
+        "en": "Could you tell me at what time breakfast is served, please?",
+        "fa": "لطفاً می‌شود بگویید صبحانه چه ساعتی سرو می‌شود؟"
+      },
+      "tokens": [
+        {
+          "surface": "Could",
+          "gloss": {
+            "fa": "می‌توانستید (درخواست مودبانه)",
+            "en": "polite request word"
+          }
+        },
+        {
+          "surface": "you",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "tell",
+          "gloss": {
+            "fa": "گفتن",
+            "en": "say to someone"
+          }
+        },
+        {
+          "surface": "me",
+          "gloss": {
+            "fa": "به من",
+            "en": "this speaker"
+          }
+        },
+        {
+          "surface": "at",
+          "gloss": {
+            "fa": "در",
+            "en": "in a place"
+          }
+        },
+        {
+          "surface": "what",
+          "gloss": {
+            "fa": "چه",
+            "en": "which thing"
+          }
+        },
+        {
+          "surface": "time",
+          "gloss": {
+            "fa": "وقت",
+            "en": "hours and minutes"
+          }
+        },
+        {
+          "surface": "breakfast",
+          "gloss": {
+            "fa": "صبحانه",
+            "en": "breakfast; first meal"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "served,",
+          "gloss": {
+            "fa": "سرو می‌شود",
+            "en": "given to people"
+          }
+        },
+        {
+          "surface": "please?",
+          "gloss": {
+            "fa": "لطفاً",
+            "en": "polite word"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "receptionist",
+      "text": "Breakfast is served from seven until ten in the morning, in the ground floor restaurant.",
+      "translation": {
+        "en": "Breakfast is served from seven until ten in the morning, in the ground floor restaurant.",
+        "fa": "صبحانه از هفت تا ده صبح، در رستوران طبقهٔ همکف سرو می‌شود."
+      },
+      "tokens": [
+        {
+          "surface": "Breakfast",
+          "gloss": {
+            "fa": "صبحانه",
+            "en": "breakfast; first meal"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "served",
+          "gloss": {
+            "fa": "سرو می‌شود",
+            "en": "given to people"
+          }
+        },
+        {
+          "surface": "from",
+          "gloss": {
+            "fa": "از",
+            "en": "starting at"
+          }
+        },
+        {
+          "surface": "seven",
+          "gloss": {
+            "fa": "هفت",
+            "en": "the number 7"
+          }
+        },
+        {
+          "surface": "until",
+          "gloss": {
+            "fa": "تا وقتی که",
+            "en": "up to the time when"
+          }
+        },
+        {
+          "surface": "ten",
+          "gloss": {
+            "fa": "ده",
+            "en": "the number 10"
+          }
+        },
+        {
+          "surface": "in",
+          "gloss": {
+            "fa": "در",
+            "en": "inside"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "morning,",
+          "gloss": {
+            "fa": "صبح",
+            "en": "morning; the early day"
+          }
+        },
+        {
+          "surface": "in",
+          "gloss": {
+            "fa": "در",
+            "en": "inside"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "ground",
+          "gloss": {
+            "fa": "همکف (ground floor)",
+            "en": "the floor at street level (ground floor)"
+          }
+        },
+        {
+          "surface": "floor",
+          "gloss": {
+            "fa": "طبقه",
+            "en": "a level of a building"
+          }
+        },
+        {
+          "surface": "restaurant.",
+          "gloss": {
+            "fa": "رستوران",
+            "en": "a place to eat meals"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "guest",
+      "text": "Is breakfast included in the room price, or do I need to pay extra?",
+      "translation": {
+        "en": "Is breakfast included in the room price, or do I need to pay extra?",
+        "fa": "صبحانه جزو قیمت اتاق است یا باید جداگانه پول بدهم؟"
+      },
+      "tokens": [
+        {
+          "surface": "Is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "breakfast",
+          "gloss": {
+            "fa": "صبحانه",
+            "en": "breakfast; first meal"
+          }
+        },
+        {
+          "surface": "included",
+          "gloss": {
+            "fa": "شامل‌شده",
+            "en": "part of the package"
+          }
+        },
+        {
+          "surface": "in",
+          "gloss": {
+            "fa": "در",
+            "en": "inside"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "room",
+          "gloss": {
+            "fa": "اتاق",
+            "en": "an indoor space"
+          }
+        },
+        {
+          "surface": "price,",
+          "gloss": {
+            "fa": "قیمت",
+            "en": "cost"
+          }
+        },
+        {
+          "surface": "or",
+          "gloss": {
+            "fa": "یا",
+            "en": "one of two"
+          }
+        },
+        {
+          "surface": "do",
+          "gloss": {
+            "fa": "انجام دادن",
+            "en": "perform an action"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "need",
+          "gloss": {
+            "fa": "لازم داشتن",
+            "en": "must have"
+          }
+        },
+        {
+          "surface": "to",
+          "gloss": {
+            "fa": "به",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "pay",
+          "gloss": {
+            "fa": "پرداخت کردن",
+            "en": "give money"
+          }
+        },
+        {
+          "surface": "extra?",
+          "gloss": {
+            "fa": "اضافه",
+            "en": "more than usual"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "receptionist",
+      "text": "Yes, breakfast is included in the rate for this room, there is no extra charge.",
+      "translation": {
+        "en": "Yes, breakfast is included in the rate for this room, there is no extra charge.",
+        "fa": "بله، صبحانه جزو نرخ این اتاق است و هزینهٔ اضافه‌ای ندارد."
+      },
+      "tokens": [
+        {
+          "surface": "Yes,",
+          "gloss": {
+            "fa": "بله",
+            "en": "positive answer"
+          }
+        },
+        {
+          "surface": "breakfast",
+          "gloss": {
+            "fa": "صبحانه",
+            "en": "breakfast; first meal"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "included",
+          "gloss": {
+            "fa": "شامل‌شده",
+            "en": "part of the package"
+          }
+        },
+        {
+          "surface": "in",
+          "gloss": {
+            "fa": "در",
+            "en": "inside"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "rate",
+          "gloss": {
+            "fa": "نرخ",
+            "en": "price of one unit compared to another"
+          }
+        },
+        {
+          "surface": "for",
+          "gloss": {
+            "fa": "برای",
+            "en": "intended for"
+          }
+        },
+        {
+          "surface": "this",
+          "gloss": {
+            "fa": "این",
+            "en": "the one here"
+          }
+        },
+        {
+          "surface": "room,",
+          "gloss": {
+            "fa": "اتاق",
+            "en": "an indoor space"
+          }
+        },
+        {
+          "surface": "there",
+          "gloss": {
+            "fa": "آنجا",
+            "en": "in that place"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه",
+            "en": "not any"
+          }
+        },
+        {
+          "surface": "extra",
+          "gloss": {
+            "fa": "اضافه",
+            "en": "more than usual"
+          }
+        },
+        {
+          "surface": "charge.",
+          "gloss": {
+            "fa": "هزینه؛ کارمزد",
+            "en": "money asked for a service"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "guest",
+      "text": "What kind of food is offered at breakfast, is there something for everyone?",
+      "translation": {
+        "en": "What kind of food is offered at breakfast, is there something for everyone?",
+        "fa": "در صبحانه چه غذاهایی هست؟ برای همه چیزی پیدا می‌شود؟"
+      },
+      "tokens": [
+        {
+          "surface": "What",
+          "gloss": {
+            "fa": "چه",
+            "en": "which thing"
+          }
+        },
+        {
+          "surface": "kind",
+          "gloss": {
+            "fa": "نوع؛ مهربان",
+            "en": "a type; friendly and generous"
+          }
+        },
+        {
+          "surface": "of",
+          "gloss": {
+            "fa": "از",
+            "en": "belonging to; part of"
+          }
+        },
+        {
+          "surface": "food",
+          "gloss": {
+            "fa": "غذا",
+            "en": "food; what we eat"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "offered",
+          "gloss": {
+            "fa": "ارائه می‌شود",
+            "en": "made available"
+          }
+        },
+        {
+          "surface": "at",
+          "gloss": {
+            "fa": "در",
+            "en": "in a place"
+          }
+        },
+        {
+          "surface": "breakfast,",
+          "gloss": {
+            "fa": "صبحانه",
+            "en": "breakfast; first meal"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "there",
+          "gloss": {
+            "fa": "آنجا",
+            "en": "in that place"
+          }
+        },
+        {
+          "surface": "something",
+          "gloss": {
+            "fa": "چیزی",
+            "en": "a thing"
+          }
+        },
+        {
+          "surface": "for",
+          "gloss": {
+            "fa": "برای",
+            "en": "intended for"
+          }
+        },
+        {
+          "surface": "everyone?",
+          "gloss": {
+            "fa": "همه",
+            "en": "all people"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "receptionist",
+      "text": "There is a buffet with bread, cheese, eggs, fruit, and hot drinks, a wide choice.",
+      "translation": {
+        "en": "There is a buffet with bread, cheese, eggs, fruit, and hot drinks, a wide choice.",
+        "fa": "بوفه‌ای با نان، پنیر، تخم‌مرغ، میوه و نوشیدنی گرم هست، انتخاب‌ها زیاد است."
+      },
+      "tokens": [
+        {
+          "surface": "There",
+          "gloss": {
+            "fa": "آنجا",
+            "en": "in that place"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "یک",
+            "en": "one; any"
+          }
+        },
+        {
+          "surface": "buffet",
+          "gloss": {
+            "fa": "بوفه (سلف‌سرویس)",
+            "en": "food set out for people to serve themselves"
+          }
+        },
+        {
+          "surface": "with",
+          "gloss": {
+            "fa": "با",
+            "en": "together"
+          }
+        },
+        {
+          "surface": "bread,",
+          "gloss": {
+            "fa": "نان",
+            "en": "bread; baked food"
+          }
+        },
+        {
+          "surface": "cheese,",
+          "gloss": {
+            "fa": "پنیر",
+            "en": "cheese; a dairy food"
+          }
+        },
+        {
+          "surface": "eggs,",
+          "gloss": {
+            "fa": "تخم‌مرغ‌ها",
+            "en": "eggs to eat"
+          }
+        },
+        {
+          "surface": "fruit,",
+          "gloss": {
+            "fa": "میوه",
+            "en": "food from plants, like apples"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "hot",
+          "gloss": {
+            "fa": "گرم",
+            "en": "very warm"
+          }
+        },
+        {
+          "surface": "drinks,",
+          "gloss": {
+            "fa": "نوشیدنی‌ها",
+            "en": "drinks; beverages"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "یک",
+            "en": "one; any"
+          }
+        },
+        {
+          "surface": "wide",
+          "gloss": {
+            "fa": "گسترده",
+            "en": "large in range"
+          }
+        },
+        {
+          "surface": "choice.",
+          "gloss": {
+            "fa": "انتخاب",
+            "en": "act of choosing"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "guest",
+      "text": "That sounds good, is the restaurant on the same floor as the reception?",
+      "translation": {
+        "en": "That sounds good, is the restaurant on the same floor as the reception?",
+        "fa": "خوب به نظر می‌رسد، رستوران در همان طبقهٔ پذیرش است؟"
+      },
+      "tokens": [
+        {
+          "surface": "That",
+          "gloss": {
+            "fa": "که؛ آن",
+            "en": "the one mentioned"
+          }
+        },
+        {
+          "surface": "sounds",
+          "gloss": {
+            "fa": "به‌نظر می‌رسد",
+            "en": "seems (from what you hear)"
+          }
+        },
+        {
+          "surface": "good,",
+          "gloss": {
+            "fa": "خوب",
+            "en": "fine; nice"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "restaurant",
+          "gloss": {
+            "fa": "رستوران",
+            "en": "a place to eat meals"
+          }
+        },
+        {
+          "surface": "on",
+          "gloss": {
+            "fa": "روی",
+            "en": "touching the top"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "same",
+          "gloss": {
+            "fa": "همان",
+            "en": "not different"
+          }
+        },
+        {
+          "surface": "floor",
+          "gloss": {
+            "fa": "طبقه",
+            "en": "a level of a building"
+          }
+        },
+        {
+          "surface": "as",
+          "gloss": {
+            "fa": "همان‌طور که",
+            "en": "in the way that"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "reception?",
+          "gloss": {
+            "fa": "پذیرش",
+            "en": "the front desk of a hotel"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "receptionist",
+      "text": "No, the restaurant is on the ground floor, just down the stairs from the lobby.",
+      "translation": {
+        "en": "No, the restaurant is on the ground floor, just down the stairs from the lobby.",
+        "fa": "نه، رستوران در طبقهٔ همکف است، درست پایین پله‌های لابی."
+      },
+      "tokens": [
+        {
+          "surface": "No,",
+          "gloss": {
+            "fa": "نه",
+            "en": "not any"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "restaurant",
+          "gloss": {
+            "fa": "رستوران",
+            "en": "a place to eat meals"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "on",
+          "gloss": {
+            "fa": "روی",
+            "en": "touching the top"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "ground",
+          "gloss": {
+            "fa": "همکف (ground floor)",
+            "en": "the floor at street level (ground floor)"
+          }
+        },
+        {
+          "surface": "floor,",
+          "gloss": {
+            "fa": "طبقه",
+            "en": "a level of a building"
+          }
+        },
+        {
+          "surface": "just",
+          "gloss": {
+            "fa": "فقط",
+            "en": "only; simply"
+          }
+        },
+        {
+          "surface": "down",
+          "gloss": {
+            "fa": "پایین",
+            "en": "to a lower place"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "stairs",
+          "gloss": {
+            "fa": "پله‌ها",
+            "en": "steps between floors"
+          }
+        },
+        {
+          "surface": "from",
+          "gloss": {
+            "fa": "از",
+            "en": "starting at"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "lobby.",
+          "gloss": {
+            "fa": "لابی",
+            "en": "the entrance hall of a hotel"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "guest",
+      "text": "I understand, and can I have breakfast early, at six thirty, if I have an early departure?",
+      "translation": {
+        "en": "I understand, and can I have breakfast early, at six thirty, if I have an early departure?",
+        "fa": "متوجه شدم، و اگر زود حرکت کنم، می‌توانم صبحانه را زود، ساعت شش و نیم بخورم؟"
+      },
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "understand,",
+          "gloss": {
+            "fa": "می‌فهمم",
+            "en": "know why"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "can",
+          "gloss": {
+            "fa": "می‌توانم",
+            "en": "be able"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "have",
+          "gloss": {
+            "fa": "داشتن",
+            "en": "own"
+          }
+        },
+        {
+          "surface": "breakfast",
+          "gloss": {
+            "fa": "صبحانه",
+            "en": "breakfast; first meal"
+          }
+        },
+        {
+          "surface": "early,",
+          "gloss": {
+            "fa": "زود",
+            "en": "before the usual time"
+          }
+        },
+        {
+          "surface": "at",
+          "gloss": {
+            "fa": "در",
+            "en": "in a place"
+          }
+        },
+        {
+          "surface": "six",
+          "gloss": {
+            "fa": "شش",
+            "en": "the number 6"
+          }
+        },
+        {
+          "surface": "thirty,",
+          "gloss": {
+            "fa": "سی",
+            "en": "the number 30"
+          }
+        },
+        {
+          "surface": "if",
+          "gloss": {
+            "fa": "اگر",
+            "en": "on condition"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "have",
+          "gloss": {
+            "fa": "داشتن",
+            "en": "own"
+          }
+        },
+        {
+          "surface": "an",
+          "gloss": {
+            "fa": "یک",
+            "en": "one (before a vowel)"
+          }
+        },
+        {
+          "surface": "early",
+          "gloss": {
+            "fa": "زود",
+            "en": "before the usual time"
+          }
+        },
+        {
+          "surface": "departure?",
+          "gloss": {
+            "fa": "حرکت؛ عزیمت",
+            "en": "the act of leaving"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "receptionist",
+      "text": "Yes, we can arrange an early breakfast, please tell us the night before.",
+      "translation": {
+        "en": "Yes, we can arrange an early breakfast, please tell us the night before.",
+        "fa": "بله، می‌توانیم صبحانهٔ زود ترتیب بدهیم، لطفاً شب قبلش به ما بگویید."
+      },
+      "tokens": [
+        {
+          "surface": "Yes,",
+          "gloss": {
+            "fa": "بله",
+            "en": "positive answer"
+          }
+        },
+        {
+          "surface": "we",
+          "gloss": {
+            "fa": "ما",
+            "en": "you and I"
+          }
+        },
+        {
+          "surface": "can",
+          "gloss": {
+            "fa": "می‌توانم",
+            "en": "be able"
+          }
+        },
+        {
+          "surface": "arrange",
+          "gloss": {
+            "fa": "ترتیب دادن",
+            "en": "organize; make possible"
+          }
+        },
+        {
+          "surface": "an",
+          "gloss": {
+            "fa": "یک",
+            "en": "one (before a vowel)"
+          }
+        },
+        {
+          "surface": "early",
+          "gloss": {
+            "fa": "زود",
+            "en": "before the usual time"
+          }
+        },
+        {
+          "surface": "breakfast,",
+          "gloss": {
+            "fa": "صبحانه",
+            "en": "breakfast; first meal"
+          }
+        },
+        {
+          "surface": "please",
+          "gloss": {
+            "fa": "لطفاً",
+            "en": "polite word"
+          }
+        },
+        {
+          "surface": "tell",
+          "gloss": {
+            "fa": "گفتن",
+            "en": "say to someone"
+          }
+        },
+        {
+          "surface": "us",
+          "gloss": {
+            "fa": "ما را",
+            "en": "this group"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "night",
+          "gloss": {
+            "fa": "شب",
+            "en": "the dark part of the day"
+          }
+        },
+        {
+          "surface": "before.",
+          "gloss": {
+            "fa": "قبل از",
+            "en": "earlier than"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "speakerId": "guest",
+      "text": "Thank you, I will inform you tonight, that is very helpful.",
+      "translation": {
+        "en": "Thank you, I will inform you tonight, that is very helpful.",
+        "fa": "ممنون، امشب خبرتان می‌کنم، خیلی کمک‌کننده است."
+      },
+      "tokens": [
+        {
+          "surface": "Thank",
+          "gloss": {
+            "fa": "تشکر",
+            "en": "say thanks"
+          }
+        },
+        {
+          "surface": "you,",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "will",
+          "gloss": {
+            "fa": "خواهم",
+            "en": "future word"
+          }
+        },
+        {
+          "surface": "inform",
+          "gloss": {
+            "fa": "اطلاع دادن",
+            "en": "tell officially"
+          }
+        },
+        {
+          "surface": "you",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "tonight,",
+          "gloss": {
+            "fa": "امشب",
+            "en": "tonight; this evening"
+          }
+        },
+        {
+          "surface": "that",
+          "gloss": {
+            "fa": "که؛ آن",
+            "en": "the one mentioned"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "very",
+          "gloss": {
+            "fa": "خیلی",
+            "en": "to a high degree"
+          }
+        },
+        {
+          "surface": "helpful.",
+          "gloss": {
+            "fa": "مفید",
+            "en": "useful"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "speakerId": "receptionist",
+      "text": "You are welcome, we are happy to accommodate your needs.",
+      "translation": {
+        "en": "You are welcome, we are happy to accommodate your needs.",
+        "fa": "خواهش می‌کنم، خوشحالیم که نیازهایتان را برآورده کنیم."
+      },
+      "tokens": [
+        {
+          "surface": "You",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "are",
+          "gloss": {
+            "fa": "هستید/هستند",
+            "en": "you/they are"
+          }
+        },
+        {
+          "surface": "welcome,",
+          "gloss": {
+            "fa": "خواهش می‌کنم",
+            "en": "polite reply to thanks"
+          }
+        },
+        {
+          "surface": "we",
+          "gloss": {
+            "fa": "ما",
+            "en": "you and I"
+          }
+        },
+        {
+          "surface": "are",
+          "gloss": {
+            "fa": "هستید/هستند",
+            "en": "you/they are"
+          }
+        },
+        {
+          "surface": "happy",
+          "gloss": {
+            "fa": "خوشحال",
+            "en": "feeling good"
+          }
+        },
+        {
+          "surface": "to",
+          "gloss": {
+            "fa": "به",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "accommodate",
+          "gloss": {
+            "fa": "برآوردن (نیاز)؛ پذیرفتن",
+            "en": "provide what someone needs"
+          }
+        },
+        {
+          "surface": "your",
+          "gloss": {
+            "fa": "مال شما",
+            "en": "belonging to you"
+          }
+        },
+        {
+          "surface": "needs.",
+          "gloss": {
+            "fa": "لازم دارد",
+            "en": "must have"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "could",
+        "text": "could",
+        "pronunciation": {
+          "faReading": "کود",
+          "ipa": "/kʊd/"
+        },
+        "meaning": {
+          "fa": "می‌توانستید (درخواست مودبانه)",
+          "en": "polite request word"
+        },
+        "example": {
+          "text": "Could you tell me at what time breakfast is served, please?",
+          "translation": {
+            "en": "Could you tell me at what time breakfast is served, please?",
+            "fa": "لطفاً می‌شود بگویید صبحانه چه ساعتی سرو می‌شود؟"
+          }
+        }
+      },
+      {
+        "id": "you",
+        "text": "you",
+        "pronunciation": {
+          "faReading": "یو",
+          "ipa": "/juː/"
+        },
+        "meaning": {
+          "fa": "تو/شما",
+          "en": "the listener"
+        },
+        "example": {
+          "text": "Could you tell me at what time breakfast is served, please?",
+          "translation": {
+            "en": "Could you tell me at what time breakfast is served, please?",
+            "fa": "لطفاً می‌شود بگویید صبحانه چه ساعتی سرو می‌شود؟"
+          }
+        }
+      },
+      {
+        "id": "tell",
+        "text": "tell",
+        "pronunciation": {
+          "faReading": "تِل",
+          "ipa": "/tel/"
+        },
+        "meaning": {
+          "fa": "گفتن",
+          "en": "say to someone"
+        },
+        "example": {
+          "text": "Could you tell me at what time breakfast is served, please?",
+          "translation": {
+            "en": "Could you tell me at what time breakfast is served, please?",
+            "fa": "لطفاً می‌شود بگویید صبحانه چه ساعتی سرو می‌شود؟"
+          }
+        }
+      },
+      {
+        "id": "me",
+        "text": "me",
+        "pronunciation": {
+          "faReading": "می",
+          "ipa": "/miː/"
+        },
+        "meaning": {
+          "fa": "به من",
+          "en": "this speaker"
+        },
+        "example": {
+          "text": "Could you tell me at what time breakfast is served, please?",
+          "translation": {
+            "en": "Could you tell me at what time breakfast is served, please?",
+            "fa": "لطفاً می‌شود بگویید صبحانه چه ساعتی سرو می‌شود؟"
+          }
+        }
+      },
+      {
+        "id": "at",
+        "text": "at",
+        "pronunciation": {
+          "faReading": "اَت",
+          "ipa": "/æt/"
+        },
+        "meaning": {
+          "fa": "در",
+          "en": "in a place"
+        },
+        "example": {
+          "text": "Could you tell me at what time breakfast is served, please?",
+          "translation": {
+            "en": "Could you tell me at what time breakfast is served, please?",
+            "fa": "لطفاً می‌شود بگویید صبحانه چه ساعتی سرو می‌شود؟"
+          }
+        }
+      },
+      {
+        "id": "what",
+        "text": "what",
+        "pronunciation": {
+          "faReading": "وات",
+          "ipa": "/wɑːt/"
+        },
+        "meaning": {
+          "fa": "چه",
+          "en": "which thing"
+        },
+        "example": {
+          "text": "Could you tell me at what time breakfast is served, please?",
+          "translation": {
+            "en": "Could you tell me at what time breakfast is served, please?",
+            "fa": "لطفاً می‌شود بگویید صبحانه چه ساعتی سرو می‌شود؟"
+          }
+        }
+      },
+      {
+        "id": "time",
+        "text": "time",
+        "pronunciation": {
+          "faReading": "تایم",
+          "ipa": "/taɪm/"
+        },
+        "meaning": {
+          "fa": "وقت",
+          "en": "hours and minutes"
+        },
+        "example": {
+          "text": "Could you tell me at what time breakfast is served, please?",
+          "translation": {
+            "en": "Could you tell me at what time breakfast is served, please?",
+            "fa": "لطفاً می‌شود بگویید صبحانه چه ساعتی سرو می‌شود؟"
+          }
+        }
+      },
+      {
+        "id": "breakfast",
+        "text": "breakfast",
+        "pronunciation": {
+          "faReading": "بِرِکفَست",
+          "ipa": "/ˈbrɛkfəst/"
+        },
+        "meaning": {
+          "fa": "صبحانه",
+          "en": "breakfast; first meal"
+        },
+        "example": {
+          "text": "Could you tell me at what time breakfast is served, please?",
+          "translation": {
+            "en": "Could you tell me at what time breakfast is served, please?",
+            "fa": "لطفاً می‌شود بگویید صبحانه چه ساعتی سرو می‌شود؟"
+          }
+        }
+      },
+      {
+        "id": "is",
+        "text": "is",
+        "pronunciation": {
+          "faReading": "اِز",
+          "ipa": "/ɪz/"
+        },
+        "meaning": {
+          "fa": "است",
+          "en": "he/she/it is"
+        },
+        "example": {
+          "text": "Could you tell me at what time breakfast is served, please?",
+          "translation": {
+            "en": "Could you tell me at what time breakfast is served, please?",
+            "fa": "لطفاً می‌شود بگویید صبحانه چه ساعتی سرو می‌شود؟"
+          }
+        }
+      },
+      {
+        "id": "served",
+        "text": "served",
+        "pronunciation": {
+          "faReading": "سِرود",
+          "ipa": "/sɜːrvd/"
+        },
+        "meaning": {
+          "fa": "سرو می‌شود",
+          "en": "given to people"
+        },
+        "example": {
+          "text": "Could you tell me at what time breakfast is served, please?",
+          "translation": {
+            "en": "Could you tell me at what time breakfast is served, please?",
+            "fa": "لطفاً می‌شود بگویید صبحانه چه ساعتی سرو می‌شود؟"
+          }
+        }
+      },
+      {
+        "id": "please",
+        "text": "please",
+        "pronunciation": {
+          "faReading": "پلیز",
+          "ipa": "/pliːz/"
+        },
+        "meaning": {
+          "fa": "لطفاً",
+          "en": "polite word"
+        },
+        "example": {
+          "text": "Could you tell me at what time breakfast is served, please?",
+          "translation": {
+            "en": "Could you tell me at what time breakfast is served, please?",
+            "fa": "لطفاً می‌شود بگویید صبحانه چه ساعتی سرو می‌شود؟"
+          }
+        }
+      },
+      {
+        "id": "from",
+        "text": "from",
+        "pronunciation": {
+          "faReading": "فرام",
+          "ipa": "/frʌm/"
+        },
+        "meaning": {
+          "fa": "از",
+          "en": "starting at"
+        },
+        "example": {
+          "text": "Breakfast is served from seven until ten in the morning, in the ground floor restaurant.",
+          "translation": {
+            "en": "Breakfast is served from seven until ten in the morning, in the ground floor restaurant.",
+            "fa": "صبحانه از هفت تا ده صبح، در رستوران طبقهٔ همکف سرو می‌شود."
+          }
+        }
+      },
+      {
+        "id": "seven",
+        "text": "seven",
+        "pronunciation": {
+          "faReading": "سِوِن",
+          "ipa": "/ˈsevn/"
+        },
+        "meaning": {
+          "fa": "هفت",
+          "en": "the number 7"
+        },
+        "example": {
+          "text": "Breakfast is served from seven until ten in the morning, in the ground floor restaurant.",
+          "translation": {
+            "en": "Breakfast is served from seven until ten in the morning, in the ground floor restaurant.",
+            "fa": "صبحانه از هفت تا ده صبح، در رستوران طبقهٔ همکف سرو می‌شود."
+          }
+        }
+      },
+      {
+        "id": "until",
+        "text": "until",
+        "pronunciation": {
+          "faReading": "آنتیل",
+          "ipa": "/ənˈtɪl/"
+        },
+        "meaning": {
+          "fa": "تا وقتی که",
+          "en": "up to the time when"
+        },
+        "example": {
+          "text": "Breakfast is served from seven until ten in the morning, in the ground floor restaurant.",
+          "translation": {
+            "en": "Breakfast is served from seven until ten in the morning, in the ground floor restaurant.",
+            "fa": "صبحانه از هفت تا ده صبح، در رستوران طبقهٔ همکف سرو می‌شود."
+          }
+        }
+      },
+      {
+        "id": "ten",
+        "text": "ten",
+        "pronunciation": {
+          "faReading": "تِن",
+          "ipa": "/ten/"
+        },
+        "meaning": {
+          "fa": "ده",
+          "en": "the number 10"
+        },
+        "example": {
+          "text": "Breakfast is served from seven until ten in the morning, in the ground floor restaurant.",
+          "translation": {
+            "en": "Breakfast is served from seven until ten in the morning, in the ground floor restaurant.",
+            "fa": "صبحانه از هفت تا ده صبح، در رستوران طبقهٔ همکف سرو می‌شود."
+          }
+        }
+      },
+      {
+        "id": "in",
+        "text": "in",
+        "pronunciation": {
+          "faReading": "اِن",
+          "ipa": "/ɪn/"
+        },
+        "meaning": {
+          "fa": "در",
+          "en": "inside"
+        },
+        "example": {
+          "text": "Breakfast is served from seven until ten in the morning, in the ground floor restaurant.",
+          "translation": {
+            "en": "Breakfast is served from seven until ten in the morning, in the ground floor restaurant.",
+            "fa": "صبحانه از هفت تا ده صبح، در رستوران طبقهٔ همکف سرو می‌شود."
+          }
+        }
+      },
+      {
+        "id": "the",
+        "text": "the",
+        "pronunciation": {
+          "faReading": "ذِ",
+          "ipa": "/ðə/"
+        },
+        "meaning": {
+          "fa": "ذی",
+          "en": "definite article"
+        },
+        "example": {
+          "text": "Breakfast is served from seven until ten in the morning, in the ground floor restaurant.",
+          "translation": {
+            "en": "Breakfast is served from seven until ten in the morning, in the ground floor restaurant.",
+            "fa": "صبحانه از هفت تا ده صبح، در رستوران طبقهٔ همکف سرو می‌شود."
+          }
+        }
+      },
+      {
+        "id": "morning",
+        "text": "morning",
+        "pronunciation": {
+          "faReading": "مورنینگ",
+          "ipa": "/ˈmɔrnɪŋ/"
+        },
+        "meaning": {
+          "fa": "صبح",
+          "en": "morning; the early day"
+        },
+        "example": {
+          "text": "Breakfast is served from seven until ten in the morning, in the ground floor restaurant.",
+          "translation": {
+            "en": "Breakfast is served from seven until ten in the morning, in the ground floor restaurant.",
+            "fa": "صبحانه از هفت تا ده صبح، در رستوران طبقهٔ همکف سرو می‌شود."
+          }
+        }
+      },
+      {
+        "id": "ground",
+        "text": "ground",
+        "pronunciation": {
+          "faReading": "گراوند",
+          "ipa": "/ɡraʊnd/"
+        },
+        "meaning": {
+          "fa": "همکف (ground floor)",
+          "en": "the floor at street level (ground floor)"
+        },
+        "example": {
+          "text": "Breakfast is served from seven until ten in the morning, in the ground floor restaurant.",
+          "translation": {
+            "en": "Breakfast is served from seven until ten in the morning, in the ground floor restaurant.",
+            "fa": "صبحانه از هفت تا ده صبح، در رستوران طبقهٔ همکف سرو می‌شود."
+          }
+        }
+      },
+      {
+        "id": "floor",
+        "text": "floor",
+        "pronunciation": {
+          "faReading": "فلُر",
+          "ipa": "/flɔːr/"
+        },
+        "meaning": {
+          "fa": "طبقه",
+          "en": "a level of a building"
+        },
+        "example": {
+          "text": "Breakfast is served from seven until ten in the morning, in the ground floor restaurant.",
+          "translation": {
+            "en": "Breakfast is served from seven until ten in the morning, in the ground floor restaurant.",
+            "fa": "صبحانه از هفت تا ده صبح، در رستوران طبقهٔ همکف سرو می‌شود."
+          }
+        }
+      },
+      {
+        "id": "restaurant",
+        "text": "restaurant",
+        "pronunciation": {
+          "faReading": "رِستِرانت",
+          "ipa": "/ˈrestərɑːnt/"
+        },
+        "meaning": {
+          "fa": "رستوران",
+          "en": "a place to eat meals"
+        },
+        "example": {
+          "text": "Breakfast is served from seven until ten in the morning, in the ground floor restaurant.",
+          "translation": {
+            "en": "Breakfast is served from seven until ten in the morning, in the ground floor restaurant.",
+            "fa": "صبحانه از هفت تا ده صبح، در رستوران طبقهٔ همکف سرو می‌شود."
+          }
+        }
+      },
+      {
+        "id": "included",
+        "text": "included",
+        "pronunciation": {
+          "faReading": "اینکلودِد",
+          "ipa": "/ɪnˈkluːdɪd/"
+        },
+        "meaning": {
+          "fa": "شامل‌شده",
+          "en": "part of the package"
+        },
+        "example": {
+          "text": "Is breakfast included in the room price, or do I need to pay extra?",
+          "translation": {
+            "en": "Is breakfast included in the room price, or do I need to pay extra?",
+            "fa": "صبحانه جزو قیمت اتاق است یا باید جداگانه پول بدهم؟"
+          }
+        }
+      },
+      {
+        "id": "room",
+        "text": "room",
+        "pronunciation": {
+          "faReading": "روم",
+          "ipa": "/ruːm/"
+        },
+        "meaning": {
+          "fa": "اتاق",
+          "en": "an indoor space"
+        },
+        "example": {
+          "text": "Is breakfast included in the room price, or do I need to pay extra?",
+          "translation": {
+            "en": "Is breakfast included in the room price, or do I need to pay extra?",
+            "fa": "صبحانه جزو قیمت اتاق است یا باید جداگانه پول بدهم؟"
+          }
+        }
+      },
+      {
+        "id": "price",
+        "text": "price",
+        "pronunciation": {
+          "faReading": "پرایس",
+          "ipa": "/praɪs/"
+        },
+        "meaning": {
+          "fa": "قیمت",
+          "en": "cost"
+        },
+        "example": {
+          "text": "Is breakfast included in the room price, or do I need to pay extra?",
+          "translation": {
+            "en": "Is breakfast included in the room price, or do I need to pay extra?",
+            "fa": "صبحانه جزو قیمت اتاق است یا باید جداگانه پول بدهم؟"
+          }
+        }
+      },
+      {
+        "id": "or",
+        "text": "or",
+        "pronunciation": {
+          "faReading": "اُر",
+          "ipa": "/ɔːr/"
+        },
+        "meaning": {
+          "fa": "یا",
+          "en": "one of two"
+        },
+        "example": {
+          "text": "Is breakfast included in the room price, or do I need to pay extra?",
+          "translation": {
+            "en": "Is breakfast included in the room price, or do I need to pay extra?",
+            "fa": "صبحانه جزو قیمت اتاق است یا باید جداگانه پول بدهم؟"
+          }
+        }
+      },
+      {
+        "id": "do",
+        "text": "do",
+        "pronunciation": {
+          "faReading": "دو",
+          "ipa": "/duː/"
+        },
+        "meaning": {
+          "fa": "انجام دادن",
+          "en": "perform an action"
+        },
+        "example": {
+          "text": "Is breakfast included in the room price, or do I need to pay extra?",
+          "translation": {
+            "en": "Is breakfast included in the room price, or do I need to pay extra?",
+            "fa": "صبحانه جزو قیمت اتاق است یا باید جداگانه پول بدهم؟"
+          }
+        }
+      },
+      {
+        "id": "i",
+        "text": "i",
+        "pronunciation": {
+          "faReading": "آی",
+          "ipa": "/aɪ/"
+        },
+        "meaning": {
+          "fa": "من",
+          "en": "the speaker"
+        },
+        "example": {
+          "text": "Is breakfast included in the room price, or do I need to pay extra?",
+          "translation": {
+            "en": "Is breakfast included in the room price, or do I need to pay extra?",
+            "fa": "صبحانه جزو قیمت اتاق است یا باید جداگانه پول بدهم؟"
+          }
+        }
+      },
+      {
+        "id": "need",
+        "text": "need",
+        "pronunciation": {
+          "faReading": "نید",
+          "ipa": "/niːd/"
+        },
+        "meaning": {
+          "fa": "لازم داشتن",
+          "en": "must have"
+        },
+        "example": {
+          "text": "Is breakfast included in the room price, or do I need to pay extra?",
+          "translation": {
+            "en": "Is breakfast included in the room price, or do I need to pay extra?",
+            "fa": "صبحانه جزو قیمت اتاق است یا باید جداگانه پول بدهم؟"
+          }
+        }
+      },
+      {
+        "id": "to",
+        "text": "to",
+        "pronunciation": {
+          "faReading": "تو",
+          "ipa": "/tuː/"
+        },
+        "meaning": {
+          "fa": "به",
+          "en": "toward"
+        },
+        "example": {
+          "text": "Is breakfast included in the room price, or do I need to pay extra?",
+          "translation": {
+            "en": "Is breakfast included in the room price, or do I need to pay extra?",
+            "fa": "صبحانه جزو قیمت اتاق است یا باید جداگانه پول بدهم؟"
+          }
+        }
+      },
+      {
+        "id": "pay",
+        "text": "pay",
+        "pronunciation": {
+          "faReading": "پِی",
+          "ipa": "/peɪ/"
+        },
+        "meaning": {
+          "fa": "پرداخت کردن",
+          "en": "give money"
+        },
+        "example": {
+          "text": "Is breakfast included in the room price, or do I need to pay extra?",
+          "translation": {
+            "en": "Is breakfast included in the room price, or do I need to pay extra?",
+            "fa": "صبحانه جزو قیمت اتاق است یا باید جداگانه پول بدهم؟"
+          }
+        }
+      },
+      {
+        "id": "extra",
+        "text": "extra",
+        "pronunciation": {
+          "faReading": "اِکسترا",
+          "ipa": "/ˈekstrə/"
+        },
+        "meaning": {
+          "fa": "اضافه",
+          "en": "more than usual"
+        },
+        "example": {
+          "text": "Is breakfast included in the room price, or do I need to pay extra?",
+          "translation": {
+            "en": "Is breakfast included in the room price, or do I need to pay extra?",
+            "fa": "صبحانه جزو قیمت اتاق است یا باید جداگانه پول بدهم؟"
+          }
+        }
+      },
+      {
+        "id": "yes",
+        "text": "yes",
+        "pronunciation": {
+          "faReading": "یِس",
+          "ipa": "/jes/"
+        },
+        "meaning": {
+          "fa": "بله",
+          "en": "positive answer"
+        },
+        "example": {
+          "text": "Yes, breakfast is included in the rate for this room, there is no extra charge.",
+          "translation": {
+            "en": "Yes, breakfast is included in the rate for this room, there is no extra charge.",
+            "fa": "بله، صبحانه جزو نرخ این اتاق است و هزینهٔ اضافه‌ای ندارد."
+          }
+        }
+      },
+      {
+        "id": "rate",
+        "text": "rate",
+        "pronunciation": {
+          "faReading": "رِیت",
+          "ipa": "/reɪt/"
+        },
+        "meaning": {
+          "fa": "نرخ",
+          "en": "price of one unit compared to another"
+        },
+        "example": {
+          "text": "Yes, breakfast is included in the rate for this room, there is no extra charge.",
+          "translation": {
+            "en": "Yes, breakfast is included in the rate for this room, there is no extra charge.",
+            "fa": "بله، صبحانه جزو نرخ این اتاق است و هزینهٔ اضافه‌ای ندارد."
+          }
+        }
+      },
+      {
+        "id": "for",
+        "text": "for",
+        "pronunciation": {
+          "faReading": "فُر",
+          "ipa": "/fɔːr/"
+        },
+        "meaning": {
+          "fa": "برای",
+          "en": "intended for"
+        },
+        "example": {
+          "text": "Yes, breakfast is included in the rate for this room, there is no extra charge.",
+          "translation": {
+            "en": "Yes, breakfast is included in the rate for this room, there is no extra charge.",
+            "fa": "بله، صبحانه جزو نرخ این اتاق است و هزینهٔ اضافه‌ای ندارد."
+          }
+        }
+      },
+      {
+        "id": "this",
+        "text": "this",
+        "pronunciation": {
+          "faReading": "ذیس",
+          "ipa": "/ðɪs/"
+        },
+        "meaning": {
+          "fa": "این",
+          "en": "the one here"
+        },
+        "example": {
+          "text": "Yes, breakfast is included in the rate for this room, there is no extra charge.",
+          "translation": {
+            "en": "Yes, breakfast is included in the rate for this room, there is no extra charge.",
+            "fa": "بله، صبحانه جزو نرخ این اتاق است و هزینهٔ اضافه‌ای ندارد."
+          }
+        }
+      },
+      {
+        "id": "there",
+        "text": "there",
+        "pronunciation": {
+          "faReading": "ذِر",
+          "ipa": "/ðer/"
+        },
+        "meaning": {
+          "fa": "آنجا",
+          "en": "in that place"
+        },
+        "example": {
+          "text": "Yes, breakfast is included in the rate for this room, there is no extra charge.",
+          "translation": {
+            "en": "Yes, breakfast is included in the rate for this room, there is no extra charge.",
+            "fa": "بله، صبحانه جزو نرخ این اتاق است و هزینهٔ اضافه‌ای ندارد."
+          }
+        }
+      },
+      {
+        "id": "no",
+        "text": "no",
+        "pronunciation": {
+          "faReading": "نو",
+          "ipa": "/noʊ/"
+        },
+        "meaning": {
+          "fa": "نه",
+          "en": "not any"
+        },
+        "example": {
+          "text": "Yes, breakfast is included in the rate for this room, there is no extra charge.",
+          "translation": {
+            "en": "Yes, breakfast is included in the rate for this room, there is no extra charge.",
+            "fa": "بله، صبحانه جزو نرخ این اتاق است و هزینهٔ اضافه‌ای ندارد."
+          }
+        }
+      },
+      {
+        "id": "charge",
+        "text": "charge",
+        "pronunciation": {
+          "faReading": "چارج",
+          "ipa": "/tʃɑːrdʒ/"
+        },
+        "meaning": {
+          "fa": "هزینه؛ کارمزد",
+          "en": "money asked for a service"
+        },
+        "example": {
+          "text": "Yes, breakfast is included in the rate for this room, there is no extra charge.",
+          "translation": {
+            "en": "Yes, breakfast is included in the rate for this room, there is no extra charge.",
+            "fa": "بله، صبحانه جزو نرخ این اتاق است و هزینهٔ اضافه‌ای ندارد."
+          }
+        }
+      },
+      {
+        "id": "kind",
+        "text": "kind",
+        "pronunciation": {
+          "faReading": "کایند",
+          "ipa": "/kaɪnd/"
+        },
+        "meaning": {
+          "fa": "نوع؛ مهربان",
+          "en": "a type; friendly and generous"
+        },
+        "example": {
+          "text": "What kind of food is offered at breakfast, is there something for everyone?",
+          "translation": {
+            "en": "What kind of food is offered at breakfast, is there something for everyone?",
+            "fa": "در صبحانه چه غذاهایی هست؟ برای همه چیزی پیدا می‌شود؟"
+          }
+        }
+      },
+      {
+        "id": "of",
+        "text": "of",
+        "pronunciation": {
+          "faReading": "اَو",
+          "ipa": "/əv/"
+        },
+        "meaning": {
+          "fa": "از",
+          "en": "belonging to; part of"
+        },
+        "example": {
+          "text": "What kind of food is offered at breakfast, is there something for everyone?",
+          "translation": {
+            "en": "What kind of food is offered at breakfast, is there something for everyone?",
+            "fa": "در صبحانه چه غذاهایی هست؟ برای همه چیزی پیدا می‌شود؟"
+          }
+        }
+      },
+      {
+        "id": "food",
+        "text": "food",
+        "pronunciation": {
+          "faReading": "فود",
+          "ipa": "/fuːd/"
+        },
+        "meaning": {
+          "fa": "غذا",
+          "en": "food; what we eat"
+        },
+        "example": {
+          "text": "What kind of food is offered at breakfast, is there something for everyone?",
+          "translation": {
+            "en": "What kind of food is offered at breakfast, is there something for everyone?",
+            "fa": "در صبحانه چه غذاهایی هست؟ برای همه چیزی پیدا می‌شود؟"
+          }
+        }
+      },
+      {
+        "id": "offered",
+        "text": "offered",
+        "pronunciation": {
+          "faReading": "آفِرد",
+          "ipa": "/ˈɔːfərd/"
+        },
+        "meaning": {
+          "fa": "ارائه می‌شود",
+          "en": "made available"
+        },
+        "example": {
+          "text": "What kind of food is offered at breakfast, is there something for everyone?",
+          "translation": {
+            "en": "What kind of food is offered at breakfast, is there something for everyone?",
+            "fa": "در صبحانه چه غذاهایی هست؟ برای همه چیزی پیدا می‌شود؟"
+          }
+        }
+      },
+      {
+        "id": "something",
+        "text": "something",
+        "pronunciation": {
+          "faReading": "سَم‌ثینگ",
+          "ipa": "/ˈsʌmθɪŋ/"
+        },
+        "meaning": {
+          "fa": "چیزی",
+          "en": "a thing"
+        },
+        "example": {
+          "text": "What kind of food is offered at breakfast, is there something for everyone?",
+          "translation": {
+            "en": "What kind of food is offered at breakfast, is there something for everyone?",
+            "fa": "در صبحانه چه غذاهایی هست؟ برای همه چیزی پیدا می‌شود؟"
+          }
+        }
+      },
+      {
+        "id": "everyone",
+        "text": "everyone",
+        "pronunciation": {
+          "faReading": "اِوری‌وَن",
+          "ipa": "/ˈevriwʌn/"
+        },
+        "meaning": {
+          "fa": "همه",
+          "en": "all people"
+        },
+        "example": {
+          "text": "What kind of food is offered at breakfast, is there something for everyone?",
+          "translation": {
+            "en": "What kind of food is offered at breakfast, is there something for everyone?",
+            "fa": "در صبحانه چه غذاهایی هست؟ برای همه چیزی پیدا می‌شود؟"
+          }
+        }
+      },
+      {
+        "id": "a",
+        "text": "a",
+        "pronunciation": {
+          "faReading": "اَ",
+          "ipa": "/ə/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "one; any"
+        },
+        "example": {
+          "text": "There is a buffet with bread, cheese, eggs, fruit, and hot drinks, a wide choice.",
+          "translation": {
+            "en": "There is a buffet with bread, cheese, eggs, fruit, and hot drinks, a wide choice.",
+            "fa": "بوفه‌ای با نان، پنیر، تخم‌مرغ، میوه و نوشیدنی گرم هست، انتخاب‌ها زیاد است."
+          }
+        }
+      },
+      {
+        "id": "buffet",
+        "text": "buffet",
+        "pronunciation": {
+          "faReading": "بِفِی",
+          "ipa": "/bəˈfeɪ/"
+        },
+        "meaning": {
+          "fa": "بوفه (سلف‌سرویس)",
+          "en": "food set out for people to serve themselves"
+        },
+        "example": {
+          "text": "There is a buffet with bread, cheese, eggs, fruit, and hot drinks, a wide choice.",
+          "translation": {
+            "en": "There is a buffet with bread, cheese, eggs, fruit, and hot drinks, a wide choice.",
+            "fa": "بوفه‌ای با نان، پنیر، تخم‌مرغ، میوه و نوشیدنی گرم هست، انتخاب‌ها زیاد است."
+          }
+        }
+      },
+      {
+        "id": "with",
+        "text": "with",
+        "pronunciation": {
+          "faReading": "وید",
+          "ipa": "/wɪð/"
+        },
+        "meaning": {
+          "fa": "با",
+          "en": "together"
+        },
+        "example": {
+          "text": "There is a buffet with bread, cheese, eggs, fruit, and hot drinks, a wide choice.",
+          "translation": {
+            "en": "There is a buffet with bread, cheese, eggs, fruit, and hot drinks, a wide choice.",
+            "fa": "بوفه‌ای با نان، پنیر، تخم‌مرغ، میوه و نوشیدنی گرم هست، انتخاب‌ها زیاد است."
+          }
+        }
+      },
+      {
+        "id": "bread",
+        "text": "bread",
+        "pronunciation": {
+          "faReading": "بِرِد",
+          "ipa": "/brɛd/"
+        },
+        "meaning": {
+          "fa": "نان",
+          "en": "bread; baked food"
+        },
+        "example": {
+          "text": "There is a buffet with bread, cheese, eggs, fruit, and hot drinks, a wide choice.",
+          "translation": {
+            "en": "There is a buffet with bread, cheese, eggs, fruit, and hot drinks, a wide choice.",
+            "fa": "بوفه‌ای با نان، پنیر، تخم‌مرغ، میوه و نوشیدنی گرم هست، انتخاب‌ها زیاد است."
+          }
+        }
+      },
+      {
+        "id": "cheese",
+        "text": "cheese",
+        "pronunciation": {
+          "faReading": "چیز",
+          "ipa": "/tʃiːz/"
+        },
+        "meaning": {
+          "fa": "پنیر",
+          "en": "cheese; a dairy food"
+        },
+        "example": {
+          "text": "There is a buffet with bread, cheese, eggs, fruit, and hot drinks, a wide choice.",
+          "translation": {
+            "en": "There is a buffet with bread, cheese, eggs, fruit, and hot drinks, a wide choice.",
+            "fa": "بوفه‌ای با نان، پنیر، تخم‌مرغ، میوه و نوشیدنی گرم هست، انتخاب‌ها زیاد است."
+          }
+        }
+      },
+      {
+        "id": "eggs",
+        "text": "eggs",
+        "pronunciation": {
+          "faReading": "اِگز",
+          "ipa": "/eɡz/"
+        },
+        "meaning": {
+          "fa": "تخم‌مرغ‌ها",
+          "en": "eggs to eat"
+        },
+        "example": {
+          "text": "There is a buffet with bread, cheese, eggs, fruit, and hot drinks, a wide choice.",
+          "translation": {
+            "en": "There is a buffet with bread, cheese, eggs, fruit, and hot drinks, a wide choice.",
+            "fa": "بوفه‌ای با نان، پنیر، تخم‌مرغ، میوه و نوشیدنی گرم هست، انتخاب‌ها زیاد است."
+          }
+        }
+      },
+      {
+        "id": "fruit",
+        "text": "fruit",
+        "pronunciation": {
+          "faReading": "فروت",
+          "ipa": "/fruːt/"
+        },
+        "meaning": {
+          "fa": "میوه",
+          "en": "food from plants, like apples"
+        },
+        "example": {
+          "text": "There is a buffet with bread, cheese, eggs, fruit, and hot drinks, a wide choice.",
+          "translation": {
+            "en": "There is a buffet with bread, cheese, eggs, fruit, and hot drinks, a wide choice.",
+            "fa": "بوفه‌ای با نان، پنیر، تخم‌مرغ، میوه و نوشیدنی گرم هست، انتخاب‌ها زیاد است."
+          }
+        }
+      },
+      {
+        "id": "and",
+        "text": "and",
+        "pronunciation": {
+          "faReading": "اَند",
+          "ipa": "/ænd/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "plus; with"
+        },
+        "example": {
+          "text": "There is a buffet with bread, cheese, eggs, fruit, and hot drinks, a wide choice.",
+          "translation": {
+            "en": "There is a buffet with bread, cheese, eggs, fruit, and hot drinks, a wide choice.",
+            "fa": "بوفه‌ای با نان، پنیر، تخم‌مرغ، میوه و نوشیدنی گرم هست، انتخاب‌ها زیاد است."
+          }
+        }
+      },
+      {
+        "id": "hot",
+        "text": "hot",
+        "pronunciation": {
+          "faReading": "هات",
+          "ipa": "/hɑːt/"
+        },
+        "meaning": {
+          "fa": "گرم",
+          "en": "very warm"
+        },
+        "example": {
+          "text": "There is a buffet with bread, cheese, eggs, fruit, and hot drinks, a wide choice.",
+          "translation": {
+            "en": "There is a buffet with bread, cheese, eggs, fruit, and hot drinks, a wide choice.",
+            "fa": "بوفه‌ای با نان، پنیر، تخم‌مرغ، میوه و نوشیدنی گرم هست، انتخاب‌ها زیاد است."
+          }
+        }
+      },
+      {
+        "id": "drinks",
+        "text": "drinks",
+        "pronunciation": {
+          "faReading": "درینکس",
+          "ipa": "/drɪŋks/"
+        },
+        "meaning": {
+          "fa": "نوشیدنی‌ها",
+          "en": "drinks; beverages"
+        },
+        "example": {
+          "text": "There is a buffet with bread, cheese, eggs, fruit, and hot drinks, a wide choice.",
+          "translation": {
+            "en": "There is a buffet with bread, cheese, eggs, fruit, and hot drinks, a wide choice.",
+            "fa": "بوفه‌ای با نان، پنیر، تخم‌مرغ، میوه و نوشیدنی گرم هست، انتخاب‌ها زیاد است."
+          }
+        }
+      },
+      {
+        "id": "wide",
+        "text": "wide",
+        "pronunciation": {
+          "faReading": "واید",
+          "ipa": "/waɪd/"
+        },
+        "meaning": {
+          "fa": "گسترده",
+          "en": "large in range"
+        },
+        "example": {
+          "text": "There is a buffet with bread, cheese, eggs, fruit, and hot drinks, a wide choice.",
+          "translation": {
+            "en": "There is a buffet with bread, cheese, eggs, fruit, and hot drinks, a wide choice.",
+            "fa": "بوفه‌ای با نان، پنیر، تخم‌مرغ، میوه و نوشیدنی گرم هست، انتخاب‌ها زیاد است."
+          }
+        }
+      },
+      {
+        "id": "choice",
+        "text": "choice",
+        "pronunciation": {
+          "faReading": "چُیس",
+          "ipa": "/tʃɔɪs/"
+        },
+        "meaning": {
+          "fa": "انتخاب",
+          "en": "act of choosing"
+        },
+        "example": {
+          "text": "There is a buffet with bread, cheese, eggs, fruit, and hot drinks, a wide choice.",
+          "translation": {
+            "en": "There is a buffet with bread, cheese, eggs, fruit, and hot drinks, a wide choice.",
+            "fa": "بوفه‌ای با نان، پنیر، تخم‌مرغ، میوه و نوشیدنی گرم هست، انتخاب‌ها زیاد است."
+          }
+        }
+      },
+      {
+        "id": "that",
+        "text": "that",
+        "pronunciation": {
+          "faReading": "ذَت",
+          "ipa": "/ðæt/"
+        },
+        "meaning": {
+          "fa": "که؛ آن",
+          "en": "the one mentioned"
+        },
+        "example": {
+          "text": "That sounds good, is the restaurant on the same floor as the reception?",
+          "translation": {
+            "en": "That sounds good, is the restaurant on the same floor as the reception?",
+            "fa": "خوب به نظر می‌رسد، رستوران در همان طبقهٔ پذیرش است؟"
+          }
+        }
+      },
+      {
+        "id": "sounds",
+        "text": "sounds",
+        "pronunciation": {
+          "faReading": "ساوندز",
+          "ipa": "/saʊndz/"
+        },
+        "meaning": {
+          "fa": "به‌نظر می‌رسد",
+          "en": "seems (from what you hear)"
+        },
+        "example": {
+          "text": "That sounds good, is the restaurant on the same floor as the reception?",
+          "translation": {
+            "en": "That sounds good, is the restaurant on the same floor as the reception?",
+            "fa": "خوب به نظر می‌رسد، رستوران در همان طبقهٔ پذیرش است؟"
+          }
+        }
+      },
+      {
+        "id": "good",
+        "text": "good",
+        "pronunciation": {
+          "faReading": "گود",
+          "ipa": "/ɡʊd/"
+        },
+        "meaning": {
+          "fa": "خوب",
+          "en": "fine; nice"
+        },
+        "example": {
+          "text": "That sounds good, is the restaurant on the same floor as the reception?",
+          "translation": {
+            "en": "That sounds good, is the restaurant on the same floor as the reception?",
+            "fa": "خوب به نظر می‌رسد، رستوران در همان طبقهٔ پذیرش است؟"
+          }
+        }
+      },
+      {
+        "id": "on",
+        "text": "on",
+        "pronunciation": {
+          "faReading": "آن",
+          "ipa": "/ɑːn/"
+        },
+        "meaning": {
+          "fa": "روی",
+          "en": "touching the top"
+        },
+        "example": {
+          "text": "That sounds good, is the restaurant on the same floor as the reception?",
+          "translation": {
+            "en": "That sounds good, is the restaurant on the same floor as the reception?",
+            "fa": "خوب به نظر می‌رسد، رستوران در همان طبقهٔ پذیرش است؟"
+          }
+        }
+      },
+      {
+        "id": "same",
+        "text": "same",
+        "pronunciation": {
+          "faReading": "سِیم",
+          "ipa": "/seɪm/"
+        },
+        "meaning": {
+          "fa": "همان",
+          "en": "not different"
+        },
+        "example": {
+          "text": "That sounds good, is the restaurant on the same floor as the reception?",
+          "translation": {
+            "en": "That sounds good, is the restaurant on the same floor as the reception?",
+            "fa": "خوب به نظر می‌رسد، رستوران در همان طبقهٔ پذیرش است؟"
+          }
+        }
+      },
+      {
+        "id": "as",
+        "text": "as",
+        "pronunciation": {
+          "faReading": "اَز",
+          "ipa": "/æz/"
+        },
+        "meaning": {
+          "fa": "همان‌طور که",
+          "en": "in the way that"
+        },
+        "example": {
+          "text": "That sounds good, is the restaurant on the same floor as the reception?",
+          "translation": {
+            "en": "That sounds good, is the restaurant on the same floor as the reception?",
+            "fa": "خوب به نظر می‌رسد، رستوران در همان طبقهٔ پذیرش است؟"
+          }
+        }
+      },
+      {
+        "id": "reception",
+        "text": "reception",
+        "pronunciation": {
+          "faReading": "ری‌سِپشِن",
+          "ipa": "/rɪˈsepʃn/"
+        },
+        "meaning": {
+          "fa": "پذیرش",
+          "en": "the front desk of a hotel"
+        },
+        "example": {
+          "text": "That sounds good, is the restaurant on the same floor as the reception?",
+          "translation": {
+            "en": "That sounds good, is the restaurant on the same floor as the reception?",
+            "fa": "خوب به نظر می‌رسد، رستوران در همان طبقهٔ پذیرش است؟"
+          }
+        }
+      },
+      {
+        "id": "just",
+        "text": "just",
+        "pronunciation": {
+          "faReading": "جَست",
+          "ipa": "/dʒʌst/"
+        },
+        "meaning": {
+          "fa": "فقط",
+          "en": "only; simply"
+        },
+        "example": {
+          "text": "No, the restaurant is on the ground floor, just down the stairs from the lobby.",
+          "translation": {
+            "en": "No, the restaurant is on the ground floor, just down the stairs from the lobby.",
+            "fa": "نه، رستوران در طبقهٔ همکف است، درست پایین پله‌های لابی."
+          }
+        }
+      },
+      {
+        "id": "down",
+        "text": "down",
+        "pronunciation": {
+          "faReading": "داون",
+          "ipa": "/daʊn/"
+        },
+        "meaning": {
+          "fa": "پایین",
+          "en": "to a lower place"
+        },
+        "example": {
+          "text": "No, the restaurant is on the ground floor, just down the stairs from the lobby.",
+          "translation": {
+            "en": "No, the restaurant is on the ground floor, just down the stairs from the lobby.",
+            "fa": "نه، رستوران در طبقهٔ همکف است، درست پایین پله‌های لابی."
+          }
+        }
+      },
+      {
+        "id": "stairs",
+        "text": "stairs",
+        "pronunciation": {
+          "faReading": "اِسترز",
+          "ipa": "/sterz/"
+        },
+        "meaning": {
+          "fa": "پله‌ها",
+          "en": "steps between floors"
+        },
+        "example": {
+          "text": "No, the restaurant is on the ground floor, just down the stairs from the lobby.",
+          "translation": {
+            "en": "No, the restaurant is on the ground floor, just down the stairs from the lobby.",
+            "fa": "نه، رستوران در طبقهٔ همکف است، درست پایین پله‌های لابی."
+          }
+        }
+      },
+      {
+        "id": "lobby",
+        "text": "lobby",
+        "pronunciation": {
+          "faReading": "لابی",
+          "ipa": "/ˈlɑːbi/"
+        },
+        "meaning": {
+          "fa": "لابی",
+          "en": "the entrance hall of a hotel"
+        },
+        "example": {
+          "text": "No, the restaurant is on the ground floor, just down the stairs from the lobby.",
+          "translation": {
+            "en": "No, the restaurant is on the ground floor, just down the stairs from the lobby.",
+            "fa": "نه، رستوران در طبقهٔ همکف است، درست پایین پله‌های لابی."
+          }
+        }
+      },
+      {
+        "id": "understand",
+        "text": "understand",
+        "pronunciation": {
+          "faReading": "اَندِرس‌تَند",
+          "ipa": "/ˌʌndərˈstænd/"
+        },
+        "meaning": {
+          "fa": "می‌فهمم",
+          "en": "know why"
+        },
+        "example": {
+          "text": "I understand, and can I have breakfast early, at six thirty, if I have an early departure?",
+          "translation": {
+            "en": "I understand, and can I have breakfast early, at six thirty, if I have an early departure?",
+            "fa": "متوجه شدم، و اگر زود حرکت کنم، می‌توانم صبحانه را زود، ساعت شش و نیم بخورم؟"
+          }
+        }
+      },
+      {
+        "id": "can",
+        "text": "can",
+        "pronunciation": {
+          "faReading": "کَن",
+          "ipa": "/kæn/"
+        },
+        "meaning": {
+          "fa": "می‌توانم",
+          "en": "be able"
+        },
+        "example": {
+          "text": "I understand, and can I have breakfast early, at six thirty, if I have an early departure?",
+          "translation": {
+            "en": "I understand, and can I have breakfast early, at six thirty, if I have an early departure?",
+            "fa": "متوجه شدم، و اگر زود حرکت کنم، می‌توانم صبحانه را زود، ساعت شش و نیم بخورم؟"
+          }
+        }
+      },
+      {
+        "id": "have",
+        "text": "have",
+        "pronunciation": {
+          "faReading": "هَو",
+          "ipa": "/hæv/"
+        },
+        "meaning": {
+          "fa": "داشتن",
+          "en": "own"
+        },
+        "example": {
+          "text": "I understand, and can I have breakfast early, at six thirty, if I have an early departure?",
+          "translation": {
+            "en": "I understand, and can I have breakfast early, at six thirty, if I have an early departure?",
+            "fa": "متوجه شدم، و اگر زود حرکت کنم، می‌توانم صبحانه را زود، ساعت شش و نیم بخورم؟"
+          }
+        }
+      },
+      {
+        "id": "early",
+        "text": "early",
+        "pronunciation": {
+          "faReading": "اِرلی",
+          "ipa": "/ˈɜːrli/"
+        },
+        "meaning": {
+          "fa": "زود",
+          "en": "before the usual time"
+        },
+        "example": {
+          "text": "I understand, and can I have breakfast early, at six thirty, if I have an early departure?",
+          "translation": {
+            "en": "I understand, and can I have breakfast early, at six thirty, if I have an early departure?",
+            "fa": "متوجه شدم، و اگر زود حرکت کنم، می‌توانم صبحانه را زود، ساعت شش و نیم بخورم؟"
+          }
+        }
+      },
+      {
+        "id": "six",
+        "text": "six",
+        "pronunciation": {
+          "faReading": "سیکس",
+          "ipa": "/sɪks/"
+        },
+        "meaning": {
+          "fa": "شش",
+          "en": "the number 6"
+        },
+        "example": {
+          "text": "I understand, and can I have breakfast early, at six thirty, if I have an early departure?",
+          "translation": {
+            "en": "I understand, and can I have breakfast early, at six thirty, if I have an early departure?",
+            "fa": "متوجه شدم، و اگر زود حرکت کنم، می‌توانم صبحانه را زود، ساعت شش و نیم بخورم؟"
+          }
+        }
+      },
+      {
+        "id": "thirty",
+        "text": "thirty",
+        "pronunciation": {
+          "faReading": "ثِرتی",
+          "ipa": "/ˈθɜːrti/"
+        },
+        "meaning": {
+          "fa": "سی",
+          "en": "the number 30"
+        },
+        "example": {
+          "text": "I understand, and can I have breakfast early, at six thirty, if I have an early departure?",
+          "translation": {
+            "en": "I understand, and can I have breakfast early, at six thirty, if I have an early departure?",
+            "fa": "متوجه شدم، و اگر زود حرکت کنم، می‌توانم صبحانه را زود، ساعت شش و نیم بخورم؟"
+          }
+        }
+      },
+      {
+        "id": "if",
+        "text": "if",
+        "pronunciation": {
+          "faReading": "اِیف",
+          "ipa": "/ɪf/"
+        },
+        "meaning": {
+          "fa": "اگر",
+          "en": "on condition"
+        },
+        "example": {
+          "text": "I understand, and can I have breakfast early, at six thirty, if I have an early departure?",
+          "translation": {
+            "en": "I understand, and can I have breakfast early, at six thirty, if I have an early departure?",
+            "fa": "متوجه شدم، و اگر زود حرکت کنم، می‌توانم صبحانه را زود، ساعت شش و نیم بخورم؟"
+          }
+        }
+      },
+      {
+        "id": "an",
+        "text": "an",
+        "pronunciation": {
+          "faReading": "اَن",
+          "ipa": "/ən/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "one (before a vowel)"
+        },
+        "example": {
+          "text": "I understand, and can I have breakfast early, at six thirty, if I have an early departure?",
+          "translation": {
+            "en": "I understand, and can I have breakfast early, at six thirty, if I have an early departure?",
+            "fa": "متوجه شدم، و اگر زود حرکت کنم، می‌توانم صبحانه را زود، ساعت شش و نیم بخورم؟"
+          }
+        }
+      },
+      {
+        "id": "departure",
+        "text": "departure",
+        "pronunciation": {
+          "faReading": "دیپارچِر",
+          "ipa": "/dɪˈpɑːrtʃər/"
+        },
+        "meaning": {
+          "fa": "حرکت؛ عزیمت",
+          "en": "the act of leaving"
+        },
+        "example": {
+          "text": "I understand, and can I have breakfast early, at six thirty, if I have an early departure?",
+          "translation": {
+            "en": "I understand, and can I have breakfast early, at six thirty, if I have an early departure?",
+            "fa": "متوجه شدم، و اگر زود حرکت کنم، می‌توانم صبحانه را زود، ساعت شش و نیم بخورم؟"
+          }
+        }
+      },
+      {
+        "id": "we",
+        "text": "we",
+        "pronunciation": {
+          "faReading": "وی",
+          "ipa": "/wiː/"
+        },
+        "meaning": {
+          "fa": "ما",
+          "en": "you and I"
+        },
+        "example": {
+          "text": "Yes, we can arrange an early breakfast, please tell us the night before.",
+          "translation": {
+            "en": "Yes, we can arrange an early breakfast, please tell us the night before.",
+            "fa": "بله، می‌توانیم صبحانهٔ زود ترتیب بدهیم، لطفاً شب قبلش به ما بگویید."
+          }
+        }
+      },
+      {
+        "id": "arrange",
+        "text": "arrange",
+        "pronunciation": {
+          "faReading": "اَرِینج",
+          "ipa": "/əˈreɪndʒ/"
+        },
+        "meaning": {
+          "fa": "ترتیب دادن",
+          "en": "organize; make possible"
+        },
+        "example": {
+          "text": "Yes, we can arrange an early breakfast, please tell us the night before.",
+          "translation": {
+            "en": "Yes, we can arrange an early breakfast, please tell us the night before.",
+            "fa": "بله، می‌توانیم صبحانهٔ زود ترتیب بدهیم، لطفاً شب قبلش به ما بگویید."
+          }
+        }
+      },
+      {
+        "id": "us",
+        "text": "us",
+        "pronunciation": {
+          "faReading": "اَس",
+          "ipa": "/ʌs/"
+        },
+        "meaning": {
+          "fa": "ما را",
+          "en": "this group"
+        },
+        "example": {
+          "text": "Yes, we can arrange an early breakfast, please tell us the night before.",
+          "translation": {
+            "en": "Yes, we can arrange an early breakfast, please tell us the night before.",
+            "fa": "بله، می‌توانیم صبحانهٔ زود ترتیب بدهیم، لطفاً شب قبلش به ما بگویید."
+          }
+        }
+      },
+      {
+        "id": "night",
+        "text": "night",
+        "pronunciation": {
+          "faReading": "نایت",
+          "ipa": "/naɪt/"
+        },
+        "meaning": {
+          "fa": "شب",
+          "en": "the dark part of the day"
+        },
+        "example": {
+          "text": "Yes, we can arrange an early breakfast, please tell us the night before.",
+          "translation": {
+            "en": "Yes, we can arrange an early breakfast, please tell us the night before.",
+            "fa": "بله، می‌توانیم صبحانهٔ زود ترتیب بدهیم، لطفاً شب قبلش به ما بگویید."
+          }
+        }
+      },
+      {
+        "id": "before",
+        "text": "before",
+        "pronunciation": {
+          "faReading": "بیفُر",
+          "ipa": "/bɪˈfɔːr/"
+        },
+        "meaning": {
+          "fa": "قبل از",
+          "en": "earlier than"
+        },
+        "example": {
+          "text": "Yes, we can arrange an early breakfast, please tell us the night before.",
+          "translation": {
+            "en": "Yes, we can arrange an early breakfast, please tell us the night before.",
+            "fa": "بله، می‌توانیم صبحانهٔ زود ترتیب بدهیم، لطفاً شب قبلش به ما بگویید."
+          }
+        }
+      },
+      {
+        "id": "thank",
+        "text": "thank",
+        "pronunciation": {
+          "faReading": "ثَنک",
+          "ipa": "/θæŋk/"
+        },
+        "meaning": {
+          "fa": "تشکر",
+          "en": "say thanks"
+        },
+        "example": {
+          "text": "Thank you, I will inform you tonight, that is very helpful.",
+          "translation": {
+            "en": "Thank you, I will inform you tonight, that is very helpful.",
+            "fa": "ممنون، امشب خبرتان می‌کنم، خیلی کمک‌کننده است."
+          }
+        }
+      },
+      {
+        "id": "will",
+        "text": "will",
+        "pronunciation": {
+          "faReading": "ویل",
+          "ipa": "/wɪl/"
+        },
+        "meaning": {
+          "fa": "خواهم",
+          "en": "future word"
+        },
+        "example": {
+          "text": "Thank you, I will inform you tonight, that is very helpful.",
+          "translation": {
+            "en": "Thank you, I will inform you tonight, that is very helpful.",
+            "fa": "ممنون، امشب خبرتان می‌کنم، خیلی کمک‌کننده است."
+          }
+        }
+      },
+      {
+        "id": "inform",
+        "text": "inform",
+        "pronunciation": {
+          "faReading": "اینفُرم",
+          "ipa": "/ɪnˈfɔːrm/"
+        },
+        "meaning": {
+          "fa": "اطلاع دادن",
+          "en": "tell officially"
+        },
+        "example": {
+          "text": "Thank you, I will inform you tonight, that is very helpful.",
+          "translation": {
+            "en": "Thank you, I will inform you tonight, that is very helpful.",
+            "fa": "ممنون، امشب خبرتان می‌کنم، خیلی کمک‌کننده است."
+          }
+        }
+      },
+      {
+        "id": "tonight",
+        "text": "tonight",
+        "pronunciation": {
+          "faReading": "تُنایت",
+          "ipa": "/təˈnaɪt/"
+        },
+        "meaning": {
+          "fa": "امشب",
+          "en": "tonight; this evening"
+        },
+        "example": {
+          "text": "Thank you, I will inform you tonight, that is very helpful.",
+          "translation": {
+            "en": "Thank you, I will inform you tonight, that is very helpful.",
+            "fa": "ممنون، امشب خبرتان می‌کنم، خیلی کمک‌کننده است."
+          }
+        }
+      },
+      {
+        "id": "very",
+        "text": "very",
+        "pronunciation": {
+          "faReading": "وِری",
+          "ipa": "/ˈveri/"
+        },
+        "meaning": {
+          "fa": "خیلی",
+          "en": "to a high degree"
+        },
+        "example": {
+          "text": "Thank you, I will inform you tonight, that is very helpful.",
+          "translation": {
+            "en": "Thank you, I will inform you tonight, that is very helpful.",
+            "fa": "ممنون، امشب خبرتان می‌کنم، خیلی کمک‌کننده است."
+          }
+        }
+      },
+      {
+        "id": "helpful",
+        "text": "helpful",
+        "pronunciation": {
+          "faReading": "هِلپفول",
+          "ipa": "/ˈhelpfl/"
+        },
+        "meaning": {
+          "fa": "مفید",
+          "en": "useful"
+        },
+        "example": {
+          "text": "Thank you, I will inform you tonight, that is very helpful.",
+          "translation": {
+            "en": "Thank you, I will inform you tonight, that is very helpful.",
+            "fa": "ممنون، امشب خبرتان می‌کنم، خیلی کمک‌کننده است."
+          }
+        }
+      },
+      {
+        "id": "are",
+        "text": "are",
+        "pronunciation": {
+          "faReading": "آر",
+          "ipa": "/ɑːr/"
+        },
+        "meaning": {
+          "fa": "هستید/هستند",
+          "en": "you/they are"
+        },
+        "example": {
+          "text": "You are welcome, we are happy to accommodate your needs.",
+          "translation": {
+            "en": "You are welcome, we are happy to accommodate your needs.",
+            "fa": "خواهش می‌کنم، خوشحالیم که نیازهایتان را برآورده کنیم."
+          }
+        }
+      },
+      {
+        "id": "welcome",
+        "text": "welcome",
+        "pronunciation": {
+          "faReading": "وِلکِم",
+          "ipa": "/ˈwelkəm/"
+        },
+        "meaning": {
+          "fa": "خواهش می‌کنم",
+          "en": "polite reply to thanks"
+        },
+        "example": {
+          "text": "You are welcome, we are happy to accommodate your needs.",
+          "translation": {
+            "en": "You are welcome, we are happy to accommodate your needs.",
+            "fa": "خواهش می‌کنم، خوشحالیم که نیازهایتان را برآورده کنیم."
+          }
+        }
+      },
+      {
+        "id": "happy",
+        "text": "happy",
+        "pronunciation": {
+          "faReading": "هَپی",
+          "ipa": "/ˈhæpi/"
+        },
+        "meaning": {
+          "fa": "خوشحال",
+          "en": "feeling good"
+        },
+        "example": {
+          "text": "You are welcome, we are happy to accommodate your needs.",
+          "translation": {
+            "en": "You are welcome, we are happy to accommodate your needs.",
+            "fa": "خواهش می‌کنم، خوشحالیم که نیازهایتان را برآورده کنیم."
+          }
+        }
+      },
+      {
+        "id": "accommodate",
+        "text": "accommodate",
+        "pronunciation": {
+          "faReading": "اَکامِدِیت",
+          "ipa": "/əˈkɑːmədeɪt/"
+        },
+        "meaning": {
+          "fa": "برآوردن (نیاز)؛ پذیرفتن",
+          "en": "provide what someone needs"
+        },
+        "example": {
+          "text": "You are welcome, we are happy to accommodate your needs.",
+          "translation": {
+            "en": "You are welcome, we are happy to accommodate your needs.",
+            "fa": "خواهش می‌کنم، خوشحالیم که نیازهایتان را برآورده کنیم."
+          }
+        }
+      },
+      {
+        "id": "your",
+        "text": "your",
+        "pronunciation": {
+          "faReading": "یور",
+          "ipa": "/jʊr/"
+        },
+        "meaning": {
+          "fa": "مال شما",
+          "en": "belonging to you"
+        },
+        "example": {
+          "text": "You are welcome, we are happy to accommodate your needs.",
+          "translation": {
+            "en": "You are welcome, we are happy to accommodate your needs.",
+            "fa": "خواهش می‌کنم، خوشحالیم که نیازهایتان را برآورده کنیم."
+          }
+        }
+      },
+      {
+        "id": "needs",
+        "text": "needs",
+        "pronunciation": {
+          "faReading": "نیدز",
+          "ipa": "/niːdz/"
+        },
+        "meaning": {
+          "fa": "لازم دارد",
+          "en": "must have"
+        },
+        "example": {
+          "text": "You are welcome, we are happy to accommodate your needs.",
+          "translation": {
+            "en": "You are welcome, we are happy to accommodate your needs.",
+            "fa": "خواهش می‌کنم، خوشحالیم که نیازهایتان را برآورده کنیم."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "is-served-passive",
+        "title": {
+          "en": "At what time is breakfast served?",
+          "fa": "صبحانه چه ساعتی سرو می‌شود؟"
+        },
+        "explanation": {
+          "en": "Is/are + past participle is the present passive. We use it when the action matters more than who does it.",
+          "fa": "Is/are + اسم مفعول مجهول حال است و وقتی کار مهم‌تر از انجام‌دهنده است به‌کار می‌رود."
+        },
+        "example": {
+          "text": "Could you tell me at what time breakfast is served, please?",
+          "translation": {
+            "en": "Could you tell me at what time breakfast is served, please?",
+            "fa": "لطفاً می‌شود بگویید صبحانه چه ساعتی سرو می‌شود؟"
+          }
+        },
+        "takeaway": {
+          "en": "Use 'is served / is included' to talk about hotel services.",
+          "fa": "برای صحبت دربارهٔ خدمات هتل از is served / is included استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Present passive",
+              "fa": "مجهول حال"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "could you tell me at what time breakfast is served"
+                },
+                {
+                  "en": "at what time + subject + is + past participle",
+                  "fa": "چه ساعتی … می‌شود"
+                },
+                {
+                  "en": "Ask about a service",
+                  "fa": "پرسیدن دربارهٔ خدمت"
+                }
+              ],
+              [
+                {
+                  "text": "breakfast is served from seven until ten"
+                },
+                {
+                  "en": "subject + is served + from … until …",
+                  "fa": "… از … تا … سرو می‌شود"
+                },
+                {
+                  "en": "Answer with time",
+                  "fa": "پاسخ با زمان"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "included-or-extra",
+        "title": {
+          "en": "Is breakfast included, or do I need to pay extra?",
+          "fa": "صبحانه شامل است یا باید جداگانه بپردازم؟"
+        },
+        "explanation": {
+          "en": "A question with or offers two choices. Included means it is part of the price.",
+          "fa": "سؤال با or دو گزینه می‌دهد و included یعنی جزو قیمت است."
+        },
+        "example": {
+          "text": "Is breakfast included in the room price, or do I need to pay extra?",
+          "translation": {
+            "en": "Is breakfast included in the room price, or do I need to pay extra?",
+            "fa": "صبحانه جزو قیمت اتاق است یا باید جداگانه پول بدهم؟"
+          }
+        },
+        "takeaway": {
+          "en": "Use 'is … included, or do I need to pay extra?' to check the price.",
+          "fa": "برای بررسی قیمت از is … included, or do I need to pay extra? استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Questions with or",
+              "fa": "سؤال با or"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "is breakfast included in the room price"
+                },
+                {
+                  "en": "Is + noun + included in + noun?",
+                  "fa": "… جزو … است؟"
+                },
+                {
+                  "en": "Ask what is in the price",
+                  "fa": "پرسیدن شمول قیمت"
+                }
+              ],
+              [
+                {
+                  "text": "or do i need to pay extra"
+                },
+                {
+                  "en": "or do I need to + verb?",
+                  "fa": "یا باید …؟"
+                },
+                {
+                  "en": "Give the other choice",
+                  "fa": "گزینهٔ دیگر"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "there-is-no",
+        "title": {
+          "en": "There is no extra charge.",
+          "fa": "هزینهٔ اضافه‌ای نیست."
+        },
+        "explanation": {
+          "en": "There is no + noun says that something does not exist. It is stronger than 'there is not a'.",
+          "fa": "There is no + اسم می‌گوید چیزی وجود ندارد و از there is not a قوی‌تر است."
+        },
+        "example": {
+          "text": "Yes, breakfast is included in the rate for this room, there is no extra charge.",
+          "translation": {
+            "en": "Yes, breakfast is included in the rate for this room, there is no extra charge.",
+            "fa": "بله، صبحانه جزو نرخ این اتاق است و هزینهٔ اضافه‌ای ندارد."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'there is no …' to say clearly that something is absent.",
+          "fa": "برای گفتن صریح نبودِ چیزی از there is no … استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "There is / there is no",
+              "fa": "There is و there is no"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "there is no extra charge"
+                },
+                {
+                  "en": "There is no + noun",
+                  "fa": "هیچ … نیست"
+                },
+                {
+                  "en": "Say it is absent",
+                  "fa": "گفتن نبود"
+                }
+              ],
+              [
+                {
+                  "text": "there is a buffet with bread"
+                },
+                {
+                  "en": "There is a + noun + with …",
+                  "fa": "یک … با … هست"
+                },
+                {
+                  "en": "Say it exists",
+                  "fa": "گفتن وجود"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "the-same-as",
+        "title": {
+          "en": "Is the restaurant on the same floor as the reception?",
+          "fa": "رستوران در همان طبقهٔ پذیرش است؟"
+        },
+        "explanation": {
+          "en": "The same + noun + as compares two things that are equal.",
+          "fa": "The same + اسم + as دو چیز برابر را مقایسه می‌کند."
+        },
+        "example": {
+          "text": "That sounds good, is the restaurant on the same floor as the reception?",
+          "translation": {
+            "en": "That sounds good, is the restaurant on the same floor as the reception?",
+            "fa": "خوب به نظر می‌رسد، رستوران در همان طبقهٔ پذیرش است؟"
+          }
+        },
+        "takeaway": {
+          "en": "Use 'the same … as …' to ask if two things match.",
+          "fa": "برای پرسیدن یکسان بودن دو چیز از the same … as … استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Comparing with the same as",
+              "fa": "مقایسه با the same as"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "is the restaurant on the same floor as the reception"
+                },
+                {
+                  "en": "the same + noun + as + noun",
+                  "fa": "همان … که …"
+                },
+                {
+                  "en": "Compare two places",
+                  "fa": "مقایسهٔ دو مکان"
+                }
+              ],
+              [
+                {
+                  "text": "just down the stairs from the lobby"
+                },
+                {
+                  "en": "down the stairs from + place",
+                  "fa": "پایین پله‌ها از …"
+                },
+                {
+                  "en": "Give direction",
+                  "fa": "گفتن جهت"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "can-i-if",
+        "title": {
+          "en": "Can I have breakfast early if I have an early departure?",
+          "fa": "اگر زود حرکت کنم، می‌توانم صبحانه را زود بخورم؟"
+        },
+        "explanation": {
+          "en": "Can I + verb asks for permission. If + present simple gives the condition.",
+          "fa": "Can I + فعل اجازه می‌خواهد و if + حال ساده شرط را می‌گوید."
+        },
+        "example": {
+          "text": "I understand, and can I have breakfast early, at six thirty, if I have an early departure?",
+          "translation": {
+            "en": "I understand, and can I have breakfast early, at six thirty, if I have an early departure?",
+            "fa": "متوجه شدم، و اگر زود حرکت کنم، می‌توانم صبحانه را زود، ساعت شش و نیم بخورم؟"
+          }
+        },
+        "takeaway": {
+          "en": "Use 'can I …, if …?' to ask for a special arrangement.",
+          "fa": "برای درخواست ترتیب ویژه از can I …, if …? استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Asking permission with a condition",
+              "fa": "اجازه با شرط"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "can i have breakfast early , at six thirty"
+                },
+                {
+                  "en": "Can I + verb + adverb?",
+                  "fa": "می‌توانم … زود …؟"
+                },
+                {
+                  "en": "Ask permission",
+                  "fa": "اجازه خواستن"
+                }
+              ],
+              [
+                {
+                  "text": "if i have an early departure"
+                },
+                {
+                  "en": "if + present simple",
+                  "fa": "اگر + حال ساده"
+                },
+                {
+                  "en": "Give the reason",
+                  "fa": "گفتن دلیل"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "the-night-before",
+        "title": {
+          "en": "Please tell us the night before.",
+          "fa": "لطفاً شب قبلش به ما بگویید."
+        },
+        "explanation": {
+          "en": "The night before means the evening before a planned day. Please + imperative is a polite instruction.",
+          "fa": "The night before یعنی شبِ قبل از روز موردنظر و please + فعل امری دستور مودبانه است."
+        },
+        "example": {
+          "text": "Yes, we can arrange an early breakfast, please tell us the night before.",
+          "translation": {
+            "en": "Yes, we can arrange an early breakfast, please tell us the night before.",
+            "fa": "بله، می‌توانیم صبحانهٔ زود ترتیب بدهیم، لطفاً شب قبلش به ما بگویید."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'please tell us the night before' to set a deadline politely.",
+          "fa": "برای تعیین مهلت به‌طور مودبانه از please tell us the night before استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Polite instructions",
+              "fa": "دستور مودبانه"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "we can arrange an early breakfast , please tell us the night before"
+                },
+                {
+                  "en": "we can + verb , please + imperative",
+                  "fa": "می‌توانیم … ، لطفاً …"
+                },
+                {
+                  "en": "Agree and instruct",
+                  "fa": "موافقت و دستور"
+                }
+              ],
+              [
+                {
+                  "text": "i will inform you tonight"
+                },
+                {
+                  "en": "I will + verb + time",
+                  "fa": "… اطلاع می‌دهم"
+                },
+                {
+                  "en": "Promise",
+                  "fa": "قول دادن"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "extra-charge",
+        "text": "extra charge",
+        "pronunciation": {
+          "faReading": "اِکسترا چارج",
+          "ipa": "/ˈekstrə tʃɑːrdʒ/"
+        },
+        "meaning": {
+          "en": "money you pay in addition",
+          "fa": "هزینهٔ اضافه"
+        },
+        "context": {
+          "en": "Breakfast has none for this room.",
+          "fa": "صبحانهٔ این اتاق هزینهٔ اضافه ندارد."
+        },
+        "example": {
+          "text": "Yes, breakfast is included in the rate for this room, there is no extra charge.",
+          "translation": {
+            "en": "Yes, breakfast is included in the rate for this room, there is no extra charge.",
+            "fa": "بله، صبحانه جزو نرخ این اتاق است و هزینهٔ اضافه‌ای ندارد."
+          }
+        }
+      },
+      {
+        "id": "a-wide-choice",
+        "text": "a wide choice",
+        "pronunciation": {
+          "faReading": "اِ واید چویس",
+          "ipa": "/ə waɪd tʃɔɪs/"
+        },
+        "meaning": {
+          "en": "many different options",
+          "fa": "انتخاب‌های زیاد"
+        },
+        "context": {
+          "en": "How the receptionist describes the buffet.",
+          "fa": "توصیف متصدی از بوفه."
+        },
+        "example": {
+          "text": "There is a buffet with bread, cheese, eggs, fruit, and hot drinks, a wide choice.",
+          "translation": {
+            "en": "There is a buffet with bread, cheese, eggs, fruit, and hot drinks, a wide choice.",
+            "fa": "بوفه‌ای با نان، پنیر، تخم‌مرغ، میوه و نوشیدنی گرم هست، انتخاب‌ها زیاد است."
+          }
+        }
+      },
+      {
+        "id": "down-the-stairs",
+        "text": "down the stairs",
+        "pronunciation": {
+          "faReading": "داون ذِ اِسترز",
+          "ipa": "/daʊn ðə sterz/"
+        },
+        "meaning": {
+          "en": "on a lower level, reached by steps",
+          "fa": "پایین پله‌ها"
+        },
+        "context": {
+          "en": "Where the restaurant is from the lobby.",
+          "fa": "جای رستوران نسبت به لابی."
+        },
+        "example": {
+          "text": "No, the restaurant is on the ground floor, just down the stairs from the lobby.",
+          "translation": {
+            "en": "No, the restaurant is on the ground floor, just down the stairs from the lobby.",
+            "fa": "نه، رستوران در طبقهٔ همکف است، درست پایین پله‌های لابی."
+          }
+        }
+      },
+      {
+        "id": "early-departure",
+        "text": "early departure",
+        "pronunciation": {
+          "faReading": "اِرلی دیپارچِر",
+          "ipa": "/ˈɜːrli dɪˈpɑːrtʃər/"
+        },
+        "meaning": {
+          "en": "leaving very early",
+          "fa": "حرکت زودهنگام"
+        },
+        "context": {
+          "en": "The guest's reason for an early breakfast.",
+          "fa": "دلیل مهمان برای صبحانهٔ زود."
+        },
+        "example": {
+          "text": "I understand, and can I have breakfast early, at six thirty, if I have an early departure?",
+          "translation": {
+            "en": "I understand, and can I have breakfast early, at six thirty, if I have an early departure?",
+            "fa": "متوجه شدم، و اگر زود حرکت کنم، می‌توانم صبحانه را زود، ساعت شش و نیم بخورم؟"
+          }
+        }
+      },
+      {
+        "id": "the-night-before",
+        "text": "the night before",
+        "pronunciation": {
+          "faReading": "ذِ نایت بیفُر",
+          "ipa": "/ðə naɪt bɪˈfɔːr/"
+        },
+        "meaning": {
+          "en": "the evening before that day",
+          "fa": "شب قبلش"
+        },
+        "context": {
+          "en": "When to ask for an early breakfast.",
+          "fa": "زمان درخواست صبحانهٔ زود."
+        },
+        "example": {
+          "text": "Yes, we can arrange an early breakfast, please tell us the night before.",
+          "translation": {
+            "en": "Yes, we can arrange an early breakfast, please tell us the night before.",
+            "fa": "بله، می‌توانیم صبحانهٔ زود ترتیب بدهیم، لطفاً شب قبلش به ما بگویید."
+          }
+        }
+      },
+      {
+        "id": "accommodate-your-needs",
+        "text": "accommodate your needs",
+        "pronunciation": {
+          "faReading": "اَکامِدِیت یُر نیدز",
+          "ipa": "/əˈkɑːmədeɪt jɔːr niːdz/"
+        },
+        "meaning": {
+          "en": "give you what you need",
+          "fa": "نیازهایتان را برآورده کنیم"
+        },
+        "context": {
+          "en": "The receptionist's polite closing.",
+          "fa": "پایان مودبانهٔ متصدی پذیرش."
+        },
+        "example": {
+          "text": "You are welcome, we are happy to accommodate your needs.",
+          "translation": {
+            "en": "You are welcome, we are happy to accommodate your needs.",
+            "fa": "خواهش می‌کنم، خوشحالیم که نیازهایتان را برآورده کنیم."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "gist-topic",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "What is the guest mainly asking about?",
+          "fa": "مهمان بیشتر دربارهٔ چه چیزی می‌پرسد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "breakfast at the hotel",
+              "fa": "صبحانهٔ هتل"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "the swimming pool",
+              "fa": "استخر"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "a taxi to the airport",
+              "fa": "تاکسی فرودگاه"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "paying the bill",
+              "fa": "پرداخت صورت‌حساب"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "The guest asks about breakfast time, price, food and place.",
+          "fa": "مهمان دربارهٔ ساعت، قیمت، غذا و مکان صبحانه می‌پرسد."
+        },
+        "evidenceTurnIds": [
+          "t01",
+          "t03",
+          "t05"
+        ]
+      },
+      {
+        "id": "detail-time",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "When is breakfast served?",
+          "fa": "صبحانه کی سرو می‌شود؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "from seven until ten",
+              "fa": "از هفت تا ده"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "from six until nine",
+              "fa": "از شش تا نه"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "from eight until eleven",
+              "fa": "از هشت تا یازده"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "only at six thirty",
+              "fa": "فقط شش و نیم"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "Breakfast is served from seven until ten in the morning.",
+          "fa": "صبحانه از هفت تا ده صبح سرو می‌شود."
+        },
+        "evidenceTurnIds": [
+          "t02"
+        ]
+      },
+      {
+        "id": "detail-price",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "Does the guest pay extra for breakfast?",
+          "fa": "مهمان برای صبحانه پول اضافه می‌دهد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "no, it is included in the rate",
+              "fa": "نه، جزو نرخ اتاق است"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "yes, a small charge",
+              "fa": "بله، کمی هزینه دارد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "only on weekends",
+              "fa": "فقط آخر هفته"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "only for early breakfast",
+              "fa": "فقط برای صبحانهٔ زود"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "Breakfast is included in the rate for this room, there is no extra charge.",
+          "fa": "صبحانه جزو نرخ این اتاق است و هزینهٔ اضافه ندارد."
+        },
+        "evidenceTurnIds": [
+          "t04"
+        ]
+      },
+      {
+        "id": "detail-food",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "What kind of breakfast is it?",
+          "fa": "صبحانه چه نوعی است؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "a buffet with bread, cheese, eggs, fruit and hot drinks",
+              "fa": "بوفه با نان، پنیر، تخم‌مرغ، میوه و نوشیدنی گرم"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "only coffee and bread",
+              "fa": "فقط قهوه و نان"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "a set menu served in the room",
+              "fa": "منوی ثابت در اتاق"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "hot meals only",
+              "fa": "فقط غذای گرم"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "There is a buffet with bread, cheese, eggs, fruit, and hot drinks.",
+          "fa": "بوفه‌ای با نان، پنیر، تخم‌مرغ، میوه و نوشیدنی گرم هست."
+        },
+        "evidenceTurnIds": [
+          "t06"
+        ]
+      },
+      {
+        "id": "detail-early",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "What time does the guest want breakfast?",
+          "fa": "مهمان صبحانه را چه ساعتی می‌خواهد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "at six thirty",
+              "fa": "شش و نیم"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "at seven",
+              "fa": "هفت"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "at ten",
+              "fa": "ده"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "at eight thirty",
+              "fa": "هشت و نیم"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "Can I have breakfast early, at six thirty?",
+          "fa": "می‌توانم صبحانه را زود، شش و نیم بخورم؟"
+        },
+        "evidenceTurnIds": [
+          "t09"
+        ]
+      },
+      {
+        "id": "review-arrangement",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "What must the guest do to get an early breakfast?",
+          "fa": "مهمان برای صبحانهٔ زود چه باید بکند؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "tell the hotel the night before",
+              "fa": "شب قبل به هتل بگوید"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "pay an extra charge",
+              "fa": "هزینهٔ اضافه بپردازد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "book it online",
+              "fa": "آنلاین رزرو کند"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "nothing at all",
+              "fa": "هیچ کاری"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "Please tell us the night before. — I will inform you tonight.",
+          "fa": "لطفاً شب قبل بگویید. — امشب اطلاع می‌دهم."
+        },
+        "evidenceTurnIds": [
+          "t10",
+          "t11"
+        ]
+      }
+    ]
+  }
+}

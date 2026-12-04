@@ -1,0 +1,3507 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "en-t11-s01",
+  "categoryId": "hotels-and-accommodation",
+  "targetLanguage": "en",
+  "locale": "en-US",
+  "level": "A1",
+  "title": {
+    "fa": "رزرو به نام رضایی",
+    "en": "A Reservation under Rezaei"
+  },
+  "objective": {
+    "fa": "تحویل گرفتن اتاق در پذیرش",
+    "en": "Check in at hotel reception with a reservation and ask about breakfast."
+  },
+  "speakers": [
+    {
+      "id": "receptionist",
+      "name": "Receptionist",
+      "gender": "woman"
+    },
+    {
+      "id": "guest",
+      "name": "Guest",
+      "gender": "man"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "receptionist",
+      "text": "Good morning, how can I help you, do you have a reservation?",
+      "translation": {
+        "en": "Good morning, how can I help you, do you have a reservation?",
+        "fa": "صبح بخیر، چطور می‌توانم کمکتان کنم؟ رزرو دارید؟"
+      },
+      "tokens": [
+        {
+          "surface": "Good",
+          "gloss": {
+            "fa": "خوب",
+            "en": "fine; nice"
+          }
+        },
+        {
+          "surface": "morning,",
+          "gloss": {
+            "fa": "صبح",
+            "en": "morning; the early day"
+          }
+        },
+        {
+          "surface": "how",
+          "gloss": {
+            "fa": "چقدر، چطور",
+            "en": "in what way"
+          }
+        },
+        {
+          "surface": "can",
+          "gloss": {
+            "fa": "می‌توانم",
+            "en": "be able"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "help",
+          "gloss": {
+            "fa": "کمک",
+            "en": "assistance"
+          }
+        },
+        {
+          "surface": "you,",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "do",
+          "gloss": {
+            "fa": "انجام دادن",
+            "en": "perform an action"
+          }
+        },
+        {
+          "surface": "you",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "have",
+          "gloss": {
+            "fa": "داشتن",
+            "en": "own"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "یک",
+            "en": "one; any"
+          }
+        },
+        {
+          "surface": "reservation?",
+          "gloss": {
+            "fa": "رزرو",
+            "en": "a booking"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "guest",
+      "text": "Yes, I have a reservation under the name Rezaei, I booked it last week.",
+      "translation": {
+        "en": "Yes, I have a reservation under the name Rezaei, I booked it last week.",
+        "fa": "بله، به نام رضایی رزرو دارم، هفتهٔ پیش رزرو کردم."
+      },
+      "tokens": [
+        {
+          "surface": "Yes,",
+          "gloss": {
+            "fa": "بله",
+            "en": "positive answer"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "have",
+          "gloss": {
+            "fa": "داشتن",
+            "en": "own"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "یک",
+            "en": "one; any"
+          }
+        },
+        {
+          "surface": "reservation",
+          "gloss": {
+            "fa": "رزرو",
+            "en": "a booking"
+          }
+        },
+        {
+          "surface": "under",
+          "gloss": {
+            "fa": "به نامِ؛ تحتِ",
+            "en": "in the name of (under the name)"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "name",
+          "gloss": {
+            "fa": "نام",
+            "en": "what something is called"
+          }
+        },
+        {
+          "surface": "Rezaei,",
+          "gloss": {
+            "fa": "رضایی (نام خانوادگی)",
+            "en": "a family name"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "booked",
+          "gloss": {
+            "fa": "رزرو کردم",
+            "en": "reserved"
+          }
+        },
+        {
+          "surface": "it",
+          "gloss": {
+            "fa": "آن",
+            "en": "a thing"
+          }
+        },
+        {
+          "surface": "last",
+          "gloss": {
+            "fa": "آخرین؛ دوام آوردن",
+            "en": "final; to continue"
+          }
+        },
+        {
+          "surface": "week.",
+          "gloss": {
+            "fa": "هفته",
+            "en": "7 days"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "receptionist",
+      "text": "Let me check, yes, a single room for two nights, is that correct?",
+      "translation": {
+        "en": "Let me check, yes, a single room for two nights, is that correct?",
+        "fa": "اجازه بدهید بررسی کنم، بله، یک اتاق یک‌نفره برای دو شب، درست است؟"
+      },
+      "tokens": [
+        {
+          "surface": "Let",
+          "gloss": {
+            "fa": "بگذارید",
+            "en": "allow"
+          }
+        },
+        {
+          "surface": "me",
+          "gloss": {
+            "fa": "به من",
+            "en": "this speaker"
+          }
+        },
+        {
+          "surface": "check,",
+          "gloss": {
+            "fa": "بررسی کردن",
+            "en": "look to be sure"
+          }
+        },
+        {
+          "surface": "yes,",
+          "gloss": {
+            "fa": "بله",
+            "en": "positive answer"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "یک",
+            "en": "one; any"
+          }
+        },
+        {
+          "surface": "single",
+          "gloss": {
+            "fa": "یک‌نفره",
+            "en": "for one person"
+          }
+        },
+        {
+          "surface": "room",
+          "gloss": {
+            "fa": "اتاق",
+            "en": "an indoor space"
+          }
+        },
+        {
+          "surface": "for",
+          "gloss": {
+            "fa": "برای",
+            "en": "intended for"
+          }
+        },
+        {
+          "surface": "two",
+          "gloss": {
+            "fa": "دو",
+            "en": "the number 2"
+          }
+        },
+        {
+          "surface": "nights,",
+          "gloss": {
+            "fa": "شب‌ها",
+            "en": "evenings to sleep"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "that",
+          "gloss": {
+            "fa": "که؛ آن",
+            "en": "the one mentioned"
+          }
+        },
+        {
+          "surface": "correct?",
+          "gloss": {
+            "fa": "درست",
+            "en": "right; without mistakes"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "guest",
+      "text": "That is correct, I would like to check in now, if possible.",
+      "translation": {
+        "en": "That is correct, I would like to check in now, if possible.",
+        "fa": "درست است، اگر ممکن است می‌خواهم الان پذیرش شوم."
+      },
+      "tokens": [
+        {
+          "surface": "That",
+          "gloss": {
+            "fa": "که؛ آن",
+            "en": "the one mentioned"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "correct,",
+          "gloss": {
+            "fa": "درست",
+            "en": "right; without mistakes"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "would",
+          "gloss": {
+            "fa": "می‌خواستم",
+            "en": "polite want"
+          }
+        },
+        {
+          "surface": "like",
+          "gloss": {
+            "fa": "دوست داشتن؛ مانند",
+            "en": "enjoy; similar to"
+          }
+        },
+        {
+          "surface": "to",
+          "gloss": {
+            "fa": "به",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "check",
+          "gloss": {
+            "fa": "بررسی کردن",
+            "en": "look to be sure"
+          }
+        },
+        {
+          "surface": "in",
+          "gloss": {
+            "fa": "در",
+            "en": "inside"
+          }
+        },
+        {
+          "surface": "now,",
+          "gloss": {
+            "fa": "الان",
+            "en": "at this time"
+          }
+        },
+        {
+          "surface": "if",
+          "gloss": {
+            "fa": "اگر",
+            "en": "on condition"
+          }
+        },
+        {
+          "surface": "possible.",
+          "gloss": {
+            "fa": "ممکن",
+            "en": "can be done"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "receptionist",
+      "text": "Of course, I need your identity document, and I will prepare the room key.",
+      "translation": {
+        "en": "Of course, I need your identity document, and I will prepare the room key.",
+        "fa": "حتماً، مدرک شناسایی‌تان را لازم دارم و کلید اتاق را آماده می‌کنم."
+      },
+      "tokens": [
+        {
+          "surface": "Of",
+          "gloss": {
+            "fa": "از",
+            "en": "belonging to; part of"
+          }
+        },
+        {
+          "surface": "course,",
+          "gloss": {
+            "fa": "مسیر (of course: حتماً)",
+            "en": "of course = surely"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "need",
+          "gloss": {
+            "fa": "لازم داشتن",
+            "en": "must have"
+          }
+        },
+        {
+          "surface": "your",
+          "gloss": {
+            "fa": "مال شما",
+            "en": "belonging to you"
+          }
+        },
+        {
+          "surface": "identity",
+          "gloss": {
+            "fa": "هویت",
+            "en": "who someone is"
+          }
+        },
+        {
+          "surface": "document,",
+          "gloss": {
+            "fa": "مدرک",
+            "en": "an official paper"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "will",
+          "gloss": {
+            "fa": "خواهم",
+            "en": "future word"
+          }
+        },
+        {
+          "surface": "prepare",
+          "gloss": {
+            "fa": "آماده کردن",
+            "en": "make ready"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "room",
+          "gloss": {
+            "fa": "اتاق",
+            "en": "an indoor space"
+          }
+        },
+        {
+          "surface": "key.",
+          "gloss": {
+            "fa": "کلید",
+            "en": "a small metal or card object that opens a door"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "guest",
+      "text": "Here is my passport, and here is the booking confirmation as well.",
+      "translation": {
+        "en": "Here is my passport, and here is the booking confirmation as well.",
+        "fa": "این پاسپورتم است و این هم تأییدیهٔ رزرو."
+      },
+      "tokens": [
+        {
+          "surface": "Here",
+          "gloss": {
+            "fa": "اینجا",
+            "en": "in this place"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "my",
+          "gloss": {
+            "fa": "مال من",
+            "en": "belonging to me"
+          }
+        },
+        {
+          "surface": "passport,",
+          "gloss": {
+            "fa": "گذرنامه",
+            "en": "a travel identity book"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "here",
+          "gloss": {
+            "fa": "اینجا",
+            "en": "in this place"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "booking",
+          "gloss": {
+            "fa": "رزرو",
+            "en": "a reservation"
+          }
+        },
+        {
+          "surface": "confirmation",
+          "gloss": {
+            "fa": "تأییدیه",
+            "en": "a message that proves a booking"
+          }
+        },
+        {
+          "surface": "as",
+          "gloss": {
+            "fa": "همان‌طور که",
+            "en": "in the way that"
+          }
+        },
+        {
+          "surface": "well.",
+          "gloss": {
+            "fa": "خوب",
+            "en": "in a good way"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "receptionist",
+      "text": "Thank you, I have completed the check-in, here is your key and card.",
+      "translation": {
+        "en": "Thank you, I have completed the check-in, here is your key and card.",
+        "fa": "ممنون، پذیرش را انجام دادم، این کلید و کارتتان است."
+      },
+      "tokens": [
+        {
+          "surface": "Thank",
+          "gloss": {
+            "fa": "تشکر",
+            "en": "say thanks"
+          }
+        },
+        {
+          "surface": "you,",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "have",
+          "gloss": {
+            "fa": "داشتن",
+            "en": "own"
+          }
+        },
+        {
+          "surface": "completed",
+          "gloss": {
+            "fa": "انجام دادم؛ تمام کردم",
+            "en": "finished"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "check-in,",
+          "gloss": {
+            "fa": "پذیرش (ورود به هتل)",
+            "en": "the process of arriving and registering"
+          }
+        },
+        {
+          "surface": "here",
+          "gloss": {
+            "fa": "اینجا",
+            "en": "in this place"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "your",
+          "gloss": {
+            "fa": "مال شما",
+            "en": "belonging to you"
+          }
+        },
+        {
+          "surface": "key",
+          "gloss": {
+            "fa": "کلید",
+            "en": "a small metal or card object that opens a door"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "card.",
+          "gloss": {
+            "fa": "کارت",
+            "en": "card; a payment card"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "guest",
+      "text": "Thank you, could you tell me where the breakfast is served and at what time?",
+      "translation": {
+        "en": "Thank you, could you tell me where the breakfast is served and at what time?",
+        "fa": "ممنون، می‌شود بگویید صبحانه کجا و چه ساعتی سرو می‌شود؟"
+      },
+      "tokens": [
+        {
+          "surface": "Thank",
+          "gloss": {
+            "fa": "تشکر",
+            "en": "say thanks"
+          }
+        },
+        {
+          "surface": "you,",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "could",
+          "gloss": {
+            "fa": "می‌توانستید (درخواست مودبانه)",
+            "en": "polite request word"
+          }
+        },
+        {
+          "surface": "you",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "tell",
+          "gloss": {
+            "fa": "گفتن",
+            "en": "say to someone"
+          }
+        },
+        {
+          "surface": "me",
+          "gloss": {
+            "fa": "به من",
+            "en": "this speaker"
+          }
+        },
+        {
+          "surface": "where",
+          "gloss": {
+            "fa": "کجا",
+            "en": "where; at what place"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "breakfast",
+          "gloss": {
+            "fa": "صبحانه",
+            "en": "breakfast; first meal"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "served",
+          "gloss": {
+            "fa": "سرو می‌شود",
+            "en": "given to people"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "at",
+          "gloss": {
+            "fa": "در",
+            "en": "in a place"
+          }
+        },
+        {
+          "surface": "what",
+          "gloss": {
+            "fa": "چه",
+            "en": "which thing"
+          }
+        },
+        {
+          "surface": "time?",
+          "gloss": {
+            "fa": "وقت",
+            "en": "hours and minutes"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "receptionist",
+      "text": "Breakfast is served in the restaurant on the ground floor, from seven to ten.",
+      "translation": {
+        "en": "Breakfast is served in the restaurant on the ground floor, from seven to ten.",
+        "fa": "صبحانه در رستوران طبقهٔ همکف، از هفت تا ده سرو می‌شود."
+      },
+      "tokens": [
+        {
+          "surface": "Breakfast",
+          "gloss": {
+            "fa": "صبحانه",
+            "en": "breakfast; first meal"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "served",
+          "gloss": {
+            "fa": "سرو می‌شود",
+            "en": "given to people"
+          }
+        },
+        {
+          "surface": "in",
+          "gloss": {
+            "fa": "در",
+            "en": "inside"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "restaurant",
+          "gloss": {
+            "fa": "رستوران",
+            "en": "a place to eat meals"
+          }
+        },
+        {
+          "surface": "on",
+          "gloss": {
+            "fa": "روی",
+            "en": "touching the top"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "ground",
+          "gloss": {
+            "fa": "همکف (ground floor)",
+            "en": "the floor at street level (ground floor)"
+          }
+        },
+        {
+          "surface": "floor,",
+          "gloss": {
+            "fa": "طبقه",
+            "en": "a level of a building"
+          }
+        },
+        {
+          "surface": "from",
+          "gloss": {
+            "fa": "از",
+            "en": "starting at"
+          }
+        },
+        {
+          "surface": "seven",
+          "gloss": {
+            "fa": "هفت",
+            "en": "the number 7"
+          }
+        },
+        {
+          "surface": "to",
+          "gloss": {
+            "fa": "به",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "ten.",
+          "gloss": {
+            "fa": "ده",
+            "en": "the number 10"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "guest",
+      "text": "That is perfect, I will go up to the room and settle in now.",
+      "translation": {
+        "en": "That is perfect, I will go up to the room and settle in now.",
+        "fa": "عالی است، حالا به اتاق می‌روم و مستقر می‌شوم."
+      },
+      "tokens": [
+        {
+          "surface": "That",
+          "gloss": {
+            "fa": "که؛ آن",
+            "en": "the one mentioned"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "perfect,",
+          "gloss": {
+            "fa": "بی‌نقص",
+            "en": "without fault"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "will",
+          "gloss": {
+            "fa": "خواهم",
+            "en": "future word"
+          }
+        },
+        {
+          "surface": "go",
+          "gloss": {
+            "fa": "رفتن",
+            "en": "move away"
+          }
+        },
+        {
+          "surface": "up",
+          "gloss": {
+            "fa": "بالا؛ تا (up to)",
+            "en": "to a higher place; as many as (up to)"
+          }
+        },
+        {
+          "surface": "to",
+          "gloss": {
+            "fa": "به",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "room",
+          "gloss": {
+            "fa": "اتاق",
+            "en": "an indoor space"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "settle",
+          "gloss": {
+            "fa": "تسویه کردن؛ جا افتادن (settle in)",
+            "en": "pay (a bill); get comfortable in a new place"
+          }
+        },
+        {
+          "surface": "in",
+          "gloss": {
+            "fa": "در",
+            "en": "inside"
+          }
+        },
+        {
+          "surface": "now.",
+          "gloss": {
+            "fa": "الان",
+            "en": "at this time"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "speakerId": "receptionist",
+      "text": "You are welcome, the elevator is on your right, enjoy your stay.",
+      "translation": {
+        "en": "You are welcome, the elevator is on your right, enjoy your stay.",
+        "fa": "خواهش می‌کنم، آسانسور سمت راست شماست، اقامت خوبی داشته باشید."
+      },
+      "tokens": [
+        {
+          "surface": "You",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "are",
+          "gloss": {
+            "fa": "هستید/هستند",
+            "en": "you/they are"
+          }
+        },
+        {
+          "surface": "welcome,",
+          "gloss": {
+            "fa": "خواهش می‌کنم",
+            "en": "polite reply to thanks"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "elevator",
+          "gloss": {
+            "fa": "آسانسور",
+            "en": "a machine that carries people between floors"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "on",
+          "gloss": {
+            "fa": "روی",
+            "en": "touching the top"
+          }
+        },
+        {
+          "surface": "your",
+          "gloss": {
+            "fa": "مال شما",
+            "en": "belonging to you"
+          }
+        },
+        {
+          "surface": "right,",
+          "gloss": {
+            "fa": "راست؛ درست؛ مناسب",
+            "en": "the side opposite left; correct; suitable"
+          }
+        },
+        {
+          "surface": "enjoy",
+          "gloss": {
+            "fa": "لذت بردن",
+            "en": "enjoy; to take pleasure"
+          }
+        },
+        {
+          "surface": "your",
+          "gloss": {
+            "fa": "مال شما",
+            "en": "belonging to you"
+          }
+        },
+        {
+          "surface": "stay.",
+          "gloss": {
+            "fa": "اقامت",
+            "en": "time spent in a place"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "good",
+        "text": "good",
+        "pronunciation": {
+          "faReading": "گود",
+          "ipa": "/ɡʊd/"
+        },
+        "meaning": {
+          "fa": "خوب",
+          "en": "fine; nice"
+        },
+        "example": {
+          "text": "Good morning, how can I help you, do you have a reservation?",
+          "translation": {
+            "en": "Good morning, how can I help you, do you have a reservation?",
+            "fa": "صبح بخیر، چطور می‌توانم کمکتان کنم؟ رزرو دارید؟"
+          }
+        }
+      },
+      {
+        "id": "morning",
+        "text": "morning",
+        "pronunciation": {
+          "faReading": "مورنینگ",
+          "ipa": "/ˈmɔrnɪŋ/"
+        },
+        "meaning": {
+          "fa": "صبح",
+          "en": "morning; the early day"
+        },
+        "example": {
+          "text": "Good morning, how can I help you, do you have a reservation?",
+          "translation": {
+            "en": "Good morning, how can I help you, do you have a reservation?",
+            "fa": "صبح بخیر، چطور می‌توانم کمکتان کنم؟ رزرو دارید؟"
+          }
+        }
+      },
+      {
+        "id": "how",
+        "text": "how",
+        "pronunciation": {
+          "faReading": "هاو",
+          "ipa": "/haʊ/"
+        },
+        "meaning": {
+          "fa": "چقدر، چطور",
+          "en": "in what way"
+        },
+        "example": {
+          "text": "Good morning, how can I help you, do you have a reservation?",
+          "translation": {
+            "en": "Good morning, how can I help you, do you have a reservation?",
+            "fa": "صبح بخیر، چطور می‌توانم کمکتان کنم؟ رزرو دارید؟"
+          }
+        }
+      },
+      {
+        "id": "can",
+        "text": "can",
+        "pronunciation": {
+          "faReading": "کَن",
+          "ipa": "/kæn/"
+        },
+        "meaning": {
+          "fa": "می‌توانم",
+          "en": "be able"
+        },
+        "example": {
+          "text": "Good morning, how can I help you, do you have a reservation?",
+          "translation": {
+            "en": "Good morning, how can I help you, do you have a reservation?",
+            "fa": "صبح بخیر، چطور می‌توانم کمکتان کنم؟ رزرو دارید؟"
+          }
+        }
+      },
+      {
+        "id": "i",
+        "text": "i",
+        "pronunciation": {
+          "faReading": "آی",
+          "ipa": "/aɪ/"
+        },
+        "meaning": {
+          "fa": "من",
+          "en": "the speaker"
+        },
+        "example": {
+          "text": "Good morning, how can I help you, do you have a reservation?",
+          "translation": {
+            "en": "Good morning, how can I help you, do you have a reservation?",
+            "fa": "صبح بخیر، چطور می‌توانم کمکتان کنم؟ رزرو دارید؟"
+          }
+        }
+      },
+      {
+        "id": "help",
+        "text": "help",
+        "pronunciation": {
+          "faReading": "هِلپ",
+          "ipa": "/help/"
+        },
+        "meaning": {
+          "fa": "کمک",
+          "en": "assistance"
+        },
+        "example": {
+          "text": "Good morning, how can I help you, do you have a reservation?",
+          "translation": {
+            "en": "Good morning, how can I help you, do you have a reservation?",
+            "fa": "صبح بخیر، چطور می‌توانم کمکتان کنم؟ رزرو دارید؟"
+          }
+        }
+      },
+      {
+        "id": "you",
+        "text": "you",
+        "pronunciation": {
+          "faReading": "یو",
+          "ipa": "/juː/"
+        },
+        "meaning": {
+          "fa": "تو/شما",
+          "en": "the listener"
+        },
+        "example": {
+          "text": "Good morning, how can I help you, do you have a reservation?",
+          "translation": {
+            "en": "Good morning, how can I help you, do you have a reservation?",
+            "fa": "صبح بخیر، چطور می‌توانم کمکتان کنم؟ رزرو دارید؟"
+          }
+        }
+      },
+      {
+        "id": "do",
+        "text": "do",
+        "pronunciation": {
+          "faReading": "دو",
+          "ipa": "/duː/"
+        },
+        "meaning": {
+          "fa": "انجام دادن",
+          "en": "perform an action"
+        },
+        "example": {
+          "text": "Good morning, how can I help you, do you have a reservation?",
+          "translation": {
+            "en": "Good morning, how can I help you, do you have a reservation?",
+            "fa": "صبح بخیر، چطور می‌توانم کمکتان کنم؟ رزرو دارید؟"
+          }
+        }
+      },
+      {
+        "id": "have",
+        "text": "have",
+        "pronunciation": {
+          "faReading": "هَو",
+          "ipa": "/hæv/"
+        },
+        "meaning": {
+          "fa": "داشتن",
+          "en": "own"
+        },
+        "example": {
+          "text": "Good morning, how can I help you, do you have a reservation?",
+          "translation": {
+            "en": "Good morning, how can I help you, do you have a reservation?",
+            "fa": "صبح بخیر، چطور می‌توانم کمکتان کنم؟ رزرو دارید؟"
+          }
+        }
+      },
+      {
+        "id": "a",
+        "text": "a",
+        "pronunciation": {
+          "faReading": "اَ",
+          "ipa": "/ə/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "one; any"
+        },
+        "example": {
+          "text": "Good morning, how can I help you, do you have a reservation?",
+          "translation": {
+            "en": "Good morning, how can I help you, do you have a reservation?",
+            "fa": "صبح بخیر، چطور می‌توانم کمکتان کنم؟ رزرو دارید؟"
+          }
+        }
+      },
+      {
+        "id": "reservation",
+        "text": "reservation",
+        "pronunciation": {
+          "faReading": "رِزِروِیشِن",
+          "ipa": "/ˌrezərˈveɪʃn/"
+        },
+        "meaning": {
+          "fa": "رزرو",
+          "en": "a booking"
+        },
+        "example": {
+          "text": "Good morning, how can I help you, do you have a reservation?",
+          "translation": {
+            "en": "Good morning, how can I help you, do you have a reservation?",
+            "fa": "صبح بخیر، چطور می‌توانم کمکتان کنم؟ رزرو دارید؟"
+          }
+        }
+      },
+      {
+        "id": "yes",
+        "text": "yes",
+        "pronunciation": {
+          "faReading": "یِس",
+          "ipa": "/jes/"
+        },
+        "meaning": {
+          "fa": "بله",
+          "en": "positive answer"
+        },
+        "example": {
+          "text": "Yes, I have a reservation under the name Rezaei, I booked it last week.",
+          "translation": {
+            "en": "Yes, I have a reservation under the name Rezaei, I booked it last week.",
+            "fa": "بله، به نام رضایی رزرو دارم، هفتهٔ پیش رزرو کردم."
+          }
+        }
+      },
+      {
+        "id": "under",
+        "text": "under",
+        "pronunciation": {
+          "faReading": "آندِر",
+          "ipa": "/ˈʌndər/"
+        },
+        "meaning": {
+          "fa": "به نامِ؛ تحتِ",
+          "en": "in the name of (under the name)"
+        },
+        "example": {
+          "text": "Yes, I have a reservation under the name Rezaei, I booked it last week.",
+          "translation": {
+            "en": "Yes, I have a reservation under the name Rezaei, I booked it last week.",
+            "fa": "بله، به نام رضایی رزرو دارم، هفتهٔ پیش رزرو کردم."
+          }
+        }
+      },
+      {
+        "id": "the",
+        "text": "the",
+        "pronunciation": {
+          "faReading": "ذِ",
+          "ipa": "/ðə/"
+        },
+        "meaning": {
+          "fa": "ذی",
+          "en": "definite article"
+        },
+        "example": {
+          "text": "Yes, I have a reservation under the name Rezaei, I booked it last week.",
+          "translation": {
+            "en": "Yes, I have a reservation under the name Rezaei, I booked it last week.",
+            "fa": "بله، به نام رضایی رزرو دارم، هفتهٔ پیش رزرو کردم."
+          }
+        }
+      },
+      {
+        "id": "name",
+        "text": "name",
+        "pronunciation": {
+          "faReading": "نِیم",
+          "ipa": "/neɪm/"
+        },
+        "meaning": {
+          "fa": "نام",
+          "en": "what something is called"
+        },
+        "example": {
+          "text": "Yes, I have a reservation under the name Rezaei, I booked it last week.",
+          "translation": {
+            "en": "Yes, I have a reservation under the name Rezaei, I booked it last week.",
+            "fa": "بله، به نام رضایی رزرو دارم، هفتهٔ پیش رزرو کردم."
+          }
+        }
+      },
+      {
+        "id": "rezaei",
+        "text": "rezaei",
+        "pronunciation": {
+          "faReading": "رضایی",
+          "ipa": "/rezɑːˈiː/"
+        },
+        "meaning": {
+          "fa": "رضایی (نام خانوادگی)",
+          "en": "a family name"
+        },
+        "example": {
+          "text": "Yes, I have a reservation under the name Rezaei, I booked it last week.",
+          "translation": {
+            "en": "Yes, I have a reservation under the name Rezaei, I booked it last week.",
+            "fa": "بله، به نام رضایی رزرو دارم، هفتهٔ پیش رزرو کردم."
+          }
+        }
+      },
+      {
+        "id": "booked",
+        "text": "booked",
+        "pronunciation": {
+          "faReading": "بوکت",
+          "ipa": "/bʊkt/"
+        },
+        "meaning": {
+          "fa": "رزرو کردم",
+          "en": "reserved"
+        },
+        "example": {
+          "text": "Yes, I have a reservation under the name Rezaei, I booked it last week.",
+          "translation": {
+            "en": "Yes, I have a reservation under the name Rezaei, I booked it last week.",
+            "fa": "بله، به نام رضایی رزرو دارم، هفتهٔ پیش رزرو کردم."
+          }
+        }
+      },
+      {
+        "id": "it",
+        "text": "it",
+        "pronunciation": {
+          "faReading": "اِت",
+          "ipa": "/ɪt/"
+        },
+        "meaning": {
+          "fa": "آن",
+          "en": "a thing"
+        },
+        "example": {
+          "text": "Yes, I have a reservation under the name Rezaei, I booked it last week.",
+          "translation": {
+            "en": "Yes, I have a reservation under the name Rezaei, I booked it last week.",
+            "fa": "بله، به نام رضایی رزرو دارم، هفتهٔ پیش رزرو کردم."
+          }
+        }
+      },
+      {
+        "id": "last",
+        "text": "last",
+        "pronunciation": {
+          "faReading": "لَست",
+          "ipa": "/læst/"
+        },
+        "meaning": {
+          "fa": "آخرین؛ دوام آوردن",
+          "en": "final; to continue"
+        },
+        "example": {
+          "text": "Yes, I have a reservation under the name Rezaei, I booked it last week.",
+          "translation": {
+            "en": "Yes, I have a reservation under the name Rezaei, I booked it last week.",
+            "fa": "بله، به نام رضایی رزرو دارم، هفتهٔ پیش رزرو کردم."
+          }
+        }
+      },
+      {
+        "id": "week",
+        "text": "week",
+        "pronunciation": {
+          "faReading": "ویک",
+          "ipa": "/wiːk/"
+        },
+        "meaning": {
+          "fa": "هفته",
+          "en": "7 days"
+        },
+        "example": {
+          "text": "Yes, I have a reservation under the name Rezaei, I booked it last week.",
+          "translation": {
+            "en": "Yes, I have a reservation under the name Rezaei, I booked it last week.",
+            "fa": "بله، به نام رضایی رزرو دارم، هفتهٔ پیش رزرو کردم."
+          }
+        }
+      },
+      {
+        "id": "let",
+        "text": "let",
+        "pronunciation": {
+          "faReading": "لِت",
+          "ipa": "/let/"
+        },
+        "meaning": {
+          "fa": "بگذارید",
+          "en": "allow"
+        },
+        "example": {
+          "text": "Let me check, yes, a single room for two nights, is that correct?",
+          "translation": {
+            "en": "Let me check, yes, a single room for two nights, is that correct?",
+            "fa": "اجازه بدهید بررسی کنم، بله، یک اتاق یک‌نفره برای دو شب، درست است؟"
+          }
+        }
+      },
+      {
+        "id": "me",
+        "text": "me",
+        "pronunciation": {
+          "faReading": "می",
+          "ipa": "/miː/"
+        },
+        "meaning": {
+          "fa": "به من",
+          "en": "this speaker"
+        },
+        "example": {
+          "text": "Let me check, yes, a single room for two nights, is that correct?",
+          "translation": {
+            "en": "Let me check, yes, a single room for two nights, is that correct?",
+            "fa": "اجازه بدهید بررسی کنم، بله، یک اتاق یک‌نفره برای دو شب، درست است؟"
+          }
+        }
+      },
+      {
+        "id": "check",
+        "text": "check",
+        "pronunciation": {
+          "faReading": "چِک",
+          "ipa": "/tʃek/"
+        },
+        "meaning": {
+          "fa": "بررسی کردن",
+          "en": "look to be sure"
+        },
+        "example": {
+          "text": "Let me check, yes, a single room for two nights, is that correct?",
+          "translation": {
+            "en": "Let me check, yes, a single room for two nights, is that correct?",
+            "fa": "اجازه بدهید بررسی کنم، بله، یک اتاق یک‌نفره برای دو شب، درست است؟"
+          }
+        }
+      },
+      {
+        "id": "single",
+        "text": "single",
+        "pronunciation": {
+          "faReading": "سینگِل",
+          "ipa": "/ˈsɪŋɡl/"
+        },
+        "meaning": {
+          "fa": "یک‌نفره",
+          "en": "for one person"
+        },
+        "example": {
+          "text": "Let me check, yes, a single room for two nights, is that correct?",
+          "translation": {
+            "en": "Let me check, yes, a single room for two nights, is that correct?",
+            "fa": "اجازه بدهید بررسی کنم، بله، یک اتاق یک‌نفره برای دو شب، درست است؟"
+          }
+        }
+      },
+      {
+        "id": "room",
+        "text": "room",
+        "pronunciation": {
+          "faReading": "روم",
+          "ipa": "/ruːm/"
+        },
+        "meaning": {
+          "fa": "اتاق",
+          "en": "an indoor space"
+        },
+        "example": {
+          "text": "Let me check, yes, a single room for two nights, is that correct?",
+          "translation": {
+            "en": "Let me check, yes, a single room for two nights, is that correct?",
+            "fa": "اجازه بدهید بررسی کنم، بله، یک اتاق یک‌نفره برای دو شب، درست است؟"
+          }
+        }
+      },
+      {
+        "id": "for",
+        "text": "for",
+        "pronunciation": {
+          "faReading": "فُر",
+          "ipa": "/fɔːr/"
+        },
+        "meaning": {
+          "fa": "برای",
+          "en": "intended for"
+        },
+        "example": {
+          "text": "Let me check, yes, a single room for two nights, is that correct?",
+          "translation": {
+            "en": "Let me check, yes, a single room for two nights, is that correct?",
+            "fa": "اجازه بدهید بررسی کنم، بله، یک اتاق یک‌نفره برای دو شب، درست است؟"
+          }
+        }
+      },
+      {
+        "id": "two",
+        "text": "two",
+        "pronunciation": {
+          "faReading": "تو",
+          "ipa": "/tuː/"
+        },
+        "meaning": {
+          "fa": "دو",
+          "en": "the number 2"
+        },
+        "example": {
+          "text": "Let me check, yes, a single room for two nights, is that correct?",
+          "translation": {
+            "en": "Let me check, yes, a single room for two nights, is that correct?",
+            "fa": "اجازه بدهید بررسی کنم، بله، یک اتاق یک‌نفره برای دو شب، درست است؟"
+          }
+        }
+      },
+      {
+        "id": "nights",
+        "text": "nights",
+        "pronunciation": {
+          "faReading": "نایتس",
+          "ipa": "/naɪts/"
+        },
+        "meaning": {
+          "fa": "شب‌ها",
+          "en": "evenings to sleep"
+        },
+        "example": {
+          "text": "Let me check, yes, a single room for two nights, is that correct?",
+          "translation": {
+            "en": "Let me check, yes, a single room for two nights, is that correct?",
+            "fa": "اجازه بدهید بررسی کنم، بله، یک اتاق یک‌نفره برای دو شب، درست است؟"
+          }
+        }
+      },
+      {
+        "id": "is",
+        "text": "is",
+        "pronunciation": {
+          "faReading": "اِز",
+          "ipa": "/ɪz/"
+        },
+        "meaning": {
+          "fa": "است",
+          "en": "he/she/it is"
+        },
+        "example": {
+          "text": "Let me check, yes, a single room for two nights, is that correct?",
+          "translation": {
+            "en": "Let me check, yes, a single room for two nights, is that correct?",
+            "fa": "اجازه بدهید بررسی کنم، بله، یک اتاق یک‌نفره برای دو شب، درست است؟"
+          }
+        }
+      },
+      {
+        "id": "that",
+        "text": "that",
+        "pronunciation": {
+          "faReading": "ذَت",
+          "ipa": "/ðæt/"
+        },
+        "meaning": {
+          "fa": "که؛ آن",
+          "en": "the one mentioned"
+        },
+        "example": {
+          "text": "Let me check, yes, a single room for two nights, is that correct?",
+          "translation": {
+            "en": "Let me check, yes, a single room for two nights, is that correct?",
+            "fa": "اجازه بدهید بررسی کنم، بله، یک اتاق یک‌نفره برای دو شب، درست است؟"
+          }
+        }
+      },
+      {
+        "id": "correct",
+        "text": "correct",
+        "pronunciation": {
+          "faReading": "کِرِکت",
+          "ipa": "/kəˈrekt/"
+        },
+        "meaning": {
+          "fa": "درست",
+          "en": "right; without mistakes"
+        },
+        "example": {
+          "text": "Let me check, yes, a single room for two nights, is that correct?",
+          "translation": {
+            "en": "Let me check, yes, a single room for two nights, is that correct?",
+            "fa": "اجازه بدهید بررسی کنم، بله، یک اتاق یک‌نفره برای دو شب، درست است؟"
+          }
+        }
+      },
+      {
+        "id": "would",
+        "text": "would",
+        "pronunciation": {
+          "faReading": "وود",
+          "ipa": "/wʊd/"
+        },
+        "meaning": {
+          "fa": "می‌خواستم",
+          "en": "polite want"
+        },
+        "example": {
+          "text": "That is correct, I would like to check in now, if possible.",
+          "translation": {
+            "en": "That is correct, I would like to check in now, if possible.",
+            "fa": "درست است، اگر ممکن است می‌خواهم الان پذیرش شوم."
+          }
+        }
+      },
+      {
+        "id": "like",
+        "text": "like",
+        "pronunciation": {
+          "faReading": "لایک",
+          "ipa": "/laɪk/"
+        },
+        "meaning": {
+          "fa": "دوست داشتن؛ مانند",
+          "en": "enjoy; similar to"
+        },
+        "example": {
+          "text": "That is correct, I would like to check in now, if possible.",
+          "translation": {
+            "en": "That is correct, I would like to check in now, if possible.",
+            "fa": "درست است، اگر ممکن است می‌خواهم الان پذیرش شوم."
+          }
+        }
+      },
+      {
+        "id": "to",
+        "text": "to",
+        "pronunciation": {
+          "faReading": "تو",
+          "ipa": "/tuː/"
+        },
+        "meaning": {
+          "fa": "به",
+          "en": "toward"
+        },
+        "example": {
+          "text": "That is correct, I would like to check in now, if possible.",
+          "translation": {
+            "en": "That is correct, I would like to check in now, if possible.",
+            "fa": "درست است، اگر ممکن است می‌خواهم الان پذیرش شوم."
+          }
+        }
+      },
+      {
+        "id": "in",
+        "text": "in",
+        "pronunciation": {
+          "faReading": "اِن",
+          "ipa": "/ɪn/"
+        },
+        "meaning": {
+          "fa": "در",
+          "en": "inside"
+        },
+        "example": {
+          "text": "That is correct, I would like to check in now, if possible.",
+          "translation": {
+            "en": "That is correct, I would like to check in now, if possible.",
+            "fa": "درست است، اگر ممکن است می‌خواهم الان پذیرش شوم."
+          }
+        }
+      },
+      {
+        "id": "now",
+        "text": "now",
+        "pronunciation": {
+          "faReading": "ناو",
+          "ipa": "/naʊ/"
+        },
+        "meaning": {
+          "fa": "الان",
+          "en": "at this time"
+        },
+        "example": {
+          "text": "That is correct, I would like to check in now, if possible.",
+          "translation": {
+            "en": "That is correct, I would like to check in now, if possible.",
+            "fa": "درست است، اگر ممکن است می‌خواهم الان پذیرش شوم."
+          }
+        }
+      },
+      {
+        "id": "if",
+        "text": "if",
+        "pronunciation": {
+          "faReading": "اِیف",
+          "ipa": "/ɪf/"
+        },
+        "meaning": {
+          "fa": "اگر",
+          "en": "on condition"
+        },
+        "example": {
+          "text": "That is correct, I would like to check in now, if possible.",
+          "translation": {
+            "en": "That is correct, I would like to check in now, if possible.",
+            "fa": "درست است، اگر ممکن است می‌خواهم الان پذیرش شوم."
+          }
+        }
+      },
+      {
+        "id": "possible",
+        "text": "possible",
+        "pronunciation": {
+          "faReading": "پاسِبِل",
+          "ipa": "/ˈpɑːsəbl/"
+        },
+        "meaning": {
+          "fa": "ممکن",
+          "en": "can be done"
+        },
+        "example": {
+          "text": "That is correct, I would like to check in now, if possible.",
+          "translation": {
+            "en": "That is correct, I would like to check in now, if possible.",
+            "fa": "درست است، اگر ممکن است می‌خواهم الان پذیرش شوم."
+          }
+        }
+      },
+      {
+        "id": "of",
+        "text": "of",
+        "pronunciation": {
+          "faReading": "اَو",
+          "ipa": "/əv/"
+        },
+        "meaning": {
+          "fa": "از",
+          "en": "belonging to; part of"
+        },
+        "example": {
+          "text": "Of course, I need your identity document, and I will prepare the room key.",
+          "translation": {
+            "en": "Of course, I need your identity document, and I will prepare the room key.",
+            "fa": "حتماً، مدرک شناسایی‌تان را لازم دارم و کلید اتاق را آماده می‌کنم."
+          }
+        }
+      },
+      {
+        "id": "course",
+        "text": "course",
+        "pronunciation": {
+          "faReading": "کُرس",
+          "ipa": "/kɔːrs/"
+        },
+        "meaning": {
+          "fa": "مسیر (of course: حتماً)",
+          "en": "of course = surely"
+        },
+        "example": {
+          "text": "Of course, I need your identity document, and I will prepare the room key.",
+          "translation": {
+            "en": "Of course, I need your identity document, and I will prepare the room key.",
+            "fa": "حتماً، مدرک شناسایی‌تان را لازم دارم و کلید اتاق را آماده می‌کنم."
+          }
+        }
+      },
+      {
+        "id": "need",
+        "text": "need",
+        "pronunciation": {
+          "faReading": "نید",
+          "ipa": "/niːd/"
+        },
+        "meaning": {
+          "fa": "لازم داشتن",
+          "en": "must have"
+        },
+        "example": {
+          "text": "Of course, I need your identity document, and I will prepare the room key.",
+          "translation": {
+            "en": "Of course, I need your identity document, and I will prepare the room key.",
+            "fa": "حتماً، مدرک شناسایی‌تان را لازم دارم و کلید اتاق را آماده می‌کنم."
+          }
+        }
+      },
+      {
+        "id": "your",
+        "text": "your",
+        "pronunciation": {
+          "faReading": "یور",
+          "ipa": "/jʊr/"
+        },
+        "meaning": {
+          "fa": "مال شما",
+          "en": "belonging to you"
+        },
+        "example": {
+          "text": "Of course, I need your identity document, and I will prepare the room key.",
+          "translation": {
+            "en": "Of course, I need your identity document, and I will prepare the room key.",
+            "fa": "حتماً، مدرک شناسایی‌تان را لازم دارم و کلید اتاق را آماده می‌کنم."
+          }
+        }
+      },
+      {
+        "id": "identity",
+        "text": "identity",
+        "pronunciation": {
+          "faReading": "آیدِنتیتی",
+          "ipa": "/aɪˈdentəti/"
+        },
+        "meaning": {
+          "fa": "هویت",
+          "en": "who someone is"
+        },
+        "example": {
+          "text": "Of course, I need your identity document, and I will prepare the room key.",
+          "translation": {
+            "en": "Of course, I need your identity document, and I will prepare the room key.",
+            "fa": "حتماً، مدرک شناسایی‌تان را لازم دارم و کلید اتاق را آماده می‌کنم."
+          }
+        }
+      },
+      {
+        "id": "document",
+        "text": "document",
+        "pronunciation": {
+          "faReading": "داکیومِنت",
+          "ipa": "/ˈdɑːkjumənt/"
+        },
+        "meaning": {
+          "fa": "مدرک",
+          "en": "an official paper"
+        },
+        "example": {
+          "text": "Of course, I need your identity document, and I will prepare the room key.",
+          "translation": {
+            "en": "Of course, I need your identity document, and I will prepare the room key.",
+            "fa": "حتماً، مدرک شناسایی‌تان را لازم دارم و کلید اتاق را آماده می‌کنم."
+          }
+        }
+      },
+      {
+        "id": "and",
+        "text": "and",
+        "pronunciation": {
+          "faReading": "اَند",
+          "ipa": "/ænd/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "plus; with"
+        },
+        "example": {
+          "text": "Of course, I need your identity document, and I will prepare the room key.",
+          "translation": {
+            "en": "Of course, I need your identity document, and I will prepare the room key.",
+            "fa": "حتماً، مدرک شناسایی‌تان را لازم دارم و کلید اتاق را آماده می‌کنم."
+          }
+        }
+      },
+      {
+        "id": "will",
+        "text": "will",
+        "pronunciation": {
+          "faReading": "ویل",
+          "ipa": "/wɪl/"
+        },
+        "meaning": {
+          "fa": "خواهم",
+          "en": "future word"
+        },
+        "example": {
+          "text": "Of course, I need your identity document, and I will prepare the room key.",
+          "translation": {
+            "en": "Of course, I need your identity document, and I will prepare the room key.",
+            "fa": "حتماً، مدرک شناسایی‌تان را لازم دارم و کلید اتاق را آماده می‌کنم."
+          }
+        }
+      },
+      {
+        "id": "prepare",
+        "text": "prepare",
+        "pronunciation": {
+          "faReading": "پری‌پِر",
+          "ipa": "/prɪˈper/"
+        },
+        "meaning": {
+          "fa": "آماده کردن",
+          "en": "make ready"
+        },
+        "example": {
+          "text": "Of course, I need your identity document, and I will prepare the room key.",
+          "translation": {
+            "en": "Of course, I need your identity document, and I will prepare the room key.",
+            "fa": "حتماً، مدرک شناسایی‌تان را لازم دارم و کلید اتاق را آماده می‌کنم."
+          }
+        }
+      },
+      {
+        "id": "key",
+        "text": "key",
+        "pronunciation": {
+          "faReading": "کی",
+          "ipa": "/kiː/"
+        },
+        "meaning": {
+          "fa": "کلید",
+          "en": "a small metal or card object that opens a door"
+        },
+        "example": {
+          "text": "Of course, I need your identity document, and I will prepare the room key.",
+          "translation": {
+            "en": "Of course, I need your identity document, and I will prepare the room key.",
+            "fa": "حتماً، مدرک شناسایی‌تان را لازم دارم و کلید اتاق را آماده می‌کنم."
+          }
+        }
+      },
+      {
+        "id": "here",
+        "text": "here",
+        "pronunciation": {
+          "faReading": "هیر",
+          "ipa": "/hɪr/"
+        },
+        "meaning": {
+          "fa": "اینجا",
+          "en": "in this place"
+        },
+        "example": {
+          "text": "Here is my passport, and here is the booking confirmation as well.",
+          "translation": {
+            "en": "Here is my passport, and here is the booking confirmation as well.",
+            "fa": "این پاسپورتم است و این هم تأییدیهٔ رزرو."
+          }
+        }
+      },
+      {
+        "id": "my",
+        "text": "my",
+        "pronunciation": {
+          "faReading": "مای",
+          "ipa": "/maɪ/"
+        },
+        "meaning": {
+          "fa": "مال من",
+          "en": "belonging to me"
+        },
+        "example": {
+          "text": "Here is my passport, and here is the booking confirmation as well.",
+          "translation": {
+            "en": "Here is my passport, and here is the booking confirmation as well.",
+            "fa": "این پاسپورتم است و این هم تأییدیهٔ رزرو."
+          }
+        }
+      },
+      {
+        "id": "passport",
+        "text": "passport",
+        "pronunciation": {
+          "faReading": "پَس‌پُرت",
+          "ipa": "/ˈpæspɔːrt/"
+        },
+        "meaning": {
+          "fa": "گذرنامه",
+          "en": "a travel identity book"
+        },
+        "example": {
+          "text": "Here is my passport, and here is the booking confirmation as well.",
+          "translation": {
+            "en": "Here is my passport, and here is the booking confirmation as well.",
+            "fa": "این پاسپورتم است و این هم تأییدیهٔ رزرو."
+          }
+        }
+      },
+      {
+        "id": "booking",
+        "text": "booking",
+        "pronunciation": {
+          "faReading": "بوکینگ",
+          "ipa": "/ˈbʊkɪŋ/"
+        },
+        "meaning": {
+          "fa": "رزرو",
+          "en": "a reservation"
+        },
+        "example": {
+          "text": "Here is my passport, and here is the booking confirmation as well.",
+          "translation": {
+            "en": "Here is my passport, and here is the booking confirmation as well.",
+            "fa": "این پاسپورتم است و این هم تأییدیهٔ رزرو."
+          }
+        }
+      },
+      {
+        "id": "confirmation",
+        "text": "confirmation",
+        "pronunciation": {
+          "faReading": "کانفِرمِیشِن",
+          "ipa": "/ˌkɑːnfərˈmeɪʃn/"
+        },
+        "meaning": {
+          "fa": "تأییدیه",
+          "en": "a message that proves a booking"
+        },
+        "example": {
+          "text": "Here is my passport, and here is the booking confirmation as well.",
+          "translation": {
+            "en": "Here is my passport, and here is the booking confirmation as well.",
+            "fa": "این پاسپورتم است و این هم تأییدیهٔ رزرو."
+          }
+        }
+      },
+      {
+        "id": "as",
+        "text": "as",
+        "pronunciation": {
+          "faReading": "اَز",
+          "ipa": "/æz/"
+        },
+        "meaning": {
+          "fa": "همان‌طور که",
+          "en": "in the way that"
+        },
+        "example": {
+          "text": "Here is my passport, and here is the booking confirmation as well.",
+          "translation": {
+            "en": "Here is my passport, and here is the booking confirmation as well.",
+            "fa": "این پاسپورتم است و این هم تأییدیهٔ رزرو."
+          }
+        }
+      },
+      {
+        "id": "well",
+        "text": "well",
+        "pronunciation": {
+          "faReading": "وِل",
+          "ipa": "/wel/"
+        },
+        "meaning": {
+          "fa": "خوب",
+          "en": "in a good way"
+        },
+        "example": {
+          "text": "Here is my passport, and here is the booking confirmation as well.",
+          "translation": {
+            "en": "Here is my passport, and here is the booking confirmation as well.",
+            "fa": "این پاسپورتم است و این هم تأییدیهٔ رزرو."
+          }
+        }
+      },
+      {
+        "id": "thank",
+        "text": "thank",
+        "pronunciation": {
+          "faReading": "ثَنک",
+          "ipa": "/θæŋk/"
+        },
+        "meaning": {
+          "fa": "تشکر",
+          "en": "say thanks"
+        },
+        "example": {
+          "text": "Thank you, I have completed the check-in, here is your key and card.",
+          "translation": {
+            "en": "Thank you, I have completed the check-in, here is your key and card.",
+            "fa": "ممنون، پذیرش را انجام دادم، این کلید و کارتتان است."
+          }
+        }
+      },
+      {
+        "id": "completed",
+        "text": "completed",
+        "pronunciation": {
+          "faReading": "کِمپلیتید",
+          "ipa": "/kəmˈpliːtɪd/"
+        },
+        "meaning": {
+          "fa": "انجام دادم؛ تمام کردم",
+          "en": "finished"
+        },
+        "example": {
+          "text": "Thank you, I have completed the check-in, here is your key and card.",
+          "translation": {
+            "en": "Thank you, I have completed the check-in, here is your key and card.",
+            "fa": "ممنون، پذیرش را انجام دادم، این کلید و کارتتان است."
+          }
+        }
+      },
+      {
+        "id": "check-in",
+        "text": "check-in",
+        "pronunciation": {
+          "faReading": "چِک‌این",
+          "ipa": "/ˈtʃek ɪn/"
+        },
+        "meaning": {
+          "fa": "پذیرش (ورود به هتل)",
+          "en": "the process of arriving and registering"
+        },
+        "example": {
+          "text": "Thank you, I have completed the check-in, here is your key and card.",
+          "translation": {
+            "en": "Thank you, I have completed the check-in, here is your key and card.",
+            "fa": "ممنون، پذیرش را انجام دادم، این کلید و کارتتان است."
+          }
+        }
+      },
+      {
+        "id": "card",
+        "text": "card",
+        "pronunciation": {
+          "faReading": "کارد",
+          "ipa": "/kɑrd/"
+        },
+        "meaning": {
+          "fa": "کارت",
+          "en": "card; a payment card"
+        },
+        "example": {
+          "text": "Thank you, I have completed the check-in, here is your key and card.",
+          "translation": {
+            "en": "Thank you, I have completed the check-in, here is your key and card.",
+            "fa": "ممنون، پذیرش را انجام دادم، این کلید و کارتتان است."
+          }
+        }
+      },
+      {
+        "id": "could",
+        "text": "could",
+        "pronunciation": {
+          "faReading": "کود",
+          "ipa": "/kʊd/"
+        },
+        "meaning": {
+          "fa": "می‌توانستید (درخواست مودبانه)",
+          "en": "polite request word"
+        },
+        "example": {
+          "text": "Thank you, could you tell me where the breakfast is served and at what time?",
+          "translation": {
+            "en": "Thank you, could you tell me where the breakfast is served and at what time?",
+            "fa": "ممنون، می‌شود بگویید صبحانه کجا و چه ساعتی سرو می‌شود؟"
+          }
+        }
+      },
+      {
+        "id": "tell",
+        "text": "tell",
+        "pronunciation": {
+          "faReading": "تِل",
+          "ipa": "/tel/"
+        },
+        "meaning": {
+          "fa": "گفتن",
+          "en": "say to someone"
+        },
+        "example": {
+          "text": "Thank you, could you tell me where the breakfast is served and at what time?",
+          "translation": {
+            "en": "Thank you, could you tell me where the breakfast is served and at what time?",
+            "fa": "ممنون، می‌شود بگویید صبحانه کجا و چه ساعتی سرو می‌شود؟"
+          }
+        }
+      },
+      {
+        "id": "where",
+        "text": "where",
+        "pronunciation": {
+          "faReading": "وِر",
+          "ipa": "/wɛr/"
+        },
+        "meaning": {
+          "fa": "کجا",
+          "en": "where; at what place"
+        },
+        "example": {
+          "text": "Thank you, could you tell me where the breakfast is served and at what time?",
+          "translation": {
+            "en": "Thank you, could you tell me where the breakfast is served and at what time?",
+            "fa": "ممنون، می‌شود بگویید صبحانه کجا و چه ساعتی سرو می‌شود؟"
+          }
+        }
+      },
+      {
+        "id": "breakfast",
+        "text": "breakfast",
+        "pronunciation": {
+          "faReading": "بِرِکفَست",
+          "ipa": "/ˈbrɛkfəst/"
+        },
+        "meaning": {
+          "fa": "صبحانه",
+          "en": "breakfast; first meal"
+        },
+        "example": {
+          "text": "Thank you, could you tell me where the breakfast is served and at what time?",
+          "translation": {
+            "en": "Thank you, could you tell me where the breakfast is served and at what time?",
+            "fa": "ممنون، می‌شود بگویید صبحانه کجا و چه ساعتی سرو می‌شود؟"
+          }
+        }
+      },
+      {
+        "id": "served",
+        "text": "served",
+        "pronunciation": {
+          "faReading": "سِرود",
+          "ipa": "/sɜːrvd/"
+        },
+        "meaning": {
+          "fa": "سرو می‌شود",
+          "en": "given to people"
+        },
+        "example": {
+          "text": "Thank you, could you tell me where the breakfast is served and at what time?",
+          "translation": {
+            "en": "Thank you, could you tell me where the breakfast is served and at what time?",
+            "fa": "ممنون، می‌شود بگویید صبحانه کجا و چه ساعتی سرو می‌شود؟"
+          }
+        }
+      },
+      {
+        "id": "at",
+        "text": "at",
+        "pronunciation": {
+          "faReading": "اَت",
+          "ipa": "/æt/"
+        },
+        "meaning": {
+          "fa": "در",
+          "en": "in a place"
+        },
+        "example": {
+          "text": "Thank you, could you tell me where the breakfast is served and at what time?",
+          "translation": {
+            "en": "Thank you, could you tell me where the breakfast is served and at what time?",
+            "fa": "ممنون، می‌شود بگویید صبحانه کجا و چه ساعتی سرو می‌شود؟"
+          }
+        }
+      },
+      {
+        "id": "what",
+        "text": "what",
+        "pronunciation": {
+          "faReading": "وات",
+          "ipa": "/wɑːt/"
+        },
+        "meaning": {
+          "fa": "چه",
+          "en": "which thing"
+        },
+        "example": {
+          "text": "Thank you, could you tell me where the breakfast is served and at what time?",
+          "translation": {
+            "en": "Thank you, could you tell me where the breakfast is served and at what time?",
+            "fa": "ممنون، می‌شود بگویید صبحانه کجا و چه ساعتی سرو می‌شود؟"
+          }
+        }
+      },
+      {
+        "id": "time",
+        "text": "time",
+        "pronunciation": {
+          "faReading": "تایم",
+          "ipa": "/taɪm/"
+        },
+        "meaning": {
+          "fa": "وقت",
+          "en": "hours and minutes"
+        },
+        "example": {
+          "text": "Thank you, could you tell me where the breakfast is served and at what time?",
+          "translation": {
+            "en": "Thank you, could you tell me where the breakfast is served and at what time?",
+            "fa": "ممنون، می‌شود بگویید صبحانه کجا و چه ساعتی سرو می‌شود؟"
+          }
+        }
+      },
+      {
+        "id": "restaurant",
+        "text": "restaurant",
+        "pronunciation": {
+          "faReading": "رِستِرانت",
+          "ipa": "/ˈrestərɑːnt/"
+        },
+        "meaning": {
+          "fa": "رستوران",
+          "en": "a place to eat meals"
+        },
+        "example": {
+          "text": "Breakfast is served in the restaurant on the ground floor, from seven to ten.",
+          "translation": {
+            "en": "Breakfast is served in the restaurant on the ground floor, from seven to ten.",
+            "fa": "صبحانه در رستوران طبقهٔ همکف، از هفت تا ده سرو می‌شود."
+          }
+        }
+      },
+      {
+        "id": "on",
+        "text": "on",
+        "pronunciation": {
+          "faReading": "آن",
+          "ipa": "/ɑːn/"
+        },
+        "meaning": {
+          "fa": "روی",
+          "en": "touching the top"
+        },
+        "example": {
+          "text": "Breakfast is served in the restaurant on the ground floor, from seven to ten.",
+          "translation": {
+            "en": "Breakfast is served in the restaurant on the ground floor, from seven to ten.",
+            "fa": "صبحانه در رستوران طبقهٔ همکف، از هفت تا ده سرو می‌شود."
+          }
+        }
+      },
+      {
+        "id": "ground",
+        "text": "ground",
+        "pronunciation": {
+          "faReading": "گراوند",
+          "ipa": "/ɡraʊnd/"
+        },
+        "meaning": {
+          "fa": "همکف (ground floor)",
+          "en": "the floor at street level (ground floor)"
+        },
+        "example": {
+          "text": "Breakfast is served in the restaurant on the ground floor, from seven to ten.",
+          "translation": {
+            "en": "Breakfast is served in the restaurant on the ground floor, from seven to ten.",
+            "fa": "صبحانه در رستوران طبقهٔ همکف، از هفت تا ده سرو می‌شود."
+          }
+        }
+      },
+      {
+        "id": "floor",
+        "text": "floor",
+        "pronunciation": {
+          "faReading": "فلُر",
+          "ipa": "/flɔːr/"
+        },
+        "meaning": {
+          "fa": "طبقه",
+          "en": "a level of a building"
+        },
+        "example": {
+          "text": "Breakfast is served in the restaurant on the ground floor, from seven to ten.",
+          "translation": {
+            "en": "Breakfast is served in the restaurant on the ground floor, from seven to ten.",
+            "fa": "صبحانه در رستوران طبقهٔ همکف، از هفت تا ده سرو می‌شود."
+          }
+        }
+      },
+      {
+        "id": "from",
+        "text": "from",
+        "pronunciation": {
+          "faReading": "فرام",
+          "ipa": "/frʌm/"
+        },
+        "meaning": {
+          "fa": "از",
+          "en": "starting at"
+        },
+        "example": {
+          "text": "Breakfast is served in the restaurant on the ground floor, from seven to ten.",
+          "translation": {
+            "en": "Breakfast is served in the restaurant on the ground floor, from seven to ten.",
+            "fa": "صبحانه در رستوران طبقهٔ همکف، از هفت تا ده سرو می‌شود."
+          }
+        }
+      },
+      {
+        "id": "seven",
+        "text": "seven",
+        "pronunciation": {
+          "faReading": "سِوِن",
+          "ipa": "/ˈsevn/"
+        },
+        "meaning": {
+          "fa": "هفت",
+          "en": "the number 7"
+        },
+        "example": {
+          "text": "Breakfast is served in the restaurant on the ground floor, from seven to ten.",
+          "translation": {
+            "en": "Breakfast is served in the restaurant on the ground floor, from seven to ten.",
+            "fa": "صبحانه در رستوران طبقهٔ همکف، از هفت تا ده سرو می‌شود."
+          }
+        }
+      },
+      {
+        "id": "ten",
+        "text": "ten",
+        "pronunciation": {
+          "faReading": "تِن",
+          "ipa": "/ten/"
+        },
+        "meaning": {
+          "fa": "ده",
+          "en": "the number 10"
+        },
+        "example": {
+          "text": "Breakfast is served in the restaurant on the ground floor, from seven to ten.",
+          "translation": {
+            "en": "Breakfast is served in the restaurant on the ground floor, from seven to ten.",
+            "fa": "صبحانه در رستوران طبقهٔ همکف، از هفت تا ده سرو می‌شود."
+          }
+        }
+      },
+      {
+        "id": "perfect",
+        "text": "perfect",
+        "pronunciation": {
+          "faReading": "پِرفِکت",
+          "ipa": "/ˈpɜːrfɪkt/"
+        },
+        "meaning": {
+          "fa": "بی‌نقص",
+          "en": "without fault"
+        },
+        "example": {
+          "text": "That is perfect, I will go up to the room and settle in now.",
+          "translation": {
+            "en": "That is perfect, I will go up to the room and settle in now.",
+            "fa": "عالی است، حالا به اتاق می‌روم و مستقر می‌شوم."
+          }
+        }
+      },
+      {
+        "id": "go",
+        "text": "go",
+        "pronunciation": {
+          "faReading": "گو",
+          "ipa": "/ɡoʊ/"
+        },
+        "meaning": {
+          "fa": "رفتن",
+          "en": "move away"
+        },
+        "example": {
+          "text": "That is perfect, I will go up to the room and settle in now.",
+          "translation": {
+            "en": "That is perfect, I will go up to the room and settle in now.",
+            "fa": "عالی است، حالا به اتاق می‌روم و مستقر می‌شوم."
+          }
+        }
+      },
+      {
+        "id": "up",
+        "text": "up",
+        "pronunciation": {
+          "faReading": "آپ",
+          "ipa": "/ʌp/"
+        },
+        "meaning": {
+          "fa": "بالا؛ تا (up to)",
+          "en": "to a higher place; as many as (up to)"
+        },
+        "example": {
+          "text": "That is perfect, I will go up to the room and settle in now.",
+          "translation": {
+            "en": "That is perfect, I will go up to the room and settle in now.",
+            "fa": "عالی است، حالا به اتاق می‌روم و مستقر می‌شوم."
+          }
+        }
+      },
+      {
+        "id": "settle",
+        "text": "settle",
+        "pronunciation": {
+          "faReading": "سِتِل",
+          "ipa": "/ˈsetl/"
+        },
+        "meaning": {
+          "fa": "تسویه کردن؛ جا افتادن (settle in)",
+          "en": "pay (a bill); get comfortable in a new place"
+        },
+        "example": {
+          "text": "That is perfect, I will go up to the room and settle in now.",
+          "translation": {
+            "en": "That is perfect, I will go up to the room and settle in now.",
+            "fa": "عالی است، حالا به اتاق می‌روم و مستقر می‌شوم."
+          }
+        }
+      },
+      {
+        "id": "are",
+        "text": "are",
+        "pronunciation": {
+          "faReading": "آر",
+          "ipa": "/ɑːr/"
+        },
+        "meaning": {
+          "fa": "هستید/هستند",
+          "en": "you/they are"
+        },
+        "example": {
+          "text": "You are welcome, the elevator is on your right, enjoy your stay.",
+          "translation": {
+            "en": "You are welcome, the elevator is on your right, enjoy your stay.",
+            "fa": "خواهش می‌کنم، آسانسور سمت راست شماست، اقامت خوبی داشته باشید."
+          }
+        }
+      },
+      {
+        "id": "welcome",
+        "text": "welcome",
+        "pronunciation": {
+          "faReading": "وِلکِم",
+          "ipa": "/ˈwelkəm/"
+        },
+        "meaning": {
+          "fa": "خواهش می‌کنم",
+          "en": "polite reply to thanks"
+        },
+        "example": {
+          "text": "You are welcome, the elevator is on your right, enjoy your stay.",
+          "translation": {
+            "en": "You are welcome, the elevator is on your right, enjoy your stay.",
+            "fa": "خواهش می‌کنم، آسانسور سمت راست شماست، اقامت خوبی داشته باشید."
+          }
+        }
+      },
+      {
+        "id": "elevator",
+        "text": "elevator",
+        "pronunciation": {
+          "faReading": "اِلِوِیتِر",
+          "ipa": "/ˈelɪveɪtər/"
+        },
+        "meaning": {
+          "fa": "آسانسور",
+          "en": "a machine that carries people between floors"
+        },
+        "example": {
+          "text": "You are welcome, the elevator is on your right, enjoy your stay.",
+          "translation": {
+            "en": "You are welcome, the elevator is on your right, enjoy your stay.",
+            "fa": "خواهش می‌کنم، آسانسور سمت راست شماست، اقامت خوبی داشته باشید."
+          }
+        }
+      },
+      {
+        "id": "right",
+        "text": "right",
+        "pronunciation": {
+          "faReading": "رایت",
+          "ipa": "/raɪt/"
+        },
+        "meaning": {
+          "fa": "راست؛ درست؛ مناسب",
+          "en": "the side opposite left; correct; suitable"
+        },
+        "example": {
+          "text": "You are welcome, the elevator is on your right, enjoy your stay.",
+          "translation": {
+            "en": "You are welcome, the elevator is on your right, enjoy your stay.",
+            "fa": "خواهش می‌کنم، آسانسور سمت راست شماست، اقامت خوبی داشته باشید."
+          }
+        }
+      },
+      {
+        "id": "enjoy",
+        "text": "enjoy",
+        "pronunciation": {
+          "faReading": "اِنجوی",
+          "ipa": "/ɪnˈdʒɔɪ/"
+        },
+        "meaning": {
+          "fa": "لذت بردن",
+          "en": "enjoy; to take pleasure"
+        },
+        "example": {
+          "text": "You are welcome, the elevator is on your right, enjoy your stay.",
+          "translation": {
+            "en": "You are welcome, the elevator is on your right, enjoy your stay.",
+            "fa": "خواهش می‌کنم، آسانسور سمت راست شماست، اقامت خوبی داشته باشید."
+          }
+        }
+      },
+      {
+        "id": "stay",
+        "text": "stay",
+        "pronunciation": {
+          "faReading": "اِستِی",
+          "ipa": "/steɪ/"
+        },
+        "meaning": {
+          "fa": "اقامت",
+          "en": "time spent in a place"
+        },
+        "example": {
+          "text": "You are welcome, the elevator is on your right, enjoy your stay.",
+          "translation": {
+            "en": "You are welcome, the elevator is on your right, enjoy your stay.",
+            "fa": "خواهش می‌کنم، آسانسور سمت راست شماست، اقامت خوبی داشته باشید."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "do-you-have-a-reservation",
+        "title": {
+          "en": "Do you have a reservation?",
+          "fa": "رزرو دارید؟"
+        },
+        "explanation": {
+          "en": "Do you have + noun? is a simple yes/no question. Receptionists use it to start check-in.",
+          "fa": "Do you have + اسم؟ یک سؤال بله/خیر ساده است و متصدی پذیرش با آن پذیرش را شروع می‌کند."
+        },
+        "example": {
+          "text": "Good morning, how can I help you, do you have a reservation?",
+          "translation": {
+            "en": "Good morning, how can I help you, do you have a reservation?",
+            "fa": "صبح بخیر، چطور می‌توانم کمکتان کنم؟ رزرو دارید؟"
+          }
+        },
+        "takeaway": {
+          "en": "Use 'do you have …?' to ask about something a person owns or booked.",
+          "fa": "برای پرسیدن چیزی که کسی دارد یا رزرو کرده از do you have …? استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Yes/no questions with do",
+              "fa": "سؤال بله/خیر با do"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "how can i help you , do you have a reservation"
+                },
+                {
+                  "en": "Do you have + a + noun?",
+                  "fa": "… دارید؟"
+                },
+                {
+                  "en": "Ask yes/no",
+                  "fa": "سؤال بله/خیر"
+                }
+              ],
+              [
+                {
+                  "text": "yes , i have a reservation"
+                },
+                {
+                  "en": "Yes , I have + a + noun",
+                  "fa": "بله ، … دارم"
+                },
+                {
+                  "en": "Short answer",
+                  "fa": "پاسخ کوتاه"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "under-the-name",
+        "title": {
+          "en": "I have a reservation under the name Rezaei.",
+          "fa": "به نام رضایی رزرو دارم."
+        },
+        "explanation": {
+          "en": "Under the name + name tells whose name is on a booking. I booked it last week uses the past simple for a finished action.",
+          "fa": "Under the name + نام می‌گوید رزرو به نام چه کسی است و I booked it last week با گذشتهٔ ساده کار تمام‌شده را می‌گوید."
+        },
+        "example": {
+          "text": "Yes, I have a reservation under the name Rezaei, I booked it last week.",
+          "translation": {
+            "en": "Yes, I have a reservation under the name Rezaei, I booked it last week.",
+            "fa": "بله، به نام رضایی رزرو دارم، هفتهٔ پیش رزرو کردم."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'under the name …' when you give your booking name.",
+          "fa": "هنگام گفتن نام رزرو از under the name … استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Giving a booking name",
+              "fa": "گفتن نام رزرو"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "i have a reservation under the name rezaei"
+                },
+                {
+                  "en": "a reservation + under the name + name",
+                  "fa": "رزرو به نام …"
+                },
+                {
+                  "en": "Give the name",
+                  "fa": "گفتن نام"
+                }
+              ],
+              [
+                {
+                  "text": "i booked it last week"
+                },
+                {
+                  "en": "past simple + last + time",
+                  "fa": "گذشتهٔ ساده + last + زمان"
+                },
+                {
+                  "en": "Say when",
+                  "fa": "گفتن زمان"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "would-like-to-if-possible",
+        "title": {
+          "en": "I would like to check in now, if possible.",
+          "fa": "اگر ممکن است، می‌خواهم الان پذیرش شوم."
+        },
+        "explanation": {
+          "en": "I would like to + verb is a polite way to say what you want. If possible makes it softer.",
+          "fa": "I would like to + فعل روش مودبانهٔ گفتن خواسته است و if possible آن را نرم‌تر می‌کند."
+        },
+        "example": {
+          "text": "That is correct, I would like to check in now, if possible.",
+          "translation": {
+            "en": "That is correct, I would like to check in now, if possible.",
+            "fa": "درست است، اگر ممکن است می‌خواهم الان پذیرش شوم."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'I would like to …, if possible' for polite requests.",
+          "fa": "برای درخواست مودبانه از I would like to …, if possible استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Polite wishes",
+              "fa": "خواستهٔ مودبانه"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "i would like to check in now , if possible"
+                },
+                {
+                  "en": "I would like to + verb , if possible",
+                  "fa": "می‌خواهم … ، اگر ممکن است"
+                },
+                {
+                  "en": "Ask politely",
+                  "fa": "درخواست مودبانه"
+                }
+              ],
+              [
+                {
+                  "text": "is that correct"
+                },
+                {
+                  "en": "Is that correct?",
+                  "fa": "درست است؟"
+                },
+                {
+                  "en": "Check information",
+                  "fa": "بررسی اطلاعات"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "could-you-tell-me-where",
+        "title": {
+          "en": "Could you tell me where the breakfast is served?",
+          "fa": "می‌شود بگویید صبحانه کجا سرو می‌شود؟"
+        },
+        "explanation": {
+          "en": "After could you tell me, the question uses statement order: where the breakfast is served (not 'where is').",
+          "fa": "بعد از could you tell me، سؤال ترتیب جملهٔ خبری دارد: where the breakfast is served (نه where is)."
+        },
+        "example": {
+          "text": "Thank you, could you tell me where the breakfast is served and at what time?",
+          "translation": {
+            "en": "Thank you, could you tell me where the breakfast is served and at what time?",
+            "fa": "ممنون، می‌شود بگویید صبحانه کجا و چه ساعتی سرو می‌شود؟"
+          }
+        },
+        "takeaway": {
+          "en": "Use 'could you tell me where/what time + subject + verb' to ask politely.",
+          "fa": "برای پرسیدن مودبانه از could you tell me where/what time + فاعل + فعل استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Indirect questions",
+              "fa": "سؤال غیرمستقیم"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "could you tell me where the breakfast is served"
+                },
+                {
+                  "en": "Could you tell me + where + subject + verb?",
+                  "fa": "می‌شود بگویید … کجا …؟"
+                },
+                {
+                  "en": "Ask the place politely",
+                  "fa": "پرسیدن مکان مودبانه"
+                }
+              ],
+              [
+                {
+                  "text": "and at what time"
+                },
+                {
+                  "en": "and at what time?",
+                  "fa": "و چه ساعتی؟"
+                },
+                {
+                  "en": "Add a second question",
+                  "fa": "سؤال دوم"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "on-floor-from-to",
+        "title": {
+          "en": "Breakfast is served on the ground floor, from seven to ten.",
+          "fa": "صبحانه در طبقهٔ همکف، از هفت تا ده سرو می‌شود."
+        },
+        "explanation": {
+          "en": "On the + floor gives the level. From + time + to + time gives the opening period.",
+          "fa": "On the + floor طبقه را می‌گوید و from + زمان + to + زمان بازهٔ زمانی را."
+        },
+        "example": {
+          "text": "Breakfast is served in the restaurant on the ground floor, from seven to ten.",
+          "translation": {
+            "en": "Breakfast is served in the restaurant on the ground floor, from seven to ten.",
+            "fa": "صبحانه در رستوران طبقهٔ همکف، از هفت تا ده سرو می‌شود."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'on the … floor, from … to …' to give place and time together.",
+          "fa": "برای گفتن هم‌زمان مکان و زمان از on the … floor, from … to … استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Place and time",
+              "fa": "مکان و زمان"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "in the restaurant on the ground floor , from seven to ten"
+                },
+                {
+                  "en": "on the + floor , from + time + to + time",
+                  "fa": "در طبقهٔ … ، از … تا …"
+                },
+                {
+                  "en": "Give place and time",
+                  "fa": "گفتن مکان و زمان"
+                }
+              ],
+              [
+                {
+                  "text": "the elevator is on your right"
+                },
+                {
+                  "en": "on your right / left",
+                  "fa": "سمت راست / چپ شما"
+                },
+                {
+                  "en": "Give direction",
+                  "fa": "گفتن جهت"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "under-the-name",
+        "text": "under the name",
+        "pronunciation": {
+          "faReading": "آندِر ذِ نِیم",
+          "ipa": "/ˈʌndər ðə neɪm/"
+        },
+        "meaning": {
+          "en": "with this name on the booking",
+          "fa": "به نامِ"
+        },
+        "context": {
+          "en": "How the guest identifies the booking.",
+          "fa": "چطور مهمان رزرو را معرفی می‌کند."
+        },
+        "example": {
+          "text": "Yes, I have a reservation under the name Rezaei, I booked it last week.",
+          "translation": {
+            "en": "Yes, I have a reservation under the name Rezaei, I booked it last week.",
+            "fa": "بله، به نام رضایی رزرو دارم، هفتهٔ پیش رزرو کردم."
+          }
+        }
+      },
+      {
+        "id": "check-in",
+        "text": "check in",
+        "pronunciation": {
+          "faReading": "چِک این",
+          "ipa": "/tʃek ɪn/"
+        },
+        "meaning": {
+          "en": "register when you arrive at a hotel",
+          "fa": "پذیرش شدن (در هتل)"
+        },
+        "context": {
+          "en": "What the guest wants to do now.",
+          "fa": "کاری که مهمان الان می‌خواهد بکند."
+        },
+        "example": {
+          "text": "That is correct, I would like to check in now, if possible.",
+          "translation": {
+            "en": "That is correct, I would like to check in now, if possible.",
+            "fa": "درست است، اگر ممکن است می‌خواهم الان پذیرش شوم."
+          }
+        }
+      },
+      {
+        "id": "booking-confirmation",
+        "text": "booking confirmation",
+        "pronunciation": {
+          "faReading": "بوکینگ کانفِرمِیشِن",
+          "ipa": "/ˈbʊkɪŋ ˌkɑːnfərˈmeɪʃn/"
+        },
+        "meaning": {
+          "en": "a message that proves the booking",
+          "fa": "تأییدیهٔ رزرو"
+        },
+        "context": {
+          "en": "A document the guest shows with the passport.",
+          "fa": "مدرکی که مهمان همراه پاسپورت نشان می‌دهد."
+        },
+        "example": {
+          "text": "Here is my passport, and here is the booking confirmation as well.",
+          "translation": {
+            "en": "Here is my passport, and here is the booking confirmation as well.",
+            "fa": "این پاسپورتم است و این هم تأییدیهٔ رزرو."
+          }
+        }
+      },
+      {
+        "id": "ground-floor",
+        "text": "ground floor",
+        "pronunciation": {
+          "faReading": "گراوند فلُر",
+          "ipa": "/ɡraʊnd flɔːr/"
+        },
+        "meaning": {
+          "en": "the floor at street level",
+          "fa": "طبقهٔ همکف"
+        },
+        "context": {
+          "en": "Where the breakfast restaurant is.",
+          "fa": "جای رستوران صبحانه."
+        },
+        "example": {
+          "text": "Breakfast is served in the restaurant on the ground floor, from seven to ten.",
+          "translation": {
+            "en": "Breakfast is served in the restaurant on the ground floor, from seven to ten.",
+            "fa": "صبحانه در رستوران طبقهٔ همکف، از هفت تا ده سرو می‌شود."
+          }
+        }
+      },
+      {
+        "id": "settle-in",
+        "text": "settle in",
+        "pronunciation": {
+          "faReading": "سِتِل این",
+          "ipa": "/ˈsetl ɪn/"
+        },
+        "meaning": {
+          "en": "get comfortable in a new place",
+          "fa": "جا افتادن؛ مستقر شدن"
+        },
+        "context": {
+          "en": "What the guest will do in the room.",
+          "fa": "کاری که مهمان در اتاق می‌کند."
+        },
+        "example": {
+          "text": "That is perfect, I will go up to the room and settle in now.",
+          "translation": {
+            "en": "That is perfect, I will go up to the room and settle in now.",
+            "fa": "عالی است، حالا به اتاق می‌روم و مستقر می‌شوم."
+          }
+        }
+      },
+      {
+        "id": "enjoy-your-stay",
+        "text": "enjoy your stay",
+        "pronunciation": {
+          "faReading": "اینجوی یُر اِستِی",
+          "ipa": "/ɪnˈdʒɔɪ jɔːr steɪ/"
+        },
+        "meaning": {
+          "en": "have a good time at the hotel",
+          "fa": "اقامت خوبی داشته باشید"
+        },
+        "context": {
+          "en": "The receptionist's goodbye.",
+          "fa": "خداحافظی متصدی پذیرش."
+        },
+        "example": {
+          "text": "You are welcome, the elevator is on your right, enjoy your stay.",
+          "translation": {
+            "en": "You are welcome, the elevator is on your right, enjoy your stay.",
+            "fa": "خواهش می‌کنم، آسانسور سمت راست شماست، اقامت خوبی داشته باشید."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "gist-where",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "Where does this conversation happen?",
+          "fa": "این گفت‌وگو کجا رخ می‌دهد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "at a hotel reception",
+              "fa": "در پذیرش هتل"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "at an airport gate",
+              "fa": "در گیت فرودگاه"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "in a bank",
+              "fa": "در بانک"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "in a shop",
+              "fa": "در فروشگاه"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "The receptionist asks about the reservation and prepares the room key.",
+          "fa": "متصدی پذیرش دربارهٔ رزرو می‌پرسد و کلید اتاق را آماده می‌کند."
+        },
+        "evidenceTurnIds": [
+          "t01",
+          "t05"
+        ]
+      },
+      {
+        "id": "detail-room",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "What did the guest book?",
+          "fa": "مهمان چه چیزی رزرو کرده است؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "a single room for two nights",
+              "fa": "اتاق یک‌نفره برای دو شب"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "a double room for one night",
+              "fa": "اتاق دونفره برای یک شب"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "a single room for a week",
+              "fa": "اتاق یک‌نفره برای یک هفته"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "an apartment for two nights",
+              "fa": "آپارتمان برای دو شب"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "A single room for two nights, is that correct?",
+          "fa": "اتاق یک‌نفره برای دو شب، درست است؟"
+        },
+        "evidenceTurnIds": [
+          "t03"
+        ]
+      },
+      {
+        "id": "detail-documents",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "What does the guest give the receptionist?",
+          "fa": "مهمان چه چیزی به متصدی پذیرش می‌دهد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "a passport and the booking confirmation",
+              "fa": "پاسپورت و تأییدیهٔ رزرو"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "only a credit card",
+              "fa": "فقط کارت اعتباری"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "a boarding pass",
+              "fa": "کارت پرواز"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "a room key",
+              "fa": "کلید اتاق"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "Here is my passport, and here is the booking confirmation as well.",
+          "fa": "این پاسپورتم است و این هم تأییدیهٔ رزرو."
+        },
+        "evidenceTurnIds": [
+          "t06"
+        ]
+      },
+      {
+        "id": "detail-breakfast",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "Where and when is breakfast served?",
+          "fa": "صبحانه کجا و کی سرو می‌شود؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "on the ground floor, from seven to ten",
+              "fa": "طبقهٔ همکف، از هفت تا ده"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "in the room, at eight",
+              "fa": "در اتاق، ساعت هشت"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "on the second floor, from six to nine",
+              "fa": "طبقهٔ دوم، از شش تا نه"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "in the lobby, all day",
+              "fa": "در لابی، تمام روز"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "Breakfast is served in the restaurant on the ground floor, from seven to ten.",
+          "fa": "صبحانه در رستوران طبقهٔ همکف، از هفت تا ده سرو می‌شود."
+        },
+        "evidenceTurnIds": [
+          "t09"
+        ]
+      },
+      {
+        "id": "review-next",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "What will the guest do next?",
+          "fa": "مهمان بعد چه می‌کند؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "go up to the room and settle in",
+              "fa": "به اتاق می‌رود و مستقر می‌شود"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "go to breakfast",
+              "fa": "برای صبحانه می‌رود"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "leave the hotel",
+              "fa": "هتل را ترک می‌کند"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "change the booking",
+              "fa": "رزرو را تغییر می‌دهد"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "I will go up to the room and settle in now.",
+          "fa": "حالا به اتاق می‌روم و مستقر می‌شوم."
+        },
+        "evidenceTurnIds": [
+          "t10"
+        ]
+      }
+    ]
+  }
+}
