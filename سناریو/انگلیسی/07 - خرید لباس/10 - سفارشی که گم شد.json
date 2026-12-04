@@ -1,0 +1,4461 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "en-t07-s10",
+  "categoryId": "clothes-shopping",
+  "targetLanguage": "en",
+  "locale": "en-US",
+  "level": "B2",
+  "title": {
+    "fa": "سفارشی که گم شد",
+    "en": "The Order That Got Lost"
+  },
+  "objective": {
+    "fa": "خرید آنلاین و پیگیری تلفنی سفارش",
+    "en": "Follow up an online order by phone."
+  },
+  "speakers": [
+    {
+      "id": "reza",
+      "name": "Reza",
+      "gender": "man"
+    },
+    {
+      "id": "agent",
+      "name": "Agent",
+      "gender": "woman"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "reza",
+      "text": "The package I ordered never arrived, and the tracking shows it was delivered.",
+      "translation": {
+        "en": "The package I ordered never arrived, and the tracking shows it was delivered.",
+        "fa": "بسته‌ای که سفارش دادم نرسید و رهگیری می‌گوید تحویل شده است."
+      },
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "package",
+          "gloss": {
+            "fa": "بسته",
+            "en": "wrapped parcel"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "ordered",
+          "gloss": {
+            "fa": "سفارش دادم",
+            "en": "requested goods"
+          }
+        },
+        {
+          "surface": "never",
+          "gloss": {
+            "fa": "هرگز",
+            "en": "not ever"
+          }
+        },
+        {
+          "surface": "arrived,",
+          "gloss": {
+            "fa": "رسید",
+            "en": "came to a place"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "tracking",
+          "gloss": {
+            "fa": "رهگیری",
+            "en": "following a parcel"
+          }
+        },
+        {
+          "surface": "shows",
+          "gloss": {
+            "fa": "نشان می‌دهد",
+            "en": "makes visible"
+          }
+        },
+        {
+          "surface": "it",
+          "gloss": {
+            "fa": "آن",
+            "en": "a thing"
+          }
+        },
+        {
+          "surface": "was",
+          "gloss": {
+            "fa": "بود",
+            "en": "past of is"
+          }
+        },
+        {
+          "surface": "delivered.",
+          "gloss": {
+            "fa": "تحویل داده شد",
+            "en": "brought to a place"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "agent",
+      "text": "That is strange, may I have the tracking number and your order reference?",
+      "translation": {
+        "en": "That is strange, may I have the tracking number and your order reference?",
+        "fa": "عجیب است، شمارهٔ رهگیری و کد سفارش‌تان را بدهید؟"
+      },
+      "tokens": [
+        {
+          "surface": "That",
+          "gloss": {
+            "fa": "که؛ آن",
+            "en": "the one mentioned"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "strange,",
+          "gloss": {
+            "fa": "عجیب",
+            "en": "unusual"
+          }
+        },
+        {
+          "surface": "may",
+          "gloss": {
+            "fa": "ممکن است",
+            "en": "perhaps; is allowed"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "have",
+          "gloss": {
+            "fa": "داشتن",
+            "en": "own"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "tracking",
+          "gloss": {
+            "fa": "رهگیری",
+            "en": "following a parcel"
+          }
+        },
+        {
+          "surface": "number",
+          "gloss": {
+            "fa": "شماره",
+            "en": "a figure like 42"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "your",
+          "gloss": {
+            "fa": "مال شما",
+            "en": "belonging to you"
+          }
+        },
+        {
+          "surface": "order",
+          "gloss": {
+            "fa": "سفارش",
+            "en": "request for goods"
+          }
+        },
+        {
+          "surface": "reference?",
+          "gloss": {
+            "fa": "کد رهگیری",
+            "en": "code identifying the order"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "reza",
+      "text": "The tracking number is one two three, four five six, seven eight nine.",
+      "translation": {
+        "en": "The tracking number is one two three, four five six, seven eight nine.",
+        "fa": "شمارهٔ رهگیری یک دو سه، چهار پنج شش، هفت هشت نه است."
+      },
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "tracking",
+          "gloss": {
+            "fa": "رهگیری",
+            "en": "following a parcel"
+          }
+        },
+        {
+          "surface": "number",
+          "gloss": {
+            "fa": "شماره",
+            "en": "a figure like 42"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "one",
+          "gloss": {
+            "fa": "یک",
+            "en": "single"
+          }
+        },
+        {
+          "surface": "two",
+          "gloss": {
+            "fa": "دو",
+            "en": "the number 2"
+          }
+        },
+        {
+          "surface": "three,",
+          "gloss": {
+            "fa": "سه",
+            "en": "the number 3"
+          }
+        },
+        {
+          "surface": "four",
+          "gloss": {
+            "fa": "چهار",
+            "en": "the number 4"
+          }
+        },
+        {
+          "surface": "five",
+          "gloss": {
+            "fa": "پنج",
+            "en": "the number 5"
+          }
+        },
+        {
+          "surface": "six,",
+          "gloss": {
+            "fa": "شش",
+            "en": "the number 6"
+          }
+        },
+        {
+          "surface": "seven",
+          "gloss": {
+            "fa": "هفت",
+            "en": "the number 7"
+          }
+        },
+        {
+          "surface": "eight",
+          "gloss": {
+            "fa": "هشت",
+            "en": "the number 8"
+          }
+        },
+        {
+          "surface": "nine.",
+          "gloss": {
+            "fa": "نه",
+            "en": "the number 9"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "agent",
+      "text": "Thank you, I can see the parcel here, it shows delivered to your address on the twelfth.",
+      "translation": {
+        "en": "Thank you, I can see the parcel here, it shows delivered to your address on the twelfth.",
+        "fa": "ممنون، مرسوله را اینجا می‌بینم، نوشته دوازدهم به نشانی‌تان تحویل شده."
+      },
+      "tokens": [
+        {
+          "surface": "Thank",
+          "gloss": {
+            "fa": "تشکر",
+            "en": "say thanks"
+          }
+        },
+        {
+          "surface": "you,",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "can",
+          "gloss": {
+            "fa": "می‌توانم",
+            "en": "be able"
+          }
+        },
+        {
+          "surface": "see",
+          "gloss": {
+            "fa": "دیدن",
+            "en": "notice with eyes"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "parcel",
+          "gloss": {
+            "fa": "مرسوله",
+            "en": "wrapped package"
+          }
+        },
+        {
+          "surface": "here,",
+          "gloss": {
+            "fa": "اینجا",
+            "en": "in this place"
+          }
+        },
+        {
+          "surface": "it",
+          "gloss": {
+            "fa": "آن",
+            "en": "a thing"
+          }
+        },
+        {
+          "surface": "shows",
+          "gloss": {
+            "fa": "نشان می‌دهد",
+            "en": "makes visible"
+          }
+        },
+        {
+          "surface": "delivered",
+          "gloss": {
+            "fa": "تحویل داده شد",
+            "en": "brought to a place"
+          }
+        },
+        {
+          "surface": "to",
+          "gloss": {
+            "fa": "به",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "your",
+          "gloss": {
+            "fa": "مال شما",
+            "en": "belonging to you"
+          }
+        },
+        {
+          "surface": "address",
+          "gloss": {
+            "fa": "نشانی",
+            "en": "where someone lives"
+          }
+        },
+        {
+          "surface": "on",
+          "gloss": {
+            "fa": "روی",
+            "en": "touching the top"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "twelfth.",
+          "gloss": {
+            "fa": "دوازدهم",
+            "en": "the 12th day"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "reza",
+      "text": "But I was at work that day, and nobody was home to receive it.",
+      "translation": {
+        "en": "But I was at work that day, and nobody was home to receive it.",
+        "fa": "اما آن روز سر کار بودم و کسی خانه نبود که بگیردش."
+      },
+      "tokens": [
+        {
+          "surface": "But",
+          "gloss": {
+            "fa": "اما",
+            "en": "yet"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "was",
+          "gloss": {
+            "fa": "بود",
+            "en": "past of is"
+          }
+        },
+        {
+          "surface": "at",
+          "gloss": {
+            "fa": "در",
+            "en": "in a place"
+          }
+        },
+        {
+          "surface": "work",
+          "gloss": {
+            "fa": "کار",
+            "en": "job; effort"
+          }
+        },
+        {
+          "surface": "that",
+          "gloss": {
+            "fa": "که؛ آن",
+            "en": "the one mentioned"
+          }
+        },
+        {
+          "surface": "day,",
+          "gloss": {
+            "fa": "روز",
+            "en": "24 hours"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "nobody",
+          "gloss": {
+            "fa": "هیچ‌کس",
+            "en": "no person"
+          }
+        },
+        {
+          "surface": "was",
+          "gloss": {
+            "fa": "بود",
+            "en": "past of is"
+          }
+        },
+        {
+          "surface": "home",
+          "gloss": {
+            "fa": "خانه",
+            "en": "where you live"
+          }
+        },
+        {
+          "surface": "to",
+          "gloss": {
+            "fa": "به",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "receive",
+          "gloss": {
+            "fa": "دریافت کردن",
+            "en": "get"
+          }
+        },
+        {
+          "surface": "it.",
+          "gloss": {
+            "fa": "آن",
+            "en": "a thing"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "agent",
+      "text": "I understand, did you receive any notification or see the courier at all?",
+      "translation": {
+        "en": "I understand, did you receive any notification or see the courier at all?",
+        "fa": "می‌فهمم، هیچ اعلانی نگرفتید یا پیک را اصلاً دیدید؟"
+      },
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "understand,",
+          "gloss": {
+            "fa": "می‌فهمم",
+            "en": "know why"
+          }
+        },
+        {
+          "surface": "did",
+          "gloss": {
+            "fa": "انجام دادم",
+            "en": "past of do"
+          }
+        },
+        {
+          "surface": "you",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "receive",
+          "gloss": {
+            "fa": "دریافت کردن",
+            "en": "get"
+          }
+        },
+        {
+          "surface": "any",
+          "gloss": {
+            "fa": "هیچ، هر",
+            "en": "some; no matter which"
+          }
+        },
+        {
+          "surface": "notification",
+          "gloss": {
+            "fa": "اعلان",
+            "en": "a message informing you"
+          }
+        },
+        {
+          "surface": "or",
+          "gloss": {
+            "fa": "یا",
+            "en": "one of two"
+          }
+        },
+        {
+          "surface": "see",
+          "gloss": {
+            "fa": "دیدن",
+            "en": "notice with eyes"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "courier",
+          "gloss": {
+            "fa": "پیک",
+            "en": "delivery person"
+          }
+        },
+        {
+          "surface": "at",
+          "gloss": {
+            "fa": "در",
+            "en": "in a place"
+          }
+        },
+        {
+          "surface": "all?",
+          "gloss": {
+            "fa": "همه",
+            "en": "every one"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "reza",
+      "text": "No, there is no notification, and I did not see any courier at the door.",
+      "translation": {
+        "en": "No, there is no notification, and I did not see any courier at the door.",
+        "fa": "نه، اعلانی نیست و هیچ پیکی را پشت در ندیدم."
+      },
+      "tokens": [
+        {
+          "surface": "No,",
+          "gloss": {
+            "fa": "نه",
+            "en": "not any"
+          }
+        },
+        {
+          "surface": "there",
+          "gloss": {
+            "fa": "آنجا",
+            "en": "in that place"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه",
+            "en": "not any"
+          }
+        },
+        {
+          "surface": "notification,",
+          "gloss": {
+            "fa": "اعلان",
+            "en": "a message informing you"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "did",
+          "gloss": {
+            "fa": "انجام دادم",
+            "en": "past of do"
+          }
+        },
+        {
+          "surface": "not",
+          "gloss": {
+            "fa": "نه",
+            "en": "makes it negative"
+          }
+        },
+        {
+          "surface": "see",
+          "gloss": {
+            "fa": "دیدن",
+            "en": "notice with eyes"
+          }
+        },
+        {
+          "surface": "any",
+          "gloss": {
+            "fa": "هیچ، هر",
+            "en": "some; no matter which"
+          }
+        },
+        {
+          "surface": "courier",
+          "gloss": {
+            "fa": "پیک",
+            "en": "delivery person"
+          }
+        },
+        {
+          "surface": "at",
+          "gloss": {
+            "fa": "در",
+            "en": "in a place"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "door.",
+          "gloss": {
+            "fa": "در",
+            "en": "entrance"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "agent",
+      "text": "Then we will open an investigation, and check with the delivery company today.",
+      "translation": {
+        "en": "Then we will open an investigation, and check with the delivery company today.",
+        "fa": "پس یک بررسی باز می‌کنیم و امروز با شرکت تحویل چک می‌کنیم."
+      },
+      "tokens": [
+        {
+          "surface": "Then",
+          "gloss": {
+            "fa": "سپس",
+            "en": "next; therefore"
+          }
+        },
+        {
+          "surface": "we",
+          "gloss": {
+            "fa": "ما",
+            "en": "you and I"
+          }
+        },
+        {
+          "surface": "will",
+          "gloss": {
+            "fa": "خواهم",
+            "en": "future word"
+          }
+        },
+        {
+          "surface": "open",
+          "gloss": {
+            "fa": "باز کردن",
+            "en": "start; not closed"
+          }
+        },
+        {
+          "surface": "an",
+          "gloss": {
+            "fa": "یک",
+            "en": "one (before a vowel)"
+          }
+        },
+        {
+          "surface": "investigation,",
+          "gloss": {
+            "fa": "بررسی رسمی",
+            "en": "official search for facts"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "check",
+          "gloss": {
+            "fa": "بررسی کردن",
+            "en": "look to be sure"
+          }
+        },
+        {
+          "surface": "with",
+          "gloss": {
+            "fa": "با",
+            "en": "together"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "delivery",
+          "gloss": {
+            "fa": "تحویل",
+            "en": "bringing to you"
+          }
+        },
+        {
+          "surface": "company",
+          "gloss": {
+            "fa": "شرکت",
+            "en": "business"
+          }
+        },
+        {
+          "surface": "today.",
+          "gloss": {
+            "fa": "امروز",
+            "en": "this day"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "reza",
+      "text": "What will happen if the parcel cannot be found, will I get a refund?",
+      "translation": {
+        "en": "What will happen if the parcel cannot be found, will I get a refund?",
+        "fa": "اگر مرسوله پیدا نشود چه می‌شود، بازپرداخت می‌گیرم؟"
+      },
+      "tokens": [
+        {
+          "surface": "What",
+          "gloss": {
+            "fa": "چه",
+            "en": "which thing"
+          }
+        },
+        {
+          "surface": "will",
+          "gloss": {
+            "fa": "خواهم",
+            "en": "future word"
+          }
+        },
+        {
+          "surface": "happen",
+          "gloss": {
+            "fa": "اتفاق افتادن",
+            "en": "take place"
+          }
+        },
+        {
+          "surface": "if",
+          "gloss": {
+            "fa": "اگر",
+            "en": "on condition"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "parcel",
+          "gloss": {
+            "fa": "مرسوله",
+            "en": "wrapped package"
+          }
+        },
+        {
+          "surface": "cannot",
+          "gloss": {
+            "fa": "نمی‌توانم",
+            "en": "not able"
+          }
+        },
+        {
+          "surface": "be",
+          "gloss": {
+            "fa": "بودن",
+            "en": "exist; become"
+          }
+        },
+        {
+          "surface": "found,",
+          "gloss": {
+            "fa": "پیدا شد",
+            "en": "discovered"
+          }
+        },
+        {
+          "surface": "will",
+          "gloss": {
+            "fa": "خواهم",
+            "en": "future word"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "get",
+          "gloss": {
+            "fa": "گرفتن",
+            "en": "receive"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "یک",
+            "en": "one; any"
+          }
+        },
+        {
+          "surface": "refund?",
+          "gloss": {
+            "fa": "بازپرداخت",
+            "en": "money given back"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "agent",
+      "text": "Yes, if the parcel is not located within three days, you will receive a full refund.",
+      "translation": {
+        "en": "Yes, if the parcel is not located within three days, you will receive a full refund.",
+        "fa": "بله، اگر مرسوله ظرف سه روز پیدا نشود، بازپرداخت کامل می‌گیرید."
+      },
+      "tokens": [
+        {
+          "surface": "Yes,",
+          "gloss": {
+            "fa": "بله",
+            "en": "positive answer"
+          }
+        },
+        {
+          "surface": "if",
+          "gloss": {
+            "fa": "اگر",
+            "en": "on condition"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "parcel",
+          "gloss": {
+            "fa": "مرسوله",
+            "en": "wrapped package"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "not",
+          "gloss": {
+            "fa": "نه",
+            "en": "makes it negative"
+          }
+        },
+        {
+          "surface": "located",
+          "gloss": {
+            "fa": "قرار دارد",
+            "en": "is in a place"
+          }
+        },
+        {
+          "surface": "within",
+          "gloss": {
+            "fa": "ظرف",
+            "en": "inside (a time)"
+          }
+        },
+        {
+          "surface": "three",
+          "gloss": {
+            "fa": "سه",
+            "en": "the number 3"
+          }
+        },
+        {
+          "surface": "days,",
+          "gloss": {
+            "fa": "روزها",
+            "en": "more than one day"
+          }
+        },
+        {
+          "surface": "you",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "will",
+          "gloss": {
+            "fa": "خواهم",
+            "en": "future word"
+          }
+        },
+        {
+          "surface": "receive",
+          "gloss": {
+            "fa": "دریافت کردن",
+            "en": "get"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "یک",
+            "en": "one; any"
+          }
+        },
+        {
+          "surface": "full",
+          "gloss": {
+            "fa": "کامل",
+            "en": "whole; complete"
+          }
+        },
+        {
+          "surface": "refund.",
+          "gloss": {
+            "fa": "بازپرداخت",
+            "en": "money given back"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "speakerId": "reza",
+      "text": "That is fair, and I also need the items urgently, is there a replacement option?",
+      "translation": {
+        "en": "That is fair, and I also need the items urgently, is there a replacement option?",
+        "fa": "منصفانه است، و اقلام را فوری لازم دارم، گزینهٔ جایگزین هست؟"
+      },
+      "tokens": [
+        {
+          "surface": "That",
+          "gloss": {
+            "fa": "که؛ آن",
+            "en": "the one mentioned"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "fair,",
+          "gloss": {
+            "fa": "منصفانه",
+            "en": "right and equal"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "also",
+          "gloss": {
+            "fa": "همچنین",
+            "en": "too"
+          }
+        },
+        {
+          "surface": "need",
+          "gloss": {
+            "fa": "لازم داشتن",
+            "en": "must have"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "items",
+          "gloss": {
+            "fa": "اقلام",
+            "en": "things on a list"
+          }
+        },
+        {
+          "surface": "urgently,",
+          "gloss": {
+            "fa": "فوری",
+            "en": "needing fast action"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "there",
+          "gloss": {
+            "fa": "آنجا",
+            "en": "in that place"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "یک",
+            "en": "one; any"
+          }
+        },
+        {
+          "surface": "replacement",
+          "gloss": {
+            "fa": "جایگزین",
+            "en": "a new one instead"
+          }
+        },
+        {
+          "surface": "option?",
+          "gloss": {
+            "fa": "گزینه",
+            "en": "a choice"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "speakerId": "agent",
+      "text": "We can send a replacement immediately if you prefer, at no extra cost.",
+      "translation": {
+        "en": "We can send a replacement immediately if you prefer, at no extra cost.",
+        "fa": "اگر ترجیح می‌دهید بلافاصله جایگزین می‌فرستیم، بدون هزینهٔ اضافه."
+      },
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": {
+            "fa": "ما",
+            "en": "you and I"
+          }
+        },
+        {
+          "surface": "can",
+          "gloss": {
+            "fa": "می‌توانم",
+            "en": "be able"
+          }
+        },
+        {
+          "surface": "send",
+          "gloss": {
+            "fa": "فرستادن",
+            "en": "make it go"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "یک",
+            "en": "one; any"
+          }
+        },
+        {
+          "surface": "replacement",
+          "gloss": {
+            "fa": "جایگزین",
+            "en": "a new one instead"
+          }
+        },
+        {
+          "surface": "immediately",
+          "gloss": {
+            "fa": "بلافاصله",
+            "en": "right now"
+          }
+        },
+        {
+          "surface": "if",
+          "gloss": {
+            "fa": "اگر",
+            "en": "on condition"
+          }
+        },
+        {
+          "surface": "you",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "prefer,",
+          "gloss": {
+            "fa": "ترجیح دادن",
+            "en": "like more"
+          }
+        },
+        {
+          "surface": "at",
+          "gloss": {
+            "fa": "در",
+            "en": "in a place"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه",
+            "en": "not any"
+          }
+        },
+        {
+          "surface": "extra",
+          "gloss": {
+            "fa": "اضافه",
+            "en": "more than usual"
+          }
+        },
+        {
+          "surface": "cost.",
+          "gloss": {
+            "fa": "هزینه",
+            "en": "money needed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t13",
+      "speakerId": "reza",
+      "text": "Then a replacement is better for me, thank you for the quick solution.",
+      "translation": {
+        "en": "Then a replacement is better for me, thank you for the quick solution.",
+        "fa": "پس جایگزین برایم بهتر است، ممنون بابت راه‌حل سریع."
+      },
+      "tokens": [
+        {
+          "surface": "Then",
+          "gloss": {
+            "fa": "سپس",
+            "en": "next; therefore"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "یک",
+            "en": "one; any"
+          }
+        },
+        {
+          "surface": "replacement",
+          "gloss": {
+            "fa": "جایگزین",
+            "en": "a new one instead"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "better",
+          "gloss": {
+            "fa": "بهتر",
+            "en": "more good"
+          }
+        },
+        {
+          "surface": "for",
+          "gloss": {
+            "fa": "برای",
+            "en": "intended for"
+          }
+        },
+        {
+          "surface": "me,",
+          "gloss": {
+            "fa": "به من",
+            "en": "this speaker"
+          }
+        },
+        {
+          "surface": "thank",
+          "gloss": {
+            "fa": "تشکر",
+            "en": "say thanks"
+          }
+        },
+        {
+          "surface": "you",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "for",
+          "gloss": {
+            "fa": "برای",
+            "en": "intended for"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "quick",
+          "gloss": {
+            "fa": "سریع",
+            "en": "fast"
+          }
+        },
+        {
+          "surface": "solution.",
+          "gloss": {
+            "fa": "راه‌حل",
+            "en": "way to fix"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t14",
+      "speakerId": "agent",
+      "text": "You are welcome, I have created the replacement order, it will ship today.",
+      "translation": {
+        "en": "You are welcome, I have created the replacement order, it will ship today.",
+        "fa": "خواهش می‌کنم، سفارش جایگزین را ثبت کردم، امروز ارسال می‌شود."
+      },
+      "tokens": [
+        {
+          "surface": "You",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "are",
+          "gloss": {
+            "fa": "هستید/هستند",
+            "en": "you/they are"
+          }
+        },
+        {
+          "surface": "welcome,",
+          "gloss": {
+            "fa": "خواهش می‌کنم",
+            "en": "polite reply to thanks"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "have",
+          "gloss": {
+            "fa": "داشتن",
+            "en": "own"
+          }
+        },
+        {
+          "surface": "created",
+          "gloss": {
+            "fa": "ایجاد شد",
+            "en": "was made"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "replacement",
+          "gloss": {
+            "fa": "جایگزین",
+            "en": "a new one instead"
+          }
+        },
+        {
+          "surface": "order,",
+          "gloss": {
+            "fa": "سفارش",
+            "en": "request for goods"
+          }
+        },
+        {
+          "surface": "it",
+          "gloss": {
+            "fa": "آن",
+            "en": "a thing"
+          }
+        },
+        {
+          "surface": "will",
+          "gloss": {
+            "fa": "خواهم",
+            "en": "future word"
+          }
+        },
+        {
+          "surface": "ship",
+          "gloss": {
+            "fa": "ارسال کردن",
+            "en": "send goods"
+          }
+        },
+        {
+          "surface": "today.",
+          "gloss": {
+            "fa": "امروز",
+            "en": "this day"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "the",
+        "text": "the",
+        "pronunciation": {
+          "faReading": "ذِ",
+          "ipa": "/ðə/"
+        },
+        "meaning": {
+          "fa": "ذی",
+          "en": "definite article"
+        },
+        "example": {
+          "text": "The package I ordered never arrived, and the tracking shows it was delivered.",
+          "translation": {
+            "en": "The package I ordered never arrived, and the tracking shows it was delivered.",
+            "fa": "بسته‌ای که سفارش دادم نرسید و رهگیری می‌گوید تحویل شده است."
+          }
+        }
+      },
+      {
+        "id": "package",
+        "text": "package",
+        "pronunciation": {
+          "faReading": "پَکِج",
+          "ipa": "/ˈpækɪdʒ/"
+        },
+        "meaning": {
+          "fa": "بسته",
+          "en": "wrapped parcel"
+        },
+        "example": {
+          "text": "The package I ordered never arrived, and the tracking shows it was delivered.",
+          "translation": {
+            "en": "The package I ordered never arrived, and the tracking shows it was delivered.",
+            "fa": "بسته‌ای که سفارش دادم نرسید و رهگیری می‌گوید تحویل شده است."
+          }
+        }
+      },
+      {
+        "id": "i",
+        "text": "i",
+        "pronunciation": {
+          "faReading": "آی",
+          "ipa": "/aɪ/"
+        },
+        "meaning": {
+          "fa": "من",
+          "en": "the speaker"
+        },
+        "example": {
+          "text": "The package I ordered never arrived, and the tracking shows it was delivered.",
+          "translation": {
+            "en": "The package I ordered never arrived, and the tracking shows it was delivered.",
+            "fa": "بسته‌ای که سفارش دادم نرسید و رهگیری می‌گوید تحویل شده است."
+          }
+        }
+      },
+      {
+        "id": "ordered",
+        "text": "ordered",
+        "pronunciation": {
+          "faReading": "اُردِرد",
+          "ipa": "/ˈɔːrdərd/"
+        },
+        "meaning": {
+          "fa": "سفارش دادم",
+          "en": "requested goods"
+        },
+        "example": {
+          "text": "The package I ordered never arrived, and the tracking shows it was delivered.",
+          "translation": {
+            "en": "The package I ordered never arrived, and the tracking shows it was delivered.",
+            "fa": "بسته‌ای که سفارش دادم نرسید و رهگیری می‌گوید تحویل شده است."
+          }
+        }
+      },
+      {
+        "id": "never",
+        "text": "never",
+        "pronunciation": {
+          "faReading": "نِوِر",
+          "ipa": "/ˈnevər/"
+        },
+        "meaning": {
+          "fa": "هرگز",
+          "en": "not ever"
+        },
+        "example": {
+          "text": "The package I ordered never arrived, and the tracking shows it was delivered.",
+          "translation": {
+            "en": "The package I ordered never arrived, and the tracking shows it was delivered.",
+            "fa": "بسته‌ای که سفارش دادم نرسید و رهگیری می‌گوید تحویل شده است."
+          }
+        }
+      },
+      {
+        "id": "arrived",
+        "text": "arrived",
+        "pronunciation": {
+          "faReading": "اَرایوِد",
+          "ipa": "/əˈraɪvd/"
+        },
+        "meaning": {
+          "fa": "رسید",
+          "en": "came to a place"
+        },
+        "example": {
+          "text": "The package I ordered never arrived, and the tracking shows it was delivered.",
+          "translation": {
+            "en": "The package I ordered never arrived, and the tracking shows it was delivered.",
+            "fa": "بسته‌ای که سفارش دادم نرسید و رهگیری می‌گوید تحویل شده است."
+          }
+        }
+      },
+      {
+        "id": "and",
+        "text": "and",
+        "pronunciation": {
+          "faReading": "اَند",
+          "ipa": "/ænd/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "plus; with"
+        },
+        "example": {
+          "text": "The package I ordered never arrived, and the tracking shows it was delivered.",
+          "translation": {
+            "en": "The package I ordered never arrived, and the tracking shows it was delivered.",
+            "fa": "بسته‌ای که سفارش دادم نرسید و رهگیری می‌گوید تحویل شده است."
+          }
+        }
+      },
+      {
+        "id": "tracking",
+        "text": "tracking",
+        "pronunciation": {
+          "faReading": "تَرکینگ",
+          "ipa": "/ˈtrækɪŋ/"
+        },
+        "meaning": {
+          "fa": "رهگیری",
+          "en": "following a parcel"
+        },
+        "example": {
+          "text": "The package I ordered never arrived, and the tracking shows it was delivered.",
+          "translation": {
+            "en": "The package I ordered never arrived, and the tracking shows it was delivered.",
+            "fa": "بسته‌ای که سفارش دادم نرسید و رهگیری می‌گوید تحویل شده است."
+          }
+        }
+      },
+      {
+        "id": "shows",
+        "text": "shows",
+        "pronunciation": {
+          "faReading": "شوز",
+          "ipa": "/ʃoʊz/"
+        },
+        "meaning": {
+          "fa": "نشان می‌دهد",
+          "en": "makes visible"
+        },
+        "example": {
+          "text": "The package I ordered never arrived, and the tracking shows it was delivered.",
+          "translation": {
+            "en": "The package I ordered never arrived, and the tracking shows it was delivered.",
+            "fa": "بسته‌ای که سفارش دادم نرسید و رهگیری می‌گوید تحویل شده است."
+          }
+        }
+      },
+      {
+        "id": "it",
+        "text": "it",
+        "pronunciation": {
+          "faReading": "اِت",
+          "ipa": "/ɪt/"
+        },
+        "meaning": {
+          "fa": "آن",
+          "en": "a thing"
+        },
+        "example": {
+          "text": "The package I ordered never arrived, and the tracking shows it was delivered.",
+          "translation": {
+            "en": "The package I ordered never arrived, and the tracking shows it was delivered.",
+            "fa": "بسته‌ای که سفارش دادم نرسید و رهگیری می‌گوید تحویل شده است."
+          }
+        }
+      },
+      {
+        "id": "was",
+        "text": "was",
+        "pronunciation": {
+          "faReading": "وَز",
+          "ipa": "/wʌz/"
+        },
+        "meaning": {
+          "fa": "بود",
+          "en": "past of is"
+        },
+        "example": {
+          "text": "The package I ordered never arrived, and the tracking shows it was delivered.",
+          "translation": {
+            "en": "The package I ordered never arrived, and the tracking shows it was delivered.",
+            "fa": "بسته‌ای که سفارش دادم نرسید و رهگیری می‌گوید تحویل شده است."
+          }
+        }
+      },
+      {
+        "id": "delivered",
+        "text": "delivered",
+        "pronunciation": {
+          "faReading": "دیلیوِرد",
+          "ipa": "/dɪˈlɪvərd/"
+        },
+        "meaning": {
+          "fa": "تحویل داده شد",
+          "en": "brought to a place"
+        },
+        "example": {
+          "text": "The package I ordered never arrived, and the tracking shows it was delivered.",
+          "translation": {
+            "en": "The package I ordered never arrived, and the tracking shows it was delivered.",
+            "fa": "بسته‌ای که سفارش دادم نرسید و رهگیری می‌گوید تحویل شده است."
+          }
+        }
+      },
+      {
+        "id": "that",
+        "text": "that",
+        "pronunciation": {
+          "faReading": "ذَت",
+          "ipa": "/ðæt/"
+        },
+        "meaning": {
+          "fa": "که؛ آن",
+          "en": "the one mentioned"
+        },
+        "example": {
+          "text": "That is strange, may I have the tracking number and your order reference?",
+          "translation": {
+            "en": "That is strange, may I have the tracking number and your order reference?",
+            "fa": "عجیب است، شمارهٔ رهگیری و کد سفارش‌تان را بدهید؟"
+          }
+        }
+      },
+      {
+        "id": "is",
+        "text": "is",
+        "pronunciation": {
+          "faReading": "اِز",
+          "ipa": "/ɪz/"
+        },
+        "meaning": {
+          "fa": "است",
+          "en": "he/she/it is"
+        },
+        "example": {
+          "text": "That is strange, may I have the tracking number and your order reference?",
+          "translation": {
+            "en": "That is strange, may I have the tracking number and your order reference?",
+            "fa": "عجیب است، شمارهٔ رهگیری و کد سفارش‌تان را بدهید؟"
+          }
+        }
+      },
+      {
+        "id": "strange",
+        "text": "strange",
+        "pronunciation": {
+          "faReading": "اِسترِینج",
+          "ipa": "/streɪndʒ/"
+        },
+        "meaning": {
+          "fa": "عجیب",
+          "en": "unusual"
+        },
+        "example": {
+          "text": "That is strange, may I have the tracking number and your order reference?",
+          "translation": {
+            "en": "That is strange, may I have the tracking number and your order reference?",
+            "fa": "عجیب است، شمارهٔ رهگیری و کد سفارش‌تان را بدهید؟"
+          }
+        }
+      },
+      {
+        "id": "may",
+        "text": "may",
+        "pronunciation": {
+          "faReading": "مِی",
+          "ipa": "/meɪ/"
+        },
+        "meaning": {
+          "fa": "ممکن است",
+          "en": "perhaps; is allowed"
+        },
+        "example": {
+          "text": "That is strange, may I have the tracking number and your order reference?",
+          "translation": {
+            "en": "That is strange, may I have the tracking number and your order reference?",
+            "fa": "عجیب است، شمارهٔ رهگیری و کد سفارش‌تان را بدهید؟"
+          }
+        }
+      },
+      {
+        "id": "have",
+        "text": "have",
+        "pronunciation": {
+          "faReading": "هَو",
+          "ipa": "/hæv/"
+        },
+        "meaning": {
+          "fa": "داشتن",
+          "en": "own"
+        },
+        "example": {
+          "text": "That is strange, may I have the tracking number and your order reference?",
+          "translation": {
+            "en": "That is strange, may I have the tracking number and your order reference?",
+            "fa": "عجیب است، شمارهٔ رهگیری و کد سفارش‌تان را بدهید؟"
+          }
+        }
+      },
+      {
+        "id": "number",
+        "text": "number",
+        "pronunciation": {
+          "faReading": "نَمبر",
+          "ipa": "/ˈnʌmbər/"
+        },
+        "meaning": {
+          "fa": "شماره",
+          "en": "a figure like 42"
+        },
+        "example": {
+          "text": "That is strange, may I have the tracking number and your order reference?",
+          "translation": {
+            "en": "That is strange, may I have the tracking number and your order reference?",
+            "fa": "عجیب است، شمارهٔ رهگیری و کد سفارش‌تان را بدهید؟"
+          }
+        }
+      },
+      {
+        "id": "your",
+        "text": "your",
+        "pronunciation": {
+          "faReading": "یور",
+          "ipa": "/jʊr/"
+        },
+        "meaning": {
+          "fa": "مال شما",
+          "en": "belonging to you"
+        },
+        "example": {
+          "text": "That is strange, may I have the tracking number and your order reference?",
+          "translation": {
+            "en": "That is strange, may I have the tracking number and your order reference?",
+            "fa": "عجیب است، شمارهٔ رهگیری و کد سفارش‌تان را بدهید؟"
+          }
+        }
+      },
+      {
+        "id": "order",
+        "text": "order",
+        "pronunciation": {
+          "faReading": "اُردِر",
+          "ipa": "/ˈɔːrdər/"
+        },
+        "meaning": {
+          "fa": "سفارش",
+          "en": "request for goods"
+        },
+        "example": {
+          "text": "That is strange, may I have the tracking number and your order reference?",
+          "translation": {
+            "en": "That is strange, may I have the tracking number and your order reference?",
+            "fa": "عجیب است، شمارهٔ رهگیری و کد سفارش‌تان را بدهید؟"
+          }
+        }
+      },
+      {
+        "id": "reference",
+        "text": "reference",
+        "pronunciation": {
+          "faReading": "رِفِرِنس",
+          "ipa": "/ˈrefrəns/"
+        },
+        "meaning": {
+          "fa": "کد رهگیری",
+          "en": "code identifying the order"
+        },
+        "example": {
+          "text": "That is strange, may I have the tracking number and your order reference?",
+          "translation": {
+            "en": "That is strange, may I have the tracking number and your order reference?",
+            "fa": "عجیب است، شمارهٔ رهگیری و کد سفارش‌تان را بدهید؟"
+          }
+        }
+      },
+      {
+        "id": "one",
+        "text": "one",
+        "pronunciation": {
+          "faReading": "وَن",
+          "ipa": "/wʌn/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "single"
+        },
+        "example": {
+          "text": "The tracking number is one two three, four five six, seven eight nine.",
+          "translation": {
+            "en": "The tracking number is one two three, four five six, seven eight nine.",
+            "fa": "شمارهٔ رهگیری یک دو سه، چهار پنج شش، هفت هشت نه است."
+          }
+        }
+      },
+      {
+        "id": "two",
+        "text": "two",
+        "pronunciation": {
+          "faReading": "تو",
+          "ipa": "/tuː/"
+        },
+        "meaning": {
+          "fa": "دو",
+          "en": "the number 2"
+        },
+        "example": {
+          "text": "The tracking number is one two three, four five six, seven eight nine.",
+          "translation": {
+            "en": "The tracking number is one two three, four five six, seven eight nine.",
+            "fa": "شمارهٔ رهگیری یک دو سه، چهار پنج شش، هفت هشت نه است."
+          }
+        }
+      },
+      {
+        "id": "three",
+        "text": "three",
+        "pronunciation": {
+          "faReading": "ثری",
+          "ipa": "/θriː/"
+        },
+        "meaning": {
+          "fa": "سه",
+          "en": "the number 3"
+        },
+        "example": {
+          "text": "The tracking number is one two three, four five six, seven eight nine.",
+          "translation": {
+            "en": "The tracking number is one two three, four five six, seven eight nine.",
+            "fa": "شمارهٔ رهگیری یک دو سه، چهار پنج شش، هفت هشت نه است."
+          }
+        }
+      },
+      {
+        "id": "four",
+        "text": "four",
+        "pronunciation": {
+          "faReading": "فُر",
+          "ipa": "/fɔːr/"
+        },
+        "meaning": {
+          "fa": "چهار",
+          "en": "the number 4"
+        },
+        "example": {
+          "text": "The tracking number is one two three, four five six, seven eight nine.",
+          "translation": {
+            "en": "The tracking number is one two three, four five six, seven eight nine.",
+            "fa": "شمارهٔ رهگیری یک دو سه، چهار پنج شش، هفت هشت نه است."
+          }
+        }
+      },
+      {
+        "id": "five",
+        "text": "five",
+        "pronunciation": {
+          "faReading": "فایو",
+          "ipa": "/faɪv/"
+        },
+        "meaning": {
+          "fa": "پنج",
+          "en": "the number 5"
+        },
+        "example": {
+          "text": "The tracking number is one two three, four five six, seven eight nine.",
+          "translation": {
+            "en": "The tracking number is one two three, four five six, seven eight nine.",
+            "fa": "شمارهٔ رهگیری یک دو سه، چهار پنج شش، هفت هشت نه است."
+          }
+        }
+      },
+      {
+        "id": "six",
+        "text": "six",
+        "pronunciation": {
+          "faReading": "سیکس",
+          "ipa": "/sɪks/"
+        },
+        "meaning": {
+          "fa": "شش",
+          "en": "the number 6"
+        },
+        "example": {
+          "text": "The tracking number is one two three, four five six, seven eight nine.",
+          "translation": {
+            "en": "The tracking number is one two three, four five six, seven eight nine.",
+            "fa": "شمارهٔ رهگیری یک دو سه، چهار پنج شش، هفت هشت نه است."
+          }
+        }
+      },
+      {
+        "id": "seven",
+        "text": "seven",
+        "pronunciation": {
+          "faReading": "سِوِن",
+          "ipa": "/ˈsevn/"
+        },
+        "meaning": {
+          "fa": "هفت",
+          "en": "the number 7"
+        },
+        "example": {
+          "text": "The tracking number is one two three, four five six, seven eight nine.",
+          "translation": {
+            "en": "The tracking number is one two three, four five six, seven eight nine.",
+            "fa": "شمارهٔ رهگیری یک دو سه، چهار پنج شش، هفت هشت نه است."
+          }
+        }
+      },
+      {
+        "id": "eight",
+        "text": "eight",
+        "pronunciation": {
+          "faReading": "اِیت",
+          "ipa": "/eɪt/"
+        },
+        "meaning": {
+          "fa": "هشت",
+          "en": "the number 8"
+        },
+        "example": {
+          "text": "The tracking number is one two three, four five six, seven eight nine.",
+          "translation": {
+            "en": "The tracking number is one two three, four five six, seven eight nine.",
+            "fa": "شمارهٔ رهگیری یک دو سه، چهار پنج شش، هفت هشت نه است."
+          }
+        }
+      },
+      {
+        "id": "nine",
+        "text": "nine",
+        "pronunciation": {
+          "faReading": "ناین",
+          "ipa": "/naɪn/"
+        },
+        "meaning": {
+          "fa": "نه",
+          "en": "the number 9"
+        },
+        "example": {
+          "text": "The tracking number is one two three, four five six, seven eight nine.",
+          "translation": {
+            "en": "The tracking number is one two three, four five six, seven eight nine.",
+            "fa": "شمارهٔ رهگیری یک دو سه، چهار پنج شش، هفت هشت نه است."
+          }
+        }
+      },
+      {
+        "id": "thank",
+        "text": "thank",
+        "pronunciation": {
+          "faReading": "ثَنک",
+          "ipa": "/θæŋk/"
+        },
+        "meaning": {
+          "fa": "تشکر",
+          "en": "say thanks"
+        },
+        "example": {
+          "text": "Thank you, I can see the parcel here, it shows delivered to your address on the twelfth.",
+          "translation": {
+            "en": "Thank you, I can see the parcel here, it shows delivered to your address on the twelfth.",
+            "fa": "ممنون، مرسوله را اینجا می‌بینم، نوشته دوازدهم به نشانی‌تان تحویل شده."
+          }
+        }
+      },
+      {
+        "id": "you",
+        "text": "you",
+        "pronunciation": {
+          "faReading": "یو",
+          "ipa": "/juː/"
+        },
+        "meaning": {
+          "fa": "تو/شما",
+          "en": "the listener"
+        },
+        "example": {
+          "text": "Thank you, I can see the parcel here, it shows delivered to your address on the twelfth.",
+          "translation": {
+            "en": "Thank you, I can see the parcel here, it shows delivered to your address on the twelfth.",
+            "fa": "ممنون، مرسوله را اینجا می‌بینم، نوشته دوازدهم به نشانی‌تان تحویل شده."
+          }
+        }
+      },
+      {
+        "id": "can",
+        "text": "can",
+        "pronunciation": {
+          "faReading": "کَن",
+          "ipa": "/kæn/"
+        },
+        "meaning": {
+          "fa": "می‌توانم",
+          "en": "be able"
+        },
+        "example": {
+          "text": "Thank you, I can see the parcel here, it shows delivered to your address on the twelfth.",
+          "translation": {
+            "en": "Thank you, I can see the parcel here, it shows delivered to your address on the twelfth.",
+            "fa": "ممنون، مرسوله را اینجا می‌بینم، نوشته دوازدهم به نشانی‌تان تحویل شده."
+          }
+        }
+      },
+      {
+        "id": "see",
+        "text": "see",
+        "pronunciation": {
+          "faReading": "سی",
+          "ipa": "/siː/"
+        },
+        "meaning": {
+          "fa": "دیدن",
+          "en": "notice with eyes"
+        },
+        "example": {
+          "text": "Thank you, I can see the parcel here, it shows delivered to your address on the twelfth.",
+          "translation": {
+            "en": "Thank you, I can see the parcel here, it shows delivered to your address on the twelfth.",
+            "fa": "ممنون، مرسوله را اینجا می‌بینم، نوشته دوازدهم به نشانی‌تان تحویل شده."
+          }
+        }
+      },
+      {
+        "id": "parcel",
+        "text": "parcel",
+        "pronunciation": {
+          "faReading": "پارسِل",
+          "ipa": "/ˈpɑːrsl/"
+        },
+        "meaning": {
+          "fa": "مرسوله",
+          "en": "wrapped package"
+        },
+        "example": {
+          "text": "Thank you, I can see the parcel here, it shows delivered to your address on the twelfth.",
+          "translation": {
+            "en": "Thank you, I can see the parcel here, it shows delivered to your address on the twelfth.",
+            "fa": "ممنون، مرسوله را اینجا می‌بینم، نوشته دوازدهم به نشانی‌تان تحویل شده."
+          }
+        }
+      },
+      {
+        "id": "here",
+        "text": "here",
+        "pronunciation": {
+          "faReading": "هیر",
+          "ipa": "/hɪr/"
+        },
+        "meaning": {
+          "fa": "اینجا",
+          "en": "in this place"
+        },
+        "example": {
+          "text": "Thank you, I can see the parcel here, it shows delivered to your address on the twelfth.",
+          "translation": {
+            "en": "Thank you, I can see the parcel here, it shows delivered to your address on the twelfth.",
+            "fa": "ممنون، مرسوله را اینجا می‌بینم، نوشته دوازدهم به نشانی‌تان تحویل شده."
+          }
+        }
+      },
+      {
+        "id": "to",
+        "text": "to",
+        "pronunciation": {
+          "faReading": "تو",
+          "ipa": "/tuː/"
+        },
+        "meaning": {
+          "fa": "به",
+          "en": "toward"
+        },
+        "example": {
+          "text": "Thank you, I can see the parcel here, it shows delivered to your address on the twelfth.",
+          "translation": {
+            "en": "Thank you, I can see the parcel here, it shows delivered to your address on the twelfth.",
+            "fa": "ممنون، مرسوله را اینجا می‌بینم، نوشته دوازدهم به نشانی‌تان تحویل شده."
+          }
+        }
+      },
+      {
+        "id": "address",
+        "text": "address",
+        "pronunciation": {
+          "faReading": "اَدرِس",
+          "ipa": "/əˈdres/"
+        },
+        "meaning": {
+          "fa": "نشانی",
+          "en": "where someone lives"
+        },
+        "example": {
+          "text": "Thank you, I can see the parcel here, it shows delivered to your address on the twelfth.",
+          "translation": {
+            "en": "Thank you, I can see the parcel here, it shows delivered to your address on the twelfth.",
+            "fa": "ممنون، مرسوله را اینجا می‌بینم، نوشته دوازدهم به نشانی‌تان تحویل شده."
+          }
+        }
+      },
+      {
+        "id": "on",
+        "text": "on",
+        "pronunciation": {
+          "faReading": "آن",
+          "ipa": "/ɑːn/"
+        },
+        "meaning": {
+          "fa": "روی",
+          "en": "touching the top"
+        },
+        "example": {
+          "text": "Thank you, I can see the parcel here, it shows delivered to your address on the twelfth.",
+          "translation": {
+            "en": "Thank you, I can see the parcel here, it shows delivered to your address on the twelfth.",
+            "fa": "ممنون، مرسوله را اینجا می‌بینم، نوشته دوازدهم به نشانی‌تان تحویل شده."
+          }
+        }
+      },
+      {
+        "id": "twelfth",
+        "text": "twelfth",
+        "pronunciation": {
+          "faReading": "تولفت",
+          "ipa": "/twelfθ/"
+        },
+        "meaning": {
+          "fa": "دوازدهم",
+          "en": "the 12th day"
+        },
+        "example": {
+          "text": "Thank you, I can see the parcel here, it shows delivered to your address on the twelfth.",
+          "translation": {
+            "en": "Thank you, I can see the parcel here, it shows delivered to your address on the twelfth.",
+            "fa": "ممنون، مرسوله را اینجا می‌بینم، نوشته دوازدهم به نشانی‌تان تحویل شده."
+          }
+        }
+      },
+      {
+        "id": "but",
+        "text": "but",
+        "pronunciation": {
+          "faReading": "بَت",
+          "ipa": "/bʌt/"
+        },
+        "meaning": {
+          "fa": "اما",
+          "en": "yet"
+        },
+        "example": {
+          "text": "But I was at work that day, and nobody was home to receive it.",
+          "translation": {
+            "en": "But I was at work that day, and nobody was home to receive it.",
+            "fa": "اما آن روز سر کار بودم و کسی خانه نبود که بگیردش."
+          }
+        }
+      },
+      {
+        "id": "at",
+        "text": "at",
+        "pronunciation": {
+          "faReading": "اَت",
+          "ipa": "/æt/"
+        },
+        "meaning": {
+          "fa": "در",
+          "en": "in a place"
+        },
+        "example": {
+          "text": "But I was at work that day, and nobody was home to receive it.",
+          "translation": {
+            "en": "But I was at work that day, and nobody was home to receive it.",
+            "fa": "اما آن روز سر کار بودم و کسی خانه نبود که بگیردش."
+          }
+        }
+      },
+      {
+        "id": "work",
+        "text": "work",
+        "pronunciation": {
+          "faReading": "وِرک",
+          "ipa": "/wɜːrk/"
+        },
+        "meaning": {
+          "fa": "کار",
+          "en": "job; effort"
+        },
+        "example": {
+          "text": "But I was at work that day, and nobody was home to receive it.",
+          "translation": {
+            "en": "But I was at work that day, and nobody was home to receive it.",
+            "fa": "اما آن روز سر کار بودم و کسی خانه نبود که بگیردش."
+          }
+        }
+      },
+      {
+        "id": "day",
+        "text": "day",
+        "pronunciation": {
+          "faReading": "دِی",
+          "ipa": "/deɪ/"
+        },
+        "meaning": {
+          "fa": "روز",
+          "en": "24 hours"
+        },
+        "example": {
+          "text": "But I was at work that day, and nobody was home to receive it.",
+          "translation": {
+            "en": "But I was at work that day, and nobody was home to receive it.",
+            "fa": "اما آن روز سر کار بودم و کسی خانه نبود که بگیردش."
+          }
+        }
+      },
+      {
+        "id": "nobody",
+        "text": "nobody",
+        "pronunciation": {
+          "faReading": "نوبَدی",
+          "ipa": "/ˈnoʊbədi/"
+        },
+        "meaning": {
+          "fa": "هیچ‌کس",
+          "en": "no person"
+        },
+        "example": {
+          "text": "But I was at work that day, and nobody was home to receive it.",
+          "translation": {
+            "en": "But I was at work that day, and nobody was home to receive it.",
+            "fa": "اما آن روز سر کار بودم و کسی خانه نبود که بگیردش."
+          }
+        }
+      },
+      {
+        "id": "home",
+        "text": "home",
+        "pronunciation": {
+          "faReading": "هوم",
+          "ipa": "/hoʊm/"
+        },
+        "meaning": {
+          "fa": "خانه",
+          "en": "where you live"
+        },
+        "example": {
+          "text": "But I was at work that day, and nobody was home to receive it.",
+          "translation": {
+            "en": "But I was at work that day, and nobody was home to receive it.",
+            "fa": "اما آن روز سر کار بودم و کسی خانه نبود که بگیردش."
+          }
+        }
+      },
+      {
+        "id": "receive",
+        "text": "receive",
+        "pronunciation": {
+          "faReading": "ریسیو",
+          "ipa": "/rɪˈsiːv/"
+        },
+        "meaning": {
+          "fa": "دریافت کردن",
+          "en": "get"
+        },
+        "example": {
+          "text": "But I was at work that day, and nobody was home to receive it.",
+          "translation": {
+            "en": "But I was at work that day, and nobody was home to receive it.",
+            "fa": "اما آن روز سر کار بودم و کسی خانه نبود که بگیردش."
+          }
+        }
+      },
+      {
+        "id": "understand",
+        "text": "understand",
+        "pronunciation": {
+          "faReading": "اَندِرس‌تَند",
+          "ipa": "/ˌʌndərˈstænd/"
+        },
+        "meaning": {
+          "fa": "می‌فهمم",
+          "en": "know why"
+        },
+        "example": {
+          "text": "I understand, did you receive any notification or see the courier at all?",
+          "translation": {
+            "en": "I understand, did you receive any notification or see the courier at all?",
+            "fa": "می‌فهمم، هیچ اعلانی نگرفتید یا پیک را اصلاً دیدید؟"
+          }
+        }
+      },
+      {
+        "id": "did",
+        "text": "did",
+        "pronunciation": {
+          "faReading": "دید",
+          "ipa": "/dɪd/"
+        },
+        "meaning": {
+          "fa": "انجام دادم",
+          "en": "past of do"
+        },
+        "example": {
+          "text": "I understand, did you receive any notification or see the courier at all?",
+          "translation": {
+            "en": "I understand, did you receive any notification or see the courier at all?",
+            "fa": "می‌فهمم، هیچ اعلانی نگرفتید یا پیک را اصلاً دیدید؟"
+          }
+        }
+      },
+      {
+        "id": "any",
+        "text": "any",
+        "pronunciation": {
+          "faReading": "اِنی",
+          "ipa": "/ˈeni/"
+        },
+        "meaning": {
+          "fa": "هیچ، هر",
+          "en": "some; no matter which"
+        },
+        "example": {
+          "text": "I understand, did you receive any notification or see the courier at all?",
+          "translation": {
+            "en": "I understand, did you receive any notification or see the courier at all?",
+            "fa": "می‌فهمم، هیچ اعلانی نگرفتید یا پیک را اصلاً دیدید؟"
+          }
+        }
+      },
+      {
+        "id": "notification",
+        "text": "notification",
+        "pronunciation": {
+          "faReading": "نوتِفی‌کِیش‌ن",
+          "ipa": "/ˌnoʊtɪfɪˈkeɪʃn/"
+        },
+        "meaning": {
+          "fa": "اعلان",
+          "en": "a message informing you"
+        },
+        "example": {
+          "text": "I understand, did you receive any notification or see the courier at all?",
+          "translation": {
+            "en": "I understand, did you receive any notification or see the courier at all?",
+            "fa": "می‌فهمم، هیچ اعلانی نگرفتید یا پیک را اصلاً دیدید؟"
+          }
+        }
+      },
+      {
+        "id": "or",
+        "text": "or",
+        "pronunciation": {
+          "faReading": "اُر",
+          "ipa": "/ɔːr/"
+        },
+        "meaning": {
+          "fa": "یا",
+          "en": "one of two"
+        },
+        "example": {
+          "text": "I understand, did you receive any notification or see the courier at all?",
+          "translation": {
+            "en": "I understand, did you receive any notification or see the courier at all?",
+            "fa": "می‌فهمم، هیچ اعلانی نگرفتید یا پیک را اصلاً دیدید؟"
+          }
+        }
+      },
+      {
+        "id": "courier",
+        "text": "courier",
+        "pronunciation": {
+          "faReading": "کوریِر",
+          "ipa": "/ˈkʊriər/"
+        },
+        "meaning": {
+          "fa": "پیک",
+          "en": "delivery person"
+        },
+        "example": {
+          "text": "I understand, did you receive any notification or see the courier at all?",
+          "translation": {
+            "en": "I understand, did you receive any notification or see the courier at all?",
+            "fa": "می‌فهمم، هیچ اعلانی نگرفتید یا پیک را اصلاً دیدید؟"
+          }
+        }
+      },
+      {
+        "id": "all",
+        "text": "all",
+        "pronunciation": {
+          "faReading": "اُل",
+          "ipa": "/ɔːl/"
+        },
+        "meaning": {
+          "fa": "همه",
+          "en": "every one"
+        },
+        "example": {
+          "text": "I understand, did you receive any notification or see the courier at all?",
+          "translation": {
+            "en": "I understand, did you receive any notification or see the courier at all?",
+            "fa": "می‌فهمم، هیچ اعلانی نگرفتید یا پیک را اصلاً دیدید؟"
+          }
+        }
+      },
+      {
+        "id": "no",
+        "text": "no",
+        "pronunciation": {
+          "faReading": "نو",
+          "ipa": "/noʊ/"
+        },
+        "meaning": {
+          "fa": "نه",
+          "en": "not any"
+        },
+        "example": {
+          "text": "No, there is no notification, and I did not see any courier at the door.",
+          "translation": {
+            "en": "No, there is no notification, and I did not see any courier at the door.",
+            "fa": "نه، اعلانی نیست و هیچ پیکی را پشت در ندیدم."
+          }
+        }
+      },
+      {
+        "id": "there",
+        "text": "there",
+        "pronunciation": {
+          "faReading": "ذِر",
+          "ipa": "/ðer/"
+        },
+        "meaning": {
+          "fa": "آنجا",
+          "en": "in that place"
+        },
+        "example": {
+          "text": "No, there is no notification, and I did not see any courier at the door.",
+          "translation": {
+            "en": "No, there is no notification, and I did not see any courier at the door.",
+            "fa": "نه، اعلانی نیست و هیچ پیکی را پشت در ندیدم."
+          }
+        }
+      },
+      {
+        "id": "not",
+        "text": "not",
+        "pronunciation": {
+          "faReading": "نات",
+          "ipa": "/nɑːt/"
+        },
+        "meaning": {
+          "fa": "نه",
+          "en": "makes it negative"
+        },
+        "example": {
+          "text": "No, there is no notification, and I did not see any courier at the door.",
+          "translation": {
+            "en": "No, there is no notification, and I did not see any courier at the door.",
+            "fa": "نه، اعلانی نیست و هیچ پیکی را پشت در ندیدم."
+          }
+        }
+      },
+      {
+        "id": "door",
+        "text": "door",
+        "pronunciation": {
+          "faReading": "دُر",
+          "ipa": "/dɔːr/"
+        },
+        "meaning": {
+          "fa": "در",
+          "en": "entrance"
+        },
+        "example": {
+          "text": "No, there is no notification, and I did not see any courier at the door.",
+          "translation": {
+            "en": "No, there is no notification, and I did not see any courier at the door.",
+            "fa": "نه، اعلانی نیست و هیچ پیکی را پشت در ندیدم."
+          }
+        }
+      },
+      {
+        "id": "then",
+        "text": "then",
+        "pronunciation": {
+          "faReading": "ذِن",
+          "ipa": "/ðen/"
+        },
+        "meaning": {
+          "fa": "سپس",
+          "en": "next; therefore"
+        },
+        "example": {
+          "text": "Then we will open an investigation, and check with the delivery company today.",
+          "translation": {
+            "en": "Then we will open an investigation, and check with the delivery company today.",
+            "fa": "پس یک بررسی باز می‌کنیم و امروز با شرکت تحویل چک می‌کنیم."
+          }
+        }
+      },
+      {
+        "id": "we",
+        "text": "we",
+        "pronunciation": {
+          "faReading": "وی",
+          "ipa": "/wiː/"
+        },
+        "meaning": {
+          "fa": "ما",
+          "en": "you and I"
+        },
+        "example": {
+          "text": "Then we will open an investigation, and check with the delivery company today.",
+          "translation": {
+            "en": "Then we will open an investigation, and check with the delivery company today.",
+            "fa": "پس یک بررسی باز می‌کنیم و امروز با شرکت تحویل چک می‌کنیم."
+          }
+        }
+      },
+      {
+        "id": "will",
+        "text": "will",
+        "pronunciation": {
+          "faReading": "ویل",
+          "ipa": "/wɪl/"
+        },
+        "meaning": {
+          "fa": "خواهم",
+          "en": "future word"
+        },
+        "example": {
+          "text": "Then we will open an investigation, and check with the delivery company today.",
+          "translation": {
+            "en": "Then we will open an investigation, and check with the delivery company today.",
+            "fa": "پس یک بررسی باز می‌کنیم و امروز با شرکت تحویل چک می‌کنیم."
+          }
+        }
+      },
+      {
+        "id": "open",
+        "text": "open",
+        "pronunciation": {
+          "faReading": "اوپِن",
+          "ipa": "/ˈoʊpən/"
+        },
+        "meaning": {
+          "fa": "باز کردن",
+          "en": "start; not closed"
+        },
+        "example": {
+          "text": "Then we will open an investigation, and check with the delivery company today.",
+          "translation": {
+            "en": "Then we will open an investigation, and check with the delivery company today.",
+            "fa": "پس یک بررسی باز می‌کنیم و امروز با شرکت تحویل چک می‌کنیم."
+          }
+        }
+      },
+      {
+        "id": "an",
+        "text": "an",
+        "pronunciation": {
+          "faReading": "اَن",
+          "ipa": "/ən/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "one (before a vowel)"
+        },
+        "example": {
+          "text": "Then we will open an investigation, and check with the delivery company today.",
+          "translation": {
+            "en": "Then we will open an investigation, and check with the delivery company today.",
+            "fa": "پس یک بررسی باز می‌کنیم و امروز با شرکت تحویل چک می‌کنیم."
+          }
+        }
+      },
+      {
+        "id": "investigation",
+        "text": "investigation",
+        "pronunciation": {
+          "faReading": "اِن‌وِستی‌گِیش‌ن",
+          "ipa": "/ɪnˌvestɪˈɡeɪʃn/"
+        },
+        "meaning": {
+          "fa": "بررسی رسمی",
+          "en": "official search for facts"
+        },
+        "example": {
+          "text": "Then we will open an investigation, and check with the delivery company today.",
+          "translation": {
+            "en": "Then we will open an investigation, and check with the delivery company today.",
+            "fa": "پس یک بررسی باز می‌کنیم و امروز با شرکت تحویل چک می‌کنیم."
+          }
+        }
+      },
+      {
+        "id": "check",
+        "text": "check",
+        "pronunciation": {
+          "faReading": "چِک",
+          "ipa": "/tʃek/"
+        },
+        "meaning": {
+          "fa": "بررسی کردن",
+          "en": "look to be sure"
+        },
+        "example": {
+          "text": "Then we will open an investigation, and check with the delivery company today.",
+          "translation": {
+            "en": "Then we will open an investigation, and check with the delivery company today.",
+            "fa": "پس یک بررسی باز می‌کنیم و امروز با شرکت تحویل چک می‌کنیم."
+          }
+        }
+      },
+      {
+        "id": "with",
+        "text": "with",
+        "pronunciation": {
+          "faReading": "وید",
+          "ipa": "/wɪð/"
+        },
+        "meaning": {
+          "fa": "با",
+          "en": "together"
+        },
+        "example": {
+          "text": "Then we will open an investigation, and check with the delivery company today.",
+          "translation": {
+            "en": "Then we will open an investigation, and check with the delivery company today.",
+            "fa": "پس یک بررسی باز می‌کنیم و امروز با شرکت تحویل چک می‌کنیم."
+          }
+        }
+      },
+      {
+        "id": "delivery",
+        "text": "delivery",
+        "pronunciation": {
+          "faReading": "دیلیوِری",
+          "ipa": "/dɪˈlɪvəri/"
+        },
+        "meaning": {
+          "fa": "تحویل",
+          "en": "bringing to you"
+        },
+        "example": {
+          "text": "Then we will open an investigation, and check with the delivery company today.",
+          "translation": {
+            "en": "Then we will open an investigation, and check with the delivery company today.",
+            "fa": "پس یک بررسی باز می‌کنیم و امروز با شرکت تحویل چک می‌کنیم."
+          }
+        }
+      },
+      {
+        "id": "company",
+        "text": "company",
+        "pronunciation": {
+          "faReading": "کَمپِنی",
+          "ipa": "/ˈkʌmpəni/"
+        },
+        "meaning": {
+          "fa": "شرکت",
+          "en": "business"
+        },
+        "example": {
+          "text": "Then we will open an investigation, and check with the delivery company today.",
+          "translation": {
+            "en": "Then we will open an investigation, and check with the delivery company today.",
+            "fa": "پس یک بررسی باز می‌کنیم و امروز با شرکت تحویل چک می‌کنیم."
+          }
+        }
+      },
+      {
+        "id": "today",
+        "text": "today",
+        "pronunciation": {
+          "faReading": "تودِی",
+          "ipa": "/təˈdeɪ/"
+        },
+        "meaning": {
+          "fa": "امروز",
+          "en": "this day"
+        },
+        "example": {
+          "text": "Then we will open an investigation, and check with the delivery company today.",
+          "translation": {
+            "en": "Then we will open an investigation, and check with the delivery company today.",
+            "fa": "پس یک بررسی باز می‌کنیم و امروز با شرکت تحویل چک می‌کنیم."
+          }
+        }
+      },
+      {
+        "id": "what",
+        "text": "what",
+        "pronunciation": {
+          "faReading": "وات",
+          "ipa": "/wɑːt/"
+        },
+        "meaning": {
+          "fa": "چه",
+          "en": "which thing"
+        },
+        "example": {
+          "text": "What will happen if the parcel cannot be found, will I get a refund?",
+          "translation": {
+            "en": "What will happen if the parcel cannot be found, will I get a refund?",
+            "fa": "اگر مرسوله پیدا نشود چه می‌شود، بازپرداخت می‌گیرم؟"
+          }
+        }
+      },
+      {
+        "id": "happen",
+        "text": "happen",
+        "pronunciation": {
+          "faReading": "هَپِن",
+          "ipa": "/ˈhæpən/"
+        },
+        "meaning": {
+          "fa": "اتفاق افتادن",
+          "en": "take place"
+        },
+        "example": {
+          "text": "What will happen if the parcel cannot be found, will I get a refund?",
+          "translation": {
+            "en": "What will happen if the parcel cannot be found, will I get a refund?",
+            "fa": "اگر مرسوله پیدا نشود چه می‌شود، بازپرداخت می‌گیرم؟"
+          }
+        }
+      },
+      {
+        "id": "if",
+        "text": "if",
+        "pronunciation": {
+          "faReading": "اِیف",
+          "ipa": "/ɪf/"
+        },
+        "meaning": {
+          "fa": "اگر",
+          "en": "on condition"
+        },
+        "example": {
+          "text": "What will happen if the parcel cannot be found, will I get a refund?",
+          "translation": {
+            "en": "What will happen if the parcel cannot be found, will I get a refund?",
+            "fa": "اگر مرسوله پیدا نشود چه می‌شود، بازپرداخت می‌گیرم؟"
+          }
+        }
+      },
+      {
+        "id": "cannot",
+        "text": "cannot",
+        "pronunciation": {
+          "faReading": "کَنات",
+          "ipa": "/ˈkænɑːt/"
+        },
+        "meaning": {
+          "fa": "نمی‌توانم",
+          "en": "not able"
+        },
+        "example": {
+          "text": "What will happen if the parcel cannot be found, will I get a refund?",
+          "translation": {
+            "en": "What will happen if the parcel cannot be found, will I get a refund?",
+            "fa": "اگر مرسوله پیدا نشود چه می‌شود، بازپرداخت می‌گیرم؟"
+          }
+        }
+      },
+      {
+        "id": "be",
+        "text": "be",
+        "pronunciation": {
+          "faReading": "بی",
+          "ipa": "/biː/"
+        },
+        "meaning": {
+          "fa": "بودن",
+          "en": "exist; become"
+        },
+        "example": {
+          "text": "What will happen if the parcel cannot be found, will I get a refund?",
+          "translation": {
+            "en": "What will happen if the parcel cannot be found, will I get a refund?",
+            "fa": "اگر مرسوله پیدا نشود چه می‌شود، بازپرداخت می‌گیرم؟"
+          }
+        }
+      },
+      {
+        "id": "found",
+        "text": "found",
+        "pronunciation": {
+          "faReading": "فاوند",
+          "ipa": "/faʊnd/"
+        },
+        "meaning": {
+          "fa": "پیدا شد",
+          "en": "discovered"
+        },
+        "example": {
+          "text": "What will happen if the parcel cannot be found, will I get a refund?",
+          "translation": {
+            "en": "What will happen if the parcel cannot be found, will I get a refund?",
+            "fa": "اگر مرسوله پیدا نشود چه می‌شود، بازپرداخت می‌گیرم؟"
+          }
+        }
+      },
+      {
+        "id": "get",
+        "text": "get",
+        "pronunciation": {
+          "faReading": "گِت",
+          "ipa": "/ɡet/"
+        },
+        "meaning": {
+          "fa": "گرفتن",
+          "en": "receive"
+        },
+        "example": {
+          "text": "What will happen if the parcel cannot be found, will I get a refund?",
+          "translation": {
+            "en": "What will happen if the parcel cannot be found, will I get a refund?",
+            "fa": "اگر مرسوله پیدا نشود چه می‌شود، بازپرداخت می‌گیرم؟"
+          }
+        }
+      },
+      {
+        "id": "a",
+        "text": "a",
+        "pronunciation": {
+          "faReading": "اَ",
+          "ipa": "/ə/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "one; any"
+        },
+        "example": {
+          "text": "What will happen if the parcel cannot be found, will I get a refund?",
+          "translation": {
+            "en": "What will happen if the parcel cannot be found, will I get a refund?",
+            "fa": "اگر مرسوله پیدا نشود چه می‌شود، بازپرداخت می‌گیرم؟"
+          }
+        }
+      },
+      {
+        "id": "refund",
+        "text": "refund",
+        "pronunciation": {
+          "faReading": "ریفَند",
+          "ipa": "/ˈriːfʌnd/"
+        },
+        "meaning": {
+          "fa": "بازپرداخت",
+          "en": "money given back"
+        },
+        "example": {
+          "text": "What will happen if the parcel cannot be found, will I get a refund?",
+          "translation": {
+            "en": "What will happen if the parcel cannot be found, will I get a refund?",
+            "fa": "اگر مرسوله پیدا نشود چه می‌شود، بازپرداخت می‌گیرم؟"
+          }
+        }
+      },
+      {
+        "id": "yes",
+        "text": "yes",
+        "pronunciation": {
+          "faReading": "یِس",
+          "ipa": "/jes/"
+        },
+        "meaning": {
+          "fa": "بله",
+          "en": "positive answer"
+        },
+        "example": {
+          "text": "Yes, if the parcel is not located within three days, you will receive a full refund.",
+          "translation": {
+            "en": "Yes, if the parcel is not located within three days, you will receive a full refund.",
+            "fa": "بله، اگر مرسوله ظرف سه روز پیدا نشود، بازپرداخت کامل می‌گیرید."
+          }
+        }
+      },
+      {
+        "id": "located",
+        "text": "located",
+        "pronunciation": {
+          "faReading": "لوکِیتِد",
+          "ipa": "/loʊˈkeɪtɪd/"
+        },
+        "meaning": {
+          "fa": "قرار دارد",
+          "en": "is in a place"
+        },
+        "example": {
+          "text": "Yes, if the parcel is not located within three days, you will receive a full refund.",
+          "translation": {
+            "en": "Yes, if the parcel is not located within three days, you will receive a full refund.",
+            "fa": "بله، اگر مرسوله ظرف سه روز پیدا نشود، بازپرداخت کامل می‌گیرید."
+          }
+        }
+      },
+      {
+        "id": "within",
+        "text": "within",
+        "pronunciation": {
+          "faReading": "ویدین",
+          "ipa": "/wɪˈðɪn/"
+        },
+        "meaning": {
+          "fa": "ظرف",
+          "en": "inside (a time)"
+        },
+        "example": {
+          "text": "Yes, if the parcel is not located within three days, you will receive a full refund.",
+          "translation": {
+            "en": "Yes, if the parcel is not located within three days, you will receive a full refund.",
+            "fa": "بله، اگر مرسوله ظرف سه روز پیدا نشود، بازپرداخت کامل می‌گیرید."
+          }
+        }
+      },
+      {
+        "id": "days",
+        "text": "days",
+        "pronunciation": {
+          "faReading": "دِیز",
+          "ipa": "/deɪz/"
+        },
+        "meaning": {
+          "fa": "روزها",
+          "en": "more than one day"
+        },
+        "example": {
+          "text": "Yes, if the parcel is not located within three days, you will receive a full refund.",
+          "translation": {
+            "en": "Yes, if the parcel is not located within three days, you will receive a full refund.",
+            "fa": "بله، اگر مرسوله ظرف سه روز پیدا نشود، بازپرداخت کامل می‌گیرید."
+          }
+        }
+      },
+      {
+        "id": "full",
+        "text": "full",
+        "pronunciation": {
+          "faReading": "فول",
+          "ipa": "/fʊl/"
+        },
+        "meaning": {
+          "fa": "کامل",
+          "en": "whole; complete"
+        },
+        "example": {
+          "text": "Yes, if the parcel is not located within three days, you will receive a full refund.",
+          "translation": {
+            "en": "Yes, if the parcel is not located within three days, you will receive a full refund.",
+            "fa": "بله، اگر مرسوله ظرف سه روز پیدا نشود، بازپرداخت کامل می‌گیرید."
+          }
+        }
+      },
+      {
+        "id": "fair",
+        "text": "fair",
+        "pronunciation": {
+          "faReading": "فِر",
+          "ipa": "/fer/"
+        },
+        "meaning": {
+          "fa": "منصفانه",
+          "en": "right and equal"
+        },
+        "example": {
+          "text": "That is fair, and I also need the items urgently, is there a replacement option?",
+          "translation": {
+            "en": "That is fair, and I also need the items urgently, is there a replacement option?",
+            "fa": "منصفانه است، و اقلام را فوری لازم دارم، گزینهٔ جایگزین هست؟"
+          }
+        }
+      },
+      {
+        "id": "also",
+        "text": "also",
+        "pronunciation": {
+          "faReading": "اُلسو",
+          "ipa": "/ˈɔːlsoʊ/"
+        },
+        "meaning": {
+          "fa": "همچنین",
+          "en": "too"
+        },
+        "example": {
+          "text": "That is fair, and I also need the items urgently, is there a replacement option?",
+          "translation": {
+            "en": "That is fair, and I also need the items urgently, is there a replacement option?",
+            "fa": "منصفانه است، و اقلام را فوری لازم دارم، گزینهٔ جایگزین هست؟"
+          }
+        }
+      },
+      {
+        "id": "need",
+        "text": "need",
+        "pronunciation": {
+          "faReading": "نید",
+          "ipa": "/niːd/"
+        },
+        "meaning": {
+          "fa": "لازم داشتن",
+          "en": "must have"
+        },
+        "example": {
+          "text": "That is fair, and I also need the items urgently, is there a replacement option?",
+          "translation": {
+            "en": "That is fair, and I also need the items urgently, is there a replacement option?",
+            "fa": "منصفانه است، و اقلام را فوری لازم دارم، گزینهٔ جایگزین هست؟"
+          }
+        }
+      },
+      {
+        "id": "items",
+        "text": "items",
+        "pronunciation": {
+          "faReading": "آیتِمز",
+          "ipa": "/ˈaɪtəmz/"
+        },
+        "meaning": {
+          "fa": "اقلام",
+          "en": "things on a list"
+        },
+        "example": {
+          "text": "That is fair, and I also need the items urgently, is there a replacement option?",
+          "translation": {
+            "en": "That is fair, and I also need the items urgently, is there a replacement option?",
+            "fa": "منصفانه است، و اقلام را فوری لازم دارم، گزینهٔ جایگزین هست؟"
+          }
+        }
+      },
+      {
+        "id": "urgently",
+        "text": "urgently",
+        "pronunciation": {
+          "faReading": "اِرجِنتلی",
+          "ipa": "/ˈɜːrdʒəntli/"
+        },
+        "meaning": {
+          "fa": "فوری",
+          "en": "needing fast action"
+        },
+        "example": {
+          "text": "That is fair, and I also need the items urgently, is there a replacement option?",
+          "translation": {
+            "en": "That is fair, and I also need the items urgently, is there a replacement option?",
+            "fa": "منصفانه است، و اقلام را فوری لازم دارم، گزینهٔ جایگزین هست؟"
+          }
+        }
+      },
+      {
+        "id": "replacement",
+        "text": "replacement",
+        "pronunciation": {
+          "faReading": "ری‌پِیس‌مِنت",
+          "ipa": "/rɪˈpleɪsmənt/"
+        },
+        "meaning": {
+          "fa": "جایگزین",
+          "en": "a new one instead"
+        },
+        "example": {
+          "text": "That is fair, and I also need the items urgently, is there a replacement option?",
+          "translation": {
+            "en": "That is fair, and I also need the items urgently, is there a replacement option?",
+            "fa": "منصفانه است، و اقلام را فوری لازم دارم، گزینهٔ جایگزین هست؟"
+          }
+        }
+      },
+      {
+        "id": "option",
+        "text": "option",
+        "pronunciation": {
+          "faReading": "اَپ‌شن",
+          "ipa": "/ˈɑːpʃn/"
+        },
+        "meaning": {
+          "fa": "گزینه",
+          "en": "a choice"
+        },
+        "example": {
+          "text": "That is fair, and I also need the items urgently, is there a replacement option?",
+          "translation": {
+            "en": "That is fair, and I also need the items urgently, is there a replacement option?",
+            "fa": "منصفانه است، و اقلام را فوری لازم دارم، گزینهٔ جایگزین هست؟"
+          }
+        }
+      },
+      {
+        "id": "send",
+        "text": "send",
+        "pronunciation": {
+          "faReading": "سِند",
+          "ipa": "/send/"
+        },
+        "meaning": {
+          "fa": "فرستادن",
+          "en": "make it go"
+        },
+        "example": {
+          "text": "We can send a replacement immediately if you prefer, at no extra cost.",
+          "translation": {
+            "en": "We can send a replacement immediately if you prefer, at no extra cost.",
+            "fa": "اگر ترجیح می‌دهید بلافاصله جایگزین می‌فرستیم، بدون هزینهٔ اضافه."
+          }
+        }
+      },
+      {
+        "id": "immediately",
+        "text": "immediately",
+        "pronunciation": {
+          "faReading": "ایمی‌دی‌اِتلی",
+          "ipa": "/ɪˈmiːdiətli/"
+        },
+        "meaning": {
+          "fa": "بلافاصله",
+          "en": "right now"
+        },
+        "example": {
+          "text": "We can send a replacement immediately if you prefer, at no extra cost.",
+          "translation": {
+            "en": "We can send a replacement immediately if you prefer, at no extra cost.",
+            "fa": "اگر ترجیح می‌دهید بلافاصله جایگزین می‌فرستیم، بدون هزینهٔ اضافه."
+          }
+        }
+      },
+      {
+        "id": "prefer",
+        "text": "prefer",
+        "pronunciation": {
+          "faReading": "پری‌فِر",
+          "ipa": "/prɪˈfɜːr/"
+        },
+        "meaning": {
+          "fa": "ترجیح دادن",
+          "en": "like more"
+        },
+        "example": {
+          "text": "We can send a replacement immediately if you prefer, at no extra cost.",
+          "translation": {
+            "en": "We can send a replacement immediately if you prefer, at no extra cost.",
+            "fa": "اگر ترجیح می‌دهید بلافاصله جایگزین می‌فرستیم، بدون هزینهٔ اضافه."
+          }
+        }
+      },
+      {
+        "id": "extra",
+        "text": "extra",
+        "pronunciation": {
+          "faReading": "اِکسترا",
+          "ipa": "/ˈekstrə/"
+        },
+        "meaning": {
+          "fa": "اضافه",
+          "en": "more than usual"
+        },
+        "example": {
+          "text": "We can send a replacement immediately if you prefer, at no extra cost.",
+          "translation": {
+            "en": "We can send a replacement immediately if you prefer, at no extra cost.",
+            "fa": "اگر ترجیح می‌دهید بلافاصله جایگزین می‌فرستیم، بدون هزینهٔ اضافه."
+          }
+        }
+      },
+      {
+        "id": "cost",
+        "text": "cost",
+        "pronunciation": {
+          "faReading": "کُست",
+          "ipa": "/kɔːst/"
+        },
+        "meaning": {
+          "fa": "هزینه",
+          "en": "money needed"
+        },
+        "example": {
+          "text": "We can send a replacement immediately if you prefer, at no extra cost.",
+          "translation": {
+            "en": "We can send a replacement immediately if you prefer, at no extra cost.",
+            "fa": "اگر ترجیح می‌دهید بلافاصله جایگزین می‌فرستیم، بدون هزینهٔ اضافه."
+          }
+        }
+      },
+      {
+        "id": "better",
+        "text": "better",
+        "pronunciation": {
+          "faReading": "بِتِر",
+          "ipa": "/ˈbetər/"
+        },
+        "meaning": {
+          "fa": "بهتر",
+          "en": "more good"
+        },
+        "example": {
+          "text": "Then a replacement is better for me, thank you for the quick solution.",
+          "translation": {
+            "en": "Then a replacement is better for me, thank you for the quick solution.",
+            "fa": "پس جایگزین برایم بهتر است، ممنون بابت راه‌حل سریع."
+          }
+        }
+      },
+      {
+        "id": "for",
+        "text": "for",
+        "pronunciation": {
+          "faReading": "فُر",
+          "ipa": "/fɔːr/"
+        },
+        "meaning": {
+          "fa": "برای",
+          "en": "intended for"
+        },
+        "example": {
+          "text": "Then a replacement is better for me, thank you for the quick solution.",
+          "translation": {
+            "en": "Then a replacement is better for me, thank you for the quick solution.",
+            "fa": "پس جایگزین برایم بهتر است، ممنون بابت راه‌حل سریع."
+          }
+        }
+      },
+      {
+        "id": "me",
+        "text": "me",
+        "pronunciation": {
+          "faReading": "می",
+          "ipa": "/miː/"
+        },
+        "meaning": {
+          "fa": "به من",
+          "en": "this speaker"
+        },
+        "example": {
+          "text": "Then a replacement is better for me, thank you for the quick solution.",
+          "translation": {
+            "en": "Then a replacement is better for me, thank you for the quick solution.",
+            "fa": "پس جایگزین برایم بهتر است، ممنون بابت راه‌حل سریع."
+          }
+        }
+      },
+      {
+        "id": "quick",
+        "text": "quick",
+        "pronunciation": {
+          "faReading": "کوییک",
+          "ipa": "/kwɪk/"
+        },
+        "meaning": {
+          "fa": "سریع",
+          "en": "fast"
+        },
+        "example": {
+          "text": "Then a replacement is better for me, thank you for the quick solution.",
+          "translation": {
+            "en": "Then a replacement is better for me, thank you for the quick solution.",
+            "fa": "پس جایگزین برایم بهتر است، ممنون بابت راه‌حل سریع."
+          }
+        }
+      },
+      {
+        "id": "solution",
+        "text": "solution",
+        "pronunciation": {
+          "faReading": "سُلو‌شن",
+          "ipa": "/səˈluːʃn/"
+        },
+        "meaning": {
+          "fa": "راه‌حل",
+          "en": "way to fix"
+        },
+        "example": {
+          "text": "Then a replacement is better for me, thank you for the quick solution.",
+          "translation": {
+            "en": "Then a replacement is better for me, thank you for the quick solution.",
+            "fa": "پس جایگزین برایم بهتر است، ممنون بابت راه‌حل سریع."
+          }
+        }
+      },
+      {
+        "id": "are",
+        "text": "are",
+        "pronunciation": {
+          "faReading": "آر",
+          "ipa": "/ɑːr/"
+        },
+        "meaning": {
+          "fa": "هستید/هستند",
+          "en": "you/they are"
+        },
+        "example": {
+          "text": "You are welcome, I have created the replacement order, it will ship today.",
+          "translation": {
+            "en": "You are welcome, I have created the replacement order, it will ship today.",
+            "fa": "خواهش می‌کنم، سفارش جایگزین را ثبت کردم، امروز ارسال می‌شود."
+          }
+        }
+      },
+      {
+        "id": "welcome",
+        "text": "welcome",
+        "pronunciation": {
+          "faReading": "وِلکِم",
+          "ipa": "/ˈwelkəm/"
+        },
+        "meaning": {
+          "fa": "خواهش می‌کنم",
+          "en": "polite reply to thanks"
+        },
+        "example": {
+          "text": "You are welcome, I have created the replacement order, it will ship today.",
+          "translation": {
+            "en": "You are welcome, I have created the replacement order, it will ship today.",
+            "fa": "خواهش می‌کنم، سفارش جایگزین را ثبت کردم، امروز ارسال می‌شود."
+          }
+        }
+      },
+      {
+        "id": "created",
+        "text": "created",
+        "pronunciation": {
+          "faReading": "کری‌اِیتِد",
+          "ipa": "/kriˈeɪtɪd/"
+        },
+        "meaning": {
+          "fa": "ایجاد شد",
+          "en": "was made"
+        },
+        "example": {
+          "text": "You are welcome, I have created the replacement order, it will ship today.",
+          "translation": {
+            "en": "You are welcome, I have created the replacement order, it will ship today.",
+            "fa": "خواهش می‌کنم، سفارش جایگزین را ثبت کردم، امروز ارسال می‌شود."
+          }
+        }
+      },
+      {
+        "id": "ship",
+        "text": "ship",
+        "pronunciation": {
+          "faReading": "شیپ",
+          "ipa": "/ʃɪp/"
+        },
+        "meaning": {
+          "fa": "ارسال کردن",
+          "en": "send goods"
+        },
+        "example": {
+          "text": "You are welcome, I have created the replacement order, it will ship today.",
+          "translation": {
+            "en": "You are welcome, I have created the replacement order, it will ship today.",
+            "fa": "خواهش می‌کنم، سفارش جایگزین را ثبت کردم، امروز ارسال می‌شود."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "shows-it-was-delivered",
+        "title": {
+          "en": "The tracking shows it was delivered.",
+          "fa": "رهگیری می‌گوید تحویل شده است."
+        },
+        "explanation": {
+          "en": "It was delivered is passive: the system says someone delivered it, but the customer never got it. Passive reports focus on the fact, not the person.",
+          "fa": "It was delivered مجهول است: سیستم می‌گوید تحویل داده شده، اما مشتری آن را نگرفته. گزارش مجهول روی خود واقعیت تمرکز دارد نه شخص."
+        },
+        "example": {
+          "text": "The package I ordered never arrived, and the tracking shows it was delivered.",
+          "translation": {
+            "en": "The package I ordered never arrived, and the tracking shows it was delivered.",
+            "fa": "بسته‌ای که سفارش دادم نرسید و رهگیری می‌گوید تحویل شده است."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'it was delivered' to report a delivery status.",
+          "fa": "برای گزارش وضعیت تحویل از it was delivered استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Reported delivery status",
+              "fa": "گزارش وضعیت تحویل"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "the tracking shows it was delivered"
+                },
+                {
+                  "en": "shows + it was + past participle",
+                  "fa": "نشان می‌دهد + مجهول"
+                },
+                {
+                  "en": "Report a status",
+                  "fa": "گزارش وضعیت"
+                }
+              ],
+              [
+                {
+                  "text": "i can see the parcel here"
+                },
+                {
+                  "en": "I can see + item",
+                  "fa": "می‌بینم + کالا"
+                },
+                {
+                  "en": "Read the record",
+                  "fa": "خواندن سابقه"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "may-i-have",
+        "title": {
+          "en": "May I have the tracking number?",
+          "fa": "شمارهٔ رهگیری را بدهید؟"
+        },
+        "explanation": {
+          "en": "May I have … ? is the formal request used by support agents. It is more formal than 'Can I get'.",
+          "fa": "May I have … ? درخواست رسمیِ کارشناس پشتیبانی است؛ از Can I get رسمی‌تر است."
+        },
+        "example": {
+          "text": "That is strange, may I have the tracking number and your order reference?",
+          "translation": {
+            "en": "That is strange, may I have the tracking number and your order reference?",
+            "fa": "عجیب است، شمارهٔ رهگیری و کد سفارش‌تان را بدهید؟"
+          }
+        },
+        "takeaway": {
+          "en": "Use 'may I have … ?' for formal requests.",
+          "fa": "برای درخواست رسمی از may I have … ? استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Formal requests",
+              "fa": "درخواست رسمی"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "may i have the tracking number and your order reference"
+                },
+                {
+                  "en": "May I have + details?",
+                  "fa": "ممکن است + اطلاعات؟"
+                },
+                {
+                  "en": "Request details",
+                  "fa": "درخواست اطلاعات"
+                }
+              ],
+              [
+                {
+                  "text": "the tracking number is one two three"
+                },
+                {
+                  "en": "number + is + digits",
+                  "fa": "شماره + ارقام است"
+                },
+                {
+                  "en": "Give the details",
+                  "fa": "دادن اطلاعات"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "was-at-work",
+        "title": {
+          "en": "I was at work that day.",
+          "fa": "آن روز سر کار بودم."
+        },
+        "explanation": {
+          "en": "Was + place says where you were at a past time. It is the key evidence that nobody received the parcel.",
+          "fa": "Was + مکان می‌گوید در زمان گذشته کجا بودی. مدرک کلیدی این است که کسی مرسوله را نگرفته."
+        },
+        "example": {
+          "text": "But I was at work that day, and nobody was home to receive it.",
+          "translation": {
+            "en": "But I was at work that day, and nobody was home to receive it.",
+            "fa": "اما آن روز سر کار بودم و کسی خانه نبود که بگیردش."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'I was at … that day' to give a past alibi.",
+          "fa": "برای گفتن مکان گذشته از I was at … that day استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Past location",
+              "fa": "مکان گذشته"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "i was at work that day"
+                },
+                {
+                  "en": "I was at + place + time",
+                  "fa": "بودم در + مکان + زمان"
+                },
+                {
+                  "en": "Give your past place",
+                  "fa": "گفتن مکان گذشته"
+                }
+              ],
+              [
+                {
+                  "text": "nobody was home to receive it"
+                },
+                {
+                  "en": "nobody + was + home",
+                  "fa": "هیچ‌کس خانه نبود"
+                },
+                {
+                  "en": "Explain the missed delivery",
+                  "fa": "توضیح تحویل از‌دست‌رفته"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "at-all",
+        "title": {
+          "en": "Did you see the courier at all?",
+          "fa": "پیک را اصلاً دیدید؟"
+        },
+        "explanation": {
+          "en": "At all strengthens a question or a negative: it asks whether there was even one small sign.",
+          "fa": "At all پرسش یا جملهٔ منفی را تقویت می‌کند: می‌پرسد حتی یک نشانهٔ کوچک هم بوده یا نه."
+        },
+        "example": {
+          "text": "I understand, did you receive any notification or see the courier at all?",
+          "translation": {
+            "en": "I understand, did you receive any notification or see the courier at all?",
+            "fa": "می‌فهمم، هیچ اعلانی نگرفتید یا پیک را اصلاً دیدید؟"
+          }
+        },
+        "takeaway": {
+          "en": "Use 'at all' to stress a yes/no question.",
+          "fa": "برای تأکید بر پرسش بله/خیر از at all استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Stressing the question",
+              "fa": "تأکید بر پرسش"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "did you receive any notification or see the courier at all"
+                },
+                {
+                  "en": "did … + at all?",
+                  "fa": "آیا اصلاً …؟"
+                },
+                {
+                  "en": "Stress the question",
+                  "fa": "تأکید پرسش"
+                }
+              ],
+              [
+                {
+                  "text": "there is no notification"
+                },
+                {
+                  "en": "There is no + noun",
+                  "fa": "هیچ + نیست"
+                },
+                {
+                  "en": "Answer negatively",
+                  "fa": "پاسخ منفی"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "open-an-investigation",
+        "title": {
+          "en": "We will open an investigation.",
+          "fa": "بررسی رسمی باز می‌کنیم."
+        },
+        "explanation": {
+          "en": "Open an investigation is the fixed collocation for starting an official check. Support teams use it before a refund decision.",
+          "fa": "Open an investigation ترکیب ثابت شروع بررسی رسمی است. تیم پشتیبانی پیش از تصمیم بازپرداخت آن را به‌کار می‌برد."
+        },
+        "example": {
+          "text": "Then we will open an investigation, and check with the delivery company today.",
+          "translation": {
+            "en": "Then we will open an investigation, and check with the delivery company today.",
+            "fa": "پس یک بررسی باز می‌کنیم و امروز با شرکت تحویل چک می‌کنیم."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'open an investigation' for an official check.",
+          "fa": "برای بررسی رسمی از open an investigation استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Official checks",
+              "fa": "بررسی رسمی"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "we will open an investigation"
+                },
+                {
+                  "en": "open + an investigation",
+                  "fa": "باز می‌کنیم + بررسی"
+                },
+                {
+                  "en": "Promise an official check",
+                  "fa": "قول بررسی"
+                }
+              ],
+              [
+                {
+                  "text": "check with the delivery company today"
+                },
+                {
+                  "en": "check with + party",
+                  "fa": "با + طرف چک می‌کنیم"
+                },
+                {
+                  "en": "Name the steps",
+                  "fa": "نام‌بردن گام‌ها"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "if-not-located-within",
+        "title": {
+          "en": "If the parcel is not located within three days, you will receive a full refund.",
+          "fa": "اگر مرسوله ظرف سه روز پیدا نشود، بازپرداخت کامل می‌گیرید."
+        },
+        "explanation": {
+          "en": "First conditional with passive: if + it is not located, + you will receive. The passive hides who does the searching.",
+          "fa": "شرطی نوع اول با مجهول: if + پیدا نشود، + بازپرداخت می‌گیرید. مجهول، جست‌وجوگر را پنهان می‌کند."
+        },
+        "example": {
+          "text": "Yes, if the parcel is not located within three days, you will receive a full refund.",
+          "translation": {
+            "en": "Yes, if the parcel is not located within three days, you will receive a full refund.",
+            "fa": "بله، اگر مرسوله ظرف سه روز پیدا نشود، بازپرداخت کامل می‌گیرید."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'if … is not located within X, you will …' for policy promises.",
+          "fa": "برای قول‌های قانونی از if … is not located within X, you will … استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Policy promises",
+              "fa": "قول‌های قانونی"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "if the parcel is not located within three days , you will receive a full refund"
+                },
+                {
+                  "en": "if + passive , you will + result",
+                  "fa": "اگر + مجهول ، نتیجه"
+                },
+                {
+                  "en": "State the policy",
+                  "fa": "بیان سیاست"
+                }
+              ],
+              [
+                {
+                  "text": "what will happen if the parcel cannot be found"
+                },
+                {
+                  "en": "What will happen if …?",
+                  "fa": "چه می‌شود اگر …؟"
+                },
+                {
+                  "en": "Ask the outcome",
+                  "fa": "پرسش پیامد"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "at-no-extra-cost",
+        "title": {
+          "en": "At no extra cost.",
+          "fa": "بدون هزینهٔ اضافه."
+        },
+        "explanation": {
+          "en": "At no extra cost means the replacement is free. The negative 'no' before a noun makes the whole cost zero.",
+          "fa": "At no extra cost یعنی جایگزین بی‌هزینه است. no پیش از اسم کل هزینه را صفر می‌کند."
+        },
+        "example": {
+          "text": "We can send a replacement immediately if you prefer, at no extra cost.",
+          "translation": {
+            "en": "We can send a replacement immediately if you prefer, at no extra cost.",
+            "fa": "اگر ترجیح می‌دهید بلافاصله جایگزین می‌فرستیم، بدون هزینهٔ اضافه."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'at no extra cost' to promise a free option.",
+          "fa": "برای قول گزینهٔ رایگان از at no extra cost استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Free options",
+              "fa": "گزینه‌های رایگان"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "we can send a replacement immediately , at no extra cost"
+                },
+                {
+                  "en": "service + at no extra cost",
+                  "fa": "خدمت + بدون هزینه"
+                },
+                {
+                  "en": "Offer for free",
+                  "fa": "پیشنهاد رایگان"
+                }
+              ],
+              [
+                {
+                  "text": "i have created the replacement order"
+                },
+                {
+                  "en": "I have created + order",
+                  "fa": "ثبت کردم + سفارش"
+                },
+                {
+                  "en": "Confirm the action",
+                  "fa": "تأیید اقدام"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "never-arrived",
+        "text": "never arrived",
+        "pronunciation": {
+          "faReading": "نِوِر اَرایوِد",
+          "ipa": "/ˈnevər əˈraɪvd/"
+        },
+        "meaning": {
+          "en": "did not reach the address",
+          "fa": "نرسید"
+        },
+        "context": {
+          "en": "Reza states the core problem.",
+          "fa": "رضا مشکل اصلی را بیان می‌کند."
+        },
+        "example": {
+          "text": "The package I ordered never arrived, and the tracking shows it was delivered.",
+          "translation": {
+            "en": "The package I ordered never arrived, and the tracking shows it was delivered.",
+            "fa": "بسته‌ای که سفارش دادم نرسید و رهگیری می‌گوید تحویل شده است."
+          }
+        }
+      },
+      {
+        "id": "tracking-number",
+        "text": "tracking number",
+        "pronunciation": {
+          "faReading": "تَرکینگ نَمبر",
+          "ipa": "/ˈtrækɪŋ ˈnʌmbər/"
+        },
+        "meaning": {
+          "en": "the code that follows a parcel",
+          "fa": "شمارهٔ رهگیری"
+        },
+        "context": {
+          "en": "The agent asks for the parcel's tracking code.",
+          "fa": "کارشناس کد رهگیری مرسوله را می‌خواهد."
+        },
+        "example": {
+          "text": "That is strange, may I have the tracking number and your order reference?",
+          "translation": {
+            "en": "That is strange, may I have the tracking number and your order reference?",
+            "fa": "عجیب است، شمارهٔ رهگیری و کد سفارش‌تان را بدهید؟"
+          }
+        }
+      },
+      {
+        "id": "order-reference",
+        "text": "order reference",
+        "pronunciation": {
+          "faReading": "اُردِر رِفِرِنس",
+          "ipa": "/ˈɔːrdər ˈrefrəns/"
+        },
+        "meaning": {
+          "en": "the code that identifies the order",
+          "fa": "کد سفارش"
+        },
+        "context": {
+          "en": "The agent needs the order's reference code.",
+          "fa": "کارشناس کد ارجاع سفارش را لازم دارد."
+        },
+        "example": {
+          "text": "That is strange, may I have the tracking number and your order reference?",
+          "translation": {
+            "en": "That is strange, may I have the tracking number and your order reference?",
+            "fa": "عجیب است، شمارهٔ رهگیری و کد سفارش‌تان را بدهید؟"
+          }
+        }
+      },
+      {
+        "id": "nobody-was-home",
+        "text": "nobody was home",
+        "pronunciation": {
+          "faReading": "نوبَدی وَز هوم",
+          "ipa": "/ˈnoʊbədi wəz hoʊm/"
+        },
+        "meaning": {
+          "en": "no one was at the house",
+          "fa": "کسی خانه نبود"
+        },
+        "context": {
+          "en": "Reza explains why the delivery failed.",
+          "fa": "رضا دلیل ناموفق بودن تحویل را می‌گوید."
+        },
+        "example": {
+          "text": "But I was at work that day, and nobody was home to receive it.",
+          "translation": {
+            "en": "But I was at work that day, and nobody was home to receive it.",
+            "fa": "اما آن روز سر کار بودم و کسی خانه نبود که بگیردش."
+          }
+        }
+      },
+      {
+        "id": "a-full-refund",
+        "text": "a full refund",
+        "pronunciation": {
+          "faReading": "اِ فول ریفَند",
+          "ipa": "/ə fʊl ˈriːfʌnd/"
+        },
+        "meaning": {
+          "en": "all of the money given back",
+          "fa": "بازپرداخت کامل"
+        },
+        "context": {
+          "en": "The agent states the refund policy.",
+          "fa": "کارشناس سیاست بازپرداخت را می‌گوید."
+        },
+        "example": {
+          "text": "Yes, if the parcel is not located within three days, you will receive a full refund.",
+          "translation": {
+            "en": "Yes, if the parcel is not located within three days, you will receive a full refund.",
+            "fa": "بله، اگر مرسوله ظرف سه روز پیدا نشود، بازپرداخت کامل می‌گیرید."
+          }
+        }
+      },
+      {
+        "id": "replacement-order",
+        "text": "replacement order",
+        "pronunciation": {
+          "faReading": "ری‌پِیس‌مِنت اُردِر",
+          "ipa": "/rɪˈpleɪsmənt ˈɔːrdər/"
+        },
+        "meaning": {
+          "en": "a new order sent instead",
+          "fa": "سفارش جایگزین"
+        },
+        "context": {
+          "en": "The agent creates the new order.",
+          "fa": "کارشناس سفارش جدید را ثبت می‌کند."
+        },
+        "example": {
+          "text": "You are welcome, I have created the replacement order, it will ship today.",
+          "translation": {
+            "en": "You are welcome, I have created the replacement order, it will ship today.",
+            "fa": "خواهش می‌کنم، سفارش جایگزین را ثبت کردم، امروز ارسال می‌شود."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "gist-problem",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "What is the main problem in this call?",
+          "fa": "مشکل اصلی در این تماس چیست؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "the package shows delivered but never arrived",
+              "fa": "بسته تحویل‌شده ثبت شده اما نرسیده"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "the package arrived broken",
+              "fa": "بسته شکسته رسیده"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "the color faded",
+              "fa": "رنگ پریده است"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "the size is wrong",
+              "fa": "سایز اشتباه است"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "Tracking says delivered, but Reza never received it.",
+          "fa": "رهگیری می‌گوید تحویل شده اما رضا نگرفته است."
+        },
+        "evidenceTurnIds": [
+          "t01"
+        ]
+      },
+      {
+        "id": "detail-information",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "What does the agent ask for first?",
+          "fa": "کارشناس اول چه اطلاعاتی می‌خواهد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "the tracking number and order reference",
+              "fa": "شمارهٔ رهگیری و کد سفارش"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "his address",
+              "fa": "نشانی"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "his bank card",
+              "fa": "کارت بانکی"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "a photo of the box",
+              "fa": "عکس جعبه"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "Turn two asks for both codes.",
+          "fa": "نوبت دو هر دو کد را می‌خواهد."
+        },
+        "evidenceTurnIds": [
+          "t02"
+        ]
+      },
+      {
+        "id": "detail-why-missed",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "Why did Reza not receive the parcel?",
+          "fa": "رضا چرا مرسوله را دریافت نکرد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "he was at work and nobody was home",
+              "fa": "سر کار بود و کسی خانه نبود"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "he refused the delivery",
+              "fa": "تحویل را نپذیرفت"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "the address was wrong",
+              "fa": "نشانی اشتباه بود"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "the courier never left the depot",
+              "fa": "پیک از انبار خارج نشد"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "He was at work and nobody was home.",
+          "fa": "سر کار بود و کسی خانه نبود."
+        },
+        "evidenceTurnIds": [
+          "t05"
+        ]
+      },
+      {
+        "id": "detail-refund-policy",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "When does Reza get a full refund?",
+          "fa": "رضا چه زمانی بازپرداخت کامل می‌گیرد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "if the parcel is not located within three days",
+              "fa": "اگر مرسوله ظرف سه روز پیدا نشود"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "immediately on the phone",
+              "fa": "بلافاصله تلفنی"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "after one month",
+              "fa": "پس از یک ماه"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "never",
+              "fa": "هرگز"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "The policy promises a full refund within three days.",
+          "fa": "سیاست ظرف سه روز بازپرداخت کامل را قول می‌دهد."
+        },
+        "evidenceTurnIds": [
+          "t10"
+        ]
+      },
+      {
+        "id": "detail-solution",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "Which solution does Reza choose?",
+          "fa": "رضا کدام راه‌حل را انتخاب می‌کند؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "a replacement order",
+              "fa": "سفارش جایگزین"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "a full refund",
+              "fa": "بازپرداخت کامل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "nothing",
+              "fa": "هیچ‌کدام"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "a discount code",
+              "fa": "کد تخفیف"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "A replacement is better for him because he needs the items urgently.",
+          "fa": "چون اقلام فوری لازم دارد، جایگزین برایش بهتر است."
+        },
+        "evidenceTurnIds": [
+          "t11",
+          "t13"
+        ]
+      },
+      {
+        "id": "review-action",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "What has the agent done by the end of the call?",
+          "fa": "کارشناس تا پایان تماس چه کرده است؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "created the replacement order, shipping today",
+              "fa": "سفارش جایگزین را ثبت کرده، امروز ارسال می‌شود"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "closed the complaint",
+              "fa": "شکایت را بسته"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "sent a courier to search",
+              "fa": "پیک برای جست‌وجو فرستاده"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "blocked the account",
+              "fa": "حساب را مسدود کرده"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "The replacement order is created and will ship today.",
+          "fa": "سفارش جایگزین ثبت شده و امروز ارسال می‌شود."
+        },
+        "evidenceTurnIds": [
+          "t14"
+        ]
+      }
+    ]
+  }
+}

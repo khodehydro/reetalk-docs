@@ -1,0 +1,2449 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "en-t07-s01",
+  "categoryId": "clothes-shopping",
+  "targetLanguage": "en",
+  "locale": "en-US",
+  "level": "A1",
+  "title": {
+    "fa": "این پیراهن چند است؟",
+    "en": "How Much Is This Shirt?"
+  },
+  "objective": {
+    "fa": "پرسیدن قیمت و رنگ لباس",
+    "en": "Ask the price and color of a shirt and buy it."
+  },
+  "speakers": [
+    {
+      "id": "seller",
+      "name": "Seller",
+      "gender": "man"
+    },
+    {
+      "id": "customer",
+      "name": "Customer",
+      "gender": "woman"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "seller",
+      "text": "Good afternoon, how can I help you?",
+      "translation": {
+        "en": "Good afternoon, how can I help you?",
+        "fa": "عصر بخیر، چه‌طور می‌توانم کمکتان کنم؟"
+      },
+      "tokens": [
+        {
+          "surface": "Good",
+          "gloss": {
+            "fa": "خوب",
+            "en": "fine; nice"
+          }
+        },
+        {
+          "surface": "afternoon,",
+          "gloss": {
+            "fa": "بعدازظهر",
+            "en": "the time after midday"
+          }
+        },
+        {
+          "surface": "how",
+          "gloss": {
+            "fa": "چقدر، چطور",
+            "en": "in what way"
+          }
+        },
+        {
+          "surface": "can",
+          "gloss": {
+            "fa": "می‌توانم",
+            "en": "be able"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "help",
+          "gloss": {
+            "fa": "کمک",
+            "en": "assistance"
+          }
+        },
+        {
+          "surface": "you?",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "customer",
+      "text": "I like this shirt, how much is it?",
+      "translation": {
+        "en": "I like this shirt, how much is it?",
+        "fa": "این پیراهن را دوست دارم، چند است؟"
+      },
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "like",
+          "gloss": {
+            "fa": "دوست داشتن؛ مانند",
+            "en": "enjoy; similar to"
+          }
+        },
+        {
+          "surface": "this",
+          "gloss": {
+            "fa": "این",
+            "en": "the one here"
+          }
+        },
+        {
+          "surface": "shirt,",
+          "gloss": {
+            "fa": "پیراهن",
+            "en": "top with buttons"
+          }
+        },
+        {
+          "surface": "how",
+          "gloss": {
+            "fa": "چقدر، چطور",
+            "en": "in what way"
+          }
+        },
+        {
+          "surface": "much",
+          "gloss": {
+            "fa": "چقدر",
+            "en": "how much; a lot"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "it?",
+          "gloss": {
+            "fa": "آن",
+            "en": "a thing"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "seller",
+      "text": "The shirt is ten units, it is from our new collection.",
+      "translation": {
+        "en": "The shirt is ten units, it is from our new collection.",
+        "fa": "پیراهن ده واحد است، از کالکشن جدید ماست."
+      },
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "shirt",
+          "gloss": {
+            "fa": "پیراهن",
+            "en": "top with buttons"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "ten",
+          "gloss": {
+            "fa": "ده",
+            "en": "the number 10"
+          }
+        },
+        {
+          "surface": "units,",
+          "gloss": {
+            "fa": "واحدها",
+            "en": "money pieces"
+          }
+        },
+        {
+          "surface": "it",
+          "gloss": {
+            "fa": "آن",
+            "en": "a thing"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "from",
+          "gloss": {
+            "fa": "از",
+            "en": "starting at"
+          }
+        },
+        {
+          "surface": "our",
+          "gloss": {
+            "fa": "مال ما",
+            "en": "belonging to us"
+          }
+        },
+        {
+          "surface": "new",
+          "gloss": {
+            "fa": "نو",
+            "en": "recently made"
+          }
+        },
+        {
+          "surface": "collection.",
+          "gloss": {
+            "fa": "کالکشن",
+            "en": "a set of new designs"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "customer",
+      "text": "It looks nice, is the fabric comfortable to wear?",
+      "translation": {
+        "en": "It looks nice, is the fabric comfortable to wear?",
+        "fa": "قشنگ به‌نظر می‌رسد، پارچه‌اش برای پوشیدن راحت است؟"
+      },
+      "tokens": [
+        {
+          "surface": "It",
+          "gloss": {
+            "fa": "آن",
+            "en": "a thing"
+          }
+        },
+        {
+          "surface": "looks",
+          "gloss": {
+            "fa": "به‌نظر می‌رسد",
+            "en": "seems"
+          }
+        },
+        {
+          "surface": "nice,",
+          "gloss": {
+            "fa": "خوب",
+            "en": "pleasant"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "fabric",
+          "gloss": {
+            "fa": "پارچه",
+            "en": "cloth material"
+          }
+        },
+        {
+          "surface": "comfortable",
+          "gloss": {
+            "fa": "راحت",
+            "en": "nice to wear or use"
+          }
+        },
+        {
+          "surface": "to",
+          "gloss": {
+            "fa": "به",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "wear?",
+          "gloss": {
+            "fa": "پوشیدن",
+            "en": "have on the body"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "seller",
+      "text": "Yes, it is soft cotton, and it washes well too.",
+      "translation": {
+        "en": "Yes, it is soft cotton, and it washes well too.",
+        "fa": "بله، پنبهٔ نرم است و خوب هم شسته می‌شود."
+      },
+      "tokens": [
+        {
+          "surface": "Yes,",
+          "gloss": {
+            "fa": "بله",
+            "en": "positive answer"
+          }
+        },
+        {
+          "surface": "it",
+          "gloss": {
+            "fa": "آن",
+            "en": "a thing"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "soft",
+          "gloss": {
+            "fa": "نرم",
+            "en": "nice to touch"
+          }
+        },
+        {
+          "surface": "cotton,",
+          "gloss": {
+            "fa": "پنبه",
+            "en": "soft plant fabric"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "it",
+          "gloss": {
+            "fa": "آن",
+            "en": "a thing"
+          }
+        },
+        {
+          "surface": "washes",
+          "gloss": {
+            "fa": "شسته می‌شود",
+            "en": "is cleaned"
+          }
+        },
+        {
+          "surface": "well",
+          "gloss": {
+            "fa": "خوب",
+            "en": "in a good way"
+          }
+        },
+        {
+          "surface": "too.",
+          "gloss": {
+            "fa": "خیلی؛ هم",
+            "en": "more than needed; also"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "customer",
+      "text": "That is good, do you have it in other colors?",
+      "translation": {
+        "en": "That is good, do you have it in other colors?",
+        "fa": "خوب است، رنگ دیگری هم دارد؟"
+      },
+      "tokens": [
+        {
+          "surface": "That",
+          "gloss": {
+            "fa": "که؛ آن",
+            "en": "the one mentioned"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "good,",
+          "gloss": {
+            "fa": "خوب",
+            "en": "fine; nice"
+          }
+        },
+        {
+          "surface": "do",
+          "gloss": {
+            "fa": "انجام دادن",
+            "en": "perform an action"
+          }
+        },
+        {
+          "surface": "you",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "have",
+          "gloss": {
+            "fa": "داشتن",
+            "en": "own"
+          }
+        },
+        {
+          "surface": "it",
+          "gloss": {
+            "fa": "آن",
+            "en": "a thing"
+          }
+        },
+        {
+          "surface": "in",
+          "gloss": {
+            "fa": "در",
+            "en": "inside"
+          }
+        },
+        {
+          "surface": "other",
+          "gloss": {
+            "fa": "دیگر",
+            "en": "different one"
+          }
+        },
+        {
+          "surface": "colors?",
+          "gloss": {
+            "fa": "رنگ‌ها",
+            "en": "more than one color"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "seller",
+      "text": "It comes in blue, white, and light gray, all at the same price.",
+      "translation": {
+        "en": "It comes in blue, white, and light gray, all at the same price.",
+        "fa": "آبی، سفید و خاکستری روشن دارد، همه با قیمت یکسان."
+      },
+      "tokens": [
+        {
+          "surface": "It",
+          "gloss": {
+            "fa": "آن",
+            "en": "a thing"
+          }
+        },
+        {
+          "surface": "comes",
+          "gloss": {
+            "fa": "می‌آید",
+            "en": "moves here"
+          }
+        },
+        {
+          "surface": "in",
+          "gloss": {
+            "fa": "در",
+            "en": "inside"
+          }
+        },
+        {
+          "surface": "blue,",
+          "gloss": {
+            "fa": "آبی",
+            "en": "the color of the sky"
+          }
+        },
+        {
+          "surface": "white,",
+          "gloss": {
+            "fa": "سفید",
+            "en": "snow color"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "light",
+          "gloss": {
+            "fa": "سبک؛ روشن",
+            "en": "not heavy; bright"
+          }
+        },
+        {
+          "surface": "gray,",
+          "gloss": {
+            "fa": "خاکستری",
+            "en": "black-and-white color"
+          }
+        },
+        {
+          "surface": "all",
+          "gloss": {
+            "fa": "همه",
+            "en": "every one"
+          }
+        },
+        {
+          "surface": "at",
+          "gloss": {
+            "fa": "در",
+            "en": "in a place"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "same",
+          "gloss": {
+            "fa": "همان",
+            "en": "not different"
+          }
+        },
+        {
+          "surface": "price.",
+          "gloss": {
+            "fa": "قیمت",
+            "en": "cost"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "customer",
+      "text": "I will take the blue one, here is the money, thank you.",
+      "translation": {
+        "en": "I will take the blue one, here is the money, thank you.",
+        "fa": "آبی را برمی‌دارم، این هم پول، ممنون."
+      },
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "will",
+          "gloss": {
+            "fa": "خواهم",
+            "en": "future word"
+          }
+        },
+        {
+          "surface": "take",
+          "gloss": {
+            "fa": "برداشتن",
+            "en": "get; carry away"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "blue",
+          "gloss": {
+            "fa": "آبی",
+            "en": "the color of the sky"
+          }
+        },
+        {
+          "surface": "one,",
+          "gloss": {
+            "fa": "یک",
+            "en": "single"
+          }
+        },
+        {
+          "surface": "here",
+          "gloss": {
+            "fa": "اینجا",
+            "en": "in this place"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "money,",
+          "gloss": {
+            "fa": "پول",
+            "en": "cash"
+          }
+        },
+        {
+          "surface": "thank",
+          "gloss": {
+            "fa": "تشکر",
+            "en": "say thanks"
+          }
+        },
+        {
+          "surface": "you.",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "good",
+        "text": "good",
+        "pronunciation": {
+          "faReading": "گود",
+          "ipa": "/ɡʊd/"
+        },
+        "meaning": {
+          "fa": "خوب",
+          "en": "fine; nice"
+        },
+        "example": {
+          "text": "Good afternoon, how can I help you?",
+          "translation": {
+            "en": "Good afternoon, how can I help you?",
+            "fa": "عصر بخیر، چه‌طور می‌توانم کمکتان کنم؟"
+          }
+        }
+      },
+      {
+        "id": "afternoon",
+        "text": "afternoon",
+        "pronunciation": {
+          "faReading": "اَفتِرنون",
+          "ipa": "/ˌæftərˈnuːn/"
+        },
+        "meaning": {
+          "fa": "بعدازظهر",
+          "en": "the time after midday"
+        },
+        "example": {
+          "text": "Good afternoon, how can I help you?",
+          "translation": {
+            "en": "Good afternoon, how can I help you?",
+            "fa": "عصر بخیر، چه‌طور می‌توانم کمکتان کنم؟"
+          }
+        }
+      },
+      {
+        "id": "how",
+        "text": "how",
+        "pronunciation": {
+          "faReading": "هاو",
+          "ipa": "/haʊ/"
+        },
+        "meaning": {
+          "fa": "چقدر، چطور",
+          "en": "in what way"
+        },
+        "example": {
+          "text": "Good afternoon, how can I help you?",
+          "translation": {
+            "en": "Good afternoon, how can I help you?",
+            "fa": "عصر بخیر، چه‌طور می‌توانم کمکتان کنم؟"
+          }
+        }
+      },
+      {
+        "id": "can",
+        "text": "can",
+        "pronunciation": {
+          "faReading": "کَن",
+          "ipa": "/kæn/"
+        },
+        "meaning": {
+          "fa": "می‌توانم",
+          "en": "be able"
+        },
+        "example": {
+          "text": "Good afternoon, how can I help you?",
+          "translation": {
+            "en": "Good afternoon, how can I help you?",
+            "fa": "عصر بخیر، چه‌طور می‌توانم کمکتان کنم؟"
+          }
+        }
+      },
+      {
+        "id": "i",
+        "text": "i",
+        "pronunciation": {
+          "faReading": "آی",
+          "ipa": "/aɪ/"
+        },
+        "meaning": {
+          "fa": "من",
+          "en": "the speaker"
+        },
+        "example": {
+          "text": "Good afternoon, how can I help you?",
+          "translation": {
+            "en": "Good afternoon, how can I help you?",
+            "fa": "عصر بخیر، چه‌طور می‌توانم کمکتان کنم؟"
+          }
+        }
+      },
+      {
+        "id": "help",
+        "text": "help",
+        "pronunciation": {
+          "faReading": "هِلپ",
+          "ipa": "/help/"
+        },
+        "meaning": {
+          "fa": "کمک",
+          "en": "assistance"
+        },
+        "example": {
+          "text": "Good afternoon, how can I help you?",
+          "translation": {
+            "en": "Good afternoon, how can I help you?",
+            "fa": "عصر بخیر، چه‌طور می‌توانم کمکتان کنم؟"
+          }
+        }
+      },
+      {
+        "id": "you",
+        "text": "you",
+        "pronunciation": {
+          "faReading": "یو",
+          "ipa": "/juː/"
+        },
+        "meaning": {
+          "fa": "تو/شما",
+          "en": "the listener"
+        },
+        "example": {
+          "text": "Good afternoon, how can I help you?",
+          "translation": {
+            "en": "Good afternoon, how can I help you?",
+            "fa": "عصر بخیر، چه‌طور می‌توانم کمکتان کنم؟"
+          }
+        }
+      },
+      {
+        "id": "like",
+        "text": "like",
+        "pronunciation": {
+          "faReading": "لایک",
+          "ipa": "/laɪk/"
+        },
+        "meaning": {
+          "fa": "دوست داشتن؛ مانند",
+          "en": "enjoy; similar to"
+        },
+        "example": {
+          "text": "I like this shirt, how much is it?",
+          "translation": {
+            "en": "I like this shirt, how much is it?",
+            "fa": "این پیراهن را دوست دارم، چند است؟"
+          }
+        }
+      },
+      {
+        "id": "this",
+        "text": "this",
+        "pronunciation": {
+          "faReading": "ذیس",
+          "ipa": "/ðɪs/"
+        },
+        "meaning": {
+          "fa": "این",
+          "en": "the one here"
+        },
+        "example": {
+          "text": "I like this shirt, how much is it?",
+          "translation": {
+            "en": "I like this shirt, how much is it?",
+            "fa": "این پیراهن را دوست دارم، چند است؟"
+          }
+        }
+      },
+      {
+        "id": "shirt",
+        "text": "shirt",
+        "pronunciation": {
+          "faReading": "شِرت",
+          "ipa": "/ʃɜːrt/"
+        },
+        "meaning": {
+          "fa": "پیراهن",
+          "en": "top with buttons"
+        },
+        "example": {
+          "text": "I like this shirt, how much is it?",
+          "translation": {
+            "en": "I like this shirt, how much is it?",
+            "fa": "این پیراهن را دوست دارم، چند است؟"
+          }
+        }
+      },
+      {
+        "id": "much",
+        "text": "much",
+        "pronunciation": {
+          "faReading": "ماچ",
+          "ipa": "/mʌtʃ/"
+        },
+        "meaning": {
+          "fa": "چقدر",
+          "en": "how much; a lot"
+        },
+        "example": {
+          "text": "I like this shirt, how much is it?",
+          "translation": {
+            "en": "I like this shirt, how much is it?",
+            "fa": "این پیراهن را دوست دارم، چند است؟"
+          }
+        }
+      },
+      {
+        "id": "is",
+        "text": "is",
+        "pronunciation": {
+          "faReading": "اِز",
+          "ipa": "/ɪz/"
+        },
+        "meaning": {
+          "fa": "است",
+          "en": "he/she/it is"
+        },
+        "example": {
+          "text": "I like this shirt, how much is it?",
+          "translation": {
+            "en": "I like this shirt, how much is it?",
+            "fa": "این پیراهن را دوست دارم، چند است؟"
+          }
+        }
+      },
+      {
+        "id": "it",
+        "text": "it",
+        "pronunciation": {
+          "faReading": "اِت",
+          "ipa": "/ɪt/"
+        },
+        "meaning": {
+          "fa": "آن",
+          "en": "a thing"
+        },
+        "example": {
+          "text": "I like this shirt, how much is it?",
+          "translation": {
+            "en": "I like this shirt, how much is it?",
+            "fa": "این پیراهن را دوست دارم، چند است؟"
+          }
+        }
+      },
+      {
+        "id": "the",
+        "text": "the",
+        "pronunciation": {
+          "faReading": "ذِ",
+          "ipa": "/ðə/"
+        },
+        "meaning": {
+          "fa": "ذی",
+          "en": "definite article"
+        },
+        "example": {
+          "text": "The shirt is ten units, it is from our new collection.",
+          "translation": {
+            "en": "The shirt is ten units, it is from our new collection.",
+            "fa": "پیراهن ده واحد است، از کالکشن جدید ماست."
+          }
+        }
+      },
+      {
+        "id": "ten",
+        "text": "ten",
+        "pronunciation": {
+          "faReading": "تِن",
+          "ipa": "/ten/"
+        },
+        "meaning": {
+          "fa": "ده",
+          "en": "the number 10"
+        },
+        "example": {
+          "text": "The shirt is ten units, it is from our new collection.",
+          "translation": {
+            "en": "The shirt is ten units, it is from our new collection.",
+            "fa": "پیراهن ده واحد است، از کالکشن جدید ماست."
+          }
+        }
+      },
+      {
+        "id": "units",
+        "text": "units",
+        "pronunciation": {
+          "faReading": "یونیتس",
+          "ipa": "/ˈjuːnɪts/"
+        },
+        "meaning": {
+          "fa": "واحدها",
+          "en": "money pieces"
+        },
+        "example": {
+          "text": "The shirt is ten units, it is from our new collection.",
+          "translation": {
+            "en": "The shirt is ten units, it is from our new collection.",
+            "fa": "پیراهن ده واحد است، از کالکشن جدید ماست."
+          }
+        }
+      },
+      {
+        "id": "from",
+        "text": "from",
+        "pronunciation": {
+          "faReading": "فرام",
+          "ipa": "/frʌm/"
+        },
+        "meaning": {
+          "fa": "از",
+          "en": "starting at"
+        },
+        "example": {
+          "text": "The shirt is ten units, it is from our new collection.",
+          "translation": {
+            "en": "The shirt is ten units, it is from our new collection.",
+            "fa": "پیراهن ده واحد است، از کالکشن جدید ماست."
+          }
+        }
+      },
+      {
+        "id": "our",
+        "text": "our",
+        "pronunciation": {
+          "faReading": "آوِر",
+          "ipa": "/ˈaʊər/"
+        },
+        "meaning": {
+          "fa": "مال ما",
+          "en": "belonging to us"
+        },
+        "example": {
+          "text": "The shirt is ten units, it is from our new collection.",
+          "translation": {
+            "en": "The shirt is ten units, it is from our new collection.",
+            "fa": "پیراهن ده واحد است، از کالکشن جدید ماست."
+          }
+        }
+      },
+      {
+        "id": "new",
+        "text": "new",
+        "pronunciation": {
+          "faReading": "نو",
+          "ipa": "/nuː/"
+        },
+        "meaning": {
+          "fa": "نو",
+          "en": "recently made"
+        },
+        "example": {
+          "text": "The shirt is ten units, it is from our new collection.",
+          "translation": {
+            "en": "The shirt is ten units, it is from our new collection.",
+            "fa": "پیراهن ده واحد است، از کالکشن جدید ماست."
+          }
+        }
+      },
+      {
+        "id": "collection",
+        "text": "collection",
+        "pronunciation": {
+          "faReading": "کُلِک‌شن",
+          "ipa": "/kəˈlekʃn/"
+        },
+        "meaning": {
+          "fa": "کالکشن",
+          "en": "a set of new designs"
+        },
+        "example": {
+          "text": "The shirt is ten units, it is from our new collection.",
+          "translation": {
+            "en": "The shirt is ten units, it is from our new collection.",
+            "fa": "پیراهن ده واحد است، از کالکشن جدید ماست."
+          }
+        }
+      },
+      {
+        "id": "looks",
+        "text": "looks",
+        "pronunciation": {
+          "faReading": "لوکس",
+          "ipa": "/lʊks/"
+        },
+        "meaning": {
+          "fa": "به‌نظر می‌رسد",
+          "en": "seems"
+        },
+        "example": {
+          "text": "It looks nice, is the fabric comfortable to wear?",
+          "translation": {
+            "en": "It looks nice, is the fabric comfortable to wear?",
+            "fa": "قشنگ به‌نظر می‌رسد، پارچه‌اش برای پوشیدن راحت است؟"
+          }
+        }
+      },
+      {
+        "id": "nice",
+        "text": "nice",
+        "pronunciation": {
+          "faReading": "نایس",
+          "ipa": "/naɪs/"
+        },
+        "meaning": {
+          "fa": "خوب",
+          "en": "pleasant"
+        },
+        "example": {
+          "text": "It looks nice, is the fabric comfortable to wear?",
+          "translation": {
+            "en": "It looks nice, is the fabric comfortable to wear?",
+            "fa": "قشنگ به‌نظر می‌رسد، پارچه‌اش برای پوشیدن راحت است؟"
+          }
+        }
+      },
+      {
+        "id": "fabric",
+        "text": "fabric",
+        "pronunciation": {
+          "faReading": "فَبریک",
+          "ipa": "/ˈfæbrɪk/"
+        },
+        "meaning": {
+          "fa": "پارچه",
+          "en": "cloth material"
+        },
+        "example": {
+          "text": "It looks nice, is the fabric comfortable to wear?",
+          "translation": {
+            "en": "It looks nice, is the fabric comfortable to wear?",
+            "fa": "قشنگ به‌نظر می‌رسد، پارچه‌اش برای پوشیدن راحت است؟"
+          }
+        }
+      },
+      {
+        "id": "comfortable",
+        "text": "comfortable",
+        "pronunciation": {
+          "faReading": "کَمفِرتِبِل",
+          "ipa": "/ˈkʌmfərtəbl/"
+        },
+        "meaning": {
+          "fa": "راحت",
+          "en": "nice to wear or use"
+        },
+        "example": {
+          "text": "It looks nice, is the fabric comfortable to wear?",
+          "translation": {
+            "en": "It looks nice, is the fabric comfortable to wear?",
+            "fa": "قشنگ به‌نظر می‌رسد، پارچه‌اش برای پوشیدن راحت است؟"
+          }
+        }
+      },
+      {
+        "id": "to",
+        "text": "to",
+        "pronunciation": {
+          "faReading": "تو",
+          "ipa": "/tuː/"
+        },
+        "meaning": {
+          "fa": "به",
+          "en": "toward"
+        },
+        "example": {
+          "text": "It looks nice, is the fabric comfortable to wear?",
+          "translation": {
+            "en": "It looks nice, is the fabric comfortable to wear?",
+            "fa": "قشنگ به‌نظر می‌رسد، پارچه‌اش برای پوشیدن راحت است؟"
+          }
+        }
+      },
+      {
+        "id": "wear",
+        "text": "wear",
+        "pronunciation": {
+          "faReading": "وِر",
+          "ipa": "/wer/"
+        },
+        "meaning": {
+          "fa": "پوشیدن",
+          "en": "have on the body"
+        },
+        "example": {
+          "text": "It looks nice, is the fabric comfortable to wear?",
+          "translation": {
+            "en": "It looks nice, is the fabric comfortable to wear?",
+            "fa": "قشنگ به‌نظر می‌رسد، پارچه‌اش برای پوشیدن راحت است؟"
+          }
+        }
+      },
+      {
+        "id": "yes",
+        "text": "yes",
+        "pronunciation": {
+          "faReading": "یِس",
+          "ipa": "/jes/"
+        },
+        "meaning": {
+          "fa": "بله",
+          "en": "positive answer"
+        },
+        "example": {
+          "text": "Yes, it is soft cotton, and it washes well too.",
+          "translation": {
+            "en": "Yes, it is soft cotton, and it washes well too.",
+            "fa": "بله، پنبهٔ نرم است و خوب هم شسته می‌شود."
+          }
+        }
+      },
+      {
+        "id": "soft",
+        "text": "soft",
+        "pronunciation": {
+          "faReading": "سُفت",
+          "ipa": "/sɔːft/"
+        },
+        "meaning": {
+          "fa": "نرم",
+          "en": "nice to touch"
+        },
+        "example": {
+          "text": "Yes, it is soft cotton, and it washes well too.",
+          "translation": {
+            "en": "Yes, it is soft cotton, and it washes well too.",
+            "fa": "بله، پنبهٔ نرم است و خوب هم شسته می‌شود."
+          }
+        }
+      },
+      {
+        "id": "cotton",
+        "text": "cotton",
+        "pronunciation": {
+          "faReading": "کَتِن",
+          "ipa": "/ˈkɑːtn/"
+        },
+        "meaning": {
+          "fa": "پنبه",
+          "en": "soft plant fabric"
+        },
+        "example": {
+          "text": "Yes, it is soft cotton, and it washes well too.",
+          "translation": {
+            "en": "Yes, it is soft cotton, and it washes well too.",
+            "fa": "بله، پنبهٔ نرم است و خوب هم شسته می‌شود."
+          }
+        }
+      },
+      {
+        "id": "and",
+        "text": "and",
+        "pronunciation": {
+          "faReading": "اَند",
+          "ipa": "/ænd/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "plus; with"
+        },
+        "example": {
+          "text": "Yes, it is soft cotton, and it washes well too.",
+          "translation": {
+            "en": "Yes, it is soft cotton, and it washes well too.",
+            "fa": "بله، پنبهٔ نرم است و خوب هم شسته می‌شود."
+          }
+        }
+      },
+      {
+        "id": "washes",
+        "text": "washes",
+        "pronunciation": {
+          "faReading": "واشِز",
+          "ipa": "/ˈwɑːʃɪz/"
+        },
+        "meaning": {
+          "fa": "شسته می‌شود",
+          "en": "is cleaned"
+        },
+        "example": {
+          "text": "Yes, it is soft cotton, and it washes well too.",
+          "translation": {
+            "en": "Yes, it is soft cotton, and it washes well too.",
+            "fa": "بله، پنبهٔ نرم است و خوب هم شسته می‌شود."
+          }
+        }
+      },
+      {
+        "id": "well",
+        "text": "well",
+        "pronunciation": {
+          "faReading": "وِل",
+          "ipa": "/wel/"
+        },
+        "meaning": {
+          "fa": "خوب",
+          "en": "in a good way"
+        },
+        "example": {
+          "text": "Yes, it is soft cotton, and it washes well too.",
+          "translation": {
+            "en": "Yes, it is soft cotton, and it washes well too.",
+            "fa": "بله، پنبهٔ نرم است و خوب هم شسته می‌شود."
+          }
+        }
+      },
+      {
+        "id": "too",
+        "text": "too",
+        "pronunciation": {
+          "faReading": "تو",
+          "ipa": "/tuː/"
+        },
+        "meaning": {
+          "fa": "خیلی؛ هم",
+          "en": "more than needed; also"
+        },
+        "example": {
+          "text": "Yes, it is soft cotton, and it washes well too.",
+          "translation": {
+            "en": "Yes, it is soft cotton, and it washes well too.",
+            "fa": "بله، پنبهٔ نرم است و خوب هم شسته می‌شود."
+          }
+        }
+      },
+      {
+        "id": "that",
+        "text": "that",
+        "pronunciation": {
+          "faReading": "ذَت",
+          "ipa": "/ðæt/"
+        },
+        "meaning": {
+          "fa": "که؛ آن",
+          "en": "the one mentioned"
+        },
+        "example": {
+          "text": "That is good, do you have it in other colors?",
+          "translation": {
+            "en": "That is good, do you have it in other colors?",
+            "fa": "خوب است، رنگ دیگری هم دارد؟"
+          }
+        }
+      },
+      {
+        "id": "do",
+        "text": "do",
+        "pronunciation": {
+          "faReading": "دو",
+          "ipa": "/duː/"
+        },
+        "meaning": {
+          "fa": "انجام دادن",
+          "en": "perform an action"
+        },
+        "example": {
+          "text": "That is good, do you have it in other colors?",
+          "translation": {
+            "en": "That is good, do you have it in other colors?",
+            "fa": "خوب است، رنگ دیگری هم دارد؟"
+          }
+        }
+      },
+      {
+        "id": "have",
+        "text": "have",
+        "pronunciation": {
+          "faReading": "هَو",
+          "ipa": "/hæv/"
+        },
+        "meaning": {
+          "fa": "داشتن",
+          "en": "own"
+        },
+        "example": {
+          "text": "That is good, do you have it in other colors?",
+          "translation": {
+            "en": "That is good, do you have it in other colors?",
+            "fa": "خوب است، رنگ دیگری هم دارد؟"
+          }
+        }
+      },
+      {
+        "id": "in",
+        "text": "in",
+        "pronunciation": {
+          "faReading": "اِن",
+          "ipa": "/ɪn/"
+        },
+        "meaning": {
+          "fa": "در",
+          "en": "inside"
+        },
+        "example": {
+          "text": "That is good, do you have it in other colors?",
+          "translation": {
+            "en": "That is good, do you have it in other colors?",
+            "fa": "خوب است، رنگ دیگری هم دارد؟"
+          }
+        }
+      },
+      {
+        "id": "other",
+        "text": "other",
+        "pronunciation": {
+          "faReading": "اَذِر",
+          "ipa": "/ˈʌðər/"
+        },
+        "meaning": {
+          "fa": "دیگر",
+          "en": "different one"
+        },
+        "example": {
+          "text": "That is good, do you have it in other colors?",
+          "translation": {
+            "en": "That is good, do you have it in other colors?",
+            "fa": "خوب است، رنگ دیگری هم دارد؟"
+          }
+        }
+      },
+      {
+        "id": "colors",
+        "text": "colors",
+        "pronunciation": {
+          "faReading": "کَلَرز",
+          "ipa": "/ˈkʌlərz/"
+        },
+        "meaning": {
+          "fa": "رنگ‌ها",
+          "en": "more than one color"
+        },
+        "example": {
+          "text": "That is good, do you have it in other colors?",
+          "translation": {
+            "en": "That is good, do you have it in other colors?",
+            "fa": "خوب است، رنگ دیگری هم دارد؟"
+          }
+        }
+      },
+      {
+        "id": "comes",
+        "text": "comes",
+        "pronunciation": {
+          "faReading": "کَمز",
+          "ipa": "/kʌmz/"
+        },
+        "meaning": {
+          "fa": "می‌آید",
+          "en": "moves here"
+        },
+        "example": {
+          "text": "It comes in blue, white, and light gray, all at the same price.",
+          "translation": {
+            "en": "It comes in blue, white, and light gray, all at the same price.",
+            "fa": "آبی، سفید و خاکستری روشن دارد، همه با قیمت یکسان."
+          }
+        }
+      },
+      {
+        "id": "blue",
+        "text": "blue",
+        "pronunciation": {
+          "faReading": "بلو",
+          "ipa": "/bluː/"
+        },
+        "meaning": {
+          "fa": "آبی",
+          "en": "the color of the sky"
+        },
+        "example": {
+          "text": "It comes in blue, white, and light gray, all at the same price.",
+          "translation": {
+            "en": "It comes in blue, white, and light gray, all at the same price.",
+            "fa": "آبی، سفید و خاکستری روشن دارد، همه با قیمت یکسان."
+          }
+        }
+      },
+      {
+        "id": "white",
+        "text": "white",
+        "pronunciation": {
+          "faReading": "وایت",
+          "ipa": "/waɪt/"
+        },
+        "meaning": {
+          "fa": "سفید",
+          "en": "snow color"
+        },
+        "example": {
+          "text": "It comes in blue, white, and light gray, all at the same price.",
+          "translation": {
+            "en": "It comes in blue, white, and light gray, all at the same price.",
+            "fa": "آبی، سفید و خاکستری روشن دارد، همه با قیمت یکسان."
+          }
+        }
+      },
+      {
+        "id": "light",
+        "text": "light",
+        "pronunciation": {
+          "faReading": "لایت",
+          "ipa": "/laɪt/"
+        },
+        "meaning": {
+          "fa": "سبک؛ روشن",
+          "en": "not heavy; bright"
+        },
+        "example": {
+          "text": "It comes in blue, white, and light gray, all at the same price.",
+          "translation": {
+            "en": "It comes in blue, white, and light gray, all at the same price.",
+            "fa": "آبی، سفید و خاکستری روشن دارد، همه با قیمت یکسان."
+          }
+        }
+      },
+      {
+        "id": "gray",
+        "text": "gray",
+        "pronunciation": {
+          "faReading": "گِری",
+          "ipa": "/ɡreɪ/"
+        },
+        "meaning": {
+          "fa": "خاکستری",
+          "en": "black-and-white color"
+        },
+        "example": {
+          "text": "It comes in blue, white, and light gray, all at the same price.",
+          "translation": {
+            "en": "It comes in blue, white, and light gray, all at the same price.",
+            "fa": "آبی، سفید و خاکستری روشن دارد، همه با قیمت یکسان."
+          }
+        }
+      },
+      {
+        "id": "all",
+        "text": "all",
+        "pronunciation": {
+          "faReading": "اُل",
+          "ipa": "/ɔːl/"
+        },
+        "meaning": {
+          "fa": "همه",
+          "en": "every one"
+        },
+        "example": {
+          "text": "It comes in blue, white, and light gray, all at the same price.",
+          "translation": {
+            "en": "It comes in blue, white, and light gray, all at the same price.",
+            "fa": "آبی، سفید و خاکستری روشن دارد، همه با قیمت یکسان."
+          }
+        }
+      },
+      {
+        "id": "at",
+        "text": "at",
+        "pronunciation": {
+          "faReading": "اَت",
+          "ipa": "/æt/"
+        },
+        "meaning": {
+          "fa": "در",
+          "en": "in a place"
+        },
+        "example": {
+          "text": "It comes in blue, white, and light gray, all at the same price.",
+          "translation": {
+            "en": "It comes in blue, white, and light gray, all at the same price.",
+            "fa": "آبی، سفید و خاکستری روشن دارد، همه با قیمت یکسان."
+          }
+        }
+      },
+      {
+        "id": "same",
+        "text": "same",
+        "pronunciation": {
+          "faReading": "سِیم",
+          "ipa": "/seɪm/"
+        },
+        "meaning": {
+          "fa": "همان",
+          "en": "not different"
+        },
+        "example": {
+          "text": "It comes in blue, white, and light gray, all at the same price.",
+          "translation": {
+            "en": "It comes in blue, white, and light gray, all at the same price.",
+            "fa": "آبی، سفید و خاکستری روشن دارد، همه با قیمت یکسان."
+          }
+        }
+      },
+      {
+        "id": "price",
+        "text": "price",
+        "pronunciation": {
+          "faReading": "پرایس",
+          "ipa": "/praɪs/"
+        },
+        "meaning": {
+          "fa": "قیمت",
+          "en": "cost"
+        },
+        "example": {
+          "text": "It comes in blue, white, and light gray, all at the same price.",
+          "translation": {
+            "en": "It comes in blue, white, and light gray, all at the same price.",
+            "fa": "آبی، سفید و خاکستری روشن دارد، همه با قیمت یکسان."
+          }
+        }
+      },
+      {
+        "id": "will",
+        "text": "will",
+        "pronunciation": {
+          "faReading": "ویل",
+          "ipa": "/wɪl/"
+        },
+        "meaning": {
+          "fa": "خواهم",
+          "en": "future word"
+        },
+        "example": {
+          "text": "I will take the blue one, here is the money, thank you.",
+          "translation": {
+            "en": "I will take the blue one, here is the money, thank you.",
+            "fa": "آبی را برمی‌دارم، این هم پول، ممنون."
+          }
+        }
+      },
+      {
+        "id": "take",
+        "text": "take",
+        "pronunciation": {
+          "faReading": "تِیک",
+          "ipa": "/teɪk/"
+        },
+        "meaning": {
+          "fa": "برداشتن",
+          "en": "get; carry away"
+        },
+        "example": {
+          "text": "I will take the blue one, here is the money, thank you.",
+          "translation": {
+            "en": "I will take the blue one, here is the money, thank you.",
+            "fa": "آبی را برمی‌دارم، این هم پول، ممنون."
+          }
+        }
+      },
+      {
+        "id": "one",
+        "text": "one",
+        "pronunciation": {
+          "faReading": "وَن",
+          "ipa": "/wʌn/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "single"
+        },
+        "example": {
+          "text": "I will take the blue one, here is the money, thank you.",
+          "translation": {
+            "en": "I will take the blue one, here is the money, thank you.",
+            "fa": "آبی را برمی‌دارم، این هم پول، ممنون."
+          }
+        }
+      },
+      {
+        "id": "here",
+        "text": "here",
+        "pronunciation": {
+          "faReading": "هیر",
+          "ipa": "/hɪr/"
+        },
+        "meaning": {
+          "fa": "اینجا",
+          "en": "in this place"
+        },
+        "example": {
+          "text": "I will take the blue one, here is the money, thank you.",
+          "translation": {
+            "en": "I will take the blue one, here is the money, thank you.",
+            "fa": "آبی را برمی‌دارم، این هم پول، ممنون."
+          }
+        }
+      },
+      {
+        "id": "money",
+        "text": "money",
+        "pronunciation": {
+          "faReading": "مَنی",
+          "ipa": "/ˈmʌni/"
+        },
+        "meaning": {
+          "fa": "پول",
+          "en": "cash"
+        },
+        "example": {
+          "text": "I will take the blue one, here is the money, thank you.",
+          "translation": {
+            "en": "I will take the blue one, here is the money, thank you.",
+            "fa": "آبی را برمی‌دارم، این هم پول، ممنون."
+          }
+        }
+      },
+      {
+        "id": "thank",
+        "text": "thank",
+        "pronunciation": {
+          "faReading": "ثَنک",
+          "ipa": "/θæŋk/"
+        },
+        "meaning": {
+          "fa": "تشکر",
+          "en": "say thanks"
+        },
+        "example": {
+          "text": "I will take the blue one, here is the money, thank you.",
+          "translation": {
+            "en": "I will take the blue one, here is the money, thank you.",
+            "fa": "آبی را برمی‌دارم، این هم پول، ممنون."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "how-much-is-it",
+        "title": {
+          "en": "How much is it?",
+          "fa": "چند است؟"
+        },
+        "explanation": {
+          "en": "How much is it? asks the price of one thing. The seller answers with the amount, for example 'The shirt is ten units'.",
+          "fa": "How much is it? قیمت یک چیز را می‌پرسد. فروشنده با مقدار پاسخ می‌دهد، مثلاً The shirt is ten units."
+        },
+        "example": {
+          "text": "I like this shirt, how much is it?",
+          "translation": {
+            "en": "I like this shirt, how much is it?",
+            "fa": "این پیراهن را دوست دارم، چند است؟"
+          }
+        },
+        "takeaway": {
+          "en": "Use 'how much is it?' to ask a price.",
+          "fa": "برای پرسیدن قیمت از how much is it? استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Asking the price",
+              "fa": "پرسیدن قیمت"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "how much is it"
+                },
+                {
+                  "en": "How much + is + it?",
+                  "fa": "چند + است + آن؟"
+                },
+                {
+                  "en": "Ask the price",
+                  "fa": "پرسش قیمت"
+                }
+              ],
+              [
+                {
+                  "text": "the shirt is ten units"
+                },
+                {
+                  "en": "item + is + amount",
+                  "fa": "کالا + مقدار است"
+                },
+                {
+                  "en": "State the price",
+                  "fa": "بیان قیمت"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "like-this-shirt",
+        "title": {
+          "en": "I like this shirt.",
+          "fa": "این پیراهن را دوست دارم."
+        },
+        "explanation": {
+          "en": "I like this shirt uses the present simple to say what you prefer in the shop.",
+          "fa": "I like this shirt با زمان حال ساده می‌گوید در مغازه چه چیزی را می‌پسندی."
+        },
+        "example": {
+          "text": "I like this shirt, how much is it?",
+          "translation": {
+            "en": "I like this shirt, how much is it?",
+            "fa": "این پیراهن را دوست دارم، چند است؟"
+          }
+        },
+        "takeaway": {
+          "en": "Use 'I like this …' to point at what you prefer.",
+          "fa": "برای نشان‌دادن چیزی که می‌پسندی از I like this … استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Saying what you like",
+              "fa": "گفتن چیزی که دوست داری"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "i like this shirt"
+                },
+                {
+                  "en": "I like + this + item",
+                  "fa": "من + این + کالا را دوست دارم"
+                },
+                {
+                  "en": "Show preference",
+                  "fa": "بیان علاقه"
+                }
+              ],
+              [
+                {
+                  "text": "it looks nice"
+                },
+                {
+                  "en": "It looks + adjective",
+                  "fa": "به‌نظر می‌رسد + صفت"
+                },
+                {
+                  "en": "Describe the look",
+                  "fa": "توصیف ظاهر"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "comfortable-to-wear",
+        "title": {
+          "en": "Is the fabric comfortable to wear?",
+          "fa": "پارچه برای پوشیدن راحت است؟"
+        },
+        "explanation": {
+          "en": "Adjective + to wear asks about the feeling of clothes on the body. Comfortable to wear means it feels good when you wear it.",
+          "fa": "صفت + to wear دربارهٔ حس لباس روی بدن می‌پرسد. Comfortable to wear یعنی هنگام پوشیدن حس خوبی دارد."
+        },
+        "example": {
+          "text": "It looks nice, is the fabric comfortable to wear?",
+          "translation": {
+            "en": "It looks nice, is the fabric comfortable to wear?",
+            "fa": "قشنگ به‌نظر می‌رسد، پارچه‌اش برای پوشیدن راحت است؟"
+          }
+        },
+        "takeaway": {
+          "en": "Use 'comfortable to wear' for clothes that feel good.",
+          "fa": "برای لباسی که پوشیدنش راحت است از comfortable to wear استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Adjective + to wear",
+              "fa": "صفت + برای پوشیدن"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "is the fabric comfortable to wear"
+                },
+                {
+                  "en": "Is + it + comfortable to wear?",
+                  "fa": "آیا راحت برای پوشیدن است؟"
+                },
+                {
+                  "en": "Ask about feeling",
+                  "fa": "پرسش حس"
+                }
+              ],
+              [
+                {
+                  "text": "it is soft cotton"
+                },
+                {
+                  "en": "It is + material",
+                  "fa": "جنس آن + است"
+                },
+                {
+                  "en": "Name the material",
+                  "fa": "نام جنس"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "comes-in-colors",
+        "title": {
+          "en": "It comes in blue, white, and light gray.",
+          "fa": "آبی، سفید و خاکستری روشن دارد."
+        },
+        "explanation": {
+          "en": "It comes in + colors says which colors a product is available in. It is the shop way to list options.",
+          "fa": "It comes in + رنگ‌ها می‌گوید کالا در چه رنگ‌هایی موجود است. این روش فروشگاهی برای فهرست‌کردن گزینه‌ها است."
+        },
+        "example": {
+          "text": "It comes in blue, white, and light gray, all at the same price.",
+          "translation": {
+            "en": "It comes in blue, white, and light gray, all at the same price.",
+            "fa": "آبی، سفید و خاکستری روشن دارد، همه با قیمت یکسان."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'it comes in …' to list available colors or sizes.",
+          "fa": "برای فهرست‌کردن رنگ یا سایزهای موجود از it comes in … استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Available colors",
+              "fa": "رنگ‌های موجود"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "it comes in blue , white , and light gray"
+                },
+                {
+                  "en": "comes in + color list",
+                  "fa": "موجود است + فهرست رنگ"
+                },
+                {
+                  "en": "List the options",
+                  "fa": "فهرست گزینه‌ها"
+                }
+              ],
+              [
+                {
+                  "text": "do you have it in other colors"
+                },
+                {
+                  "en": "have it in + color?",
+                  "fa": "دارید + در رنگ؟"
+                },
+                {
+                  "en": "Ask for options",
+                  "fa": "پرسش گزینه‌ها"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "take-the-blue-one",
+        "title": {
+          "en": "I will take the blue one.",
+          "fa": "آبی را برمی‌دارم."
+        },
+        "explanation": {
+          "en": "I will take … is the shop sentence for your final decision. 'One' here replaces the item so you do not repeat 'shirt'.",
+          "fa": "I will take … جملهٔ تصمیم نهایی در خرید است. one در اینجا جانشین کالا می‌شود تا دوباره shirt گفته نشود."
+        },
+        "example": {
+          "text": "I will take the blue one, here is the money, thank you.",
+          "translation": {
+            "en": "I will take the blue one, here is the money, thank you.",
+            "fa": "آبی را برمی‌دارم، این هم پول، ممنون."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'I will take the … one' to close the purchase.",
+          "fa": "برای قطعی‌کردن خرید از I will take the … one استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "The final decision",
+              "fa": "تصمیم نهایی"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "i will take the blue one"
+                },
+                {
+                  "en": "I will take + the + color + one",
+                  "fa": "همین + رنگ را برمی‌دارم"
+                },
+                {
+                  "en": "Decide to buy",
+                  "fa": "تصمیم به خرید"
+                }
+              ],
+              [
+                {
+                  "text": "here is the money"
+                },
+                {
+                  "en": "Here is + payment",
+                  "fa": "این هم + پول"
+                },
+                {
+                  "en": "Pay the seller",
+                  "fa": "پرداخت به فروشنده"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "how-much-is-it",
+        "text": "how much is it",
+        "pronunciation": {
+          "faReading": "هاو ماچ اِز اِت",
+          "ipa": "/haʊ ˈmʌtʃ ɪz ɪt/"
+        },
+        "meaning": {
+          "en": "asking the price of an item",
+          "fa": "چند است؟"
+        },
+        "context": {
+          "en": "The customer asks the price of the shirt.",
+          "fa": "مشتری قیمت پیراهن را می‌پرسد."
+        },
+        "example": {
+          "text": "I like this shirt, how much is it?",
+          "translation": {
+            "en": "I like this shirt, how much is it?",
+            "fa": "این پیراهن را دوست دارم، چند است؟"
+          }
+        }
+      },
+      {
+        "id": "from-our-new-collection",
+        "text": "from our new collection",
+        "pronunciation": {
+          "faReading": "فرام آوِر نو کُلِک‌شن",
+          "ipa": "/frʌm ˈaʊər nuː kəˈlekʃn/"
+        },
+        "meaning": {
+          "en": "part of the newest designs",
+          "fa": "از کالکشن جدید ما"
+        },
+        "context": {
+          "en": "The seller introduces the shirt as a new product.",
+          "fa": "فروشنده پیراهن را محصول جدید معرفی می‌کند."
+        },
+        "example": {
+          "text": "The shirt is ten units, it is from our new collection.",
+          "translation": {
+            "en": "The shirt is ten units, it is from our new collection.",
+            "fa": "پیراهن ده واحد است، از کالکشن جدید ماست."
+          }
+        }
+      },
+      {
+        "id": "soft-cotton",
+        "text": "soft cotton",
+        "pronunciation": {
+          "faReading": "سُفت کَتِن",
+          "ipa": "/sɔːft ˈkɑːtn/"
+        },
+        "meaning": {
+          "en": "cotton fabric that feels gentle",
+          "fa": "پنبهٔ نرم"
+        },
+        "context": {
+          "en": "The seller describes the material of the shirt.",
+          "fa": "فروشنده جنس پیراهن را توصیف می‌کند."
+        },
+        "example": {
+          "text": "Yes, it is soft cotton, and it washes well too.",
+          "translation": {
+            "en": "Yes, it is soft cotton, and it washes well too.",
+            "fa": "بله، پنبهٔ نرم است و خوب هم شسته می‌شود."
+          }
+        }
+      },
+      {
+        "id": "other-colors",
+        "text": "other colors",
+        "pronunciation": {
+          "faReading": "اَذِر کَلَرز",
+          "ipa": "/ˈʌðər ˈkʌlərz/"
+        },
+        "meaning": {
+          "en": "more colors than this one",
+          "fa": "رنگ‌های دیگر"
+        },
+        "context": {
+          "en": "The customer asks about more color choices.",
+          "fa": "مشتری دربارهٔ رنگ‌های بیشتر می‌پرسد."
+        },
+        "example": {
+          "text": "That is good, do you have it in other colors?",
+          "translation": {
+            "en": "That is good, do you have it in other colors?",
+            "fa": "خوب است، رنگ دیگری هم دارد؟"
+          }
+        }
+      },
+      {
+        "id": "at-the-same-price",
+        "text": "at the same price",
+        "pronunciation": {
+          "faReading": "اَت ذِ سِیم پرایس",
+          "ipa": "/æt ðə seɪm praɪs/"
+        },
+        "meaning": {
+          "en": "costing the same amount",
+          "fa": "با قیمت یکسان"
+        },
+        "context": {
+          "en": "The seller says every color costs the same.",
+          "fa": "فروشنده می‌گوید همهٔ رنگ‌ها یک قیمت دارند."
+        },
+        "example": {
+          "text": "It comes in blue, white, and light gray, all at the same price.",
+          "translation": {
+            "en": "It comes in blue, white, and light gray, all at the same price.",
+            "fa": "آبی، سفید و خاکستری روشن دارد، همه با قیمت یکسان."
+          }
+        }
+      },
+      {
+        "id": "here-is-the-money",
+        "text": "here is the money",
+        "pronunciation": {
+          "faReading": "هیر اِز ذِ مَنی",
+          "ipa": "/hɪr ɪz ðə ˈmʌni/"
+        },
+        "meaning": {
+          "en": "paying at the moment of buying",
+          "fa": "این هم پول"
+        },
+        "context": {
+          "en": "The customer pays while deciding to buy.",
+          "fa": "مشتری هنگام خرید پول را می‌دهد."
+        },
+        "example": {
+          "text": "I will take the blue one, here is the money, thank you.",
+          "translation": {
+            "en": "I will take the blue one, here is the money, thank you.",
+            "fa": "آبی را برمی‌دارم، این هم پول، ممنون."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "gist-what-buys",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "What does the customer decide to buy?",
+          "fa": "مشتری تصمیم می‌گیرد چه بخرد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "the blue shirt",
+              "fa": "پیراهن آبی"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "a jacket",
+              "fa": "یک کاپشن"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "a pair of shoes",
+              "fa": "یک جفت کفش"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "a coat",
+              "fa": "یک پالتو"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "In the last turn he says 'I will take the blue one'.",
+          "fa": "در آخرین نوبت می‌گوید I will take the blue one."
+        },
+        "evidenceTurnIds": [
+          "t02",
+          "t08"
+        ]
+      },
+      {
+        "id": "detail-price",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "How much is the shirt?",
+          "fa": "پیراهن چند است؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "eight units",
+              "fa": "هشت واحد"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "ten units",
+              "fa": "ده واحد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "three units",
+              "fa": "سه واحد"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "one unit",
+              "fa": "یک واحد"
+            }
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": {
+          "en": "The seller says 'The shirt is ten units'.",
+          "fa": "فروشنده می‌گوید The shirt is ten units."
+        },
+        "evidenceTurnIds": [
+          "t03"
+        ]
+      },
+      {
+        "id": "detail-colors",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "Which colors does the seller offer?",
+          "fa": "فروشنده چه رنگ‌هایی پیشنهاد می‌دهد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "black and brown",
+              "fa": "سیاه و قهوه‌ای"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "blue, white, and light gray",
+              "fa": "آبی، سفید و خاکستری روشن"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "beige and dark blue",
+              "fa": "بژ و سرمه‌ای"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "red and green",
+              "fa": "قرمز و سبز"
+            }
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": {
+          "en": "Turn seven lists blue, white, and light gray at the same price.",
+          "fa": "نوبت هفت آبی، سفید و خاکستری روشن را با قیمت یکسان فهرست می‌کند."
+        },
+        "evidenceTurnIds": [
+          "t07"
+        ]
+      },
+      {
+        "id": "detail-fabric",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "What is the fabric of the shirt?",
+          "fa": "جنس پیراهن چیست؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "soft cotton",
+              "fa": "پنبهٔ نرم"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "silk",
+              "fa": "ابریشم"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "leather",
+              "fa": "چرم"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "thin synthetic fabric",
+              "fa": "پارچهٔ مصنوعی نازک"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "The seller answers 'It is soft cotton'.",
+          "fa": "فروشنده می‌گوید It is soft cotton."
+        },
+        "evidenceTurnIds": [
+          "t05"
+        ]
+      },
+      {
+        "id": "review-price-question",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "Which sentence asks the price?",
+          "fa": "کدام جمله قیمت را می‌پرسد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "How much is it?",
+              "fa": "چند است؟"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It comes in blue.",
+              "fa": "آبی دارد."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It is soft cotton.",
+              "fa": "پنبهٔ نرم است."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Here is the money.",
+              "fa": "این هم پول."
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "'How much is it?' is the price question from turn two.",
+          "fa": "How much is it? پرسش قیمت در نوبت دو است."
+        },
+        "evidenceTurnIds": [
+          "t02"
+        ]
+      }
+    ]
+  }
+}
