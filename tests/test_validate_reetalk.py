@@ -5,13 +5,13 @@ from pathlib import Path
 import tempfile
 import unittest
 
-from tools.validate_reetalk import ENGLISH, InvalidDraft, load, validate
+from tools.validate_reetalk import ENGLISH, InvalidDraft, lesson_paths, load, validate
 
 
 class DraftValidationTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.paths = sorted(ENGLISH.rglob("*.json"))
+        cls.paths = lesson_paths(ENGLISH, "json")
         assert cls.paths, "Expected at least one authored draft"
         cls.original = load(cls.paths[0])
 

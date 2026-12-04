@@ -3,7 +3,9 @@
 
 Default: preserve the repository's source dialogue (4+ turns per speaker).
 --studio: additionally enforce the proposed Studio minimum (5+ per speaker).
---require-complete: fail if any source text has no matching draft.
+--language tr: validate Turkish drafts (default: en).
+--category 01: limit validation/completeness to one numbered chapter.
+--require-complete: fail if any selected source text has no matching draft.
 Structural validation is not a substitute for bilingual editorial review.
 """
 from __future__ import annotations
@@ -17,6 +19,8 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 ENGLISH = ROOT / "سناریو" / "انگلیسی"
+TURKISH = ROOT / "سناریو" / "ترکی"
+LANGUAGES = {"en": (ENGLISH, "en-US", "English"), "tr": (TURKISH, "tr-TR", "Turkish")}
 SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*\Z")
 # Only names actually spoken in authored lessons; ordinary words still need cards.
 PROPER_NAMES = {
@@ -69,12 +73,13 @@ def unique_ids(items, at):
     return set(ids)
 
 
-def example(value, at):
+def example(value, at, target_language="en"):
     keys(value, "text translation", at)
     need(isinstance(value["text"], str), f"{at}.text: expected string")
     bilingual(value["translation"], f"{at}.translation")
     # For English-target drafts English translations retain the English original.
-    need(value["translation"]["en"] == value["text"], f"{at}: English text/translation mismatch")
+    if target_language == "en":
+        need(value["translation"]["en"] == value["text"], f"{at}: English text/translation mismatch")
 
 
 def pronunciation(value, at):
@@ -82,6 +87,13 @@ def pronunciation(value, at):
     need(all(isinstance(v, str) for v in value.values()), f"{at}: expected strings")
     need(value["ipa"].startswith("/") and value["ipa"].endswith("/"), f"{at}: IPA must be slash-delimited")
     need(bool(re.search(r"[\u0600-\u06ff]", value["faReading"])), f"{at}: expected Persian reading")
+
+
+def word_key(text, language="en"):
+    """Keep internal apostrophes/dots; use Turkish-aware case folding."""
+    if language == "tr":
+        text = text.translate(str.maketrans({"I": "ı", "İ": "i"}))
+    return text.strip(".,!?").lower()
 
 
 def validate(draft, source=None, studio=False):
@@ -92,7 +104,10 @@ def validate(draft, source=None, studio=False):
     need(draft["contentType"] == "reetalk", "invalid contentType")
     for key in ("dialogueId", "categoryId"):
         need(isinstance(draft[key], str) and len(draft[key]) <= 64 and SLUG.fullmatch(draft[key]), f"invalid {key}")
-    need(draft["targetLanguage"] == "en" and draft["locale"] == "en-US", "expected en / en-US")
+    language = draft["targetLanguage"]
+    need(language in LANGUAGES, "unsupported targetLanguage")
+    need(draft["locale"] == LANGUAGES[language][1], "locale does not match targetLanguage")
+    need(draft["dialogueId"].startswith(f"{language}-"), "dialogueId language prefix mismatch")
     need(draft["level"] in {"A1", "A2", "B1", "B2", "C1", "C2"}, "invalid level")
     for key in ("title", "objective"):
         bilingual(draft[key], key)
@@ -113,13 +128,14 @@ def validate(draft, source=None, studio=False):
         need(isinstance(t["text"], str), "turn text must be a string")
         counts[t["speakerId"]] += 1
         bilingual(t["translation"], "turn.translation")
-        need(t["translation"]["en"] == t["text"], "English turn translation must retain source")
+        if language == "en":
+            need(t["translation"]["en"] == t["text"], "English turn translation must retain source")
         nonempty_array(t["tokens"], "tokens")
         for token in t["tokens"]:
             keys(token, "surface gloss", "token")
             need(isinstance(token["surface"], str) and not re.search(r"\s", token["surface"]), "token contains whitespace")
             bilingual(token["gloss"], "token.gloss")
-            surface_words.add(token["surface"].strip(".,!?").lower())
+            surface_words.add(word_key(token["surface"], language))
         need(" ".join(tk["surface"] for tk in t["tokens"]) == t["text"], f"token reconstruction failed: {t['id']}")
         source_lines.append(f"{names[t['speakerId']]}: {t['text']}")
     need(all(counts[s] >= (5 if studio else 4) for s in speakers), "insufficient turns per speaker")
@@ -133,19 +149,22 @@ def validate(draft, source=None, studio=False):
         keys(w, "id text pronunciation meaning example", "word")
         pronunciation(w["pronunciation"], "word.pronunciation")
         bilingual(w["meaning"], "word.meaning")
-        example(w["example"], "word.example")
-        need(w["text"].lower() in surface_words, f"unrelated word: {w['text']}")
+        example(w["example"], "word.example", language)
+        need(word_key(w["text"], language) in surface_words, f"unrelated word: {w['text']}")
         need(w["example"]["text"] in {t["text"] for t in draft["turns"]}, "word example absent from dialogue")
-        example_words = {s.strip(".,!?").lower() for s in w["example"]["text"].split()}
-        need(w["text"].lower() in example_words, "word absent from its example")
-    covered = {w["text"].lower() for w in learn["words"]}
-    need(not (surface_words - covered - PROPER_NAMES), f"uncovered words: {sorted(surface_words - covered - PROPER_NAMES)}")
+        need(any(t["text"] == w["example"]["text"] and t["translation"] == w["example"]["translation"] for t in draft["turns"]), "word example translation differs from turn")
+        example_words = {word_key(s, language) for s in w["example"]["text"].split()}
+        need(word_key(w["text"], language) in example_words, "word absent from its example")
+    covered = {word_key(w["text"], language) for w in learn["words"]}
+    uncovered = surface_words - covered - (PROPER_NAMES if language == "en" else set())
+    need(not uncovered, f"uncovered words: {sorted(uncovered)}")
     for g in learn["grammar"]:
         keys(g, "id title explanation example takeaway tables", "grammar")
         for key in ("title", "explanation", "takeaway"):
             bilingual(g[key], f"grammar.{key}")
-        example(g["example"], "grammar.example")
+        example(g["example"], "grammar.example", language)
         need(g["example"]["text"] in {t["text"] for t in draft["turns"]}, "grammar example absent from dialogue")
+        need(any(t["text"] == g["example"]["text"] and t["translation"] == g["example"]["translation"] for t in draft["turns"]), "grammar example translation differs from turn")
         nonempty_array(g["tables"], "grammar.tables")
         for table in g["tables"]:
             keys(table, "title columns rows", "table")
@@ -166,9 +185,10 @@ def validate(draft, source=None, studio=False):
         pronunciation(p["pronunciation"], "phrase.pronunciation")
         for key in ("meaning", "context"):
             bilingual(p[key], f"phrase.{key}")
-        example(p["example"], "phrase.example")
+        example(p["example"], "phrase.example", language)
         need(any(p["text"] in t["text"] for t in draft["turns"]), f"phrase absent from dialogue: {p['id']}")
         need(p["example"]["text"] in {t["text"] for t in draft["turns"]}, "phrase example absent from dialogue")
+        need(any(t["text"] == p["example"]["text"] and t["translation"] == p["example"]["translation"] for t in draft["turns"]), "phrase example translation differs from turn")
         need(p["text"] in p["example"]["text"], "phrase absent from its example")
     stages = set()
     for q in learn["questions"]:
@@ -208,13 +228,31 @@ def load(path):
                       parse_constant=lambda s: (_ for _ in ()).throw(InvalidDraft(f"invalid constant: {s}")))
 
 
+def lesson_paths(root, suffix):
+    """Discover authoring files only, never signed publication manifests."""
+    categories = [root] if re.fullmatch(r"[0-9]{2} - .+", root.name) else [
+        p for p in root.glob("[0-9][0-9] - *") if p.is_dir()
+    ]
+    return sorted(p for category in categories for p in category.glob(f"*.{suffix}"))
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--language", choices=sorted(LANGUAGES), default="en")
+    parser.add_argument("--category", help="Two-digit category number, e.g. 01")
     parser.add_argument("--studio", action="store_true")
     parser.add_argument("--require-complete", action="store_true")
     args = parser.parse_args(argv)
-    sources = sorted(ENGLISH.rglob("*.txt"))
-    drafts = sorted(ENGLISH.rglob("*.json"))
+    root, _, label = LANGUAGES[args.language]
+    if args.category:
+        if not re.fullmatch(r"[0-9]{2}", args.category):
+            parser.error("--category must be a two-digit number")
+        matches = sorted(root.glob(f"{args.category} - *"))
+        if len(matches) != 1 or not matches[0].is_dir():
+            parser.error("category must match exactly one directory")
+        root = matches[0]
+    sources = lesson_paths(root, "txt")
+    drafts = lesson_paths(root, "json")
     errors = []
     ids = set()
     for path in drafts:
@@ -222,6 +260,7 @@ def main(argv=None):
             source = path.with_suffix(".txt")
             need(source.is_file(), "matching source TXT is missing")
             d = load(path)
+            need(d["targetLanguage"] == args.language, "draft language differs from selected directory")
             validate(d, source.read_text(encoding="utf-8"), args.studio)
             need(d["dialogueId"] not in ids, "dialogueId reused by another file")
             ids.add(d["dialogueId"])
@@ -230,7 +269,7 @@ def main(argv=None):
     missing = [p for p in sources if not p.with_suffix(".json").is_file()]
     if args.require_complete and missing:
         errors.append(f"{len(missing)} source dialogues still have no JSON")
-    print(f"English: {len(drafts)}/{len(sources)} drafts; {len(missing)} remaining; {len(errors)} errors.")
+    print(f"{label}: {len(drafts)}/{len(sources)} drafts; {len(missing)} remaining; {len(errors)} errors.")
     for error in errors:
         print(f"ERROR: {error}", file=sys.stderr)
     if drafts and not args.studio:
