@@ -1,0 +1,2696 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "en-t09-s01",
+  "categoryId": "city-transport",
+  "targetLanguage": "en",
+  "locale": "en-US",
+  "level": "A1",
+  "title": {
+    "fa": "یک بلیت تا مرکز شهر",
+    "en": "One Ticket to the City Center"
+  },
+  "objective": {
+    "fa": "خرید بلیت اتوبوس",
+    "en": "Buy a ride to the city center and ask about the trip time."
+  },
+  "speakers": [
+    {
+      "id": "passenger",
+      "name": "Passenger",
+      "gender": "woman"
+    },
+    {
+      "id": "driver",
+      "name": "Driver",
+      "gender": "man"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "passenger",
+      "text": "One ticket to the city center, please.",
+      "translation": {
+        "en": "One ticket to the city center, please.",
+        "fa": "یک بلیت تا مرکز شهر، لطفاً."
+      },
+      "tokens": [
+        {
+          "surface": "One",
+          "gloss": {
+            "fa": "یک",
+            "en": "single"
+          }
+        },
+        {
+          "surface": "ticket",
+          "gloss": {
+            "fa": "بلیت",
+            "en": "a paper or card to travel"
+          }
+        },
+        {
+          "surface": "to",
+          "gloss": {
+            "fa": "به",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "city",
+          "gloss": {
+            "fa": "شهر",
+            "en": "a large town"
+          }
+        },
+        {
+          "surface": "center,",
+          "gloss": {
+            "fa": "مرکز",
+            "en": "the middle part of a city"
+          }
+        },
+        {
+          "surface": "please.",
+          "gloss": {
+            "fa": "لطفاً",
+            "en": "polite word"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "driver",
+      "text": "Certainly, that is one unit, please get in.",
+      "translation": {
+        "en": "Certainly, that is one unit, please get in.",
+        "fa": "حتماً، می‌شود یک واحد، لطفاً سوار شوید."
+      },
+      "tokens": [
+        {
+          "surface": "Certainly,",
+          "gloss": {
+            "fa": "حتماً",
+            "en": "surely"
+          }
+        },
+        {
+          "surface": "that",
+          "gloss": {
+            "fa": "که؛ آن",
+            "en": "the one mentioned"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "one",
+          "gloss": {
+            "fa": "یک",
+            "en": "single"
+          }
+        },
+        {
+          "surface": "unit,",
+          "gloss": {
+            "fa": "واحد (پول فرضی)",
+            "en": "unit; a price unit"
+          }
+        },
+        {
+          "surface": "please",
+          "gloss": {
+            "fa": "لطفاً",
+            "en": "polite word"
+          }
+        },
+        {
+          "surface": "get",
+          "gloss": {
+            "fa": "گرفتن",
+            "en": "receive"
+          }
+        },
+        {
+          "surface": "in.",
+          "gloss": {
+            "fa": "در",
+            "en": "inside"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "passenger",
+      "text": "Thank you, how long will the trip take?",
+      "translation": {
+        "en": "Thank you, how long will the trip take?",
+        "fa": "ممنون، سفر چقدر طول می‌کشد؟"
+      },
+      "tokens": [
+        {
+          "surface": "Thank",
+          "gloss": {
+            "fa": "تشکر",
+            "en": "say thanks"
+          }
+        },
+        {
+          "surface": "you,",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "how",
+          "gloss": {
+            "fa": "چقدر، چطور",
+            "en": "in what way"
+          }
+        },
+        {
+          "surface": "long",
+          "gloss": {
+            "fa": "طولانی",
+            "en": "not short"
+          }
+        },
+        {
+          "surface": "will",
+          "gloss": {
+            "fa": "خواهم",
+            "en": "future word"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "trip",
+          "gloss": {
+            "fa": "سفر؛ رفتن",
+            "en": "trip; a short journey"
+          }
+        },
+        {
+          "surface": "take?",
+          "gloss": {
+            "fa": "بردن؛ سوار شدن؛ طول کشیدن",
+            "en": "carry someone; use (a line); need (time)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "driver",
+      "text": "About twenty minutes, depending on the traffic.",
+      "translation": {
+        "en": "About twenty minutes, depending on the traffic.",
+        "fa": "حدود بیست دقیقه، بسته به ترافیک."
+      },
+      "tokens": [
+        {
+          "surface": "About",
+          "gloss": {
+            "fa": "دربارهٔ",
+            "en": "on the subject of"
+          }
+        },
+        {
+          "surface": "twenty",
+          "gloss": {
+            "fa": "بیست",
+            "en": "the number 20"
+          }
+        },
+        {
+          "surface": "minutes,",
+          "gloss": {
+            "fa": "دقیقه‌ها",
+            "en": "units of 60 seconds"
+          }
+        },
+        {
+          "surface": "depending",
+          "gloss": {
+            "fa": "بسته به",
+            "en": "according to"
+          }
+        },
+        {
+          "surface": "on",
+          "gloss": {
+            "fa": "روی",
+            "en": "touching the top"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "traffic.",
+          "gloss": {
+            "fa": "ترافیک",
+            "en": "cars on the road"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "passenger",
+      "text": "Is this the fastest route to the center?",
+      "translation": {
+        "en": "Is this the fastest route to the center?",
+        "fa": "این سریع‌ترین مسیر تا مرکز است؟"
+      },
+      "tokens": [
+        {
+          "surface": "Is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "this",
+          "gloss": {
+            "fa": "این",
+            "en": "the one here"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "fastest",
+          "gloss": {
+            "fa": "سریع‌ترین",
+            "en": "most fast"
+          }
+        },
+        {
+          "surface": "route",
+          "gloss": {
+            "fa": "مسیر",
+            "en": "the way you travel"
+          }
+        },
+        {
+          "surface": "to",
+          "gloss": {
+            "fa": "به",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "center?",
+          "gloss": {
+            "fa": "مرکز",
+            "en": "the middle part of a city"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "driver",
+      "text": "Yes, this route avoids the main traffic, so it is usually faster.",
+      "translation": {
+        "en": "Yes, this route avoids the main traffic, so it is usually faster.",
+        "fa": "بله، این مسیر از ترافیک اصلی دوری می‌کند، برای همین معمولاً سریع‌تر است."
+      },
+      "tokens": [
+        {
+          "surface": "Yes,",
+          "gloss": {
+            "fa": "بله",
+            "en": "positive answer"
+          }
+        },
+        {
+          "surface": "this",
+          "gloss": {
+            "fa": "این",
+            "en": "the one here"
+          }
+        },
+        {
+          "surface": "route",
+          "gloss": {
+            "fa": "مسیر",
+            "en": "the way you travel"
+          }
+        },
+        {
+          "surface": "avoids",
+          "gloss": {
+            "fa": "دوری می‌کند از",
+            "en": "keeps away from"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "main",
+          "gloss": {
+            "fa": "اصلی",
+            "en": "most important"
+          }
+        },
+        {
+          "surface": "traffic,",
+          "gloss": {
+            "fa": "ترافیک",
+            "en": "cars on the road"
+          }
+        },
+        {
+          "surface": "so",
+          "gloss": {
+            "fa": "پس",
+            "en": "therefore"
+          }
+        },
+        {
+          "surface": "it",
+          "gloss": {
+            "fa": "آن",
+            "en": "a thing"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "usually",
+          "gloss": {
+            "fa": "معمولاً",
+            "en": "usually; most often"
+          }
+        },
+        {
+          "surface": "faster.",
+          "gloss": {
+            "fa": "سریع‌تر",
+            "en": "more fast"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "passenger",
+      "text": "That is good, I have a meeting in half an hour.",
+      "translation": {
+        "en": "That is good, I have a meeting in half an hour.",
+        "fa": "خوب است، نیم ساعت دیگر جلسه دارم."
+      },
+      "tokens": [
+        {
+          "surface": "That",
+          "gloss": {
+            "fa": "که؛ آن",
+            "en": "the one mentioned"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "good,",
+          "gloss": {
+            "fa": "خوب",
+            "en": "fine; nice"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "have",
+          "gloss": {
+            "fa": "داشتن",
+            "en": "own"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "یک",
+            "en": "one; any"
+          }
+        },
+        {
+          "surface": "meeting",
+          "gloss": {
+            "fa": "جلسه",
+            "en": "a planned work meeting"
+          }
+        },
+        {
+          "surface": "in",
+          "gloss": {
+            "fa": "در",
+            "en": "inside"
+          }
+        },
+        {
+          "surface": "half",
+          "gloss": {
+            "fa": "نیم؛ نصف",
+            "en": "half; one of two equal parts"
+          }
+        },
+        {
+          "surface": "an",
+          "gloss": {
+            "fa": "یک",
+            "en": "one (before a vowel)"
+          }
+        },
+        {
+          "surface": "hour.",
+          "gloss": {
+            "fa": "ساعت",
+            "en": "sixty minutes"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "driver",
+      "text": "Do not worry, we will get there on time, the traffic is light now.",
+      "translation": {
+        "en": "Do not worry, we will get there on time, the traffic is light now.",
+        "fa": "نگران نباشید، به‌موقع می‌رسیم، الان ترافیک سبک است."
+      },
+      "tokens": [
+        {
+          "surface": "Do",
+          "gloss": {
+            "fa": "انجام دادن",
+            "en": "perform an action"
+          }
+        },
+        {
+          "surface": "not",
+          "gloss": {
+            "fa": "نه",
+            "en": "makes it negative"
+          }
+        },
+        {
+          "surface": "worry,",
+          "gloss": {
+            "fa": "نگران بودن",
+            "en": "feel anxious"
+          }
+        },
+        {
+          "surface": "we",
+          "gloss": {
+            "fa": "ما",
+            "en": "you and I"
+          }
+        },
+        {
+          "surface": "will",
+          "gloss": {
+            "fa": "خواهم",
+            "en": "future word"
+          }
+        },
+        {
+          "surface": "get",
+          "gloss": {
+            "fa": "گرفتن",
+            "en": "receive"
+          }
+        },
+        {
+          "surface": "there",
+          "gloss": {
+            "fa": "آنجا",
+            "en": "in that place"
+          }
+        },
+        {
+          "surface": "on",
+          "gloss": {
+            "fa": "روی",
+            "en": "touching the top"
+          }
+        },
+        {
+          "surface": "time,",
+          "gloss": {
+            "fa": "وقت",
+            "en": "hours and minutes"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "traffic",
+          "gloss": {
+            "fa": "ترافیک",
+            "en": "cars on the road"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "light",
+          "gloss": {
+            "fa": "سبک؛ کم (ترافیک)",
+            "en": "not heavy; with few cars"
+          }
+        },
+        {
+          "surface": "now.",
+          "gloss": {
+            "fa": "الان",
+            "en": "at this time"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "passenger",
+      "text": "Thank you for reassuring me, here is the ticket money.",
+      "translation": {
+        "en": "Thank you for reassuring me, here is the ticket money.",
+        "fa": "ممنون که خیالم را راحت کردید، این هم پول بلیت."
+      },
+      "tokens": [
+        {
+          "surface": "Thank",
+          "gloss": {
+            "fa": "تشکر",
+            "en": "say thanks"
+          }
+        },
+        {
+          "surface": "you",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "for",
+          "gloss": {
+            "fa": "برای",
+            "en": "intended for"
+          }
+        },
+        {
+          "surface": "reassuring",
+          "gloss": {
+            "fa": "اطمینان‌بخش",
+            "en": "making you less worried"
+          }
+        },
+        {
+          "surface": "me,",
+          "gloss": {
+            "fa": "به من",
+            "en": "this speaker"
+          }
+        },
+        {
+          "surface": "here",
+          "gloss": {
+            "fa": "اینجا",
+            "en": "in this place"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "ticket",
+          "gloss": {
+            "fa": "بلیت",
+            "en": "a paper or card to travel"
+          }
+        },
+        {
+          "surface": "money.",
+          "gloss": {
+            "fa": "پول",
+            "en": "cash"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "driver",
+      "text": "You are welcome, we have arrived, this is the city center.",
+      "translation": {
+        "en": "You are welcome, we have arrived, this is the city center.",
+        "fa": "خواهش می‌کنم، رسیدیم، اینجا مرکز شهر است."
+      },
+      "tokens": [
+        {
+          "surface": "You",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "are",
+          "gloss": {
+            "fa": "هستید/هستند",
+            "en": "you/they are"
+          }
+        },
+        {
+          "surface": "welcome,",
+          "gloss": {
+            "fa": "خواهش می‌کنم",
+            "en": "polite reply to thanks"
+          }
+        },
+        {
+          "surface": "we",
+          "gloss": {
+            "fa": "ما",
+            "en": "you and I"
+          }
+        },
+        {
+          "surface": "have",
+          "gloss": {
+            "fa": "داشتن",
+            "en": "own"
+          }
+        },
+        {
+          "surface": "arrived,",
+          "gloss": {
+            "fa": "رسید",
+            "en": "came to a place"
+          }
+        },
+        {
+          "surface": "this",
+          "gloss": {
+            "fa": "این",
+            "en": "the one here"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "city",
+          "gloss": {
+            "fa": "شهر",
+            "en": "a large town"
+          }
+        },
+        {
+          "surface": "center.",
+          "gloss": {
+            "fa": "مرکز",
+            "en": "the middle part of a city"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "one",
+        "text": "one",
+        "pronunciation": {
+          "faReading": "وَن",
+          "ipa": "/wʌn/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "single"
+        },
+        "example": {
+          "text": "One ticket to the city center, please.",
+          "translation": {
+            "en": "One ticket to the city center, please.",
+            "fa": "یک بلیت تا مرکز شهر، لطفاً."
+          }
+        }
+      },
+      {
+        "id": "ticket",
+        "text": "ticket",
+        "pronunciation": {
+          "faReading": "تیکِت",
+          "ipa": "/ˈtɪkɪt/"
+        },
+        "meaning": {
+          "fa": "بلیت",
+          "en": "a paper or card to travel"
+        },
+        "example": {
+          "text": "One ticket to the city center, please.",
+          "translation": {
+            "en": "One ticket to the city center, please.",
+            "fa": "یک بلیت تا مرکز شهر، لطفاً."
+          }
+        }
+      },
+      {
+        "id": "to",
+        "text": "to",
+        "pronunciation": {
+          "faReading": "تو",
+          "ipa": "/tuː/"
+        },
+        "meaning": {
+          "fa": "به",
+          "en": "toward"
+        },
+        "example": {
+          "text": "One ticket to the city center, please.",
+          "translation": {
+            "en": "One ticket to the city center, please.",
+            "fa": "یک بلیت تا مرکز شهر، لطفاً."
+          }
+        }
+      },
+      {
+        "id": "the",
+        "text": "the",
+        "pronunciation": {
+          "faReading": "ذِ",
+          "ipa": "/ðə/"
+        },
+        "meaning": {
+          "fa": "ذی",
+          "en": "definite article"
+        },
+        "example": {
+          "text": "One ticket to the city center, please.",
+          "translation": {
+            "en": "One ticket to the city center, please.",
+            "fa": "یک بلیت تا مرکز شهر، لطفاً."
+          }
+        }
+      },
+      {
+        "id": "city",
+        "text": "city",
+        "pronunciation": {
+          "faReading": "سیتی",
+          "ipa": "/ˈsɪti/"
+        },
+        "meaning": {
+          "fa": "شهر",
+          "en": "a large town"
+        },
+        "example": {
+          "text": "One ticket to the city center, please.",
+          "translation": {
+            "en": "One ticket to the city center, please.",
+            "fa": "یک بلیت تا مرکز شهر، لطفاً."
+          }
+        }
+      },
+      {
+        "id": "center",
+        "text": "center",
+        "pronunciation": {
+          "faReading": "سِنتِر",
+          "ipa": "/ˈsentər/"
+        },
+        "meaning": {
+          "fa": "مرکز",
+          "en": "the middle part of a city"
+        },
+        "example": {
+          "text": "One ticket to the city center, please.",
+          "translation": {
+            "en": "One ticket to the city center, please.",
+            "fa": "یک بلیت تا مرکز شهر، لطفاً."
+          }
+        }
+      },
+      {
+        "id": "please",
+        "text": "please",
+        "pronunciation": {
+          "faReading": "پلیز",
+          "ipa": "/pliːz/"
+        },
+        "meaning": {
+          "fa": "لطفاً",
+          "en": "polite word"
+        },
+        "example": {
+          "text": "One ticket to the city center, please.",
+          "translation": {
+            "en": "One ticket to the city center, please.",
+            "fa": "یک بلیت تا مرکز شهر، لطفاً."
+          }
+        }
+      },
+      {
+        "id": "certainly",
+        "text": "certainly",
+        "pronunciation": {
+          "faReading": "سِرتِنلی",
+          "ipa": "/ˈsɜːrtnli/"
+        },
+        "meaning": {
+          "fa": "حتماً",
+          "en": "surely"
+        },
+        "example": {
+          "text": "Certainly, that is one unit, please get in.",
+          "translation": {
+            "en": "Certainly, that is one unit, please get in.",
+            "fa": "حتماً، می‌شود یک واحد، لطفاً سوار شوید."
+          }
+        }
+      },
+      {
+        "id": "that",
+        "text": "that",
+        "pronunciation": {
+          "faReading": "ذَت",
+          "ipa": "/ðæt/"
+        },
+        "meaning": {
+          "fa": "که؛ آن",
+          "en": "the one mentioned"
+        },
+        "example": {
+          "text": "Certainly, that is one unit, please get in.",
+          "translation": {
+            "en": "Certainly, that is one unit, please get in.",
+            "fa": "حتماً، می‌شود یک واحد، لطفاً سوار شوید."
+          }
+        }
+      },
+      {
+        "id": "is",
+        "text": "is",
+        "pronunciation": {
+          "faReading": "اِز",
+          "ipa": "/ɪz/"
+        },
+        "meaning": {
+          "fa": "است",
+          "en": "he/she/it is"
+        },
+        "example": {
+          "text": "Certainly, that is one unit, please get in.",
+          "translation": {
+            "en": "Certainly, that is one unit, please get in.",
+            "fa": "حتماً، می‌شود یک واحد، لطفاً سوار شوید."
+          }
+        }
+      },
+      {
+        "id": "unit",
+        "text": "unit",
+        "pronunciation": {
+          "faReading": "یونیت",
+          "ipa": "/ˈjunɪt/"
+        },
+        "meaning": {
+          "fa": "واحد (پول فرضی)",
+          "en": "unit; a price unit"
+        },
+        "example": {
+          "text": "Certainly, that is one unit, please get in.",
+          "translation": {
+            "en": "Certainly, that is one unit, please get in.",
+            "fa": "حتماً، می‌شود یک واحد، لطفاً سوار شوید."
+          }
+        }
+      },
+      {
+        "id": "get",
+        "text": "get",
+        "pronunciation": {
+          "faReading": "گِت",
+          "ipa": "/ɡet/"
+        },
+        "meaning": {
+          "fa": "گرفتن",
+          "en": "receive"
+        },
+        "example": {
+          "text": "Certainly, that is one unit, please get in.",
+          "translation": {
+            "en": "Certainly, that is one unit, please get in.",
+            "fa": "حتماً، می‌شود یک واحد، لطفاً سوار شوید."
+          }
+        }
+      },
+      {
+        "id": "in",
+        "text": "in",
+        "pronunciation": {
+          "faReading": "اِن",
+          "ipa": "/ɪn/"
+        },
+        "meaning": {
+          "fa": "در",
+          "en": "inside"
+        },
+        "example": {
+          "text": "Certainly, that is one unit, please get in.",
+          "translation": {
+            "en": "Certainly, that is one unit, please get in.",
+            "fa": "حتماً، می‌شود یک واحد، لطفاً سوار شوید."
+          }
+        }
+      },
+      {
+        "id": "thank",
+        "text": "thank",
+        "pronunciation": {
+          "faReading": "ثَنک",
+          "ipa": "/θæŋk/"
+        },
+        "meaning": {
+          "fa": "تشکر",
+          "en": "say thanks"
+        },
+        "example": {
+          "text": "Thank you, how long will the trip take?",
+          "translation": {
+            "en": "Thank you, how long will the trip take?",
+            "fa": "ممنون، سفر چقدر طول می‌کشد؟"
+          }
+        }
+      },
+      {
+        "id": "you",
+        "text": "you",
+        "pronunciation": {
+          "faReading": "یو",
+          "ipa": "/juː/"
+        },
+        "meaning": {
+          "fa": "تو/شما",
+          "en": "the listener"
+        },
+        "example": {
+          "text": "Thank you, how long will the trip take?",
+          "translation": {
+            "en": "Thank you, how long will the trip take?",
+            "fa": "ممنون، سفر چقدر طول می‌کشد؟"
+          }
+        }
+      },
+      {
+        "id": "how",
+        "text": "how",
+        "pronunciation": {
+          "faReading": "هاو",
+          "ipa": "/haʊ/"
+        },
+        "meaning": {
+          "fa": "چقدر، چطور",
+          "en": "in what way"
+        },
+        "example": {
+          "text": "Thank you, how long will the trip take?",
+          "translation": {
+            "en": "Thank you, how long will the trip take?",
+            "fa": "ممنون، سفر چقدر طول می‌کشد؟"
+          }
+        }
+      },
+      {
+        "id": "long",
+        "text": "long",
+        "pronunciation": {
+          "faReading": "لُنگ",
+          "ipa": "/lɔːŋ/"
+        },
+        "meaning": {
+          "fa": "طولانی",
+          "en": "not short"
+        },
+        "example": {
+          "text": "Thank you, how long will the trip take?",
+          "translation": {
+            "en": "Thank you, how long will the trip take?",
+            "fa": "ممنون، سفر چقدر طول می‌کشد؟"
+          }
+        }
+      },
+      {
+        "id": "will",
+        "text": "will",
+        "pronunciation": {
+          "faReading": "ویل",
+          "ipa": "/wɪl/"
+        },
+        "meaning": {
+          "fa": "خواهم",
+          "en": "future word"
+        },
+        "example": {
+          "text": "Thank you, how long will the trip take?",
+          "translation": {
+            "en": "Thank you, how long will the trip take?",
+            "fa": "ممنون، سفر چقدر طول می‌کشد؟"
+          }
+        }
+      },
+      {
+        "id": "trip",
+        "text": "trip",
+        "pronunciation": {
+          "faReading": "تریپ",
+          "ipa": "/trɪp/"
+        },
+        "meaning": {
+          "fa": "سفر؛ رفتن",
+          "en": "trip; a short journey"
+        },
+        "example": {
+          "text": "Thank you, how long will the trip take?",
+          "translation": {
+            "en": "Thank you, how long will the trip take?",
+            "fa": "ممنون، سفر چقدر طول می‌کشد؟"
+          }
+        }
+      },
+      {
+        "id": "take",
+        "text": "take",
+        "pronunciation": {
+          "faReading": "تِیک",
+          "ipa": "/teɪk/"
+        },
+        "meaning": {
+          "fa": "بردن؛ سوار شدن؛ طول کشیدن",
+          "en": "carry someone; use (a line); need (time)"
+        },
+        "example": {
+          "text": "Thank you, how long will the trip take?",
+          "translation": {
+            "en": "Thank you, how long will the trip take?",
+            "fa": "ممنون، سفر چقدر طول می‌کشد؟"
+          }
+        }
+      },
+      {
+        "id": "about",
+        "text": "about",
+        "pronunciation": {
+          "faReading": "اَباوت",
+          "ipa": "/əˈbaʊt/"
+        },
+        "meaning": {
+          "fa": "دربارهٔ",
+          "en": "on the subject of"
+        },
+        "example": {
+          "text": "About twenty minutes, depending on the traffic.",
+          "translation": {
+            "en": "About twenty minutes, depending on the traffic.",
+            "fa": "حدود بیست دقیقه، بسته به ترافیک."
+          }
+        }
+      },
+      {
+        "id": "twenty",
+        "text": "twenty",
+        "pronunciation": {
+          "faReading": "توِنتی",
+          "ipa": "/ˈtwenti/"
+        },
+        "meaning": {
+          "fa": "بیست",
+          "en": "the number 20"
+        },
+        "example": {
+          "text": "About twenty minutes, depending on the traffic.",
+          "translation": {
+            "en": "About twenty minutes, depending on the traffic.",
+            "fa": "حدود بیست دقیقه، بسته به ترافیک."
+          }
+        }
+      },
+      {
+        "id": "minutes",
+        "text": "minutes",
+        "pronunciation": {
+          "faReading": "مینیتس",
+          "ipa": "/ˈmɪnɪts/"
+        },
+        "meaning": {
+          "fa": "دقیقه‌ها",
+          "en": "units of 60 seconds"
+        },
+        "example": {
+          "text": "About twenty minutes, depending on the traffic.",
+          "translation": {
+            "en": "About twenty minutes, depending on the traffic.",
+            "fa": "حدود بیست دقیقه، بسته به ترافیک."
+          }
+        }
+      },
+      {
+        "id": "depending",
+        "text": "depending",
+        "pronunciation": {
+          "faReading": "دیپِندینگ",
+          "ipa": "/dɪˈpendɪŋ/"
+        },
+        "meaning": {
+          "fa": "بسته به",
+          "en": "according to"
+        },
+        "example": {
+          "text": "About twenty minutes, depending on the traffic.",
+          "translation": {
+            "en": "About twenty minutes, depending on the traffic.",
+            "fa": "حدود بیست دقیقه، بسته به ترافیک."
+          }
+        }
+      },
+      {
+        "id": "on",
+        "text": "on",
+        "pronunciation": {
+          "faReading": "آن",
+          "ipa": "/ɑːn/"
+        },
+        "meaning": {
+          "fa": "روی",
+          "en": "touching the top"
+        },
+        "example": {
+          "text": "About twenty minutes, depending on the traffic.",
+          "translation": {
+            "en": "About twenty minutes, depending on the traffic.",
+            "fa": "حدود بیست دقیقه، بسته به ترافیک."
+          }
+        }
+      },
+      {
+        "id": "traffic",
+        "text": "traffic",
+        "pronunciation": {
+          "faReading": "ترَفیک",
+          "ipa": "/ˈtræfɪk/"
+        },
+        "meaning": {
+          "fa": "ترافیک",
+          "en": "cars on the road"
+        },
+        "example": {
+          "text": "About twenty minutes, depending on the traffic.",
+          "translation": {
+            "en": "About twenty minutes, depending on the traffic.",
+            "fa": "حدود بیست دقیقه، بسته به ترافیک."
+          }
+        }
+      },
+      {
+        "id": "this",
+        "text": "this",
+        "pronunciation": {
+          "faReading": "ذیس",
+          "ipa": "/ðɪs/"
+        },
+        "meaning": {
+          "fa": "این",
+          "en": "the one here"
+        },
+        "example": {
+          "text": "Is this the fastest route to the center?",
+          "translation": {
+            "en": "Is this the fastest route to the center?",
+            "fa": "این سریع‌ترین مسیر تا مرکز است؟"
+          }
+        }
+      },
+      {
+        "id": "fastest",
+        "text": "fastest",
+        "pronunciation": {
+          "faReading": "فَستِست",
+          "ipa": "/ˈfæstɪst/"
+        },
+        "meaning": {
+          "fa": "سریع‌ترین",
+          "en": "most fast"
+        },
+        "example": {
+          "text": "Is this the fastest route to the center?",
+          "translation": {
+            "en": "Is this the fastest route to the center?",
+            "fa": "این سریع‌ترین مسیر تا مرکز است؟"
+          }
+        }
+      },
+      {
+        "id": "route",
+        "text": "route",
+        "pronunciation": {
+          "faReading": "روت",
+          "ipa": "/ruːt/"
+        },
+        "meaning": {
+          "fa": "مسیر",
+          "en": "the way you travel"
+        },
+        "example": {
+          "text": "Is this the fastest route to the center?",
+          "translation": {
+            "en": "Is this the fastest route to the center?",
+            "fa": "این سریع‌ترین مسیر تا مرکز است؟"
+          }
+        }
+      },
+      {
+        "id": "yes",
+        "text": "yes",
+        "pronunciation": {
+          "faReading": "یِس",
+          "ipa": "/jes/"
+        },
+        "meaning": {
+          "fa": "بله",
+          "en": "positive answer"
+        },
+        "example": {
+          "text": "Yes, this route avoids the main traffic, so it is usually faster.",
+          "translation": {
+            "en": "Yes, this route avoids the main traffic, so it is usually faster.",
+            "fa": "بله، این مسیر از ترافیک اصلی دوری می‌کند، برای همین معمولاً سریع‌تر است."
+          }
+        }
+      },
+      {
+        "id": "avoids",
+        "text": "avoids",
+        "pronunciation": {
+          "faReading": "اَوویدز",
+          "ipa": "/əˈvɔɪdz/"
+        },
+        "meaning": {
+          "fa": "دوری می‌کند از",
+          "en": "keeps away from"
+        },
+        "example": {
+          "text": "Yes, this route avoids the main traffic, so it is usually faster.",
+          "translation": {
+            "en": "Yes, this route avoids the main traffic, so it is usually faster.",
+            "fa": "بله، این مسیر از ترافیک اصلی دوری می‌کند، برای همین معمولاً سریع‌تر است."
+          }
+        }
+      },
+      {
+        "id": "main",
+        "text": "main",
+        "pronunciation": {
+          "faReading": "مِین",
+          "ipa": "/meɪn/"
+        },
+        "meaning": {
+          "fa": "اصلی",
+          "en": "most important"
+        },
+        "example": {
+          "text": "Yes, this route avoids the main traffic, so it is usually faster.",
+          "translation": {
+            "en": "Yes, this route avoids the main traffic, so it is usually faster.",
+            "fa": "بله، این مسیر از ترافیک اصلی دوری می‌کند، برای همین معمولاً سریع‌تر است."
+          }
+        }
+      },
+      {
+        "id": "so",
+        "text": "so",
+        "pronunciation": {
+          "faReading": "سو",
+          "ipa": "/soʊ/"
+        },
+        "meaning": {
+          "fa": "پس",
+          "en": "therefore"
+        },
+        "example": {
+          "text": "Yes, this route avoids the main traffic, so it is usually faster.",
+          "translation": {
+            "en": "Yes, this route avoids the main traffic, so it is usually faster.",
+            "fa": "بله، این مسیر از ترافیک اصلی دوری می‌کند، برای همین معمولاً سریع‌تر است."
+          }
+        }
+      },
+      {
+        "id": "it",
+        "text": "it",
+        "pronunciation": {
+          "faReading": "اِت",
+          "ipa": "/ɪt/"
+        },
+        "meaning": {
+          "fa": "آن",
+          "en": "a thing"
+        },
+        "example": {
+          "text": "Yes, this route avoids the main traffic, so it is usually faster.",
+          "translation": {
+            "en": "Yes, this route avoids the main traffic, so it is usually faster.",
+            "fa": "بله، این مسیر از ترافیک اصلی دوری می‌کند، برای همین معمولاً سریع‌تر است."
+          }
+        }
+      },
+      {
+        "id": "usually",
+        "text": "usually",
+        "pronunciation": {
+          "faReading": "یوژوآلی",
+          "ipa": "/ˈjuːʒuəli/"
+        },
+        "meaning": {
+          "fa": "معمولاً",
+          "en": "usually; most often"
+        },
+        "example": {
+          "text": "Yes, this route avoids the main traffic, so it is usually faster.",
+          "translation": {
+            "en": "Yes, this route avoids the main traffic, so it is usually faster.",
+            "fa": "بله، این مسیر از ترافیک اصلی دوری می‌کند، برای همین معمولاً سریع‌تر است."
+          }
+        }
+      },
+      {
+        "id": "faster",
+        "text": "faster",
+        "pronunciation": {
+          "faReading": "فَستِر",
+          "ipa": "/ˈfæstər/"
+        },
+        "meaning": {
+          "fa": "سریع‌تر",
+          "en": "more fast"
+        },
+        "example": {
+          "text": "Yes, this route avoids the main traffic, so it is usually faster.",
+          "translation": {
+            "en": "Yes, this route avoids the main traffic, so it is usually faster.",
+            "fa": "بله، این مسیر از ترافیک اصلی دوری می‌کند، برای همین معمولاً سریع‌تر است."
+          }
+        }
+      },
+      {
+        "id": "good",
+        "text": "good",
+        "pronunciation": {
+          "faReading": "گود",
+          "ipa": "/ɡʊd/"
+        },
+        "meaning": {
+          "fa": "خوب",
+          "en": "fine; nice"
+        },
+        "example": {
+          "text": "That is good, I have a meeting in half an hour.",
+          "translation": {
+            "en": "That is good, I have a meeting in half an hour.",
+            "fa": "خوب است، نیم ساعت دیگر جلسه دارم."
+          }
+        }
+      },
+      {
+        "id": "i",
+        "text": "i",
+        "pronunciation": {
+          "faReading": "آی",
+          "ipa": "/aɪ/"
+        },
+        "meaning": {
+          "fa": "من",
+          "en": "the speaker"
+        },
+        "example": {
+          "text": "That is good, I have a meeting in half an hour.",
+          "translation": {
+            "en": "That is good, I have a meeting in half an hour.",
+            "fa": "خوب است، نیم ساعت دیگر جلسه دارم."
+          }
+        }
+      },
+      {
+        "id": "have",
+        "text": "have",
+        "pronunciation": {
+          "faReading": "هَو",
+          "ipa": "/hæv/"
+        },
+        "meaning": {
+          "fa": "داشتن",
+          "en": "own"
+        },
+        "example": {
+          "text": "That is good, I have a meeting in half an hour.",
+          "translation": {
+            "en": "That is good, I have a meeting in half an hour.",
+            "fa": "خوب است، نیم ساعت دیگر جلسه دارم."
+          }
+        }
+      },
+      {
+        "id": "a",
+        "text": "a",
+        "pronunciation": {
+          "faReading": "اَ",
+          "ipa": "/ə/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "one; any"
+        },
+        "example": {
+          "text": "That is good, I have a meeting in half an hour.",
+          "translation": {
+            "en": "That is good, I have a meeting in half an hour.",
+            "fa": "خوب است، نیم ساعت دیگر جلسه دارم."
+          }
+        }
+      },
+      {
+        "id": "meeting",
+        "text": "meeting",
+        "pronunciation": {
+          "faReading": "میتینگ",
+          "ipa": "/ˈmiːtɪŋ/"
+        },
+        "meaning": {
+          "fa": "جلسه",
+          "en": "a planned work meeting"
+        },
+        "example": {
+          "text": "That is good, I have a meeting in half an hour.",
+          "translation": {
+            "en": "That is good, I have a meeting in half an hour.",
+            "fa": "خوب است، نیم ساعت دیگر جلسه دارم."
+          }
+        }
+      },
+      {
+        "id": "half",
+        "text": "half",
+        "pronunciation": {
+          "faReading": "هَف",
+          "ipa": "/hæf/"
+        },
+        "meaning": {
+          "fa": "نیم؛ نصف",
+          "en": "half; one of two equal parts"
+        },
+        "example": {
+          "text": "That is good, I have a meeting in half an hour.",
+          "translation": {
+            "en": "That is good, I have a meeting in half an hour.",
+            "fa": "خوب است، نیم ساعت دیگر جلسه دارم."
+          }
+        }
+      },
+      {
+        "id": "an",
+        "text": "an",
+        "pronunciation": {
+          "faReading": "اَن",
+          "ipa": "/ən/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "one (before a vowel)"
+        },
+        "example": {
+          "text": "That is good, I have a meeting in half an hour.",
+          "translation": {
+            "en": "That is good, I have a meeting in half an hour.",
+            "fa": "خوب است، نیم ساعت دیگر جلسه دارم."
+          }
+        }
+      },
+      {
+        "id": "hour",
+        "text": "hour",
+        "pronunciation": {
+          "faReading": "آوِر",
+          "ipa": "/ˈaʊər/"
+        },
+        "meaning": {
+          "fa": "ساعت",
+          "en": "sixty minutes"
+        },
+        "example": {
+          "text": "That is good, I have a meeting in half an hour.",
+          "translation": {
+            "en": "That is good, I have a meeting in half an hour.",
+            "fa": "خوب است، نیم ساعت دیگر جلسه دارم."
+          }
+        }
+      },
+      {
+        "id": "do",
+        "text": "do",
+        "pronunciation": {
+          "faReading": "دو",
+          "ipa": "/duː/"
+        },
+        "meaning": {
+          "fa": "انجام دادن",
+          "en": "perform an action"
+        },
+        "example": {
+          "text": "Do not worry, we will get there on time, the traffic is light now.",
+          "translation": {
+            "en": "Do not worry, we will get there on time, the traffic is light now.",
+            "fa": "نگران نباشید، به‌موقع می‌رسیم، الان ترافیک سبک است."
+          }
+        }
+      },
+      {
+        "id": "not",
+        "text": "not",
+        "pronunciation": {
+          "faReading": "نات",
+          "ipa": "/nɑːt/"
+        },
+        "meaning": {
+          "fa": "نه",
+          "en": "makes it negative"
+        },
+        "example": {
+          "text": "Do not worry, we will get there on time, the traffic is light now.",
+          "translation": {
+            "en": "Do not worry, we will get there on time, the traffic is light now.",
+            "fa": "نگران نباشید، به‌موقع می‌رسیم، الان ترافیک سبک است."
+          }
+        }
+      },
+      {
+        "id": "worry",
+        "text": "worry",
+        "pronunciation": {
+          "faReading": "وَری",
+          "ipa": "/ˈwɜːri/"
+        },
+        "meaning": {
+          "fa": "نگران بودن",
+          "en": "feel anxious"
+        },
+        "example": {
+          "text": "Do not worry, we will get there on time, the traffic is light now.",
+          "translation": {
+            "en": "Do not worry, we will get there on time, the traffic is light now.",
+            "fa": "نگران نباشید، به‌موقع می‌رسیم، الان ترافیک سبک است."
+          }
+        }
+      },
+      {
+        "id": "we",
+        "text": "we",
+        "pronunciation": {
+          "faReading": "وی",
+          "ipa": "/wiː/"
+        },
+        "meaning": {
+          "fa": "ما",
+          "en": "you and I"
+        },
+        "example": {
+          "text": "Do not worry, we will get there on time, the traffic is light now.",
+          "translation": {
+            "en": "Do not worry, we will get there on time, the traffic is light now.",
+            "fa": "نگران نباشید، به‌موقع می‌رسیم، الان ترافیک سبک است."
+          }
+        }
+      },
+      {
+        "id": "there",
+        "text": "there",
+        "pronunciation": {
+          "faReading": "ذِر",
+          "ipa": "/ðer/"
+        },
+        "meaning": {
+          "fa": "آنجا",
+          "en": "in that place"
+        },
+        "example": {
+          "text": "Do not worry, we will get there on time, the traffic is light now.",
+          "translation": {
+            "en": "Do not worry, we will get there on time, the traffic is light now.",
+            "fa": "نگران نباشید، به‌موقع می‌رسیم، الان ترافیک سبک است."
+          }
+        }
+      },
+      {
+        "id": "time",
+        "text": "time",
+        "pronunciation": {
+          "faReading": "تایم",
+          "ipa": "/taɪm/"
+        },
+        "meaning": {
+          "fa": "وقت",
+          "en": "hours and minutes"
+        },
+        "example": {
+          "text": "Do not worry, we will get there on time, the traffic is light now.",
+          "translation": {
+            "en": "Do not worry, we will get there on time, the traffic is light now.",
+            "fa": "نگران نباشید، به‌موقع می‌رسیم، الان ترافیک سبک است."
+          }
+        }
+      },
+      {
+        "id": "light",
+        "text": "light",
+        "pronunciation": {
+          "faReading": "لایت",
+          "ipa": "/laɪt/"
+        },
+        "meaning": {
+          "fa": "سبک؛ کم (ترافیک)",
+          "en": "not heavy; with few cars"
+        },
+        "example": {
+          "text": "Do not worry, we will get there on time, the traffic is light now.",
+          "translation": {
+            "en": "Do not worry, we will get there on time, the traffic is light now.",
+            "fa": "نگران نباشید، به‌موقع می‌رسیم، الان ترافیک سبک است."
+          }
+        }
+      },
+      {
+        "id": "now",
+        "text": "now",
+        "pronunciation": {
+          "faReading": "ناو",
+          "ipa": "/naʊ/"
+        },
+        "meaning": {
+          "fa": "الان",
+          "en": "at this time"
+        },
+        "example": {
+          "text": "Do not worry, we will get there on time, the traffic is light now.",
+          "translation": {
+            "en": "Do not worry, we will get there on time, the traffic is light now.",
+            "fa": "نگران نباشید، به‌موقع می‌رسیم، الان ترافیک سبک است."
+          }
+        }
+      },
+      {
+        "id": "for",
+        "text": "for",
+        "pronunciation": {
+          "faReading": "فُر",
+          "ipa": "/fɔːr/"
+        },
+        "meaning": {
+          "fa": "برای",
+          "en": "intended for"
+        },
+        "example": {
+          "text": "Thank you for reassuring me, here is the ticket money.",
+          "translation": {
+            "en": "Thank you for reassuring me, here is the ticket money.",
+            "fa": "ممنون که خیالم را راحت کردید، این هم پول بلیت."
+          }
+        }
+      },
+      {
+        "id": "reassuring",
+        "text": "reassuring",
+        "pronunciation": {
+          "faReading": "ری‌اَشورینگ",
+          "ipa": "/ˌriːəˈʃʊrɪŋ/"
+        },
+        "meaning": {
+          "fa": "اطمینان‌بخش",
+          "en": "making you less worried"
+        },
+        "example": {
+          "text": "Thank you for reassuring me, here is the ticket money.",
+          "translation": {
+            "en": "Thank you for reassuring me, here is the ticket money.",
+            "fa": "ممنون که خیالم را راحت کردید، این هم پول بلیت."
+          }
+        }
+      },
+      {
+        "id": "me",
+        "text": "me",
+        "pronunciation": {
+          "faReading": "می",
+          "ipa": "/miː/"
+        },
+        "meaning": {
+          "fa": "به من",
+          "en": "this speaker"
+        },
+        "example": {
+          "text": "Thank you for reassuring me, here is the ticket money.",
+          "translation": {
+            "en": "Thank you for reassuring me, here is the ticket money.",
+            "fa": "ممنون که خیالم را راحت کردید، این هم پول بلیت."
+          }
+        }
+      },
+      {
+        "id": "here",
+        "text": "here",
+        "pronunciation": {
+          "faReading": "هیر",
+          "ipa": "/hɪr/"
+        },
+        "meaning": {
+          "fa": "اینجا",
+          "en": "in this place"
+        },
+        "example": {
+          "text": "Thank you for reassuring me, here is the ticket money.",
+          "translation": {
+            "en": "Thank you for reassuring me, here is the ticket money.",
+            "fa": "ممنون که خیالم را راحت کردید، این هم پول بلیت."
+          }
+        }
+      },
+      {
+        "id": "money",
+        "text": "money",
+        "pronunciation": {
+          "faReading": "مَنی",
+          "ipa": "/ˈmʌni/"
+        },
+        "meaning": {
+          "fa": "پول",
+          "en": "cash"
+        },
+        "example": {
+          "text": "Thank you for reassuring me, here is the ticket money.",
+          "translation": {
+            "en": "Thank you for reassuring me, here is the ticket money.",
+            "fa": "ممنون که خیالم را راحت کردید، این هم پول بلیت."
+          }
+        }
+      },
+      {
+        "id": "are",
+        "text": "are",
+        "pronunciation": {
+          "faReading": "آر",
+          "ipa": "/ɑːr/"
+        },
+        "meaning": {
+          "fa": "هستید/هستند",
+          "en": "you/they are"
+        },
+        "example": {
+          "text": "You are welcome, we have arrived, this is the city center.",
+          "translation": {
+            "en": "You are welcome, we have arrived, this is the city center.",
+            "fa": "خواهش می‌کنم، رسیدیم، اینجا مرکز شهر است."
+          }
+        }
+      },
+      {
+        "id": "welcome",
+        "text": "welcome",
+        "pronunciation": {
+          "faReading": "وِلکِم",
+          "ipa": "/ˈwelkəm/"
+        },
+        "meaning": {
+          "fa": "خواهش می‌کنم",
+          "en": "polite reply to thanks"
+        },
+        "example": {
+          "text": "You are welcome, we have arrived, this is the city center.",
+          "translation": {
+            "en": "You are welcome, we have arrived, this is the city center.",
+            "fa": "خواهش می‌کنم، رسیدیم، اینجا مرکز شهر است."
+          }
+        }
+      },
+      {
+        "id": "arrived",
+        "text": "arrived",
+        "pronunciation": {
+          "faReading": "اَرایوِد",
+          "ipa": "/əˈraɪvd/"
+        },
+        "meaning": {
+          "fa": "رسید",
+          "en": "came to a place"
+        },
+        "example": {
+          "text": "You are welcome, we have arrived, this is the city center.",
+          "translation": {
+            "en": "You are welcome, we have arrived, this is the city center.",
+            "fa": "خواهش می‌کنم، رسیدیم، اینجا مرکز شهر است."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "one-ticket-to",
+        "title": {
+          "en": "One ticket to the city center, please.",
+          "fa": "یک بلیت تا مرکز شهر، لطفاً."
+        },
+        "explanation": {
+          "en": "Number + noun + to + place + please is the shortest polite way to buy a ticket.",
+          "fa": "عدد + اسم + to + مقصد + please کوتاه‌ترین روش مودبانهٔ خرید بلیت است."
+        },
+        "example": {
+          "text": "One ticket to the city center, please.",
+          "translation": {
+            "en": "One ticket to the city center, please.",
+            "fa": "یک بلیت تا مرکز شهر، لطفاً."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'one ticket to …, please' when you board.",
+          "fa": "هنگام سوار شدن از one ticket to …, please استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Buying a ticket",
+              "fa": "خرید بلیت"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "one ticket to the city center , please"
+                },
+                {
+                  "en": "one ticket to + place , please",
+                  "fa": "یک بلیت تا … لطفاً"
+                },
+                {
+                  "en": "Ask for a ticket",
+                  "fa": "درخواست بلیت"
+                }
+              ],
+              [
+                {
+                  "text": "that is one unit , please get in"
+                },
+                {
+                  "en": "That is + price",
+                  "fa": "می‌شود + قیمت"
+                },
+                {
+                  "en": "Give the price",
+                  "fa": "گفتن قیمت"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "how-long-will",
+        "title": {
+          "en": "How long will the trip take?",
+          "fa": "سفر چقدر طول می‌کشد؟"
+        },
+        "explanation": {
+          "en": "How long will + noun + take? asks about the duration of a trip.",
+          "fa": "How long will + اسم + take? مدت سفر را می‌پرسد."
+        },
+        "example": {
+          "text": "Thank you, how long will the trip take?",
+          "translation": {
+            "en": "Thank you, how long will the trip take?",
+            "fa": "ممنون، سفر چقدر طول می‌کشد؟"
+          }
+        },
+        "takeaway": {
+          "en": "Use 'how long will … take?' to ask about travel time.",
+          "fa": "برای پرسیدن زمان سفر از how long will … take? استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Asking travel time",
+              "fa": "پرسیدن زمان سفر"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "how long will the trip take"
+                },
+                {
+                  "en": "How long will + noun + take?",
+                  "fa": "… چقدر طول می‌کشد؟"
+                },
+                {
+                  "en": "Ask duration",
+                  "fa": "پرسیدن مدت"
+                }
+              ],
+              [
+                {
+                  "text": "about twenty minutes"
+                },
+                {
+                  "en": "about + time",
+                  "fa": "حدود + زمان"
+                },
+                {
+                  "en": "Give an estimate",
+                  "fa": "تخمین"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "depending-on",
+        "title": {
+          "en": "About twenty minutes, depending on the traffic.",
+          "fa": "حدود بیست دقیقه، بسته به ترافیک."
+        },
+        "explanation": {
+          "en": "Depending on + noun adds a condition that can change the answer.",
+          "fa": "Depending on + اسم شرطی اضافه می‌کند که می‌تواند پاسخ را تغییر دهد."
+        },
+        "example": {
+          "text": "About twenty minutes, depending on the traffic.",
+          "translation": {
+            "en": "About twenty minutes, depending on the traffic.",
+            "fa": "حدود بیست دقیقه، بسته به ترافیک."
+          }
+        },
+        "takeaway": {
+          "en": "Use '…, depending on …' to show that something can change.",
+          "fa": "برای نشان دادن تغییرپذیری از …, depending on … استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Adding a condition",
+              "fa": "افزودن شرط"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "about twenty minutes , depending on the traffic"
+                },
+                {
+                  "en": "answer , depending on + noun",
+                  "fa": "پاسخ ، بسته به …"
+                },
+                {
+                  "en": "Add a condition",
+                  "fa": "افزودن شرط"
+                }
+              ],
+              [
+                {
+                  "text": "the traffic is light now"
+                },
+                {
+                  "en": "the traffic is + adjective",
+                  "fa": "ترافیک … است"
+                },
+                {
+                  "en": "Describe traffic",
+                  "fa": "توصیف ترافیک"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "the-fastest",
+        "title": {
+          "en": "Is this the fastest route?",
+          "fa": "این سریع‌ترین مسیر است؟"
+        },
+        "explanation": {
+          "en": "The + adjective-est is the superlative: fastest means faster than all other routes.",
+          "fa": "The + صفت-est صفت عالی است: fastest یعنی سریع‌تر از همهٔ مسیرهای دیگر."
+        },
+        "example": {
+          "text": "Is this the fastest route to the center?",
+          "translation": {
+            "en": "Is this the fastest route to the center?",
+            "fa": "این سریع‌ترین مسیر تا مرکز است؟"
+          }
+        },
+        "takeaway": {
+          "en": "Use 'the -est' to compare one thing with all others.",
+          "fa": "برای مقایسهٔ یک چیز با همه از the -est استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Superlatives",
+              "fa": "صفت عالی"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "is this the fastest route to the center"
+                },
+                {
+                  "en": "the + adj-est + noun",
+                  "fa": "…ترین"
+                },
+                {
+                  "en": "Compare with all",
+                  "fa": "مقایسه با همه"
+                }
+              ],
+              [
+                {
+                  "text": "it is usually faster"
+                },
+                {
+                  "en": "adj-er",
+                  "fa": "…تر"
+                },
+                {
+                  "en": "Compare two",
+                  "fa": "مقایسهٔ دو چیز"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "we-will-get-there",
+        "title": {
+          "en": "We will get there on time.",
+          "fa": "به‌موقع می‌رسیم."
+        },
+        "explanation": {
+          "en": "Will + get there is a promise about the future. On time means not late.",
+          "fa": "Will + get there قولی دربارهٔ آینده است. on time یعنی دیر نه."
+        },
+        "example": {
+          "text": "Do not worry, we will get there on time, the traffic is light now.",
+          "translation": {
+            "en": "Do not worry, we will get there on time, the traffic is light now.",
+            "fa": "نگران نباشید، به‌موقع می‌رسیم، الان ترافیک سبک است."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'we will get there on time' to reassure someone.",
+          "fa": "برای اطمینان دادن از we will get there on time استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Promises with will",
+              "fa": "قول با will"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "do not worry , we will get there on time"
+                },
+                {
+                  "en": "Do not worry , we will + verb",
+                  "fa": "نگران نباشید ، … می‌کنیم"
+                },
+                {
+                  "en": "Reassure",
+                  "fa": "اطمینان دادن"
+                }
+              ],
+              [
+                {
+                  "text": "we have arrived"
+                },
+                {
+                  "en": "we have + arrived",
+                  "fa": "رسیدیم"
+                },
+                {
+                  "en": "Say you are there",
+                  "fa": "گفتن رسیدن"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "city-center",
+        "text": "city center",
+        "pronunciation": {
+          "faReading": "سیتی سِنتِر",
+          "ipa": "/ˈsɪti ˈsentər/"
+        },
+        "meaning": {
+          "en": "the middle of the city",
+          "fa": "مرکز شهر"
+        },
+        "context": {
+          "en": "The passenger's destination.",
+          "fa": "مقصد مسافر."
+        },
+        "example": {
+          "text": "One ticket to the city center, please.",
+          "translation": {
+            "en": "One ticket to the city center, please.",
+            "fa": "یک بلیت تا مرکز شهر، لطفاً."
+          }
+        }
+      },
+      {
+        "id": "please-get-in",
+        "text": "please get in",
+        "pronunciation": {
+          "faReading": "پلیز گِت این",
+          "ipa": "/pliːz ɡet ɪn/"
+        },
+        "meaning": {
+          "en": "come into the vehicle",
+          "fa": "لطفاً سوار شوید"
+        },
+        "context": {
+          "en": "The driver invites the passenger in.",
+          "fa": "راننده مسافر را به سوار شدن دعوت می‌کند."
+        },
+        "example": {
+          "text": "Certainly, that is one unit, please get in.",
+          "translation": {
+            "en": "Certainly, that is one unit, please get in.",
+            "fa": "حتماً، می‌شود یک واحد، لطفاً سوار شوید."
+          }
+        }
+      },
+      {
+        "id": "depending-on-the-traffic",
+        "text": "depending on the traffic",
+        "pronunciation": {
+          "faReading": "دیپِندینگ آن ذِ ترَفیک",
+          "ipa": "/dɪˈpendɪŋ ɑːn ðə ˈtræfɪk/"
+        },
+        "meaning": {
+          "en": "it changes with how busy roads are",
+          "fa": "بسته به ترافیک"
+        },
+        "context": {
+          "en": "Why the time is not exact.",
+          "fa": "چرا زمان دقیق نیست."
+        },
+        "example": {
+          "text": "About twenty minutes, depending on the traffic.",
+          "translation": {
+            "en": "About twenty minutes, depending on the traffic.",
+            "fa": "حدود بیست دقیقه، بسته به ترافیک."
+          }
+        }
+      },
+      {
+        "id": "half-an-hour",
+        "text": "half an hour",
+        "pronunciation": {
+          "faReading": "هَف اَن آوِر",
+          "ipa": "/hæf ən ˈaʊər/"
+        },
+        "meaning": {
+          "en": "thirty minutes",
+          "fa": "نیم ساعت"
+        },
+        "context": {
+          "en": "When the passenger's meeting starts.",
+          "fa": "زمان شروع جلسهٔ مسافر."
+        },
+        "example": {
+          "text": "That is good, I have a meeting in half an hour.",
+          "translation": {
+            "en": "That is good, I have a meeting in half an hour.",
+            "fa": "خوب است، نیم ساعت دیگر جلسه دارم."
+          }
+        }
+      },
+      {
+        "id": "on-time",
+        "text": "on time",
+        "pronunciation": {
+          "faReading": "آن تایم",
+          "ipa": "/ɑːn taɪm/"
+        },
+        "meaning": {
+          "en": "not late",
+          "fa": "به‌موقع"
+        },
+        "context": {
+          "en": "The driver's promise.",
+          "fa": "قول راننده."
+        },
+        "example": {
+          "text": "Do not worry, we will get there on time, the traffic is light now.",
+          "translation": {
+            "en": "Do not worry, we will get there on time, the traffic is light now.",
+            "fa": "نگران نباشید، به‌موقع می‌رسیم، الان ترافیک سبک است."
+          }
+        }
+      },
+      {
+        "id": "ticket-money",
+        "text": "ticket money",
+        "pronunciation": {
+          "faReading": "تیکِت مانی",
+          "ipa": "/ˈtɪkɪt ˈmʌni/"
+        },
+        "meaning": {
+          "en": "money for the ticket",
+          "fa": "پول بلیت"
+        },
+        "context": {
+          "en": "The passenger pays.",
+          "fa": "مسافر پول می‌دهد."
+        },
+        "example": {
+          "text": "Thank you for reassuring me, here is the ticket money.",
+          "translation": {
+            "en": "Thank you for reassuring me, here is the ticket money.",
+            "fa": "ممنون که خیالم را راحت کردید، این هم پول بلیت."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "gist-where",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "Where does the passenger want to go?",
+          "fa": "مسافر کجا می‌خواهد برود؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "the city center",
+              "fa": "مرکز شهر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "the airport",
+              "fa": "فرودگاه"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "the university",
+              "fa": "دانشگاه"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "the train station",
+              "fa": "ایستگاه قطار"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "She asks for one ticket to the city center.",
+          "fa": "یک بلیت تا مرکز شهر می‌خواهد."
+        },
+        "evidenceTurnIds": [
+          "t01"
+        ]
+      },
+      {
+        "id": "detail-price",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "How much is the ticket?",
+          "fa": "بلیت چقدر است؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "one unit",
+              "fa": "یک واحد"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "ten units",
+              "fa": "ده واحد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "twenty units",
+              "fa": "بیست واحد"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "free",
+              "fa": "رایگان"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "The driver says it is one unit.",
+          "fa": "راننده می‌گوید یک واحد است."
+        },
+        "evidenceTurnIds": [
+          "t02"
+        ]
+      },
+      {
+        "id": "detail-time",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "How long will the trip take?",
+          "fa": "سفر چقدر طول می‌کشد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "about twenty minutes",
+              "fa": "حدود بیست دقیقه"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "half an hour exactly",
+              "fa": "دقیقاً نیم ساعت"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "two hours",
+              "fa": "دو ساعت"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "five minutes",
+              "fa": "پنج دقیقه"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "About twenty minutes, depending on the traffic.",
+          "fa": "حدود بیست دقیقه، بسته به ترافیک."
+        },
+        "evidenceTurnIds": [
+          "t04"
+        ]
+      },
+      {
+        "id": "detail-route",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "Why is this route usually faster?",
+          "fa": "چرا این مسیر معمولاً سریع‌تر است؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "it avoids the main traffic",
+              "fa": "از ترافیک اصلی دوری می‌کند"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "it is shorter",
+              "fa": "کوتاه‌تر است"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "it has no stops",
+              "fa": "ایستگاه ندارد"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "it is a highway",
+              "fa": "بزرگراه است"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "The route avoids the main traffic.",
+          "fa": "این مسیر از ترافیک اصلی دوری می‌کند."
+        },
+        "evidenceTurnIds": [
+          "t06"
+        ]
+      },
+      {
+        "id": "review-meeting",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "Why is the passenger worried about time?",
+          "fa": "چرا مسافر نگران زمان است؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "she has a meeting in half an hour",
+              "fa": "نیم ساعت دیگر جلسه دارد"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "she has a flight",
+              "fa": "پرواز دارد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "the shop closes",
+              "fa": "مغازه می‌بندد"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "she is hungry",
+              "fa": "گرسنه است"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "She has a meeting in half an hour.",
+          "fa": "نیم ساعت دیگر جلسه دارد."
+        },
+        "evidenceTurnIds": [
+          "t07"
+        ]
+      }
+    ]
+  }
+}

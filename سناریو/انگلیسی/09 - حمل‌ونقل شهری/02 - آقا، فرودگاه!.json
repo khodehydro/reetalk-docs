@@ -1,0 +1,3410 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "en-t09-s02",
+  "categoryId": "city-transport",
+  "targetLanguage": "en",
+  "locale": "en-US",
+  "level": "A1",
+  "title": {
+    "fa": "آقا، فرودگاه!",
+    "en": "To the Airport, Please!"
+  },
+  "objective": {
+    "fa": "گفتن مقصد به راننده تاکسی",
+    "en": "Tell a taxi driver your destination and ask about the fare."
+  },
+  "speakers": [
+    {
+      "id": "traveler",
+      "name": "Traveler",
+      "gender": "woman"
+    },
+    {
+      "id": "driver",
+      "name": "Driver",
+      "gender": "man"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "traveler",
+      "text": "Excuse me, could you take me to the airport, please?",
+      "translation": {
+        "en": "Excuse me, could you take me to the airport, please?",
+        "fa": "ببخشید، ممکن است مرا به فرودگاه ببرید؟"
+      },
+      "tokens": [
+        {
+          "surface": "Excuse",
+          "gloss": {
+            "fa": "ببخشید",
+            "en": "excuse; sorry to interrupt"
+          }
+        },
+        {
+          "surface": "me,",
+          "gloss": {
+            "fa": "به من",
+            "en": "this speaker"
+          }
+        },
+        {
+          "surface": "could",
+          "gloss": {
+            "fa": "می‌توانستید (درخواست مودبانه)",
+            "en": "polite request word"
+          }
+        },
+        {
+          "surface": "you",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "take",
+          "gloss": {
+            "fa": "بردن؛ سوار شدن؛ طول کشیدن",
+            "en": "carry someone; use (a line); need (time)"
+          }
+        },
+        {
+          "surface": "me",
+          "gloss": {
+            "fa": "به من",
+            "en": "this speaker"
+          }
+        },
+        {
+          "surface": "to",
+          "gloss": {
+            "fa": "به",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "airport,",
+          "gloss": {
+            "fa": "فرودگاه",
+            "en": "a place for planes"
+          }
+        },
+        {
+          "surface": "please?",
+          "gloss": {
+            "fa": "لطفاً",
+            "en": "polite word"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "driver",
+      "text": "Of course, the airport is about forty minutes from here.",
+      "translation": {
+        "en": "Of course, the airport is about forty minutes from here.",
+        "fa": "البته، فرودگاه از اینجا حدود چهل دقیقه راه است."
+      },
+      "tokens": [
+        {
+          "surface": "Of",
+          "gloss": {
+            "fa": "از",
+            "en": "belonging to; part of"
+          }
+        },
+        {
+          "surface": "course,",
+          "gloss": {
+            "fa": "مسیر (of course: حتماً)",
+            "en": "of course = surely"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "airport",
+          "gloss": {
+            "fa": "فرودگاه",
+            "en": "a place for planes"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "about",
+          "gloss": {
+            "fa": "دربارهٔ",
+            "en": "on the subject of"
+          }
+        },
+        {
+          "surface": "forty",
+          "gloss": {
+            "fa": "چهل",
+            "en": "the number 40"
+          }
+        },
+        {
+          "surface": "minutes",
+          "gloss": {
+            "fa": "دقیقه‌ها",
+            "en": "units of 60 seconds"
+          }
+        },
+        {
+          "surface": "from",
+          "gloss": {
+            "fa": "از",
+            "en": "starting at"
+          }
+        },
+        {
+          "surface": "here.",
+          "gloss": {
+            "fa": "اینجا",
+            "en": "in this place"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "traveler",
+      "text": "That is fine, how much will the fare be?",
+      "translation": {
+        "en": "That is fine, how much will the fare be?",
+        "fa": "اشکالی ندارد، کرایه چقدر می‌شود؟"
+      },
+      "tokens": [
+        {
+          "surface": "That",
+          "gloss": {
+            "fa": "که؛ آن",
+            "en": "the one mentioned"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "fine,",
+          "gloss": {
+            "fa": "خوب",
+            "en": "good; OK"
+          }
+        },
+        {
+          "surface": "how",
+          "gloss": {
+            "fa": "چقدر، چطور",
+            "en": "in what way"
+          }
+        },
+        {
+          "surface": "much",
+          "gloss": {
+            "fa": "چقدر",
+            "en": "how much; a lot"
+          }
+        },
+        {
+          "surface": "will",
+          "gloss": {
+            "fa": "خواهم",
+            "en": "future word"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "fare",
+          "gloss": {
+            "fa": "کرایه",
+            "en": "the price of a trip"
+          }
+        },
+        {
+          "surface": "be?",
+          "gloss": {
+            "fa": "بودن",
+            "en": "exist; become"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "driver",
+      "text": "The fare is fixed at twenty units, whatever the route.",
+      "translation": {
+        "en": "The fare is fixed at twenty units, whatever the route.",
+        "fa": "کرایه ثابت بیست واحد است، هر مسیری که برویم."
+      },
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "fare",
+          "gloss": {
+            "fa": "کرایه",
+            "en": "the price of a trip"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "fixed",
+          "gloss": {
+            "fa": "ثابت",
+            "en": "not changing"
+          }
+        },
+        {
+          "surface": "at",
+          "gloss": {
+            "fa": "در",
+            "en": "in a place"
+          }
+        },
+        {
+          "surface": "twenty",
+          "gloss": {
+            "fa": "بیست",
+            "en": "the number 20"
+          }
+        },
+        {
+          "surface": "units,",
+          "gloss": {
+            "fa": "واحدها",
+            "en": "money pieces"
+          }
+        },
+        {
+          "surface": "whatever",
+          "gloss": {
+            "fa": "هر … که باشد",
+            "en": "no matter which"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "route.",
+          "gloss": {
+            "fa": "مسیر",
+            "en": "the way you travel"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "traveler",
+      "text": "That is reasonable, can you take the fastest route, I am in a hurry.",
+      "translation": {
+        "en": "That is reasonable, can you take the fastest route, I am in a hurry.",
+        "fa": "منصفانه است، می‌توانید از سریع‌ترین مسیر بروید؟ عجله دارم."
+      },
+      "tokens": [
+        {
+          "surface": "That",
+          "gloss": {
+            "fa": "که؛ آن",
+            "en": "the one mentioned"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "reasonable,",
+          "gloss": {
+            "fa": "منطقی؛ باصرفه",
+            "en": "reasonable; fair"
+          }
+        },
+        {
+          "surface": "can",
+          "gloss": {
+            "fa": "می‌توانم",
+            "en": "be able"
+          }
+        },
+        {
+          "surface": "you",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "take",
+          "gloss": {
+            "fa": "بردن؛ سوار شدن؛ طول کشیدن",
+            "en": "carry someone; use (a line); need (time)"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "fastest",
+          "gloss": {
+            "fa": "سریع‌ترین",
+            "en": "most fast"
+          }
+        },
+        {
+          "surface": "route,",
+          "gloss": {
+            "fa": "مسیر",
+            "en": "the way you travel"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "am",
+          "gloss": {
+            "fa": "هستم",
+            "en": "I am"
+          }
+        },
+        {
+          "surface": "in",
+          "gloss": {
+            "fa": "در",
+            "en": "inside"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "یک",
+            "en": "one; any"
+          }
+        },
+        {
+          "surface": "hurry.",
+          "gloss": {
+            "fa": "عجله",
+            "en": "a need to be fast"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "driver",
+      "text": "Yes, I will, but the airport road can be busy at this hour.",
+      "translation": {
+        "en": "Yes, I will, but the airport road can be busy at this hour.",
+        "fa": "بله، می‌روم، ولی جادهٔ فرودگاه این ساعت ممکن است شلوغ باشد."
+      },
+      "tokens": [
+        {
+          "surface": "Yes,",
+          "gloss": {
+            "fa": "بله",
+            "en": "positive answer"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "will,",
+          "gloss": {
+            "fa": "خواهم",
+            "en": "future word"
+          }
+        },
+        {
+          "surface": "but",
+          "gloss": {
+            "fa": "اما",
+            "en": "yet"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "airport",
+          "gloss": {
+            "fa": "فرودگاه",
+            "en": "a place for planes"
+          }
+        },
+        {
+          "surface": "road",
+          "gloss": {
+            "fa": "جاده؛ خیابان",
+            "en": "a way for cars"
+          }
+        },
+        {
+          "surface": "can",
+          "gloss": {
+            "fa": "می‌توانم",
+            "en": "be able"
+          }
+        },
+        {
+          "surface": "be",
+          "gloss": {
+            "fa": "بودن",
+            "en": "exist; become"
+          }
+        },
+        {
+          "surface": "busy",
+          "gloss": {
+            "fa": "شلوغ",
+            "en": "full of people or cars"
+          }
+        },
+        {
+          "surface": "at",
+          "gloss": {
+            "fa": "در",
+            "en": "in a place"
+          }
+        },
+        {
+          "surface": "this",
+          "gloss": {
+            "fa": "این",
+            "en": "the one here"
+          }
+        },
+        {
+          "surface": "hour.",
+          "gloss": {
+            "fa": "ساعت",
+            "en": "sixty minutes"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "traveler",
+      "text": "Please try your best, I have a flight in an hour and a half.",
+      "translation": {
+        "en": "Please try your best, I have a flight in an hour and a half.",
+        "fa": "لطفاً تمام تلاشتان را بکنید، یک ساعت و نیم دیگر پرواز دارم."
+      },
+      "tokens": [
+        {
+          "surface": "Please",
+          "gloss": {
+            "fa": "لطفاً",
+            "en": "polite word"
+          }
+        },
+        {
+          "surface": "try",
+          "gloss": {
+            "fa": "پرو کردن",
+            "en": "test"
+          }
+        },
+        {
+          "surface": "your",
+          "gloss": {
+            "fa": "مال شما",
+            "en": "belonging to you"
+          }
+        },
+        {
+          "surface": "best,",
+          "gloss": {
+            "fa": "بهترین",
+            "en": "better than all"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "have",
+          "gloss": {
+            "fa": "داشتن",
+            "en": "own"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "یک",
+            "en": "one; any"
+          }
+        },
+        {
+          "surface": "flight",
+          "gloss": {
+            "fa": "پرواز",
+            "en": "a trip by plane"
+          }
+        },
+        {
+          "surface": "in",
+          "gloss": {
+            "fa": "در",
+            "en": "inside"
+          }
+        },
+        {
+          "surface": "an",
+          "gloss": {
+            "fa": "یک",
+            "en": "one (before a vowel)"
+          }
+        },
+        {
+          "surface": "hour",
+          "gloss": {
+            "fa": "ساعت",
+            "en": "sixty minutes"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "یک",
+            "en": "one; any"
+          }
+        },
+        {
+          "surface": "half.",
+          "gloss": {
+            "fa": "نیم؛ نصف",
+            "en": "half; one of two equal parts"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "driver",
+      "text": "I understand, we will leave right away, do you have luggage?",
+      "translation": {
+        "en": "I understand, we will leave right away, do you have luggage?",
+        "fa": "متوجهم، همین الان راه می‌افتیم، بار دارید؟"
+      },
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "understand,",
+          "gloss": {
+            "fa": "می‌فهمم",
+            "en": "know why"
+          }
+        },
+        {
+          "surface": "we",
+          "gloss": {
+            "fa": "ما",
+            "en": "you and I"
+          }
+        },
+        {
+          "surface": "will",
+          "gloss": {
+            "fa": "خواهم",
+            "en": "future word"
+          }
+        },
+        {
+          "surface": "leave",
+          "gloss": {
+            "fa": "حرکت کردن؛ رفتن",
+            "en": "go away"
+          }
+        },
+        {
+          "surface": "right",
+          "gloss": {
+            "fa": "درست",
+            "en": "correct"
+          }
+        },
+        {
+          "surface": "away,",
+          "gloss": {
+            "fa": "دور",
+            "en": "to another place"
+          }
+        },
+        {
+          "surface": "do",
+          "gloss": {
+            "fa": "انجام دادن",
+            "en": "perform an action"
+          }
+        },
+        {
+          "surface": "you",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "have",
+          "gloss": {
+            "fa": "داشتن",
+            "en": "own"
+          }
+        },
+        {
+          "surface": "luggage?",
+          "gloss": {
+            "fa": "چمدان و بار",
+            "en": "bags for travel"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "traveler",
+      "text": "Just this one suitcase, it is in the trunk.",
+      "translation": {
+        "en": "Just this one suitcase, it is in the trunk.",
+        "fa": "فقط همین یک چمدان، در صندوق عقب است."
+      },
+      "tokens": [
+        {
+          "surface": "Just",
+          "gloss": {
+            "fa": "فقط",
+            "en": "only; simply"
+          }
+        },
+        {
+          "surface": "this",
+          "gloss": {
+            "fa": "این",
+            "en": "the one here"
+          }
+        },
+        {
+          "surface": "one",
+          "gloss": {
+            "fa": "یک",
+            "en": "single"
+          }
+        },
+        {
+          "surface": "suitcase,",
+          "gloss": {
+            "fa": "چمدان",
+            "en": "a case for clothes when traveling"
+          }
+        },
+        {
+          "surface": "it",
+          "gloss": {
+            "fa": "آن",
+            "en": "a thing"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "in",
+          "gloss": {
+            "fa": "در",
+            "en": "inside"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "trunk.",
+          "gloss": {
+            "fa": "صندوق عقب",
+            "en": "the back storage of a car"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "driver",
+      "text": "Good, everything is set, we are on our way to the airport.",
+      "translation": {
+        "en": "Good, everything is set, we are on our way to the airport.",
+        "fa": "خوب است، همه‌چیز آماده است، در راه فرودگاه هستیم."
+      },
+      "tokens": [
+        {
+          "surface": "Good,",
+          "gloss": {
+            "fa": "خوب",
+            "en": "fine; nice"
+          }
+        },
+        {
+          "surface": "everything",
+          "gloss": {
+            "fa": "همه‌چیز",
+            "en": "all things"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "set,",
+          "gloss": {
+            "fa": "آماده",
+            "en": "ready (all set)"
+          }
+        },
+        {
+          "surface": "we",
+          "gloss": {
+            "fa": "ما",
+            "en": "you and I"
+          }
+        },
+        {
+          "surface": "are",
+          "gloss": {
+            "fa": "هستید/هستند",
+            "en": "you/they are"
+          }
+        },
+        {
+          "surface": "on",
+          "gloss": {
+            "fa": "روی",
+            "en": "touching the top"
+          }
+        },
+        {
+          "surface": "our",
+          "gloss": {
+            "fa": "مال ما",
+            "en": "belonging to us"
+          }
+        },
+        {
+          "surface": "way",
+          "gloss": {
+            "fa": "روش",
+            "en": "how; path"
+          }
+        },
+        {
+          "surface": "to",
+          "gloss": {
+            "fa": "به",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "airport.",
+          "gloss": {
+            "fa": "فرودگاه",
+            "en": "a place for planes"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "speakerId": "traveler",
+      "text": "Thank you, I really appreciate your help.",
+      "translation": {
+        "en": "Thank you, I really appreciate your help.",
+        "fa": "ممنون، واقعاً از کمکتان سپاسگزارم."
+      },
+      "tokens": [
+        {
+          "surface": "Thank",
+          "gloss": {
+            "fa": "تشکر",
+            "en": "say thanks"
+          }
+        },
+        {
+          "surface": "you,",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "really",
+          "gloss": {
+            "fa": "واقعاً",
+            "en": "really; truly"
+          }
+        },
+        {
+          "surface": "appreciate",
+          "gloss": {
+            "fa": "قدردانی کردن",
+            "en": "be grateful for"
+          }
+        },
+        {
+          "surface": "your",
+          "gloss": {
+            "fa": "مال شما",
+            "en": "belonging to you"
+          }
+        },
+        {
+          "surface": "help.",
+          "gloss": {
+            "fa": "کمک",
+            "en": "assistance"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "speakerId": "driver",
+      "text": "You are welcome, we have arrived at the airport entrance.",
+      "translation": {
+        "en": "You are welcome, we have arrived at the airport entrance.",
+        "fa": "خواهش می‌کنم، به ورودی فرودگاه رسیدیم."
+      },
+      "tokens": [
+        {
+          "surface": "You",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "are",
+          "gloss": {
+            "fa": "هستید/هستند",
+            "en": "you/they are"
+          }
+        },
+        {
+          "surface": "welcome,",
+          "gloss": {
+            "fa": "خواهش می‌کنم",
+            "en": "polite reply to thanks"
+          }
+        },
+        {
+          "surface": "we",
+          "gloss": {
+            "fa": "ما",
+            "en": "you and I"
+          }
+        },
+        {
+          "surface": "have",
+          "gloss": {
+            "fa": "داشتن",
+            "en": "own"
+          }
+        },
+        {
+          "surface": "arrived",
+          "gloss": {
+            "fa": "رسید",
+            "en": "came to a place"
+          }
+        },
+        {
+          "surface": "at",
+          "gloss": {
+            "fa": "در",
+            "en": "in a place"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "airport",
+          "gloss": {
+            "fa": "فرودگاه",
+            "en": "a place for planes"
+          }
+        },
+        {
+          "surface": "entrance.",
+          "gloss": {
+            "fa": "ورودی",
+            "en": "entrance; a way in"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "excuse",
+        "text": "excuse",
+        "pronunciation": {
+          "faReading": "اِکسکیوز",
+          "ipa": "/ɪkˈskjuːz/"
+        },
+        "meaning": {
+          "fa": "ببخشید",
+          "en": "excuse; sorry to interrupt"
+        },
+        "example": {
+          "text": "Excuse me, could you take me to the airport, please?",
+          "translation": {
+            "en": "Excuse me, could you take me to the airport, please?",
+            "fa": "ببخشید، ممکن است مرا به فرودگاه ببرید؟"
+          }
+        }
+      },
+      {
+        "id": "me",
+        "text": "me",
+        "pronunciation": {
+          "faReading": "می",
+          "ipa": "/miː/"
+        },
+        "meaning": {
+          "fa": "به من",
+          "en": "this speaker"
+        },
+        "example": {
+          "text": "Excuse me, could you take me to the airport, please?",
+          "translation": {
+            "en": "Excuse me, could you take me to the airport, please?",
+            "fa": "ببخشید، ممکن است مرا به فرودگاه ببرید؟"
+          }
+        }
+      },
+      {
+        "id": "could",
+        "text": "could",
+        "pronunciation": {
+          "faReading": "کود",
+          "ipa": "/kʊd/"
+        },
+        "meaning": {
+          "fa": "می‌توانستید (درخواست مودبانه)",
+          "en": "polite request word"
+        },
+        "example": {
+          "text": "Excuse me, could you take me to the airport, please?",
+          "translation": {
+            "en": "Excuse me, could you take me to the airport, please?",
+            "fa": "ببخشید، ممکن است مرا به فرودگاه ببرید؟"
+          }
+        }
+      },
+      {
+        "id": "you",
+        "text": "you",
+        "pronunciation": {
+          "faReading": "یو",
+          "ipa": "/juː/"
+        },
+        "meaning": {
+          "fa": "تو/شما",
+          "en": "the listener"
+        },
+        "example": {
+          "text": "Excuse me, could you take me to the airport, please?",
+          "translation": {
+            "en": "Excuse me, could you take me to the airport, please?",
+            "fa": "ببخشید، ممکن است مرا به فرودگاه ببرید؟"
+          }
+        }
+      },
+      {
+        "id": "take",
+        "text": "take",
+        "pronunciation": {
+          "faReading": "تِیک",
+          "ipa": "/teɪk/"
+        },
+        "meaning": {
+          "fa": "بردن؛ سوار شدن؛ طول کشیدن",
+          "en": "carry someone; use (a line); need (time)"
+        },
+        "example": {
+          "text": "Excuse me, could you take me to the airport, please?",
+          "translation": {
+            "en": "Excuse me, could you take me to the airport, please?",
+            "fa": "ببخشید، ممکن است مرا به فرودگاه ببرید؟"
+          }
+        }
+      },
+      {
+        "id": "to",
+        "text": "to",
+        "pronunciation": {
+          "faReading": "تو",
+          "ipa": "/tuː/"
+        },
+        "meaning": {
+          "fa": "به",
+          "en": "toward"
+        },
+        "example": {
+          "text": "Excuse me, could you take me to the airport, please?",
+          "translation": {
+            "en": "Excuse me, could you take me to the airport, please?",
+            "fa": "ببخشید، ممکن است مرا به فرودگاه ببرید؟"
+          }
+        }
+      },
+      {
+        "id": "the",
+        "text": "the",
+        "pronunciation": {
+          "faReading": "ذِ",
+          "ipa": "/ðə/"
+        },
+        "meaning": {
+          "fa": "ذی",
+          "en": "definite article"
+        },
+        "example": {
+          "text": "Excuse me, could you take me to the airport, please?",
+          "translation": {
+            "en": "Excuse me, could you take me to the airport, please?",
+            "fa": "ببخشید، ممکن است مرا به فرودگاه ببرید؟"
+          }
+        }
+      },
+      {
+        "id": "airport",
+        "text": "airport",
+        "pronunciation": {
+          "faReading": "اِرپُرت",
+          "ipa": "/ˈerpɔːrt/"
+        },
+        "meaning": {
+          "fa": "فرودگاه",
+          "en": "a place for planes"
+        },
+        "example": {
+          "text": "Excuse me, could you take me to the airport, please?",
+          "translation": {
+            "en": "Excuse me, could you take me to the airport, please?",
+            "fa": "ببخشید، ممکن است مرا به فرودگاه ببرید؟"
+          }
+        }
+      },
+      {
+        "id": "please",
+        "text": "please",
+        "pronunciation": {
+          "faReading": "پلیز",
+          "ipa": "/pliːz/"
+        },
+        "meaning": {
+          "fa": "لطفاً",
+          "en": "polite word"
+        },
+        "example": {
+          "text": "Excuse me, could you take me to the airport, please?",
+          "translation": {
+            "en": "Excuse me, could you take me to the airport, please?",
+            "fa": "ببخشید، ممکن است مرا به فرودگاه ببرید؟"
+          }
+        }
+      },
+      {
+        "id": "of",
+        "text": "of",
+        "pronunciation": {
+          "faReading": "اَو",
+          "ipa": "/əv/"
+        },
+        "meaning": {
+          "fa": "از",
+          "en": "belonging to; part of"
+        },
+        "example": {
+          "text": "Of course, the airport is about forty minutes from here.",
+          "translation": {
+            "en": "Of course, the airport is about forty minutes from here.",
+            "fa": "البته، فرودگاه از اینجا حدود چهل دقیقه راه است."
+          }
+        }
+      },
+      {
+        "id": "course",
+        "text": "course",
+        "pronunciation": {
+          "faReading": "کُرس",
+          "ipa": "/kɔːrs/"
+        },
+        "meaning": {
+          "fa": "مسیر (of course: حتماً)",
+          "en": "of course = surely"
+        },
+        "example": {
+          "text": "Of course, the airport is about forty minutes from here.",
+          "translation": {
+            "en": "Of course, the airport is about forty minutes from here.",
+            "fa": "البته، فرودگاه از اینجا حدود چهل دقیقه راه است."
+          }
+        }
+      },
+      {
+        "id": "is",
+        "text": "is",
+        "pronunciation": {
+          "faReading": "اِز",
+          "ipa": "/ɪz/"
+        },
+        "meaning": {
+          "fa": "است",
+          "en": "he/she/it is"
+        },
+        "example": {
+          "text": "Of course, the airport is about forty minutes from here.",
+          "translation": {
+            "en": "Of course, the airport is about forty minutes from here.",
+            "fa": "البته، فرودگاه از اینجا حدود چهل دقیقه راه است."
+          }
+        }
+      },
+      {
+        "id": "about",
+        "text": "about",
+        "pronunciation": {
+          "faReading": "اَباوت",
+          "ipa": "/əˈbaʊt/"
+        },
+        "meaning": {
+          "fa": "دربارهٔ",
+          "en": "on the subject of"
+        },
+        "example": {
+          "text": "Of course, the airport is about forty minutes from here.",
+          "translation": {
+            "en": "Of course, the airport is about forty minutes from here.",
+            "fa": "البته، فرودگاه از اینجا حدود چهل دقیقه راه است."
+          }
+        }
+      },
+      {
+        "id": "forty",
+        "text": "forty",
+        "pronunciation": {
+          "faReading": "فُرتی",
+          "ipa": "/ˈfɔːrti/"
+        },
+        "meaning": {
+          "fa": "چهل",
+          "en": "the number 40"
+        },
+        "example": {
+          "text": "Of course, the airport is about forty minutes from here.",
+          "translation": {
+            "en": "Of course, the airport is about forty minutes from here.",
+            "fa": "البته، فرودگاه از اینجا حدود چهل دقیقه راه است."
+          }
+        }
+      },
+      {
+        "id": "minutes",
+        "text": "minutes",
+        "pronunciation": {
+          "faReading": "مینیتس",
+          "ipa": "/ˈmɪnɪts/"
+        },
+        "meaning": {
+          "fa": "دقیقه‌ها",
+          "en": "units of 60 seconds"
+        },
+        "example": {
+          "text": "Of course, the airport is about forty minutes from here.",
+          "translation": {
+            "en": "Of course, the airport is about forty minutes from here.",
+            "fa": "البته، فرودگاه از اینجا حدود چهل دقیقه راه است."
+          }
+        }
+      },
+      {
+        "id": "from",
+        "text": "from",
+        "pronunciation": {
+          "faReading": "فرام",
+          "ipa": "/frʌm/"
+        },
+        "meaning": {
+          "fa": "از",
+          "en": "starting at"
+        },
+        "example": {
+          "text": "Of course, the airport is about forty minutes from here.",
+          "translation": {
+            "en": "Of course, the airport is about forty minutes from here.",
+            "fa": "البته، فرودگاه از اینجا حدود چهل دقیقه راه است."
+          }
+        }
+      },
+      {
+        "id": "here",
+        "text": "here",
+        "pronunciation": {
+          "faReading": "هیر",
+          "ipa": "/hɪr/"
+        },
+        "meaning": {
+          "fa": "اینجا",
+          "en": "in this place"
+        },
+        "example": {
+          "text": "Of course, the airport is about forty minutes from here.",
+          "translation": {
+            "en": "Of course, the airport is about forty minutes from here.",
+            "fa": "البته، فرودگاه از اینجا حدود چهل دقیقه راه است."
+          }
+        }
+      },
+      {
+        "id": "that",
+        "text": "that",
+        "pronunciation": {
+          "faReading": "ذَت",
+          "ipa": "/ðæt/"
+        },
+        "meaning": {
+          "fa": "که؛ آن",
+          "en": "the one mentioned"
+        },
+        "example": {
+          "text": "That is fine, how much will the fare be?",
+          "translation": {
+            "en": "That is fine, how much will the fare be?",
+            "fa": "اشکالی ندارد، کرایه چقدر می‌شود؟"
+          }
+        }
+      },
+      {
+        "id": "fine",
+        "text": "fine",
+        "pronunciation": {
+          "faReading": "فاین",
+          "ipa": "/faɪn/"
+        },
+        "meaning": {
+          "fa": "خوب",
+          "en": "good; OK"
+        },
+        "example": {
+          "text": "That is fine, how much will the fare be?",
+          "translation": {
+            "en": "That is fine, how much will the fare be?",
+            "fa": "اشکالی ندارد، کرایه چقدر می‌شود؟"
+          }
+        }
+      },
+      {
+        "id": "how",
+        "text": "how",
+        "pronunciation": {
+          "faReading": "هاو",
+          "ipa": "/haʊ/"
+        },
+        "meaning": {
+          "fa": "چقدر، چطور",
+          "en": "in what way"
+        },
+        "example": {
+          "text": "That is fine, how much will the fare be?",
+          "translation": {
+            "en": "That is fine, how much will the fare be?",
+            "fa": "اشکالی ندارد، کرایه چقدر می‌شود؟"
+          }
+        }
+      },
+      {
+        "id": "much",
+        "text": "much",
+        "pronunciation": {
+          "faReading": "ماچ",
+          "ipa": "/mʌtʃ/"
+        },
+        "meaning": {
+          "fa": "چقدر",
+          "en": "how much; a lot"
+        },
+        "example": {
+          "text": "That is fine, how much will the fare be?",
+          "translation": {
+            "en": "That is fine, how much will the fare be?",
+            "fa": "اشکالی ندارد، کرایه چقدر می‌شود؟"
+          }
+        }
+      },
+      {
+        "id": "will",
+        "text": "will",
+        "pronunciation": {
+          "faReading": "ویل",
+          "ipa": "/wɪl/"
+        },
+        "meaning": {
+          "fa": "خواهم",
+          "en": "future word"
+        },
+        "example": {
+          "text": "That is fine, how much will the fare be?",
+          "translation": {
+            "en": "That is fine, how much will the fare be?",
+            "fa": "اشکالی ندارد، کرایه چقدر می‌شود؟"
+          }
+        }
+      },
+      {
+        "id": "fare",
+        "text": "fare",
+        "pronunciation": {
+          "faReading": "فِر",
+          "ipa": "/fer/"
+        },
+        "meaning": {
+          "fa": "کرایه",
+          "en": "the price of a trip"
+        },
+        "example": {
+          "text": "That is fine, how much will the fare be?",
+          "translation": {
+            "en": "That is fine, how much will the fare be?",
+            "fa": "اشکالی ندارد، کرایه چقدر می‌شود؟"
+          }
+        }
+      },
+      {
+        "id": "be",
+        "text": "be",
+        "pronunciation": {
+          "faReading": "بی",
+          "ipa": "/biː/"
+        },
+        "meaning": {
+          "fa": "بودن",
+          "en": "exist; become"
+        },
+        "example": {
+          "text": "That is fine, how much will the fare be?",
+          "translation": {
+            "en": "That is fine, how much will the fare be?",
+            "fa": "اشکالی ندارد، کرایه چقدر می‌شود؟"
+          }
+        }
+      },
+      {
+        "id": "fixed",
+        "text": "fixed",
+        "pronunciation": {
+          "faReading": "فیکست",
+          "ipa": "/fɪkst/"
+        },
+        "meaning": {
+          "fa": "ثابت",
+          "en": "not changing"
+        },
+        "example": {
+          "text": "The fare is fixed at twenty units, whatever the route.",
+          "translation": {
+            "en": "The fare is fixed at twenty units, whatever the route.",
+            "fa": "کرایه ثابت بیست واحد است، هر مسیری که برویم."
+          }
+        }
+      },
+      {
+        "id": "at",
+        "text": "at",
+        "pronunciation": {
+          "faReading": "اَت",
+          "ipa": "/æt/"
+        },
+        "meaning": {
+          "fa": "در",
+          "en": "in a place"
+        },
+        "example": {
+          "text": "The fare is fixed at twenty units, whatever the route.",
+          "translation": {
+            "en": "The fare is fixed at twenty units, whatever the route.",
+            "fa": "کرایه ثابت بیست واحد است، هر مسیری که برویم."
+          }
+        }
+      },
+      {
+        "id": "twenty",
+        "text": "twenty",
+        "pronunciation": {
+          "faReading": "توِنتی",
+          "ipa": "/ˈtwenti/"
+        },
+        "meaning": {
+          "fa": "بیست",
+          "en": "the number 20"
+        },
+        "example": {
+          "text": "The fare is fixed at twenty units, whatever the route.",
+          "translation": {
+            "en": "The fare is fixed at twenty units, whatever the route.",
+            "fa": "کرایه ثابت بیست واحد است، هر مسیری که برویم."
+          }
+        }
+      },
+      {
+        "id": "units",
+        "text": "units",
+        "pronunciation": {
+          "faReading": "یونیتس",
+          "ipa": "/ˈjuːnɪts/"
+        },
+        "meaning": {
+          "fa": "واحدها",
+          "en": "money pieces"
+        },
+        "example": {
+          "text": "The fare is fixed at twenty units, whatever the route.",
+          "translation": {
+            "en": "The fare is fixed at twenty units, whatever the route.",
+            "fa": "کرایه ثابت بیست واحد است، هر مسیری که برویم."
+          }
+        }
+      },
+      {
+        "id": "whatever",
+        "text": "whatever",
+        "pronunciation": {
+          "faReading": "واتِوِر",
+          "ipa": "/wʌtˈevər/"
+        },
+        "meaning": {
+          "fa": "هر … که باشد",
+          "en": "no matter which"
+        },
+        "example": {
+          "text": "The fare is fixed at twenty units, whatever the route.",
+          "translation": {
+            "en": "The fare is fixed at twenty units, whatever the route.",
+            "fa": "کرایه ثابت بیست واحد است، هر مسیری که برویم."
+          }
+        }
+      },
+      {
+        "id": "route",
+        "text": "route",
+        "pronunciation": {
+          "faReading": "روت",
+          "ipa": "/ruːt/"
+        },
+        "meaning": {
+          "fa": "مسیر",
+          "en": "the way you travel"
+        },
+        "example": {
+          "text": "The fare is fixed at twenty units, whatever the route.",
+          "translation": {
+            "en": "The fare is fixed at twenty units, whatever the route.",
+            "fa": "کرایه ثابت بیست واحد است، هر مسیری که برویم."
+          }
+        }
+      },
+      {
+        "id": "reasonable",
+        "text": "reasonable",
+        "pronunciation": {
+          "faReading": "ریزنِبِل",
+          "ipa": "/ˈrizənəbl/"
+        },
+        "meaning": {
+          "fa": "منطقی؛ باصرفه",
+          "en": "reasonable; fair"
+        },
+        "example": {
+          "text": "That is reasonable, can you take the fastest route, I am in a hurry.",
+          "translation": {
+            "en": "That is reasonable, can you take the fastest route, I am in a hurry.",
+            "fa": "منصفانه است، می‌توانید از سریع‌ترین مسیر بروید؟ عجله دارم."
+          }
+        }
+      },
+      {
+        "id": "can",
+        "text": "can",
+        "pronunciation": {
+          "faReading": "کَن",
+          "ipa": "/kæn/"
+        },
+        "meaning": {
+          "fa": "می‌توانم",
+          "en": "be able"
+        },
+        "example": {
+          "text": "That is reasonable, can you take the fastest route, I am in a hurry.",
+          "translation": {
+            "en": "That is reasonable, can you take the fastest route, I am in a hurry.",
+            "fa": "منصفانه است، می‌توانید از سریع‌ترین مسیر بروید؟ عجله دارم."
+          }
+        }
+      },
+      {
+        "id": "fastest",
+        "text": "fastest",
+        "pronunciation": {
+          "faReading": "فَستِست",
+          "ipa": "/ˈfæstɪst/"
+        },
+        "meaning": {
+          "fa": "سریع‌ترین",
+          "en": "most fast"
+        },
+        "example": {
+          "text": "That is reasonable, can you take the fastest route, I am in a hurry.",
+          "translation": {
+            "en": "That is reasonable, can you take the fastest route, I am in a hurry.",
+            "fa": "منصفانه است، می‌توانید از سریع‌ترین مسیر بروید؟ عجله دارم."
+          }
+        }
+      },
+      {
+        "id": "i",
+        "text": "i",
+        "pronunciation": {
+          "faReading": "آی",
+          "ipa": "/aɪ/"
+        },
+        "meaning": {
+          "fa": "من",
+          "en": "the speaker"
+        },
+        "example": {
+          "text": "That is reasonable, can you take the fastest route, I am in a hurry.",
+          "translation": {
+            "en": "That is reasonable, can you take the fastest route, I am in a hurry.",
+            "fa": "منصفانه است، می‌توانید از سریع‌ترین مسیر بروید؟ عجله دارم."
+          }
+        }
+      },
+      {
+        "id": "am",
+        "text": "am",
+        "pronunciation": {
+          "faReading": "اَم",
+          "ipa": "/æm/"
+        },
+        "meaning": {
+          "fa": "هستم",
+          "en": "I am"
+        },
+        "example": {
+          "text": "That is reasonable, can you take the fastest route, I am in a hurry.",
+          "translation": {
+            "en": "That is reasonable, can you take the fastest route, I am in a hurry.",
+            "fa": "منصفانه است، می‌توانید از سریع‌ترین مسیر بروید؟ عجله دارم."
+          }
+        }
+      },
+      {
+        "id": "in",
+        "text": "in",
+        "pronunciation": {
+          "faReading": "اِن",
+          "ipa": "/ɪn/"
+        },
+        "meaning": {
+          "fa": "در",
+          "en": "inside"
+        },
+        "example": {
+          "text": "That is reasonable, can you take the fastest route, I am in a hurry.",
+          "translation": {
+            "en": "That is reasonable, can you take the fastest route, I am in a hurry.",
+            "fa": "منصفانه است، می‌توانید از سریع‌ترین مسیر بروید؟ عجله دارم."
+          }
+        }
+      },
+      {
+        "id": "a",
+        "text": "a",
+        "pronunciation": {
+          "faReading": "اَ",
+          "ipa": "/ə/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "one; any"
+        },
+        "example": {
+          "text": "That is reasonable, can you take the fastest route, I am in a hurry.",
+          "translation": {
+            "en": "That is reasonable, can you take the fastest route, I am in a hurry.",
+            "fa": "منصفانه است، می‌توانید از سریع‌ترین مسیر بروید؟ عجله دارم."
+          }
+        }
+      },
+      {
+        "id": "hurry",
+        "text": "hurry",
+        "pronunciation": {
+          "faReading": "هَری",
+          "ipa": "/ˈhɜːri/"
+        },
+        "meaning": {
+          "fa": "عجله",
+          "en": "a need to be fast"
+        },
+        "example": {
+          "text": "That is reasonable, can you take the fastest route, I am in a hurry.",
+          "translation": {
+            "en": "That is reasonable, can you take the fastest route, I am in a hurry.",
+            "fa": "منصفانه است، می‌توانید از سریع‌ترین مسیر بروید؟ عجله دارم."
+          }
+        }
+      },
+      {
+        "id": "yes",
+        "text": "yes",
+        "pronunciation": {
+          "faReading": "یِس",
+          "ipa": "/jes/"
+        },
+        "meaning": {
+          "fa": "بله",
+          "en": "positive answer"
+        },
+        "example": {
+          "text": "Yes, I will, but the airport road can be busy at this hour.",
+          "translation": {
+            "en": "Yes, I will, but the airport road can be busy at this hour.",
+            "fa": "بله، می‌روم، ولی جادهٔ فرودگاه این ساعت ممکن است شلوغ باشد."
+          }
+        }
+      },
+      {
+        "id": "but",
+        "text": "but",
+        "pronunciation": {
+          "faReading": "بَت",
+          "ipa": "/bʌt/"
+        },
+        "meaning": {
+          "fa": "اما",
+          "en": "yet"
+        },
+        "example": {
+          "text": "Yes, I will, but the airport road can be busy at this hour.",
+          "translation": {
+            "en": "Yes, I will, but the airport road can be busy at this hour.",
+            "fa": "بله، می‌روم، ولی جادهٔ فرودگاه این ساعت ممکن است شلوغ باشد."
+          }
+        }
+      },
+      {
+        "id": "road",
+        "text": "road",
+        "pronunciation": {
+          "faReading": "رود",
+          "ipa": "/roʊd/"
+        },
+        "meaning": {
+          "fa": "جاده؛ خیابان",
+          "en": "a way for cars"
+        },
+        "example": {
+          "text": "Yes, I will, but the airport road can be busy at this hour.",
+          "translation": {
+            "en": "Yes, I will, but the airport road can be busy at this hour.",
+            "fa": "بله، می‌روم، ولی جادهٔ فرودگاه این ساعت ممکن است شلوغ باشد."
+          }
+        }
+      },
+      {
+        "id": "busy",
+        "text": "busy",
+        "pronunciation": {
+          "faReading": "بیزی",
+          "ipa": "/ˈbɪzi/"
+        },
+        "meaning": {
+          "fa": "شلوغ",
+          "en": "full of people or cars"
+        },
+        "example": {
+          "text": "Yes, I will, but the airport road can be busy at this hour.",
+          "translation": {
+            "en": "Yes, I will, but the airport road can be busy at this hour.",
+            "fa": "بله، می‌روم، ولی جادهٔ فرودگاه این ساعت ممکن است شلوغ باشد."
+          }
+        }
+      },
+      {
+        "id": "this",
+        "text": "this",
+        "pronunciation": {
+          "faReading": "ذیس",
+          "ipa": "/ðɪs/"
+        },
+        "meaning": {
+          "fa": "این",
+          "en": "the one here"
+        },
+        "example": {
+          "text": "Yes, I will, but the airport road can be busy at this hour.",
+          "translation": {
+            "en": "Yes, I will, but the airport road can be busy at this hour.",
+            "fa": "بله، می‌روم، ولی جادهٔ فرودگاه این ساعت ممکن است شلوغ باشد."
+          }
+        }
+      },
+      {
+        "id": "hour",
+        "text": "hour",
+        "pronunciation": {
+          "faReading": "آوِر",
+          "ipa": "/ˈaʊər/"
+        },
+        "meaning": {
+          "fa": "ساعت",
+          "en": "sixty minutes"
+        },
+        "example": {
+          "text": "Yes, I will, but the airport road can be busy at this hour.",
+          "translation": {
+            "en": "Yes, I will, but the airport road can be busy at this hour.",
+            "fa": "بله، می‌روم، ولی جادهٔ فرودگاه این ساعت ممکن است شلوغ باشد."
+          }
+        }
+      },
+      {
+        "id": "try",
+        "text": "try",
+        "pronunciation": {
+          "faReading": "ترای",
+          "ipa": "/traɪ/"
+        },
+        "meaning": {
+          "fa": "پرو کردن",
+          "en": "test"
+        },
+        "example": {
+          "text": "Please try your best, I have a flight in an hour and a half.",
+          "translation": {
+            "en": "Please try your best, I have a flight in an hour and a half.",
+            "fa": "لطفاً تمام تلاشتان را بکنید، یک ساعت و نیم دیگر پرواز دارم."
+          }
+        }
+      },
+      {
+        "id": "your",
+        "text": "your",
+        "pronunciation": {
+          "faReading": "یور",
+          "ipa": "/jʊr/"
+        },
+        "meaning": {
+          "fa": "مال شما",
+          "en": "belonging to you"
+        },
+        "example": {
+          "text": "Please try your best, I have a flight in an hour and a half.",
+          "translation": {
+            "en": "Please try your best, I have a flight in an hour and a half.",
+            "fa": "لطفاً تمام تلاشتان را بکنید، یک ساعت و نیم دیگر پرواز دارم."
+          }
+        }
+      },
+      {
+        "id": "best",
+        "text": "best",
+        "pronunciation": {
+          "faReading": "بِست",
+          "ipa": "/best/"
+        },
+        "meaning": {
+          "fa": "بهترین",
+          "en": "better than all"
+        },
+        "example": {
+          "text": "Please try your best, I have a flight in an hour and a half.",
+          "translation": {
+            "en": "Please try your best, I have a flight in an hour and a half.",
+            "fa": "لطفاً تمام تلاشتان را بکنید، یک ساعت و نیم دیگر پرواز دارم."
+          }
+        }
+      },
+      {
+        "id": "have",
+        "text": "have",
+        "pronunciation": {
+          "faReading": "هَو",
+          "ipa": "/hæv/"
+        },
+        "meaning": {
+          "fa": "داشتن",
+          "en": "own"
+        },
+        "example": {
+          "text": "Please try your best, I have a flight in an hour and a half.",
+          "translation": {
+            "en": "Please try your best, I have a flight in an hour and a half.",
+            "fa": "لطفاً تمام تلاشتان را بکنید، یک ساعت و نیم دیگر پرواز دارم."
+          }
+        }
+      },
+      {
+        "id": "flight",
+        "text": "flight",
+        "pronunciation": {
+          "faReading": "فلایت",
+          "ipa": "/flaɪt/"
+        },
+        "meaning": {
+          "fa": "پرواز",
+          "en": "a trip by plane"
+        },
+        "example": {
+          "text": "Please try your best, I have a flight in an hour and a half.",
+          "translation": {
+            "en": "Please try your best, I have a flight in an hour and a half.",
+            "fa": "لطفاً تمام تلاشتان را بکنید، یک ساعت و نیم دیگر پرواز دارم."
+          }
+        }
+      },
+      {
+        "id": "an",
+        "text": "an",
+        "pronunciation": {
+          "faReading": "اَن",
+          "ipa": "/ən/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "one (before a vowel)"
+        },
+        "example": {
+          "text": "Please try your best, I have a flight in an hour and a half.",
+          "translation": {
+            "en": "Please try your best, I have a flight in an hour and a half.",
+            "fa": "لطفاً تمام تلاشتان را بکنید، یک ساعت و نیم دیگر پرواز دارم."
+          }
+        }
+      },
+      {
+        "id": "and",
+        "text": "and",
+        "pronunciation": {
+          "faReading": "اَند",
+          "ipa": "/ænd/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "plus; with"
+        },
+        "example": {
+          "text": "Please try your best, I have a flight in an hour and a half.",
+          "translation": {
+            "en": "Please try your best, I have a flight in an hour and a half.",
+            "fa": "لطفاً تمام تلاشتان را بکنید، یک ساعت و نیم دیگر پرواز دارم."
+          }
+        }
+      },
+      {
+        "id": "half",
+        "text": "half",
+        "pronunciation": {
+          "faReading": "هَف",
+          "ipa": "/hæf/"
+        },
+        "meaning": {
+          "fa": "نیم؛ نصف",
+          "en": "half; one of two equal parts"
+        },
+        "example": {
+          "text": "Please try your best, I have a flight in an hour and a half.",
+          "translation": {
+            "en": "Please try your best, I have a flight in an hour and a half.",
+            "fa": "لطفاً تمام تلاشتان را بکنید، یک ساعت و نیم دیگر پرواز دارم."
+          }
+        }
+      },
+      {
+        "id": "understand",
+        "text": "understand",
+        "pronunciation": {
+          "faReading": "اَندِرس‌تَند",
+          "ipa": "/ˌʌndərˈstænd/"
+        },
+        "meaning": {
+          "fa": "می‌فهمم",
+          "en": "know why"
+        },
+        "example": {
+          "text": "I understand, we will leave right away, do you have luggage?",
+          "translation": {
+            "en": "I understand, we will leave right away, do you have luggage?",
+            "fa": "متوجهم، همین الان راه می‌افتیم، بار دارید؟"
+          }
+        }
+      },
+      {
+        "id": "we",
+        "text": "we",
+        "pronunciation": {
+          "faReading": "وی",
+          "ipa": "/wiː/"
+        },
+        "meaning": {
+          "fa": "ما",
+          "en": "you and I"
+        },
+        "example": {
+          "text": "I understand, we will leave right away, do you have luggage?",
+          "translation": {
+            "en": "I understand, we will leave right away, do you have luggage?",
+            "fa": "متوجهم، همین الان راه می‌افتیم، بار دارید؟"
+          }
+        }
+      },
+      {
+        "id": "leave",
+        "text": "leave",
+        "pronunciation": {
+          "faReading": "لیو",
+          "ipa": "/liːv/"
+        },
+        "meaning": {
+          "fa": "حرکت کردن؛ رفتن",
+          "en": "go away"
+        },
+        "example": {
+          "text": "I understand, we will leave right away, do you have luggage?",
+          "translation": {
+            "en": "I understand, we will leave right away, do you have luggage?",
+            "fa": "متوجهم، همین الان راه می‌افتیم، بار دارید؟"
+          }
+        }
+      },
+      {
+        "id": "right",
+        "text": "right",
+        "pronunciation": {
+          "faReading": "رایت",
+          "ipa": "/raɪt/"
+        },
+        "meaning": {
+          "fa": "درست",
+          "en": "correct"
+        },
+        "example": {
+          "text": "I understand, we will leave right away, do you have luggage?",
+          "translation": {
+            "en": "I understand, we will leave right away, do you have luggage?",
+            "fa": "متوجهم، همین الان راه می‌افتیم، بار دارید؟"
+          }
+        }
+      },
+      {
+        "id": "away",
+        "text": "away",
+        "pronunciation": {
+          "faReading": "اَوِی",
+          "ipa": "/əˈweɪ/"
+        },
+        "meaning": {
+          "fa": "دور",
+          "en": "to another place"
+        },
+        "example": {
+          "text": "I understand, we will leave right away, do you have luggage?",
+          "translation": {
+            "en": "I understand, we will leave right away, do you have luggage?",
+            "fa": "متوجهم، همین الان راه می‌افتیم، بار دارید؟"
+          }
+        }
+      },
+      {
+        "id": "do",
+        "text": "do",
+        "pronunciation": {
+          "faReading": "دو",
+          "ipa": "/duː/"
+        },
+        "meaning": {
+          "fa": "انجام دادن",
+          "en": "perform an action"
+        },
+        "example": {
+          "text": "I understand, we will leave right away, do you have luggage?",
+          "translation": {
+            "en": "I understand, we will leave right away, do you have luggage?",
+            "fa": "متوجهم، همین الان راه می‌افتیم، بار دارید؟"
+          }
+        }
+      },
+      {
+        "id": "luggage",
+        "text": "luggage",
+        "pronunciation": {
+          "faReading": "لاگیج",
+          "ipa": "/ˈlʌɡɪdʒ/"
+        },
+        "meaning": {
+          "fa": "چمدان و بار",
+          "en": "bags for travel"
+        },
+        "example": {
+          "text": "I understand, we will leave right away, do you have luggage?",
+          "translation": {
+            "en": "I understand, we will leave right away, do you have luggage?",
+            "fa": "متوجهم، همین الان راه می‌افتیم، بار دارید؟"
+          }
+        }
+      },
+      {
+        "id": "just",
+        "text": "just",
+        "pronunciation": {
+          "faReading": "جَست",
+          "ipa": "/dʒʌst/"
+        },
+        "meaning": {
+          "fa": "فقط",
+          "en": "only; simply"
+        },
+        "example": {
+          "text": "Just this one suitcase, it is in the trunk.",
+          "translation": {
+            "en": "Just this one suitcase, it is in the trunk.",
+            "fa": "فقط همین یک چمدان، در صندوق عقب است."
+          }
+        }
+      },
+      {
+        "id": "one",
+        "text": "one",
+        "pronunciation": {
+          "faReading": "وَن",
+          "ipa": "/wʌn/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "single"
+        },
+        "example": {
+          "text": "Just this one suitcase, it is in the trunk.",
+          "translation": {
+            "en": "Just this one suitcase, it is in the trunk.",
+            "fa": "فقط همین یک چمدان، در صندوق عقب است."
+          }
+        }
+      },
+      {
+        "id": "suitcase",
+        "text": "suitcase",
+        "pronunciation": {
+          "faReading": "سوت‌کِیس",
+          "ipa": "/ˈsuːtkeɪs/"
+        },
+        "meaning": {
+          "fa": "چمدان",
+          "en": "a case for clothes when traveling"
+        },
+        "example": {
+          "text": "Just this one suitcase, it is in the trunk.",
+          "translation": {
+            "en": "Just this one suitcase, it is in the trunk.",
+            "fa": "فقط همین یک چمدان، در صندوق عقب است."
+          }
+        }
+      },
+      {
+        "id": "it",
+        "text": "it",
+        "pronunciation": {
+          "faReading": "اِت",
+          "ipa": "/ɪt/"
+        },
+        "meaning": {
+          "fa": "آن",
+          "en": "a thing"
+        },
+        "example": {
+          "text": "Just this one suitcase, it is in the trunk.",
+          "translation": {
+            "en": "Just this one suitcase, it is in the trunk.",
+            "fa": "فقط همین یک چمدان، در صندوق عقب است."
+          }
+        }
+      },
+      {
+        "id": "trunk",
+        "text": "trunk",
+        "pronunciation": {
+          "faReading": "ترانک",
+          "ipa": "/trʌŋk/"
+        },
+        "meaning": {
+          "fa": "صندوق عقب",
+          "en": "the back storage of a car"
+        },
+        "example": {
+          "text": "Just this one suitcase, it is in the trunk.",
+          "translation": {
+            "en": "Just this one suitcase, it is in the trunk.",
+            "fa": "فقط همین یک چمدان، در صندوق عقب است."
+          }
+        }
+      },
+      {
+        "id": "good",
+        "text": "good",
+        "pronunciation": {
+          "faReading": "گود",
+          "ipa": "/ɡʊd/"
+        },
+        "meaning": {
+          "fa": "خوب",
+          "en": "fine; nice"
+        },
+        "example": {
+          "text": "Good, everything is set, we are on our way to the airport.",
+          "translation": {
+            "en": "Good, everything is set, we are on our way to the airport.",
+            "fa": "خوب است، همه‌چیز آماده است، در راه فرودگاه هستیم."
+          }
+        }
+      },
+      {
+        "id": "everything",
+        "text": "everything",
+        "pronunciation": {
+          "faReading": "اِوری‌ثینگ",
+          "ipa": "/ˈevriθɪŋ/"
+        },
+        "meaning": {
+          "fa": "همه‌چیز",
+          "en": "all things"
+        },
+        "example": {
+          "text": "Good, everything is set, we are on our way to the airport.",
+          "translation": {
+            "en": "Good, everything is set, we are on our way to the airport.",
+            "fa": "خوب است، همه‌چیز آماده است، در راه فرودگاه هستیم."
+          }
+        }
+      },
+      {
+        "id": "set",
+        "text": "set",
+        "pronunciation": {
+          "faReading": "سِت",
+          "ipa": "/set/"
+        },
+        "meaning": {
+          "fa": "آماده",
+          "en": "ready (all set)"
+        },
+        "example": {
+          "text": "Good, everything is set, we are on our way to the airport.",
+          "translation": {
+            "en": "Good, everything is set, we are on our way to the airport.",
+            "fa": "خوب است، همه‌چیز آماده است، در راه فرودگاه هستیم."
+          }
+        }
+      },
+      {
+        "id": "are",
+        "text": "are",
+        "pronunciation": {
+          "faReading": "آر",
+          "ipa": "/ɑːr/"
+        },
+        "meaning": {
+          "fa": "هستید/هستند",
+          "en": "you/they are"
+        },
+        "example": {
+          "text": "Good, everything is set, we are on our way to the airport.",
+          "translation": {
+            "en": "Good, everything is set, we are on our way to the airport.",
+            "fa": "خوب است، همه‌چیز آماده است، در راه فرودگاه هستیم."
+          }
+        }
+      },
+      {
+        "id": "on",
+        "text": "on",
+        "pronunciation": {
+          "faReading": "آن",
+          "ipa": "/ɑːn/"
+        },
+        "meaning": {
+          "fa": "روی",
+          "en": "touching the top"
+        },
+        "example": {
+          "text": "Good, everything is set, we are on our way to the airport.",
+          "translation": {
+            "en": "Good, everything is set, we are on our way to the airport.",
+            "fa": "خوب است، همه‌چیز آماده است، در راه فرودگاه هستیم."
+          }
+        }
+      },
+      {
+        "id": "our",
+        "text": "our",
+        "pronunciation": {
+          "faReading": "آوِر",
+          "ipa": "/ˈaʊər/"
+        },
+        "meaning": {
+          "fa": "مال ما",
+          "en": "belonging to us"
+        },
+        "example": {
+          "text": "Good, everything is set, we are on our way to the airport.",
+          "translation": {
+            "en": "Good, everything is set, we are on our way to the airport.",
+            "fa": "خوب است، همه‌چیز آماده است، در راه فرودگاه هستیم."
+          }
+        }
+      },
+      {
+        "id": "way",
+        "text": "way",
+        "pronunciation": {
+          "faReading": "وِی",
+          "ipa": "/weɪ/"
+        },
+        "meaning": {
+          "fa": "روش",
+          "en": "how; path"
+        },
+        "example": {
+          "text": "Good, everything is set, we are on our way to the airport.",
+          "translation": {
+            "en": "Good, everything is set, we are on our way to the airport.",
+            "fa": "خوب است، همه‌چیز آماده است، در راه فرودگاه هستیم."
+          }
+        }
+      },
+      {
+        "id": "thank",
+        "text": "thank",
+        "pronunciation": {
+          "faReading": "ثَنک",
+          "ipa": "/θæŋk/"
+        },
+        "meaning": {
+          "fa": "تشکر",
+          "en": "say thanks"
+        },
+        "example": {
+          "text": "Thank you, I really appreciate your help.",
+          "translation": {
+            "en": "Thank you, I really appreciate your help.",
+            "fa": "ممنون، واقعاً از کمکتان سپاسگزارم."
+          }
+        }
+      },
+      {
+        "id": "really",
+        "text": "really",
+        "pronunciation": {
+          "faReading": "ریلی",
+          "ipa": "/ˈrɪli/"
+        },
+        "meaning": {
+          "fa": "واقعاً",
+          "en": "really; truly"
+        },
+        "example": {
+          "text": "Thank you, I really appreciate your help.",
+          "translation": {
+            "en": "Thank you, I really appreciate your help.",
+            "fa": "ممنون، واقعاً از کمکتان سپاسگزارم."
+          }
+        }
+      },
+      {
+        "id": "appreciate",
+        "text": "appreciate",
+        "pronunciation": {
+          "faReading": "اَپری‌شیهِیت",
+          "ipa": "/əˈpriːʃieɪt/"
+        },
+        "meaning": {
+          "fa": "قدردانی کردن",
+          "en": "be grateful for"
+        },
+        "example": {
+          "text": "Thank you, I really appreciate your help.",
+          "translation": {
+            "en": "Thank you, I really appreciate your help.",
+            "fa": "ممنون، واقعاً از کمکتان سپاسگزارم."
+          }
+        }
+      },
+      {
+        "id": "help",
+        "text": "help",
+        "pronunciation": {
+          "faReading": "هِلپ",
+          "ipa": "/help/"
+        },
+        "meaning": {
+          "fa": "کمک",
+          "en": "assistance"
+        },
+        "example": {
+          "text": "Thank you, I really appreciate your help.",
+          "translation": {
+            "en": "Thank you, I really appreciate your help.",
+            "fa": "ممنون، واقعاً از کمکتان سپاسگزارم."
+          }
+        }
+      },
+      {
+        "id": "welcome",
+        "text": "welcome",
+        "pronunciation": {
+          "faReading": "وِلکِم",
+          "ipa": "/ˈwelkəm/"
+        },
+        "meaning": {
+          "fa": "خواهش می‌کنم",
+          "en": "polite reply to thanks"
+        },
+        "example": {
+          "text": "You are welcome, we have arrived at the airport entrance.",
+          "translation": {
+            "en": "You are welcome, we have arrived at the airport entrance.",
+            "fa": "خواهش می‌کنم، به ورودی فرودگاه رسیدیم."
+          }
+        }
+      },
+      {
+        "id": "arrived",
+        "text": "arrived",
+        "pronunciation": {
+          "faReading": "اَرایوِد",
+          "ipa": "/əˈraɪvd/"
+        },
+        "meaning": {
+          "fa": "رسید",
+          "en": "came to a place"
+        },
+        "example": {
+          "text": "You are welcome, we have arrived at the airport entrance.",
+          "translation": {
+            "en": "You are welcome, we have arrived at the airport entrance.",
+            "fa": "خواهش می‌کنم، به ورودی فرودگاه رسیدیم."
+          }
+        }
+      },
+      {
+        "id": "entrance",
+        "text": "entrance",
+        "pronunciation": {
+          "faReading": "اِنتْرَنس",
+          "ipa": "/ˈɛntrəns/"
+        },
+        "meaning": {
+          "fa": "ورودی",
+          "en": "entrance; a way in"
+        },
+        "example": {
+          "text": "You are welcome, we have arrived at the airport entrance.",
+          "translation": {
+            "en": "You are welcome, we have arrived at the airport entrance.",
+            "fa": "خواهش می‌کنم، به ورودی فرودگاه رسیدیم."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "could-you-take-me",
+        "title": {
+          "en": "Could you take me to the airport, please?",
+          "fa": "ممکن است مرا به فرودگاه ببرید؟"
+        },
+        "explanation": {
+          "en": "Could you + verb + please? is a polite request. Take + person + to + place means drive someone there.",
+          "fa": "Could you + فعل + please? درخواست مودبانه است. take + شخص + to + مکان یعنی کسی را به جایی بردن."
+        },
+        "example": {
+          "text": "Excuse me, could you take me to the airport, please?",
+          "translation": {
+            "en": "Excuse me, could you take me to the airport, please?",
+            "fa": "ببخشید، ممکن است مرا به فرودگاه ببرید؟"
+          }
+        },
+        "takeaway": {
+          "en": "Use 'could you take me to …?' to give a taxi your destination.",
+          "fa": "برای گفتن مقصد به تاکسی از could you take me to …? استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Polite requests",
+              "fa": "درخواست مودبانه"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "excuse me , could you take me to the airport , please"
+                },
+                {
+                  "en": "Could you take me to + place?",
+                  "fa": "ممکن است مرا به … ببرید؟"
+                },
+                {
+                  "en": "Give the destination",
+                  "fa": "گفتن مقصد"
+                }
+              ],
+              [
+                {
+                  "text": "of course"
+                },
+                {
+                  "en": "Of course",
+                  "fa": "البته"
+                },
+                {
+                  "en": "Agree",
+                  "fa": "موافقت"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "how-much-will-the-fare",
+        "title": {
+          "en": "How much will the fare be?",
+          "fa": "کرایه چقدر می‌شود؟"
+        },
+        "explanation": {
+          "en": "How much will + noun + be? asks the future cost of a service.",
+          "fa": "How much will + اسم + be? هزینهٔ آیندهٔ یک خدمت را می‌پرسد."
+        },
+        "example": {
+          "text": "That is fine, how much will the fare be?",
+          "translation": {
+            "en": "That is fine, how much will the fare be?",
+            "fa": "اشکالی ندارد، کرایه چقدر می‌شود؟"
+          }
+        },
+        "takeaway": {
+          "en": "Use 'how much will the fare be?' before a taxi trip.",
+          "fa": "پیش از سفر با تاکسی از how much will the fare be? استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Asking the price",
+              "fa": "پرسیدن قیمت"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "how much will the fare be"
+                },
+                {
+                  "en": "How much will + noun + be?",
+                  "fa": "… چقدر می‌شود؟"
+                },
+                {
+                  "en": "Ask the cost",
+                  "fa": "پرسیدن هزینه"
+                }
+              ],
+              [
+                {
+                  "text": "the fare is fixed at twenty units"
+                },
+                {
+                  "en": "be fixed at + amount",
+                  "fa": "ثابت … است"
+                },
+                {
+                  "en": "Give a fixed price",
+                  "fa": "گفتن قیمت ثابت"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "whatever-the-route",
+        "title": {
+          "en": "whatever the route",
+          "fa": "هر مسیری که باشد"
+        },
+        "explanation": {
+          "en": "Whatever + noun means 'no matter which'. The price does not change with the route.",
+          "fa": "Whatever + اسم یعنی «هرچه باشد». قیمت با مسیر تغییر نمی‌کند."
+        },
+        "example": {
+          "text": "The fare is fixed at twenty units, whatever the route.",
+          "translation": {
+            "en": "The fare is fixed at twenty units, whatever the route.",
+            "fa": "کرایه ثابت بیست واحد است، هر مسیری که برویم."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'whatever the …' to say something does not change.",
+          "fa": "برای گفتن تغییرنکردن چیزی از whatever the … استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "No matter which",
+              "fa": "هرچه باشد"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "the fare is fixed at twenty units , whatever the route"
+                },
+                {
+                  "en": "statement , whatever + the + noun",
+                  "fa": "… ، هر … که باشد"
+                },
+                {
+                  "en": "Show no change",
+                  "fa": "نشان دادن عدم تغییر"
+                }
+              ],
+              [
+                {
+                  "text": "that is reasonable"
+                },
+                {
+                  "en": "That is + adjective",
+                  "fa": "… است"
+                },
+                {
+                  "en": "React",
+                  "fa": "واکنش"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "in-a-hurry",
+        "title": {
+          "en": "I am in a hurry.",
+          "fa": "عجله دارم."
+        },
+        "explanation": {
+          "en": "Be in a hurry means you need to be fast. It explains a request for the fastest route.",
+          "fa": "Be in a hurry یعنی باید سریع باشی؛ دلیل درخواست سریع‌ترین مسیر را توضیح می‌دهد."
+        },
+        "example": {
+          "text": "That is reasonable, can you take the fastest route, I am in a hurry.",
+          "translation": {
+            "en": "That is reasonable, can you take the fastest route, I am in a hurry.",
+            "fa": "منصفانه است، می‌توانید از سریع‌ترین مسیر بروید؟ عجله دارم."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'I am in a hurry' to explain urgency.",
+          "fa": "برای توضیح فوریت از I am in a hurry استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Explaining urgency",
+              "fa": "توضیح فوریت"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "can you take the fastest route , i am in a hurry"
+                },
+                {
+                  "en": "request , I am in a hurry",
+                  "fa": "درخواست ، عجله دارم"
+                },
+                {
+                  "en": "Explain why",
+                  "fa": "توضیح چرایی"
+                }
+              ],
+              [
+                {
+                  "text": "i have a flight in an hour and a half"
+                },
+                {
+                  "en": "I have + noun + in + time",
+                  "fa": "… دیگر … دارم"
+                },
+                {
+                  "en": "Give the deadline",
+                  "fa": "گفتن مهلت"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "can-be-busy",
+        "title": {
+          "en": "The airport road can be busy at this hour.",
+          "fa": "جادهٔ فرودگاه این ساعت ممکن است شلوغ باشد."
+        },
+        "explanation": {
+          "en": "Can be + adjective describes something that is sometimes true.",
+          "fa": "Can be + صفت چیزی را توصیف می‌کند که گاهی درست است."
+        },
+        "example": {
+          "text": "Yes, I will, but the airport road can be busy at this hour.",
+          "translation": {
+            "en": "Yes, I will, but the airport road can be busy at this hour.",
+            "fa": "بله، می‌روم، ولی جادهٔ فرودگاه این ساعت ممکن است شلوغ باشد."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'can be + adjective' for possible situations.",
+          "fa": "برای وضعیت‌های ممکن از can be + صفت استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Possibility with can",
+              "fa": "امکان با can"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "the airport road can be busy at this hour"
+                },
+                {
+                  "en": "X can be + adjective",
+                  "fa": "X ممکن است … باشد"
+                },
+                {
+                  "en": "Warn",
+                  "fa": "هشدار"
+                }
+              ],
+              [
+                {
+                  "text": "yes , i will , but …"
+                },
+                {
+                  "en": "I will , but + warning",
+                  "fa": "بله ، اما …"
+                },
+                {
+                  "en": "Agree with a warning",
+                  "fa": "موافقت با هشدار"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "we-are-on-our-way",
+        "title": {
+          "en": "We are on our way to the airport.",
+          "fa": "در راه فرودگاه هستیم."
+        },
+        "explanation": {
+          "en": "Be on one's way to + place means the trip has started.",
+          "fa": "Be on one's way to + مکان یعنی سفر شروع شده است."
+        },
+        "example": {
+          "text": "Good, everything is set, we are on our way to the airport.",
+          "translation": {
+            "en": "Good, everything is set, we are on our way to the airport.",
+            "fa": "خوب است، همه‌چیز آماده است، در راه فرودگاه هستیم."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'we are on our way to …' to say you have left.",
+          "fa": "برای گفتن اینکه راه افتاده‌اید از we are on our way to … استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Trip in progress",
+              "fa": "سفر در جریان"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "everything is set , we are on our way to the airport"
+                },
+                {
+                  "en": "be + on our way + to + place",
+                  "fa": "در راه … بودن"
+                },
+                {
+                  "en": "Report progress",
+                  "fa": "گزارش پیشرفت"
+                }
+              ],
+              [
+                {
+                  "text": "we have arrived at the airport entrance"
+                },
+                {
+                  "en": "have arrived at + place",
+                  "fa": "به … رسیدیم"
+                },
+                {
+                  "en": "Report arrival",
+                  "fa": "گزارش رسیدن"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "take-me-to-the-airport",
+        "text": "take me to the airport",
+        "pronunciation": {
+          "faReading": "تِیک می تو ذی اِرپُرت",
+          "ipa": "/teɪk miː tuː ði ˈerpɔːrt/"
+        },
+        "meaning": {
+          "en": "drive me to the airport",
+          "fa": "مرا به فرودگاه ببرید"
+        },
+        "context": {
+          "en": "The traveler's request.",
+          "fa": "درخواست مسافر."
+        },
+        "example": {
+          "text": "Excuse me, could you take me to the airport, please?",
+          "translation": {
+            "en": "Excuse me, could you take me to the airport, please?",
+            "fa": "ببخشید، ممکن است مرا به فرودگاه ببرید؟"
+          }
+        }
+      },
+      {
+        "id": "fixed-fare",
+        "text": "fixed at twenty units",
+        "pronunciation": {
+          "faReading": "فیکست اَت توِنتی یونیتس",
+          "ipa": "/fɪkst æt ˈtwenti ˈjuːnɪts/"
+        },
+        "meaning": {
+          "en": "always twenty units",
+          "fa": "ثابت بیست واحد"
+        },
+        "context": {
+          "en": "The airport fare.",
+          "fa": "کرایهٔ فرودگاه."
+        },
+        "example": {
+          "text": "The fare is fixed at twenty units, whatever the route.",
+          "translation": {
+            "en": "The fare is fixed at twenty units, whatever the route.",
+            "fa": "کرایه ثابت بیست واحد است، هر مسیری که برویم."
+          }
+        }
+      },
+      {
+        "id": "in-a-hurry",
+        "text": "in a hurry",
+        "pronunciation": {
+          "faReading": "این اِ هَری",
+          "ipa": "/ɪn ə ˈhɜːri/"
+        },
+        "meaning": {
+          "en": "needing to be fast",
+          "fa": "عجله دارم"
+        },
+        "context": {
+          "en": "Why the traveler wants speed.",
+          "fa": "چرا مسافر سرعت می‌خواهد."
+        },
+        "example": {
+          "text": "That is reasonable, can you take the fastest route, I am in a hurry.",
+          "translation": {
+            "en": "That is reasonable, can you take the fastest route, I am in a hurry.",
+            "fa": "منصفانه است، می‌توانید از سریع‌ترین مسیر بروید؟ عجله دارم."
+          }
+        }
+      },
+      {
+        "id": "at-this-hour",
+        "text": "at this hour",
+        "pronunciation": {
+          "faReading": "اَت ذیس آوِر",
+          "ipa": "/æt ðɪs ˈaʊər/"
+        },
+        "meaning": {
+          "en": "at this time of day",
+          "fa": "این ساعت"
+        },
+        "context": {
+          "en": "When the road is busy.",
+          "fa": "زمانی که جاده شلوغ است."
+        },
+        "example": {
+          "text": "Yes, I will, but the airport road can be busy at this hour.",
+          "translation": {
+            "en": "Yes, I will, but the airport road can be busy at this hour.",
+            "fa": "بله، می‌روم، ولی جادهٔ فرودگاه این ساعت ممکن است شلوغ باشد."
+          }
+        }
+      },
+      {
+        "id": "an-hour-and-a-half",
+        "text": "an hour and a half",
+        "pronunciation": {
+          "faReading": "اَن آوِر اَند اِ هَف",
+          "ipa": "/ən ˈaʊər ənd ə hæf/"
+        },
+        "meaning": {
+          "en": "ninety minutes",
+          "fa": "یک ساعت و نیم"
+        },
+        "context": {
+          "en": "Time until the flight.",
+          "fa": "زمان تا پرواز."
+        },
+        "example": {
+          "text": "Please try your best, I have a flight in an hour and a half.",
+          "translation": {
+            "en": "Please try your best, I have a flight in an hour and a half.",
+            "fa": "لطفاً تمام تلاشتان را بکنید، یک ساعت و نیم دیگر پرواز دارم."
+          }
+        }
+      },
+      {
+        "id": "in-the-trunk",
+        "text": "in the trunk",
+        "pronunciation": {
+          "faReading": "این ذِ ترانک",
+          "ipa": "/ɪn ðə trʌŋk/"
+        },
+        "meaning": {
+          "en": "in the back storage of the car",
+          "fa": "در صندوق عقب"
+        },
+        "context": {
+          "en": "Where the suitcase is.",
+          "fa": "جای چمدان."
+        },
+        "example": {
+          "text": "Just this one suitcase, it is in the trunk.",
+          "translation": {
+            "en": "Just this one suitcase, it is in the trunk.",
+            "fa": "فقط همین یک چمدان، در صندوق عقب است."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "gist-destination",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "Where is the traveler going?",
+          "fa": "مسافر کجا می‌رود؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "the airport",
+              "fa": "فرودگاه"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "the city center",
+              "fa": "مرکز شهر"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "a hotel",
+              "fa": "هتل"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "the train station",
+              "fa": "ایستگاه قطار"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "She asks to be taken to the airport.",
+          "fa": "می‌خواهد به فرودگاه برده شود."
+        },
+        "evidenceTurnIds": [
+          "t01"
+        ]
+      },
+      {
+        "id": "detail-distance",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "How far is the airport?",
+          "fa": "فرودگاه چقدر فاصله دارد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "about forty minutes",
+              "fa": "حدود چهل دقیقه"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "about four hours",
+              "fa": "حدود چهار ساعت"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "ten minutes",
+              "fa": "ده دقیقه"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "two hours",
+              "fa": "دو ساعت"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "The airport is about forty minutes away.",
+          "fa": "فرودگاه حدود چهل دقیقه فاصله دارد."
+        },
+        "evidenceTurnIds": [
+          "t02"
+        ]
+      },
+      {
+        "id": "detail-fare",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "What is the fare?",
+          "fa": "کرایه چقدر است؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "fixed at twenty units",
+              "fa": "ثابت بیست واحد"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "it depends on the route",
+              "fa": "به مسیر بستگی دارد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "forty units",
+              "fa": "چهل واحد"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "one unit",
+              "fa": "یک واحد"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "The fare is fixed at twenty units, whatever the route.",
+          "fa": "کرایه ثابت بیست واحد است، هر مسیری باشد."
+        },
+        "evidenceTurnIds": [
+          "t04"
+        ]
+      },
+      {
+        "id": "detail-flight",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "When is the traveler's flight?",
+          "fa": "پرواز مسافر کی است؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "in an hour and a half",
+              "fa": "یک ساعت و نیم دیگر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "tomorrow",
+              "fa": "فردا"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "in ten minutes",
+              "fa": "ده دقیقه دیگر"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "in five hours",
+              "fa": "پنج ساعت دیگر"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "She has a flight in an hour and a half.",
+          "fa": "یک ساعت و نیم دیگر پرواز دارد."
+        },
+        "evidenceTurnIds": [
+          "t07"
+        ]
+      },
+      {
+        "id": "detail-luggage",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "What luggage does she have?",
+          "fa": "چه باری همراه دارد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "one suitcase in the trunk",
+              "fa": "یک چمدان در صندوق عقب"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "three bags",
+              "fa": "سه کیف"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "no luggage",
+              "fa": "بدون بار"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "a bicycle",
+              "fa": "یک دوچرخه"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "Just one suitcase, in the trunk.",
+          "fa": "فقط یک چمدان، در صندوق عقب."
+        },
+        "evidenceTurnIds": [
+          "t09"
+        ]
+      },
+      {
+        "id": "review-warning",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "What does the driver warn about?",
+          "fa": "راننده دربارهٔ چه هشدار می‌دهد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "the airport road can be busy",
+              "fa": "جادهٔ فرودگاه ممکن است شلوغ باشد"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "the fare may rise",
+              "fa": "کرایه ممکن است بالا برود"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "the car is old",
+              "fa": "ماشین قدیمی است"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "the airport is closed",
+              "fa": "فرودگاه بسته است"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "The airport road can be busy at this hour.",
+          "fa": "جادهٔ فرودگاه این ساعت ممکن است شلوغ باشد."
+        },
+        "evidenceTurnIds": [
+          "t06"
+        ]
+      }
+    ]
+  }
+}
