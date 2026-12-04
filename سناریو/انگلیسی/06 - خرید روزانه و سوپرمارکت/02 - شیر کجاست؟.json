@@ -1,0 +1,2883 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "en-t06-s02",
+  "categoryId": "grocery-and-daily-shopping",
+  "targetLanguage": "en",
+  "locale": "en-US",
+  "level": "A1",
+  "title": {
+    "fa": "شیر کجاست؟",
+    "en": "Where Can I Find the Milk?"
+  },
+  "objective": {
+    "fa": "پیدا کردن شیر در سوپرمارکت، مقایسهٔ شیر تازه و بسته‌بندی و پرسیدن قیمت.",
+    "en": "Find milk in the supermarket, compare fresh and packaged, ask the price."
+  },
+  "speakers": [
+    {
+      "id": "nima",
+      "name": "Nima",
+      "gender": "man"
+    },
+    {
+      "id": "employee",
+      "name": "Employee",
+      "gender": "woman"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "nima",
+      "text": "Excuse me, where can I find the milk in this supermarket?",
+      "translation": {
+        "en": "Excuse me, where can I find the milk in this supermarket?",
+        "fa": "ببخشید، کجا می‌توانم شیر را در این سوپرمارکت پیدا کنم؟"
+      },
+      "tokens": [
+        {
+          "surface": "Excuse",
+          "gloss": {
+            "fa": "ببخشید",
+            "en": "excuse; sorry to interrupt"
+          }
+        },
+        {
+          "surface": "me,",
+          "gloss": {
+            "fa": "مرا",
+            "en": "me; the speaker object"
+          }
+        },
+        {
+          "surface": "where",
+          "gloss": {
+            "fa": "کجا",
+            "en": "where; at what place"
+          }
+        },
+        {
+          "surface": "can",
+          "gloss": {
+            "fa": "می‌تواند",
+            "en": "can; able to"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "I; the speaker"
+          }
+        },
+        {
+          "surface": "find",
+          "gloss": {
+            "fa": "پیدا کردن",
+            "en": "find; to locate"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ی؛ آن",
+            "en": "the; a specific one"
+          }
+        },
+        {
+          "surface": "milk",
+          "gloss": {
+            "fa": "شیر",
+            "en": "milk; a dairy drink"
+          }
+        },
+        {
+          "surface": "in",
+          "gloss": {
+            "fa": "در",
+            "en": "in; inside"
+          }
+        },
+        {
+          "surface": "this",
+          "gloss": {
+            "fa": "این",
+            "en": "this; a near thing"
+          }
+        },
+        {
+          "surface": "supermarket?",
+          "gloss": {
+            "fa": "سوپرمارکت",
+            "en": "supermarket; a big shop"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "employee",
+      "text": "Milk is in the cold section, at the far end of the aisle.",
+      "translation": {
+        "en": "Milk is in the cold section, at the far end of the aisle.",
+        "fa": "شیر در بخش سرد، در انتهای راهروست."
+      },
+      "tokens": [
+        {
+          "surface": "Milk",
+          "gloss": {
+            "fa": "شیر",
+            "en": "milk; a dairy drink"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "هست",
+            "en": "is; third person of be"
+          }
+        },
+        {
+          "surface": "in",
+          "gloss": {
+            "fa": "در",
+            "en": "in; inside"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ی؛ آن",
+            "en": "the; a specific one"
+          }
+        },
+        {
+          "surface": "cold",
+          "gloss": {
+            "fa": "سرد",
+            "en": "cold; low temperature"
+          }
+        },
+        {
+          "surface": "section,",
+          "gloss": {
+            "fa": "بخش",
+            "en": "section; a part"
+          }
+        },
+        {
+          "surface": "at",
+          "gloss": {
+            "fa": "در؛ در کنار",
+            "en": "at; a place or time"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ی؛ آن",
+            "en": "the; a specific one"
+          }
+        },
+        {
+          "surface": "far",
+          "gloss": {
+            "fa": "دور",
+            "en": "far; a long way"
+          }
+        },
+        {
+          "surface": "end",
+          "gloss": {
+            "fa": "انتها",
+            "en": "end; the finish"
+          }
+        },
+        {
+          "surface": "of",
+          "gloss": {
+            "fa": "از",
+            "en": "of; belonging to"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ی؛ آن",
+            "en": "the; a specific one"
+          }
+        },
+        {
+          "surface": "aisle.",
+          "gloss": {
+            "fa": "راهرو",
+            "en": "aisle; a passage between shelves"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "nima",
+      "text": "Is there fresh milk as well as packaged milk?",
+      "translation": {
+        "en": "Is there fresh milk as well as packaged milk?",
+        "fa": "شیر تازه هم هست و هم شیر بسته‌بندی‌شده؟"
+      },
+      "tokens": [
+        {
+          "surface": "Is",
+          "gloss": {
+            "fa": "هست",
+            "en": "is; third person of be"
+          }
+        },
+        {
+          "surface": "there",
+          "gloss": {
+            "fa": "آنجا",
+            "en": "there; that place"
+          }
+        },
+        {
+          "surface": "fresh",
+          "gloss": {
+            "fa": "تازه",
+            "en": "fresh; newly made"
+          }
+        },
+        {
+          "surface": "milk",
+          "gloss": {
+            "fa": "شیر",
+            "en": "milk; a dairy drink"
+          }
+        },
+        {
+          "surface": "as",
+          "gloss": {
+            "fa": "به‌عنوان؛ مثل",
+            "en": "as; in the role of"
+          }
+        },
+        {
+          "surface": "well",
+          "gloss": {
+            "fa": "خوب",
+            "en": "well; in a good way"
+          }
+        },
+        {
+          "surface": "as",
+          "gloss": {
+            "fa": "به‌عنوان؛ مثل",
+            "en": "as; in the role of"
+          }
+        },
+        {
+          "surface": "packaged",
+          "gloss": {
+            "fa": "بسته‌بندی‌شده",
+            "en": "packaged; wrapped"
+          }
+        },
+        {
+          "surface": "milk?",
+          "gloss": {
+            "fa": "شیر",
+            "en": "milk; a dairy drink"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "employee",
+      "text": "Yes, fresh milk is on the left shelf, and packaged milk is in the middle.",
+      "translation": {
+        "en": "Yes, fresh milk is on the left shelf, and packaged milk is in the middle.",
+        "fa": "بله، شیر تازه روی قفسهٔ چپ است و شیر بسته‌بندی‌شده در وسط."
+      },
+      "tokens": [
+        {
+          "surface": "Yes,",
+          "gloss": {
+            "fa": "بله",
+            "en": "yes; agreement"
+          }
+        },
+        {
+          "surface": "fresh",
+          "gloss": {
+            "fa": "تازه",
+            "en": "fresh; newly made"
+          }
+        },
+        {
+          "surface": "milk",
+          "gloss": {
+            "fa": "شیر",
+            "en": "milk; a dairy drink"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "هست",
+            "en": "is; third person of be"
+          }
+        },
+        {
+          "surface": "on",
+          "gloss": {
+            "fa": "روی",
+            "en": "on; above and touching"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ی؛ آن",
+            "en": "the; a specific one"
+          }
+        },
+        {
+          "surface": "left",
+          "gloss": {
+            "fa": "چپ؛ باقی‌مانده",
+            "en": "left; on the left side"
+          }
+        },
+        {
+          "surface": "shelf,",
+          "gloss": {
+            "fa": "قفسه",
+            "en": "shelf; a flat board"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "and; connects words"
+          }
+        },
+        {
+          "surface": "packaged",
+          "gloss": {
+            "fa": "بسته‌بندی‌شده",
+            "en": "packaged; wrapped"
+          }
+        },
+        {
+          "surface": "milk",
+          "gloss": {
+            "fa": "شیر",
+            "en": "milk; a dairy drink"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "هست",
+            "en": "is; third person of be"
+          }
+        },
+        {
+          "surface": "in",
+          "gloss": {
+            "fa": "در",
+            "en": "in; inside"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ی؛ آن",
+            "en": "the; a specific one"
+          }
+        },
+        {
+          "surface": "middle.",
+          "gloss": {
+            "fa": "وسط",
+            "en": "middle; the center part"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "nima",
+      "text": "Which one do you recommend, I want milk for breakfast.",
+      "translation": {
+        "en": "Which one do you recommend, I want milk for breakfast.",
+        "fa": "کدام را پیشنهاد می‌کنی، شیر برای صبحانه می‌خواهم."
+      },
+      "tokens": [
+        {
+          "surface": "Which",
+          "gloss": {
+            "fa": "کدام",
+            "en": "which; what one"
+          }
+        },
+        {
+          "surface": "one",
+          "gloss": {
+            "fa": "یک",
+            "en": "one; the number 1"
+          }
+        },
+        {
+          "surface": "do",
+          "gloss": {
+            "fa": "انجام دادن",
+            "en": "do; to perform"
+          }
+        },
+        {
+          "surface": "you",
+          "gloss": {
+            "fa": "شما",
+            "en": "you; the listener"
+          }
+        },
+        {
+          "surface": "recommend,",
+          "gloss": {
+            "fa": "توصیه کردن",
+            "en": "recommend; to suggest"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "I; the speaker"
+          }
+        },
+        {
+          "surface": "want",
+          "gloss": {
+            "fa": "می‌خواهیم",
+            "en": "want; to desire"
+          }
+        },
+        {
+          "surface": "milk",
+          "gloss": {
+            "fa": "شیر",
+            "en": "milk; a dairy drink"
+          }
+        },
+        {
+          "surface": "for",
+          "gloss": {
+            "fa": "برای",
+            "en": "for; intended to help"
+          }
+        },
+        {
+          "surface": "breakfast.",
+          "gloss": {
+            "fa": "صبحانه",
+            "en": "breakfast; first meal"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "employee",
+      "text": "The fresh one in the glass bottles is very good for breakfast.",
+      "translation": {
+        "en": "The fresh one in the glass bottles is very good for breakfast.",
+        "fa": "شیر تازهٔ داخل بطری‌های شیشه‌ای برای صبحانه خیلی خوب است."
+      },
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": {
+            "fa": "ی؛ آن",
+            "en": "the; a specific one"
+          }
+        },
+        {
+          "surface": "fresh",
+          "gloss": {
+            "fa": "تازه",
+            "en": "fresh; newly made"
+          }
+        },
+        {
+          "surface": "one",
+          "gloss": {
+            "fa": "یک",
+            "en": "one; the number 1"
+          }
+        },
+        {
+          "surface": "in",
+          "gloss": {
+            "fa": "در",
+            "en": "in; inside"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ی؛ آن",
+            "en": "the; a specific one"
+          }
+        },
+        {
+          "surface": "glass",
+          "gloss": {
+            "fa": "لیوان؛ شیشه",
+            "en": "glass; a drinking vessel"
+          }
+        },
+        {
+          "surface": "bottles",
+          "gloss": {
+            "fa": "بطری‌ها",
+            "en": "bottles; containers"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "هست",
+            "en": "is; third person of be"
+          }
+        },
+        {
+          "surface": "very",
+          "gloss": {
+            "fa": "خیلی",
+            "en": "very; to a high degree"
+          }
+        },
+        {
+          "surface": "good",
+          "gloss": {
+            "fa": "خوب",
+            "en": "good; pleasant"
+          }
+        },
+        {
+          "surface": "for",
+          "gloss": {
+            "fa": "برای",
+            "en": "for; intended to help"
+          }
+        },
+        {
+          "surface": "breakfast.",
+          "gloss": {
+            "fa": "صبحانه",
+            "en": "breakfast; first meal"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "nima",
+      "text": "Thank you, and how much is one bottle?",
+      "translation": {
+        "en": "Thank you, and how much is one bottle?",
+        "fa": "متشکرم، و یک بطری چقدر است؟"
+      },
+      "tokens": [
+        {
+          "surface": "Thank",
+          "gloss": {
+            "fa": "تشکر کردن",
+            "en": "thank; to express gratitude"
+          }
+        },
+        {
+          "surface": "you,",
+          "gloss": {
+            "fa": "شما",
+            "en": "you; the listener"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "and; connects words"
+          }
+        },
+        {
+          "surface": "how",
+          "gloss": {
+            "fa": "چطور",
+            "en": "how; in what way"
+          }
+        },
+        {
+          "surface": "much",
+          "gloss": {
+            "fa": "زیاد",
+            "en": "much; a large amount"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "هست",
+            "en": "is; third person of be"
+          }
+        },
+        {
+          "surface": "one",
+          "gloss": {
+            "fa": "یک",
+            "en": "one; the number 1"
+          }
+        },
+        {
+          "surface": "bottle?",
+          "gloss": {
+            "fa": "بطری",
+            "en": "bottle; a glass container"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "employee",
+      "text": "One bottle is two units, and they are in the left corner of the shelf.",
+      "translation": {
+        "en": "One bottle is two units, and they are in the left corner of the shelf.",
+        "fa": "یک بطری دو واحد است و در گوشهٔ چپ قفسه هستند."
+      },
+      "tokens": [
+        {
+          "surface": "One",
+          "gloss": {
+            "fa": "یک",
+            "en": "one; the number 1"
+          }
+        },
+        {
+          "surface": "bottle",
+          "gloss": {
+            "fa": "بطری",
+            "en": "bottle; a glass container"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "هست",
+            "en": "is; third person of be"
+          }
+        },
+        {
+          "surface": "two",
+          "gloss": {
+            "fa": "دو",
+            "en": "two; the number 2"
+          }
+        },
+        {
+          "surface": "units,",
+          "gloss": {
+            "fa": "واحدها (پول فرضی)",
+            "en": "units; price units"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "and; connects words"
+          }
+        },
+        {
+          "surface": "they",
+          "gloss": {
+            "fa": "آن‌ها",
+            "en": "they; those people"
+          }
+        },
+        {
+          "surface": "are",
+          "gloss": {
+            "fa": "هستید؛ هستند",
+            "en": "are; plural of be"
+          }
+        },
+        {
+          "surface": "in",
+          "gloss": {
+            "fa": "در",
+            "en": "in; inside"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ی؛ آن",
+            "en": "the; a specific one"
+          }
+        },
+        {
+          "surface": "left",
+          "gloss": {
+            "fa": "چپ؛ باقی‌مانده",
+            "en": "left; on the left side"
+          }
+        },
+        {
+          "surface": "corner",
+          "gloss": {
+            "fa": "گوشه",
+            "en": "corner; where two sides meet"
+          }
+        },
+        {
+          "surface": "of",
+          "gloss": {
+            "fa": "از",
+            "en": "of; belonging to"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ی؛ آن",
+            "en": "the; a specific one"
+          }
+        },
+        {
+          "surface": "shelf.",
+          "gloss": {
+            "fa": "قفسه",
+            "en": "shelf; a flat board"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "nima",
+      "text": "Perfect, I will go and get one right now.",
+      "translation": {
+        "en": "Perfect, I will go and get one right now.",
+        "fa": "عالی، الان می‌روم و یکی برمی‌دارم."
+      },
+      "tokens": [
+        {
+          "surface": "Perfect,",
+          "gloss": {
+            "fa": "عالی",
+            "en": "perfect; without fault"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "I; the speaker"
+          }
+        },
+        {
+          "surface": "will",
+          "gloss": {
+            "fa": "خواهد",
+            "en": "will; future helper"
+          }
+        },
+        {
+          "surface": "go",
+          "gloss": {
+            "fa": "رفتن",
+            "en": "go; to move away"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "and; connects words"
+          }
+        },
+        {
+          "surface": "get",
+          "gloss": {
+            "fa": "گرفتن",
+            "en": "get; to obtain"
+          }
+        },
+        {
+          "surface": "one",
+          "gloss": {
+            "fa": "یک",
+            "en": "one; the number 1"
+          }
+        },
+        {
+          "surface": "right",
+          "gloss": {
+            "fa": "درست؛ راست",
+            "en": "right; correct"
+          }
+        },
+        {
+          "surface": "now.",
+          "gloss": {
+            "fa": "الان",
+            "en": "now; at this time"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "employee",
+      "text": "You are welcome, ask me if you need help finding anything else.",
+      "translation": {
+        "en": "You are welcome, ask me if you need help finding anything else.",
+        "fa": "خواهش می‌کنم، اگر در پیدا کردن چیز دیگری کمک خواستی بپرس."
+      },
+      "tokens": [
+        {
+          "surface": "You",
+          "gloss": {
+            "fa": "شما",
+            "en": "you; the listener"
+          }
+        },
+        {
+          "surface": "are",
+          "gloss": {
+            "fa": "هستید؛ هستند",
+            "en": "are; plural of be"
+          }
+        },
+        {
+          "surface": "welcome,",
+          "gloss": {
+            "fa": "خواهش می‌کنم",
+            "en": "welcome; you are thanked"
+          }
+        },
+        {
+          "surface": "ask",
+          "gloss": {
+            "fa": "پرسیدن",
+            "en": "ask; to request or question"
+          }
+        },
+        {
+          "surface": "me",
+          "gloss": {
+            "fa": "مرا",
+            "en": "me; the speaker object"
+          }
+        },
+        {
+          "surface": "if",
+          "gloss": {
+            "fa": "اگر",
+            "en": "if; on condition"
+          }
+        },
+        {
+          "surface": "you",
+          "gloss": {
+            "fa": "شما",
+            "en": "you; the listener"
+          }
+        },
+        {
+          "surface": "need",
+          "gloss": {
+            "fa": "نیاز داشتن",
+            "en": "need; to require"
+          }
+        },
+        {
+          "surface": "help",
+          "gloss": {
+            "fa": "کمک",
+            "en": "help; to assist"
+          }
+        },
+        {
+          "surface": "finding",
+          "gloss": {
+            "fa": "پیدا کردن",
+            "en": "finding; locating"
+          }
+        },
+        {
+          "surface": "anything",
+          "gloss": {
+            "fa": "چیزی",
+            "en": "anything; something"
+          }
+        },
+        {
+          "surface": "else.",
+          "gloss": {
+            "fa": "دیگر",
+            "en": "else; other than this"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "excuse",
+        "text": "excuse",
+        "pronunciation": {
+          "faReading": "اِکسکیوز",
+          "ipa": "/ɪkˈskjuːz/"
+        },
+        "meaning": {
+          "fa": "ببخشید",
+          "en": "excuse; sorry to interrupt"
+        },
+        "example": {
+          "text": "Excuse me, where can I find the milk in this supermarket?",
+          "translation": {
+            "en": "Excuse me, where can I find the milk in this supermarket?",
+            "fa": "ببخشید، کجا می‌توانم شیر را در این سوپرمارکت پیدا کنم؟"
+          }
+        }
+      },
+      {
+        "id": "me",
+        "text": "me",
+        "pronunciation": {
+          "faReading": "می",
+          "ipa": "/mi/"
+        },
+        "meaning": {
+          "fa": "مرا",
+          "en": "me; the speaker object"
+        },
+        "example": {
+          "text": "Excuse me, where can I find the milk in this supermarket?",
+          "translation": {
+            "en": "Excuse me, where can I find the milk in this supermarket?",
+            "fa": "ببخشید، کجا می‌توانم شیر را در این سوپرمارکت پیدا کنم؟"
+          }
+        }
+      },
+      {
+        "id": "where",
+        "text": "where",
+        "pronunciation": {
+          "faReading": "وِر",
+          "ipa": "/wɛr/"
+        },
+        "meaning": {
+          "fa": "کجا",
+          "en": "where; at what place"
+        },
+        "example": {
+          "text": "Excuse me, where can I find the milk in this supermarket?",
+          "translation": {
+            "en": "Excuse me, where can I find the milk in this supermarket?",
+            "fa": "ببخشید، کجا می‌توانم شیر را در این سوپرمارکت پیدا کنم؟"
+          }
+        }
+      },
+      {
+        "id": "can",
+        "text": "can",
+        "pronunciation": {
+          "faReading": "کَن",
+          "ipa": "/kæn/"
+        },
+        "meaning": {
+          "fa": "می‌تواند",
+          "en": "can; able to"
+        },
+        "example": {
+          "text": "Excuse me, where can I find the milk in this supermarket?",
+          "translation": {
+            "en": "Excuse me, where can I find the milk in this supermarket?",
+            "fa": "ببخشید، کجا می‌توانم شیر را در این سوپرمارکت پیدا کنم؟"
+          }
+        }
+      },
+      {
+        "id": "i",
+        "text": "i",
+        "pronunciation": {
+          "faReading": "آی",
+          "ipa": "/aɪ/"
+        },
+        "meaning": {
+          "fa": "من",
+          "en": "I; the speaker"
+        },
+        "example": {
+          "text": "Excuse me, where can I find the milk in this supermarket?",
+          "translation": {
+            "en": "Excuse me, where can I find the milk in this supermarket?",
+            "fa": "ببخشید، کجا می‌توانم شیر را در این سوپرمارکت پیدا کنم؟"
+          }
+        }
+      },
+      {
+        "id": "find",
+        "text": "find",
+        "pronunciation": {
+          "faReading": "فایند",
+          "ipa": "/faɪnd/"
+        },
+        "meaning": {
+          "fa": "پیدا کردن",
+          "en": "find; to locate"
+        },
+        "example": {
+          "text": "Excuse me, where can I find the milk in this supermarket?",
+          "translation": {
+            "en": "Excuse me, where can I find the milk in this supermarket?",
+            "fa": "ببخشید، کجا می‌توانم شیر را در این سوپرمارکت پیدا کنم؟"
+          }
+        }
+      },
+      {
+        "id": "the",
+        "text": "the",
+        "pronunciation": {
+          "faReading": "دَ",
+          "ipa": "/ðə/"
+        },
+        "meaning": {
+          "fa": "ی؛ آن",
+          "en": "the; a specific one"
+        },
+        "example": {
+          "text": "Excuse me, where can I find the milk in this supermarket?",
+          "translation": {
+            "en": "Excuse me, where can I find the milk in this supermarket?",
+            "fa": "ببخشید، کجا می‌توانم شیر را در این سوپرمارکت پیدا کنم؟"
+          }
+        }
+      },
+      {
+        "id": "milk",
+        "text": "milk",
+        "pronunciation": {
+          "faReading": "میلک",
+          "ipa": "/mɪlk/"
+        },
+        "meaning": {
+          "fa": "شیر",
+          "en": "milk; a dairy drink"
+        },
+        "example": {
+          "text": "Excuse me, where can I find the milk in this supermarket?",
+          "translation": {
+            "en": "Excuse me, where can I find the milk in this supermarket?",
+            "fa": "ببخشید، کجا می‌توانم شیر را در این سوپرمارکت پیدا کنم؟"
+          }
+        }
+      },
+      {
+        "id": "in",
+        "text": "in",
+        "pronunciation": {
+          "faReading": "این",
+          "ipa": "/ɪn/"
+        },
+        "meaning": {
+          "fa": "در",
+          "en": "in; inside"
+        },
+        "example": {
+          "text": "Excuse me, where can I find the milk in this supermarket?",
+          "translation": {
+            "en": "Excuse me, where can I find the milk in this supermarket?",
+            "fa": "ببخشید، کجا می‌توانم شیر را در این سوپرمارکت پیدا کنم؟"
+          }
+        }
+      },
+      {
+        "id": "this",
+        "text": "this",
+        "pronunciation": {
+          "faReading": "دیس",
+          "ipa": "/ðɪs/"
+        },
+        "meaning": {
+          "fa": "این",
+          "en": "this; a near thing"
+        },
+        "example": {
+          "text": "Excuse me, where can I find the milk in this supermarket?",
+          "translation": {
+            "en": "Excuse me, where can I find the milk in this supermarket?",
+            "fa": "ببخشید، کجا می‌توانم شیر را در این سوپرمارکت پیدا کنم؟"
+          }
+        }
+      },
+      {
+        "id": "supermarket",
+        "text": "supermarket",
+        "pronunciation": {
+          "faReading": "سوپِرمارکِت",
+          "ipa": "/ˈsuːpərmɑrkɪt/"
+        },
+        "meaning": {
+          "fa": "سوپرمارکت",
+          "en": "supermarket; a big shop"
+        },
+        "example": {
+          "text": "Excuse me, where can I find the milk in this supermarket?",
+          "translation": {
+            "en": "Excuse me, where can I find the milk in this supermarket?",
+            "fa": "ببخشید، کجا می‌توانم شیر را در این سوپرمارکت پیدا کنم؟"
+          }
+        }
+      },
+      {
+        "id": "is",
+        "text": "is",
+        "pronunciation": {
+          "faReading": "ایز",
+          "ipa": "/ɪz/"
+        },
+        "meaning": {
+          "fa": "هست",
+          "en": "is; third person of be"
+        },
+        "example": {
+          "text": "Milk is in the cold section, at the far end of the aisle.",
+          "translation": {
+            "en": "Milk is in the cold section, at the far end of the aisle.",
+            "fa": "شیر در بخش سرد، در انتهای راهروست."
+          }
+        }
+      },
+      {
+        "id": "cold",
+        "text": "cold",
+        "pronunciation": {
+          "faReading": "کولد",
+          "ipa": "/koʊld/"
+        },
+        "meaning": {
+          "fa": "سرد",
+          "en": "cold; low temperature"
+        },
+        "example": {
+          "text": "Milk is in the cold section, at the far end of the aisle.",
+          "translation": {
+            "en": "Milk is in the cold section, at the far end of the aisle.",
+            "fa": "شیر در بخش سرد، در انتهای راهروست."
+          }
+        }
+      },
+      {
+        "id": "section",
+        "text": "section",
+        "pronunciation": {
+          "faReading": "سِکشِن",
+          "ipa": "/ˈsɛkʃən/"
+        },
+        "meaning": {
+          "fa": "بخش",
+          "en": "section; a part"
+        },
+        "example": {
+          "text": "Milk is in the cold section, at the far end of the aisle.",
+          "translation": {
+            "en": "Milk is in the cold section, at the far end of the aisle.",
+            "fa": "شیر در بخش سرد، در انتهای راهروست."
+          }
+        }
+      },
+      {
+        "id": "at",
+        "text": "at",
+        "pronunciation": {
+          "faReading": "اَت",
+          "ipa": "/æt/"
+        },
+        "meaning": {
+          "fa": "در؛ در کنار",
+          "en": "at; a place or time"
+        },
+        "example": {
+          "text": "Milk is in the cold section, at the far end of the aisle.",
+          "translation": {
+            "en": "Milk is in the cold section, at the far end of the aisle.",
+            "fa": "شیر در بخش سرد، در انتهای راهروست."
+          }
+        }
+      },
+      {
+        "id": "far",
+        "text": "far",
+        "pronunciation": {
+          "faReading": "فار",
+          "ipa": "/fɑr/"
+        },
+        "meaning": {
+          "fa": "دور",
+          "en": "far; a long way"
+        },
+        "example": {
+          "text": "Milk is in the cold section, at the far end of the aisle.",
+          "translation": {
+            "en": "Milk is in the cold section, at the far end of the aisle.",
+            "fa": "شیر در بخش سرد، در انتهای راهروست."
+          }
+        }
+      },
+      {
+        "id": "end",
+        "text": "end",
+        "pronunciation": {
+          "faReading": "اِند",
+          "ipa": "/ɛnd/"
+        },
+        "meaning": {
+          "fa": "انتها",
+          "en": "end; the finish"
+        },
+        "example": {
+          "text": "Milk is in the cold section, at the far end of the aisle.",
+          "translation": {
+            "en": "Milk is in the cold section, at the far end of the aisle.",
+            "fa": "شیر در بخش سرد، در انتهای راهروست."
+          }
+        }
+      },
+      {
+        "id": "of",
+        "text": "of",
+        "pronunciation": {
+          "faReading": "اَو",
+          "ipa": "/əv/"
+        },
+        "meaning": {
+          "fa": "از",
+          "en": "of; belonging to"
+        },
+        "example": {
+          "text": "Milk is in the cold section, at the far end of the aisle.",
+          "translation": {
+            "en": "Milk is in the cold section, at the far end of the aisle.",
+            "fa": "شیر در بخش سرد، در انتهای راهروست."
+          }
+        }
+      },
+      {
+        "id": "aisle",
+        "text": "aisle",
+        "pronunciation": {
+          "faReading": "آیل",
+          "ipa": "/aɪl/"
+        },
+        "meaning": {
+          "fa": "راهرو",
+          "en": "aisle; a passage between shelves"
+        },
+        "example": {
+          "text": "Milk is in the cold section, at the far end of the aisle.",
+          "translation": {
+            "en": "Milk is in the cold section, at the far end of the aisle.",
+            "fa": "شیر در بخش سرد، در انتهای راهروست."
+          }
+        }
+      },
+      {
+        "id": "there",
+        "text": "there",
+        "pronunciation": {
+          "faReading": "دِر",
+          "ipa": "/ðɛr/"
+        },
+        "meaning": {
+          "fa": "آنجا",
+          "en": "there; that place"
+        },
+        "example": {
+          "text": "Is there fresh milk as well as packaged milk?",
+          "translation": {
+            "en": "Is there fresh milk as well as packaged milk?",
+            "fa": "شیر تازه هم هست و هم شیر بسته‌بندی‌شده؟"
+          }
+        }
+      },
+      {
+        "id": "fresh",
+        "text": "fresh",
+        "pronunciation": {
+          "faReading": "فْرِش",
+          "ipa": "/frɛʃ/"
+        },
+        "meaning": {
+          "fa": "تازه",
+          "en": "fresh; newly made"
+        },
+        "example": {
+          "text": "Is there fresh milk as well as packaged milk?",
+          "translation": {
+            "en": "Is there fresh milk as well as packaged milk?",
+            "fa": "شیر تازه هم هست و هم شیر بسته‌بندی‌شده؟"
+          }
+        }
+      },
+      {
+        "id": "as",
+        "text": "as",
+        "pronunciation": {
+          "faReading": "اَز",
+          "ipa": "/æz/"
+        },
+        "meaning": {
+          "fa": "به‌عنوان؛ مثل",
+          "en": "as; in the role of"
+        },
+        "example": {
+          "text": "Is there fresh milk as well as packaged milk?",
+          "translation": {
+            "en": "Is there fresh milk as well as packaged milk?",
+            "fa": "شیر تازه هم هست و هم شیر بسته‌بندی‌شده؟"
+          }
+        }
+      },
+      {
+        "id": "well",
+        "text": "well",
+        "pronunciation": {
+          "faReading": "وِل",
+          "ipa": "/wɛl/"
+        },
+        "meaning": {
+          "fa": "خوب",
+          "en": "well; in a good way"
+        },
+        "example": {
+          "text": "Is there fresh milk as well as packaged milk?",
+          "translation": {
+            "en": "Is there fresh milk as well as packaged milk?",
+            "fa": "شیر تازه هم هست و هم شیر بسته‌بندی‌شده؟"
+          }
+        }
+      },
+      {
+        "id": "packaged",
+        "text": "packaged",
+        "pronunciation": {
+          "faReading": "پَکیجد",
+          "ipa": "/ˈpækɪdʒd/"
+        },
+        "meaning": {
+          "fa": "بسته‌بندی‌شده",
+          "en": "packaged; wrapped"
+        },
+        "example": {
+          "text": "Is there fresh milk as well as packaged milk?",
+          "translation": {
+            "en": "Is there fresh milk as well as packaged milk?",
+            "fa": "شیر تازه هم هست و هم شیر بسته‌بندی‌شده؟"
+          }
+        }
+      },
+      {
+        "id": "yes",
+        "text": "yes",
+        "pronunciation": {
+          "faReading": "یِس",
+          "ipa": "/jɛs/"
+        },
+        "meaning": {
+          "fa": "بله",
+          "en": "yes; agreement"
+        },
+        "example": {
+          "text": "Yes, fresh milk is on the left shelf, and packaged milk is in the middle.",
+          "translation": {
+            "en": "Yes, fresh milk is on the left shelf, and packaged milk is in the middle.",
+            "fa": "بله، شیر تازه روی قفسهٔ چپ است و شیر بسته‌بندی‌شده در وسط."
+          }
+        }
+      },
+      {
+        "id": "on",
+        "text": "on",
+        "pronunciation": {
+          "faReading": "آن",
+          "ipa": "/ɑn/"
+        },
+        "meaning": {
+          "fa": "روی",
+          "en": "on; above and touching"
+        },
+        "example": {
+          "text": "Yes, fresh milk is on the left shelf, and packaged milk is in the middle.",
+          "translation": {
+            "en": "Yes, fresh milk is on the left shelf, and packaged milk is in the middle.",
+            "fa": "بله، شیر تازه روی قفسهٔ چپ است و شیر بسته‌بندی‌شده در وسط."
+          }
+        }
+      },
+      {
+        "id": "left",
+        "text": "left",
+        "pronunciation": {
+          "faReading": "لِفت",
+          "ipa": "/lɛft/"
+        },
+        "meaning": {
+          "fa": "چپ؛ باقی‌مانده",
+          "en": "left; on the left side"
+        },
+        "example": {
+          "text": "Yes, fresh milk is on the left shelf, and packaged milk is in the middle.",
+          "translation": {
+            "en": "Yes, fresh milk is on the left shelf, and packaged milk is in the middle.",
+            "fa": "بله، شیر تازه روی قفسهٔ چپ است و شیر بسته‌بندی‌شده در وسط."
+          }
+        }
+      },
+      {
+        "id": "shelf",
+        "text": "shelf",
+        "pronunciation": {
+          "faReading": "شِلف",
+          "ipa": "/ʃɛlf/"
+        },
+        "meaning": {
+          "fa": "قفسه",
+          "en": "shelf; a flat board"
+        },
+        "example": {
+          "text": "Yes, fresh milk is on the left shelf, and packaged milk is in the middle.",
+          "translation": {
+            "en": "Yes, fresh milk is on the left shelf, and packaged milk is in the middle.",
+            "fa": "بله، شیر تازه روی قفسهٔ چپ است و شیر بسته‌بندی‌شده در وسط."
+          }
+        }
+      },
+      {
+        "id": "and",
+        "text": "and",
+        "pronunciation": {
+          "faReading": "اَند",
+          "ipa": "/ænd/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "and; connects words"
+        },
+        "example": {
+          "text": "Yes, fresh milk is on the left shelf, and packaged milk is in the middle.",
+          "translation": {
+            "en": "Yes, fresh milk is on the left shelf, and packaged milk is in the middle.",
+            "fa": "بله، شیر تازه روی قفسهٔ چپ است و شیر بسته‌بندی‌شده در وسط."
+          }
+        }
+      },
+      {
+        "id": "middle",
+        "text": "middle",
+        "pronunciation": {
+          "faReading": "میدِل",
+          "ipa": "/ˈmɪdl/"
+        },
+        "meaning": {
+          "fa": "وسط",
+          "en": "middle; the center part"
+        },
+        "example": {
+          "text": "Yes, fresh milk is on the left shelf, and packaged milk is in the middle.",
+          "translation": {
+            "en": "Yes, fresh milk is on the left shelf, and packaged milk is in the middle.",
+            "fa": "بله، شیر تازه روی قفسهٔ چپ است و شیر بسته‌بندی‌شده در وسط."
+          }
+        }
+      },
+      {
+        "id": "which",
+        "text": "which",
+        "pronunciation": {
+          "faReading": "وِیچ",
+          "ipa": "/wɪtʃ/"
+        },
+        "meaning": {
+          "fa": "کدام",
+          "en": "which; what one"
+        },
+        "example": {
+          "text": "Which one do you recommend, I want milk for breakfast.",
+          "translation": {
+            "en": "Which one do you recommend, I want milk for breakfast.",
+            "fa": "کدام را پیشنهاد می‌کنی، شیر برای صبحانه می‌خواهم."
+          }
+        }
+      },
+      {
+        "id": "one",
+        "text": "one",
+        "pronunciation": {
+          "faReading": "وان",
+          "ipa": "/wʌn/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "one; the number 1"
+        },
+        "example": {
+          "text": "Which one do you recommend, I want milk for breakfast.",
+          "translation": {
+            "en": "Which one do you recommend, I want milk for breakfast.",
+            "fa": "کدام را پیشنهاد می‌کنی، شیر برای صبحانه می‌خواهم."
+          }
+        }
+      },
+      {
+        "id": "do",
+        "text": "do",
+        "pronunciation": {
+          "faReading": "دو",
+          "ipa": "/du/"
+        },
+        "meaning": {
+          "fa": "انجام دادن",
+          "en": "do; to perform"
+        },
+        "example": {
+          "text": "Which one do you recommend, I want milk for breakfast.",
+          "translation": {
+            "en": "Which one do you recommend, I want milk for breakfast.",
+            "fa": "کدام را پیشنهاد می‌کنی، شیر برای صبحانه می‌خواهم."
+          }
+        }
+      },
+      {
+        "id": "you",
+        "text": "you",
+        "pronunciation": {
+          "faReading": "یو",
+          "ipa": "/ju/"
+        },
+        "meaning": {
+          "fa": "شما",
+          "en": "you; the listener"
+        },
+        "example": {
+          "text": "Which one do you recommend, I want milk for breakfast.",
+          "translation": {
+            "en": "Which one do you recommend, I want milk for breakfast.",
+            "fa": "کدام را پیشنهاد می‌کنی، شیر برای صبحانه می‌خواهم."
+          }
+        }
+      },
+      {
+        "id": "recommend",
+        "text": "recommend",
+        "pronunciation": {
+          "faReading": "رِکامِند",
+          "ipa": "/ˌrɛkəˈmɛnd/"
+        },
+        "meaning": {
+          "fa": "توصیه کردن",
+          "en": "recommend; to suggest"
+        },
+        "example": {
+          "text": "Which one do you recommend, I want milk for breakfast.",
+          "translation": {
+            "en": "Which one do you recommend, I want milk for breakfast.",
+            "fa": "کدام را پیشنهاد می‌کنی، شیر برای صبحانه می‌خواهم."
+          }
+        }
+      },
+      {
+        "id": "want",
+        "text": "want",
+        "pronunciation": {
+          "faReading": "وانت",
+          "ipa": "/wɑnt/"
+        },
+        "meaning": {
+          "fa": "می‌خواهیم",
+          "en": "want; to desire"
+        },
+        "example": {
+          "text": "Which one do you recommend, I want milk for breakfast.",
+          "translation": {
+            "en": "Which one do you recommend, I want milk for breakfast.",
+            "fa": "کدام را پیشنهاد می‌کنی، شیر برای صبحانه می‌خواهم."
+          }
+        }
+      },
+      {
+        "id": "for",
+        "text": "for",
+        "pronunciation": {
+          "faReading": "فور",
+          "ipa": "/fɔr/"
+        },
+        "meaning": {
+          "fa": "برای",
+          "en": "for; intended to help"
+        },
+        "example": {
+          "text": "Which one do you recommend, I want milk for breakfast.",
+          "translation": {
+            "en": "Which one do you recommend, I want milk for breakfast.",
+            "fa": "کدام را پیشنهاد می‌کنی، شیر برای صبحانه می‌خواهم."
+          }
+        }
+      },
+      {
+        "id": "breakfast",
+        "text": "breakfast",
+        "pronunciation": {
+          "faReading": "بِرِکفَست",
+          "ipa": "/ˈbrɛkfəst/"
+        },
+        "meaning": {
+          "fa": "صبحانه",
+          "en": "breakfast; first meal"
+        },
+        "example": {
+          "text": "Which one do you recommend, I want milk for breakfast.",
+          "translation": {
+            "en": "Which one do you recommend, I want milk for breakfast.",
+            "fa": "کدام را پیشنهاد می‌کنی، شیر برای صبحانه می‌خواهم."
+          }
+        }
+      },
+      {
+        "id": "glass",
+        "text": "glass",
+        "pronunciation": {
+          "faReading": "گلَس",
+          "ipa": "/ɡlæs/"
+        },
+        "meaning": {
+          "fa": "لیوان؛ شیشه",
+          "en": "glass; a drinking vessel"
+        },
+        "example": {
+          "text": "The fresh one in the glass bottles is very good for breakfast.",
+          "translation": {
+            "en": "The fresh one in the glass bottles is very good for breakfast.",
+            "fa": "شیر تازهٔ داخل بطری‌های شیشه‌ای برای صبحانه خیلی خوب است."
+          }
+        }
+      },
+      {
+        "id": "bottles",
+        "text": "bottles",
+        "pronunciation": {
+          "faReading": "باتِلز",
+          "ipa": "/ˈbɑtlz/"
+        },
+        "meaning": {
+          "fa": "بطری‌ها",
+          "en": "bottles; containers"
+        },
+        "example": {
+          "text": "The fresh one in the glass bottles is very good for breakfast.",
+          "translation": {
+            "en": "The fresh one in the glass bottles is very good for breakfast.",
+            "fa": "شیر تازهٔ داخل بطری‌های شیشه‌ای برای صبحانه خیلی خوب است."
+          }
+        }
+      },
+      {
+        "id": "very",
+        "text": "very",
+        "pronunciation": {
+          "faReading": "وِری",
+          "ipa": "/ˈvɛri/"
+        },
+        "meaning": {
+          "fa": "خیلی",
+          "en": "very; to a high degree"
+        },
+        "example": {
+          "text": "The fresh one in the glass bottles is very good for breakfast.",
+          "translation": {
+            "en": "The fresh one in the glass bottles is very good for breakfast.",
+            "fa": "شیر تازهٔ داخل بطری‌های شیشه‌ای برای صبحانه خیلی خوب است."
+          }
+        }
+      },
+      {
+        "id": "good",
+        "text": "good",
+        "pronunciation": {
+          "faReading": "گود",
+          "ipa": "/ɡʊd/"
+        },
+        "meaning": {
+          "fa": "خوب",
+          "en": "good; pleasant"
+        },
+        "example": {
+          "text": "The fresh one in the glass bottles is very good for breakfast.",
+          "translation": {
+            "en": "The fresh one in the glass bottles is very good for breakfast.",
+            "fa": "شیر تازهٔ داخل بطری‌های شیشه‌ای برای صبحانه خیلی خوب است."
+          }
+        }
+      },
+      {
+        "id": "thank",
+        "text": "thank",
+        "pronunciation": {
+          "faReading": "تَنک",
+          "ipa": "/θæŋk/"
+        },
+        "meaning": {
+          "fa": "تشکر کردن",
+          "en": "thank; to express gratitude"
+        },
+        "example": {
+          "text": "Thank you, and how much is one bottle?",
+          "translation": {
+            "en": "Thank you, and how much is one bottle?",
+            "fa": "متشکرم، و یک بطری چقدر است؟"
+          }
+        }
+      },
+      {
+        "id": "how",
+        "text": "how",
+        "pronunciation": {
+          "faReading": "هاو",
+          "ipa": "/haʊ/"
+        },
+        "meaning": {
+          "fa": "چطور",
+          "en": "how; in what way"
+        },
+        "example": {
+          "text": "Thank you, and how much is one bottle?",
+          "translation": {
+            "en": "Thank you, and how much is one bottle?",
+            "fa": "متشکرم، و یک بطری چقدر است؟"
+          }
+        }
+      },
+      {
+        "id": "much",
+        "text": "much",
+        "pronunciation": {
+          "faReading": "ماچ",
+          "ipa": "/mʌtʃ/"
+        },
+        "meaning": {
+          "fa": "زیاد",
+          "en": "much; a large amount"
+        },
+        "example": {
+          "text": "Thank you, and how much is one bottle?",
+          "translation": {
+            "en": "Thank you, and how much is one bottle?",
+            "fa": "متشکرم، و یک بطری چقدر است؟"
+          }
+        }
+      },
+      {
+        "id": "bottle",
+        "text": "bottle",
+        "pronunciation": {
+          "faReading": "باتِل",
+          "ipa": "/ˈbɑtl/"
+        },
+        "meaning": {
+          "fa": "بطری",
+          "en": "bottle; a glass container"
+        },
+        "example": {
+          "text": "Thank you, and how much is one bottle?",
+          "translation": {
+            "en": "Thank you, and how much is one bottle?",
+            "fa": "متشکرم، و یک بطری چقدر است؟"
+          }
+        }
+      },
+      {
+        "id": "two",
+        "text": "two",
+        "pronunciation": {
+          "faReading": "تو",
+          "ipa": "/tu/"
+        },
+        "meaning": {
+          "fa": "دو",
+          "en": "two; the number 2"
+        },
+        "example": {
+          "text": "One bottle is two units, and they are in the left corner of the shelf.",
+          "translation": {
+            "en": "One bottle is two units, and they are in the left corner of the shelf.",
+            "fa": "یک بطری دو واحد است و در گوشهٔ چپ قفسه هستند."
+          }
+        }
+      },
+      {
+        "id": "units",
+        "text": "units",
+        "pronunciation": {
+          "faReading": "یونیتس",
+          "ipa": "/ˈjunɪts/"
+        },
+        "meaning": {
+          "fa": "واحدها (پول فرضی)",
+          "en": "units; price units"
+        },
+        "example": {
+          "text": "One bottle is two units, and they are in the left corner of the shelf.",
+          "translation": {
+            "en": "One bottle is two units, and they are in the left corner of the shelf.",
+            "fa": "یک بطری دو واحد است و در گوشهٔ چپ قفسه هستند."
+          }
+        }
+      },
+      {
+        "id": "they",
+        "text": "they",
+        "pronunciation": {
+          "faReading": "دِی",
+          "ipa": "/ðeɪ/"
+        },
+        "meaning": {
+          "fa": "آن‌ها",
+          "en": "they; those people"
+        },
+        "example": {
+          "text": "One bottle is two units, and they are in the left corner of the shelf.",
+          "translation": {
+            "en": "One bottle is two units, and they are in the left corner of the shelf.",
+            "fa": "یک بطری دو واحد است و در گوشهٔ چپ قفسه هستند."
+          }
+        }
+      },
+      {
+        "id": "are",
+        "text": "are",
+        "pronunciation": {
+          "faReading": "آر",
+          "ipa": "/ɑr/"
+        },
+        "meaning": {
+          "fa": "هستید؛ هستند",
+          "en": "are; plural of be"
+        },
+        "example": {
+          "text": "One bottle is two units, and they are in the left corner of the shelf.",
+          "translation": {
+            "en": "One bottle is two units, and they are in the left corner of the shelf.",
+            "fa": "یک بطری دو واحد است و در گوشهٔ چپ قفسه هستند."
+          }
+        }
+      },
+      {
+        "id": "corner",
+        "text": "corner",
+        "pronunciation": {
+          "faReading": "کورنر",
+          "ipa": "/ˈkɔrnər/"
+        },
+        "meaning": {
+          "fa": "گوشه",
+          "en": "corner; where two sides meet"
+        },
+        "example": {
+          "text": "One bottle is two units, and they are in the left corner of the shelf.",
+          "translation": {
+            "en": "One bottle is two units, and they are in the left corner of the shelf.",
+            "fa": "یک بطری دو واحد است و در گوشهٔ چپ قفسه هستند."
+          }
+        }
+      },
+      {
+        "id": "perfect",
+        "text": "perfect",
+        "pronunciation": {
+          "faReading": "پِرفِکت",
+          "ipa": "/ˈpɜrfɪkt/"
+        },
+        "meaning": {
+          "fa": "عالی",
+          "en": "perfect; without fault"
+        },
+        "example": {
+          "text": "Perfect, I will go and get one right now.",
+          "translation": {
+            "en": "Perfect, I will go and get one right now.",
+            "fa": "عالی، الان می‌روم و یکی برمی‌دارم."
+          }
+        }
+      },
+      {
+        "id": "will",
+        "text": "will",
+        "pronunciation": {
+          "faReading": "ویل",
+          "ipa": "/wɪl/"
+        },
+        "meaning": {
+          "fa": "خواهد",
+          "en": "will; future helper"
+        },
+        "example": {
+          "text": "Perfect, I will go and get one right now.",
+          "translation": {
+            "en": "Perfect, I will go and get one right now.",
+            "fa": "عالی، الان می‌روم و یکی برمی‌دارم."
+          }
+        }
+      },
+      {
+        "id": "go",
+        "text": "go",
+        "pronunciation": {
+          "faReading": "گو",
+          "ipa": "/ɡoʊ/"
+        },
+        "meaning": {
+          "fa": "رفتن",
+          "en": "go; to move away"
+        },
+        "example": {
+          "text": "Perfect, I will go and get one right now.",
+          "translation": {
+            "en": "Perfect, I will go and get one right now.",
+            "fa": "عالی، الان می‌روم و یکی برمی‌دارم."
+          }
+        }
+      },
+      {
+        "id": "get",
+        "text": "get",
+        "pronunciation": {
+          "faReading": "گِت",
+          "ipa": "/ɡɛt/"
+        },
+        "meaning": {
+          "fa": "گرفتن",
+          "en": "get; to obtain"
+        },
+        "example": {
+          "text": "Perfect, I will go and get one right now.",
+          "translation": {
+            "en": "Perfect, I will go and get one right now.",
+            "fa": "عالی، الان می‌روم و یکی برمی‌دارم."
+          }
+        }
+      },
+      {
+        "id": "right",
+        "text": "right",
+        "pronunciation": {
+          "faReading": "رایت",
+          "ipa": "/raɪt/"
+        },
+        "meaning": {
+          "fa": "درست؛ راست",
+          "en": "right; correct"
+        },
+        "example": {
+          "text": "Perfect, I will go and get one right now.",
+          "translation": {
+            "en": "Perfect, I will go and get one right now.",
+            "fa": "عالی، الان می‌روم و یکی برمی‌دارم."
+          }
+        }
+      },
+      {
+        "id": "now",
+        "text": "now",
+        "pronunciation": {
+          "faReading": "ناو",
+          "ipa": "/naʊ/"
+        },
+        "meaning": {
+          "fa": "الان",
+          "en": "now; at this time"
+        },
+        "example": {
+          "text": "Perfect, I will go and get one right now.",
+          "translation": {
+            "en": "Perfect, I will go and get one right now.",
+            "fa": "عالی، الان می‌روم و یکی برمی‌دارم."
+          }
+        }
+      },
+      {
+        "id": "welcome",
+        "text": "welcome",
+        "pronunciation": {
+          "faReading": "وِلکام",
+          "ipa": "/ˈwɛlkəm/"
+        },
+        "meaning": {
+          "fa": "خواهش می‌کنم",
+          "en": "welcome; you are thanked"
+        },
+        "example": {
+          "text": "You are welcome, ask me if you need help finding anything else.",
+          "translation": {
+            "en": "You are welcome, ask me if you need help finding anything else.",
+            "fa": "خواهش می‌کنم، اگر در پیدا کردن چیز دیگری کمک خواستی بپرس."
+          }
+        }
+      },
+      {
+        "id": "ask",
+        "text": "ask",
+        "pronunciation": {
+          "faReading": "اَسک",
+          "ipa": "/æsk/"
+        },
+        "meaning": {
+          "fa": "پرسیدن",
+          "en": "ask; to request or question"
+        },
+        "example": {
+          "text": "You are welcome, ask me if you need help finding anything else.",
+          "translation": {
+            "en": "You are welcome, ask me if you need help finding anything else.",
+            "fa": "خواهش می‌کنم، اگر در پیدا کردن چیز دیگری کمک خواستی بپرس."
+          }
+        }
+      },
+      {
+        "id": "if",
+        "text": "if",
+        "pronunciation": {
+          "faReading": "ایف",
+          "ipa": "/ɪf/"
+        },
+        "meaning": {
+          "fa": "اگر",
+          "en": "if; on condition"
+        },
+        "example": {
+          "text": "You are welcome, ask me if you need help finding anything else.",
+          "translation": {
+            "en": "You are welcome, ask me if you need help finding anything else.",
+            "fa": "خواهش می‌کنم، اگر در پیدا کردن چیز دیگری کمک خواستی بپرس."
+          }
+        }
+      },
+      {
+        "id": "need",
+        "text": "need",
+        "pronunciation": {
+          "faReading": "نید",
+          "ipa": "/nid/"
+        },
+        "meaning": {
+          "fa": "نیاز داشتن",
+          "en": "need; to require"
+        },
+        "example": {
+          "text": "You are welcome, ask me if you need help finding anything else.",
+          "translation": {
+            "en": "You are welcome, ask me if you need help finding anything else.",
+            "fa": "خواهش می‌کنم، اگر در پیدا کردن چیز دیگری کمک خواستی بپرس."
+          }
+        }
+      },
+      {
+        "id": "help",
+        "text": "help",
+        "pronunciation": {
+          "faReading": "هِلپ",
+          "ipa": "/hɛlp/"
+        },
+        "meaning": {
+          "fa": "کمک",
+          "en": "help; to assist"
+        },
+        "example": {
+          "text": "You are welcome, ask me if you need help finding anything else.",
+          "translation": {
+            "en": "You are welcome, ask me if you need help finding anything else.",
+            "fa": "خواهش می‌کنم، اگر در پیدا کردن چیز دیگری کمک خواستی بپرس."
+          }
+        }
+      },
+      {
+        "id": "finding",
+        "text": "finding",
+        "pronunciation": {
+          "faReading": "فایندینگ",
+          "ipa": "/ˈfaɪndɪŋ/"
+        },
+        "meaning": {
+          "fa": "پیدا کردن",
+          "en": "finding; locating"
+        },
+        "example": {
+          "text": "You are welcome, ask me if you need help finding anything else.",
+          "translation": {
+            "en": "You are welcome, ask me if you need help finding anything else.",
+            "fa": "خواهش می‌کنم، اگر در پیدا کردن چیز دیگری کمک خواستی بپرس."
+          }
+        }
+      },
+      {
+        "id": "anything",
+        "text": "anything",
+        "pronunciation": {
+          "faReading": "اِنی‌تینگ",
+          "ipa": "/ˈɛniθɪŋ/"
+        },
+        "meaning": {
+          "fa": "چیزی",
+          "en": "anything; something"
+        },
+        "example": {
+          "text": "You are welcome, ask me if you need help finding anything else.",
+          "translation": {
+            "en": "You are welcome, ask me if you need help finding anything else.",
+            "fa": "خواهش می‌کنم، اگر در پیدا کردن چیز دیگری کمک خواستی بپرس."
+          }
+        }
+      },
+      {
+        "id": "else",
+        "text": "else",
+        "pronunciation": {
+          "faReading": "اِلس",
+          "ipa": "/ɛls/"
+        },
+        "meaning": {
+          "fa": "دیگر",
+          "en": "else; other than this"
+        },
+        "example": {
+          "text": "You are welcome, ask me if you need help finding anything else.",
+          "translation": {
+            "en": "You are welcome, ask me if you need help finding anything else.",
+            "fa": "خواهش می‌کنم، اگر در پیدا کردن چیز دیگری کمک خواستی بپرس."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "ask-where",
+        "title": {
+          "en": "Where can I find the milk?",
+          "fa": "کجا می‌توانم شیر را پیدا کنم؟"
+        },
+        "explanation": {
+          "en": "Where can I find …? politely asks for a location. A short answer such as 'In the cold section' is enough.",
+          "fa": "Where can I find …? مکان را مؤدبانه می‌پرسد. پاسخ کوتاهی مثل In the cold section کافی است."
+        },
+        "example": {
+          "text": "Excuse me, where can I find the milk in this supermarket?",
+          "translation": {
+            "en": "Excuse me, where can I find the milk in this supermarket?",
+            "fa": "ببخشید، کجا می‌توانم شیر را در این سوپرمارکت پیدا کنم؟"
+          }
+        },
+        "takeaway": {
+          "en": "Use 'where can I find' to ask for a location.",
+          "fa": "برای پرسیدن مکان از where can I find استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Asking for a location",
+              "fa": "پرسیدن مکان"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "where can i find the milk"
+                },
+                {
+                  "en": "Where can I find + item?",
+                  "fa": "کجا می‌توانم + کالا را پیدا کنم؟"
+                },
+                {
+                  "en": "Ask a place",
+                  "fa": "مکان بپرس"
+                }
+              ],
+              [
+                {
+                  "text": "in this supermarket"
+                },
+                {
+                  "en": "in + place",
+                  "fa": "در + مکان"
+                },
+                {
+                  "en": "Name the store",
+                  "fa": "نام فروشگاه"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "there-is",
+        "title": {
+          "en": "Is there fresh milk as well as packaged milk?",
+          "fa": "شیر تازه هست و هم شیر بسته‌بندی‌شده؟"
+        },
+        "explanation": {
+          "en": "Is there …? asks if something exists. As well as joins two things.",
+          "fa": "Is there …? می‌پرسد چیزی وجود دارد یا نه. as well as دو چیز را به‌هم وصل می‌کند."
+        },
+        "example": {
+          "text": "Is there fresh milk as well as packaged milk?",
+          "translation": {
+            "en": "Is there fresh milk as well as packaged milk?",
+            "fa": "شیر تازه هم هست و هم شیر بسته‌بندی‌شده؟"
+          }
+        },
+        "takeaway": {
+          "en": "Use 'is there' for existence and 'as well as' to add an item.",
+          "fa": "برای وجود از is there و برای افزودن از as well as استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Existence and addition",
+              "fa": "وجود و افزودن"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "is there fresh milk"
+                },
+                {
+                  "en": "Is there + noun?",
+                  "fa": "آیا + اسم هست؟"
+                },
+                {
+                  "en": "Ask if present",
+                  "fa": "بپرس هست یا نه"
+                }
+              ],
+              [
+                {
+                  "text": "as well as packaged milk"
+                },
+                {
+                  "en": "as well as + noun",
+                  "fa": "همچنین + اسم"
+                },
+                {
+                  "en": "Add an item",
+                  "fa": "افزودن کالا"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "on-the-left",
+        "title": {
+          "en": "Fresh milk is on the left shelf.",
+          "fa": "شیر تازه روی قفسهٔ چپ است."
+        },
+        "explanation": {
+          "en": "On the left / in the middle says a position. Use on for shelves.",
+          "fa": "On the left / in the middle محل را می‌گوید. برای قفسه از on استفاده کن."
+        },
+        "example": {
+          "text": "Yes, fresh milk is on the left shelf, and packaged milk is in the middle.",
+          "translation": {
+            "en": "Yes, fresh milk is on the left shelf, and packaged milk is in the middle.",
+            "fa": "بله، شیر تازه روی قفسهٔ چپ است و شیر بسته‌بندی‌شده در وسط."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'on the left' and 'in the middle' for positions.",
+          "fa": "برای موقعیت از on the left و in the middle استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Positions on a shelf",
+              "fa": "موقعیت روی قفسه"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "on the left shelf"
+                },
+                {
+                  "en": "on the left + shelf",
+                  "fa": "روی + چپ + قفسه"
+                },
+                {
+                  "en": "Left side",
+                  "fa": "سمت چپ"
+                }
+              ],
+              [
+                {
+                  "text": "in the middle"
+                },
+                {
+                  "en": "in the middle",
+                  "fa": "در وسط"
+                },
+                {
+                  "en": "Center",
+                  "fa": "وسط"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "recommend",
+        "title": {
+          "en": "Which one do you recommend?",
+          "fa": "کدام را پیشنهاد می‌کنی؟"
+        },
+        "explanation": {
+          "en": "Which one do you recommend? asks for a choice. Use it when choosing between items.",
+          "fa": "Which one do you recommend? انتخاب را می‌پرسد. وقتی بین کالاها انتخاب می‌کنی استفاده کن."
+        },
+        "example": {
+          "text": "Which one do you recommend, I want milk for breakfast.",
+          "translation": {
+            "en": "Which one do you recommend, I want milk for breakfast.",
+            "fa": "کدام را پیشنهاد می‌کنی، شیر برای صبحانه می‌خواهم."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'which one do you recommend' to ask for advice.",
+          "fa": "برای درخواست راهنمایی از which one do you recommend استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Asking for a recommendation",
+              "fa": "درخواست پیشنهاد"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "which one do you recommend"
+                },
+                {
+                  "en": "Which one + do you recommend?",
+                  "fa": "کدام را + پیشنهاد می‌کنی؟"
+                },
+                {
+                  "en": "Ask advice",
+                  "fa": "راهنمایی بخواه"
+                }
+              ],
+              [
+                {
+                  "text": "i want milk for breakfast"
+                },
+                {
+                  "en": "I want + item",
+                  "fa": "من می‌خواهم + کالا"
+                },
+                {
+                  "en": "State need",
+                  "fa": "نیاز را بگو"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "how-much-bottle",
+        "title": {
+          "en": "How much is one bottle?",
+          "fa": "یک بطری چقدر است؟"
+        },
+        "explanation": {
+          "en": "How much is …? asks the price of a single item. One bottle means a single bottle.",
+          "fa": "How much is …? قیمت یک کالا را می‌پرسد. one bottle یعنی یک بطری."
+        },
+        "example": {
+          "text": "Thank you, and how much is one bottle?",
+          "translation": {
+            "en": "Thank you, and how much is one bottle?",
+            "fa": "متشکرم، و یک بطری چقدر است؟"
+          }
+        },
+        "takeaway": {
+          "en": "Use 'how much is' for a single item's price.",
+          "fa": "برای قیمت یک کالا از how much is استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Price of one item",
+              "fa": "قیمت یک کالا"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "how much is one bottle"
+                },
+                {
+                  "en": "How much is + item?",
+                  "fa": "چقدر است + کالا؟"
+                },
+                {
+                  "en": "Ask price",
+                  "fa": "قیمت بپرس"
+                }
+              ],
+              [
+                {
+                  "text": "one bottle is two units"
+                },
+                {
+                  "en": "item + is + amount",
+                  "fa": "کالا + است + مقدار"
+                },
+                {
+                  "en": "State price",
+                  "fa": "قیمت بگو"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "where-can-i-find",
+        "text": "where can I find",
+        "pronunciation": {
+          "faReading": "وِر کَن آی فایند",
+          "ipa": "/wɛr kən aɪ faɪnd/"
+        },
+        "meaning": {
+          "en": "polite way to ask for a place",
+          "fa": "کجا می‌توانم پیدا کنم"
+        },
+        "context": {
+          "en": "Nima asks where the milk is.",
+          "fa": "نیما می‌پرسد شیر کجاست."
+        },
+        "example": {
+          "text": "Excuse me, where can I find the milk in this supermarket?",
+          "translation": {
+            "en": "Excuse me, where can I find the milk in this supermarket?",
+            "fa": "ببخشید، کجا می‌توانم شیر را در این سوپرمارکت پیدا کنم؟"
+          }
+        }
+      },
+      {
+        "id": "as-well-as",
+        "text": "as well as",
+        "pronunciation": {
+          "faReading": "اَز وِل اَز",
+          "ipa": "/əz ˈwɛl əz/"
+        },
+        "meaning": {
+          "en": "and also",
+          "fa": "همچنین"
+        },
+        "context": {
+          "en": "He asks about fresh and packaged milk.",
+          "fa": "او دربارهٔ شیر تازه و بسته‌بندی می‌پرسد."
+        },
+        "example": {
+          "text": "Is there fresh milk as well as packaged milk?",
+          "translation": {
+            "en": "Is there fresh milk as well as packaged milk?",
+            "fa": "شیر تازه هم هست و هم شیر بسته‌بندی‌شده؟"
+          }
+        }
+      },
+      {
+        "id": "on-the-left",
+        "text": "on the left",
+        "pronunciation": {
+          "faReading": "آن دَ لِفت",
+          "ipa": "/ɑn ðə lɛft/"
+        },
+        "meaning": {
+          "en": "on the left-hand side",
+          "fa": "در سمت چپ"
+        },
+        "context": {
+          "en": "The employee points to the left shelf.",
+          "fa": "کارمند به قفسهٔ چپ اشاره می‌کند."
+        },
+        "example": {
+          "text": "Yes, fresh milk is on the left shelf, and packaged milk is in the middle.",
+          "translation": {
+            "en": "Yes, fresh milk is on the left shelf, and packaged milk is in the middle.",
+            "fa": "بله، شیر تازه روی قفسهٔ چپ است و شیر بسته‌بندی‌شده در وسط."
+          }
+        }
+      },
+      {
+        "id": "recommend",
+        "text": "do you recommend",
+        "pronunciation": {
+          "faReading": "دو یو رِکامِند",
+          "ipa": "/du ju ˌrɛkəˈmɛnd/"
+        },
+        "meaning": {
+          "en": "do you suggest",
+          "fa": "پیشنهاد می‌کنی"
+        },
+        "context": {
+          "en": "Nima asks for a suggestion.",
+          "fa": "نیما درخواست پیشنهاد می‌کند."
+        },
+        "example": {
+          "text": "Which one do you recommend, I want milk for breakfast.",
+          "translation": {
+            "en": "Which one do you recommend, I want milk for breakfast.",
+            "fa": "کدام را پیشنهاد می‌کنی، شیر برای صبحانه می‌خواهم."
+          }
+        }
+      },
+      {
+        "id": "one-bottle",
+        "text": "one bottle",
+        "pronunciation": {
+          "faReading": "وان باتِل",
+          "ipa": "/wʌn ˈbɑtl/"
+        },
+        "meaning": {
+          "en": "a single bottle",
+          "fa": "یک بطری"
+        },
+        "context": {
+          "en": "Nima asks the price of a bottle.",
+          "fa": "نیما قیمت یک بطری را می‌پرسد."
+        },
+        "example": {
+          "text": "Thank you, and how much is one bottle?",
+          "translation": {
+            "en": "Thank you, and how much is one bottle?",
+            "fa": "متشکرم، و یک بطری چقدر است؟"
+          }
+        }
+      },
+      {
+        "id": "you-are-welcome",
+        "text": "You are welcome",
+        "pronunciation": {
+          "faReading": "یو آر وِلکام",
+          "ipa": "/ju ɑr ˈwɛlkəm/"
+        },
+        "meaning": {
+          "en": "polite reply to thanks",
+          "fa": "خواهش می‌کنم"
+        },
+        "context": {
+          "en": "The employee replies to thanks.",
+          "fa": "کارمند به تشکر پاسخ می‌دهد."
+        },
+        "example": {
+          "text": "You are welcome, ask me if you need help finding anything else.",
+          "translation": {
+            "en": "You are welcome, ask me if you need help finding anything else.",
+            "fa": "خواهش می‌کنم، اگر در پیدا کردن چیز دیگری کمک خواستی بپرس."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "gist",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "What is Nima looking for?",
+          "fa": "نیما دنبال چیست؟"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "en": "Milk in the supermarket",
+              "fa": "شیر در سوپرمارکت"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "en": "Bread at the bakery",
+              "fa": "نان در نانوایی"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "en": "A bag of apples",
+              "fa": "یک کیسه سیب"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "en": "He asks where to find the milk.",
+          "fa": "او می‌پرسد شیر را کجا پیدا کند."
+        },
+        "evidenceTurnIds": [
+          "t01",
+          "t02"
+        ]
+      },
+      {
+        "id": "fresh-place",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "Where is the fresh milk?",
+          "fa": "شیر تازه کجاست؟"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "en": "On the left shelf",
+              "fa": "روی قفسهٔ چپ"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "en": "In the middle",
+              "fa": "در وسط"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "en": "At the entrance",
+              "fa": "در ورودی"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "en": "Fresh milk is on the left shelf.",
+          "fa": "شیر تازه روی قفسهٔ چپ است."
+        },
+        "evidenceTurnIds": [
+          "t04"
+        ]
+      },
+      {
+        "id": "packaged-place",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "Where is the packaged milk?",
+          "fa": "شیر بسته‌بندی‌شده کجاست؟"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "en": "In the middle",
+              "fa": "در وسط"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "en": "On the left shelf",
+              "fa": "روی قفسهٔ چپ"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "en": "At the far end",
+              "fa": "در انتهای راهرو"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "en": "Packaged milk is in the middle.",
+          "fa": "شیر بسته‌بندی‌شده در وسط است."
+        },
+        "evidenceTurnIds": [
+          "t04"
+        ]
+      },
+      {
+        "id": "container",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "What is the fresh milk in?",
+          "fa": "شیر تازه در چیست؟"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "en": "Glass bottles",
+              "fa": "بطری‌های شیشه‌ای"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "en": "Plastic bags",
+              "fa": "کیسه‌های پلاستیکی"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "en": "Cardboard boxes",
+              "fa": "جعبه‌های مقوایی"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "en": "It is in glass bottles, good for breakfast.",
+          "fa": "در بطری‌های شیشه‌ای است و برای صبحانه خوب است."
+        },
+        "evidenceTurnIds": [
+          "t06"
+        ]
+      },
+      {
+        "id": "bottle-price",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "How much is one bottle?",
+          "fa": "یک بطری چقدر است؟"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "en": "Two units",
+              "fa": "دو واحد"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "en": "Three units",
+              "fa": "سه واحد"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "en": "One unit",
+              "fa": "یک واحد"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "en": "One bottle is two units.",
+          "fa": "یک بطری دو واحد است."
+        },
+        "evidenceTurnIds": [
+          "t08"
+        ]
+      }
+    ]
+  }
+}

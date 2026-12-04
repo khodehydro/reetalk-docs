@@ -1,0 +1,2985 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "en-t06-s03",
+  "categoryId": "grocery-and-daily-shopping",
+  "targetLanguage": "en",
+  "locale": "en-US",
+  "level": "A1",
+  "title": {
+    "fa": "در صف صندوق",
+    "en": "At the Checkout Line"
+  },
+  "objective": {
+    "fa": "رداخت در صندوق، بررسی تخفیف و دریافت رسید.",
+    "en": "Pay at the checkout, check the promotion and get the receipt."
+  },
+  "speakers": [
+    {
+      "id": "customer",
+      "name": "Customer",
+      "gender": "woman"
+    },
+    {
+      "id": "cashier",
+      "name": "Cashier",
+      "gender": "man"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "customer",
+      "text": "Could you take my items, please, I am at the cashier.",
+      "translation": {
+        "en": "Could you take my items, please, I am at the cashier.",
+        "fa": "می‌توانی وسایل مرا برداری لطفاً، من پای صندوق هستم."
+      },
+      "tokens": [
+        {
+          "surface": "Could",
+          "gloss": {
+            "fa": "می‌توانست",
+            "en": "could; past of can"
+          }
+        },
+        {
+          "surface": "you",
+          "gloss": {
+            "fa": "شما",
+            "en": "you; the listener"
+          }
+        },
+        {
+          "surface": "take",
+          "gloss": {
+            "fa": "برداشتن",
+            "en": "take; to carry"
+          }
+        },
+        {
+          "surface": "my",
+          "gloss": {
+            "fa": "منِ",
+            "en": "my; belonging to me"
+          }
+        },
+        {
+          "surface": "items,",
+          "gloss": {
+            "fa": "اقلام",
+            "en": "items; objects"
+          }
+        },
+        {
+          "surface": "please,",
+          "gloss": {
+            "fa": "لطفاً",
+            "en": "please; a polite word"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "I; the speaker"
+          }
+        },
+        {
+          "surface": "am",
+          "gloss": {
+            "fa": "هستم",
+            "en": "am; first person of be"
+          }
+        },
+        {
+          "surface": "at",
+          "gloss": {
+            "fa": "در؛ در کنار",
+            "en": "at; a place or time"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ی؛ آن",
+            "en": "the; a specific one"
+          }
+        },
+        {
+          "surface": "cashier.",
+          "gloss": {
+            "fa": "صندوق‌دار",
+            "en": "cashier; who takes payment"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "cashier",
+      "text": "Of course, please put them here on the counter, I will scan them one by one.",
+      "translation": {
+        "en": "Of course, please put them here on the counter, I will scan them one by one.",
+        "fa": "حتماً، لطفاً اینجا روی پیشخوان بگذار، یکی‌یکی اسکن‌شان می‌کنم."
+      },
+      "tokens": [
+        {
+          "surface": "Of",
+          "gloss": {
+            "fa": "از",
+            "en": "of; belonging to"
+          }
+        },
+        {
+          "surface": "course,",
+          "gloss": {
+            "fa": "البته؛ جریان",
+            "en": "course; of course, yes"
+          }
+        },
+        {
+          "surface": "please",
+          "gloss": {
+            "fa": "لطفاً",
+            "en": "please; a polite word"
+          }
+        },
+        {
+          "surface": "put",
+          "gloss": {
+            "fa": "گذاشتن",
+            "en": "put; to place"
+          }
+        },
+        {
+          "surface": "them",
+          "gloss": {
+            "fa": "آن‌ها را",
+            "en": "them; they object"
+          }
+        },
+        {
+          "surface": "here",
+          "gloss": {
+            "fa": "اینجا",
+            "en": "here; this place"
+          }
+        },
+        {
+          "surface": "on",
+          "gloss": {
+            "fa": "روی",
+            "en": "on; above and touching"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ی؛ آن",
+            "en": "the; a specific one"
+          }
+        },
+        {
+          "surface": "counter,",
+          "gloss": {
+            "fa": "پیشخوان",
+            "en": "counter; a long surface"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "I; the speaker"
+          }
+        },
+        {
+          "surface": "will",
+          "gloss": {
+            "fa": "خواهد",
+            "en": "will; future helper"
+          }
+        },
+        {
+          "surface": "scan",
+          "gloss": {
+            "fa": "اسکن کردن",
+            "en": "scan; to read a code"
+          }
+        },
+        {
+          "surface": "them",
+          "gloss": {
+            "fa": "آن‌ها را",
+            "en": "them; they object"
+          }
+        },
+        {
+          "surface": "one",
+          "gloss": {
+            "fa": "یک",
+            "en": "one; the number 1"
+          }
+        },
+        {
+          "surface": "by",
+          "gloss": {
+            "fa": "با؛ توسط",
+            "en": "by; via or near"
+          }
+        },
+        {
+          "surface": "one.",
+          "gloss": {
+            "fa": "یک",
+            "en": "one; the number 1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "customer",
+      "text": "There are eight items, and two of them are on promotion.",
+      "translation": {
+        "en": "There are eight items, and two of them are on promotion.",
+        "fa": "هشت قلم هستند و دو تا از آن‌ها تخفیف‌دارند."
+      },
+      "tokens": [
+        {
+          "surface": "There",
+          "gloss": {
+            "fa": "آنجا",
+            "en": "there; that place"
+          }
+        },
+        {
+          "surface": "are",
+          "gloss": {
+            "fa": "هستید؛ هستند",
+            "en": "are; plural of be"
+          }
+        },
+        {
+          "surface": "eight",
+          "gloss": {
+            "fa": "هشت",
+            "en": "eight; the number 8"
+          }
+        },
+        {
+          "surface": "items,",
+          "gloss": {
+            "fa": "اقلام",
+            "en": "items; objects"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "and; connects words"
+          }
+        },
+        {
+          "surface": "two",
+          "gloss": {
+            "fa": "دو",
+            "en": "two; the number 2"
+          }
+        },
+        {
+          "surface": "of",
+          "gloss": {
+            "fa": "از",
+            "en": "of; belonging to"
+          }
+        },
+        {
+          "surface": "them",
+          "gloss": {
+            "fa": "آن‌ها را",
+            "en": "them; they object"
+          }
+        },
+        {
+          "surface": "are",
+          "gloss": {
+            "fa": "هستید؛ هستند",
+            "en": "are; plural of be"
+          }
+        },
+        {
+          "surface": "on",
+          "gloss": {
+            "fa": "روی",
+            "en": "on; above and touching"
+          }
+        },
+        {
+          "surface": "promotion.",
+          "gloss": {
+            "fa": "تخفیف ویژه",
+            "en": "promotion; a sale offer"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "cashier",
+      "text": "Yes, I see the promotion on the screen, the discount is already applied.",
+      "translation": {
+        "en": "Yes, I see the promotion on the screen, the discount is already applied.",
+        "fa": "بله، تخفیف را روی صفحه می‌بینم، کسر قیمت اعمال شده است."
+      },
+      "tokens": [
+        {
+          "surface": "Yes,",
+          "gloss": {
+            "fa": "بله",
+            "en": "yes; agreement"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "I; the speaker"
+          }
+        },
+        {
+          "surface": "see",
+          "gloss": {
+            "fa": "دیدن",
+            "en": "see; to look at"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ی؛ آن",
+            "en": "the; a specific one"
+          }
+        },
+        {
+          "surface": "promotion",
+          "gloss": {
+            "fa": "تخفیف ویژه",
+            "en": "promotion; a sale offer"
+          }
+        },
+        {
+          "surface": "on",
+          "gloss": {
+            "fa": "روی",
+            "en": "on; above and touching"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ی؛ آن",
+            "en": "the; a specific one"
+          }
+        },
+        {
+          "surface": "screen,",
+          "gloss": {
+            "fa": "صفحه",
+            "en": "screen; a display"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ی؛ آن",
+            "en": "the; a specific one"
+          }
+        },
+        {
+          "surface": "discount",
+          "gloss": {
+            "fa": "تخفیف",
+            "en": "discount; a price reduction"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "هست",
+            "en": "is; third person of be"
+          }
+        },
+        {
+          "surface": "already",
+          "gloss": {
+            "fa": "از قبل؛ هم‌اکنون",
+            "en": "already; by this time"
+          }
+        },
+        {
+          "surface": "applied.",
+          "gloss": {
+            "fa": "اعمال‌شده",
+            "en": "applied; put into effect"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "customer",
+      "text": "Good, and do you accept payment by card?",
+      "translation": {
+        "en": "Good, and do you accept payment by card?",
+        "fa": "خوب، و پرداخت با کارت را قبول می‌کنید؟"
+      },
+      "tokens": [
+        {
+          "surface": "Good,",
+          "gloss": {
+            "fa": "خوب",
+            "en": "good; pleasant"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "and; connects words"
+          }
+        },
+        {
+          "surface": "do",
+          "gloss": {
+            "fa": "انجام دادن",
+            "en": "do; to perform"
+          }
+        },
+        {
+          "surface": "you",
+          "gloss": {
+            "fa": "شما",
+            "en": "you; the listener"
+          }
+        },
+        {
+          "surface": "accept",
+          "gloss": {
+            "fa": "قبول کردن",
+            "en": "accept; to agree to take"
+          }
+        },
+        {
+          "surface": "payment",
+          "gloss": {
+            "fa": "پرداخت",
+            "en": "payment; giving money"
+          }
+        },
+        {
+          "surface": "by",
+          "gloss": {
+            "fa": "با؛ توسط",
+            "en": "by; via or near"
+          }
+        },
+        {
+          "surface": "card?",
+          "gloss": {
+            "fa": "کارت",
+            "en": "card; a payment card"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "cashier",
+      "text": "Yes, we do, or you can pay in cash if you prefer.",
+      "translation": {
+        "en": "Yes, we do, or you can pay in cash if you prefer.",
+        "fa": "بله، یا اگر ترجیح می‌دهی نقد می‌پردازی."
+      },
+      "tokens": [
+        {
+          "surface": "Yes,",
+          "gloss": {
+            "fa": "بله",
+            "en": "yes; agreement"
+          }
+        },
+        {
+          "surface": "we",
+          "gloss": {
+            "fa": "ما",
+            "en": "we; the speakers"
+          }
+        },
+        {
+          "surface": "do,",
+          "gloss": {
+            "fa": "انجام دادن",
+            "en": "do; to perform"
+          }
+        },
+        {
+          "surface": "or",
+          "gloss": {
+            "fa": "یا",
+            "en": "or; a choice"
+          }
+        },
+        {
+          "surface": "you",
+          "gloss": {
+            "fa": "شما",
+            "en": "you; the listener"
+          }
+        },
+        {
+          "surface": "can",
+          "gloss": {
+            "fa": "می‌تواند",
+            "en": "can; able to"
+          }
+        },
+        {
+          "surface": "pay",
+          "gloss": {
+            "fa": "پرداخت کردن",
+            "en": "pay; to give money"
+          }
+        },
+        {
+          "surface": "in",
+          "gloss": {
+            "fa": "در",
+            "en": "in; inside"
+          }
+        },
+        {
+          "surface": "cash",
+          "gloss": {
+            "fa": "پول نقد",
+            "en": "cash; money coins/notes"
+          }
+        },
+        {
+          "surface": "if",
+          "gloss": {
+            "fa": "اگر",
+            "en": "if; on condition"
+          }
+        },
+        {
+          "surface": "you",
+          "gloss": {
+            "fa": "شما",
+            "en": "you; the listener"
+          }
+        },
+        {
+          "surface": "prefer.",
+          "gloss": {
+            "fa": "ترجیح دادن",
+            "en": "prefer; to like better"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "customer",
+      "text": "I will pay by card, the total is how much exactly?",
+      "translation": {
+        "en": "I will pay by card, the total is how much exactly?",
+        "fa": "با کارت پرداخت می‌کنم، جمعاً دقیقاً چقدر است؟"
+      },
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "I; the speaker"
+          }
+        },
+        {
+          "surface": "will",
+          "gloss": {
+            "fa": "خواهد",
+            "en": "will; future helper"
+          }
+        },
+        {
+          "surface": "pay",
+          "gloss": {
+            "fa": "پرداخت کردن",
+            "en": "pay; to give money"
+          }
+        },
+        {
+          "surface": "by",
+          "gloss": {
+            "fa": "با؛ توسط",
+            "en": "by; via or near"
+          }
+        },
+        {
+          "surface": "card,",
+          "gloss": {
+            "fa": "کارت",
+            "en": "card; a payment card"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ی؛ آن",
+            "en": "the; a specific one"
+          }
+        },
+        {
+          "surface": "total",
+          "gloss": {
+            "fa": "مجموع",
+            "en": "total; the whole sum"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "هست",
+            "en": "is; third person of be"
+          }
+        },
+        {
+          "surface": "how",
+          "gloss": {
+            "fa": "چطور",
+            "en": "how; in what way"
+          }
+        },
+        {
+          "surface": "much",
+          "gloss": {
+            "fa": "زیاد",
+            "en": "much; a large amount"
+          }
+        },
+        {
+          "surface": "exactly?",
+          "gloss": {
+            "fa": "دقیقاً",
+            "en": "exactly; with no error"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "cashier",
+      "text": "The total is twelve units after the discount, here is your receipt.",
+      "translation": {
+        "en": "The total is twelve units after the discount, here is your receipt.",
+        "fa": "مجموع پس از تخفیف دوازده واحد است، رسید شما اینجاست."
+      },
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": {
+            "fa": "ی؛ آن",
+            "en": "the; a specific one"
+          }
+        },
+        {
+          "surface": "total",
+          "gloss": {
+            "fa": "مجموع",
+            "en": "total; the whole sum"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "هست",
+            "en": "is; third person of be"
+          }
+        },
+        {
+          "surface": "twelve",
+          "gloss": {
+            "fa": "دوازده",
+            "en": "twelve; the number 12"
+          }
+        },
+        {
+          "surface": "units",
+          "gloss": {
+            "fa": "واحدها (پول فرضی)",
+            "en": "units; price units"
+          }
+        },
+        {
+          "surface": "after",
+          "gloss": {
+            "fa": "بعد از",
+            "en": "after; following in time"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ی؛ آن",
+            "en": "the; a specific one"
+          }
+        },
+        {
+          "surface": "discount,",
+          "gloss": {
+            "fa": "تخفیف",
+            "en": "discount; a price reduction"
+          }
+        },
+        {
+          "surface": "here",
+          "gloss": {
+            "fa": "اینجا",
+            "en": "here; this place"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "هست",
+            "en": "is; third person of be"
+          }
+        },
+        {
+          "surface": "your",
+          "gloss": {
+            "fa": "شما",
+            "en": "your; belonging to you"
+          }
+        },
+        {
+          "surface": "receipt.",
+          "gloss": {
+            "fa": "رسید",
+            "en": "receipt; proof of payment"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "customer",
+      "text": "Thank you, have a good day, and sorry for the wait.",
+      "translation": {
+        "en": "Thank you, have a good day, and sorry for the wait.",
+        "fa": "متشکرم، روز خوبی داشته باشید، و ببخشید برای صبر کردن."
+      },
+      "tokens": [
+        {
+          "surface": "Thank",
+          "gloss": {
+            "fa": "تشکر کردن",
+            "en": "thank; to express gratitude"
+          }
+        },
+        {
+          "surface": "you,",
+          "gloss": {
+            "fa": "شما",
+            "en": "you; the listener"
+          }
+        },
+        {
+          "surface": "have",
+          "gloss": {
+            "fa": "داشتن",
+            "en": "have; to possess"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "یک؛ یکی",
+            "en": "a; one (indefinite article)"
+          }
+        },
+        {
+          "surface": "good",
+          "gloss": {
+            "fa": "خوب",
+            "en": "good; pleasant"
+          }
+        },
+        {
+          "surface": "day,",
+          "gloss": {
+            "fa": "روز",
+            "en": "day; twenty-four hours"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "and; connects words"
+          }
+        },
+        {
+          "surface": "sorry",
+          "gloss": {
+            "fa": "متأسف",
+            "en": "sorry; feeling regret"
+          }
+        },
+        {
+          "surface": "for",
+          "gloss": {
+            "fa": "برای",
+            "en": "for; intended to help"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ی؛ آن",
+            "en": "the; a specific one"
+          }
+        },
+        {
+          "surface": "wait.",
+          "gloss": {
+            "fa": "صبر کردن",
+            "en": "wait; to stay for"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "cashier",
+      "text": "No problem at all, thank you for shopping with us.",
+      "translation": {
+        "en": "No problem at all, thank you for shopping with us.",
+        "fa": "اصلاً مشکلی نیست، ممنون که از ما خرید کردید."
+      },
+      "tokens": [
+        {
+          "surface": "No",
+          "gloss": {
+            "fa": "نه",
+            "en": "no; a negative"
+          }
+        },
+        {
+          "surface": "problem",
+          "gloss": {
+            "fa": "مشکل",
+            "en": "problem; a difficulty"
+          }
+        },
+        {
+          "surface": "at",
+          "gloss": {
+            "fa": "در؛ در کنار",
+            "en": "at; a place or time"
+          }
+        },
+        {
+          "surface": "all,",
+          "gloss": {
+            "fa": "همه",
+            "en": "all; the whole amount"
+          }
+        },
+        {
+          "surface": "thank",
+          "gloss": {
+            "fa": "تشکر کردن",
+            "en": "thank; to express gratitude"
+          }
+        },
+        {
+          "surface": "you",
+          "gloss": {
+            "fa": "شما",
+            "en": "you; the listener"
+          }
+        },
+        {
+          "surface": "for",
+          "gloss": {
+            "fa": "برای",
+            "en": "for; intended to help"
+          }
+        },
+        {
+          "surface": "shopping",
+          "gloss": {
+            "fa": "خرید",
+            "en": "shopping; buying goods"
+          }
+        },
+        {
+          "surface": "with",
+          "gloss": {
+            "fa": "با",
+            "en": "with; together with"
+          }
+        },
+        {
+          "surface": "us.",
+          "gloss": {
+            "fa": "ما را",
+            "en": "us; we object"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "could",
+        "text": "could",
+        "pronunciation": {
+          "faReading": "کود",
+          "ipa": "/kʊd/"
+        },
+        "meaning": {
+          "fa": "می‌توانست",
+          "en": "could; past of can"
+        },
+        "example": {
+          "text": "Could you take my items, please, I am at the cashier.",
+          "translation": {
+            "en": "Could you take my items, please, I am at the cashier.",
+            "fa": "می‌توانی وسایل مرا برداری لطفاً، من پای صندوق هستم."
+          }
+        }
+      },
+      {
+        "id": "you",
+        "text": "you",
+        "pronunciation": {
+          "faReading": "یو",
+          "ipa": "/ju/"
+        },
+        "meaning": {
+          "fa": "شما",
+          "en": "you; the listener"
+        },
+        "example": {
+          "text": "Could you take my items, please, I am at the cashier.",
+          "translation": {
+            "en": "Could you take my items, please, I am at the cashier.",
+            "fa": "می‌توانی وسایل مرا برداری لطفاً، من پای صندوق هستم."
+          }
+        }
+      },
+      {
+        "id": "take",
+        "text": "take",
+        "pronunciation": {
+          "faReading": "تِیک",
+          "ipa": "/teɪk/"
+        },
+        "meaning": {
+          "fa": "برداشتن",
+          "en": "take; to carry"
+        },
+        "example": {
+          "text": "Could you take my items, please, I am at the cashier.",
+          "translation": {
+            "en": "Could you take my items, please, I am at the cashier.",
+            "fa": "می‌توانی وسایل مرا برداری لطفاً، من پای صندوق هستم."
+          }
+        }
+      },
+      {
+        "id": "my",
+        "text": "my",
+        "pronunciation": {
+          "faReading": "مای",
+          "ipa": "/maɪ/"
+        },
+        "meaning": {
+          "fa": "منِ",
+          "en": "my; belonging to me"
+        },
+        "example": {
+          "text": "Could you take my items, please, I am at the cashier.",
+          "translation": {
+            "en": "Could you take my items, please, I am at the cashier.",
+            "fa": "می‌توانی وسایل مرا برداری لطفاً، من پای صندوق هستم."
+          }
+        }
+      },
+      {
+        "id": "items",
+        "text": "items",
+        "pronunciation": {
+          "faReading": "آیتمز",
+          "ipa": "/ˈaɪtəmz/"
+        },
+        "meaning": {
+          "fa": "اقلام",
+          "en": "items; objects"
+        },
+        "example": {
+          "text": "Could you take my items, please, I am at the cashier.",
+          "translation": {
+            "en": "Could you take my items, please, I am at the cashier.",
+            "fa": "می‌توانی وسایل مرا برداری لطفاً، من پای صندوق هستم."
+          }
+        }
+      },
+      {
+        "id": "please",
+        "text": "please",
+        "pronunciation": {
+          "faReading": "پلیز",
+          "ipa": "/pliz/"
+        },
+        "meaning": {
+          "fa": "لطفاً",
+          "en": "please; a polite word"
+        },
+        "example": {
+          "text": "Could you take my items, please, I am at the cashier.",
+          "translation": {
+            "en": "Could you take my items, please, I am at the cashier.",
+            "fa": "می‌توانی وسایل مرا برداری لطفاً، من پای صندوق هستم."
+          }
+        }
+      },
+      {
+        "id": "i",
+        "text": "i",
+        "pronunciation": {
+          "faReading": "آی",
+          "ipa": "/aɪ/"
+        },
+        "meaning": {
+          "fa": "من",
+          "en": "I; the speaker"
+        },
+        "example": {
+          "text": "Could you take my items, please, I am at the cashier.",
+          "translation": {
+            "en": "Could you take my items, please, I am at the cashier.",
+            "fa": "می‌توانی وسایل مرا برداری لطفاً، من پای صندوق هستم."
+          }
+        }
+      },
+      {
+        "id": "am",
+        "text": "am",
+        "pronunciation": {
+          "faReading": "اَم",
+          "ipa": "/æm/"
+        },
+        "meaning": {
+          "fa": "هستم",
+          "en": "am; first person of be"
+        },
+        "example": {
+          "text": "Could you take my items, please, I am at the cashier.",
+          "translation": {
+            "en": "Could you take my items, please, I am at the cashier.",
+            "fa": "می‌توانی وسایل مرا برداری لطفاً، من پای صندوق هستم."
+          }
+        }
+      },
+      {
+        "id": "at",
+        "text": "at",
+        "pronunciation": {
+          "faReading": "اَت",
+          "ipa": "/æt/"
+        },
+        "meaning": {
+          "fa": "در؛ در کنار",
+          "en": "at; a place or time"
+        },
+        "example": {
+          "text": "Could you take my items, please, I am at the cashier.",
+          "translation": {
+            "en": "Could you take my items, please, I am at the cashier.",
+            "fa": "می‌توانی وسایل مرا برداری لطفاً، من پای صندوق هستم."
+          }
+        }
+      },
+      {
+        "id": "the",
+        "text": "the",
+        "pronunciation": {
+          "faReading": "دَ",
+          "ipa": "/ðə/"
+        },
+        "meaning": {
+          "fa": "ی؛ آن",
+          "en": "the; a specific one"
+        },
+        "example": {
+          "text": "Could you take my items, please, I am at the cashier.",
+          "translation": {
+            "en": "Could you take my items, please, I am at the cashier.",
+            "fa": "می‌توانی وسایل مرا برداری لطفاً، من پای صندوق هستم."
+          }
+        }
+      },
+      {
+        "id": "cashier",
+        "text": "cashier",
+        "pronunciation": {
+          "faReading": "کَشیر",
+          "ipa": "/kæˈʃɪr/"
+        },
+        "meaning": {
+          "fa": "صندوق‌دار",
+          "en": "cashier; who takes payment"
+        },
+        "example": {
+          "text": "Could you take my items, please, I am at the cashier.",
+          "translation": {
+            "en": "Could you take my items, please, I am at the cashier.",
+            "fa": "می‌توانی وسایل مرا برداری لطفاً، من پای صندوق هستم."
+          }
+        }
+      },
+      {
+        "id": "of",
+        "text": "of",
+        "pronunciation": {
+          "faReading": "اَو",
+          "ipa": "/əv/"
+        },
+        "meaning": {
+          "fa": "از",
+          "en": "of; belonging to"
+        },
+        "example": {
+          "text": "Of course, please put them here on the counter, I will scan them one by one.",
+          "translation": {
+            "en": "Of course, please put them here on the counter, I will scan them one by one.",
+            "fa": "حتماً، لطفاً اینجا روی پیشخوان بگذار، یکی‌یکی اسکن‌شان می‌کنم."
+          }
+        }
+      },
+      {
+        "id": "course",
+        "text": "course",
+        "pronunciation": {
+          "faReading": "کورس",
+          "ipa": "/kɔrs/"
+        },
+        "meaning": {
+          "fa": "البته؛ جریان",
+          "en": "course; of course, yes"
+        },
+        "example": {
+          "text": "Of course, please put them here on the counter, I will scan them one by one.",
+          "translation": {
+            "en": "Of course, please put them here on the counter, I will scan them one by one.",
+            "fa": "حتماً، لطفاً اینجا روی پیشخوان بگذار، یکی‌یکی اسکن‌شان می‌کنم."
+          }
+        }
+      },
+      {
+        "id": "put",
+        "text": "put",
+        "pronunciation": {
+          "faReading": "پوت",
+          "ipa": "/pʊt/"
+        },
+        "meaning": {
+          "fa": "گذاشتن",
+          "en": "put; to place"
+        },
+        "example": {
+          "text": "Of course, please put them here on the counter, I will scan them one by one.",
+          "translation": {
+            "en": "Of course, please put them here on the counter, I will scan them one by one.",
+            "fa": "حتماً، لطفاً اینجا روی پیشخوان بگذار، یکی‌یکی اسکن‌شان می‌کنم."
+          }
+        }
+      },
+      {
+        "id": "them",
+        "text": "them",
+        "pronunciation": {
+          "faReading": "دِم",
+          "ipa": "/ðɛm/"
+        },
+        "meaning": {
+          "fa": "آن‌ها را",
+          "en": "them; they object"
+        },
+        "example": {
+          "text": "Of course, please put them here on the counter, I will scan them one by one.",
+          "translation": {
+            "en": "Of course, please put them here on the counter, I will scan them one by one.",
+            "fa": "حتماً، لطفاً اینجا روی پیشخوان بگذار، یکی‌یکی اسکن‌شان می‌کنم."
+          }
+        }
+      },
+      {
+        "id": "here",
+        "text": "here",
+        "pronunciation": {
+          "faReading": "هیر",
+          "ipa": "/hɪr/"
+        },
+        "meaning": {
+          "fa": "اینجا",
+          "en": "here; this place"
+        },
+        "example": {
+          "text": "Of course, please put them here on the counter, I will scan them one by one.",
+          "translation": {
+            "en": "Of course, please put them here on the counter, I will scan them one by one.",
+            "fa": "حتماً، لطفاً اینجا روی پیشخوان بگذار، یکی‌یکی اسکن‌شان می‌کنم."
+          }
+        }
+      },
+      {
+        "id": "on",
+        "text": "on",
+        "pronunciation": {
+          "faReading": "آن",
+          "ipa": "/ɑn/"
+        },
+        "meaning": {
+          "fa": "روی",
+          "en": "on; above and touching"
+        },
+        "example": {
+          "text": "Of course, please put them here on the counter, I will scan them one by one.",
+          "translation": {
+            "en": "Of course, please put them here on the counter, I will scan them one by one.",
+            "fa": "حتماً، لطفاً اینجا روی پیشخوان بگذار، یکی‌یکی اسکن‌شان می‌کنم."
+          }
+        }
+      },
+      {
+        "id": "counter",
+        "text": "counter",
+        "pronunciation": {
+          "faReading": "کاونتر",
+          "ipa": "/ˈkaʊntər/"
+        },
+        "meaning": {
+          "fa": "پیشخوان",
+          "en": "counter; a long surface"
+        },
+        "example": {
+          "text": "Of course, please put them here on the counter, I will scan them one by one.",
+          "translation": {
+            "en": "Of course, please put them here on the counter, I will scan them one by one.",
+            "fa": "حتماً، لطفاً اینجا روی پیشخوان بگذار، یکی‌یکی اسکن‌شان می‌کنم."
+          }
+        }
+      },
+      {
+        "id": "will",
+        "text": "will",
+        "pronunciation": {
+          "faReading": "ویل",
+          "ipa": "/wɪl/"
+        },
+        "meaning": {
+          "fa": "خواهد",
+          "en": "will; future helper"
+        },
+        "example": {
+          "text": "Of course, please put them here on the counter, I will scan them one by one.",
+          "translation": {
+            "en": "Of course, please put them here on the counter, I will scan them one by one.",
+            "fa": "حتماً، لطفاً اینجا روی پیشخوان بگذار، یکی‌یکی اسکن‌شان می‌کنم."
+          }
+        }
+      },
+      {
+        "id": "scan",
+        "text": "scan",
+        "pronunciation": {
+          "faReading": "اِسکَن",
+          "ipa": "/skæn/"
+        },
+        "meaning": {
+          "fa": "اسکن کردن",
+          "en": "scan; to read a code"
+        },
+        "example": {
+          "text": "Of course, please put them here on the counter, I will scan them one by one.",
+          "translation": {
+            "en": "Of course, please put them here on the counter, I will scan them one by one.",
+            "fa": "حتماً، لطفاً اینجا روی پیشخوان بگذار، یکی‌یکی اسکن‌شان می‌کنم."
+          }
+        }
+      },
+      {
+        "id": "one",
+        "text": "one",
+        "pronunciation": {
+          "faReading": "وان",
+          "ipa": "/wʌn/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "one; the number 1"
+        },
+        "example": {
+          "text": "Of course, please put them here on the counter, I will scan them one by one.",
+          "translation": {
+            "en": "Of course, please put them here on the counter, I will scan them one by one.",
+            "fa": "حتماً، لطفاً اینجا روی پیشخوان بگذار، یکی‌یکی اسکن‌شان می‌کنم."
+          }
+        }
+      },
+      {
+        "id": "by",
+        "text": "by",
+        "pronunciation": {
+          "faReading": "بای",
+          "ipa": "/baɪ/"
+        },
+        "meaning": {
+          "fa": "با؛ توسط",
+          "en": "by; via or near"
+        },
+        "example": {
+          "text": "Of course, please put them here on the counter, I will scan them one by one.",
+          "translation": {
+            "en": "Of course, please put them here on the counter, I will scan them one by one.",
+            "fa": "حتماً، لطفاً اینجا روی پیشخوان بگذار، یکی‌یکی اسکن‌شان می‌کنم."
+          }
+        }
+      },
+      {
+        "id": "there",
+        "text": "there",
+        "pronunciation": {
+          "faReading": "دِر",
+          "ipa": "/ðɛr/"
+        },
+        "meaning": {
+          "fa": "آنجا",
+          "en": "there; that place"
+        },
+        "example": {
+          "text": "There are eight items, and two of them are on promotion.",
+          "translation": {
+            "en": "There are eight items, and two of them are on promotion.",
+            "fa": "هشت قلم هستند و دو تا از آن‌ها تخفیف‌دارند."
+          }
+        }
+      },
+      {
+        "id": "are",
+        "text": "are",
+        "pronunciation": {
+          "faReading": "آر",
+          "ipa": "/ɑr/"
+        },
+        "meaning": {
+          "fa": "هستید؛ هستند",
+          "en": "are; plural of be"
+        },
+        "example": {
+          "text": "There are eight items, and two of them are on promotion.",
+          "translation": {
+            "en": "There are eight items, and two of them are on promotion.",
+            "fa": "هشت قلم هستند و دو تا از آن‌ها تخفیف‌دارند."
+          }
+        }
+      },
+      {
+        "id": "eight",
+        "text": "eight",
+        "pronunciation": {
+          "faReading": "اِیت",
+          "ipa": "/eɪt/"
+        },
+        "meaning": {
+          "fa": "هشت",
+          "en": "eight; the number 8"
+        },
+        "example": {
+          "text": "There are eight items, and two of them are on promotion.",
+          "translation": {
+            "en": "There are eight items, and two of them are on promotion.",
+            "fa": "هشت قلم هستند و دو تا از آن‌ها تخفیف‌دارند."
+          }
+        }
+      },
+      {
+        "id": "and",
+        "text": "and",
+        "pronunciation": {
+          "faReading": "اَند",
+          "ipa": "/ænd/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "and; connects words"
+        },
+        "example": {
+          "text": "There are eight items, and two of them are on promotion.",
+          "translation": {
+            "en": "There are eight items, and two of them are on promotion.",
+            "fa": "هشت قلم هستند و دو تا از آن‌ها تخفیف‌دارند."
+          }
+        }
+      },
+      {
+        "id": "two",
+        "text": "two",
+        "pronunciation": {
+          "faReading": "تو",
+          "ipa": "/tu/"
+        },
+        "meaning": {
+          "fa": "دو",
+          "en": "two; the number 2"
+        },
+        "example": {
+          "text": "There are eight items, and two of them are on promotion.",
+          "translation": {
+            "en": "There are eight items, and two of them are on promotion.",
+            "fa": "هشت قلم هستند و دو تا از آن‌ها تخفیف‌دارند."
+          }
+        }
+      },
+      {
+        "id": "promotion",
+        "text": "promotion",
+        "pronunciation": {
+          "faReading": "پروموشِن",
+          "ipa": "/prəˈmoʊʃən/"
+        },
+        "meaning": {
+          "fa": "تخفیف ویژه",
+          "en": "promotion; a sale offer"
+        },
+        "example": {
+          "text": "There are eight items, and two of them are on promotion.",
+          "translation": {
+            "en": "There are eight items, and two of them are on promotion.",
+            "fa": "هشت قلم هستند و دو تا از آن‌ها تخفیف‌دارند."
+          }
+        }
+      },
+      {
+        "id": "yes",
+        "text": "yes",
+        "pronunciation": {
+          "faReading": "یِس",
+          "ipa": "/jɛs/"
+        },
+        "meaning": {
+          "fa": "بله",
+          "en": "yes; agreement"
+        },
+        "example": {
+          "text": "Yes, I see the promotion on the screen, the discount is already applied.",
+          "translation": {
+            "en": "Yes, I see the promotion on the screen, the discount is already applied.",
+            "fa": "بله، تخفیف را روی صفحه می‌بینم، کسر قیمت اعمال شده است."
+          }
+        }
+      },
+      {
+        "id": "see",
+        "text": "see",
+        "pronunciation": {
+          "faReading": "سی",
+          "ipa": "/si/"
+        },
+        "meaning": {
+          "fa": "دیدن",
+          "en": "see; to look at"
+        },
+        "example": {
+          "text": "Yes, I see the promotion on the screen, the discount is already applied.",
+          "translation": {
+            "en": "Yes, I see the promotion on the screen, the discount is already applied.",
+            "fa": "بله، تخفیف را روی صفحه می‌بینم، کسر قیمت اعمال شده است."
+          }
+        }
+      },
+      {
+        "id": "screen",
+        "text": "screen",
+        "pronunciation": {
+          "faReading": "اِسکرین",
+          "ipa": "/skrin/"
+        },
+        "meaning": {
+          "fa": "صفحه",
+          "en": "screen; a display"
+        },
+        "example": {
+          "text": "Yes, I see the promotion on the screen, the discount is already applied.",
+          "translation": {
+            "en": "Yes, I see the promotion on the screen, the discount is already applied.",
+            "fa": "بله، تخفیف را روی صفحه می‌بینم، کسر قیمت اعمال شده است."
+          }
+        }
+      },
+      {
+        "id": "discount",
+        "text": "discount",
+        "pronunciation": {
+          "faReading": "دیسکاونت",
+          "ipa": "/ˈdɪskaʊnt/"
+        },
+        "meaning": {
+          "fa": "تخفیف",
+          "en": "discount; a price reduction"
+        },
+        "example": {
+          "text": "Yes, I see the promotion on the screen, the discount is already applied.",
+          "translation": {
+            "en": "Yes, I see the promotion on the screen, the discount is already applied.",
+            "fa": "بله، تخفیف را روی صفحه می‌بینم، کسر قیمت اعمال شده است."
+          }
+        }
+      },
+      {
+        "id": "is",
+        "text": "is",
+        "pronunciation": {
+          "faReading": "ایز",
+          "ipa": "/ɪz/"
+        },
+        "meaning": {
+          "fa": "هست",
+          "en": "is; third person of be"
+        },
+        "example": {
+          "text": "Yes, I see the promotion on the screen, the discount is already applied.",
+          "translation": {
+            "en": "Yes, I see the promotion on the screen, the discount is already applied.",
+            "fa": "بله، تخفیف را روی صفحه می‌بینم، کسر قیمت اعمال شده است."
+          }
+        }
+      },
+      {
+        "id": "already",
+        "text": "already",
+        "pronunciation": {
+          "faReading": "آل‌رِدی",
+          "ipa": "/ɔlˈrɛdi/"
+        },
+        "meaning": {
+          "fa": "از قبل؛ هم‌اکنون",
+          "en": "already; by this time"
+        },
+        "example": {
+          "text": "Yes, I see the promotion on the screen, the discount is already applied.",
+          "translation": {
+            "en": "Yes, I see the promotion on the screen, the discount is already applied.",
+            "fa": "بله، تخفیف را روی صفحه می‌بینم، کسر قیمت اعمال شده است."
+          }
+        }
+      },
+      {
+        "id": "applied",
+        "text": "applied",
+        "pronunciation": {
+          "faReading": "اَپلاید",
+          "ipa": "/əˈplaɪd/"
+        },
+        "meaning": {
+          "fa": "اعمال‌شده",
+          "en": "applied; put into effect"
+        },
+        "example": {
+          "text": "Yes, I see the promotion on the screen, the discount is already applied.",
+          "translation": {
+            "en": "Yes, I see the promotion on the screen, the discount is already applied.",
+            "fa": "بله، تخفیف را روی صفحه می‌بینم، کسر قیمت اعمال شده است."
+          }
+        }
+      },
+      {
+        "id": "good",
+        "text": "good",
+        "pronunciation": {
+          "faReading": "گود",
+          "ipa": "/ɡʊd/"
+        },
+        "meaning": {
+          "fa": "خوب",
+          "en": "good; pleasant"
+        },
+        "example": {
+          "text": "Good, and do you accept payment by card?",
+          "translation": {
+            "en": "Good, and do you accept payment by card?",
+            "fa": "خوب، و پرداخت با کارت را قبول می‌کنید؟"
+          }
+        }
+      },
+      {
+        "id": "do",
+        "text": "do",
+        "pronunciation": {
+          "faReading": "دو",
+          "ipa": "/du/"
+        },
+        "meaning": {
+          "fa": "انجام دادن",
+          "en": "do; to perform"
+        },
+        "example": {
+          "text": "Good, and do you accept payment by card?",
+          "translation": {
+            "en": "Good, and do you accept payment by card?",
+            "fa": "خوب، و پرداخت با کارت را قبول می‌کنید؟"
+          }
+        }
+      },
+      {
+        "id": "accept",
+        "text": "accept",
+        "pronunciation": {
+          "faReading": "اَکسِپت",
+          "ipa": "/əkˈsɛpt/"
+        },
+        "meaning": {
+          "fa": "قبول کردن",
+          "en": "accept; to agree to take"
+        },
+        "example": {
+          "text": "Good, and do you accept payment by card?",
+          "translation": {
+            "en": "Good, and do you accept payment by card?",
+            "fa": "خوب، و پرداخت با کارت را قبول می‌کنید؟"
+          }
+        }
+      },
+      {
+        "id": "payment",
+        "text": "payment",
+        "pronunciation": {
+          "faReading": "پِیمِنت",
+          "ipa": "/ˈpeɪmənt/"
+        },
+        "meaning": {
+          "fa": "پرداخت",
+          "en": "payment; giving money"
+        },
+        "example": {
+          "text": "Good, and do you accept payment by card?",
+          "translation": {
+            "en": "Good, and do you accept payment by card?",
+            "fa": "خوب، و پرداخت با کارت را قبول می‌کنید؟"
+          }
+        }
+      },
+      {
+        "id": "card",
+        "text": "card",
+        "pronunciation": {
+          "faReading": "کارد",
+          "ipa": "/kɑrd/"
+        },
+        "meaning": {
+          "fa": "کارت",
+          "en": "card; a payment card"
+        },
+        "example": {
+          "text": "Good, and do you accept payment by card?",
+          "translation": {
+            "en": "Good, and do you accept payment by card?",
+            "fa": "خوب، و پرداخت با کارت را قبول می‌کنید؟"
+          }
+        }
+      },
+      {
+        "id": "we",
+        "text": "we",
+        "pronunciation": {
+          "faReading": "وی",
+          "ipa": "/wi/"
+        },
+        "meaning": {
+          "fa": "ما",
+          "en": "we; the speakers"
+        },
+        "example": {
+          "text": "Yes, we do, or you can pay in cash if you prefer.",
+          "translation": {
+            "en": "Yes, we do, or you can pay in cash if you prefer.",
+            "fa": "بله، یا اگر ترجیح می‌دهی نقد می‌پردازی."
+          }
+        }
+      },
+      {
+        "id": "or",
+        "text": "or",
+        "pronunciation": {
+          "faReading": "اور",
+          "ipa": "/ɔr/"
+        },
+        "meaning": {
+          "fa": "یا",
+          "en": "or; a choice"
+        },
+        "example": {
+          "text": "Yes, we do, or you can pay in cash if you prefer.",
+          "translation": {
+            "en": "Yes, we do, or you can pay in cash if you prefer.",
+            "fa": "بله، یا اگر ترجیح می‌دهی نقد می‌پردازی."
+          }
+        }
+      },
+      {
+        "id": "can",
+        "text": "can",
+        "pronunciation": {
+          "faReading": "کَن",
+          "ipa": "/kæn/"
+        },
+        "meaning": {
+          "fa": "می‌تواند",
+          "en": "can; able to"
+        },
+        "example": {
+          "text": "Yes, we do, or you can pay in cash if you prefer.",
+          "translation": {
+            "en": "Yes, we do, or you can pay in cash if you prefer.",
+            "fa": "بله، یا اگر ترجیح می‌دهی نقد می‌پردازی."
+          }
+        }
+      },
+      {
+        "id": "pay",
+        "text": "pay",
+        "pronunciation": {
+          "faReading": "پِی",
+          "ipa": "/peɪ/"
+        },
+        "meaning": {
+          "fa": "پرداخت کردن",
+          "en": "pay; to give money"
+        },
+        "example": {
+          "text": "Yes, we do, or you can pay in cash if you prefer.",
+          "translation": {
+            "en": "Yes, we do, or you can pay in cash if you prefer.",
+            "fa": "بله، یا اگر ترجیح می‌دهی نقد می‌پردازی."
+          }
+        }
+      },
+      {
+        "id": "in",
+        "text": "in",
+        "pronunciation": {
+          "faReading": "این",
+          "ipa": "/ɪn/"
+        },
+        "meaning": {
+          "fa": "در",
+          "en": "in; inside"
+        },
+        "example": {
+          "text": "Yes, we do, or you can pay in cash if you prefer.",
+          "translation": {
+            "en": "Yes, we do, or you can pay in cash if you prefer.",
+            "fa": "بله، یا اگر ترجیح می‌دهی نقد می‌پردازی."
+          }
+        }
+      },
+      {
+        "id": "cash",
+        "text": "cash",
+        "pronunciation": {
+          "faReading": "کَش",
+          "ipa": "/kæʃ/"
+        },
+        "meaning": {
+          "fa": "پول نقد",
+          "en": "cash; money coins/notes"
+        },
+        "example": {
+          "text": "Yes, we do, or you can pay in cash if you prefer.",
+          "translation": {
+            "en": "Yes, we do, or you can pay in cash if you prefer.",
+            "fa": "بله، یا اگر ترجیح می‌دهی نقد می‌پردازی."
+          }
+        }
+      },
+      {
+        "id": "if",
+        "text": "if",
+        "pronunciation": {
+          "faReading": "ایف",
+          "ipa": "/ɪf/"
+        },
+        "meaning": {
+          "fa": "اگر",
+          "en": "if; on condition"
+        },
+        "example": {
+          "text": "Yes, we do, or you can pay in cash if you prefer.",
+          "translation": {
+            "en": "Yes, we do, or you can pay in cash if you prefer.",
+            "fa": "بله، یا اگر ترجیح می‌دهی نقد می‌پردازی."
+          }
+        }
+      },
+      {
+        "id": "prefer",
+        "text": "prefer",
+        "pronunciation": {
+          "faReading": "پریفِر",
+          "ipa": "/prɪˈfɜr/"
+        },
+        "meaning": {
+          "fa": "ترجیح دادن",
+          "en": "prefer; to like better"
+        },
+        "example": {
+          "text": "Yes, we do, or you can pay in cash if you prefer.",
+          "translation": {
+            "en": "Yes, we do, or you can pay in cash if you prefer.",
+            "fa": "بله، یا اگر ترجیح می‌دهی نقد می‌پردازی."
+          }
+        }
+      },
+      {
+        "id": "total",
+        "text": "total",
+        "pronunciation": {
+          "faReading": "توتال",
+          "ipa": "/ˈtoʊtl/"
+        },
+        "meaning": {
+          "fa": "مجموع",
+          "en": "total; the whole sum"
+        },
+        "example": {
+          "text": "I will pay by card, the total is how much exactly?",
+          "translation": {
+            "en": "I will pay by card, the total is how much exactly?",
+            "fa": "با کارت پرداخت می‌کنم، جمعاً دقیقاً چقدر است؟"
+          }
+        }
+      },
+      {
+        "id": "how",
+        "text": "how",
+        "pronunciation": {
+          "faReading": "هاو",
+          "ipa": "/haʊ/"
+        },
+        "meaning": {
+          "fa": "چطور",
+          "en": "how; in what way"
+        },
+        "example": {
+          "text": "I will pay by card, the total is how much exactly?",
+          "translation": {
+            "en": "I will pay by card, the total is how much exactly?",
+            "fa": "با کارت پرداخت می‌کنم، جمعاً دقیقاً چقدر است؟"
+          }
+        }
+      },
+      {
+        "id": "much",
+        "text": "much",
+        "pronunciation": {
+          "faReading": "ماچ",
+          "ipa": "/mʌtʃ/"
+        },
+        "meaning": {
+          "fa": "زیاد",
+          "en": "much; a large amount"
+        },
+        "example": {
+          "text": "I will pay by card, the total is how much exactly?",
+          "translation": {
+            "en": "I will pay by card, the total is how much exactly?",
+            "fa": "با کارت پرداخت می‌کنم، جمعاً دقیقاً چقدر است؟"
+          }
+        }
+      },
+      {
+        "id": "exactly",
+        "text": "exactly",
+        "pronunciation": {
+          "faReading": "اِگزَکتلی",
+          "ipa": "/ɪɡˈzæktli/"
+        },
+        "meaning": {
+          "fa": "دقیقاً",
+          "en": "exactly; with no error"
+        },
+        "example": {
+          "text": "I will pay by card, the total is how much exactly?",
+          "translation": {
+            "en": "I will pay by card, the total is how much exactly?",
+            "fa": "با کارت پرداخت می‌کنم، جمعاً دقیقاً چقدر است؟"
+          }
+        }
+      },
+      {
+        "id": "twelve",
+        "text": "twelve",
+        "pronunciation": {
+          "faReading": "توِلو",
+          "ipa": "/twɛlv/"
+        },
+        "meaning": {
+          "fa": "دوازده",
+          "en": "twelve; the number 12"
+        },
+        "example": {
+          "text": "The total is twelve units after the discount, here is your receipt.",
+          "translation": {
+            "en": "The total is twelve units after the discount, here is your receipt.",
+            "fa": "مجموع پس از تخفیف دوازده واحد است، رسید شما اینجاست."
+          }
+        }
+      },
+      {
+        "id": "units",
+        "text": "units",
+        "pronunciation": {
+          "faReading": "یونیتس",
+          "ipa": "/ˈjunɪts/"
+        },
+        "meaning": {
+          "fa": "واحدها (پول فرضی)",
+          "en": "units; price units"
+        },
+        "example": {
+          "text": "The total is twelve units after the discount, here is your receipt.",
+          "translation": {
+            "en": "The total is twelve units after the discount, here is your receipt.",
+            "fa": "مجموع پس از تخفیف دوازده واحد است، رسید شما اینجاست."
+          }
+        }
+      },
+      {
+        "id": "after",
+        "text": "after",
+        "pronunciation": {
+          "faReading": "اَفتر",
+          "ipa": "/ˈæftər/"
+        },
+        "meaning": {
+          "fa": "بعد از",
+          "en": "after; following in time"
+        },
+        "example": {
+          "text": "The total is twelve units after the discount, here is your receipt.",
+          "translation": {
+            "en": "The total is twelve units after the discount, here is your receipt.",
+            "fa": "مجموع پس از تخفیف دوازده واحد است، رسید شما اینجاست."
+          }
+        }
+      },
+      {
+        "id": "your",
+        "text": "your",
+        "pronunciation": {
+          "faReading": "یور",
+          "ipa": "/jɔr/"
+        },
+        "meaning": {
+          "fa": "شما",
+          "en": "your; belonging to you"
+        },
+        "example": {
+          "text": "The total is twelve units after the discount, here is your receipt.",
+          "translation": {
+            "en": "The total is twelve units after the discount, here is your receipt.",
+            "fa": "مجموع پس از تخفیف دوازده واحد است، رسید شما اینجاست."
+          }
+        }
+      },
+      {
+        "id": "receipt",
+        "text": "receipt",
+        "pronunciation": {
+          "faReading": "رِسیت",
+          "ipa": "/rɪˈsit/"
+        },
+        "meaning": {
+          "fa": "رسید",
+          "en": "receipt; proof of payment"
+        },
+        "example": {
+          "text": "The total is twelve units after the discount, here is your receipt.",
+          "translation": {
+            "en": "The total is twelve units after the discount, here is your receipt.",
+            "fa": "مجموع پس از تخفیف دوازده واحد است، رسید شما اینجاست."
+          }
+        }
+      },
+      {
+        "id": "thank",
+        "text": "thank",
+        "pronunciation": {
+          "faReading": "تَنک",
+          "ipa": "/θæŋk/"
+        },
+        "meaning": {
+          "fa": "تشکر کردن",
+          "en": "thank; to express gratitude"
+        },
+        "example": {
+          "text": "Thank you, have a good day, and sorry for the wait.",
+          "translation": {
+            "en": "Thank you, have a good day, and sorry for the wait.",
+            "fa": "متشکرم، روز خوبی داشته باشید، و ببخشید برای صبر کردن."
+          }
+        }
+      },
+      {
+        "id": "have",
+        "text": "have",
+        "pronunciation": {
+          "faReading": "هَو",
+          "ipa": "/hæv/"
+        },
+        "meaning": {
+          "fa": "داشتن",
+          "en": "have; to possess"
+        },
+        "example": {
+          "text": "Thank you, have a good day, and sorry for the wait.",
+          "translation": {
+            "en": "Thank you, have a good day, and sorry for the wait.",
+            "fa": "متشکرم، روز خوبی داشته باشید، و ببخشید برای صبر کردن."
+          }
+        }
+      },
+      {
+        "id": "a",
+        "text": "a",
+        "pronunciation": {
+          "faReading": "ا",
+          "ipa": "/ə/"
+        },
+        "meaning": {
+          "fa": "یک؛ یکی",
+          "en": "a; one (indefinite article)"
+        },
+        "example": {
+          "text": "Thank you, have a good day, and sorry for the wait.",
+          "translation": {
+            "en": "Thank you, have a good day, and sorry for the wait.",
+            "fa": "متشکرم، روز خوبی داشته باشید، و ببخشید برای صبر کردن."
+          }
+        }
+      },
+      {
+        "id": "day",
+        "text": "day",
+        "pronunciation": {
+          "faReading": "دِی",
+          "ipa": "/deɪ/"
+        },
+        "meaning": {
+          "fa": "روز",
+          "en": "day; twenty-four hours"
+        },
+        "example": {
+          "text": "Thank you, have a good day, and sorry for the wait.",
+          "translation": {
+            "en": "Thank you, have a good day, and sorry for the wait.",
+            "fa": "متشکرم، روز خوبی داشته باشید، و ببخشید برای صبر کردن."
+          }
+        }
+      },
+      {
+        "id": "sorry",
+        "text": "sorry",
+        "pronunciation": {
+          "faReading": "ساری",
+          "ipa": "/ˈsɑri/"
+        },
+        "meaning": {
+          "fa": "متأسف",
+          "en": "sorry; feeling regret"
+        },
+        "example": {
+          "text": "Thank you, have a good day, and sorry for the wait.",
+          "translation": {
+            "en": "Thank you, have a good day, and sorry for the wait.",
+            "fa": "متشکرم، روز خوبی داشته باشید، و ببخشید برای صبر کردن."
+          }
+        }
+      },
+      {
+        "id": "for",
+        "text": "for",
+        "pronunciation": {
+          "faReading": "فور",
+          "ipa": "/fɔr/"
+        },
+        "meaning": {
+          "fa": "برای",
+          "en": "for; intended to help"
+        },
+        "example": {
+          "text": "Thank you, have a good day, and sorry for the wait.",
+          "translation": {
+            "en": "Thank you, have a good day, and sorry for the wait.",
+            "fa": "متشکرم، روز خوبی داشته باشید، و ببخشید برای صبر کردن."
+          }
+        }
+      },
+      {
+        "id": "wait",
+        "text": "wait",
+        "pronunciation": {
+          "faReading": "وِیت",
+          "ipa": "/weɪt/"
+        },
+        "meaning": {
+          "fa": "صبر کردن",
+          "en": "wait; to stay for"
+        },
+        "example": {
+          "text": "Thank you, have a good day, and sorry for the wait.",
+          "translation": {
+            "en": "Thank you, have a good day, and sorry for the wait.",
+            "fa": "متشکرم، روز خوبی داشته باشید، و ببخشید برای صبر کردن."
+          }
+        }
+      },
+      {
+        "id": "no",
+        "text": "no",
+        "pronunciation": {
+          "faReading": "نو",
+          "ipa": "/noʊ/"
+        },
+        "meaning": {
+          "fa": "نه",
+          "en": "no; a negative"
+        },
+        "example": {
+          "text": "No problem at all, thank you for shopping with us.",
+          "translation": {
+            "en": "No problem at all, thank you for shopping with us.",
+            "fa": "اصلاً مشکلی نیست، ممنون که از ما خرید کردید."
+          }
+        }
+      },
+      {
+        "id": "problem",
+        "text": "problem",
+        "pronunciation": {
+          "faReading": "پرابلِم",
+          "ipa": "/ˈprɑbləm/"
+        },
+        "meaning": {
+          "fa": "مشکل",
+          "en": "problem; a difficulty"
+        },
+        "example": {
+          "text": "No problem at all, thank you for shopping with us.",
+          "translation": {
+            "en": "No problem at all, thank you for shopping with us.",
+            "fa": "اصلاً مشکلی نیست، ممنون که از ما خرید کردید."
+          }
+        }
+      },
+      {
+        "id": "all",
+        "text": "all",
+        "pronunciation": {
+          "faReading": "آل",
+          "ipa": "/ɔl/"
+        },
+        "meaning": {
+          "fa": "همه",
+          "en": "all; the whole amount"
+        },
+        "example": {
+          "text": "No problem at all, thank you for shopping with us.",
+          "translation": {
+            "en": "No problem at all, thank you for shopping with us.",
+            "fa": "اصلاً مشکلی نیست، ممنون که از ما خرید کردید."
+          }
+        }
+      },
+      {
+        "id": "shopping",
+        "text": "shopping",
+        "pronunciation": {
+          "faReading": "شاپینگ",
+          "ipa": "/ˈʃɑpɪŋ/"
+        },
+        "meaning": {
+          "fa": "خرید",
+          "en": "shopping; buying goods"
+        },
+        "example": {
+          "text": "No problem at all, thank you for shopping with us.",
+          "translation": {
+            "en": "No problem at all, thank you for shopping with us.",
+            "fa": "اصلاً مشکلی نیست، ممنون که از ما خرید کردید."
+          }
+        }
+      },
+      {
+        "id": "with",
+        "text": "with",
+        "pronunciation": {
+          "faReading": "وید",
+          "ipa": "/wɪð/"
+        },
+        "meaning": {
+          "fa": "با",
+          "en": "with; together with"
+        },
+        "example": {
+          "text": "No problem at all, thank you for shopping with us.",
+          "translation": {
+            "en": "No problem at all, thank you for shopping with us.",
+            "fa": "اصلاً مشکلی نیست، ممنون که از ما خرید کردید."
+          }
+        }
+      },
+      {
+        "id": "us",
+        "text": "us",
+        "pronunciation": {
+          "faReading": "آس",
+          "ipa": "/ʌs/"
+        },
+        "meaning": {
+          "fa": "ما را",
+          "en": "us; we object"
+        },
+        "example": {
+          "text": "No problem at all, thank you for shopping with us.",
+          "translation": {
+            "en": "No problem at all, thank you for shopping with us.",
+            "fa": "اصلاً مشکلی نیست، ممنون که از ما خرید کردید."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "could-you",
+        "title": {
+          "en": "Could you take my items, please?",
+          "fa": "می‌توانی وسایل مرا برداری لطفاً؟"
+        },
+        "explanation": {
+          "en": "Could you …? is a polite request. A short reply such as 'Of course' is enough.",
+          "fa": "Could you …? درخواست مؤدبانه است. پاسخ کوتاهی مثل Of course کافی است."
+        },
+        "example": {
+          "text": "Could you take my items, please, I am at the cashier.",
+          "translation": {
+            "en": "Could you take my items, please, I am at the cashier.",
+            "fa": "می‌توانی وسایل مرا برداری لطفاً، من پای صندوق هستم."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'could you' for polite requests.",
+          "fa": "برای درخواست مودبانه از could you استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Polite request",
+              "fa": "درخواست مودبانه"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "could you take my items"
+                },
+                {
+                  "en": "Could you + verb?",
+                  "fa": "می‌توانی + فعل؟"
+                },
+                {
+                  "en": "Polite ask",
+                  "fa": "درخواست مودبانه"
+                }
+              ],
+              [
+                {
+                  "text": "of course"
+                },
+                {
+                  "en": "Of course",
+                  "fa": "حتماً"
+                },
+                {
+                  "en": "Willing yes",
+                  "fa": "بله با میل"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "on-promotion",
+        "title": {
+          "en": "Two of them are on promotion.",
+          "fa": "دو تا از آن‌ها تخفیف‌دارند."
+        },
+        "explanation": {
+          "en": "On promotion means a temporary price reduction. Use on for the state.",
+          "fa": "On promotion یعنی کاهش موقت قیمت. برای این حالت از on استفاده کن."
+        },
+        "example": {
+          "text": "There are eight items, and two of them are on promotion.",
+          "translation": {
+            "en": "There are eight items, and two of them are on promotion.",
+            "fa": "هشت قلم هستند و دو تا از آن‌ها تخفیف‌دارند."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'on promotion' for discounted items.",
+          "fa": "برای کالاهای تخفیف‌دار از on promotion استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Promotion state",
+              "fa": "وضعیت تخفیف"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "on promotion"
+                },
+                {
+                  "en": "on + promotion",
+                  "fa": "در + تخفیف"
+                },
+                {
+                  "en": "Discounted",
+                  "fa": "تخفیف‌دار"
+                }
+              ],
+              [
+                {
+                  "text": "the discount is already applied"
+                },
+                {
+                  "en": "discount + applied",
+                  "fa": "تخفیف + اعمال‌شده"
+                },
+                {
+                  "en": "Taken off",
+                  "fa": "کسر شده"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "accept-payment",
+        "title": {
+          "en": "Do you accept payment by card?",
+          "fa": "پرداخت با کارت را قبول می‌کنید؟"
+        },
+        "explanation": {
+          "en": "Do you accept …? asks if a method is allowed. By card means with a card.",
+          "fa": "Do you accept …? می‌پرسد روشی مجاز است یا نه. by card یعنی با کارت."
+        },
+        "example": {
+          "text": "Good, and do you accept payment by card?",
+          "translation": {
+            "en": "Good, and do you accept payment by card?",
+            "fa": "خوب، و پرداخت با کارت را قبول می‌کنید؟"
+          }
+        },
+        "takeaway": {
+          "en": "Use 'accept payment by card' for card questions.",
+          "fa": "برای پرسش کارت از accept payment by card استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Payment methods",
+              "fa": "روش‌های پرداخت"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "accept payment by card"
+                },
+                {
+                  "en": "accept + payment by + method",
+                  "fa": "قبول + پرداخت با + روش"
+                },
+                {
+                  "en": "Ask method",
+                  "fa": "روش بپرس"
+                }
+              ],
+              [
+                {
+                  "text": "pay in cash"
+                },
+                {
+                  "en": "pay in + cash",
+                  "fa": "پرداخت با + نقد"
+                },
+                {
+                  "en": "Pay cash",
+                  "fa": "نقد بپرداز"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "the-total",
+        "title": {
+          "en": "The total is twelve units after the discount.",
+          "fa": "مجموع پس از تخفیف دوازده واحد است."
+        },
+        "explanation": {
+          "en": "The total is the final sum. After the discount shows what changed the price.",
+          "fa": "The total مجموع نهایی است. after the discount نشان می‌دهد چه چیزی قیمت را عوض کرد."
+        },
+        "example": {
+          "text": "The total is twelve units after the discount, here is your receipt.",
+          "translation": {
+            "en": "The total is twelve units after the discount, here is your receipt.",
+            "fa": "مجموع پس از تخفیف دوازده واحد است، رسید شما اینجاست."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'the total' for the final sum and 'after the discount' for the change.",
+          "fa": "برای مجموع نهایی از the total و برای تغییر از after the discount استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Total and discount",
+              "fa": "مجموع و تخفیف"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "the total is twelve units"
+                },
+                {
+                  "en": "the total is + amount",
+                  "fa": "مجموع + مقدار است"
+                },
+                {
+                  "en": "Final sum",
+                  "fa": "مبلغ نهایی"
+                }
+              ],
+              [
+                {
+                  "text": "after the discount"
+                },
+                {
+                  "en": "after + the discount",
+                  "fa": "پس از + تخفیف"
+                },
+                {
+                  "en": "Resulting price",
+                  "fa": "قیمت حاصل"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "no-problem",
+        "title": {
+          "en": "No problem at all, thank you for shopping with us.",
+          "fa": "اصلاً مشکلی نیست، ممنون که از ما خرید کردید."
+        },
+        "explanation": {
+          "en": "No problem at all answers an apology kindly. Thank you for shopping is a polite close.",
+          "fa": "No problem at all با مهربانی به عذرخواهی پاسخ می‌دهد. Thank you for shopping پایان مودبانه است."
+        },
+        "example": {
+          "text": "No problem at all, thank you for shopping with us.",
+          "translation": {
+            "en": "No problem at all, thank you for shopping with us.",
+            "fa": "اصلاً مشکلی نیست، ممنون که از ما خرید کردید."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'no problem at all' to reassure and close politely.",
+          "fa": "برای آرامش و پایان مودبانه از no problem at all استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Reassuring close",
+              "fa": "پایان آرام‌بخش"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "no problem at all"
+                },
+                {
+                  "en": "No problem at all",
+                  "fa": "اصلاً مشکلی نیست"
+                },
+                {
+                  "en": "Reassure",
+                  "fa": "آرامش بخش"
+                }
+              ],
+              [
+                {
+                  "text": "thank you for shopping"
+                },
+                {
+                  "en": "thank you for + shopping",
+                  "fa": "ممنون برای + خرید"
+                },
+                {
+                  "en": "Polite close",
+                  "fa": "پایان مودبانه"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "could-you",
+        "text": "Could you",
+        "pronunciation": {
+          "faReading": "کود یو",
+          "ipa": "/kʊd ju/"
+        },
+        "meaning": {
+          "en": "polite way to ask someone to do something",
+          "fa": "می‌توانی"
+        },
+        "context": {
+          "en": "The customer asks the cashier to take items.",
+          "fa": "مشتری از صندوق‌دار می‌خواهد وسایل را بردارد."
+        },
+        "example": {
+          "text": "Could you take my items, please, I am at the cashier.",
+          "translation": {
+            "en": "Could you take my items, please, I am at the cashier.",
+            "fa": "می‌توانی وسایل مرا برداری لطفاً، من پای صندوق هستم."
+          }
+        }
+      },
+      {
+        "id": "on-promotion",
+        "text": "on promotion",
+        "pronunciation": {
+          "faReading": "آن پروموشِن",
+          "ipa": "/ɑn prəˈmoʊʃən/"
+        },
+        "meaning": {
+          "en": "with a temporary discount",
+          "fa": "تخفیف‌دار"
+        },
+        "context": {
+          "en": "Some items have a promotion.",
+          "fa": "برخی اقلام تخفیف دارند."
+        },
+        "example": {
+          "text": "There are eight items, and two of them are on promotion.",
+          "translation": {
+            "en": "There are eight items, and two of them are on promotion.",
+            "fa": "هشت قلم هستند و دو تا از آن‌ها تخفیف‌دارند."
+          }
+        }
+      },
+      {
+        "id": "by-card",
+        "text": "by card",
+        "pronunciation": {
+          "faReading": "بای کارد",
+          "ipa": "/baɪ kɑrd/"
+        },
+        "meaning": {
+          "en": "using a payment card",
+          "fa": "با کارت"
+        },
+        "context": {
+          "en": "The customer asks about card payment.",
+          "fa": "مشتری دربارهٔ پرداخت با کارت می‌پرسد."
+        },
+        "example": {
+          "text": "Good, and do you accept payment by card?",
+          "translation": {
+            "en": "Good, and do you accept payment by card?",
+            "fa": "خوب، و پرداخت با کارت را قبول می‌کنید؟"
+          }
+        }
+      },
+      {
+        "id": "in-cash",
+        "text": "in cash",
+        "pronunciation": {
+          "faReading": "این کَش",
+          "ipa": "/ɪn kæʃ/"
+        },
+        "meaning": {
+          "en": "using coins or notes",
+          "fa": "نقد"
+        },
+        "context": {
+          "en": "Paying in cash is an option.",
+          "fa": "پرداخت نقد یک گزینه است."
+        },
+        "example": {
+          "text": "Yes, we do, or you can pay in cash if you prefer.",
+          "translation": {
+            "en": "Yes, we do, or you can pay in cash if you prefer.",
+            "fa": "بله، یا اگر ترجیح می‌دهی نقد می‌پردازی."
+          }
+        }
+      },
+      {
+        "id": "the-receipt",
+        "text": "your receipt",
+        "pronunciation": {
+          "faReading": "یور رِسیت",
+          "ipa": "/jʊr rɪˈsit/"
+        },
+        "meaning": {
+          "en": "the proof of payment",
+          "fa": "رسید شما"
+        },
+        "context": {
+          "en": "The cashier hands over the receipt.",
+          "fa": "صندوق‌دار رسید را می‌دهد."
+        },
+        "example": {
+          "text": "The total is twelve units after the discount, here is your receipt.",
+          "translation": {
+            "en": "The total is twelve units after the discount, here is your receipt.",
+            "fa": "مجموع پس از تخفیف دوازده واحد است، رسید شما اینجاست."
+          }
+        }
+      },
+      {
+        "id": "no-problem",
+        "text": "No problem at all",
+        "pronunciation": {
+          "faReading": "نو پرابلِم اَت آل",
+          "ipa": "/noʊ ˈprɑbləm ət ɔl/"
+        },
+        "meaning": {
+          "en": "do not worry, it is fine",
+          "fa": "اصلاً مشکلی نیست"
+        },
+        "context": {
+          "en": "The cashier reassures the customer.",
+          "fa": "صندوق‌دار مشتری را آرام می‌کند."
+        },
+        "example": {
+          "text": "No problem at all, thank you for shopping with us.",
+          "translation": {
+            "en": "No problem at all, thank you for shopping with us.",
+            "fa": "اصلاً مشکلی نیست، ممنون که از ما خرید کردید."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "gist",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "What happens at the checkout?",
+          "fa": "در صندوق چه اتفاقی می‌افتد؟"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "en": "Items are scanned and paid for",
+              "fa": "اقلام اسکن و پرداخت می‌شوند"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "en": "Bread is baked",
+              "fa": "نان پخته می‌شود"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "en": "Milk is found",
+              "fa": "شیر پیدا می‌شود"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "en": "The cashier scans items and takes payment.",
+          "fa": "صندوق‌دار اقلام را اسکن و پول می‌گیرد."
+        },
+        "evidenceTurnIds": [
+          "t02",
+          "t08"
+        ]
+      },
+      {
+        "id": "count",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "How many items does the customer have?",
+          "fa": "مشتری چند قلم دارد؟"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "en": "Eight, two on promotion",
+              "fa": "هشت، دو تا تخفیف‌دار"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "en": "Five, all on promotion",
+              "fa": "پنج، همه تخفیف‌دار"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "en": "Twelve, none on promotion",
+              "fa": "دوازده، هیچ‌کدام تخفیف‌دار نیست"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "en": "There are eight items and two are on promotion.",
+          "fa": "هشت قلم هست و دو تا تخفیف‌دارند."
+        },
+        "evidenceTurnIds": [
+          "t03"
+        ]
+      },
+      {
+        "id": "discount",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "Is the promotion already applied?",
+          "fa": "تخفیف اعمال شده است؟"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "en": "Yes, it is already applied",
+              "fa": "بله، قبلاً اعمال شده"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "en": "No, it must be added",
+              "fa": "خیر، باید اضافه شود"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "en": "Only tomorrow",
+              "fa": "فقط فردا"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "en": "The discount is already applied on the screen.",
+          "fa": "تخفیف روی صفحه اعمال شده است."
+        },
+        "evidenceTurnIds": [
+          "t04"
+        ]
+      },
+      {
+        "id": "pay-method",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "How does the customer pay?",
+          "fa": "مشتری چطور پرداخت می‌کند؟"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "en": "By card",
+              "fa": "با کارت"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "en": "In cash",
+              "fa": "نقد"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "en": "By check",
+              "fa": "با چک"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "en": "He says he will pay by card.",
+          "fa": "می‌گوید با کارت پرداخت می‌کند."
+        },
+        "evidenceTurnIds": [
+          "t07"
+        ]
+      },
+      {
+        "id": "total",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "What is the total after the discount?",
+          "fa": "مجموع پس از تخفیف چقدر است؟"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "en": "Twelve units",
+              "fa": "دوازده واحد"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "en": "Eight units",
+              "fa": "هشت واحد"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "en": "Five units",
+              "fa": "پنج واحد"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "en": "The total is twelve units after the discount.",
+          "fa": "مجموع پس از تخفیف دوازده واحد است."
+        },
+        "evidenceTurnIds": [
+          "t08"
+        ]
+      }
+    ]
+  }
+}
