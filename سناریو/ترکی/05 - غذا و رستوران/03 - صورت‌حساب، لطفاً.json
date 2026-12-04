@@ -1,0 +1,1994 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "tr-t05-s03",
+  "categoryId": "food-and-restaurants",
+  "targetLanguage": "tr",
+  "locale": "tr-TR",
+  "level": "A1",
+  "title": {
+    "fa": "صورت‌حساب، لطفاً",
+    "en": "The Bill, Please"
+  },
+  "objective": {
+    "fa": "اقلام صورت‌حساب، شمول سرویس و پرداخت با کارت را تشخیص بده.",
+    "en": "Identify bill items, included service, and card payment."
+  },
+  "speakers": [
+    {
+      "id": "customer",
+      "name": "Customer",
+      "gender": "woman"
+    },
+    {
+      "id": "waiter",
+      "name": "Waiter",
+      "gender": "man"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "customer",
+      "text": "Hesabı alabilir miyim, lütfen?",
+      "translation": {
+        "fa": "صورت‌حساب را می‌دهید لطفاً؟",
+        "en": "Could I have the bill, please?"
+      },
+      "tokens": [
+        {
+          "surface": "Hesabı",
+          "gloss": {
+            "fa": "صورت‌حساب را",
+            "en": "the bill (object)"
+          }
+        },
+        {
+          "surface": "alabilir",
+          "gloss": {
+            "fa": "می‌تواند بگیرد",
+            "en": "can have; can take"
+          }
+        },
+        {
+          "surface": "miyim,",
+          "gloss": {
+            "fa": "آیا من ...؟؛ جزء پرسشی",
+            "en": "first-person question ending"
+          }
+        },
+        {
+          "surface": "lütfen?",
+          "gloss": {
+            "fa": "لطفاً",
+            "en": "please"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "waiter",
+      "text": "Tabii, buyurun, iki çay ve bir sandviç var.",
+      "translation": {
+        "fa": "البته، بفرمایید؛ دو چای و یک ساندویچ است.",
+        "en": "Of course, here you are; there are two teas and a sandwich."
+      },
+      "tokens": [
+        {
+          "surface": "Tabii,",
+          "gloss": {
+            "fa": "البته",
+            "en": "of course"
+          }
+        },
+        {
+          "surface": "buyurun,",
+          "gloss": {
+            "fa": "بفرمایید",
+            "en": "here you are (polite)"
+          }
+        },
+        {
+          "surface": "iki",
+          "gloss": {
+            "fa": "دو",
+            "en": "two"
+          }
+        },
+        {
+          "surface": "çay",
+          "gloss": {
+            "fa": "چای",
+            "en": "tea"
+          }
+        },
+        {
+          "surface": "ve",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "bir",
+          "gloss": {
+            "fa": "یک",
+            "en": "a; one"
+          }
+        },
+        {
+          "surface": "sandviç",
+          "gloss": {
+            "fa": "ساندویچ",
+            "en": "sandwich"
+          }
+        },
+        {
+          "surface": "var.",
+          "gloss": {
+            "fa": "هست؛ وجود دارد",
+            "en": "there is; have"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "customer",
+      "text": "İki bardak çay, kişi başı bir bardak, doğru mu?",
+      "translation": {
+        "fa": "دو لیوان چای، برای هر نفر یک لیوان، درست است؟",
+        "en": "Two glasses of tea, one per person, correct?"
+      },
+      "tokens": [
+        {
+          "surface": "İki",
+          "gloss": {
+            "fa": "دو",
+            "en": "two"
+          }
+        },
+        {
+          "surface": "bardak",
+          "gloss": {
+            "fa": "لیوان",
+            "en": "glass"
+          }
+        },
+        {
+          "surface": "çay,",
+          "gloss": {
+            "fa": "چای",
+            "en": "tea"
+          }
+        },
+        {
+          "surface": "kişi",
+          "gloss": {
+            "fa": "نفر؛ شخص",
+            "en": "person; people after a quantity"
+          }
+        },
+        {
+          "surface": "başı",
+          "gloss": {
+            "fa": "برای هر؛ در kişi başı: برای هر نفر",
+            "en": "per; with kişi: per person"
+          }
+        },
+        {
+          "surface": "bir",
+          "gloss": {
+            "fa": "یک",
+            "en": "a; one"
+          }
+        },
+        {
+          "surface": "bardak,",
+          "gloss": {
+            "fa": "لیوان",
+            "en": "glass"
+          }
+        },
+        {
+          "surface": "doğru",
+          "gloss": {
+            "fa": "درست",
+            "en": "right; correct"
+          }
+        },
+        {
+          "surface": "mu?",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "waiter",
+      "text": "Evet, iki bardak çay ve bir sandviç.",
+      "translation": {
+        "fa": "بله، دو لیوان چای و یک ساندویچ.",
+        "en": "Yes; two glasses of tea and a sandwich."
+      },
+      "tokens": [
+        {
+          "surface": "Evet,",
+          "gloss": {
+            "fa": "بله",
+            "en": "yes"
+          }
+        },
+        {
+          "surface": "iki",
+          "gloss": {
+            "fa": "دو",
+            "en": "two"
+          }
+        },
+        {
+          "surface": "bardak",
+          "gloss": {
+            "fa": "لیوان",
+            "en": "glass"
+          }
+        },
+        {
+          "surface": "çay",
+          "gloss": {
+            "fa": "چای",
+            "en": "tea"
+          }
+        },
+        {
+          "surface": "ve",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "bir",
+          "gloss": {
+            "fa": "یک",
+            "en": "a; one"
+          }
+        },
+        {
+          "surface": "sandviç.",
+          "gloss": {
+            "fa": "ساندویچ",
+            "en": "sandwich"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "customer",
+      "text": "Servis ücreti bu tutara dahil mi?",
+      "translation": {
+        "fa": "هزینهٔ سرویس در این مبلغ حساب شده؟",
+        "en": "Is the service charge included in this amount?"
+      },
+      "tokens": [
+        {
+          "surface": "Servis",
+          "gloss": {
+            "fa": "سرویس؛ خدمات",
+            "en": "service"
+          }
+        },
+        {
+          "surface": "ücreti",
+          "gloss": {
+            "fa": "هزینهٔ؛ در ترکیب servis ücreti",
+            "en": "charge (compound form)"
+          }
+        },
+        {
+          "surface": "bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "tutara",
+          "gloss": {
+            "fa": "در مبلغ؛ به مبلغ",
+            "en": "in the amount (with dahil)"
+          }
+        },
+        {
+          "surface": "dahil",
+          "gloss": {
+            "fa": "شامل؛ دربرگرفته",
+            "en": "included"
+          }
+        },
+        {
+          "surface": "mi?",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "waiter",
+      "text": "Evet, dahil, ayrıca servis ücreti ödemenize gerek yok.",
+      "translation": {
+        "fa": "بله، حساب شده؛ لازم نیست هزینهٔ سرویس را جدا بدهید.",
+        "en": "Yes, it is included; you do not need to pay a separate service charge."
+      },
+      "tokens": [
+        {
+          "surface": "Evet,",
+          "gloss": {
+            "fa": "بله",
+            "en": "yes"
+          }
+        },
+        {
+          "surface": "dahil,",
+          "gloss": {
+            "fa": "شامل؛ دربرگرفته",
+            "en": "included"
+          }
+        },
+        {
+          "surface": "ayrıca",
+          "gloss": {
+            "fa": "جداگانه؛ علاوه بر مبلغ حساب",
+            "en": "separately; in addition to the bill"
+          }
+        },
+        {
+          "surface": "servis",
+          "gloss": {
+            "fa": "سرویس؛ خدمات",
+            "en": "service"
+          }
+        },
+        {
+          "surface": "ücreti",
+          "gloss": {
+            "fa": "هزینهٔ؛ در ترکیب servis ücreti",
+            "en": "charge (compound form)"
+          }
+        },
+        {
+          "surface": "ödemenize",
+          "gloss": {
+            "fa": "به پرداخت شما؛ با gerek yok: لازم نیست بپردازید",
+            "en": "your paying (with gerek yok: no need to pay)"
+          }
+        },
+        {
+          "surface": "gerek",
+          "gloss": {
+            "fa": "لزوم؛ با yok: نیازی نیست",
+            "en": "need; with yok: no need"
+          }
+        },
+        {
+          "surface": "yok.",
+          "gloss": {
+            "fa": "نیست",
+            "en": "there is not; have no"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "customer",
+      "text": "Teşekkürler, kartla ödeyebilir miyim?",
+      "translation": {
+        "fa": "ممنون؛ می‌توانم با کارت بپردازم؟",
+        "en": "Thank you; may I pay by card?"
+      },
+      "tokens": [
+        {
+          "surface": "Teşekkürler,",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        },
+        {
+          "surface": "kartla",
+          "gloss": {
+            "fa": "با کارت",
+            "en": "by card"
+          }
+        },
+        {
+          "surface": "ödeyebilir",
+          "gloss": {
+            "fa": "می‌تواند بپردازد",
+            "en": "can pay"
+          }
+        },
+        {
+          "surface": "miyim?",
+          "gloss": {
+            "fa": "آیا من ...؟؛ جزء پرسشی",
+            "en": "first-person question ending"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "waiter",
+      "text": "Evet, lütfen kartınızı takıp şifrenizi girin, fişiniz burada.",
+      "translation": {
+        "fa": "بله؛ لطفاً کارتتان را وارد کنید و رمزتان را بزنید؛ رسیدتان اینجاست.",
+        "en": "Yes; please insert your card and enter your PIN; here is your receipt."
+      },
+      "tokens": [
+        {
+          "surface": "Evet,",
+          "gloss": {
+            "fa": "بله",
+            "en": "yes"
+          }
+        },
+        {
+          "surface": "lütfen",
+          "gloss": {
+            "fa": "لطفاً",
+            "en": "please"
+          }
+        },
+        {
+          "surface": "kartınızı",
+          "gloss": {
+            "fa": "کارتتان را",
+            "en": "your card (object)"
+          }
+        },
+        {
+          "surface": "takıp",
+          "gloss": {
+            "fa": "وارد کرده و سپس",
+            "en": "inserting and then"
+          }
+        },
+        {
+          "surface": "şifrenizi",
+          "gloss": {
+            "fa": "رمزتان را",
+            "en": "your PIN (object)"
+          }
+        },
+        {
+          "surface": "girin,",
+          "gloss": {
+            "fa": "وارد کنید؛ وارد شوید",
+            "en": "enter (polite)"
+          }
+        },
+        {
+          "surface": "fişiniz",
+          "gloss": {
+            "fa": "رسید شما",
+            "en": "your receipt"
+          }
+        },
+        {
+          "surface": "burada.",
+          "gloss": {
+            "fa": "اینجا",
+            "en": "here"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "customer",
+      "text": "İşlem tamam, fişi de aldım, teşekkürler.",
+      "translation": {
+        "fa": "پرداخت انجام شد؛ رسید را هم گرفتم، ممنون.",
+        "en": "The payment is complete; I have the receipt too, thank you."
+      },
+      "tokens": [
+        {
+          "surface": "İşlem",
+          "gloss": {
+            "fa": "تراکنش؛ عملیات",
+            "en": "transaction; process"
+          }
+        },
+        {
+          "surface": "tamam,",
+          "gloss": {
+            "fa": "تمام؛ تکمیل‌شده",
+            "en": "complete"
+          }
+        },
+        {
+          "surface": "fişi",
+          "gloss": {
+            "fa": "رسید را",
+            "en": "the receipt (object)"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "aldım,",
+          "gloss": {
+            "fa": "گرفتم",
+            "en": "I have taken; I received"
+          }
+        },
+        {
+          "surface": "teşekkürler.",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "hesabı",
+        "pronunciation": {
+          "faReading": "هِساباِ",
+          "ipa": "/hesabɯ/"
+        },
+        "meaning": {
+          "fa": "صورت‌حساب را",
+          "en": "the bill (object)"
+        },
+        "example": {
+          "text": "Hesabı alabilir miyim, lütfen?",
+          "translation": {
+            "fa": "صورت‌حساب را می‌دهید لطفاً؟",
+            "en": "Could I have the bill, please?"
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "alabilir",
+        "pronunciation": {
+          "faReading": "الابیلیر",
+          "ipa": "/alabiliɾ/"
+        },
+        "meaning": {
+          "fa": "می‌تواند بگیرد",
+          "en": "can have; can take"
+        },
+        "example": {
+          "text": "Hesabı alabilir miyim, lütfen?",
+          "translation": {
+            "fa": "صورت‌حساب را می‌دهید لطفاً؟",
+            "en": "Could I have the bill, please?"
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "miyim",
+        "pronunciation": {
+          "faReading": "میییم",
+          "ipa": "/mijim/"
+        },
+        "meaning": {
+          "fa": "آیا من ...؟؛ جزء پرسشی",
+          "en": "first-person question ending"
+        },
+        "example": {
+          "text": "Hesabı alabilir miyim, lütfen?",
+          "translation": {
+            "fa": "صورت‌حساب را می‌دهید لطفاً؟",
+            "en": "Could I have the bill, please?"
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "lütfen",
+        "pronunciation": {
+          "faReading": "لوْتفِن",
+          "ipa": "/lytfen/"
+        },
+        "meaning": {
+          "fa": "لطفاً",
+          "en": "please"
+        },
+        "example": {
+          "text": "Hesabı alabilir miyim, lütfen?",
+          "translation": {
+            "fa": "صورت‌حساب را می‌دهید لطفاً؟",
+            "en": "Could I have the bill, please?"
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "tabii",
+        "pronunciation": {
+          "faReading": "تابیی",
+          "ipa": "/tabii/"
+        },
+        "meaning": {
+          "fa": "البته",
+          "en": "of course"
+        },
+        "example": {
+          "text": "Tabii, buyurun, iki çay ve bir sandviç var.",
+          "translation": {
+            "fa": "البته، بفرمایید؛ دو چای و یک ساندویچ است.",
+            "en": "Of course, here you are; there are two teas and a sandwich."
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "buyurun",
+        "pronunciation": {
+          "faReading": "بویورون",
+          "ipa": "/bujuɾun/"
+        },
+        "meaning": {
+          "fa": "بفرمایید",
+          "en": "here you are (polite)"
+        },
+        "example": {
+          "text": "Tabii, buyurun, iki çay ve bir sandviç var.",
+          "translation": {
+            "fa": "البته، بفرمایید؛ دو چای و یک ساندویچ است.",
+            "en": "Of course, here you are; there are two teas and a sandwich."
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "iki",
+        "pronunciation": {
+          "faReading": "یکی",
+          "ipa": "/iki/"
+        },
+        "meaning": {
+          "fa": "دو",
+          "en": "two"
+        },
+        "example": {
+          "text": "Tabii, buyurun, iki çay ve bir sandviç var.",
+          "translation": {
+            "fa": "البته، بفرمایید؛ دو چای و یک ساندویچ است.",
+            "en": "Of course, here you are; there are two teas and a sandwich."
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "çay",
+        "pronunciation": {
+          "faReading": "چای",
+          "ipa": "/tʃaj/"
+        },
+        "meaning": {
+          "fa": "چای",
+          "en": "tea"
+        },
+        "example": {
+          "text": "Tabii, buyurun, iki çay ve bir sandviç var.",
+          "translation": {
+            "fa": "البته، بفرمایید؛ دو چای و یک ساندویچ است.",
+            "en": "Of course, here you are; there are two teas and a sandwich."
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "ve",
+        "pronunciation": {
+          "faReading": "وِ",
+          "ipa": "/ve/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "and"
+        },
+        "example": {
+          "text": "Tabii, buyurun, iki çay ve bir sandviç var.",
+          "translation": {
+            "fa": "البته، بفرمایید؛ دو چای و یک ساندویچ است.",
+            "en": "Of course, here you are; there are two teas and a sandwich."
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "bir",
+        "pronunciation": {
+          "faReading": "بیر",
+          "ipa": "/biɾ/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "a; one"
+        },
+        "example": {
+          "text": "Tabii, buyurun, iki çay ve bir sandviç var.",
+          "translation": {
+            "fa": "البته، بفرمایید؛ دو چای و یک ساندویچ است.",
+            "en": "Of course, here you are; there are two teas and a sandwich."
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "sandviç",
+        "pronunciation": {
+          "faReading": "ساندویچ",
+          "ipa": "/sandvitʃ/"
+        },
+        "meaning": {
+          "fa": "ساندویچ",
+          "en": "sandwich"
+        },
+        "example": {
+          "text": "Tabii, buyurun, iki çay ve bir sandviç var.",
+          "translation": {
+            "fa": "البته، بفرمایید؛ دو چای و یک ساندویچ است.",
+            "en": "Of course, here you are; there are two teas and a sandwich."
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "var",
+        "pronunciation": {
+          "faReading": "وار",
+          "ipa": "/vaɾ/"
+        },
+        "meaning": {
+          "fa": "هست؛ وجود دارد",
+          "en": "there is; have"
+        },
+        "example": {
+          "text": "Tabii, buyurun, iki çay ve bir sandviç var.",
+          "translation": {
+            "fa": "البته، بفرمایید؛ دو چای و یک ساندویچ است.",
+            "en": "Of course, here you are; there are two teas and a sandwich."
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "bardak",
+        "pronunciation": {
+          "faReading": "بارداک",
+          "ipa": "/baɾdak/"
+        },
+        "meaning": {
+          "fa": "لیوان",
+          "en": "glass"
+        },
+        "example": {
+          "text": "İki bardak çay, kişi başı bir bardak, doğru mu?",
+          "translation": {
+            "fa": "دو لیوان چای، برای هر نفر یک لیوان، درست است؟",
+            "en": "Two glasses of tea, one per person, correct?"
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "kişi",
+        "pronunciation": {
+          "faReading": "کیشی",
+          "ipa": "/kiʃi/"
+        },
+        "meaning": {
+          "fa": "نفر؛ شخص",
+          "en": "person; people after a quantity"
+        },
+        "example": {
+          "text": "İki bardak çay, kişi başı bir bardak, doğru mu?",
+          "translation": {
+            "fa": "دو لیوان چای، برای هر نفر یک لیوان، درست است؟",
+            "en": "Two glasses of tea, one per person, correct?"
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "başı",
+        "pronunciation": {
+          "faReading": "باشاِ",
+          "ipa": "/baʃɯ/"
+        },
+        "meaning": {
+          "fa": "برای هر؛ در kişi başı: برای هر نفر",
+          "en": "per; with kişi: per person"
+        },
+        "example": {
+          "text": "İki bardak çay, kişi başı bir bardak, doğru mu?",
+          "translation": {
+            "fa": "دو لیوان چای، برای هر نفر یک لیوان، درست است؟",
+            "en": "Two glasses of tea, one per person, correct?"
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "doğru",
+        "pronunciation": {
+          "faReading": "دُ:رو",
+          "ipa": "/doːɾu/"
+        },
+        "meaning": {
+          "fa": "درست",
+          "en": "right; correct"
+        },
+        "example": {
+          "text": "İki bardak çay, kişi başı bir bardak, doğru mu?",
+          "translation": {
+            "fa": "دو لیوان چای، برای هر نفر یک لیوان، درست است؟",
+            "en": "Two glasses of tea, one per person, correct?"
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "mu",
+        "pronunciation": {
+          "faReading": "مو",
+          "ipa": "/mu/"
+        },
+        "meaning": {
+          "fa": "آیا؛ جزء پرسشی",
+          "en": "question particle"
+        },
+        "example": {
+          "text": "İki bardak çay, kişi başı bir bardak, doğru mu?",
+          "translation": {
+            "fa": "دو لیوان چای، برای هر نفر یک لیوان، درست است؟",
+            "en": "Two glasses of tea, one per person, correct?"
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "evet",
+        "pronunciation": {
+          "faReading": "اِوِت",
+          "ipa": "/evet/"
+        },
+        "meaning": {
+          "fa": "بله",
+          "en": "yes"
+        },
+        "example": {
+          "text": "Evet, iki bardak çay ve bir sandviç.",
+          "translation": {
+            "fa": "بله، دو لیوان چای و یک ساندویچ.",
+            "en": "Yes; two glasses of tea and a sandwich."
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "servis",
+        "pronunciation": {
+          "faReading": "سِرویس",
+          "ipa": "/seɾvis/"
+        },
+        "meaning": {
+          "fa": "سرویس؛ خدمات",
+          "en": "service"
+        },
+        "example": {
+          "text": "Servis ücreti bu tutara dahil mi?",
+          "translation": {
+            "fa": "هزینهٔ سرویس در این مبلغ حساب شده؟",
+            "en": "Is the service charge included in this amount?"
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "ücreti",
+        "pronunciation": {
+          "faReading": "وْجرِتی",
+          "ipa": "/ydʒɾeti/"
+        },
+        "meaning": {
+          "fa": "هزینهٔ؛ در ترکیب servis ücreti",
+          "en": "charge (compound form)"
+        },
+        "example": {
+          "text": "Servis ücreti bu tutara dahil mi?",
+          "translation": {
+            "fa": "هزینهٔ سرویس در این مبلغ حساب شده؟",
+            "en": "Is the service charge included in this amount?"
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "bu",
+        "pronunciation": {
+          "faReading": "بو",
+          "ipa": "/bu/"
+        },
+        "meaning": {
+          "fa": "این",
+          "en": "this"
+        },
+        "example": {
+          "text": "Servis ücreti bu tutara dahil mi?",
+          "translation": {
+            "fa": "هزینهٔ سرویس در این مبلغ حساب شده؟",
+            "en": "Is the service charge included in this amount?"
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "tutara",
+        "pronunciation": {
+          "faReading": "توتارا",
+          "ipa": "/tutaɾa/"
+        },
+        "meaning": {
+          "fa": "در مبلغ؛ به مبلغ",
+          "en": "in the amount (with dahil)"
+        },
+        "example": {
+          "text": "Servis ücreti bu tutara dahil mi?",
+          "translation": {
+            "fa": "هزینهٔ سرویس در این مبلغ حساب شده؟",
+            "en": "Is the service charge included in this amount?"
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "dahil",
+        "pronunciation": {
+          "faReading": "داآهیل",
+          "ipa": "/daːhil/"
+        },
+        "meaning": {
+          "fa": "شامل؛ دربرگرفته",
+          "en": "included"
+        },
+        "example": {
+          "text": "Servis ücreti bu tutara dahil mi?",
+          "translation": {
+            "fa": "هزینهٔ سرویس در این مبلغ حساب شده؟",
+            "en": "Is the service charge included in this amount?"
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "mi",
+        "pronunciation": {
+          "faReading": "می",
+          "ipa": "/mi/"
+        },
+        "meaning": {
+          "fa": "آیا؛ جزء پرسشی",
+          "en": "question particle"
+        },
+        "example": {
+          "text": "Servis ücreti bu tutara dahil mi?",
+          "translation": {
+            "fa": "هزینهٔ سرویس در این مبلغ حساب شده؟",
+            "en": "Is the service charge included in this amount?"
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "ayrıca",
+        "pronunciation": {
+          "faReading": "ایراِجا",
+          "ipa": "/ajɾɯdʒa/"
+        },
+        "meaning": {
+          "fa": "جداگانه؛ علاوه بر مبلغ حساب",
+          "en": "separately; in addition to the bill"
+        },
+        "example": {
+          "text": "Evet, dahil, ayrıca servis ücreti ödemenize gerek yok.",
+          "translation": {
+            "fa": "بله، حساب شده؛ لازم نیست هزینهٔ سرویس را جدا بدهید.",
+            "en": "Yes, it is included; you do not need to pay a separate service charge."
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "ödemenize",
+        "pronunciation": {
+          "faReading": "ؤدِمِنیزِ",
+          "ipa": "/ødemenize/"
+        },
+        "meaning": {
+          "fa": "به پرداخت شما؛ با gerek yok: لازم نیست بپردازید",
+          "en": "your paying (with gerek yok: no need to pay)"
+        },
+        "example": {
+          "text": "Evet, dahil, ayrıca servis ücreti ödemenize gerek yok.",
+          "translation": {
+            "fa": "بله، حساب شده؛ لازم نیست هزینهٔ سرویس را جدا بدهید.",
+            "en": "Yes, it is included; you do not need to pay a separate service charge."
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "gerek",
+        "pronunciation": {
+          "faReading": "گِرِک",
+          "ipa": "/ɡeɾek/"
+        },
+        "meaning": {
+          "fa": "لزوم؛ با yok: نیازی نیست",
+          "en": "need; with yok: no need"
+        },
+        "example": {
+          "text": "Evet, dahil, ayrıca servis ücreti ödemenize gerek yok.",
+          "translation": {
+            "fa": "بله، حساب شده؛ لازم نیست هزینهٔ سرویس را جدا بدهید.",
+            "en": "Yes, it is included; you do not need to pay a separate service charge."
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "yok",
+        "pronunciation": {
+          "faReading": "یُک",
+          "ipa": "/jok/"
+        },
+        "meaning": {
+          "fa": "نیست",
+          "en": "there is not; have no"
+        },
+        "example": {
+          "text": "Evet, dahil, ayrıca servis ücreti ödemenize gerek yok.",
+          "translation": {
+            "fa": "بله، حساب شده؛ لازم نیست هزینهٔ سرویس را جدا بدهید.",
+            "en": "Yes, it is included; you do not need to pay a separate service charge."
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "teşekkürler",
+        "pronunciation": {
+          "faReading": "تِشِکّوْرلِر",
+          "ipa": "/teʃekkyɾleɾ/"
+        },
+        "meaning": {
+          "fa": "ممنون",
+          "en": "thanks"
+        },
+        "example": {
+          "text": "Teşekkürler, kartla ödeyebilir miyim?",
+          "translation": {
+            "fa": "ممنون؛ می‌توانم با کارت بپردازم؟",
+            "en": "Thank you; may I pay by card?"
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "kartla",
+        "pronunciation": {
+          "faReading": "کارتلا",
+          "ipa": "/kaɾtla/"
+        },
+        "meaning": {
+          "fa": "با کارت",
+          "en": "by card"
+        },
+        "example": {
+          "text": "Teşekkürler, kartla ödeyebilir miyim?",
+          "translation": {
+            "fa": "ممنون؛ می‌توانم با کارت بپردازم؟",
+            "en": "Thank you; may I pay by card?"
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "ödeyebilir",
+        "pronunciation": {
+          "faReading": "ؤدِیِبیلیر",
+          "ipa": "/ødejebiliɾ/"
+        },
+        "meaning": {
+          "fa": "می‌تواند بپردازد",
+          "en": "can pay"
+        },
+        "example": {
+          "text": "Teşekkürler, kartla ödeyebilir miyim?",
+          "translation": {
+            "fa": "ممنون؛ می‌توانم با کارت بپردازم؟",
+            "en": "Thank you; may I pay by card?"
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "kartınızı",
+        "pronunciation": {
+          "faReading": "کارتاِناِزاِ",
+          "ipa": "/kaɾtɯnɯzɯ/"
+        },
+        "meaning": {
+          "fa": "کارتتان را",
+          "en": "your card (object)"
+        },
+        "example": {
+          "text": "Evet, lütfen kartınızı takıp şifrenizi girin, fişiniz burada.",
+          "translation": {
+            "fa": "بله؛ لطفاً کارتتان را وارد کنید و رمزتان را بزنید؛ رسیدتان اینجاست.",
+            "en": "Yes; please insert your card and enter your PIN; here is your receipt."
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "takıp",
+        "pronunciation": {
+          "faReading": "تاکاِپ",
+          "ipa": "/takɯp/"
+        },
+        "meaning": {
+          "fa": "وارد کرده و سپس",
+          "en": "inserting and then"
+        },
+        "example": {
+          "text": "Evet, lütfen kartınızı takıp şifrenizi girin, fişiniz burada.",
+          "translation": {
+            "fa": "بله؛ لطفاً کارتتان را وارد کنید و رمزتان را بزنید؛ رسیدتان اینجاست.",
+            "en": "Yes; please insert your card and enter your PIN; here is your receipt."
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "şifrenizi",
+        "pronunciation": {
+          "faReading": "شیفرِنیزی",
+          "ipa": "/ʃifɾenizi/"
+        },
+        "meaning": {
+          "fa": "رمزتان را",
+          "en": "your PIN (object)"
+        },
+        "example": {
+          "text": "Evet, lütfen kartınızı takıp şifrenizi girin, fişiniz burada.",
+          "translation": {
+            "fa": "بله؛ لطفاً کارتتان را وارد کنید و رمزتان را بزنید؛ رسیدتان اینجاست.",
+            "en": "Yes; please insert your card and enter your PIN; here is your receipt."
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "girin",
+        "pronunciation": {
+          "faReading": "گیرین",
+          "ipa": "/ɡiɾin/"
+        },
+        "meaning": {
+          "fa": "وارد کنید؛ وارد شوید",
+          "en": "enter (polite)"
+        },
+        "example": {
+          "text": "Evet, lütfen kartınızı takıp şifrenizi girin, fişiniz burada.",
+          "translation": {
+            "fa": "بله؛ لطفاً کارتتان را وارد کنید و رمزتان را بزنید؛ رسیدتان اینجاست.",
+            "en": "Yes; please insert your card and enter your PIN; here is your receipt."
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "fişiniz",
+        "pronunciation": {
+          "faReading": "فیشینیز",
+          "ipa": "/fiʃiniz/"
+        },
+        "meaning": {
+          "fa": "رسید شما",
+          "en": "your receipt"
+        },
+        "example": {
+          "text": "Evet, lütfen kartınızı takıp şifrenizi girin, fişiniz burada.",
+          "translation": {
+            "fa": "بله؛ لطفاً کارتتان را وارد کنید و رمزتان را بزنید؛ رسیدتان اینجاست.",
+            "en": "Yes; please insert your card and enter your PIN; here is your receipt."
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "burada",
+        "pronunciation": {
+          "faReading": "بورادا",
+          "ipa": "/buɾada/"
+        },
+        "meaning": {
+          "fa": "اینجا",
+          "en": "here"
+        },
+        "example": {
+          "text": "Evet, lütfen kartınızı takıp şifrenizi girin, fişiniz burada.",
+          "translation": {
+            "fa": "بله؛ لطفاً کارتتان را وارد کنید و رمزتان را بزنید؛ رسیدتان اینجاست.",
+            "en": "Yes; please insert your card and enter your PIN; here is your receipt."
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "işlem",
+        "pronunciation": {
+          "faReading": "یشلِم",
+          "ipa": "/iʃlem/"
+        },
+        "meaning": {
+          "fa": "تراکنش؛ عملیات",
+          "en": "transaction; process"
+        },
+        "example": {
+          "text": "İşlem tamam, fişi de aldım, teşekkürler.",
+          "translation": {
+            "fa": "پرداخت انجام شد؛ رسید را هم گرفتم، ممنون.",
+            "en": "The payment is complete; I have the receipt too, thank you."
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "tamam",
+        "pronunciation": {
+          "faReading": "تامام",
+          "ipa": "/tamam/"
+        },
+        "meaning": {
+          "fa": "تمام؛ تکمیل‌شده",
+          "en": "complete"
+        },
+        "example": {
+          "text": "İşlem tamam, fişi de aldım, teşekkürler.",
+          "translation": {
+            "fa": "پرداخت انجام شد؛ رسید را هم گرفتم، ممنون.",
+            "en": "The payment is complete; I have the receipt too, thank you."
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "fişi",
+        "pronunciation": {
+          "faReading": "فیشی",
+          "ipa": "/fiʃi/"
+        },
+        "meaning": {
+          "fa": "رسید را",
+          "en": "the receipt (object)"
+        },
+        "example": {
+          "text": "İşlem tamam, fişi de aldım, teşekkürler.",
+          "translation": {
+            "fa": "پرداخت انجام شد؛ رسید را هم گرفتم، ممنون.",
+            "en": "The payment is complete; I have the receipt too, thank you."
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "de",
+        "pronunciation": {
+          "faReading": "دِ",
+          "ipa": "/de/"
+        },
+        "meaning": {
+          "fa": "هم؛ نیز",
+          "en": "also; too"
+        },
+        "example": {
+          "text": "İşlem tamam, fişi de aldım, teşekkürler.",
+          "translation": {
+            "fa": "پرداخت انجام شد؛ رسید را هم گرفتم، ممنون.",
+            "en": "The payment is complete; I have the receipt too, thank you."
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "aldım",
+        "pronunciation": {
+          "faReading": "الداِم",
+          "ipa": "/aldɯm/"
+        },
+        "meaning": {
+          "fa": "گرفتم",
+          "en": "I have taken; I received"
+        },
+        "example": {
+          "text": "İşlem tamam, fişi de aldım, teşekkürler.",
+          "translation": {
+            "fa": "پرداخت انجام شد؛ رسید را هم گرفتم، ممنون.",
+            "en": "The payment is complete; I have the receipt too, thank you."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "درخواست صورت‌حساب",
+          "en": "Requesting the bill"
+        },
+        "explanation": {
+          "fa": "hesap اینجا صورت‌حساب رستوران است و -ı آن را مفعول می‌کند. درخواست با امکانِ مؤدبانه بیان می‌شود؛ fatura بیشتر برای فاکتور به کار می‌رود.",
+          "en": "Hesap here means a restaurant bill, with -ı marking its object form. The ability question makes a polite request; fatura more often means invoice."
+        },
+        "example": {
+          "text": "Hesabı alabilir miyim, lütfen?",
+          "translation": {
+            "fa": "صورت‌حساب را می‌دهید لطفاً؟",
+            "en": "Could I have the bill, please?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: مفعول + فعل -abilir miyim?",
+          "en": "Use: مفعول + فعل -abilir miyim?"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Hesabı alabilir miyim"
+                },
+                {
+                  "text": "مفعول + فعل -abilir miyim?"
+                },
+                {
+                  "fa": "صورت‌حساب را می‌دهید؟",
+                  "en": "Could I have the bill?"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "برای هر نفر",
+          "en": "Per person"
+        },
+        "explanation": {
+          "fa": "kişi başı توزیع را می‌رساند. دو چای و یک ساندویچ اقلام‌اند؛ از bir bardak نباید نتیجه گرفت مجموعاً فقط یک چای بوده است.",
+          "en": "Kişi başı expresses distribution. The items are two teas and one sandwich; bir bardak does not mean only one tea in total."
+        },
+        "example": {
+          "text": "İki bardak çay, kişi başı bir bardak, doğru mu?",
+          "translation": {
+            "fa": "دو لیوان چای، برای هر نفر یک لیوان، درست است؟",
+            "en": "Two glasses of tea, one per person, correct?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: kişi başı + تعداد",
+          "en": "Use: kişi başı + تعداد"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "kişi başı bir bardak"
+                },
+                {
+                  "text": "kişi başı + تعداد"
+                },
+                {
+                  "fa": "یک لیوان برای هر نفر",
+                  "en": "One glass per person"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "شمول هزینه",
+          "en": "Checking an included charge"
+        },
+        "explanation": {
+          "fa": "dahil با حالت جهتی tutara می‌آید. سؤال فقط دربارهٔ هزینهٔ سرویس است؛ پاسخ نباید به قاعدهٔ جهانیِ انعام یا تمام مالیات‌ها تعمیم داده شود.",
+          "en": "Dahil takes dative tutara. The question concerns the service charge; the reply is no universal rule about tips or all taxes."
+        },
+        "example": {
+          "text": "Servis ücreti bu tutara dahil mi?",
+          "translation": {
+            "fa": "هزینهٔ سرویس در این مبلغ حساب شده؟",
+            "en": "Is the service charge included in this amount?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: اسم جهتی + dahil mi?",
+          "en": "Use: اسم جهتی + dahil mi?"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "bu tutara dahil mi"
+                },
+                {
+                  "text": "اسم جهتی + dahil mi?"
+                },
+                {
+                  "fa": "در این مبلغ حساب شده؟",
+                  "en": "Included in this amount?"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "لازم‌نبودن پرداخت جدا",
+          "en": "No need for a separate payment"
+        },
+        "explanation": {
+          "fa": "gerek yok نبودِ ضرورت است، نه ممنوعیت. هزینهٔ سرویس در مبلغ همین صورت‌حساب است؛ غذای رایگان یا منع انعام گفته نشده.",
+          "en": "Gerek yok means no necessity, not prohibition. Service is included in this bill; the food is not free and tips are not discussed."
+        },
+        "example": {
+          "text": "Evet, dahil, ayrıca servis ücreti ödemenize gerek yok.",
+          "translation": {
+            "fa": "بله، حساب شده؛ لازم نیست هزینهٔ سرویس را جدا بدهید.",
+            "en": "Yes, it is included; you do not need to pay a separate service charge."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: مصدر ملکی جهتی + gerek yok",
+          "en": "Use: مصدر ملکی جهتی + gerek yok"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "ödemenize gerek yok"
+                },
+                {
+                  "text": "مصدر ملکی جهتی + gerek yok"
+                },
+                {
+                  "fa": "لازم نیست جدا بپردازید",
+                  "en": "You do not need to pay separately"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "دو مرحلهٔ پرداخت",
+          "en": "Two payment steps"
+        },
+        "explanation": {
+          "fa": "-ıp دو عملِ پی‌درپی با فاعل یکسان را وصل می‌کند. این شیوهٔ دستگاه در داستان است، نه الزام همهٔ روش‌های پرداخت؛ رمز از مشتری پرسیده نمی‌شود.",
+          "en": "-ıp links consecutive actions by the same person. This is the terminal method in the story, not every payment method; the customer is not asked to reveal the PIN."
+        },
+        "example": {
+          "text": "Evet, lütfen kartınızı takıp şifrenizi girin, fişiniz burada.",
+          "translation": {
+            "fa": "بله؛ لطفاً کارتتان را وارد کنید و رمزتان را بزنید؛ رسیدتان اینجاست.",
+            "en": "Yes; please insert your card and enter your PIN; here is your receipt."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: فعل -ıp + امر مؤدبانه",
+          "en": "Use: فعل -ıp + امر مؤدبانه"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "kartınızı takıp şifrenizi girin"
+                },
+                {
+                  "text": "فعل -ıp + امر مؤدبانه"
+                },
+                {
+                  "fa": "کارت را وارد کنید و رمز را بزنید",
+                  "en": "Insert the card and enter the PIN"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "Hesabı alabilir miyim",
+        "pronunciation": {
+          "faReading": "هِساباِ الابیلیر میییم",
+          "ipa": "/hesabɯ alabiliɾ mijim/"
+        },
+        "meaning": {
+          "fa": "صورت‌حساب را می‌دهید؟",
+          "en": "Could I have the bill?"
+        },
+        "context": {
+          "fa": "درخواست حساب خود مشتری.",
+          "en": "Requests the customer’s bill."
+        },
+        "example": {
+          "text": "Hesabı alabilir miyim, lütfen?",
+          "translation": {
+            "fa": "صورت‌حساب را می‌دهید لطفاً؟",
+            "en": "Could I have the bill, please?"
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "kişi başı bir bardak",
+        "pronunciation": {
+          "faReading": "کیشی باشاِ بیر بارداک",
+          "ipa": "/kiʃi baʃɯ biɾ baɾdak/"
+        },
+        "meaning": {
+          "fa": "برای هر نفر یک لیوان",
+          "en": "One glass per person"
+        },
+        "context": {
+          "fa": "تأیید تعداد چای‌ها.",
+          "en": "Confirms the tea count."
+        },
+        "example": {
+          "text": "İki bardak çay, kişi başı bir bardak, doğru mu?",
+          "translation": {
+            "fa": "دو لیوان چای، برای هر نفر یک لیوان، درست است؟",
+            "en": "Two glasses of tea, one per person, correct?"
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "Servis ücreti bu tutara dahil mi",
+        "pronunciation": {
+          "faReading": "سِرویس وْجرِتی بو توتارا داآهیل می",
+          "ipa": "/seɾvis ydʒɾeti bu tutaɾa daːhil mi/"
+        },
+        "meaning": {
+          "fa": "هزینهٔ سرویس در این مبلغ است؟",
+          "en": "Is the service charge included in this amount?"
+        },
+        "context": {
+          "fa": "بررسی شمول هزینه در همین حساب.",
+          "en": "Checks inclusion in this bill."
+        },
+        "example": {
+          "text": "Servis ücreti bu tutara dahil mi?",
+          "translation": {
+            "fa": "هزینهٔ سرویس در این مبلغ حساب شده؟",
+            "en": "Is the service charge included in this amount?"
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "ödemenize gerek yok",
+        "pronunciation": {
+          "faReading": "ؤدِمِنیزِ گِرِک یُک",
+          "ipa": "/ødemenize ɡeɾek jok/"
+        },
+        "meaning": {
+          "fa": "نیازی نیست بپردازید",
+          "en": "You do not need to pay"
+        },
+        "context": {
+          "fa": "فقط پرداخت جداگانهٔ هزینهٔ سرویس در بافت.",
+          "en": "Only a separate service payment in context."
+        },
+        "example": {
+          "text": "Evet, dahil, ayrıca servis ücreti ödemenize gerek yok.",
+          "translation": {
+            "fa": "بله، حساب شده؛ لازم نیست هزینهٔ سرویس را جدا بدهید.",
+            "en": "Yes, it is included; you do not need to pay a separate service charge."
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "kartla ödeyebilir miyim",
+        "pronunciation": {
+          "faReading": "کارتلا ؤدِیِبیلیر میییم",
+          "ipa": "/kaɾtla ødejebiliɾ mijim/"
+        },
+        "meaning": {
+          "fa": "می‌توانم با کارت بپردازم؟",
+          "en": "May I pay by card?"
+        },
+        "context": {
+          "fa": "پرسش روش پرداخت.",
+          "en": "Asks about a payment method."
+        },
+        "example": {
+          "text": "Teşekkürler, kartla ödeyebilir miyim?",
+          "translation": {
+            "fa": "ممنون؛ می‌توانم با کارت بپردازم؟",
+            "en": "Thank you; may I pay by card?"
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "İşlem tamam",
+        "pronunciation": {
+          "faReading": "یشلِم تامام",
+          "ipa": "/iʃlem tamam/"
+        },
+        "meaning": {
+          "fa": "تراکنش انجام شد",
+          "en": "The payment is complete"
+        },
+        "context": {
+          "fa": "مشتری تکمیل پرداخت را می‌گوید.",
+          "en": "The customer reports completed payment."
+        },
+        "example": {
+          "text": "İşlem tamam, fişi de aldım, teşekkürler.",
+          "translation": {
+            "fa": "پرداخت انجام شد؛ رسید را هم گرفتم، ممنون.",
+            "en": "The payment is complete; I have the receipt too, thank you."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "موضوع گفت‌وگو چیست؟",
+          "en": "What is the exchange about?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "انتخاب میز",
+              "en": "Choosing a table"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "بررسی صورت‌حساب و پرداخت",
+              "en": "Checking a bill and paying"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "تهیهٔ سس",
+              "en": "Making sauce"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "حساب، هزینهٔ سرویس، کارت و رسید مطرح‌اند.",
+          "en": "They discuss the bill, service charge, card, and receipt."
+        },
+        "evidenceTurnIds": [
+          "t01",
+          "t05",
+          "t07",
+          "t09"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "اقلام صورت‌حساب چیست؟",
+          "en": "What items are on the bill?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "دو صندلی و یک چای",
+              "en": "Two chairs and one tea"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "یک قهوه و دو ساندویچ",
+              "en": "One coffee and two sandwiches"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "دو چای و یک ساندویچ",
+              "en": "Two teas and one sandwich"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "دو چای و یک ساندویچ در دو نوبت تأیید می‌شوند؛ اینها تعداد اقلام‌اند، نه قیمت واحد.",
+          "en": "Two teas and a sandwich are confirmed in two turns; these are item counts, not unit prices."
+        },
+        "evidenceTurnIds": [
+          "t02",
+          "t04"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "دو چای چگونه بین افراد تقسیم شده؟",
+          "en": "How are the two teas distributed?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "یک لیوان برای هر نفر",
+              "en": "One glass per person"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "دو لیوان برای هر نفر",
+              "en": "Two glasses per person"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "فقط یک لیوان در کل",
+              "en": "Only one glass in total"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "kişi başı bir bardak توزیع را می‌گوید، نه کاهش تعداد کل به یک.",
+          "en": "Kişi başı bir bardak gives distribution, not one glass in total."
+        },
+        "evidenceTurnIds": [
+          "t03",
+          "t04"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "هزینهٔ سرویس در همین حساب چه وضعی دارد؟",
+          "en": "What is the service charge’s status in this bill?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "باید دوباره جدا پرداخت شود",
+              "en": "It must be paid separately again"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "در مبلغ حساب شده و جدا لازم نیست",
+              "en": "Included; no separate service payment is needed"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "غذا و سرویس هر دو رایگان‌اند",
+              "en": "Both food and service are free"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "dahil و gerek yok به هزینهٔ سرویس همین صورت‌حساب مربوط‌اند.",
+          "en": "Dahil and gerek yok concern this bill’s service charge."
+        },
+        "evidenceTurnIds": [
+          "t05",
+          "t06"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "در پایان چه چیزی گزارش می‌شود؟",
+          "en": "What is reported at the end?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "پرداخت ردشده",
+              "en": "A declined payment"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "رزرو فردا",
+              "en": "A reservation for tomorrow"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "پرداخت کامل و دریافت رسید",
+              "en": "Completed payment and receipt collected"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "İşlem tamam و fişi de aldım تکمیل پرداخت و گرفتن رسید را می‌گویند.",
+          "en": "İşlem tamam and fişi de aldım report completion and receipt collection."
+        },
+        "evidenceTurnIds": [
+          "t07",
+          "t08",
+          "t09"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,1935 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "tr-t05-s01",
+  "categoryId": "food-and-restaurants",
+  "targetLanguage": "tr",
+  "locale": "tr-TR",
+  "level": "A1",
+  "title": {
+    "fa": "یک قهوه، لطفاً",
+    "en": "A Coffee, Please"
+  },
+  "objective": {
+    "fa": "نوع قهوه، شیر و درخواست صورت‌حساب همراه نوشیدنی را بفهم.",
+    "en": "Understand coffee preferences and a request for the bill with the drink."
+  },
+  "speakers": [
+    {
+      "id": "waiter",
+      "name": "Waiter",
+      "gender": "man"
+    },
+    {
+      "id": "customer",
+      "name": "Customer",
+      "gender": "woman"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "waiter",
+      "text": "Günaydın, ne içmek istersiniz?",
+      "translation": {
+        "fa": "صبح بخیر؛ چه میل دارید بنوشید؟",
+        "en": "Good morning; what would you like to drink?"
+      },
+      "tokens": [
+        {
+          "surface": "Günaydın,",
+          "gloss": {
+            "fa": "صبح بخیر",
+            "en": "good morning"
+          }
+        },
+        {
+          "surface": "ne",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "içmek",
+          "gloss": {
+            "fa": "نوشیدن",
+            "en": "to drink"
+          }
+        },
+        {
+          "surface": "istersiniz?",
+          "gloss": {
+            "fa": "میل دارید؛ می‌خواهید",
+            "en": "you would like"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "customer",
+      "text": "Bir fincan kahve, lütfen, sütlü ve şekersiz.",
+      "translation": {
+        "fa": "یک فنجان قهوه لطفاً، با شیر و بدون شکر.",
+        "en": "A cup of coffee, please, with milk and no sugar."
+      },
+      "tokens": [
+        {
+          "surface": "Bir",
+          "gloss": {
+            "fa": "یک",
+            "en": "a; one"
+          }
+        },
+        {
+          "surface": "fincan",
+          "gloss": {
+            "fa": "فنجان",
+            "en": "cup"
+          }
+        },
+        {
+          "surface": "kahve,",
+          "gloss": {
+            "fa": "قهوه",
+            "en": "coffee"
+          }
+        },
+        {
+          "surface": "lütfen,",
+          "gloss": {
+            "fa": "لطفاً",
+            "en": "please"
+          }
+        },
+        {
+          "surface": "sütlü",
+          "gloss": {
+            "fa": "دارای شیر؛ با شیر",
+            "en": "with milk"
+          }
+        },
+        {
+          "surface": "ve",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "şekersiz.",
+          "gloss": {
+            "fa": "بدون شکر",
+            "en": "without sugar"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "waiter",
+      "text": "Tabii, sıcak sütle mi, soğuk sütle mi istersiniz?",
+      "translation": {
+        "fa": "البته؛ با شیر گرم می‌خواهید یا سرد؟",
+        "en": "Of course; would you like hot or cold milk?"
+      },
+      "tokens": [
+        {
+          "surface": "Tabii,",
+          "gloss": {
+            "fa": "البته",
+            "en": "of course"
+          }
+        },
+        {
+          "surface": "sıcak",
+          "gloss": {
+            "fa": "گرم؛ دربارهٔ شیر",
+            "en": "hot; warm (of milk)"
+          }
+        },
+        {
+          "surface": "sütle",
+          "gloss": {
+            "fa": "با شیر",
+            "en": "with milk"
+          }
+        },
+        {
+          "surface": "mi,",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        },
+        {
+          "surface": "soğuk",
+          "gloss": {
+            "fa": "سرد",
+            "en": "cold"
+          }
+        },
+        {
+          "surface": "sütle",
+          "gloss": {
+            "fa": "با شیر",
+            "en": "with milk"
+          }
+        },
+        {
+          "surface": "mi",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        },
+        {
+          "surface": "istersiniz?",
+          "gloss": {
+            "fa": "میل دارید؛ می‌خواهید",
+            "en": "you would like"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "customer",
+      "text": "Sıcak sütle, hesabı da kahveyle birlikte getirir misiniz?",
+      "translation": {
+        "fa": "با شیر گرم؛ صورت‌حساب را هم همراه قهوه می‌آورید؟",
+        "en": "Hot milk; could you bring the bill with the coffee too?"
+      },
+      "tokens": [
+        {
+          "surface": "Sıcak",
+          "gloss": {
+            "fa": "گرم؛ دربارهٔ شیر",
+            "en": "hot; warm (of milk)"
+          }
+        },
+        {
+          "surface": "sütle,",
+          "gloss": {
+            "fa": "با شیر",
+            "en": "with milk"
+          }
+        },
+        {
+          "surface": "hesabı",
+          "gloss": {
+            "fa": "صورت‌حساب را",
+            "en": "the bill (object)"
+          }
+        },
+        {
+          "surface": "da",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "kahveyle",
+          "gloss": {
+            "fa": "با قهوه",
+            "en": "with the coffee"
+          }
+        },
+        {
+          "surface": "birlikte",
+          "gloss": {
+            "fa": "با هم",
+            "en": "together"
+          }
+        },
+        {
+          "surface": "getirir",
+          "gloss": {
+            "fa": "می‌آورید؛ با misiniz: می‌آورید؟",
+            "en": "bring; with misiniz: could you bring?"
+          }
+        },
+        {
+          "surface": "misiniz?",
+          "gloss": {
+            "fa": "آیا شما ...؟؛ جزء پرسشی مؤدبانه",
+            "en": "polite or plural question ending"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "waiter",
+      "text": "Elbette, kahveniz birazdan hazır olur.",
+      "translation": {
+        "fa": "حتماً؛ قهوه‌تان تا کمی دیگر آماده می‌شود.",
+        "en": "Certainly; your coffee will be ready shortly."
+      },
+      "tokens": [
+        {
+          "surface": "Elbette,",
+          "gloss": {
+            "fa": "البته",
+            "en": "certainly"
+          }
+        },
+        {
+          "surface": "kahveniz",
+          "gloss": {
+            "fa": "قهوهٔ شما",
+            "en": "your coffee"
+          }
+        },
+        {
+          "surface": "birazdan",
+          "gloss": {
+            "fa": "تا کمی دیگر",
+            "en": "shortly"
+          }
+        },
+        {
+          "surface": "hazır",
+          "gloss": {
+            "fa": "آماده",
+            "en": "ready"
+          }
+        },
+        {
+          "surface": "olur.",
+          "gloss": {
+            "fa": "می‌شود؛ خواهد بود",
+            "en": "would be; will be"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "customer",
+      "text": "Teşekkürler, yaklaşık on dakika içinde gitmeliyim.",
+      "translation": {
+        "fa": "ممنون؛ باید تا حدود ده دقیقهٔ دیگر بروم.",
+        "en": "Thank you; I need to leave within about ten minutes."
+      },
+      "tokens": [
+        {
+          "surface": "Teşekkürler,",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        },
+        {
+          "surface": "yaklaşık",
+          "gloss": {
+            "fa": "حدود",
+            "en": "approximately"
+          }
+        },
+        {
+          "surface": "on",
+          "gloss": {
+            "fa": "ده",
+            "en": "ten"
+          }
+        },
+        {
+          "surface": "dakika",
+          "gloss": {
+            "fa": "دقیقه",
+            "en": "minute"
+          }
+        },
+        {
+          "surface": "içinde",
+          "gloss": {
+            "fa": "در طولِ؛ درونِ",
+            "en": "during; within"
+          }
+        },
+        {
+          "surface": "gitmeliyim.",
+          "gloss": {
+            "fa": "باید بروم",
+            "en": "I need to leave"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "waiter",
+      "text": "Sorun değil, kahveyi ve hesabı birlikte getiririm.",
+      "translation": {
+        "fa": "مشکلی نیست؛ قهوه و صورت‌حساب را با هم می‌آورم.",
+        "en": "No problem; I will bring the coffee and bill together."
+      },
+      "tokens": [
+        {
+          "surface": "Sorun",
+          "gloss": {
+            "fa": "مشکل",
+            "en": "problem"
+          }
+        },
+        {
+          "surface": "değil,",
+          "gloss": {
+            "fa": "نیست",
+            "en": "not"
+          }
+        },
+        {
+          "surface": "kahveyi",
+          "gloss": {
+            "fa": "قهوه را",
+            "en": "the coffee (object)"
+          }
+        },
+        {
+          "surface": "ve",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "hesabı",
+          "gloss": {
+            "fa": "صورت‌حساب را",
+            "en": "the bill (object)"
+          }
+        },
+        {
+          "surface": "birlikte",
+          "gloss": {
+            "fa": "با هم",
+            "en": "together"
+          }
+        },
+        {
+          "surface": "getiririm.",
+          "gloss": {
+            "fa": "می‌آورم",
+            "en": "I will bring"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "customer",
+      "text": "Çok iyi, yardımınız için teşekkür ederim.",
+      "translation": {
+        "fa": "خیلی خوب است؛ از کمکتان ممنونم.",
+        "en": "Very good; thank you for your help."
+      },
+      "tokens": [
+        {
+          "surface": "Çok",
+          "gloss": {
+            "fa": "خیلی",
+            "en": "very; much"
+          }
+        },
+        {
+          "surface": "iyi,",
+          "gloss": {
+            "fa": "خوب",
+            "en": "good"
+          }
+        },
+        {
+          "surface": "yardımınız",
+          "gloss": {
+            "fa": "کمک شما",
+            "en": "your help"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "teşekkür",
+          "gloss": {
+            "fa": "تشکر؛ همراه etmek",
+            "en": "thanks (with etmek)"
+          }
+        },
+        {
+          "surface": "ederim.",
+          "gloss": {
+            "fa": "می‌کنم؛ در تشکر یا پاسخ آن",
+            "en": "I do (in thanking or responding)"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "günaydın",
+        "pronunciation": {
+          "faReading": "گوْن‌آیدین",
+          "ipa": "/ɡynajdɯn/"
+        },
+        "meaning": {
+          "fa": "صبح بخیر",
+          "en": "good morning"
+        },
+        "example": {
+          "text": "Günaydın, ne içmek istersiniz?",
+          "translation": {
+            "fa": "صبح بخیر؛ چه میل دارید بنوشید؟",
+            "en": "Good morning; what would you like to drink?"
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "ne",
+        "pronunciation": {
+          "faReading": "نِ",
+          "ipa": "/ne/"
+        },
+        "meaning": {
+          "fa": "چه",
+          "en": "what"
+        },
+        "example": {
+          "text": "Günaydın, ne içmek istersiniz?",
+          "translation": {
+            "fa": "صبح بخیر؛ چه میل دارید بنوشید؟",
+            "en": "Good morning; what would you like to drink?"
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "içmek",
+        "pronunciation": {
+          "faReading": "یچمِک",
+          "ipa": "/itʃmek/"
+        },
+        "meaning": {
+          "fa": "نوشیدن",
+          "en": "to drink"
+        },
+        "example": {
+          "text": "Günaydın, ne içmek istersiniz?",
+          "translation": {
+            "fa": "صبح بخیر؛ چه میل دارید بنوشید؟",
+            "en": "Good morning; what would you like to drink?"
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "istersiniz",
+        "pronunciation": {
+          "faReading": "یستِرسینیز",
+          "ipa": "/isteɾsiniz/"
+        },
+        "meaning": {
+          "fa": "میل دارید؛ می‌خواهید",
+          "en": "you would like"
+        },
+        "example": {
+          "text": "Günaydın, ne içmek istersiniz?",
+          "translation": {
+            "fa": "صبح بخیر؛ چه میل دارید بنوشید؟",
+            "en": "Good morning; what would you like to drink?"
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "bir",
+        "pronunciation": {
+          "faReading": "بیر",
+          "ipa": "/biɾ/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "a; one"
+        },
+        "example": {
+          "text": "Bir fincan kahve, lütfen, sütlü ve şekersiz.",
+          "translation": {
+            "fa": "یک فنجان قهوه لطفاً، با شیر و بدون شکر.",
+            "en": "A cup of coffee, please, with milk and no sugar."
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "fincan",
+        "pronunciation": {
+          "faReading": "فینجان",
+          "ipa": "/findʒan/"
+        },
+        "meaning": {
+          "fa": "فنجان",
+          "en": "cup"
+        },
+        "example": {
+          "text": "Bir fincan kahve, lütfen, sütlü ve şekersiz.",
+          "translation": {
+            "fa": "یک فنجان قهوه لطفاً، با شیر و بدون شکر.",
+            "en": "A cup of coffee, please, with milk and no sugar."
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "kahve",
+        "pronunciation": {
+          "faReading": "کاهوِ",
+          "ipa": "/kahve/"
+        },
+        "meaning": {
+          "fa": "قهوه",
+          "en": "coffee"
+        },
+        "example": {
+          "text": "Bir fincan kahve, lütfen, sütlü ve şekersiz.",
+          "translation": {
+            "fa": "یک فنجان قهوه لطفاً، با شیر و بدون شکر.",
+            "en": "A cup of coffee, please, with milk and no sugar."
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "lütfen",
+        "pronunciation": {
+          "faReading": "لوْتفِن",
+          "ipa": "/lytfen/"
+        },
+        "meaning": {
+          "fa": "لطفاً",
+          "en": "please"
+        },
+        "example": {
+          "text": "Bir fincan kahve, lütfen, sütlü ve şekersiz.",
+          "translation": {
+            "fa": "یک فنجان قهوه لطفاً، با شیر و بدون شکر.",
+            "en": "A cup of coffee, please, with milk and no sugar."
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "sütlü",
+        "pronunciation": {
+          "faReading": "سوْتلوْ",
+          "ipa": "/sytly/"
+        },
+        "meaning": {
+          "fa": "دارای شیر؛ با شیر",
+          "en": "with milk"
+        },
+        "example": {
+          "text": "Bir fincan kahve, lütfen, sütlü ve şekersiz.",
+          "translation": {
+            "fa": "یک فنجان قهوه لطفاً، با شیر و بدون شکر.",
+            "en": "A cup of coffee, please, with milk and no sugar."
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "ve",
+        "pronunciation": {
+          "faReading": "وِ",
+          "ipa": "/ve/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "and"
+        },
+        "example": {
+          "text": "Bir fincan kahve, lütfen, sütlü ve şekersiz.",
+          "translation": {
+            "fa": "یک فنجان قهوه لطفاً، با شیر و بدون شکر.",
+            "en": "A cup of coffee, please, with milk and no sugar."
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "şekersiz",
+        "pronunciation": {
+          "faReading": "شِکِرسیز",
+          "ipa": "/ʃekeɾsiz/"
+        },
+        "meaning": {
+          "fa": "بدون شکر",
+          "en": "without sugar"
+        },
+        "example": {
+          "text": "Bir fincan kahve, lütfen, sütlü ve şekersiz.",
+          "translation": {
+            "fa": "یک فنجان قهوه لطفاً، با شیر و بدون شکر.",
+            "en": "A cup of coffee, please, with milk and no sugar."
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "tabii",
+        "pronunciation": {
+          "faReading": "تابیی",
+          "ipa": "/tabii/"
+        },
+        "meaning": {
+          "fa": "البته",
+          "en": "of course"
+        },
+        "example": {
+          "text": "Tabii, sıcak sütle mi, soğuk sütle mi istersiniz?",
+          "translation": {
+            "fa": "البته؛ با شیر گرم می‌خواهید یا سرد؟",
+            "en": "Of course; would you like hot or cold milk?"
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "sıcak",
+        "pronunciation": {
+          "faReading": "ساِجاک",
+          "ipa": "/sɯdʒak/"
+        },
+        "meaning": {
+          "fa": "گرم؛ دربارهٔ شیر",
+          "en": "hot; warm (of milk)"
+        },
+        "example": {
+          "text": "Tabii, sıcak sütle mi, soğuk sütle mi istersiniz?",
+          "translation": {
+            "fa": "البته؛ با شیر گرم می‌خواهید یا سرد؟",
+            "en": "Of course; would you like hot or cold milk?"
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "sütle",
+        "pronunciation": {
+          "faReading": "سوْتلِ",
+          "ipa": "/sytle/"
+        },
+        "meaning": {
+          "fa": "با شیر",
+          "en": "with milk"
+        },
+        "example": {
+          "text": "Tabii, sıcak sütle mi, soğuk sütle mi istersiniz?",
+          "translation": {
+            "fa": "البته؛ با شیر گرم می‌خواهید یا سرد؟",
+            "en": "Of course; would you like hot or cold milk?"
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "mi",
+        "pronunciation": {
+          "faReading": "می",
+          "ipa": "/mi/"
+        },
+        "meaning": {
+          "fa": "آیا؛ جزء پرسشی",
+          "en": "question particle"
+        },
+        "example": {
+          "text": "Tabii, sıcak sütle mi, soğuk sütle mi istersiniz?",
+          "translation": {
+            "fa": "البته؛ با شیر گرم می‌خواهید یا سرد؟",
+            "en": "Of course; would you like hot or cold milk?"
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "soğuk",
+        "pronunciation": {
+          "faReading": "سُوک",
+          "ipa": "/souk/"
+        },
+        "meaning": {
+          "fa": "سرد",
+          "en": "cold"
+        },
+        "example": {
+          "text": "Tabii, sıcak sütle mi, soğuk sütle mi istersiniz?",
+          "translation": {
+            "fa": "البته؛ با شیر گرم می‌خواهید یا سرد؟",
+            "en": "Of course; would you like hot or cold milk?"
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "hesabı",
+        "pronunciation": {
+          "faReading": "هِساباِ",
+          "ipa": "/hesabɯ/"
+        },
+        "meaning": {
+          "fa": "صورت‌حساب را",
+          "en": "the bill (object)"
+        },
+        "example": {
+          "text": "Sıcak sütle, hesabı da kahveyle birlikte getirir misiniz?",
+          "translation": {
+            "fa": "با شیر گرم؛ صورت‌حساب را هم همراه قهوه می‌آورید؟",
+            "en": "Hot milk; could you bring the bill with the coffee too?"
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "da",
+        "pronunciation": {
+          "faReading": "دا",
+          "ipa": "/da/"
+        },
+        "meaning": {
+          "fa": "هم؛ نیز",
+          "en": "also; too"
+        },
+        "example": {
+          "text": "Sıcak sütle, hesabı da kahveyle birlikte getirir misiniz?",
+          "translation": {
+            "fa": "با شیر گرم؛ صورت‌حساب را هم همراه قهوه می‌آورید؟",
+            "en": "Hot milk; could you bring the bill with the coffee too?"
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "kahveyle",
+        "pronunciation": {
+          "faReading": "کاهوِیلِ",
+          "ipa": "/kahvejle/"
+        },
+        "meaning": {
+          "fa": "با قهوه",
+          "en": "with the coffee"
+        },
+        "example": {
+          "text": "Sıcak sütle, hesabı da kahveyle birlikte getirir misiniz?",
+          "translation": {
+            "fa": "با شیر گرم؛ صورت‌حساب را هم همراه قهوه می‌آورید؟",
+            "en": "Hot milk; could you bring the bill with the coffee too?"
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "birlikte",
+        "pronunciation": {
+          "faReading": "بیرلیکتِ",
+          "ipa": "/biɾlikte/"
+        },
+        "meaning": {
+          "fa": "با هم",
+          "en": "together"
+        },
+        "example": {
+          "text": "Sıcak sütle, hesabı da kahveyle birlikte getirir misiniz?",
+          "translation": {
+            "fa": "با شیر گرم؛ صورت‌حساب را هم همراه قهوه می‌آورید؟",
+            "en": "Hot milk; could you bring the bill with the coffee too?"
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "getirir",
+        "pronunciation": {
+          "faReading": "گِتیریر",
+          "ipa": "/ɡetiɾiɾ/"
+        },
+        "meaning": {
+          "fa": "می‌آورید؛ با misiniz: می‌آورید؟",
+          "en": "bring; with misiniz: could you bring?"
+        },
+        "example": {
+          "text": "Sıcak sütle, hesabı da kahveyle birlikte getirir misiniz?",
+          "translation": {
+            "fa": "با شیر گرم؛ صورت‌حساب را هم همراه قهوه می‌آورید؟",
+            "en": "Hot milk; could you bring the bill with the coffee too?"
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "misiniz",
+        "pronunciation": {
+          "faReading": "میسینیز",
+          "ipa": "/misiniz/"
+        },
+        "meaning": {
+          "fa": "آیا شما ...؟؛ جزء پرسشی مؤدبانه",
+          "en": "polite or plural question ending"
+        },
+        "example": {
+          "text": "Sıcak sütle, hesabı da kahveyle birlikte getirir misiniz?",
+          "translation": {
+            "fa": "با شیر گرم؛ صورت‌حساب را هم همراه قهوه می‌آورید؟",
+            "en": "Hot milk; could you bring the bill with the coffee too?"
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "elbette",
+        "pronunciation": {
+          "faReading": "اِلبِتتِ",
+          "ipa": "/elbette/"
+        },
+        "meaning": {
+          "fa": "البته",
+          "en": "certainly"
+        },
+        "example": {
+          "text": "Elbette, kahveniz birazdan hazır olur.",
+          "translation": {
+            "fa": "حتماً؛ قهوه‌تان تا کمی دیگر آماده می‌شود.",
+            "en": "Certainly; your coffee will be ready shortly."
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "kahveniz",
+        "pronunciation": {
+          "faReading": "کاهوِنیز",
+          "ipa": "/kahveniz/"
+        },
+        "meaning": {
+          "fa": "قهوهٔ شما",
+          "en": "your coffee"
+        },
+        "example": {
+          "text": "Elbette, kahveniz birazdan hazır olur.",
+          "translation": {
+            "fa": "حتماً؛ قهوه‌تان تا کمی دیگر آماده می‌شود.",
+            "en": "Certainly; your coffee will be ready shortly."
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "birazdan",
+        "pronunciation": {
+          "faReading": "بیرازدان",
+          "ipa": "/biɾazdan/"
+        },
+        "meaning": {
+          "fa": "تا کمی دیگر",
+          "en": "shortly"
+        },
+        "example": {
+          "text": "Elbette, kahveniz birazdan hazır olur.",
+          "translation": {
+            "fa": "حتماً؛ قهوه‌تان تا کمی دیگر آماده می‌شود.",
+            "en": "Certainly; your coffee will be ready shortly."
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "hazır",
+        "pronunciation": {
+          "faReading": "هازاِر",
+          "ipa": "/hazɯɾ/"
+        },
+        "meaning": {
+          "fa": "آماده",
+          "en": "ready"
+        },
+        "example": {
+          "text": "Elbette, kahveniz birazdan hazır olur.",
+          "translation": {
+            "fa": "حتماً؛ قهوه‌تان تا کمی دیگر آماده می‌شود.",
+            "en": "Certainly; your coffee will be ready shortly."
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "olur",
+        "pronunciation": {
+          "faReading": "اُلور",
+          "ipa": "/oluɾ/"
+        },
+        "meaning": {
+          "fa": "می‌شود؛ خواهد بود",
+          "en": "would be; will be"
+        },
+        "example": {
+          "text": "Elbette, kahveniz birazdan hazır olur.",
+          "translation": {
+            "fa": "حتماً؛ قهوه‌تان تا کمی دیگر آماده می‌شود.",
+            "en": "Certainly; your coffee will be ready shortly."
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "teşekkürler",
+        "pronunciation": {
+          "faReading": "تِشِکّوْرلِر",
+          "ipa": "/teʃekkyɾleɾ/"
+        },
+        "meaning": {
+          "fa": "ممنون",
+          "en": "thanks"
+        },
+        "example": {
+          "text": "Teşekkürler, yaklaşık on dakika içinde gitmeliyim.",
+          "translation": {
+            "fa": "ممنون؛ باید تا حدود ده دقیقهٔ دیگر بروم.",
+            "en": "Thank you; I need to leave within about ten minutes."
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "yaklaşık",
+        "pronunciation": {
+          "faReading": "یاکلاشاِک",
+          "ipa": "/jaklaʃɯk/"
+        },
+        "meaning": {
+          "fa": "حدود",
+          "en": "approximately"
+        },
+        "example": {
+          "text": "Teşekkürler, yaklaşık on dakika içinde gitmeliyim.",
+          "translation": {
+            "fa": "ممنون؛ باید تا حدود ده دقیقهٔ دیگر بروم.",
+            "en": "Thank you; I need to leave within about ten minutes."
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "on",
+        "pronunciation": {
+          "faReading": "اُن",
+          "ipa": "/on/"
+        },
+        "meaning": {
+          "fa": "ده",
+          "en": "ten"
+        },
+        "example": {
+          "text": "Teşekkürler, yaklaşık on dakika içinde gitmeliyim.",
+          "translation": {
+            "fa": "ممنون؛ باید تا حدود ده دقیقهٔ دیگر بروم.",
+            "en": "Thank you; I need to leave within about ten minutes."
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "dakika",
+        "pronunciation": {
+          "faReading": "داکیکا",
+          "ipa": "/dakika/"
+        },
+        "meaning": {
+          "fa": "دقیقه",
+          "en": "minute"
+        },
+        "example": {
+          "text": "Teşekkürler, yaklaşık on dakika içinde gitmeliyim.",
+          "translation": {
+            "fa": "ممنون؛ باید تا حدود ده دقیقهٔ دیگر بروم.",
+            "en": "Thank you; I need to leave within about ten minutes."
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "içinde",
+        "pronunciation": {
+          "faReading": "یچیندِ",
+          "ipa": "/itʃinde/"
+        },
+        "meaning": {
+          "fa": "در طولِ؛ درونِ",
+          "en": "during; within"
+        },
+        "example": {
+          "text": "Teşekkürler, yaklaşık on dakika içinde gitmeliyim.",
+          "translation": {
+            "fa": "ممنون؛ باید تا حدود ده دقیقهٔ دیگر بروم.",
+            "en": "Thank you; I need to leave within about ten minutes."
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "gitmeliyim",
+        "pronunciation": {
+          "faReading": "گیتمِلیییم",
+          "ipa": "/ɡitmelijim/"
+        },
+        "meaning": {
+          "fa": "باید بروم",
+          "en": "I need to leave"
+        },
+        "example": {
+          "text": "Teşekkürler, yaklaşık on dakika içinde gitmeliyim.",
+          "translation": {
+            "fa": "ممنون؛ باید تا حدود ده دقیقهٔ دیگر بروم.",
+            "en": "Thank you; I need to leave within about ten minutes."
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "sorun",
+        "pronunciation": {
+          "faReading": "سُرون",
+          "ipa": "/soɾun/"
+        },
+        "meaning": {
+          "fa": "مشکل",
+          "en": "problem"
+        },
+        "example": {
+          "text": "Sorun değil, kahveyi ve hesabı birlikte getiririm.",
+          "translation": {
+            "fa": "مشکلی نیست؛ قهوه و صورت‌حساب را با هم می‌آورم.",
+            "en": "No problem; I will bring the coffee and bill together."
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "değil",
+        "pronunciation": {
+          "faReading": "دِییل",
+          "ipa": "/dejil/"
+        },
+        "meaning": {
+          "fa": "نیست",
+          "en": "not"
+        },
+        "example": {
+          "text": "Sorun değil, kahveyi ve hesabı birlikte getiririm.",
+          "translation": {
+            "fa": "مشکلی نیست؛ قهوه و صورت‌حساب را با هم می‌آورم.",
+            "en": "No problem; I will bring the coffee and bill together."
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "kahveyi",
+        "pronunciation": {
+          "faReading": "کاهوِیی",
+          "ipa": "/kahveji/"
+        },
+        "meaning": {
+          "fa": "قهوه را",
+          "en": "the coffee (object)"
+        },
+        "example": {
+          "text": "Sorun değil, kahveyi ve hesabı birlikte getiririm.",
+          "translation": {
+            "fa": "مشکلی نیست؛ قهوه و صورت‌حساب را با هم می‌آورم.",
+            "en": "No problem; I will bring the coffee and bill together."
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "getiririm",
+        "pronunciation": {
+          "faReading": "گِتیریریم",
+          "ipa": "/ɡetiɾiɾim/"
+        },
+        "meaning": {
+          "fa": "می‌آورم",
+          "en": "I will bring"
+        },
+        "example": {
+          "text": "Sorun değil, kahveyi ve hesabı birlikte getiririm.",
+          "translation": {
+            "fa": "مشکلی نیست؛ قهوه و صورت‌حساب را با هم می‌آورم.",
+            "en": "No problem; I will bring the coffee and bill together."
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "çok",
+        "pronunciation": {
+          "faReading": "چُک",
+          "ipa": "/tʃok/"
+        },
+        "meaning": {
+          "fa": "خیلی",
+          "en": "very; much"
+        },
+        "example": {
+          "text": "Çok iyi, yardımınız için teşekkür ederim.",
+          "translation": {
+            "fa": "خیلی خوب است؛ از کمکتان ممنونم.",
+            "en": "Very good; thank you for your help."
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "iyi",
+        "pronunciation": {
+          "faReading": "ای‌یی",
+          "ipa": "/iji/"
+        },
+        "meaning": {
+          "fa": "خوب",
+          "en": "good"
+        },
+        "example": {
+          "text": "Çok iyi, yardımınız için teşekkür ederim.",
+          "translation": {
+            "fa": "خیلی خوب است؛ از کمکتان ممنونم.",
+            "en": "Very good; thank you for your help."
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "yardımınız",
+        "pronunciation": {
+          "faReading": "یارداِماِناِز",
+          "ipa": "/jaɾdɯmɯnɯz/"
+        },
+        "meaning": {
+          "fa": "کمک شما",
+          "en": "your help"
+        },
+        "example": {
+          "text": "Çok iyi, yardımınız için teşekkür ederim.",
+          "translation": {
+            "fa": "خیلی خوب است؛ از کمکتان ممنونم.",
+            "en": "Very good; thank you for your help."
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "için",
+        "pronunciation": {
+          "faReading": "یچین",
+          "ipa": "/itʃin/"
+        },
+        "meaning": {
+          "fa": "برای؛ به‌خاطر",
+          "en": "for; because of"
+        },
+        "example": {
+          "text": "Çok iyi, yardımınız için teşekkür ederim.",
+          "translation": {
+            "fa": "خیلی خوب است؛ از کمکتان ممنونم.",
+            "en": "Very good; thank you for your help."
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "teşekkür",
+        "pronunciation": {
+          "faReading": "تِشِکّوْر",
+          "ipa": "/teʃekkyɾ/"
+        },
+        "meaning": {
+          "fa": "تشکر؛ همراه etmek",
+          "en": "thanks (with etmek)"
+        },
+        "example": {
+          "text": "Çok iyi, yardımınız için teşekkür ederim.",
+          "translation": {
+            "fa": "خیلی خوب است؛ از کمکتان ممنونم.",
+            "en": "Very good; thank you for your help."
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "ederim",
+        "pronunciation": {
+          "faReading": "اِدِریم",
+          "ipa": "/edeɾim/"
+        },
+        "meaning": {
+          "fa": "می‌کنم؛ در تشکر یا پاسخ آن",
+          "en": "I do (in thanking or responding)"
+        },
+        "example": {
+          "text": "Çok iyi, yardımınız için teşekkür ederim.",
+          "translation": {
+            "fa": "خیلی خوب است؛ از کمکتان ممنونم.",
+            "en": "Very good; thank you for your help."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "درخواست انتخاب نوشیدنی",
+          "en": "Asking for a drink choice"
+        },
+        "explanation": {
+          "fa": "مصدر içmek پس از ne و پیش از istersiniz می‌آید. صورت شما مؤدبانه است؛ پاسخ مشتری نوع نوشیدنی و دو ویژگی آن را می‌دهد.",
+          "en": "The infinitive içmek follows ne and precedes polite istersiniz. The reply supplies the drink and two preferences."
+        },
+        "example": {
+          "text": "Günaydın, ne içmek istersiniz?",
+          "translation": {
+            "fa": "صبح بخیر؛ چه میل دارید بنوشید؟",
+            "en": "Good morning; what would you like to drink?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: ne + مصدر + istersiniz",
+          "en": "Use: ne + مصدر + istersiniz"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "ne içmek istersiniz"
+                },
+                {
+                  "text": "ne + مصدر + istersiniz"
+                },
+                {
+                  "fa": "چه میل دارید بنوشید؟",
+                  "en": "What would you like to drink?"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "با شیر، بدون شکر",
+          "en": "With milk, without sugar"
+        },
+        "explanation": {
+          "fa": "-lü داشتن و -siz نداشتن را می‌رساند؛ این دو ویژگی مستقل‌اند. şekersiz دربارهٔ شکر است و معنی بدون شیر ندارد.",
+          "en": "-lü marks having and -siz lacking; these are independent preferences. Şekersiz excludes sugar, not milk."
+        },
+        "example": {
+          "text": "Bir fincan kahve, lütfen, sütlü ve şekersiz.",
+          "translation": {
+            "fa": "یک فنجان قهوه لطفاً، با شیر و بدون شکر.",
+            "en": "A cup of coffee, please, with milk and no sugar."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: اسم + -lü / اسم + -siz",
+          "en": "Use: اسم + -lü / اسم + -siz"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "sütlü ve şekersiz"
+                },
+                {
+                  "text": "اسم + -lü / اسم + -siz"
+                },
+                {
+                  "fa": "با شیر و بدون شکر",
+                  "en": "With milk and no sugar"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "انتخاب میان دو نوع شیر",
+          "en": "Choosing between two milk temperatures"
+        },
+        "explanation": {
+          "fa": "-le در sütle همراهی را می‌رساند و mi دو گزینه را جدا می‌کند. پاسخ Sıcak sütle فقط دمای شیر را انتخاب می‌کند.",
+          "en": "-le in sütle marks accompaniment and mi separates alternatives. Sıcak sütle selects only the milk temperature."
+        },
+        "example": {
+          "text": "Tabii, sıcak sütle mi, soğuk sütle mi istersiniz?",
+          "translation": {
+            "fa": "البته؛ با شیر گرم می‌خواهید یا سرد؟",
+            "en": "Of course; would you like hot or cold milk?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: گزینه + mi، گزینه + mi",
+          "en": "Use: گزینه + mi، گزینه + mi"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "sıcak sütle mi, soğuk sütle mi"
+                },
+                {
+                  "text": "گزینه + mi، گزینه + mi"
+                },
+                {
+                  "fa": "با شیر گرم یا سرد؟",
+                  "en": "With hot or cold milk?"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "درخواست مؤدبانه",
+          "en": "A polite request"
+        },
+        "explanation": {
+          "fa": "صورت پرسشی geniş zaman اینجا درخواست است، نه پرسش عادت روزانه. حساب همزمان با قهوه خواسته شده تا مشتری بتواند زود برود.",
+          "en": "The aorist question here makes a request, not an inquiry about a daily habit. The bill is requested with the coffee so the customer can leave soon."
+        },
+        "example": {
+          "text": "Sıcak sütle, hesabı da kahveyle birlikte getirir misiniz?",
+          "translation": {
+            "fa": "با شیر گرم؛ صورت‌حساب را هم همراه قهوه می‌آورید؟",
+            "en": "Hot milk; could you bring the bill with the coffee too?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: فعل + -ir misiniz?",
+          "en": "Use: فعل + -ir misiniz?"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "getirir misiniz"
+                },
+                {
+                  "text": "فعل + -ir misiniz?"
+                },
+                {
+                  "fa": "می‌آورید؟",
+                  "en": "Could you bring it?"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "مهلت و ضرورت رفتن",
+          "en": "A deadline and a need to leave"
+        },
+        "explanation": {
+          "fa": "içinde حد زمانی و -meliyim ضرورت شخصی را می‌دهد. yaklaşık زمان را تقریبی می‌کند؛ این مدت زمان آماده‌شدن قهوه نیست.",
+          "en": "İçinde sets a time limit and -meliyim a personal necessity. Yaklaşık makes it approximate; this is not the coffee preparation time."
+        },
+        "example": {
+          "text": "Teşekkürler, yaklaşık on dakika içinde gitmeliyim.",
+          "translation": {
+            "fa": "ممنون؛ باید تا حدود ده دقیقهٔ دیگر بروم.",
+            "en": "Thank you; I need to leave within about ten minutes."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: مدت + içinde + فعل -meli",
+          "en": "Use: مدت + içinde + فعل -meli"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "on dakika içinde gitmeliyim"
+                },
+                {
+                  "text": "مدت + içinde + فعل -meli"
+                },
+                {
+                  "fa": "باید ظرف ده دقیقه بروم",
+                  "en": "I need to leave within ten minutes"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "ne içmek istersiniz",
+        "pronunciation": {
+          "faReading": "نِ یچمِک یستِرسینیز",
+          "ipa": "/ne itʃmek isteɾsiniz/"
+        },
+        "meaning": {
+          "fa": "چه میل دارید بنوشید؟",
+          "en": "What would you like to drink?"
+        },
+        "context": {
+          "fa": "گرفتن سفارش مؤدبانه.",
+          "en": "Politely takes a drink order."
+        },
+        "example": {
+          "text": "Günaydın, ne içmek istersiniz?",
+          "translation": {
+            "fa": "صبح بخیر؛ چه میل دارید بنوشید؟",
+            "en": "Good morning; what would you like to drink?"
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "Bir fincan kahve",
+        "pronunciation": {
+          "faReading": "بیر فینجان کاهوِ",
+          "ipa": "/biɾ findʒan kahve/"
+        },
+        "meaning": {
+          "fa": "یک فنجان قهوه",
+          "en": "A cup of coffee"
+        },
+        "context": {
+          "fa": "واحد سفارش فنجان است.",
+          "en": "The serving unit is a cup."
+        },
+        "example": {
+          "text": "Bir fincan kahve, lütfen, sütlü ve şekersiz.",
+          "translation": {
+            "fa": "یک فنجان قهوه لطفاً، با شیر و بدون شکر.",
+            "en": "A cup of coffee, please, with milk and no sugar."
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "sütlü ve şekersiz",
+        "pronunciation": {
+          "faReading": "سوْتلوْ وِ شِکِرسیز",
+          "ipa": "/sytly ve ʃekeɾsiz/"
+        },
+        "meaning": {
+          "fa": "با شیر و بدون شکر",
+          "en": "With milk and no sugar"
+        },
+        "context": {
+          "fa": "دو ترجیح مستقل.",
+          "en": "Two separate preferences."
+        },
+        "example": {
+          "text": "Bir fincan kahve, lütfen, sütlü ve şekersiz.",
+          "translation": {
+            "fa": "یک فنجان قهوه لطفاً، با شیر و بدون شکر.",
+            "en": "A cup of coffee, please, with milk and no sugar."
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "hesabı da kahveyle birlikte",
+        "pronunciation": {
+          "faReading": "هِساباِ دا کاهوِیلِ بیرلیکتِ",
+          "ipa": "/hesabɯ da kahvejle biɾlikte/"
+        },
+        "meaning": {
+          "fa": "صورت‌حساب هم همراه قهوه",
+          "en": "The bill with the coffee too"
+        },
+        "context": {
+          "fa": "درخواست هم‌زمانی دو چیز.",
+          "en": "Requests both things together."
+        },
+        "example": {
+          "text": "Sıcak sütle, hesabı da kahveyle birlikte getirir misiniz?",
+          "translation": {
+            "fa": "با شیر گرم؛ صورت‌حساب را هم همراه قهوه می‌آورید؟",
+            "en": "Hot milk; could you bring the bill with the coffee too?"
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "birazdan hazır olur",
+        "pronunciation": {
+          "faReading": "بیرازدان هازاِر اُلور",
+          "ipa": "/biɾazdan hazɯɾ oluɾ/"
+        },
+        "meaning": {
+          "fa": "تا کمی دیگر آماده می‌شود",
+          "en": "It will be ready shortly"
+        },
+        "context": {
+          "fa": "قول نزدیک بدون دقیقهٔ دقیق.",
+          "en": "Soon, without an exact minute count."
+        },
+        "example": {
+          "text": "Elbette, kahveniz birazdan hazır olur.",
+          "translation": {
+            "fa": "حتماً؛ قهوه‌تان تا کمی دیگر آماده می‌شود.",
+            "en": "Certainly; your coffee will be ready shortly."
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "yardımınız için teşekkür ederim",
+        "pronunciation": {
+          "faReading": "یارداِماِناِز یچین تِشِکّوْر اِدِریم",
+          "ipa": "/jaɾdɯmɯnɯz itʃin teʃekkyɾ edeɾim/"
+        },
+        "meaning": {
+          "fa": "از کمکتان ممنونم",
+          "en": "Thank you for your help"
+        },
+        "context": {
+          "fa": "تشکر مؤدبانه از خدمت.",
+          "en": "Politely thanks someone for help."
+        },
+        "example": {
+          "text": "Çok iyi, yardımınız için teşekkür ederim.",
+          "translation": {
+            "fa": "خیلی خوب است؛ از کمکتان ممنونم.",
+            "en": "Very good; thank you for your help."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "هدف مشتری چیست؟",
+          "en": "What does the customer want?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "رزرو شام",
+              "en": "A dinner reservation"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "سفارش پیتزا برای ارسال",
+              "en": "A pizza delivery"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "قهوه و صورت‌حساب با هم، پیش از رفتن",
+              "en": "Coffee and the bill together before leaving"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "قهوه سفارش می‌دهد و برای رفتن زود حساب را هم همراهش می‌خواهد.",
+          "en": "The customer orders coffee and requests the bill with it to leave soon."
+        },
+        "evidenceTurnIds": [
+          "t02",
+          "t04",
+          "t06"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "قهوه با چه ویژگی‌هایی خواسته می‌شود؟",
+          "en": "How is the coffee requested?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "با شیر و بدون شکر",
+              "en": "With milk and no sugar"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "بدون شیر و با شکر",
+              "en": "Without milk and with sugar"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "با خامه و عسل",
+              "en": "With cream and honey"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "sütlü داشتن شیر و şekersiz نداشتن شکر را می‌گویند.",
+          "en": "Sütlü includes milk and şekersiz excludes sugar."
+        },
+        "evidenceTurnIds": [
+          "t02"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "کدام نوع شیر انتخاب می‌شود؟",
+          "en": "Which milk temperature is chosen?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "دمای شیر گفته نشده",
+              "en": "The milk temperature is unstated"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "گرم",
+              "en": "Hot"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "سرد",
+              "en": "Cold"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "مشتری در پاسخ Sıcak sütle می‌گوید.",
+          "en": "The customer replies Sıcak sütle."
+        },
+        "evidenceTurnIds": [
+          "t03",
+          "t04"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "مشتری چه زمانی باید برود؟",
+          "en": "When does the customer need to leave?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "دو ساعت دیگر",
+              "en": "In two hours"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "فردا صبح",
+              "en": "Tomorrow morning"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "تا حدود ده دقیقهٔ دیگر",
+              "en": "Within about ten minutes"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "yaklaşık و içinde برآورد و حد زمانی را مشخص می‌کنند.",
+          "en": "Yaklaşık and içinde mark approximation and the time limit."
+        },
+        "evidenceTurnIds": [
+          "t06"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "آیا ده دقیقه زمان دقیق آماده‌شدن قهوه است؟",
+          "en": "Is ten minutes the exact coffee preparation time?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "نه؛ زمان رفتن مشتری است، قهوه کمی دیگر آماده می‌شود",
+              "en": "No; it concerns leaving, while coffee will be ready shortly"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "بله؛ گارسون زمان دقیق ده دقیقه داده",
+              "en": "Yes; the waiter gives an exact ten minutes"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "بله؛ مشتری گفته ده دقیقه قهوه می‌نوشد",
+              "en": "Yes; the customer says they drink coffee for ten minutes"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "birazdan با حدود ده دقیقه تا رفتن فرق دارد.",
+          "en": "Birazdan differs from the customer’s approximate leaving deadline."
+        },
+        "evidenceTurnIds": [
+          "t05",
+          "t06"
+        ]
+      }
+    ]
+  }
+}

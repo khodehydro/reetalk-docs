@@ -1,0 +1,2373 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "tr-t05-s06",
+  "categoryId": "food-and-restaurants",
+  "targetLanguage": "tr",
+  "locale": "tr-TR",
+  "level": "A2",
+  "title": {
+    "fa": "پیتزای بیرون‌بر",
+    "en": "A Takeaway Pizza"
+  },
+  "objective": {
+    "fa": "نوع و اندازهٔ پیتزای بیرون‌بر، جمع هزینه و زمان دریافت را بفهم.",
+    "en": "Understand a takeaway pizza’s type, size, total, and collection time."
+  },
+  "speakers": [
+    {
+      "id": "arman",
+      "name": "Arman",
+      "gender": "man"
+    },
+    {
+      "id": "server",
+      "name": "Server",
+      "gender": "woman"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "arman",
+      "text": "Paket servis için bir pizza sipariş etmek istiyorum.",
+      "translation": {
+        "fa": "می‌خواهم یک پیتزا برای بیرون‌بر سفارش بدهم.",
+        "en": "I would like to order a pizza to take away."
+      },
+      "tokens": [
+        {
+          "surface": "Paket",
+          "gloss": {
+            "fa": "بسته؛ با servis: بیرون‌بر",
+            "en": "package; with servis: takeaway"
+          }
+        },
+        {
+          "surface": "servis",
+          "gloss": {
+            "fa": "خدمت؛ با paket: بیرون‌بر",
+            "en": "service; with paket: takeaway"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "bir",
+          "gloss": {
+            "fa": "یک",
+            "en": "a; one"
+          }
+        },
+        {
+          "surface": "pizza",
+          "gloss": {
+            "fa": "پیتزا",
+            "en": "pizza"
+          }
+        },
+        {
+          "surface": "sipariş",
+          "gloss": {
+            "fa": "سفارش؛ با etmek یا vermek: سفارش‌دادن",
+            "en": "order (with etmek or vermek)"
+          }
+        },
+        {
+          "surface": "etmek",
+          "gloss": {
+            "fa": "کردن؛ فعل کمکی ترکیب",
+            "en": "to do (compound verb auxiliary)"
+          }
+        },
+        {
+          "surface": "istiyorum.",
+          "gloss": {
+            "fa": "می‌خواهم",
+            "en": "I want"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "server",
+      "text": "Hangi pizzayı, hangi boy istersiniz?",
+      "translation": {
+        "fa": "کدام پیتزا را و در چه اندازه‌ای می‌خواهید؟",
+        "en": "Which pizza and what size would you like?"
+      },
+      "tokens": [
+        {
+          "surface": "Hangi",
+          "gloss": {
+            "fa": "کدام",
+            "en": "which"
+          }
+        },
+        {
+          "surface": "pizzayı,",
+          "gloss": {
+            "fa": "پیتزا را",
+            "en": "the pizza (object)"
+          }
+        },
+        {
+          "surface": "hangi",
+          "gloss": {
+            "fa": "کدام",
+            "en": "which"
+          }
+        },
+        {
+          "surface": "boy",
+          "gloss": {
+            "fa": "اندازه",
+            "en": "size"
+          }
+        },
+        {
+          "surface": "istersiniz?",
+          "gloss": {
+            "fa": "میل دارید؛ می‌خواهید",
+            "en": "you would like"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "arman",
+      "text": "Büyük boy pepperoni pizza, mümkünse ekstra peynirli.",
+      "translation": {
+        "fa": "پیتزای پپرونی بزرگ، اگر ممکن است با پنیر اضافه.",
+        "en": "A large pepperoni pizza, with extra cheese if possible."
+      },
+      "tokens": [
+        {
+          "surface": "Büyük",
+          "gloss": {
+            "fa": "بزرگ",
+            "en": "large; big"
+          }
+        },
+        {
+          "surface": "boy",
+          "gloss": {
+            "fa": "اندازه",
+            "en": "size"
+          }
+        },
+        {
+          "surface": "pepperoni",
+          "gloss": {
+            "fa": "پپرونی",
+            "en": "pepperoni"
+          }
+        },
+        {
+          "surface": "pizza,",
+          "gloss": {
+            "fa": "پیتزا",
+            "en": "pizza"
+          }
+        },
+        {
+          "surface": "mümkünse",
+          "gloss": {
+            "fa": "اگر ممکن است",
+            "en": "if possible"
+          }
+        },
+        {
+          "surface": "ekstra",
+          "gloss": {
+            "fa": "اضافه",
+            "en": "extra"
+          }
+        },
+        {
+          "surface": "peynirli.",
+          "gloss": {
+            "fa": "با پنیر",
+            "en": "with cheese"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "server",
+      "text": "Tabii, yanında içecek veya salata ister misiniz?",
+      "translation": {
+        "fa": "البته؛ نوشیدنی یا سالاد هم کنارش می‌خواهید؟",
+        "en": "Of course; would you like a drink or salad with it?"
+      },
+      "tokens": [
+        {
+          "surface": "Tabii,",
+          "gloss": {
+            "fa": "البته",
+            "en": "of course"
+          }
+        },
+        {
+          "surface": "yanında",
+          "gloss": {
+            "fa": "کنارِ؛ همراهِ",
+            "en": "alongside; with"
+          }
+        },
+        {
+          "surface": "içecek",
+          "gloss": {
+            "fa": "نوشیدنی",
+            "en": "drink"
+          }
+        },
+        {
+          "surface": "veya",
+          "gloss": {
+            "fa": "یا",
+            "en": "or"
+          }
+        },
+        {
+          "surface": "salata",
+          "gloss": {
+            "fa": "سالاد",
+            "en": "salad"
+          }
+        },
+        {
+          "surface": "ister",
+          "gloss": {
+            "fa": "می‌خواهد؛ با misiniz: میل دارید؟",
+            "en": "wants; with misiniz: would you like?"
+          }
+        },
+        {
+          "surface": "misiniz?",
+          "gloss": {
+            "fa": "آیا شما ...؟؛ جزء پرسشی مؤدبانه",
+            "en": "polite or plural question ending"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "arman",
+      "text": "Bir şişe su, lütfen, hepsi bu.",
+      "translation": {
+        "fa": "یک بطری آب لطفاً؛ همین.",
+        "en": "A bottle of water, please; that is all."
+      },
+      "tokens": [
+        {
+          "surface": "Bir",
+          "gloss": {
+            "fa": "یک",
+            "en": "a; one"
+          }
+        },
+        {
+          "surface": "şişe",
+          "gloss": {
+            "fa": "بطری",
+            "en": "bottle"
+          }
+        },
+        {
+          "surface": "su,",
+          "gloss": {
+            "fa": "آب",
+            "en": "water"
+          }
+        },
+        {
+          "surface": "lütfen,",
+          "gloss": {
+            "fa": "لطفاً",
+            "en": "please"
+          }
+        },
+        {
+          "surface": "hepsi",
+          "gloss": {
+            "fa": "همه‌اش",
+            "en": "all of it"
+          }
+        },
+        {
+          "surface": "bu.",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "server",
+      "text": "Pizzanın hazırlanması yaklaşık yirmi dakika sürer.",
+      "translation": {
+        "fa": "آماده‌شدن پیتزا حدود بیست دقیقه طول می‌کشد.",
+        "en": "The pizza takes about twenty minutes to prepare."
+      },
+      "tokens": [
+        {
+          "surface": "Pizzanın",
+          "gloss": {
+            "fa": "متعلق به پیتزا",
+            "en": "of the pizza"
+          }
+        },
+        {
+          "surface": "hazırlanması",
+          "gloss": {
+            "fa": "آماده‌شدن آن",
+            "en": "its preparation"
+          }
+        },
+        {
+          "surface": "yaklaşık",
+          "gloss": {
+            "fa": "حدود",
+            "en": "approximately"
+          }
+        },
+        {
+          "surface": "yirmi",
+          "gloss": {
+            "fa": "بیست",
+            "en": "twenty"
+          }
+        },
+        {
+          "surface": "dakika",
+          "gloss": {
+            "fa": "دقیقه",
+            "en": "minute"
+          }
+        },
+        {
+          "surface": "sürer.",
+          "gloss": {
+            "fa": "طول می‌کشد",
+            "en": "takes (time)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "arman",
+      "text": "Tamam, toplam ne kadar tutuyor?",
+      "translation": {
+        "fa": "باشد؛ جمعش چقدر می‌شود؟",
+        "en": "All right; how much is it altogether?"
+      },
+      "tokens": [
+        {
+          "surface": "Tamam,",
+          "gloss": {
+            "fa": "باشد",
+            "en": "all right"
+          }
+        },
+        {
+          "surface": "toplam",
+          "gloss": {
+            "fa": "کل؛ مجموع",
+            "en": "total"
+          }
+        },
+        {
+          "surface": "ne",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "kadar",
+          "gloss": {
+            "fa": "تا؛ در ne kadar: چقدر",
+            "en": "up to; with ne: how much or how long"
+          }
+        },
+        {
+          "surface": "tutuyor?",
+          "gloss": {
+            "fa": "می‌شود؛ دربارهٔ هزینه",
+            "en": "comes to (a price)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "server",
+      "text": "Toplam on beş avro, yaklaşık yirmi dakika sonra hazır olur.",
+      "translation": {
+        "fa": "جمعاً پانزده یورو؛ حدود بیست دقیقهٔ دیگر آماده می‌شود.",
+        "en": "Fifteen euros in total; it will be ready in about twenty minutes."
+      },
+      "tokens": [
+        {
+          "surface": "Toplam",
+          "gloss": {
+            "fa": "کل؛ مجموع",
+            "en": "total"
+          }
+        },
+        {
+          "surface": "on",
+          "gloss": {
+            "fa": "ده",
+            "en": "ten"
+          }
+        },
+        {
+          "surface": "beş",
+          "gloss": {
+            "fa": "پنج",
+            "en": "five"
+          }
+        },
+        {
+          "surface": "avro,",
+          "gloss": {
+            "fa": "یورو",
+            "en": "euros"
+          }
+        },
+        {
+          "surface": "yaklaşık",
+          "gloss": {
+            "fa": "حدود",
+            "en": "approximately"
+          }
+        },
+        {
+          "surface": "yirmi",
+          "gloss": {
+            "fa": "بیست",
+            "en": "twenty"
+          }
+        },
+        {
+          "surface": "dakika",
+          "gloss": {
+            "fa": "دقیقه",
+            "en": "minute"
+          }
+        },
+        {
+          "surface": "sonra",
+          "gloss": {
+            "fa": "پس از",
+            "en": "after"
+          }
+        },
+        {
+          "surface": "hazır",
+          "gloss": {
+            "fa": "آماده",
+            "en": "ready"
+          }
+        },
+        {
+          "surface": "olur.",
+          "gloss": {
+            "fa": "می‌شود؛ خواهد بود",
+            "en": "would be; will be"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "arman",
+      "text": "Teşekkürler, siparişi almak için geri geleceğim.",
+      "translation": {
+        "fa": "ممنون؛ برای گرفتن سفارش برمی‌گردم.",
+        "en": "Thank you; I will come back to collect the order."
+      },
+      "tokens": [
+        {
+          "surface": "Teşekkürler,",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        },
+        {
+          "surface": "siparişi",
+          "gloss": {
+            "fa": "سفارش را",
+            "en": "the order (object)"
+          }
+        },
+        {
+          "surface": "almak",
+          "gloss": {
+            "fa": "گرفتن؛ دریافت‌کردن",
+            "en": "to take; to collect"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "geri",
+          "gloss": {
+            "fa": "عقب؛ با gelmek: بازگشتن",
+            "en": "back (with come)"
+          }
+        },
+        {
+          "surface": "geleceğim.",
+          "gloss": {
+            "fa": "خواهم آمد",
+            "en": "I will come"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "server",
+      "text": "Rica ederim, sipariş için adınızı alabilir miyim?",
+      "translation": {
+        "fa": "خواهش می‌کنم؛ برای سفارش اسمتان را می‌فرمایید؟",
+        "en": "You are welcome; may I have your name for the order?"
+      },
+      "tokens": [
+        {
+          "surface": "Rica",
+          "gloss": {
+            "fa": "درخواست؛ با etmek: درخواست‌کردن",
+            "en": "request (with etmek)"
+          }
+        },
+        {
+          "surface": "ederim,",
+          "gloss": {
+            "fa": "می‌کنم؛ در تشکر یا پاسخ آن",
+            "en": "I do (in thanking or responding)"
+          }
+        },
+        {
+          "surface": "sipariş",
+          "gloss": {
+            "fa": "سفارش؛ با etmek یا vermek: سفارش‌دادن",
+            "en": "order (with etmek or vermek)"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "adınızı",
+          "gloss": {
+            "fa": "نام شما را",
+            "en": "your name (object)"
+          }
+        },
+        {
+          "surface": "alabilir",
+          "gloss": {
+            "fa": "می‌تواند بگیرد",
+            "en": "can have; can take"
+          }
+        },
+        {
+          "surface": "miyim?",
+          "gloss": {
+            "fa": "آیا من ...؟؛ جزء پرسشی",
+            "en": "first-person question ending"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "paket",
+        "pronunciation": {
+          "faReading": "پاکِت",
+          "ipa": "/paket/"
+        },
+        "meaning": {
+          "fa": "بسته؛ با servis: بیرون‌بر",
+          "en": "package; with servis: takeaway"
+        },
+        "example": {
+          "text": "Paket servis için bir pizza sipariş etmek istiyorum.",
+          "translation": {
+            "fa": "می‌خواهم یک پیتزا برای بیرون‌بر سفارش بدهم.",
+            "en": "I would like to order a pizza to take away."
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "servis",
+        "pronunciation": {
+          "faReading": "سِرویس",
+          "ipa": "/seɾvis/"
+        },
+        "meaning": {
+          "fa": "خدمت؛ با paket: بیرون‌بر",
+          "en": "service; with paket: takeaway"
+        },
+        "example": {
+          "text": "Paket servis için bir pizza sipariş etmek istiyorum.",
+          "translation": {
+            "fa": "می‌خواهم یک پیتزا برای بیرون‌بر سفارش بدهم.",
+            "en": "I would like to order a pizza to take away."
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "için",
+        "pronunciation": {
+          "faReading": "یچین",
+          "ipa": "/itʃin/"
+        },
+        "meaning": {
+          "fa": "برای؛ به‌خاطر",
+          "en": "for; because of"
+        },
+        "example": {
+          "text": "Paket servis için bir pizza sipariş etmek istiyorum.",
+          "translation": {
+            "fa": "می‌خواهم یک پیتزا برای بیرون‌بر سفارش بدهم.",
+            "en": "I would like to order a pizza to take away."
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "bir",
+        "pronunciation": {
+          "faReading": "بیر",
+          "ipa": "/biɾ/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "a; one"
+        },
+        "example": {
+          "text": "Paket servis için bir pizza sipariş etmek istiyorum.",
+          "translation": {
+            "fa": "می‌خواهم یک پیتزا برای بیرون‌بر سفارش بدهم.",
+            "en": "I would like to order a pizza to take away."
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "pizza",
+        "pronunciation": {
+          "faReading": "پیززا",
+          "ipa": "/pizza/"
+        },
+        "meaning": {
+          "fa": "پیتزا",
+          "en": "pizza"
+        },
+        "example": {
+          "text": "Paket servis için bir pizza sipariş etmek istiyorum.",
+          "translation": {
+            "fa": "می‌خواهم یک پیتزا برای بیرون‌بر سفارش بدهم.",
+            "en": "I would like to order a pizza to take away."
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "sipariş",
+        "pronunciation": {
+          "faReading": "سیپاریش",
+          "ipa": "/sipaɾiʃ/"
+        },
+        "meaning": {
+          "fa": "سفارش؛ با etmek یا vermek: سفارش‌دادن",
+          "en": "order (with etmek or vermek)"
+        },
+        "example": {
+          "text": "Paket servis için bir pizza sipariş etmek istiyorum.",
+          "translation": {
+            "fa": "می‌خواهم یک پیتزا برای بیرون‌بر سفارش بدهم.",
+            "en": "I would like to order a pizza to take away."
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "etmek",
+        "pronunciation": {
+          "faReading": "اِتمِک",
+          "ipa": "/etmek/"
+        },
+        "meaning": {
+          "fa": "کردن؛ فعل کمکی ترکیب",
+          "en": "to do (compound verb auxiliary)"
+        },
+        "example": {
+          "text": "Paket servis için bir pizza sipariş etmek istiyorum.",
+          "translation": {
+            "fa": "می‌خواهم یک پیتزا برای بیرون‌بر سفارش بدهم.",
+            "en": "I would like to order a pizza to take away."
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "istiyorum",
+        "pronunciation": {
+          "faReading": "یستییُروم",
+          "ipa": "/istijoɾum/"
+        },
+        "meaning": {
+          "fa": "می‌خواهم",
+          "en": "I want"
+        },
+        "example": {
+          "text": "Paket servis için bir pizza sipariş etmek istiyorum.",
+          "translation": {
+            "fa": "می‌خواهم یک پیتزا برای بیرون‌بر سفارش بدهم.",
+            "en": "I would like to order a pizza to take away."
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "hangi",
+        "pronunciation": {
+          "faReading": "هانگی",
+          "ipa": "/hanɡi/"
+        },
+        "meaning": {
+          "fa": "کدام",
+          "en": "which"
+        },
+        "example": {
+          "text": "Hangi pizzayı, hangi boy istersiniz?",
+          "translation": {
+            "fa": "کدام پیتزا را و در چه اندازه‌ای می‌خواهید؟",
+            "en": "Which pizza and what size would you like?"
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "pizzayı",
+        "pronunciation": {
+          "faReading": "پیززایاِ",
+          "ipa": "/pizzajɯ/"
+        },
+        "meaning": {
+          "fa": "پیتزا را",
+          "en": "the pizza (object)"
+        },
+        "example": {
+          "text": "Hangi pizzayı, hangi boy istersiniz?",
+          "translation": {
+            "fa": "کدام پیتزا را و در چه اندازه‌ای می‌خواهید؟",
+            "en": "Which pizza and what size would you like?"
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "boy",
+        "pronunciation": {
+          "faReading": "بُی",
+          "ipa": "/boj/"
+        },
+        "meaning": {
+          "fa": "اندازه",
+          "en": "size"
+        },
+        "example": {
+          "text": "Hangi pizzayı, hangi boy istersiniz?",
+          "translation": {
+            "fa": "کدام پیتزا را و در چه اندازه‌ای می‌خواهید؟",
+            "en": "Which pizza and what size would you like?"
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "istersiniz",
+        "pronunciation": {
+          "faReading": "یستِرسینیز",
+          "ipa": "/isteɾsiniz/"
+        },
+        "meaning": {
+          "fa": "میل دارید؛ می‌خواهید",
+          "en": "you would like"
+        },
+        "example": {
+          "text": "Hangi pizzayı, hangi boy istersiniz?",
+          "translation": {
+            "fa": "کدام پیتزا را و در چه اندازه‌ای می‌خواهید؟",
+            "en": "Which pizza and what size would you like?"
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "büyük",
+        "pronunciation": {
+          "faReading": "بوْیوْک",
+          "ipa": "/byjyk/"
+        },
+        "meaning": {
+          "fa": "بزرگ",
+          "en": "large; big"
+        },
+        "example": {
+          "text": "Büyük boy pepperoni pizza, mümkünse ekstra peynirli.",
+          "translation": {
+            "fa": "پیتزای پپرونی بزرگ، اگر ممکن است با پنیر اضافه.",
+            "en": "A large pepperoni pizza, with extra cheese if possible."
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "pepperoni",
+        "pronunciation": {
+          "faReading": "پِپِرُنی",
+          "ipa": "/pepeɾoni/"
+        },
+        "meaning": {
+          "fa": "پپرونی",
+          "en": "pepperoni"
+        },
+        "example": {
+          "text": "Büyük boy pepperoni pizza, mümkünse ekstra peynirli.",
+          "translation": {
+            "fa": "پیتزای پپرونی بزرگ، اگر ممکن است با پنیر اضافه.",
+            "en": "A large pepperoni pizza, with extra cheese if possible."
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "mümkünse",
+        "pronunciation": {
+          "faReading": "موْمکوْنسِ",
+          "ipa": "/mymkynse/"
+        },
+        "meaning": {
+          "fa": "اگر ممکن است",
+          "en": "if possible"
+        },
+        "example": {
+          "text": "Büyük boy pepperoni pizza, mümkünse ekstra peynirli.",
+          "translation": {
+            "fa": "پیتزای پپرونی بزرگ، اگر ممکن است با پنیر اضافه.",
+            "en": "A large pepperoni pizza, with extra cheese if possible."
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "ekstra",
+        "pronunciation": {
+          "faReading": "اِکسترا",
+          "ipa": "/ekstɾa/"
+        },
+        "meaning": {
+          "fa": "اضافه",
+          "en": "extra"
+        },
+        "example": {
+          "text": "Büyük boy pepperoni pizza, mümkünse ekstra peynirli.",
+          "translation": {
+            "fa": "پیتزای پپرونی بزرگ، اگر ممکن است با پنیر اضافه.",
+            "en": "A large pepperoni pizza, with extra cheese if possible."
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "peynirli",
+        "pronunciation": {
+          "faReading": "پِینیرلی",
+          "ipa": "/pejniɾli/"
+        },
+        "meaning": {
+          "fa": "با پنیر",
+          "en": "with cheese"
+        },
+        "example": {
+          "text": "Büyük boy pepperoni pizza, mümkünse ekstra peynirli.",
+          "translation": {
+            "fa": "پیتزای پپرونی بزرگ، اگر ممکن است با پنیر اضافه.",
+            "en": "A large pepperoni pizza, with extra cheese if possible."
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "tabii",
+        "pronunciation": {
+          "faReading": "تابیی",
+          "ipa": "/tabii/"
+        },
+        "meaning": {
+          "fa": "البته",
+          "en": "of course"
+        },
+        "example": {
+          "text": "Tabii, yanında içecek veya salata ister misiniz?",
+          "translation": {
+            "fa": "البته؛ نوشیدنی یا سالاد هم کنارش می‌خواهید؟",
+            "en": "Of course; would you like a drink or salad with it?"
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "yanında",
+        "pronunciation": {
+          "faReading": "یاناِندا",
+          "ipa": "/janɯnda/"
+        },
+        "meaning": {
+          "fa": "کنارِ؛ همراهِ",
+          "en": "alongside; with"
+        },
+        "example": {
+          "text": "Tabii, yanında içecek veya salata ister misiniz?",
+          "translation": {
+            "fa": "البته؛ نوشیدنی یا سالاد هم کنارش می‌خواهید؟",
+            "en": "Of course; would you like a drink or salad with it?"
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "içecek",
+        "pronunciation": {
+          "faReading": "یچِجِک",
+          "ipa": "/itʃedʒek/"
+        },
+        "meaning": {
+          "fa": "نوشیدنی",
+          "en": "drink"
+        },
+        "example": {
+          "text": "Tabii, yanında içecek veya salata ister misiniz?",
+          "translation": {
+            "fa": "البته؛ نوشیدنی یا سالاد هم کنارش می‌خواهید؟",
+            "en": "Of course; would you like a drink or salad with it?"
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "veya",
+        "pronunciation": {
+          "faReading": "وِیا",
+          "ipa": "/veja/"
+        },
+        "meaning": {
+          "fa": "یا",
+          "en": "or"
+        },
+        "example": {
+          "text": "Tabii, yanında içecek veya salata ister misiniz?",
+          "translation": {
+            "fa": "البته؛ نوشیدنی یا سالاد هم کنارش می‌خواهید؟",
+            "en": "Of course; would you like a drink or salad with it?"
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "salata",
+        "pronunciation": {
+          "faReading": "سالاتا",
+          "ipa": "/salata/"
+        },
+        "meaning": {
+          "fa": "سالاد",
+          "en": "salad"
+        },
+        "example": {
+          "text": "Tabii, yanında içecek veya salata ister misiniz?",
+          "translation": {
+            "fa": "البته؛ نوشیدنی یا سالاد هم کنارش می‌خواهید؟",
+            "en": "Of course; would you like a drink or salad with it?"
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "ister",
+        "pronunciation": {
+          "faReading": "یستِر",
+          "ipa": "/isteɾ/"
+        },
+        "meaning": {
+          "fa": "می‌خواهد؛ با misiniz: میل دارید؟",
+          "en": "wants; with misiniz: would you like?"
+        },
+        "example": {
+          "text": "Tabii, yanında içecek veya salata ister misiniz?",
+          "translation": {
+            "fa": "البته؛ نوشیدنی یا سالاد هم کنارش می‌خواهید؟",
+            "en": "Of course; would you like a drink or salad with it?"
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "misiniz",
+        "pronunciation": {
+          "faReading": "میسینیز",
+          "ipa": "/misiniz/"
+        },
+        "meaning": {
+          "fa": "آیا شما ...؟؛ جزء پرسشی مؤدبانه",
+          "en": "polite or plural question ending"
+        },
+        "example": {
+          "text": "Tabii, yanında içecek veya salata ister misiniz?",
+          "translation": {
+            "fa": "البته؛ نوشیدنی یا سالاد هم کنارش می‌خواهید؟",
+            "en": "Of course; would you like a drink or salad with it?"
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "şişe",
+        "pronunciation": {
+          "faReading": "شیشِ",
+          "ipa": "/ʃiʃe/"
+        },
+        "meaning": {
+          "fa": "بطری",
+          "en": "bottle"
+        },
+        "example": {
+          "text": "Bir şişe su, lütfen, hepsi bu.",
+          "translation": {
+            "fa": "یک بطری آب لطفاً؛ همین.",
+            "en": "A bottle of water, please; that is all."
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "su",
+        "pronunciation": {
+          "faReading": "سو",
+          "ipa": "/su/"
+        },
+        "meaning": {
+          "fa": "آب",
+          "en": "water"
+        },
+        "example": {
+          "text": "Bir şişe su, lütfen, hepsi bu.",
+          "translation": {
+            "fa": "یک بطری آب لطفاً؛ همین.",
+            "en": "A bottle of water, please; that is all."
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "lütfen",
+        "pronunciation": {
+          "faReading": "لوْتفِن",
+          "ipa": "/lytfen/"
+        },
+        "meaning": {
+          "fa": "لطفاً",
+          "en": "please"
+        },
+        "example": {
+          "text": "Bir şişe su, lütfen, hepsi bu.",
+          "translation": {
+            "fa": "یک بطری آب لطفاً؛ همین.",
+            "en": "A bottle of water, please; that is all."
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "hepsi",
+        "pronunciation": {
+          "faReading": "هِپسی",
+          "ipa": "/hepsi/"
+        },
+        "meaning": {
+          "fa": "همه‌اش",
+          "en": "all of it"
+        },
+        "example": {
+          "text": "Bir şişe su, lütfen, hepsi bu.",
+          "translation": {
+            "fa": "یک بطری آب لطفاً؛ همین.",
+            "en": "A bottle of water, please; that is all."
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "bu",
+        "pronunciation": {
+          "faReading": "بو",
+          "ipa": "/bu/"
+        },
+        "meaning": {
+          "fa": "این",
+          "en": "this"
+        },
+        "example": {
+          "text": "Bir şişe su, lütfen, hepsi bu.",
+          "translation": {
+            "fa": "یک بطری آب لطفاً؛ همین.",
+            "en": "A bottle of water, please; that is all."
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "pizzanın",
+        "pronunciation": {
+          "faReading": "پیززاناِن",
+          "ipa": "/pizzanɯn/"
+        },
+        "meaning": {
+          "fa": "متعلق به پیتزا",
+          "en": "of the pizza"
+        },
+        "example": {
+          "text": "Pizzanın hazırlanması yaklaşık yirmi dakika sürer.",
+          "translation": {
+            "fa": "آماده‌شدن پیتزا حدود بیست دقیقه طول می‌کشد.",
+            "en": "The pizza takes about twenty minutes to prepare."
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "hazırlanması",
+        "pronunciation": {
+          "faReading": "هازاِرلانماساِ",
+          "ipa": "/hazɯɾlanmasɯ/"
+        },
+        "meaning": {
+          "fa": "آماده‌شدن آن",
+          "en": "its preparation"
+        },
+        "example": {
+          "text": "Pizzanın hazırlanması yaklaşık yirmi dakika sürer.",
+          "translation": {
+            "fa": "آماده‌شدن پیتزا حدود بیست دقیقه طول می‌کشد.",
+            "en": "The pizza takes about twenty minutes to prepare."
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "yaklaşık",
+        "pronunciation": {
+          "faReading": "یاکلاشاِک",
+          "ipa": "/jaklaʃɯk/"
+        },
+        "meaning": {
+          "fa": "حدود",
+          "en": "approximately"
+        },
+        "example": {
+          "text": "Pizzanın hazırlanması yaklaşık yirmi dakika sürer.",
+          "translation": {
+            "fa": "آماده‌شدن پیتزا حدود بیست دقیقه طول می‌کشد.",
+            "en": "The pizza takes about twenty minutes to prepare."
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "yirmi",
+        "pronunciation": {
+          "faReading": "ییرمی",
+          "ipa": "/jiɾmi/"
+        },
+        "meaning": {
+          "fa": "بیست",
+          "en": "twenty"
+        },
+        "example": {
+          "text": "Pizzanın hazırlanması yaklaşık yirmi dakika sürer.",
+          "translation": {
+            "fa": "آماده‌شدن پیتزا حدود بیست دقیقه طول می‌کشد.",
+            "en": "The pizza takes about twenty minutes to prepare."
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "dakika",
+        "pronunciation": {
+          "faReading": "داکیکا",
+          "ipa": "/dakika/"
+        },
+        "meaning": {
+          "fa": "دقیقه",
+          "en": "minute"
+        },
+        "example": {
+          "text": "Pizzanın hazırlanması yaklaşık yirmi dakika sürer.",
+          "translation": {
+            "fa": "آماده‌شدن پیتزا حدود بیست دقیقه طول می‌کشد.",
+            "en": "The pizza takes about twenty minutes to prepare."
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "sürer",
+        "pronunciation": {
+          "faReading": "سوْرِر",
+          "ipa": "/syɾeɾ/"
+        },
+        "meaning": {
+          "fa": "طول می‌کشد",
+          "en": "takes (time)"
+        },
+        "example": {
+          "text": "Pizzanın hazırlanması yaklaşık yirmi dakika sürer.",
+          "translation": {
+            "fa": "آماده‌شدن پیتزا حدود بیست دقیقه طول می‌کشد.",
+            "en": "The pizza takes about twenty minutes to prepare."
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "tamam",
+        "pronunciation": {
+          "faReading": "تامام",
+          "ipa": "/tamam/"
+        },
+        "meaning": {
+          "fa": "باشد",
+          "en": "all right"
+        },
+        "example": {
+          "text": "Tamam, toplam ne kadar tutuyor?",
+          "translation": {
+            "fa": "باشد؛ جمعش چقدر می‌شود؟",
+            "en": "All right; how much is it altogether?"
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "toplam",
+        "pronunciation": {
+          "faReading": "تُپلام",
+          "ipa": "/toplam/"
+        },
+        "meaning": {
+          "fa": "کل؛ مجموع",
+          "en": "total"
+        },
+        "example": {
+          "text": "Tamam, toplam ne kadar tutuyor?",
+          "translation": {
+            "fa": "باشد؛ جمعش چقدر می‌شود؟",
+            "en": "All right; how much is it altogether?"
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "ne",
+        "pronunciation": {
+          "faReading": "نِ",
+          "ipa": "/ne/"
+        },
+        "meaning": {
+          "fa": "چه",
+          "en": "what"
+        },
+        "example": {
+          "text": "Tamam, toplam ne kadar tutuyor?",
+          "translation": {
+            "fa": "باشد؛ جمعش چقدر می‌شود؟",
+            "en": "All right; how much is it altogether?"
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "kadar",
+        "pronunciation": {
+          "faReading": "کادار",
+          "ipa": "/kadaɾ/"
+        },
+        "meaning": {
+          "fa": "تا؛ در ne kadar: چقدر",
+          "en": "up to; with ne: how much or how long"
+        },
+        "example": {
+          "text": "Tamam, toplam ne kadar tutuyor?",
+          "translation": {
+            "fa": "باشد؛ جمعش چقدر می‌شود؟",
+            "en": "All right; how much is it altogether?"
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "tutuyor",
+        "pronunciation": {
+          "faReading": "توتویُر",
+          "ipa": "/tutujoɾ/"
+        },
+        "meaning": {
+          "fa": "می‌شود؛ دربارهٔ هزینه",
+          "en": "comes to (a price)"
+        },
+        "example": {
+          "text": "Tamam, toplam ne kadar tutuyor?",
+          "translation": {
+            "fa": "باشد؛ جمعش چقدر می‌شود؟",
+            "en": "All right; how much is it altogether?"
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "on",
+        "pronunciation": {
+          "faReading": "اُن",
+          "ipa": "/on/"
+        },
+        "meaning": {
+          "fa": "ده",
+          "en": "ten"
+        },
+        "example": {
+          "text": "Toplam on beş avro, yaklaşık yirmi dakika sonra hazır olur.",
+          "translation": {
+            "fa": "جمعاً پانزده یورو؛ حدود بیست دقیقهٔ دیگر آماده می‌شود.",
+            "en": "Fifteen euros in total; it will be ready in about twenty minutes."
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "beş",
+        "pronunciation": {
+          "faReading": "بِش",
+          "ipa": "/beʃ/"
+        },
+        "meaning": {
+          "fa": "پنج",
+          "en": "five"
+        },
+        "example": {
+          "text": "Toplam on beş avro, yaklaşık yirmi dakika sonra hazır olur.",
+          "translation": {
+            "fa": "جمعاً پانزده یورو؛ حدود بیست دقیقهٔ دیگر آماده می‌شود.",
+            "en": "Fifteen euros in total; it will be ready in about twenty minutes."
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "avro",
+        "pronunciation": {
+          "faReading": "اَورُ",
+          "ipa": "/avɾo/"
+        },
+        "meaning": {
+          "fa": "یورو",
+          "en": "euros"
+        },
+        "example": {
+          "text": "Toplam on beş avro, yaklaşık yirmi dakika sonra hazır olur.",
+          "translation": {
+            "fa": "جمعاً پانزده یورو؛ حدود بیست دقیقهٔ دیگر آماده می‌شود.",
+            "en": "Fifteen euros in total; it will be ready in about twenty minutes."
+          }
+        }
+      },
+      {
+        "id": "w044",
+        "text": "sonra",
+        "pronunciation": {
+          "faReading": "سُنرا",
+          "ipa": "/sonɾa/"
+        },
+        "meaning": {
+          "fa": "پس از",
+          "en": "after"
+        },
+        "example": {
+          "text": "Toplam on beş avro, yaklaşık yirmi dakika sonra hazır olur.",
+          "translation": {
+            "fa": "جمعاً پانزده یورو؛ حدود بیست دقیقهٔ دیگر آماده می‌شود.",
+            "en": "Fifteen euros in total; it will be ready in about twenty minutes."
+          }
+        }
+      },
+      {
+        "id": "w045",
+        "text": "hazır",
+        "pronunciation": {
+          "faReading": "هازاِر",
+          "ipa": "/hazɯɾ/"
+        },
+        "meaning": {
+          "fa": "آماده",
+          "en": "ready"
+        },
+        "example": {
+          "text": "Toplam on beş avro, yaklaşık yirmi dakika sonra hazır olur.",
+          "translation": {
+            "fa": "جمعاً پانزده یورو؛ حدود بیست دقیقهٔ دیگر آماده می‌شود.",
+            "en": "Fifteen euros in total; it will be ready in about twenty minutes."
+          }
+        }
+      },
+      {
+        "id": "w046",
+        "text": "olur",
+        "pronunciation": {
+          "faReading": "اُلور",
+          "ipa": "/oluɾ/"
+        },
+        "meaning": {
+          "fa": "می‌شود؛ خواهد بود",
+          "en": "would be; will be"
+        },
+        "example": {
+          "text": "Toplam on beş avro, yaklaşık yirmi dakika sonra hazır olur.",
+          "translation": {
+            "fa": "جمعاً پانزده یورو؛ حدود بیست دقیقهٔ دیگر آماده می‌شود.",
+            "en": "Fifteen euros in total; it will be ready in about twenty minutes."
+          }
+        }
+      },
+      {
+        "id": "w047",
+        "text": "teşekkürler",
+        "pronunciation": {
+          "faReading": "تِشِکّوْرلِر",
+          "ipa": "/teʃekkyɾleɾ/"
+        },
+        "meaning": {
+          "fa": "ممنون",
+          "en": "thanks"
+        },
+        "example": {
+          "text": "Teşekkürler, siparişi almak için geri geleceğim.",
+          "translation": {
+            "fa": "ممنون؛ برای گرفتن سفارش برمی‌گردم.",
+            "en": "Thank you; I will come back to collect the order."
+          }
+        }
+      },
+      {
+        "id": "w048",
+        "text": "siparişi",
+        "pronunciation": {
+          "faReading": "سیپاریشی",
+          "ipa": "/sipaɾiʃi/"
+        },
+        "meaning": {
+          "fa": "سفارش را",
+          "en": "the order (object)"
+        },
+        "example": {
+          "text": "Teşekkürler, siparişi almak için geri geleceğim.",
+          "translation": {
+            "fa": "ممنون؛ برای گرفتن سفارش برمی‌گردم.",
+            "en": "Thank you; I will come back to collect the order."
+          }
+        }
+      },
+      {
+        "id": "w049",
+        "text": "almak",
+        "pronunciation": {
+          "faReading": "الماک",
+          "ipa": "/almak/"
+        },
+        "meaning": {
+          "fa": "گرفتن؛ دریافت‌کردن",
+          "en": "to take; to collect"
+        },
+        "example": {
+          "text": "Teşekkürler, siparişi almak için geri geleceğim.",
+          "translation": {
+            "fa": "ممنون؛ برای گرفتن سفارش برمی‌گردم.",
+            "en": "Thank you; I will come back to collect the order."
+          }
+        }
+      },
+      {
+        "id": "w050",
+        "text": "geri",
+        "pronunciation": {
+          "faReading": "گِری",
+          "ipa": "/ɡeɾi/"
+        },
+        "meaning": {
+          "fa": "عقب؛ با gelmek: بازگشتن",
+          "en": "back (with come)"
+        },
+        "example": {
+          "text": "Teşekkürler, siparişi almak için geri geleceğim.",
+          "translation": {
+            "fa": "ممنون؛ برای گرفتن سفارش برمی‌گردم.",
+            "en": "Thank you; I will come back to collect the order."
+          }
+        }
+      },
+      {
+        "id": "w051",
+        "text": "geleceğim",
+        "pronunciation": {
+          "faReading": "گِلِجِژیم",
+          "ipa": "/ɡeledʒeʒim/"
+        },
+        "meaning": {
+          "fa": "خواهم آمد",
+          "en": "I will come"
+        },
+        "example": {
+          "text": "Teşekkürler, siparişi almak için geri geleceğim.",
+          "translation": {
+            "fa": "ممنون؛ برای گرفتن سفارش برمی‌گردم.",
+            "en": "Thank you; I will come back to collect the order."
+          }
+        }
+      },
+      {
+        "id": "w052",
+        "text": "rica",
+        "pronunciation": {
+          "faReading": "ریجا",
+          "ipa": "/ɾidʒaː/"
+        },
+        "meaning": {
+          "fa": "درخواست؛ با etmek: درخواست‌کردن",
+          "en": "request (with etmek)"
+        },
+        "example": {
+          "text": "Rica ederim, sipariş için adınızı alabilir miyim?",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ برای سفارش اسمتان را می‌فرمایید؟",
+            "en": "You are welcome; may I have your name for the order?"
+          }
+        }
+      },
+      {
+        "id": "w053",
+        "text": "ederim",
+        "pronunciation": {
+          "faReading": "اِدِریم",
+          "ipa": "/edeɾim/"
+        },
+        "meaning": {
+          "fa": "می‌کنم؛ در تشکر یا پاسخ آن",
+          "en": "I do (in thanking or responding)"
+        },
+        "example": {
+          "text": "Rica ederim, sipariş için adınızı alabilir miyim?",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ برای سفارش اسمتان را می‌فرمایید؟",
+            "en": "You are welcome; may I have your name for the order?"
+          }
+        }
+      },
+      {
+        "id": "w054",
+        "text": "adınızı",
+        "pronunciation": {
+          "faReading": "اداِناِزاِ",
+          "ipa": "/adɯnɯzɯ/"
+        },
+        "meaning": {
+          "fa": "نام شما را",
+          "en": "your name (object)"
+        },
+        "example": {
+          "text": "Rica ederim, sipariş için adınızı alabilir miyim?",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ برای سفارش اسمتان را می‌فرمایید؟",
+            "en": "You are welcome; may I have your name for the order?"
+          }
+        }
+      },
+      {
+        "id": "w055",
+        "text": "alabilir",
+        "pronunciation": {
+          "faReading": "الابیلیر",
+          "ipa": "/alabiliɾ/"
+        },
+        "meaning": {
+          "fa": "می‌تواند بگیرد",
+          "en": "can have; can take"
+        },
+        "example": {
+          "text": "Rica ederim, sipariş için adınızı alabilir miyim?",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ برای سفارش اسمتان را می‌فرمایید؟",
+            "en": "You are welcome; may I have your name for the order?"
+          }
+        }
+      },
+      {
+        "id": "w056",
+        "text": "miyim",
+        "pronunciation": {
+          "faReading": "میییم",
+          "ipa": "/mijim/"
+        },
+        "meaning": {
+          "fa": "آیا من ...؟؛ جزء پرسشی",
+          "en": "first-person question ending"
+        },
+        "example": {
+          "text": "Rica ederim, sipariş için adınızı alabilir miyim?",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ برای سفارش اسمتان را می‌فرمایید؟",
+            "en": "You are welcome; may I have your name for the order?"
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "هدف سفارش بیرون‌بر",
+          "en": "A takeaway order"
+        },
+        "explanation": {
+          "fa": "paket servis در این گفت‌وگو با برگشتن برای گرفتن سفارش روشن می‌شود: دریافت حضوری است، نه وعدهٔ ارسال به آدرس.",
+          "en": "Paket servis is clarified by returning to collect the order: this is pickup, not promised delivery to an address."
+        },
+        "example": {
+          "text": "Paket servis için bir pizza sipariş etmek istiyorum.",
+          "translation": {
+            "fa": "می‌خواهم یک پیتزا برای بیرون‌بر سفارش بدهم.",
+            "en": "I would like to order a pizza to take away."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: اسم + için",
+          "en": "Use: اسم + için"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Paket servis için"
+                },
+                {
+                  "text": "اسم + için"
+                },
+                {
+                  "fa": "برای بیرون‌بر",
+                  "en": "To take away"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "نوع و اندازه",
+          "en": "Type and size"
+        },
+        "explanation": {
+          "fa": "دو پرسش فشرده هر دو به istersiniz وابسته‌اند. pizzayı مفعول است و boy اندازه، نه boy به معنای قد یک نفر در این بافت.",
+          "en": "Two compressed questions share istersiniz. Pizzayı is an object and boy means size, not a person’s height here."
+        },
+        "example": {
+          "text": "Hangi pizzayı, hangi boy istersiniz?",
+          "translation": {
+            "fa": "کدام پیتزا را و در چه اندازه‌ای می‌خواهید؟",
+            "en": "Which pizza and what size would you like?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: hangi + اسم؛ مفعول مشخص",
+          "en": "Use: hangi + اسم؛ مفعول مشخص"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Hangi pizzayı, hangi boy"
+                },
+                {
+                  "text": "hangi + اسم؛ مفعول مشخص"
+                },
+                {
+                  "fa": "کدام پیتزا، چه اندازه؟",
+                  "en": "Which pizza, what size?"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "ترجیح مشروط",
+          "en": "A conditional preference"
+        },
+        "explanation": {
+          "fa": "mümkünse یعنی اگر ممکن است؛ -li داشتن پنیر را می‌رساند. درخواست پنیر اضافه با نوع پپرونی و اندازهٔ بزرگ سه انتخاب جدا هستند.",
+          "en": "Mümkünse means if possible and -li means with cheese. Extra cheese, pepperoni, and large size are separate choices."
+        },
+        "example": {
+          "text": "Büyük boy pepperoni pizza, mümkünse ekstra peynirli.",
+          "translation": {
+            "fa": "پیتزای پپرونی بزرگ، اگر ممکن است با پنیر اضافه.",
+            "en": "A large pepperoni pizza, with extra cheese if possible."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: mümkünse + ویژگی",
+          "en": "Use: mümkünse + ویژگی"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "mümkünse ekstra peynirli"
+                },
+                {
+                  "text": "mümkünse + ویژگی"
+                },
+                {
+                  "fa": "اگر ممکن است با پنیر اضافه",
+                  "en": "With extra cheese if possible"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "آماده‌شدن پیتزا",
+          "en": "The pizza’s preparation"
+        },
+        "explanation": {
+          "fa": "hazırlanması اسمِ فعالیت مجهول و فاعل sürer است. حدود بیست دقیقه برآورد آماده‌شدن سفارش است، نه زمان مسیر رفت‌وبرگشت آرمان.",
+          "en": "Hazırlanması names the passive activity and is the subject of sürer. About twenty minutes estimates preparation, not Arman’s round-trip travel time."
+        },
+        "example": {
+          "text": "Pizzanın hazırlanması yaklaşık yirmi dakika sürer.",
+          "translation": {
+            "fa": "آماده‌شدن پیتزا حدود بیست دقیقه طول می‌کشد.",
+            "en": "The pizza takes about twenty minutes to prepare."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: اسم ملکی + مصدر ملکی",
+          "en": "Use: اسم ملکی + مصدر ملکی"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Pizzanın hazırlanması"
+                },
+                {
+                  "text": "اسم ملکی + مصدر ملکی"
+                },
+                {
+                  "fa": "آماده‌شدن پیتزا",
+                  "en": "Preparing the pizza"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "پرسش جمع هزینه",
+          "en": "Asking the total price"
+        },
+        "explanation": {
+          "fa": "tutmak اینجا هزینه‌شدن است، نه نگه‌داشتن. پانزده یورو جمع همین سفارش داستانی است؛ قیمت واقعی یا نرخ فعلی ادعا نشده.",
+          "en": "Tutmak here means come to a price, not keep. Fifteen euros is this fictional order’s total, not a claim about real current prices."
+        },
+        "example": {
+          "text": "Tamam, toplam ne kadar tutuyor?",
+          "translation": {
+            "fa": "باشد؛ جمعش چقدر می‌شود؟",
+            "en": "All right; how much is it altogether?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: toplam + ne kadar + tutmak",
+          "en": "Use: toplam + ne kadar + tutmak"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "toplam ne kadar tutuyor"
+                },
+                {
+                  "text": "toplam + ne kadar + tutmak"
+                },
+                {
+                  "fa": "جمعش چقدر می‌شود؟",
+                  "en": "How much is it altogether?"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g06",
+        "title": {
+          "fa": "برگشت برای دریافت",
+          "en": "Returning to collect"
+        },
+        "explanation": {
+          "fa": "için هدف و geleceğim برنامهٔ آینده را بیان می‌کند. سفارش هنوز تحویل نشده؛ نام مشتری در نوبت بعد پرسیده می‌شود اما پاسخی در منبع نیست.",
+          "en": "İçin marks purpose and geleceğim the future plan. Collection has not occurred; the next turn asks for the name but no answer is given."
+        },
+        "example": {
+          "text": "Teşekkürler, siparişi almak için geri geleceğim.",
+          "translation": {
+            "fa": "ممنون؛ برای گرفتن سفارش برمی‌گردم.",
+            "en": "Thank you; I will come back to collect the order."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی کاربردی: مصدر + için + آینده",
+          "en": "Use: مصدر + için + آینده"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش متن و الگوی کاربردی",
+              "en": "Dialogue fragment and usage pattern"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی و کاربرد",
+                "en": "Meaning and use"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "almak için geri geleceğim"
+                },
+                {
+                  "text": "مصدر + için + آینده"
+                },
+                {
+                  "fa": "برای گرفتن برمی‌گردم",
+                  "en": "I will return to collect it"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "Paket servis için",
+        "pronunciation": {
+          "faReading": "پاکِت سِرویس یچین",
+          "ipa": "/paket seɾvis itʃin/"
+        },
+        "meaning": {
+          "fa": "برای بیرون‌بر",
+          "en": "To take away"
+        },
+        "context": {
+          "fa": "دریافت حضوری در این گفت‌وگو.",
+          "en": "For collection in this dialogue."
+        },
+        "example": {
+          "text": "Paket servis için bir pizza sipariş etmek istiyorum.",
+          "translation": {
+            "fa": "می‌خواهم یک پیتزا برای بیرون‌بر سفارش بدهم.",
+            "en": "I would like to order a pizza to take away."
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "mümkünse ekstra peynirli",
+        "pronunciation": {
+          "faReading": "موْمکوْنسِ اِکسترا پِینیرلی",
+          "ipa": "/mymkynse ekstɾa pejniɾli/"
+        },
+        "meaning": {
+          "fa": "اگر ممکن است با پنیر اضافه",
+          "en": "With extra cheese if possible"
+        },
+        "context": {
+          "fa": "ترجیح مشروط برای پیتزا.",
+          "en": "A conditional pizza preference."
+        },
+        "example": {
+          "text": "Büyük boy pepperoni pizza, mümkünse ekstra peynirli.",
+          "translation": {
+            "fa": "پیتزای پپرونی بزرگ، اگر ممکن است با پنیر اضافه.",
+            "en": "A large pepperoni pizza, with extra cheese if possible."
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "Bir şişe su",
+        "pronunciation": {
+          "faReading": "بیر شیشِ سو",
+          "ipa": "/biɾ ʃiʃe su/"
+        },
+        "meaning": {
+          "fa": "یک بطری آب",
+          "en": "A bottle of water"
+        },
+        "context": {
+          "fa": "نوشیدنی سفارش‌شده.",
+          "en": "The ordered drink."
+        },
+        "example": {
+          "text": "Bir şişe su, lütfen, hepsi bu.",
+          "translation": {
+            "fa": "یک بطری آب لطفاً؛ همین.",
+            "en": "A bottle of water, please; that is all."
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "hepsi bu",
+        "pronunciation": {
+          "faReading": "هِپسی بو",
+          "ipa": "/hepsi bu/"
+        },
+        "meaning": {
+          "fa": "همین؛ چیز دیگری نیست",
+          "en": "That is all"
+        },
+        "context": {
+          "fa": "پایان افزودن اقلام.",
+          "en": "Ends the list of items."
+        },
+        "example": {
+          "text": "Bir şişe su, lütfen, hepsi bu.",
+          "translation": {
+            "fa": "یک بطری آب لطفاً؛ همین.",
+            "en": "A bottle of water, please; that is all."
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "toplam ne kadar tutuyor",
+        "pronunciation": {
+          "faReading": "تُپلام نِ کادار توتویُر",
+          "ipa": "/toplam ne kadaɾ tutujoɾ/"
+        },
+        "meaning": {
+          "fa": "جمعش چقدر می‌شود؟",
+          "en": "How much is it altogether?"
+        },
+        "context": {
+          "fa": "سؤال جمع قیمت، نه تک‌قلم.",
+          "en": "Asks the total, not a single item’s price."
+        },
+        "example": {
+          "text": "Tamam, toplam ne kadar tutuyor?",
+          "translation": {
+            "fa": "باشد؛ جمعش چقدر می‌شود؟",
+            "en": "All right; how much is it altogether?"
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "adınızı alabilir miyim",
+        "pronunciation": {
+          "faReading": "اداِناِزاِ الابیلیر میییم",
+          "ipa": "/adɯnɯzɯ alabiliɾ mijim/"
+        },
+        "meaning": {
+          "fa": "اسمتان را می‌فرمایید؟",
+          "en": "May I have your name?"
+        },
+        "context": {
+          "fa": "گرفتن نام برای سفارش؛ پاسخ در متن نیست.",
+          "en": "Asks a name for the order; the answer is not in the text."
+        },
+        "example": {
+          "text": "Rica ederim, sipariş için adınızı alabilir miyim?",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ برای سفارش اسمتان را می‌فرمایید؟",
+            "en": "You are welcome; may I have your name for the order?"
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "نوع دریافت سفارش چیست؟",
+          "en": "How will the order be received?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "خوردن سر میز",
+              "en": "Eating at a table"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "بیرون‌بر با دریافت حضوری",
+              "en": "Takeaway collected in person"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "ارسال به هتل",
+              "en": "Delivery to a hotel"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "آرمان می‌گوید برای گرفتن سفارش برمی‌گردد.",
+          "en": "Arman says he will return to collect the order."
+        },
+        "evidenceTurnIds": [
+          "t01",
+          "t09"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "کدام پیتزا خواسته می‌شود؟",
+          "en": "Which pizza is requested?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "مارگاریتای کوچک بدون پنیر",
+              "en": "A small margherita without cheese"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "پیتزای متوسط سبزیجات",
+              "en": "A medium vegetable pizza"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "پپرونی بزرگ با پنیر اضافه در صورت امکان",
+              "en": "A large pepperoni with extra cheese if possible"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "نوع، اندازه و درخواست مشروط پنیر اضافه هر سه ذکر شده‌اند.",
+          "en": "Type, size, and conditional extra cheese are all stated."
+        },
+        "evidenceTurnIds": [
+          "t02",
+          "t03"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "نوشیدنی سفارش چیست؟",
+          "en": "What drink is ordered?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "یک بطری آب",
+              "en": "A bottle of water"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "دو آب‌میوه",
+              "en": "Two juices"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "یک قهوه",
+              "en": "A coffee"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "Bir şişe su تنها نوشیدنیِ اضافه است.",
+          "en": "Bir şişe su is the only drink added."
+        },
+        "evidenceTurnIds": [
+          "t05"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "جمع و زمان تقریبی چقدر است؟",
+          "en": "What are the total and approximate wait?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "پانزده لیر و دو ساعت",
+              "en": "Fifteen lira and two hours"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "پانزده یورو و حدود بیست دقیقه",
+              "en": "Fifteen euros and about twenty minutes"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "بیست یورو و پانزده دقیقه",
+              "en": "Twenty euros and fifteen minutes"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "اعداد و پول مربوط به همین سفارش فرضی‌اند؛ yaklaşık زمان را تقریبی می‌کند.",
+          "en": "The figures and currency belong to this fictional order; yaklaşık qualifies the wait."
+        },
+        "evidenceTurnIds": [
+          "t06",
+          "t08"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "در پایان کدام اطلاعات هنوز پاسخ داده نشده؟",
+          "en": "Which information is still unanswered at the end?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "اندازهٔ پیتزا",
+              "en": "The pizza size"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "نوع نوشیدنی",
+              "en": "The drink type"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "نام مشتری برای سفارش",
+              "en": "The customer’s name for the order"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "کارمند در آخر نام را می‌پرسد؛ پاسخ دیگری در متن وجود ندارد.",
+          "en": "The server asks for a name in the last turn; the text contains no reply."
+        },
+        "evidenceTurnIds": [
+          "t10"
+        ]
+      }
+    ]
+  }
+}
