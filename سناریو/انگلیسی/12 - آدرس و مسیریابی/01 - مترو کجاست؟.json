@@ -1,0 +1,2886 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "en-t12-s01",
+  "categoryId": "directions-and-addresses",
+  "targetLanguage": "en",
+  "locale": "en-US",
+  "level": "A1",
+  "title": {
+    "fa": "مترو کجاست؟",
+    "en": "Where Is the Metro?"
+  },
+  "objective": {
+    "fa": "پرسیدن محل ایستگاه مترو",
+    "en": "Ask where the metro station is, which side of the street it is on, and where to buy a ticket."
+  },
+  "speakers": [
+    {
+      "id": "traveler",
+      "name": "Traveler",
+      "gender": "woman"
+    },
+    {
+      "id": "local",
+      "name": "Local",
+      "gender": "man"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "traveler",
+      "text": "Excuse me, where is the metro station, I am looking for it.",
+      "translation": {
+        "en": "Excuse me, where is the metro station, I am looking for it.",
+        "fa": "ببخشید، ایستگاه مترو کجاست؟ دنبالش می‌گردم."
+      },
+      "tokens": [
+        {
+          "surface": "Excuse",
+          "gloss": {
+            "fa": "ببخشید",
+            "en": "excuse; sorry to interrupt"
+          }
+        },
+        {
+          "surface": "me,",
+          "gloss": {
+            "fa": "به من",
+            "en": "this speaker"
+          }
+        },
+        {
+          "surface": "where",
+          "gloss": {
+            "fa": "کجا",
+            "en": "where; at what place"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "metro",
+          "gloss": {
+            "fa": "مترو",
+            "en": "an underground train"
+          }
+        },
+        {
+          "surface": "station,",
+          "gloss": {
+            "fa": "ایستگاه",
+            "en": "a place where trains stop"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "am",
+          "gloss": {
+            "fa": "هستم",
+            "en": "I am"
+          }
+        },
+        {
+          "surface": "looking",
+          "gloss": {
+            "fa": "گشتن (look for: دنبال … گشتن)",
+            "en": "trying to find (looking for)"
+          }
+        },
+        {
+          "surface": "for",
+          "gloss": {
+            "fa": "برای",
+            "en": "intended for"
+          }
+        },
+        {
+          "surface": "it.",
+          "gloss": {
+            "fa": "آن",
+            "en": "a thing"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "local",
+      "text": "The metro station is just down this street, about two hundred meters ahead.",
+      "translation": {
+        "en": "The metro station is just down this street, about two hundred meters ahead.",
+        "fa": "ایستگاه مترو همین پایین خیابان است، حدود دویست متر جلوتر."
+      },
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "metro",
+          "gloss": {
+            "fa": "مترو",
+            "en": "an underground train"
+          }
+        },
+        {
+          "surface": "station",
+          "gloss": {
+            "fa": "ایستگاه",
+            "en": "a place where trains stop"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "just",
+          "gloss": {
+            "fa": "فقط",
+            "en": "only; simply"
+          }
+        },
+        {
+          "surface": "down",
+          "gloss": {
+            "fa": "پایین",
+            "en": "to a lower place"
+          }
+        },
+        {
+          "surface": "this",
+          "gloss": {
+            "fa": "این",
+            "en": "the one here"
+          }
+        },
+        {
+          "surface": "street,",
+          "gloss": {
+            "fa": "خیابان؛ خیابانی",
+            "en": "a public road in a town (street food)"
+          }
+        },
+        {
+          "surface": "about",
+          "gloss": {
+            "fa": "دربارهٔ",
+            "en": "on the subject of"
+          }
+        },
+        {
+          "surface": "two",
+          "gloss": {
+            "fa": "دو",
+            "en": "the number 2"
+          }
+        },
+        {
+          "surface": "hundred",
+          "gloss": {
+            "fa": "صد",
+            "en": "the number 100"
+          }
+        },
+        {
+          "surface": "meters",
+          "gloss": {
+            "fa": "متر",
+            "en": "units of length"
+          }
+        },
+        {
+          "surface": "ahead.",
+          "gloss": {
+            "fa": "جلوتر",
+            "en": "in front, further on"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "traveler",
+      "text": "Is it on the left side or the right side of the street?",
+      "translation": {
+        "en": "Is it on the left side or the right side of the street?",
+        "fa": "سمت چپ خیابان است یا سمت راست؟"
+      },
+      "tokens": [
+        {
+          "surface": "Is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "it",
+          "gloss": {
+            "fa": "آن",
+            "en": "a thing"
+          }
+        },
+        {
+          "surface": "on",
+          "gloss": {
+            "fa": "روی",
+            "en": "touching the top"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "left",
+          "gloss": {
+            "fa": "چپ؛ سمت چپ",
+            "en": "the side opposite right"
+          }
+        },
+        {
+          "surface": "side",
+          "gloss": {
+            "fa": "سمت؛ بخش",
+            "en": "a part of a building"
+          }
+        },
+        {
+          "surface": "or",
+          "gloss": {
+            "fa": "یا",
+            "en": "one of two"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "right",
+          "gloss": {
+            "fa": "راست؛ درست؛ مناسب",
+            "en": "the side opposite left; correct; suitable"
+          }
+        },
+        {
+          "surface": "side",
+          "gloss": {
+            "fa": "سمت؛ بخش",
+            "en": "a part of a building"
+          }
+        },
+        {
+          "surface": "of",
+          "gloss": {
+            "fa": "از",
+            "en": "belonging to; part of"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "street?",
+          "gloss": {
+            "fa": "خیابان؛ خیابانی",
+            "en": "a public road in a town (street food)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "local",
+      "text": "It is on the right side, you will see the metro sign above the entrance.",
+      "translation": {
+        "en": "It is on the right side, you will see the metro sign above the entrance.",
+        "fa": "سمت راست است، تابلوی مترو را بالای ورودی می‌بینید."
+      },
+      "tokens": [
+        {
+          "surface": "It",
+          "gloss": {
+            "fa": "آن",
+            "en": "a thing"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "on",
+          "gloss": {
+            "fa": "روی",
+            "en": "touching the top"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "right",
+          "gloss": {
+            "fa": "راست؛ درست؛ مناسب",
+            "en": "the side opposite left; correct; suitable"
+          }
+        },
+        {
+          "surface": "side,",
+          "gloss": {
+            "fa": "سمت؛ بخش",
+            "en": "a part of a building"
+          }
+        },
+        {
+          "surface": "you",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "will",
+          "gloss": {
+            "fa": "خواهم",
+            "en": "future word"
+          }
+        },
+        {
+          "surface": "see",
+          "gloss": {
+            "fa": "دیدن",
+            "en": "notice with eyes"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "metro",
+          "gloss": {
+            "fa": "مترو",
+            "en": "an underground train"
+          }
+        },
+        {
+          "surface": "sign",
+          "gloss": {
+            "fa": "تابلو؛ نشانه",
+            "en": "a board with information; something that shows"
+          }
+        },
+        {
+          "surface": "above",
+          "gloss": {
+            "fa": "بالاتر از",
+            "en": "higher than"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "entrance.",
+          "gloss": {
+            "fa": "ورودی",
+            "en": "entrance; a way in"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "traveler",
+      "text": "Thank you, and does this street lead directly to the station?",
+      "translation": {
+        "en": "Thank you, and does this street lead directly to the station?",
+        "fa": "ممنون، این خیابان مستقیم به ایستگاه می‌رسد؟"
+      },
+      "tokens": [
+        {
+          "surface": "Thank",
+          "gloss": {
+            "fa": "تشکر",
+            "en": "say thanks"
+          }
+        },
+        {
+          "surface": "you,",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "does",
+          "gloss": {
+            "fa": "انجام می‌دهد",
+            "en": "performs (he/she/it)"
+          }
+        },
+        {
+          "surface": "this",
+          "gloss": {
+            "fa": "این",
+            "en": "the one here"
+          }
+        },
+        {
+          "surface": "street",
+          "gloss": {
+            "fa": "خیابان؛ خیابانی",
+            "en": "a public road in a town (street food)"
+          }
+        },
+        {
+          "surface": "lead",
+          "gloss": {
+            "fa": "منتهی شدن",
+            "en": "go to a place"
+          }
+        },
+        {
+          "surface": "directly",
+          "gloss": {
+            "fa": "مستقیماً",
+            "en": "with nothing in between"
+          }
+        },
+        {
+          "surface": "to",
+          "gloss": {
+            "fa": "به",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "station?",
+          "gloss": {
+            "fa": "ایستگاه",
+            "en": "a place where trains stop"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "local",
+      "text": "Yes, just walk straight, you will reach it in about three minutes.",
+      "translation": {
+        "en": "Yes, just walk straight, you will reach it in about three minutes.",
+        "fa": "بله، فقط مستقیم بروید، حدود سه دقیقه‌ای می‌رسید."
+      },
+      "tokens": [
+        {
+          "surface": "Yes,",
+          "gloss": {
+            "fa": "بله",
+            "en": "positive answer"
+          }
+        },
+        {
+          "surface": "just",
+          "gloss": {
+            "fa": "فقط",
+            "en": "only; simply"
+          }
+        },
+        {
+          "surface": "walk",
+          "gloss": {
+            "fa": "پیاده‌روی",
+            "en": "move on foot"
+          }
+        },
+        {
+          "surface": "straight,",
+          "gloss": {
+            "fa": "مستقیم",
+            "en": "without turning"
+          }
+        },
+        {
+          "surface": "you",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "will",
+          "gloss": {
+            "fa": "خواهم",
+            "en": "future word"
+          }
+        },
+        {
+          "surface": "reach",
+          "gloss": {
+            "fa": "رسیدن به",
+            "en": "arrive at"
+          }
+        },
+        {
+          "surface": "it",
+          "gloss": {
+            "fa": "آن",
+            "en": "a thing"
+          }
+        },
+        {
+          "surface": "in",
+          "gloss": {
+            "fa": "در",
+            "en": "inside"
+          }
+        },
+        {
+          "surface": "about",
+          "gloss": {
+            "fa": "دربارهٔ",
+            "en": "on the subject of"
+          }
+        },
+        {
+          "surface": "three",
+          "gloss": {
+            "fa": "سه",
+            "en": "the number 3"
+          }
+        },
+        {
+          "surface": "minutes.",
+          "gloss": {
+            "fa": "دقیقه‌ها",
+            "en": "units of 60 seconds"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "traveler",
+      "text": "That is very helpful, is the ticket office inside the station?",
+      "translation": {
+        "en": "That is very helpful, is the ticket office inside the station?",
+        "fa": "خیلی کمک کردید، باجهٔ بلیت داخل ایستگاه است؟"
+      },
+      "tokens": [
+        {
+          "surface": "That",
+          "gloss": {
+            "fa": "که؛ آن",
+            "en": "the one mentioned"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "very",
+          "gloss": {
+            "fa": "خیلی",
+            "en": "to a high degree"
+          }
+        },
+        {
+          "surface": "helpful,",
+          "gloss": {
+            "fa": "مفید",
+            "en": "useful"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "ticket",
+          "gloss": {
+            "fa": "بلیت",
+            "en": "a paper or card to travel"
+          }
+        },
+        {
+          "surface": "office",
+          "gloss": {
+            "fa": "دفتر؛ باجه (ticket office)",
+            "en": "a room where a service is given"
+          }
+        },
+        {
+          "surface": "inside",
+          "gloss": {
+            "fa": "داخل",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "station?",
+          "gloss": {
+            "fa": "ایستگاه",
+            "en": "a place where trains stop"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "local",
+      "text": "Yes, the ticket office and the machines are both inside, on the left.",
+      "translation": {
+        "en": "Yes, the ticket office and the machines are both inside, on the left.",
+        "fa": "بله، باجهٔ بلیت و دستگاه‌ها هر دو داخل‌اند، سمت چپ."
+      },
+      "tokens": [
+        {
+          "surface": "Yes,",
+          "gloss": {
+            "fa": "بله",
+            "en": "positive answer"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "ticket",
+          "gloss": {
+            "fa": "بلیت",
+            "en": "a paper or card to travel"
+          }
+        },
+        {
+          "surface": "office",
+          "gloss": {
+            "fa": "دفتر؛ باجه (ticket office)",
+            "en": "a room where a service is given"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "machines",
+          "gloss": {
+            "fa": "دستگاه‌ها",
+            "en": "devices (ticket machines)"
+          }
+        },
+        {
+          "surface": "are",
+          "gloss": {
+            "fa": "هستید/هستند",
+            "en": "you/they are"
+          }
+        },
+        {
+          "surface": "both",
+          "gloss": {
+            "fa": "هر دو",
+            "en": "the two together"
+          }
+        },
+        {
+          "surface": "inside,",
+          "gloss": {
+            "fa": "داخل",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "on",
+          "gloss": {
+            "fa": "روی",
+            "en": "touching the top"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "left.",
+          "gloss": {
+            "fa": "چپ؛ سمت چپ",
+            "en": "the side opposite right"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "traveler",
+      "text": "I understand, thank you for the clear directions.",
+      "translation": {
+        "en": "I understand, thank you for the clear directions.",
+        "fa": "متوجه شدم، ممنون بابت راهنمایی روشن."
+      },
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "understand,",
+          "gloss": {
+            "fa": "می‌فهمم",
+            "en": "know why"
+          }
+        },
+        {
+          "surface": "thank",
+          "gloss": {
+            "fa": "تشکر",
+            "en": "say thanks"
+          }
+        },
+        {
+          "surface": "you",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "for",
+          "gloss": {
+            "fa": "برای",
+            "en": "intended for"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "clear",
+          "gloss": {
+            "fa": "روشن",
+            "en": "easy to understand"
+          }
+        },
+        {
+          "surface": "directions.",
+          "gloss": {
+            "fa": "راهنمایی مسیر",
+            "en": "instructions on how to go"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "local",
+      "text": "You are welcome, have a good journey.",
+      "translation": {
+        "en": "You are welcome, have a good journey.",
+        "fa": "خواهش می‌کنم، سفر خوبی داشته باشید."
+      },
+      "tokens": [
+        {
+          "surface": "You",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "are",
+          "gloss": {
+            "fa": "هستید/هستند",
+            "en": "you/they are"
+          }
+        },
+        {
+          "surface": "welcome,",
+          "gloss": {
+            "fa": "خواهش می‌کنم",
+            "en": "polite reply to thanks"
+          }
+        },
+        {
+          "surface": "have",
+          "gloss": {
+            "fa": "داشتن",
+            "en": "own"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "یک",
+            "en": "one; any"
+          }
+        },
+        {
+          "surface": "good",
+          "gloss": {
+            "fa": "خوب",
+            "en": "fine; nice"
+          }
+        },
+        {
+          "surface": "journey.",
+          "gloss": {
+            "fa": "سفر",
+            "en": "a trip from one place to another"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "excuse",
+        "text": "excuse",
+        "pronunciation": {
+          "faReading": "اِکسکیوز",
+          "ipa": "/ɪkˈskjuːz/"
+        },
+        "meaning": {
+          "fa": "ببخشید",
+          "en": "excuse; sorry to interrupt"
+        },
+        "example": {
+          "text": "Excuse me, where is the metro station, I am looking for it.",
+          "translation": {
+            "en": "Excuse me, where is the metro station, I am looking for it.",
+            "fa": "ببخشید، ایستگاه مترو کجاست؟ دنبالش می‌گردم."
+          }
+        }
+      },
+      {
+        "id": "me",
+        "text": "me",
+        "pronunciation": {
+          "faReading": "می",
+          "ipa": "/miː/"
+        },
+        "meaning": {
+          "fa": "به من",
+          "en": "this speaker"
+        },
+        "example": {
+          "text": "Excuse me, where is the metro station, I am looking for it.",
+          "translation": {
+            "en": "Excuse me, where is the metro station, I am looking for it.",
+            "fa": "ببخشید، ایستگاه مترو کجاست؟ دنبالش می‌گردم."
+          }
+        }
+      },
+      {
+        "id": "where",
+        "text": "where",
+        "pronunciation": {
+          "faReading": "وِر",
+          "ipa": "/wɛr/"
+        },
+        "meaning": {
+          "fa": "کجا",
+          "en": "where; at what place"
+        },
+        "example": {
+          "text": "Excuse me, where is the metro station, I am looking for it.",
+          "translation": {
+            "en": "Excuse me, where is the metro station, I am looking for it.",
+            "fa": "ببخشید، ایستگاه مترو کجاست؟ دنبالش می‌گردم."
+          }
+        }
+      },
+      {
+        "id": "is",
+        "text": "is",
+        "pronunciation": {
+          "faReading": "اِز",
+          "ipa": "/ɪz/"
+        },
+        "meaning": {
+          "fa": "است",
+          "en": "he/she/it is"
+        },
+        "example": {
+          "text": "Excuse me, where is the metro station, I am looking for it.",
+          "translation": {
+            "en": "Excuse me, where is the metro station, I am looking for it.",
+            "fa": "ببخشید، ایستگاه مترو کجاست؟ دنبالش می‌گردم."
+          }
+        }
+      },
+      {
+        "id": "the",
+        "text": "the",
+        "pronunciation": {
+          "faReading": "ذِ",
+          "ipa": "/ðə/"
+        },
+        "meaning": {
+          "fa": "ذی",
+          "en": "definite article"
+        },
+        "example": {
+          "text": "Excuse me, where is the metro station, I am looking for it.",
+          "translation": {
+            "en": "Excuse me, where is the metro station, I am looking for it.",
+            "fa": "ببخشید، ایستگاه مترو کجاست؟ دنبالش می‌گردم."
+          }
+        }
+      },
+      {
+        "id": "metro",
+        "text": "metro",
+        "pronunciation": {
+          "faReading": "مِترو",
+          "ipa": "/ˈmetroʊ/"
+        },
+        "meaning": {
+          "fa": "مترو",
+          "en": "an underground train"
+        },
+        "example": {
+          "text": "Excuse me, where is the metro station, I am looking for it.",
+          "translation": {
+            "en": "Excuse me, where is the metro station, I am looking for it.",
+            "fa": "ببخشید، ایستگاه مترو کجاست؟ دنبالش می‌گردم."
+          }
+        }
+      },
+      {
+        "id": "station",
+        "text": "station",
+        "pronunciation": {
+          "faReading": "اِستِیشن",
+          "ipa": "/ˈsteɪʃn/"
+        },
+        "meaning": {
+          "fa": "ایستگاه",
+          "en": "a place where trains stop"
+        },
+        "example": {
+          "text": "Excuse me, where is the metro station, I am looking for it.",
+          "translation": {
+            "en": "Excuse me, where is the metro station, I am looking for it.",
+            "fa": "ببخشید، ایستگاه مترو کجاست؟ دنبالش می‌گردم."
+          }
+        }
+      },
+      {
+        "id": "i",
+        "text": "i",
+        "pronunciation": {
+          "faReading": "آی",
+          "ipa": "/aɪ/"
+        },
+        "meaning": {
+          "fa": "من",
+          "en": "the speaker"
+        },
+        "example": {
+          "text": "Excuse me, where is the metro station, I am looking for it.",
+          "translation": {
+            "en": "Excuse me, where is the metro station, I am looking for it.",
+            "fa": "ببخشید، ایستگاه مترو کجاست؟ دنبالش می‌گردم."
+          }
+        }
+      },
+      {
+        "id": "am",
+        "text": "am",
+        "pronunciation": {
+          "faReading": "اَم",
+          "ipa": "/æm/"
+        },
+        "meaning": {
+          "fa": "هستم",
+          "en": "I am"
+        },
+        "example": {
+          "text": "Excuse me, where is the metro station, I am looking for it.",
+          "translation": {
+            "en": "Excuse me, where is the metro station, I am looking for it.",
+            "fa": "ببخشید، ایستگاه مترو کجاست؟ دنبالش می‌گردم."
+          }
+        }
+      },
+      {
+        "id": "looking",
+        "text": "looking",
+        "pronunciation": {
+          "faReading": "لوکینگ",
+          "ipa": "/ˈlʊkɪŋ/"
+        },
+        "meaning": {
+          "fa": "گشتن (look for: دنبال … گشتن)",
+          "en": "trying to find (looking for)"
+        },
+        "example": {
+          "text": "Excuse me, where is the metro station, I am looking for it.",
+          "translation": {
+            "en": "Excuse me, where is the metro station, I am looking for it.",
+            "fa": "ببخشید، ایستگاه مترو کجاست؟ دنبالش می‌گردم."
+          }
+        }
+      },
+      {
+        "id": "for",
+        "text": "for",
+        "pronunciation": {
+          "faReading": "فُر",
+          "ipa": "/fɔːr/"
+        },
+        "meaning": {
+          "fa": "برای",
+          "en": "intended for"
+        },
+        "example": {
+          "text": "Excuse me, where is the metro station, I am looking for it.",
+          "translation": {
+            "en": "Excuse me, where is the metro station, I am looking for it.",
+            "fa": "ببخشید، ایستگاه مترو کجاست؟ دنبالش می‌گردم."
+          }
+        }
+      },
+      {
+        "id": "it",
+        "text": "it",
+        "pronunciation": {
+          "faReading": "اِت",
+          "ipa": "/ɪt/"
+        },
+        "meaning": {
+          "fa": "آن",
+          "en": "a thing"
+        },
+        "example": {
+          "text": "Excuse me, where is the metro station, I am looking for it.",
+          "translation": {
+            "en": "Excuse me, where is the metro station, I am looking for it.",
+            "fa": "ببخشید، ایستگاه مترو کجاست؟ دنبالش می‌گردم."
+          }
+        }
+      },
+      {
+        "id": "just",
+        "text": "just",
+        "pronunciation": {
+          "faReading": "جَست",
+          "ipa": "/dʒʌst/"
+        },
+        "meaning": {
+          "fa": "فقط",
+          "en": "only; simply"
+        },
+        "example": {
+          "text": "The metro station is just down this street, about two hundred meters ahead.",
+          "translation": {
+            "en": "The metro station is just down this street, about two hundred meters ahead.",
+            "fa": "ایستگاه مترو همین پایین خیابان است، حدود دویست متر جلوتر."
+          }
+        }
+      },
+      {
+        "id": "down",
+        "text": "down",
+        "pronunciation": {
+          "faReading": "داون",
+          "ipa": "/daʊn/"
+        },
+        "meaning": {
+          "fa": "پایین",
+          "en": "to a lower place"
+        },
+        "example": {
+          "text": "The metro station is just down this street, about two hundred meters ahead.",
+          "translation": {
+            "en": "The metro station is just down this street, about two hundred meters ahead.",
+            "fa": "ایستگاه مترو همین پایین خیابان است، حدود دویست متر جلوتر."
+          }
+        }
+      },
+      {
+        "id": "this",
+        "text": "this",
+        "pronunciation": {
+          "faReading": "ذیس",
+          "ipa": "/ðɪs/"
+        },
+        "meaning": {
+          "fa": "این",
+          "en": "the one here"
+        },
+        "example": {
+          "text": "The metro station is just down this street, about two hundred meters ahead.",
+          "translation": {
+            "en": "The metro station is just down this street, about two hundred meters ahead.",
+            "fa": "ایستگاه مترو همین پایین خیابان است، حدود دویست متر جلوتر."
+          }
+        }
+      },
+      {
+        "id": "street",
+        "text": "street",
+        "pronunciation": {
+          "faReading": "اِستریت",
+          "ipa": "/striːt/"
+        },
+        "meaning": {
+          "fa": "خیابان؛ خیابانی",
+          "en": "a public road in a town (street food)"
+        },
+        "example": {
+          "text": "The metro station is just down this street, about two hundred meters ahead.",
+          "translation": {
+            "en": "The metro station is just down this street, about two hundred meters ahead.",
+            "fa": "ایستگاه مترو همین پایین خیابان است، حدود دویست متر جلوتر."
+          }
+        }
+      },
+      {
+        "id": "about",
+        "text": "about",
+        "pronunciation": {
+          "faReading": "اَباوت",
+          "ipa": "/əˈbaʊt/"
+        },
+        "meaning": {
+          "fa": "دربارهٔ",
+          "en": "on the subject of"
+        },
+        "example": {
+          "text": "The metro station is just down this street, about two hundred meters ahead.",
+          "translation": {
+            "en": "The metro station is just down this street, about two hundred meters ahead.",
+            "fa": "ایستگاه مترو همین پایین خیابان است، حدود دویست متر جلوتر."
+          }
+        }
+      },
+      {
+        "id": "two",
+        "text": "two",
+        "pronunciation": {
+          "faReading": "تو",
+          "ipa": "/tuː/"
+        },
+        "meaning": {
+          "fa": "دو",
+          "en": "the number 2"
+        },
+        "example": {
+          "text": "The metro station is just down this street, about two hundred meters ahead.",
+          "translation": {
+            "en": "The metro station is just down this street, about two hundred meters ahead.",
+            "fa": "ایستگاه مترو همین پایین خیابان است، حدود دویست متر جلوتر."
+          }
+        }
+      },
+      {
+        "id": "hundred",
+        "text": "hundred",
+        "pronunciation": {
+          "faReading": "هاندرِد",
+          "ipa": "/ˈhʌndrəd/"
+        },
+        "meaning": {
+          "fa": "صد",
+          "en": "the number 100"
+        },
+        "example": {
+          "text": "The metro station is just down this street, about two hundred meters ahead.",
+          "translation": {
+            "en": "The metro station is just down this street, about two hundred meters ahead.",
+            "fa": "ایستگاه مترو همین پایین خیابان است، حدود دویست متر جلوتر."
+          }
+        }
+      },
+      {
+        "id": "meters",
+        "text": "meters",
+        "pronunciation": {
+          "faReading": "میتِرز",
+          "ipa": "/ˈmiːtərz/"
+        },
+        "meaning": {
+          "fa": "متر",
+          "en": "units of length"
+        },
+        "example": {
+          "text": "The metro station is just down this street, about two hundred meters ahead.",
+          "translation": {
+            "en": "The metro station is just down this street, about two hundred meters ahead.",
+            "fa": "ایستگاه مترو همین پایین خیابان است، حدود دویست متر جلوتر."
+          }
+        }
+      },
+      {
+        "id": "ahead",
+        "text": "ahead",
+        "pronunciation": {
+          "faReading": "اَهِد",
+          "ipa": "/əˈhed/"
+        },
+        "meaning": {
+          "fa": "جلوتر",
+          "en": "in front, further on"
+        },
+        "example": {
+          "text": "The metro station is just down this street, about two hundred meters ahead.",
+          "translation": {
+            "en": "The metro station is just down this street, about two hundred meters ahead.",
+            "fa": "ایستگاه مترو همین پایین خیابان است، حدود دویست متر جلوتر."
+          }
+        }
+      },
+      {
+        "id": "on",
+        "text": "on",
+        "pronunciation": {
+          "faReading": "آن",
+          "ipa": "/ɑːn/"
+        },
+        "meaning": {
+          "fa": "روی",
+          "en": "touching the top"
+        },
+        "example": {
+          "text": "Is it on the left side or the right side of the street?",
+          "translation": {
+            "en": "Is it on the left side or the right side of the street?",
+            "fa": "سمت چپ خیابان است یا سمت راست؟"
+          }
+        }
+      },
+      {
+        "id": "left",
+        "text": "left",
+        "pronunciation": {
+          "faReading": "لِفت",
+          "ipa": "/left/"
+        },
+        "meaning": {
+          "fa": "چپ؛ سمت چپ",
+          "en": "the side opposite right"
+        },
+        "example": {
+          "text": "Is it on the left side or the right side of the street?",
+          "translation": {
+            "en": "Is it on the left side or the right side of the street?",
+            "fa": "سمت چپ خیابان است یا سمت راست؟"
+          }
+        }
+      },
+      {
+        "id": "side",
+        "text": "side",
+        "pronunciation": {
+          "faReading": "ساید",
+          "ipa": "/saɪd/"
+        },
+        "meaning": {
+          "fa": "سمت؛ بخش",
+          "en": "a part of a building"
+        },
+        "example": {
+          "text": "Is it on the left side or the right side of the street?",
+          "translation": {
+            "en": "Is it on the left side or the right side of the street?",
+            "fa": "سمت چپ خیابان است یا سمت راست؟"
+          }
+        }
+      },
+      {
+        "id": "or",
+        "text": "or",
+        "pronunciation": {
+          "faReading": "اُر",
+          "ipa": "/ɔːr/"
+        },
+        "meaning": {
+          "fa": "یا",
+          "en": "one of two"
+        },
+        "example": {
+          "text": "Is it on the left side or the right side of the street?",
+          "translation": {
+            "en": "Is it on the left side or the right side of the street?",
+            "fa": "سمت چپ خیابان است یا سمت راست؟"
+          }
+        }
+      },
+      {
+        "id": "right",
+        "text": "right",
+        "pronunciation": {
+          "faReading": "رایت",
+          "ipa": "/raɪt/"
+        },
+        "meaning": {
+          "fa": "راست؛ درست؛ مناسب",
+          "en": "the side opposite left; correct; suitable"
+        },
+        "example": {
+          "text": "Is it on the left side or the right side of the street?",
+          "translation": {
+            "en": "Is it on the left side or the right side of the street?",
+            "fa": "سمت چپ خیابان است یا سمت راست؟"
+          }
+        }
+      },
+      {
+        "id": "of",
+        "text": "of",
+        "pronunciation": {
+          "faReading": "اَو",
+          "ipa": "/əv/"
+        },
+        "meaning": {
+          "fa": "از",
+          "en": "belonging to; part of"
+        },
+        "example": {
+          "text": "Is it on the left side or the right side of the street?",
+          "translation": {
+            "en": "Is it on the left side or the right side of the street?",
+            "fa": "سمت چپ خیابان است یا سمت راست؟"
+          }
+        }
+      },
+      {
+        "id": "you",
+        "text": "you",
+        "pronunciation": {
+          "faReading": "یو",
+          "ipa": "/juː/"
+        },
+        "meaning": {
+          "fa": "تو/شما",
+          "en": "the listener"
+        },
+        "example": {
+          "text": "It is on the right side, you will see the metro sign above the entrance.",
+          "translation": {
+            "en": "It is on the right side, you will see the metro sign above the entrance.",
+            "fa": "سمت راست است، تابلوی مترو را بالای ورودی می‌بینید."
+          }
+        }
+      },
+      {
+        "id": "will",
+        "text": "will",
+        "pronunciation": {
+          "faReading": "ویل",
+          "ipa": "/wɪl/"
+        },
+        "meaning": {
+          "fa": "خواهم",
+          "en": "future word"
+        },
+        "example": {
+          "text": "It is on the right side, you will see the metro sign above the entrance.",
+          "translation": {
+            "en": "It is on the right side, you will see the metro sign above the entrance.",
+            "fa": "سمت راست است، تابلوی مترو را بالای ورودی می‌بینید."
+          }
+        }
+      },
+      {
+        "id": "see",
+        "text": "see",
+        "pronunciation": {
+          "faReading": "سی",
+          "ipa": "/siː/"
+        },
+        "meaning": {
+          "fa": "دیدن",
+          "en": "notice with eyes"
+        },
+        "example": {
+          "text": "It is on the right side, you will see the metro sign above the entrance.",
+          "translation": {
+            "en": "It is on the right side, you will see the metro sign above the entrance.",
+            "fa": "سمت راست است، تابلوی مترو را بالای ورودی می‌بینید."
+          }
+        }
+      },
+      {
+        "id": "sign",
+        "text": "sign",
+        "pronunciation": {
+          "faReading": "ساین",
+          "ipa": "/saɪn/"
+        },
+        "meaning": {
+          "fa": "تابلو؛ نشانه",
+          "en": "a board with information; something that shows"
+        },
+        "example": {
+          "text": "It is on the right side, you will see the metro sign above the entrance.",
+          "translation": {
+            "en": "It is on the right side, you will see the metro sign above the entrance.",
+            "fa": "سمت راست است، تابلوی مترو را بالای ورودی می‌بینید."
+          }
+        }
+      },
+      {
+        "id": "above",
+        "text": "above",
+        "pronunciation": {
+          "faReading": "اَباو",
+          "ipa": "/əˈbʌv/"
+        },
+        "meaning": {
+          "fa": "بالاتر از",
+          "en": "higher than"
+        },
+        "example": {
+          "text": "It is on the right side, you will see the metro sign above the entrance.",
+          "translation": {
+            "en": "It is on the right side, you will see the metro sign above the entrance.",
+            "fa": "سمت راست است، تابلوی مترو را بالای ورودی می‌بینید."
+          }
+        }
+      },
+      {
+        "id": "entrance",
+        "text": "entrance",
+        "pronunciation": {
+          "faReading": "اِنتْرَنس",
+          "ipa": "/ˈɛntrəns/"
+        },
+        "meaning": {
+          "fa": "ورودی",
+          "en": "entrance; a way in"
+        },
+        "example": {
+          "text": "It is on the right side, you will see the metro sign above the entrance.",
+          "translation": {
+            "en": "It is on the right side, you will see the metro sign above the entrance.",
+            "fa": "سمت راست است، تابلوی مترو را بالای ورودی می‌بینید."
+          }
+        }
+      },
+      {
+        "id": "thank",
+        "text": "thank",
+        "pronunciation": {
+          "faReading": "ثَنک",
+          "ipa": "/θæŋk/"
+        },
+        "meaning": {
+          "fa": "تشکر",
+          "en": "say thanks"
+        },
+        "example": {
+          "text": "Thank you, and does this street lead directly to the station?",
+          "translation": {
+            "en": "Thank you, and does this street lead directly to the station?",
+            "fa": "ممنون، این خیابان مستقیم به ایستگاه می‌رسد؟"
+          }
+        }
+      },
+      {
+        "id": "and",
+        "text": "and",
+        "pronunciation": {
+          "faReading": "اَند",
+          "ipa": "/ænd/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "plus; with"
+        },
+        "example": {
+          "text": "Thank you, and does this street lead directly to the station?",
+          "translation": {
+            "en": "Thank you, and does this street lead directly to the station?",
+            "fa": "ممنون، این خیابان مستقیم به ایستگاه می‌رسد؟"
+          }
+        }
+      },
+      {
+        "id": "does",
+        "text": "does",
+        "pronunciation": {
+          "faReading": "دَز",
+          "ipa": "/dʌz/"
+        },
+        "meaning": {
+          "fa": "انجام می‌دهد",
+          "en": "performs (he/she/it)"
+        },
+        "example": {
+          "text": "Thank you, and does this street lead directly to the station?",
+          "translation": {
+            "en": "Thank you, and does this street lead directly to the station?",
+            "fa": "ممنون، این خیابان مستقیم به ایستگاه می‌رسد؟"
+          }
+        }
+      },
+      {
+        "id": "lead",
+        "text": "lead",
+        "pronunciation": {
+          "faReading": "لید",
+          "ipa": "/liːd/"
+        },
+        "meaning": {
+          "fa": "منتهی شدن",
+          "en": "go to a place"
+        },
+        "example": {
+          "text": "Thank you, and does this street lead directly to the station?",
+          "translation": {
+            "en": "Thank you, and does this street lead directly to the station?",
+            "fa": "ممنون، این خیابان مستقیم به ایستگاه می‌رسد؟"
+          }
+        }
+      },
+      {
+        "id": "directly",
+        "text": "directly",
+        "pronunciation": {
+          "faReading": "دیرِکتلی",
+          "ipa": "/dəˈrektli/"
+        },
+        "meaning": {
+          "fa": "مستقیماً",
+          "en": "with nothing in between"
+        },
+        "example": {
+          "text": "Thank you, and does this street lead directly to the station?",
+          "translation": {
+            "en": "Thank you, and does this street lead directly to the station?",
+            "fa": "ممنون، این خیابان مستقیم به ایستگاه می‌رسد؟"
+          }
+        }
+      },
+      {
+        "id": "to",
+        "text": "to",
+        "pronunciation": {
+          "faReading": "تو",
+          "ipa": "/tuː/"
+        },
+        "meaning": {
+          "fa": "به",
+          "en": "toward"
+        },
+        "example": {
+          "text": "Thank you, and does this street lead directly to the station?",
+          "translation": {
+            "en": "Thank you, and does this street lead directly to the station?",
+            "fa": "ممنون، این خیابان مستقیم به ایستگاه می‌رسد؟"
+          }
+        }
+      },
+      {
+        "id": "yes",
+        "text": "yes",
+        "pronunciation": {
+          "faReading": "یِس",
+          "ipa": "/jes/"
+        },
+        "meaning": {
+          "fa": "بله",
+          "en": "positive answer"
+        },
+        "example": {
+          "text": "Yes, just walk straight, you will reach it in about three minutes.",
+          "translation": {
+            "en": "Yes, just walk straight, you will reach it in about three minutes.",
+            "fa": "بله، فقط مستقیم بروید، حدود سه دقیقه‌ای می‌رسید."
+          }
+        }
+      },
+      {
+        "id": "walk",
+        "text": "walk",
+        "pronunciation": {
+          "faReading": "وُک",
+          "ipa": "/wɔːk/"
+        },
+        "meaning": {
+          "fa": "پیاده‌روی",
+          "en": "move on foot"
+        },
+        "example": {
+          "text": "Yes, just walk straight, you will reach it in about three minutes.",
+          "translation": {
+            "en": "Yes, just walk straight, you will reach it in about three minutes.",
+            "fa": "بله، فقط مستقیم بروید، حدود سه دقیقه‌ای می‌رسید."
+          }
+        }
+      },
+      {
+        "id": "straight",
+        "text": "straight",
+        "pronunciation": {
+          "faReading": "اِسترِیت",
+          "ipa": "/streɪt/"
+        },
+        "meaning": {
+          "fa": "مستقیم",
+          "en": "without turning"
+        },
+        "example": {
+          "text": "Yes, just walk straight, you will reach it in about three minutes.",
+          "translation": {
+            "en": "Yes, just walk straight, you will reach it in about three minutes.",
+            "fa": "بله، فقط مستقیم بروید، حدود سه دقیقه‌ای می‌رسید."
+          }
+        }
+      },
+      {
+        "id": "reach",
+        "text": "reach",
+        "pronunciation": {
+          "faReading": "ریچ",
+          "ipa": "/riːtʃ/"
+        },
+        "meaning": {
+          "fa": "رسیدن به",
+          "en": "arrive at"
+        },
+        "example": {
+          "text": "Yes, just walk straight, you will reach it in about three minutes.",
+          "translation": {
+            "en": "Yes, just walk straight, you will reach it in about three minutes.",
+            "fa": "بله، فقط مستقیم بروید، حدود سه دقیقه‌ای می‌رسید."
+          }
+        }
+      },
+      {
+        "id": "in",
+        "text": "in",
+        "pronunciation": {
+          "faReading": "اِن",
+          "ipa": "/ɪn/"
+        },
+        "meaning": {
+          "fa": "در",
+          "en": "inside"
+        },
+        "example": {
+          "text": "Yes, just walk straight, you will reach it in about three minutes.",
+          "translation": {
+            "en": "Yes, just walk straight, you will reach it in about three minutes.",
+            "fa": "بله، فقط مستقیم بروید، حدود سه دقیقه‌ای می‌رسید."
+          }
+        }
+      },
+      {
+        "id": "three",
+        "text": "three",
+        "pronunciation": {
+          "faReading": "ثری",
+          "ipa": "/θriː/"
+        },
+        "meaning": {
+          "fa": "سه",
+          "en": "the number 3"
+        },
+        "example": {
+          "text": "Yes, just walk straight, you will reach it in about three minutes.",
+          "translation": {
+            "en": "Yes, just walk straight, you will reach it in about three minutes.",
+            "fa": "بله، فقط مستقیم بروید، حدود سه دقیقه‌ای می‌رسید."
+          }
+        }
+      },
+      {
+        "id": "minutes",
+        "text": "minutes",
+        "pronunciation": {
+          "faReading": "مینیتس",
+          "ipa": "/ˈmɪnɪts/"
+        },
+        "meaning": {
+          "fa": "دقیقه‌ها",
+          "en": "units of 60 seconds"
+        },
+        "example": {
+          "text": "Yes, just walk straight, you will reach it in about three minutes.",
+          "translation": {
+            "en": "Yes, just walk straight, you will reach it in about three minutes.",
+            "fa": "بله، فقط مستقیم بروید، حدود سه دقیقه‌ای می‌رسید."
+          }
+        }
+      },
+      {
+        "id": "that",
+        "text": "that",
+        "pronunciation": {
+          "faReading": "ذَت",
+          "ipa": "/ðæt/"
+        },
+        "meaning": {
+          "fa": "که؛ آن",
+          "en": "the one mentioned"
+        },
+        "example": {
+          "text": "That is very helpful, is the ticket office inside the station?",
+          "translation": {
+            "en": "That is very helpful, is the ticket office inside the station?",
+            "fa": "خیلی کمک کردید، باجهٔ بلیت داخل ایستگاه است؟"
+          }
+        }
+      },
+      {
+        "id": "very",
+        "text": "very",
+        "pronunciation": {
+          "faReading": "وِری",
+          "ipa": "/ˈveri/"
+        },
+        "meaning": {
+          "fa": "خیلی",
+          "en": "to a high degree"
+        },
+        "example": {
+          "text": "That is very helpful, is the ticket office inside the station?",
+          "translation": {
+            "en": "That is very helpful, is the ticket office inside the station?",
+            "fa": "خیلی کمک کردید، باجهٔ بلیت داخل ایستگاه است؟"
+          }
+        }
+      },
+      {
+        "id": "helpful",
+        "text": "helpful",
+        "pronunciation": {
+          "faReading": "هِلپفول",
+          "ipa": "/ˈhelpfl/"
+        },
+        "meaning": {
+          "fa": "مفید",
+          "en": "useful"
+        },
+        "example": {
+          "text": "That is very helpful, is the ticket office inside the station?",
+          "translation": {
+            "en": "That is very helpful, is the ticket office inside the station?",
+            "fa": "خیلی کمک کردید، باجهٔ بلیت داخل ایستگاه است؟"
+          }
+        }
+      },
+      {
+        "id": "ticket",
+        "text": "ticket",
+        "pronunciation": {
+          "faReading": "تیکِت",
+          "ipa": "/ˈtɪkɪt/"
+        },
+        "meaning": {
+          "fa": "بلیت",
+          "en": "a paper or card to travel"
+        },
+        "example": {
+          "text": "That is very helpful, is the ticket office inside the station?",
+          "translation": {
+            "en": "That is very helpful, is the ticket office inside the station?",
+            "fa": "خیلی کمک کردید، باجهٔ بلیت داخل ایستگاه است؟"
+          }
+        }
+      },
+      {
+        "id": "office",
+        "text": "office",
+        "pronunciation": {
+          "faReading": "آفیس",
+          "ipa": "/ˈɔːfɪs/"
+        },
+        "meaning": {
+          "fa": "دفتر؛ باجه (ticket office)",
+          "en": "a room where a service is given"
+        },
+        "example": {
+          "text": "That is very helpful, is the ticket office inside the station?",
+          "translation": {
+            "en": "That is very helpful, is the ticket office inside the station?",
+            "fa": "خیلی کمک کردید، باجهٔ بلیت داخل ایستگاه است؟"
+          }
+        }
+      },
+      {
+        "id": "inside",
+        "text": "inside",
+        "pronunciation": {
+          "faReading": "اینساید",
+          "ipa": "/ɪnˈsaɪd/"
+        },
+        "meaning": {
+          "fa": "داخل",
+          "en": "in"
+        },
+        "example": {
+          "text": "That is very helpful, is the ticket office inside the station?",
+          "translation": {
+            "en": "That is very helpful, is the ticket office inside the station?",
+            "fa": "خیلی کمک کردید، باجهٔ بلیت داخل ایستگاه است؟"
+          }
+        }
+      },
+      {
+        "id": "machines",
+        "text": "machines",
+        "pronunciation": {
+          "faReading": "مِشینز",
+          "ipa": "/məˈʃiːnz/"
+        },
+        "meaning": {
+          "fa": "دستگاه‌ها",
+          "en": "devices (ticket machines)"
+        },
+        "example": {
+          "text": "Yes, the ticket office and the machines are both inside, on the left.",
+          "translation": {
+            "en": "Yes, the ticket office and the machines are both inside, on the left.",
+            "fa": "بله، باجهٔ بلیت و دستگاه‌ها هر دو داخل‌اند، سمت چپ."
+          }
+        }
+      },
+      {
+        "id": "are",
+        "text": "are",
+        "pronunciation": {
+          "faReading": "آر",
+          "ipa": "/ɑːr/"
+        },
+        "meaning": {
+          "fa": "هستید/هستند",
+          "en": "you/they are"
+        },
+        "example": {
+          "text": "Yes, the ticket office and the machines are both inside, on the left.",
+          "translation": {
+            "en": "Yes, the ticket office and the machines are both inside, on the left.",
+            "fa": "بله، باجهٔ بلیت و دستگاه‌ها هر دو داخل‌اند، سمت چپ."
+          }
+        }
+      },
+      {
+        "id": "both",
+        "text": "both",
+        "pronunciation": {
+          "faReading": "بوط",
+          "ipa": "/boʊθ/"
+        },
+        "meaning": {
+          "fa": "هر دو",
+          "en": "the two together"
+        },
+        "example": {
+          "text": "Yes, the ticket office and the machines are both inside, on the left.",
+          "translation": {
+            "en": "Yes, the ticket office and the machines are both inside, on the left.",
+            "fa": "بله، باجهٔ بلیت و دستگاه‌ها هر دو داخل‌اند، سمت چپ."
+          }
+        }
+      },
+      {
+        "id": "understand",
+        "text": "understand",
+        "pronunciation": {
+          "faReading": "اَندِرس‌تَند",
+          "ipa": "/ˌʌndərˈstænd/"
+        },
+        "meaning": {
+          "fa": "می‌فهمم",
+          "en": "know why"
+        },
+        "example": {
+          "text": "I understand, thank you for the clear directions.",
+          "translation": {
+            "en": "I understand, thank you for the clear directions.",
+            "fa": "متوجه شدم، ممنون بابت راهنمایی روشن."
+          }
+        }
+      },
+      {
+        "id": "clear",
+        "text": "clear",
+        "pronunciation": {
+          "faReading": "کِلیر",
+          "ipa": "/klɪr/"
+        },
+        "meaning": {
+          "fa": "روشن",
+          "en": "easy to understand"
+        },
+        "example": {
+          "text": "I understand, thank you for the clear directions.",
+          "translation": {
+            "en": "I understand, thank you for the clear directions.",
+            "fa": "متوجه شدم، ممنون بابت راهنمایی روشن."
+          }
+        }
+      },
+      {
+        "id": "directions",
+        "text": "directions",
+        "pronunciation": {
+          "faReading": "دیرِکشنز",
+          "ipa": "/dəˈrekʃnz/"
+        },
+        "meaning": {
+          "fa": "راهنمایی مسیر",
+          "en": "instructions on how to go"
+        },
+        "example": {
+          "text": "I understand, thank you for the clear directions.",
+          "translation": {
+            "en": "I understand, thank you for the clear directions.",
+            "fa": "متوجه شدم، ممنون بابت راهنمایی روشن."
+          }
+        }
+      },
+      {
+        "id": "welcome",
+        "text": "welcome",
+        "pronunciation": {
+          "faReading": "وِلکِم",
+          "ipa": "/ˈwelkəm/"
+        },
+        "meaning": {
+          "fa": "خواهش می‌کنم",
+          "en": "polite reply to thanks"
+        },
+        "example": {
+          "text": "You are welcome, have a good journey.",
+          "translation": {
+            "en": "You are welcome, have a good journey.",
+            "fa": "خواهش می‌کنم، سفر خوبی داشته باشید."
+          }
+        }
+      },
+      {
+        "id": "have",
+        "text": "have",
+        "pronunciation": {
+          "faReading": "هَو",
+          "ipa": "/hæv/"
+        },
+        "meaning": {
+          "fa": "داشتن",
+          "en": "own"
+        },
+        "example": {
+          "text": "You are welcome, have a good journey.",
+          "translation": {
+            "en": "You are welcome, have a good journey.",
+            "fa": "خواهش می‌کنم، سفر خوبی داشته باشید."
+          }
+        }
+      },
+      {
+        "id": "a",
+        "text": "a",
+        "pronunciation": {
+          "faReading": "اَ",
+          "ipa": "/ə/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "one; any"
+        },
+        "example": {
+          "text": "You are welcome, have a good journey.",
+          "translation": {
+            "en": "You are welcome, have a good journey.",
+            "fa": "خواهش می‌کنم، سفر خوبی داشته باشید."
+          }
+        }
+      },
+      {
+        "id": "good",
+        "text": "good",
+        "pronunciation": {
+          "faReading": "گود",
+          "ipa": "/ɡʊd/"
+        },
+        "meaning": {
+          "fa": "خوب",
+          "en": "fine; nice"
+        },
+        "example": {
+          "text": "You are welcome, have a good journey.",
+          "translation": {
+            "en": "You are welcome, have a good journey.",
+            "fa": "خواهش می‌کنم، سفر خوبی داشته باشید."
+          }
+        }
+      },
+      {
+        "id": "journey",
+        "text": "journey",
+        "pronunciation": {
+          "faReading": "جِرنی",
+          "ipa": "/ˈdʒɜːrni/"
+        },
+        "meaning": {
+          "fa": "سفر",
+          "en": "a trip from one place to another"
+        },
+        "example": {
+          "text": "You are welcome, have a good journey.",
+          "translation": {
+            "en": "You are welcome, have a good journey.",
+            "fa": "خواهش می‌کنم، سفر خوبی داشته باشید."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "where-is-looking-for",
+        "title": {
+          "en": "Where is the metro station? I am looking for it.",
+          "fa": "ایستگاه مترو کجاست؟ دنبالش می‌گردم."
+        },
+        "explanation": {
+          "en": "Where is + place? asks for a location. Look for means try to find; in the present continuous it shows what you are doing now.",
+          "fa": "Where is + مکان؟ موقعیت را می‌پرسد. Look for یعنی دنبال چیزی گشتن و در حال استمراری کاری را نشان می‌دهد که الان انجام می‌دهی."
+        },
+        "example": {
+          "text": "Excuse me, where is the metro station, I am looking for it.",
+          "translation": {
+            "en": "Excuse me, where is the metro station, I am looking for it.",
+            "fa": "ببخشید، ایستگاه مترو کجاست؟ دنبالش می‌گردم."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'excuse me, where is …?' to start asking for directions.",
+          "fa": "برای شروع پرسیدن مسیر از excuse me, where is …? استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Asking where",
+              "fa": "پرسیدن مکان"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "excuse me , where is the metro station"
+                },
+                {
+                  "en": "Excuse me , where is the + place?",
+                  "fa": "ببخشید ، … کجاست؟"
+                },
+                {
+                  "en": "Ask the place",
+                  "fa": "پرسیدن مکان"
+                }
+              ],
+              [
+                {
+                  "text": "i am looking for it"
+                },
+                {
+                  "en": "I am looking for + it/noun",
+                  "fa": "دنبال … می‌گردم"
+                },
+                {
+                  "en": "Explain",
+                  "fa": "توضیح"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "left-or-right",
+        "title": {
+          "en": "Is it on the left side or the right side of the street?",
+          "fa": "سمت چپ خیابان است یا سمت راست؟"
+        },
+        "explanation": {
+          "en": "On the left/right side of + place gives the side. Or offers two choices.",
+          "fa": "On the left/right side of + مکان سمت را می‌گوید و or دو گزینه می‌دهد."
+        },
+        "example": {
+          "text": "Is it on the left side or the right side of the street?",
+          "translation": {
+            "en": "Is it on the left side or the right side of the street?",
+            "fa": "سمت چپ خیابان است یا سمت راست؟"
+          }
+        },
+        "takeaway": {
+          "en": "Use 'is it on the left or the right?' to check the side.",
+          "fa": "برای پرسیدن سمت از is it on the left or the right? استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Left and right",
+              "fa": "چپ و راست"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "is it on the left side or the right side of the street"
+                },
+                {
+                  "en": "on the left side or the right side of + noun",
+                  "fa": "سمت چپ یا راست …"
+                },
+                {
+                  "en": "Ask the side",
+                  "fa": "پرسیدن سمت"
+                }
+              ],
+              [
+                {
+                  "text": "it is on the right side"
+                },
+                {
+                  "en": "it is on the + right/left + side",
+                  "fa": "سمت … است"
+                },
+                {
+                  "en": "Answer",
+                  "fa": "پاسخ"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "will-see-above",
+        "title": {
+          "en": "You will see the metro sign above the entrance.",
+          "fa": "تابلوی مترو را بالای ورودی می‌بینید."
+        },
+        "explanation": {
+          "en": "Will + verb predicts what the person will notice. Above + noun means higher than it.",
+          "fa": "Will + فعل پیش‌بینی می‌کند فرد چه چیزی می‌بیند و above + اسم یعنی بالاتر از آن."
+        },
+        "example": {
+          "text": "It is on the right side, you will see the metro sign above the entrance.",
+          "translation": {
+            "en": "It is on the right side, you will see the metro sign above the entrance.",
+            "fa": "سمت راست است، تابلوی مترو را بالای ورودی می‌بینید."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'you will see … above / next to …' to describe a landmark.",
+          "fa": "برای توصیف نشانه از you will see … above / next to … استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Will for directions",
+              "fa": "will در راهنمایی"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "you will see the metro sign above the entrance"
+                },
+                {
+                  "en": "you will see + noun + above + noun",
+                  "fa": "… را بالای … می‌بینید"
+                },
+                {
+                  "en": "Describe a landmark",
+                  "fa": "توصیف نشانه"
+                }
+              ],
+              [
+                {
+                  "text": "you will reach it in about three minutes"
+                },
+                {
+                  "en": "you will reach it in + time",
+                  "fa": "ظرف … می‌رسید"
+                },
+                {
+                  "en": "Give time",
+                  "fa": "گفتن زمان"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "does-lead-directly",
+        "title": {
+          "en": "Does this street lead directly to the station?",
+          "fa": "این خیابان مستقیم به ایستگاه می‌رسد؟"
+        },
+        "explanation": {
+          "en": "Does + subject + base verb? is a yes/no question in the present simple. Lead to means go to a place.",
+          "fa": "Does + فاعل + فعل ساده؟ سؤال بله/خیر در حال ساده است و lead to یعنی به جایی رسیدن."
+        },
+        "example": {
+          "text": "Thank you, and does this street lead directly to the station?",
+          "translation": {
+            "en": "Thank you, and does this street lead directly to the station?",
+            "fa": "ممنون، این خیابان مستقیم به ایستگاه می‌رسد؟"
+          }
+        },
+        "takeaway": {
+          "en": "Use 'does this street lead to …?' to check a route.",
+          "fa": "برای بررسی مسیر از does this street lead to …? استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Yes/no questions with does",
+              "fa": "سؤال بله/خیر با does"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "does this street lead directly to the station"
+                },
+                {
+                  "en": "Does + noun + lead + directly + to + place?",
+                  "fa": "این … مستقیم به … می‌رسد؟"
+                },
+                {
+                  "en": "Check the route",
+                  "fa": "بررسی مسیر"
+                }
+              ],
+              [
+                {
+                  "text": "yes , just walk straight"
+                },
+                {
+                  "en": "Yes , just + imperative",
+                  "fa": "بله ، فقط …"
+                },
+                {
+                  "en": "Answer",
+                  "fa": "پاسخ"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "imperative-walk",
+        "title": {
+          "en": "Just walk straight, you will reach it in about three minutes.",
+          "fa": "فقط مستقیم بروید، حدود سه دقیقه‌ای می‌رسید."
+        },
+        "explanation": {
+          "en": "The imperative (walk, go, turn) gives directions. Just makes it sound simple.",
+          "fa": "فعل امری (walk، go، turn) مسیر را می‌گوید و just آن را ساده جلوه می‌دهد."
+        },
+        "example": {
+          "text": "Yes, just walk straight, you will reach it in about three minutes.",
+          "translation": {
+            "en": "Yes, just walk straight, you will reach it in about three minutes.",
+            "fa": "بله، فقط مستقیم بروید، حدود سه دقیقه‌ای می‌رسید."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'just + imperative' to give simple directions.",
+          "fa": "برای راهنمایی ساده از just + فعل امری استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Imperatives for directions",
+              "fa": "فعل امری برای مسیر"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "just walk straight"
+                },
+                {
+                  "en": "just + imperative + straight",
+                  "fa": "فقط مستقیم …"
+                },
+                {
+                  "en": "Give a direction",
+                  "fa": "گفتن مسیر"
+                }
+              ],
+              [
+                {
+                  "text": "the metro station is just down this street"
+                },
+                {
+                  "en": "noun + is just down + this street",
+                  "fa": "… همین پایین خیابان است"
+                },
+                {
+                  "en": "Say it is near",
+                  "fa": "گفتن نزدیکی"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "excuse-me",
+        "text": "Excuse me",
+        "pronunciation": {
+          "faReading": "ایکسکیوز می",
+          "ipa": "/ɪkˈskjuːz miː/"
+        },
+        "meaning": {
+          "en": "a polite way to get attention",
+          "fa": "ببخشید"
+        },
+        "context": {
+          "en": "How the traveler starts.",
+          "fa": "شروع صحبت مسافر."
+        },
+        "example": {
+          "text": "Excuse me, where is the metro station, I am looking for it.",
+          "translation": {
+            "en": "Excuse me, where is the metro station, I am looking for it.",
+            "fa": "ببخشید، ایستگاه مترو کجاست؟ دنبالش می‌گردم."
+          }
+        }
+      },
+      {
+        "id": "down-this-street",
+        "text": "down this street",
+        "pronunciation": {
+          "faReading": "داون ذیس اِستریت",
+          "ipa": "/daʊn ðɪs striːt/"
+        },
+        "meaning": {
+          "en": "further along this street",
+          "fa": "همین پایین خیابان"
+        },
+        "context": {
+          "en": "Where the station is.",
+          "fa": "جای ایستگاه."
+        },
+        "example": {
+          "text": "The metro station is just down this street, about two hundred meters ahead.",
+          "translation": {
+            "en": "The metro station is just down this street, about two hundred meters ahead.",
+            "fa": "ایستگاه مترو همین پایین خیابان است، حدود دویست متر جلوتر."
+          }
+        }
+      },
+      {
+        "id": "on-the-right-side",
+        "text": "on the right side",
+        "pronunciation": {
+          "faReading": "آن ذِ رایت ساید",
+          "ipa": "/ɑːn ðə raɪt saɪd/"
+        },
+        "meaning": {
+          "en": "to the right",
+          "fa": "سمت راست"
+        },
+        "context": {
+          "en": "The side of the station.",
+          "fa": "سمت ایستگاه."
+        },
+        "example": {
+          "text": "It is on the right side, you will see the metro sign above the entrance.",
+          "translation": {
+            "en": "It is on the right side, you will see the metro sign above the entrance.",
+            "fa": "سمت راست است، تابلوی مترو را بالای ورودی می‌بینید."
+          }
+        }
+      },
+      {
+        "id": "walk-straight",
+        "text": "walk straight",
+        "pronunciation": {
+          "faReading": "واک اِسترِیت",
+          "ipa": "/wɔːk streɪt/"
+        },
+        "meaning": {
+          "en": "go forward without turning",
+          "fa": "مستقیم بروید"
+        },
+        "context": {
+          "en": "The direction to the station.",
+          "fa": "مسیر ایستگاه."
+        },
+        "example": {
+          "text": "Yes, just walk straight, you will reach it in about three minutes.",
+          "translation": {
+            "en": "Yes, just walk straight, you will reach it in about three minutes.",
+            "fa": "بله، فقط مستقیم بروید، حدود سه دقیقه‌ای می‌رسید."
+          }
+        }
+      },
+      {
+        "id": "ticket-office",
+        "text": "ticket office",
+        "pronunciation": {
+          "faReading": "تیکِت آفیس",
+          "ipa": "/ˈtɪkɪt ˈɔːfɪs/"
+        },
+        "meaning": {
+          "en": "the place to buy tickets",
+          "fa": "باجهٔ بلیت"
+        },
+        "context": {
+          "en": "What the traveler asks about.",
+          "fa": "چیزی که مسافر می‌پرسد."
+        },
+        "example": {
+          "text": "That is very helpful, is the ticket office inside the station?",
+          "translation": {
+            "en": "That is very helpful, is the ticket office inside the station?",
+            "fa": "خیلی کمک کردید، باجهٔ بلیت داخل ایستگاه است؟"
+          }
+        }
+      },
+      {
+        "id": "clear-directions",
+        "text": "clear directions",
+        "pronunciation": {
+          "faReading": "کلیر دِرِکشِنز",
+          "ipa": "/klɪr dəˈrekʃnz/"
+        },
+        "meaning": {
+          "en": "easy-to-follow instructions for a route",
+          "fa": "راهنمایی روشن"
+        },
+        "context": {
+          "en": "What the traveler thanks for.",
+          "fa": "چیزی که مسافر بابتش تشکر می‌کند."
+        },
+        "example": {
+          "text": "I understand, thank you for the clear directions.",
+          "translation": {
+            "en": "I understand, thank you for the clear directions.",
+            "fa": "متوجه شدم، ممنون بابت راهنمایی روشن."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "gist-looking",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "What is the traveler looking for?",
+          "fa": "مسافر دنبال چه چیزی است؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "the metro station",
+              "fa": "ایستگاه مترو"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "a bus stop",
+              "fa": "ایستگاه اتوبوس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "a hotel",
+              "fa": "هتل"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "a bank",
+              "fa": "بانک"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "Excuse me, where is the metro station?",
+          "fa": "ببخشید، ایستگاه مترو کجاست؟"
+        },
+        "evidenceTurnIds": [
+          "t01"
+        ]
+      },
+      {
+        "id": "detail-distance",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "How far is the station?",
+          "fa": "ایستگاه چقدر دور است؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "about two hundred meters ahead",
+              "fa": "حدود دویست متر جلوتر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "about two kilometers",
+              "fa": "حدود دو کیلومتر"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "across the river",
+              "fa": "آن طرف رودخانه"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "twenty meters behind",
+              "fa": "بیست متر عقب‌تر"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "The metro station is just down this street, about two hundred meters ahead.",
+          "fa": "ایستگاه مترو همین پایین خیابان، حدود دویست متر جلوتر است."
+        },
+        "evidenceTurnIds": [
+          "t02"
+        ]
+      },
+      {
+        "id": "detail-side",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "Which side of the street is it on?",
+          "fa": "در کدام سمت خیابان است؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "the right side",
+              "fa": "سمت راست"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "the left side",
+              "fa": "سمت چپ"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "in the middle",
+              "fa": "وسط"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "behind the street",
+              "fa": "پشت خیابان"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "It is on the right side.",
+          "fa": "سمت راست است."
+        },
+        "evidenceTurnIds": [
+          "t04"
+        ]
+      },
+      {
+        "id": "detail-time",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "How long does it take to walk there?",
+          "fa": "پیاده رفتن تا آنجا چقدر طول می‌کشد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "about three minutes",
+              "fa": "حدود سه دقیقه"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "about ten minutes",
+              "fa": "حدود ده دقیقه"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "half an hour",
+              "fa": "نیم ساعت"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "one minute",
+              "fa": "یک دقیقه"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "You will reach it in about three minutes.",
+          "fa": "حدود سه دقیقه‌ای می‌رسید."
+        },
+        "evidenceTurnIds": [
+          "t06"
+        ]
+      },
+      {
+        "id": "review-ticket",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "Where can the traveler buy a ticket?",
+          "fa": "مسافر کجا می‌تواند بلیت بخرد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "inside the station, on the left",
+              "fa": "داخل ایستگاه، سمت چپ"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "outside the entrance",
+              "fa": "بیرون ورودی"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "on the train",
+              "fa": "داخل قطار"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "at a shop on the street",
+              "fa": "در مغازه‌ای در خیابان"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "The ticket office and the machines are both inside, on the left.",
+          "fa": "باجهٔ بلیت و دستگاه‌ها هر دو داخل، سمت چپ هستند."
+        },
+        "evidenceTurnIds": [
+          "t08"
+        ]
+      }
+    ]
+  }
+}

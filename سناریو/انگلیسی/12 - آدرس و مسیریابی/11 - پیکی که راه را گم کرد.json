@@ -1,0 +1,4937 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "en-t12-s11",
+  "categoryId": "directions-and-addresses",
+  "targetLanguage": "en",
+  "locale": "en-US",
+  "level": "B2",
+  "title": {
+    "fa": "پیکی که راه را گم کرد",
+    "en": "The Lost Delivery Driver"
+  },
+  "objective": {
+    "fa": "هدایت پیکی که نشانی را پیدا نمی‌کند",
+    "en": "Guide a delivery driver who cannot find the address, using landmarks and clear descriptions with an agent's advice."
+  },
+  "speakers": [
+    {
+      "id": "elham",
+      "name": "Elham",
+      "gender": "woman"
+    },
+    {
+      "id": "agent",
+      "name": "Agent",
+      "gender": "man"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "elham",
+      "text": "The delivery driver called and said he could not find the address, I need to guide him.",
+      "translation": {
+        "en": "The delivery driver called and said he could not find the address, I need to guide him.",
+        "fa": "پیک زنگ زد و گفت نشانی را پیدا نمی‌کند، باید راهنمایی‌اش کنم."
+      },
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "delivery",
+          "gloss": {
+            "fa": "تحویل",
+            "en": "bringing to you"
+          }
+        },
+        {
+          "surface": "driver",
+          "gloss": {
+            "fa": "راننده",
+            "en": "a person who drives"
+          }
+        },
+        {
+          "surface": "called",
+          "gloss": {
+            "fa": "زنگ زدم؛ خبر کردم",
+            "en": "phoned; asked to come"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "said",
+          "gloss": {
+            "fa": "گفتند",
+            "en": "told (past of say)"
+          }
+        },
+        {
+          "surface": "he",
+          "gloss": {
+            "fa": "او (مرد)",
+            "en": "that man"
+          }
+        },
+        {
+          "surface": "could",
+          "gloss": {
+            "fa": "می‌توانستید (درخواست مودبانه)",
+            "en": "polite request word"
+          }
+        },
+        {
+          "surface": "not",
+          "gloss": {
+            "fa": "نه",
+            "en": "makes it negative"
+          }
+        },
+        {
+          "surface": "find",
+          "gloss": {
+            "fa": "پیدا کردن",
+            "en": "find; to locate"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "address,",
+          "gloss": {
+            "fa": "نشانی",
+            "en": "where someone lives"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "need",
+          "gloss": {
+            "fa": "لازم داشتن",
+            "en": "must have"
+          }
+        },
+        {
+          "surface": "to",
+          "gloss": {
+            "fa": "به",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "guide",
+          "gloss": {
+            "fa": "راهنمایی کردن",
+            "en": "show the way"
+          }
+        },
+        {
+          "surface": "him.",
+          "gloss": {
+            "fa": "او (مذکر)",
+            "en": "him; male object"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "agent",
+      "text": "Do not worry, give him clear landmarks and distances, not just the street name.",
+      "translation": {
+        "en": "Do not worry, give him clear landmarks and distances, not just the street name.",
+        "fa": "نگران نباشید، نشانه‌ها و فاصله‌های روشن به او بدهید، نه فقط نام خیابان."
+      },
+      "tokens": [
+        {
+          "surface": "Do",
+          "gloss": {
+            "fa": "انجام دادن",
+            "en": "perform an action"
+          }
+        },
+        {
+          "surface": "not",
+          "gloss": {
+            "fa": "نه",
+            "en": "makes it negative"
+          }
+        },
+        {
+          "surface": "worry,",
+          "gloss": {
+            "fa": "نگران بودن",
+            "en": "feel anxious"
+          }
+        },
+        {
+          "surface": "give",
+          "gloss": {
+            "fa": "دادن",
+            "en": "hand to someone"
+          }
+        },
+        {
+          "surface": "him",
+          "gloss": {
+            "fa": "او (مذکر)",
+            "en": "him; male object"
+          }
+        },
+        {
+          "surface": "clear",
+          "gloss": {
+            "fa": "روشن",
+            "en": "easy to understand"
+          }
+        },
+        {
+          "surface": "landmarks",
+          "gloss": {
+            "fa": "نشانه‌ها (مکان‌های شاخص)",
+            "en": "places that help you know where you are"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "distances,",
+          "gloss": {
+            "fa": "فاصله‌ها",
+            "en": "how far places are"
+          }
+        },
+        {
+          "surface": "not",
+          "gloss": {
+            "fa": "نه",
+            "en": "makes it negative"
+          }
+        },
+        {
+          "surface": "just",
+          "gloss": {
+            "fa": "فقط",
+            "en": "only; simply"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "street",
+          "gloss": {
+            "fa": "خیابان؛ خیابانی",
+            "en": "a public road in a town (street food)"
+          }
+        },
+        {
+          "surface": "name.",
+          "gloss": {
+            "fa": "نام",
+            "en": "what something is called"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "elham",
+      "text": "I am telling him to look for the big supermarket at the corner, then turn into the second street.",
+      "translation": {
+        "en": "I am telling him to look for the big supermarket at the corner, then turn into the second street.",
+        "fa": "به او می‌گویم دنبال سوپرمارکت بزرگ سر نبش بگردد، بعد به خیابان دوم بپیچد."
+      },
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "am",
+          "gloss": {
+            "fa": "هستم",
+            "en": "I am"
+          }
+        },
+        {
+          "surface": "telling",
+          "gloss": {
+            "fa": "گفتن",
+            "en": "saying to someone"
+          }
+        },
+        {
+          "surface": "him",
+          "gloss": {
+            "fa": "او (مذکر)",
+            "en": "him; male object"
+          }
+        },
+        {
+          "surface": "to",
+          "gloss": {
+            "fa": "به",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "look",
+          "gloss": {
+            "fa": "نگاه کردن؛ به‌نظر رسیدن",
+            "en": "see; seem"
+          }
+        },
+        {
+          "surface": "for",
+          "gloss": {
+            "fa": "برای",
+            "en": "intended for"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "big",
+          "gloss": {
+            "fa": "بزرگ",
+            "en": "big; large in size"
+          }
+        },
+        {
+          "surface": "supermarket",
+          "gloss": {
+            "fa": "سوپرمارکت",
+            "en": "supermarket; a big shop"
+          }
+        },
+        {
+          "surface": "at",
+          "gloss": {
+            "fa": "در",
+            "en": "in a place"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "corner,",
+          "gloss": {
+            "fa": "گوشه",
+            "en": "corner; where two sides meet"
+          }
+        },
+        {
+          "surface": "then",
+          "gloss": {
+            "fa": "سپس",
+            "en": "next; therefore"
+          }
+        },
+        {
+          "surface": "turn",
+          "gloss": {
+            "fa": "پیچیدن؛ پیچ",
+            "en": "change direction; a place to change direction"
+          }
+        },
+        {
+          "surface": "into",
+          "gloss": {
+            "fa": "به داخلِ؛ به (تبدیل)",
+            "en": "entering; becoming"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "second",
+          "gloss": {
+            "fa": "دوم",
+            "en": "number two in order"
+          }
+        },
+        {
+          "surface": "street.",
+          "gloss": {
+            "fa": "خیابان؛ خیابانی",
+            "en": "a public road in a town (street food)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "agent",
+      "text": "Good, tell him the building is a gray one with a green roof, two floors high.",
+      "translation": {
+        "en": "Good, tell him the building is a gray one with a green roof, two floors high.",
+        "fa": "خوب است، به او بگویید ساختمان خاکستری با سقف سبز و دو طبقه است."
+      },
+      "tokens": [
+        {
+          "surface": "Good,",
+          "gloss": {
+            "fa": "خوب",
+            "en": "fine; nice"
+          }
+        },
+        {
+          "surface": "tell",
+          "gloss": {
+            "fa": "گفتن",
+            "en": "say to someone"
+          }
+        },
+        {
+          "surface": "him",
+          "gloss": {
+            "fa": "او (مذکر)",
+            "en": "him; male object"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "building",
+          "gloss": {
+            "fa": "ساختمان",
+            "en": "a structure with walls and a roof"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "یک",
+            "en": "one; any"
+          }
+        },
+        {
+          "surface": "gray",
+          "gloss": {
+            "fa": "خاکستری",
+            "en": "black-and-white color"
+          }
+        },
+        {
+          "surface": "one",
+          "gloss": {
+            "fa": "یک",
+            "en": "single"
+          }
+        },
+        {
+          "surface": "with",
+          "gloss": {
+            "fa": "با",
+            "en": "together"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "یک",
+            "en": "one; any"
+          }
+        },
+        {
+          "surface": "green",
+          "gloss": {
+            "fa": "سبز",
+            "en": "the color of grass"
+          }
+        },
+        {
+          "surface": "roof,",
+          "gloss": {
+            "fa": "سقف",
+            "en": "the top of a car"
+          }
+        },
+        {
+          "surface": "two",
+          "gloss": {
+            "fa": "دو",
+            "en": "the number 2"
+          }
+        },
+        {
+          "surface": "floors",
+          "gloss": {
+            "fa": "طبقه‌ها",
+            "en": "levels of a building"
+          }
+        },
+        {
+          "surface": "high.",
+          "gloss": {
+            "fa": "بلند (ارتفاع)",
+            "en": "tall; measuring from bottom to top"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "elham",
+      "text": "And the apartment is on the ground floor, with a red door and a potted plant next to it.",
+      "translation": {
+        "en": "And the apartment is on the ground floor, with a red door and a potted plant next to it.",
+        "fa": "و واحد در طبقهٔ همکف است، با در قرمز و یک گلدان کنارش."
+      },
+      "tokens": [
+        {
+          "surface": "And",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "apartment",
+          "gloss": {
+            "fa": "آپارتمان",
+            "en": "a set of rooms to live in"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "on",
+          "gloss": {
+            "fa": "روی",
+            "en": "touching the top"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "ground",
+          "gloss": {
+            "fa": "همکف (ground floor)",
+            "en": "the floor at street level (ground floor)"
+          }
+        },
+        {
+          "surface": "floor,",
+          "gloss": {
+            "fa": "طبقه",
+            "en": "a level of a building"
+          }
+        },
+        {
+          "surface": "with",
+          "gloss": {
+            "fa": "با",
+            "en": "together"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "یک",
+            "en": "one; any"
+          }
+        },
+        {
+          "surface": "red",
+          "gloss": {
+            "fa": "قرمز",
+            "en": "the color of blood"
+          }
+        },
+        {
+          "surface": "door",
+          "gloss": {
+            "fa": "در",
+            "en": "entrance"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "یک",
+            "en": "one; any"
+          }
+        },
+        {
+          "surface": "potted",
+          "gloss": {
+            "fa": "گلدانی",
+            "en": "growing in a pot"
+          }
+        },
+        {
+          "surface": "plant",
+          "gloss": {
+            "fa": "گیاه",
+            "en": "a living green thing"
+          }
+        },
+        {
+          "surface": "next",
+          "gloss": {
+            "fa": "بعدی",
+            "en": "the one after"
+          }
+        },
+        {
+          "surface": "to",
+          "gloss": {
+            "fa": "به",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "it.",
+          "gloss": {
+            "fa": "آن",
+            "en": "a thing"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "agent",
+      "text": "That is very clear, and give him your phone number again in case he needs to call.",
+      "translation": {
+        "en": "That is very clear, and give him your phone number again in case he needs to call.",
+        "fa": "خیلی روشن است، و شماره‌تان را دوباره به او بدهید محض اینکه لازم شد تماس بگیرد."
+      },
+      "tokens": [
+        {
+          "surface": "That",
+          "gloss": {
+            "fa": "که؛ آن",
+            "en": "the one mentioned"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "very",
+          "gloss": {
+            "fa": "خیلی",
+            "en": "to a high degree"
+          }
+        },
+        {
+          "surface": "clear,",
+          "gloss": {
+            "fa": "روشن",
+            "en": "easy to understand"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "give",
+          "gloss": {
+            "fa": "دادن",
+            "en": "hand to someone"
+          }
+        },
+        {
+          "surface": "him",
+          "gloss": {
+            "fa": "او (مذکر)",
+            "en": "him; male object"
+          }
+        },
+        {
+          "surface": "your",
+          "gloss": {
+            "fa": "مال شما",
+            "en": "belonging to you"
+          }
+        },
+        {
+          "surface": "phone",
+          "gloss": {
+            "fa": "تلفن",
+            "en": "telephone"
+          }
+        },
+        {
+          "surface": "number",
+          "gloss": {
+            "fa": "شماره",
+            "en": "a code made of figures"
+          }
+        },
+        {
+          "surface": "again",
+          "gloss": {
+            "fa": "دوباره",
+            "en": "one more time"
+          }
+        },
+        {
+          "surface": "in",
+          "gloss": {
+            "fa": "در",
+            "en": "inside"
+          }
+        },
+        {
+          "surface": "case",
+          "gloss": {
+            "fa": "مورد (in case: برای احتیاط)",
+            "en": "a situation (just in case)"
+          }
+        },
+        {
+          "surface": "he",
+          "gloss": {
+            "fa": "او (مرد)",
+            "en": "that man"
+          }
+        },
+        {
+          "surface": "needs",
+          "gloss": {
+            "fa": "لازم دارد",
+            "en": "must have"
+          }
+        },
+        {
+          "surface": "to",
+          "gloss": {
+            "fa": "به",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "call.",
+          "gloss": {
+            "fa": "تماس گرفتن؛ صدا زدن",
+            "en": "phone someone; ask someone to come"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "elham",
+      "text": "I have already given it, and I am waiting for him to arrive within ten minutes.",
+      "translation": {
+        "en": "I have already given it, and I am waiting for him to arrive within ten minutes.",
+        "fa": "قبلاً داده‌ام و منتظرم ظرف ده دقیقه برسد."
+      },
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "have",
+          "gloss": {
+            "fa": "داشتن",
+            "en": "own"
+          }
+        },
+        {
+          "surface": "already",
+          "gloss": {
+            "fa": "از قبل؛ هم‌اکنون",
+            "en": "already; by this time"
+          }
+        },
+        {
+          "surface": "given",
+          "gloss": {
+            "fa": "داده است",
+            "en": "handed, provided"
+          }
+        },
+        {
+          "surface": "it,",
+          "gloss": {
+            "fa": "آن",
+            "en": "a thing"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "am",
+          "gloss": {
+            "fa": "هستم",
+            "en": "I am"
+          }
+        },
+        {
+          "surface": "waiting",
+          "gloss": {
+            "fa": "منتظر ماندن",
+            "en": "staying until something comes"
+          }
+        },
+        {
+          "surface": "for",
+          "gloss": {
+            "fa": "برای",
+            "en": "intended for"
+          }
+        },
+        {
+          "surface": "him",
+          "gloss": {
+            "fa": "او (مذکر)",
+            "en": "him; male object"
+          }
+        },
+        {
+          "surface": "to",
+          "gloss": {
+            "fa": "به",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "arrive",
+          "gloss": {
+            "fa": "رسیدن",
+            "en": "arrive; to get to a place"
+          }
+        },
+        {
+          "surface": "within",
+          "gloss": {
+            "fa": "ظرف",
+            "en": "inside (a time)"
+          }
+        },
+        {
+          "surface": "ten",
+          "gloss": {
+            "fa": "ده",
+            "en": "the number 10"
+          }
+        },
+        {
+          "surface": "minutes.",
+          "gloss": {
+            "fa": "دقیقه‌ها",
+            "en": "units of 60 seconds"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "agent",
+      "text": "Then stay near the door, so he can see you when he arrives, this will make it faster.",
+      "translation": {
+        "en": "Then stay near the door, so he can see you when he arrives, this will make it faster.",
+        "fa": "پس نزدیک در بمانید تا وقتی رسید شما را ببیند، این کار را سریع‌تر می‌کند."
+      },
+      "tokens": [
+        {
+          "surface": "Then",
+          "gloss": {
+            "fa": "سپس",
+            "en": "next; therefore"
+          }
+        },
+        {
+          "surface": "stay",
+          "gloss": {
+            "fa": "ماندن",
+            "en": "remain in a place"
+          }
+        },
+        {
+          "surface": "near",
+          "gloss": {
+            "fa": "نزدیک",
+            "en": "close to"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "door,",
+          "gloss": {
+            "fa": "در",
+            "en": "entrance"
+          }
+        },
+        {
+          "surface": "so",
+          "gloss": {
+            "fa": "پس",
+            "en": "therefore"
+          }
+        },
+        {
+          "surface": "he",
+          "gloss": {
+            "fa": "او (مرد)",
+            "en": "that man"
+          }
+        },
+        {
+          "surface": "can",
+          "gloss": {
+            "fa": "می‌توانم",
+            "en": "be able"
+          }
+        },
+        {
+          "surface": "see",
+          "gloss": {
+            "fa": "دیدن",
+            "en": "notice with eyes"
+          }
+        },
+        {
+          "surface": "you",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "when",
+          "gloss": {
+            "fa": "کی",
+            "en": "when; at what time"
+          }
+        },
+        {
+          "surface": "he",
+          "gloss": {
+            "fa": "او (مرد)",
+            "en": "that man"
+          }
+        },
+        {
+          "surface": "arrives,",
+          "gloss": {
+            "fa": "می‌رسد",
+            "en": "comes to a place"
+          }
+        },
+        {
+          "surface": "this",
+          "gloss": {
+            "fa": "این",
+            "en": "the one here"
+          }
+        },
+        {
+          "surface": "will",
+          "gloss": {
+            "fa": "خواهم",
+            "en": "future word"
+          }
+        },
+        {
+          "surface": "make",
+          "gloss": {
+            "fa": "ساختن",
+            "en": "build; produce"
+          }
+        },
+        {
+          "surface": "it",
+          "gloss": {
+            "fa": "آن",
+            "en": "a thing"
+          }
+        },
+        {
+          "surface": "faster.",
+          "gloss": {
+            "fa": "سریع‌تر",
+            "en": "more fast"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "elham",
+      "text": "That is a good idea, I will stand at the entrance and watch for the van.",
+      "translation": {
+        "en": "That is a good idea, I will stand at the entrance and watch for the van.",
+        "fa": "فکر خوبی است، کنار ورودی می‌ایستم و مراقب رسیدن ون هستم."
+      },
+      "tokens": [
+        {
+          "surface": "That",
+          "gloss": {
+            "fa": "که؛ آن",
+            "en": "the one mentioned"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "یک",
+            "en": "one; any"
+          }
+        },
+        {
+          "surface": "good",
+          "gloss": {
+            "fa": "خوب",
+            "en": "fine; nice"
+          }
+        },
+        {
+          "surface": "idea,",
+          "gloss": {
+            "fa": "ایده",
+            "en": "a thought or plan"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "will",
+          "gloss": {
+            "fa": "خواهم",
+            "en": "future word"
+          }
+        },
+        {
+          "surface": "stand",
+          "gloss": {
+            "fa": "ایستادن",
+            "en": "be on your feet"
+          }
+        },
+        {
+          "surface": "at",
+          "gloss": {
+            "fa": "در",
+            "en": "in a place"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "entrance",
+          "gloss": {
+            "fa": "ورودی",
+            "en": "entrance; a way in"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "watch",
+          "gloss": {
+            "fa": "مراقب بودن؛ نگاه کردن",
+            "en": "look carefully (watch for)"
+          }
+        },
+        {
+          "surface": "for",
+          "gloss": {
+            "fa": "برای",
+            "en": "intended for"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "van.",
+          "gloss": {
+            "fa": "ون",
+            "en": "a small truck"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "agent",
+      "text": "Perfect, and if there is still a problem, call me, I will contact him directly.",
+      "translation": {
+        "en": "Perfect, and if there is still a problem, call me, I will contact him directly.",
+        "fa": "عالی است، و اگر باز هم مشکلی بود به من زنگ بزنید، مستقیم با او تماس می‌گیرم."
+      },
+      "tokens": [
+        {
+          "surface": "Perfect,",
+          "gloss": {
+            "fa": "بی‌نقص",
+            "en": "without fault"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "if",
+          "gloss": {
+            "fa": "اگر",
+            "en": "on condition"
+          }
+        },
+        {
+          "surface": "there",
+          "gloss": {
+            "fa": "آنجا",
+            "en": "in that place"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "still",
+          "gloss": {
+            "fa": "هنوز",
+            "en": "still; even now"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "یک",
+            "en": "one; any"
+          }
+        },
+        {
+          "surface": "problem,",
+          "gloss": {
+            "fa": "مشکل",
+            "en": "something wrong"
+          }
+        },
+        {
+          "surface": "call",
+          "gloss": {
+            "fa": "تماس گرفتن؛ صدا زدن",
+            "en": "phone someone; ask someone to come"
+          }
+        },
+        {
+          "surface": "me,",
+          "gloss": {
+            "fa": "به من",
+            "en": "this speaker"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "will",
+          "gloss": {
+            "fa": "خواهم",
+            "en": "future word"
+          }
+        },
+        {
+          "surface": "contact",
+          "gloss": {
+            "fa": "تماس گرفتن",
+            "en": "contact; to reach by message"
+          }
+        },
+        {
+          "surface": "him",
+          "gloss": {
+            "fa": "او (مذکر)",
+            "en": "him; male object"
+          }
+        },
+        {
+          "surface": "directly.",
+          "gloss": {
+            "fa": "مستقیماً",
+            "en": "with nothing in between"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "speakerId": "elham",
+      "text": "Thank you, I am glad the problem is being solved step by step.",
+      "translation": {
+        "en": "Thank you, I am glad the problem is being solved step by step.",
+        "fa": "ممنون، خوشحالم که مشکل قدم‌به‌قدم دارد حل می‌شود."
+      },
+      "tokens": [
+        {
+          "surface": "Thank",
+          "gloss": {
+            "fa": "تشکر",
+            "en": "say thanks"
+          }
+        },
+        {
+          "surface": "you,",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "am",
+          "gloss": {
+            "fa": "هستم",
+            "en": "I am"
+          }
+        },
+        {
+          "surface": "glad",
+          "gloss": {
+            "fa": "خوشحال",
+            "en": "happy"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "problem",
+          "gloss": {
+            "fa": "مشکل",
+            "en": "something wrong"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "being",
+          "gloss": {
+            "fa": "بودن؛ شدن",
+            "en": "the state of being"
+          }
+        },
+        {
+          "surface": "solved",
+          "gloss": {
+            "fa": "حل شود",
+            "en": "fixed"
+          }
+        },
+        {
+          "surface": "step",
+          "gloss": {
+            "fa": "قدم",
+            "en": "one movement of the foot; a stage (step by step)"
+          }
+        },
+        {
+          "surface": "by",
+          "gloss": {
+            "fa": "تا؛ توسط",
+            "en": "not later than; through"
+          }
+        },
+        {
+          "surface": "step.",
+          "gloss": {
+            "fa": "قدم",
+            "en": "one movement of the foot; a stage (step by step)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "speakerId": "agent",
+      "text": "You are welcome, a clear description is the key to reaching any address quickly.",
+      "translation": {
+        "en": "You are welcome, a clear description is the key to reaching any address quickly.",
+        "fa": "خواهش می‌کنم، توصیف روشن کلید رسیدن سریع به هر نشانی است."
+      },
+      "tokens": [
+        {
+          "surface": "You",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "are",
+          "gloss": {
+            "fa": "هستید/هستند",
+            "en": "you/they are"
+          }
+        },
+        {
+          "surface": "welcome,",
+          "gloss": {
+            "fa": "خواهش می‌کنم",
+            "en": "polite reply to thanks"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "یک",
+            "en": "one; any"
+          }
+        },
+        {
+          "surface": "clear",
+          "gloss": {
+            "fa": "روشن",
+            "en": "easy to understand"
+          }
+        },
+        {
+          "surface": "description",
+          "gloss": {
+            "fa": "توصیف",
+            "en": "words that say what something is like"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "key",
+          "gloss": {
+            "fa": "کلید؛ نکتهٔ اصلی",
+            "en": "the most important part"
+          }
+        },
+        {
+          "surface": "to",
+          "gloss": {
+            "fa": "به",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "reaching",
+          "gloss": {
+            "fa": "رسیدن به",
+            "en": "arriving at"
+          }
+        },
+        {
+          "surface": "any",
+          "gloss": {
+            "fa": "هیچ، هر",
+            "en": "some; no matter which"
+          }
+        },
+        {
+          "surface": "address",
+          "gloss": {
+            "fa": "نشانی",
+            "en": "where someone lives"
+          }
+        },
+        {
+          "surface": "quickly.",
+          "gloss": {
+            "fa": "به‌سرعت",
+            "en": "in a fast way"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t13",
+      "speakerId": "elham",
+      "text": "I will remember this for the next time I need to guide someone.",
+      "translation": {
+        "en": "I will remember this for the next time I need to guide someone.",
+        "fa": "این را برای دفعهٔ بعد که لازم شد کسی را راهنمایی کنم یادم می‌ماند."
+      },
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "will",
+          "gloss": {
+            "fa": "خواهم",
+            "en": "future word"
+          }
+        },
+        {
+          "surface": "remember",
+          "gloss": {
+            "fa": "به یاد داشتن",
+            "en": "keep in memory"
+          }
+        },
+        {
+          "surface": "this",
+          "gloss": {
+            "fa": "این",
+            "en": "the one here"
+          }
+        },
+        {
+          "surface": "for",
+          "gloss": {
+            "fa": "برای",
+            "en": "intended for"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "next",
+          "gloss": {
+            "fa": "بعدی",
+            "en": "the one after"
+          }
+        },
+        {
+          "surface": "time",
+          "gloss": {
+            "fa": "وقت",
+            "en": "hours and minutes"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "need",
+          "gloss": {
+            "fa": "لازم داشتن",
+            "en": "must have"
+          }
+        },
+        {
+          "surface": "to",
+          "gloss": {
+            "fa": "به",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "guide",
+          "gloss": {
+            "fa": "راهنمایی کردن",
+            "en": "show the way"
+          }
+        },
+        {
+          "surface": "someone.",
+          "gloss": {
+            "fa": "کسی",
+            "en": "a person"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t14",
+      "speakerId": "agent",
+      "text": "That is a good habit, and it helps everyone arrive without stress.",
+      "translation": {
+        "en": "That is a good habit, and it helps everyone arrive without stress.",
+        "fa": "عادت خوبی است و کمک می‌کند همه بدون استرس برسند."
+      },
+      "tokens": [
+        {
+          "surface": "That",
+          "gloss": {
+            "fa": "که؛ آن",
+            "en": "the one mentioned"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "یک",
+            "en": "one; any"
+          }
+        },
+        {
+          "surface": "good",
+          "gloss": {
+            "fa": "خوب",
+            "en": "fine; nice"
+          }
+        },
+        {
+          "surface": "habit,",
+          "gloss": {
+            "fa": "عادت",
+            "en": "something done regularly"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "it",
+          "gloss": {
+            "fa": "آن",
+            "en": "a thing"
+          }
+        },
+        {
+          "surface": "helps",
+          "gloss": {
+            "fa": "کمک می‌کند",
+            "en": "is useful"
+          }
+        },
+        {
+          "surface": "everyone",
+          "gloss": {
+            "fa": "همه",
+            "en": "all people"
+          }
+        },
+        {
+          "surface": "arrive",
+          "gloss": {
+            "fa": "رسیدن",
+            "en": "arrive; to get to a place"
+          }
+        },
+        {
+          "surface": "without",
+          "gloss": {
+            "fa": "بدون",
+            "en": "not having"
+          }
+        },
+        {
+          "surface": "stress.",
+          "gloss": {
+            "fa": "استرس",
+            "en": "worry and pressure"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "the",
+        "text": "the",
+        "pronunciation": {
+          "faReading": "ذِ",
+          "ipa": "/ðə/"
+        },
+        "meaning": {
+          "fa": "ذی",
+          "en": "definite article"
+        },
+        "example": {
+          "text": "The delivery driver called and said he could not find the address, I need to guide him.",
+          "translation": {
+            "en": "The delivery driver called and said he could not find the address, I need to guide him.",
+            "fa": "پیک زنگ زد و گفت نشانی را پیدا نمی‌کند، باید راهنمایی‌اش کنم."
+          }
+        }
+      },
+      {
+        "id": "delivery",
+        "text": "delivery",
+        "pronunciation": {
+          "faReading": "دیلیوِری",
+          "ipa": "/dɪˈlɪvəri/"
+        },
+        "meaning": {
+          "fa": "تحویل",
+          "en": "bringing to you"
+        },
+        "example": {
+          "text": "The delivery driver called and said he could not find the address, I need to guide him.",
+          "translation": {
+            "en": "The delivery driver called and said he could not find the address, I need to guide him.",
+            "fa": "پیک زنگ زد و گفت نشانی را پیدا نمی‌کند، باید راهنمایی‌اش کنم."
+          }
+        }
+      },
+      {
+        "id": "driver",
+        "text": "driver",
+        "pronunciation": {
+          "faReading": "درایوِر",
+          "ipa": "/ˈdraɪvər/"
+        },
+        "meaning": {
+          "fa": "راننده",
+          "en": "a person who drives"
+        },
+        "example": {
+          "text": "The delivery driver called and said he could not find the address, I need to guide him.",
+          "translation": {
+            "en": "The delivery driver called and said he could not find the address, I need to guide him.",
+            "fa": "پیک زنگ زد و گفت نشانی را پیدا نمی‌کند، باید راهنمایی‌اش کنم."
+          }
+        }
+      },
+      {
+        "id": "called",
+        "text": "called",
+        "pronunciation": {
+          "faReading": "کالد",
+          "ipa": "/kɔːld/"
+        },
+        "meaning": {
+          "fa": "زنگ زدم؛ خبر کردم",
+          "en": "phoned; asked to come"
+        },
+        "example": {
+          "text": "The delivery driver called and said he could not find the address, I need to guide him.",
+          "translation": {
+            "en": "The delivery driver called and said he could not find the address, I need to guide him.",
+            "fa": "پیک زنگ زد و گفت نشانی را پیدا نمی‌کند، باید راهنمایی‌اش کنم."
+          }
+        }
+      },
+      {
+        "id": "and",
+        "text": "and",
+        "pronunciation": {
+          "faReading": "اَند",
+          "ipa": "/ænd/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "plus; with"
+        },
+        "example": {
+          "text": "The delivery driver called and said he could not find the address, I need to guide him.",
+          "translation": {
+            "en": "The delivery driver called and said he could not find the address, I need to guide him.",
+            "fa": "پیک زنگ زد و گفت نشانی را پیدا نمی‌کند، باید راهنمایی‌اش کنم."
+          }
+        }
+      },
+      {
+        "id": "said",
+        "text": "said",
+        "pronunciation": {
+          "faReading": "سِد",
+          "ipa": "/sed/"
+        },
+        "meaning": {
+          "fa": "گفتند",
+          "en": "told (past of say)"
+        },
+        "example": {
+          "text": "The delivery driver called and said he could not find the address, I need to guide him.",
+          "translation": {
+            "en": "The delivery driver called and said he could not find the address, I need to guide him.",
+            "fa": "پیک زنگ زد و گفت نشانی را پیدا نمی‌کند، باید راهنمایی‌اش کنم."
+          }
+        }
+      },
+      {
+        "id": "he",
+        "text": "he",
+        "pronunciation": {
+          "faReading": "هی",
+          "ipa": "/hiː/"
+        },
+        "meaning": {
+          "fa": "او (مرد)",
+          "en": "that man"
+        },
+        "example": {
+          "text": "The delivery driver called and said he could not find the address, I need to guide him.",
+          "translation": {
+            "en": "The delivery driver called and said he could not find the address, I need to guide him.",
+            "fa": "پیک زنگ زد و گفت نشانی را پیدا نمی‌کند، باید راهنمایی‌اش کنم."
+          }
+        }
+      },
+      {
+        "id": "could",
+        "text": "could",
+        "pronunciation": {
+          "faReading": "کود",
+          "ipa": "/kʊd/"
+        },
+        "meaning": {
+          "fa": "می‌توانستید (درخواست مودبانه)",
+          "en": "polite request word"
+        },
+        "example": {
+          "text": "The delivery driver called and said he could not find the address, I need to guide him.",
+          "translation": {
+            "en": "The delivery driver called and said he could not find the address, I need to guide him.",
+            "fa": "پیک زنگ زد و گفت نشانی را پیدا نمی‌کند، باید راهنمایی‌اش کنم."
+          }
+        }
+      },
+      {
+        "id": "not",
+        "text": "not",
+        "pronunciation": {
+          "faReading": "نات",
+          "ipa": "/nɑːt/"
+        },
+        "meaning": {
+          "fa": "نه",
+          "en": "makes it negative"
+        },
+        "example": {
+          "text": "The delivery driver called and said he could not find the address, I need to guide him.",
+          "translation": {
+            "en": "The delivery driver called and said he could not find the address, I need to guide him.",
+            "fa": "پیک زنگ زد و گفت نشانی را پیدا نمی‌کند، باید راهنمایی‌اش کنم."
+          }
+        }
+      },
+      {
+        "id": "find",
+        "text": "find",
+        "pronunciation": {
+          "faReading": "فایند",
+          "ipa": "/faɪnd/"
+        },
+        "meaning": {
+          "fa": "پیدا کردن",
+          "en": "find; to locate"
+        },
+        "example": {
+          "text": "The delivery driver called and said he could not find the address, I need to guide him.",
+          "translation": {
+            "en": "The delivery driver called and said he could not find the address, I need to guide him.",
+            "fa": "پیک زنگ زد و گفت نشانی را پیدا نمی‌کند، باید راهنمایی‌اش کنم."
+          }
+        }
+      },
+      {
+        "id": "address",
+        "text": "address",
+        "pronunciation": {
+          "faReading": "اَدرِس",
+          "ipa": "/əˈdres/"
+        },
+        "meaning": {
+          "fa": "نشانی",
+          "en": "where someone lives"
+        },
+        "example": {
+          "text": "The delivery driver called and said he could not find the address, I need to guide him.",
+          "translation": {
+            "en": "The delivery driver called and said he could not find the address, I need to guide him.",
+            "fa": "پیک زنگ زد و گفت نشانی را پیدا نمی‌کند، باید راهنمایی‌اش کنم."
+          }
+        }
+      },
+      {
+        "id": "i",
+        "text": "i",
+        "pronunciation": {
+          "faReading": "آی",
+          "ipa": "/aɪ/"
+        },
+        "meaning": {
+          "fa": "من",
+          "en": "the speaker"
+        },
+        "example": {
+          "text": "The delivery driver called and said he could not find the address, I need to guide him.",
+          "translation": {
+            "en": "The delivery driver called and said he could not find the address, I need to guide him.",
+            "fa": "پیک زنگ زد و گفت نشانی را پیدا نمی‌کند، باید راهنمایی‌اش کنم."
+          }
+        }
+      },
+      {
+        "id": "need",
+        "text": "need",
+        "pronunciation": {
+          "faReading": "نید",
+          "ipa": "/niːd/"
+        },
+        "meaning": {
+          "fa": "لازم داشتن",
+          "en": "must have"
+        },
+        "example": {
+          "text": "The delivery driver called and said he could not find the address, I need to guide him.",
+          "translation": {
+            "en": "The delivery driver called and said he could not find the address, I need to guide him.",
+            "fa": "پیک زنگ زد و گفت نشانی را پیدا نمی‌کند، باید راهنمایی‌اش کنم."
+          }
+        }
+      },
+      {
+        "id": "to",
+        "text": "to",
+        "pronunciation": {
+          "faReading": "تو",
+          "ipa": "/tuː/"
+        },
+        "meaning": {
+          "fa": "به",
+          "en": "toward"
+        },
+        "example": {
+          "text": "The delivery driver called and said he could not find the address, I need to guide him.",
+          "translation": {
+            "en": "The delivery driver called and said he could not find the address, I need to guide him.",
+            "fa": "پیک زنگ زد و گفت نشانی را پیدا نمی‌کند، باید راهنمایی‌اش کنم."
+          }
+        }
+      },
+      {
+        "id": "guide",
+        "text": "guide",
+        "pronunciation": {
+          "faReading": "گاید",
+          "ipa": "/ɡaɪd/"
+        },
+        "meaning": {
+          "fa": "راهنمایی کردن",
+          "en": "show the way"
+        },
+        "example": {
+          "text": "The delivery driver called and said he could not find the address, I need to guide him.",
+          "translation": {
+            "en": "The delivery driver called and said he could not find the address, I need to guide him.",
+            "fa": "پیک زنگ زد و گفت نشانی را پیدا نمی‌کند، باید راهنمایی‌اش کنم."
+          }
+        }
+      },
+      {
+        "id": "him",
+        "text": "him",
+        "pronunciation": {
+          "faReading": "هیم",
+          "ipa": "/hɪm/"
+        },
+        "meaning": {
+          "fa": "او (مذکر)",
+          "en": "him; male object"
+        },
+        "example": {
+          "text": "The delivery driver called and said he could not find the address, I need to guide him.",
+          "translation": {
+            "en": "The delivery driver called and said he could not find the address, I need to guide him.",
+            "fa": "پیک زنگ زد و گفت نشانی را پیدا نمی‌کند، باید راهنمایی‌اش کنم."
+          }
+        }
+      },
+      {
+        "id": "do",
+        "text": "do",
+        "pronunciation": {
+          "faReading": "دو",
+          "ipa": "/duː/"
+        },
+        "meaning": {
+          "fa": "انجام دادن",
+          "en": "perform an action"
+        },
+        "example": {
+          "text": "Do not worry, give him clear landmarks and distances, not just the street name.",
+          "translation": {
+            "en": "Do not worry, give him clear landmarks and distances, not just the street name.",
+            "fa": "نگران نباشید، نشانه‌ها و فاصله‌های روشن به او بدهید، نه فقط نام خیابان."
+          }
+        }
+      },
+      {
+        "id": "worry",
+        "text": "worry",
+        "pronunciation": {
+          "faReading": "وَری",
+          "ipa": "/ˈwɜːri/"
+        },
+        "meaning": {
+          "fa": "نگران بودن",
+          "en": "feel anxious"
+        },
+        "example": {
+          "text": "Do not worry, give him clear landmarks and distances, not just the street name.",
+          "translation": {
+            "en": "Do not worry, give him clear landmarks and distances, not just the street name.",
+            "fa": "نگران نباشید، نشانه‌ها و فاصله‌های روشن به او بدهید، نه فقط نام خیابان."
+          }
+        }
+      },
+      {
+        "id": "give",
+        "text": "give",
+        "pronunciation": {
+          "faReading": "گیو",
+          "ipa": "/ɡɪv/"
+        },
+        "meaning": {
+          "fa": "دادن",
+          "en": "hand to someone"
+        },
+        "example": {
+          "text": "Do not worry, give him clear landmarks and distances, not just the street name.",
+          "translation": {
+            "en": "Do not worry, give him clear landmarks and distances, not just the street name.",
+            "fa": "نگران نباشید، نشانه‌ها و فاصله‌های روشن به او بدهید، نه فقط نام خیابان."
+          }
+        }
+      },
+      {
+        "id": "clear",
+        "text": "clear",
+        "pronunciation": {
+          "faReading": "کِلیر",
+          "ipa": "/klɪr/"
+        },
+        "meaning": {
+          "fa": "روشن",
+          "en": "easy to understand"
+        },
+        "example": {
+          "text": "Do not worry, give him clear landmarks and distances, not just the street name.",
+          "translation": {
+            "en": "Do not worry, give him clear landmarks and distances, not just the street name.",
+            "fa": "نگران نباشید، نشانه‌ها و فاصله‌های روشن به او بدهید، نه فقط نام خیابان."
+          }
+        }
+      },
+      {
+        "id": "landmarks",
+        "text": "landmarks",
+        "pronunciation": {
+          "faReading": "لَندمارکس",
+          "ipa": "/ˈlændmɑːrks/"
+        },
+        "meaning": {
+          "fa": "نشانه‌ها (مکان‌های شاخص)",
+          "en": "places that help you know where you are"
+        },
+        "example": {
+          "text": "Do not worry, give him clear landmarks and distances, not just the street name.",
+          "translation": {
+            "en": "Do not worry, give him clear landmarks and distances, not just the street name.",
+            "fa": "نگران نباشید، نشانه‌ها و فاصله‌های روشن به او بدهید، نه فقط نام خیابان."
+          }
+        }
+      },
+      {
+        "id": "distances",
+        "text": "distances",
+        "pronunciation": {
+          "faReading": "دیستِنسیز",
+          "ipa": "/ˈdɪstənsɪz/"
+        },
+        "meaning": {
+          "fa": "فاصله‌ها",
+          "en": "how far places are"
+        },
+        "example": {
+          "text": "Do not worry, give him clear landmarks and distances, not just the street name.",
+          "translation": {
+            "en": "Do not worry, give him clear landmarks and distances, not just the street name.",
+            "fa": "نگران نباشید، نشانه‌ها و فاصله‌های روشن به او بدهید، نه فقط نام خیابان."
+          }
+        }
+      },
+      {
+        "id": "just",
+        "text": "just",
+        "pronunciation": {
+          "faReading": "جَست",
+          "ipa": "/dʒʌst/"
+        },
+        "meaning": {
+          "fa": "فقط",
+          "en": "only; simply"
+        },
+        "example": {
+          "text": "Do not worry, give him clear landmarks and distances, not just the street name.",
+          "translation": {
+            "en": "Do not worry, give him clear landmarks and distances, not just the street name.",
+            "fa": "نگران نباشید، نشانه‌ها و فاصله‌های روشن به او بدهید، نه فقط نام خیابان."
+          }
+        }
+      },
+      {
+        "id": "street",
+        "text": "street",
+        "pronunciation": {
+          "faReading": "اِستریت",
+          "ipa": "/striːt/"
+        },
+        "meaning": {
+          "fa": "خیابان؛ خیابانی",
+          "en": "a public road in a town (street food)"
+        },
+        "example": {
+          "text": "Do not worry, give him clear landmarks and distances, not just the street name.",
+          "translation": {
+            "en": "Do not worry, give him clear landmarks and distances, not just the street name.",
+            "fa": "نگران نباشید، نشانه‌ها و فاصله‌های روشن به او بدهید، نه فقط نام خیابان."
+          }
+        }
+      },
+      {
+        "id": "name",
+        "text": "name",
+        "pronunciation": {
+          "faReading": "نِیم",
+          "ipa": "/neɪm/"
+        },
+        "meaning": {
+          "fa": "نام",
+          "en": "what something is called"
+        },
+        "example": {
+          "text": "Do not worry, give him clear landmarks and distances, not just the street name.",
+          "translation": {
+            "en": "Do not worry, give him clear landmarks and distances, not just the street name.",
+            "fa": "نگران نباشید، نشانه‌ها و فاصله‌های روشن به او بدهید، نه فقط نام خیابان."
+          }
+        }
+      },
+      {
+        "id": "am",
+        "text": "am",
+        "pronunciation": {
+          "faReading": "اَم",
+          "ipa": "/æm/"
+        },
+        "meaning": {
+          "fa": "هستم",
+          "en": "I am"
+        },
+        "example": {
+          "text": "I am telling him to look for the big supermarket at the corner, then turn into the second street.",
+          "translation": {
+            "en": "I am telling him to look for the big supermarket at the corner, then turn into the second street.",
+            "fa": "به او می‌گویم دنبال سوپرمارکت بزرگ سر نبش بگردد، بعد به خیابان دوم بپیچد."
+          }
+        }
+      },
+      {
+        "id": "telling",
+        "text": "telling",
+        "pronunciation": {
+          "faReading": "تِلینگ",
+          "ipa": "/ˈtelɪŋ/"
+        },
+        "meaning": {
+          "fa": "گفتن",
+          "en": "saying to someone"
+        },
+        "example": {
+          "text": "I am telling him to look for the big supermarket at the corner, then turn into the second street.",
+          "translation": {
+            "en": "I am telling him to look for the big supermarket at the corner, then turn into the second street.",
+            "fa": "به او می‌گویم دنبال سوپرمارکت بزرگ سر نبش بگردد، بعد به خیابان دوم بپیچد."
+          }
+        }
+      },
+      {
+        "id": "look",
+        "text": "look",
+        "pronunciation": {
+          "faReading": "لوک",
+          "ipa": "/lʊk/"
+        },
+        "meaning": {
+          "fa": "نگاه کردن؛ به‌نظر رسیدن",
+          "en": "see; seem"
+        },
+        "example": {
+          "text": "I am telling him to look for the big supermarket at the corner, then turn into the second street.",
+          "translation": {
+            "en": "I am telling him to look for the big supermarket at the corner, then turn into the second street.",
+            "fa": "به او می‌گویم دنبال سوپرمارکت بزرگ سر نبش بگردد، بعد به خیابان دوم بپیچد."
+          }
+        }
+      },
+      {
+        "id": "for",
+        "text": "for",
+        "pronunciation": {
+          "faReading": "فُر",
+          "ipa": "/fɔːr/"
+        },
+        "meaning": {
+          "fa": "برای",
+          "en": "intended for"
+        },
+        "example": {
+          "text": "I am telling him to look for the big supermarket at the corner, then turn into the second street.",
+          "translation": {
+            "en": "I am telling him to look for the big supermarket at the corner, then turn into the second street.",
+            "fa": "به او می‌گویم دنبال سوپرمارکت بزرگ سر نبش بگردد، بعد به خیابان دوم بپیچد."
+          }
+        }
+      },
+      {
+        "id": "big",
+        "text": "big",
+        "pronunciation": {
+          "faReading": "بیگ",
+          "ipa": "/bɪɡ/"
+        },
+        "meaning": {
+          "fa": "بزرگ",
+          "en": "big; large in size"
+        },
+        "example": {
+          "text": "I am telling him to look for the big supermarket at the corner, then turn into the second street.",
+          "translation": {
+            "en": "I am telling him to look for the big supermarket at the corner, then turn into the second street.",
+            "fa": "به او می‌گویم دنبال سوپرمارکت بزرگ سر نبش بگردد، بعد به خیابان دوم بپیچد."
+          }
+        }
+      },
+      {
+        "id": "supermarket",
+        "text": "supermarket",
+        "pronunciation": {
+          "faReading": "سوپِرمارکِت",
+          "ipa": "/ˈsuːpərmɑrkɪt/"
+        },
+        "meaning": {
+          "fa": "سوپرمارکت",
+          "en": "supermarket; a big shop"
+        },
+        "example": {
+          "text": "I am telling him to look for the big supermarket at the corner, then turn into the second street.",
+          "translation": {
+            "en": "I am telling him to look for the big supermarket at the corner, then turn into the second street.",
+            "fa": "به او می‌گویم دنبال سوپرمارکت بزرگ سر نبش بگردد، بعد به خیابان دوم بپیچد."
+          }
+        }
+      },
+      {
+        "id": "at",
+        "text": "at",
+        "pronunciation": {
+          "faReading": "اَت",
+          "ipa": "/æt/"
+        },
+        "meaning": {
+          "fa": "در",
+          "en": "in a place"
+        },
+        "example": {
+          "text": "I am telling him to look for the big supermarket at the corner, then turn into the second street.",
+          "translation": {
+            "en": "I am telling him to look for the big supermarket at the corner, then turn into the second street.",
+            "fa": "به او می‌گویم دنبال سوپرمارکت بزرگ سر نبش بگردد، بعد به خیابان دوم بپیچد."
+          }
+        }
+      },
+      {
+        "id": "corner",
+        "text": "corner",
+        "pronunciation": {
+          "faReading": "کورنر",
+          "ipa": "/ˈkɔrnər/"
+        },
+        "meaning": {
+          "fa": "گوشه",
+          "en": "corner; where two sides meet"
+        },
+        "example": {
+          "text": "I am telling him to look for the big supermarket at the corner, then turn into the second street.",
+          "translation": {
+            "en": "I am telling him to look for the big supermarket at the corner, then turn into the second street.",
+            "fa": "به او می‌گویم دنبال سوپرمارکت بزرگ سر نبش بگردد، بعد به خیابان دوم بپیچد."
+          }
+        }
+      },
+      {
+        "id": "then",
+        "text": "then",
+        "pronunciation": {
+          "faReading": "ذِن",
+          "ipa": "/ðen/"
+        },
+        "meaning": {
+          "fa": "سپس",
+          "en": "next; therefore"
+        },
+        "example": {
+          "text": "I am telling him to look for the big supermarket at the corner, then turn into the second street.",
+          "translation": {
+            "en": "I am telling him to look for the big supermarket at the corner, then turn into the second street.",
+            "fa": "به او می‌گویم دنبال سوپرمارکت بزرگ سر نبش بگردد، بعد به خیابان دوم بپیچد."
+          }
+        }
+      },
+      {
+        "id": "turn",
+        "text": "turn",
+        "pronunciation": {
+          "faReading": "تِرن",
+          "ipa": "/tɜːrn/"
+        },
+        "meaning": {
+          "fa": "پیچیدن؛ پیچ",
+          "en": "change direction; a place to change direction"
+        },
+        "example": {
+          "text": "I am telling him to look for the big supermarket at the corner, then turn into the second street.",
+          "translation": {
+            "en": "I am telling him to look for the big supermarket at the corner, then turn into the second street.",
+            "fa": "به او می‌گویم دنبال سوپرمارکت بزرگ سر نبش بگردد، بعد به خیابان دوم بپیچد."
+          }
+        }
+      },
+      {
+        "id": "into",
+        "text": "into",
+        "pronunciation": {
+          "faReading": "اینتو",
+          "ipa": "/ˈɪntuː/"
+        },
+        "meaning": {
+          "fa": "به داخلِ؛ به (تبدیل)",
+          "en": "entering; becoming"
+        },
+        "example": {
+          "text": "I am telling him to look for the big supermarket at the corner, then turn into the second street.",
+          "translation": {
+            "en": "I am telling him to look for the big supermarket at the corner, then turn into the second street.",
+            "fa": "به او می‌گویم دنبال سوپرمارکت بزرگ سر نبش بگردد، بعد به خیابان دوم بپیچد."
+          }
+        }
+      },
+      {
+        "id": "second",
+        "text": "second",
+        "pronunciation": {
+          "faReading": "سِکِند",
+          "ipa": "/ˈsekənd/"
+        },
+        "meaning": {
+          "fa": "دوم",
+          "en": "number two in order"
+        },
+        "example": {
+          "text": "I am telling him to look for the big supermarket at the corner, then turn into the second street.",
+          "translation": {
+            "en": "I am telling him to look for the big supermarket at the corner, then turn into the second street.",
+            "fa": "به او می‌گویم دنبال سوپرمارکت بزرگ سر نبش بگردد، بعد به خیابان دوم بپیچد."
+          }
+        }
+      },
+      {
+        "id": "good",
+        "text": "good",
+        "pronunciation": {
+          "faReading": "گود",
+          "ipa": "/ɡʊd/"
+        },
+        "meaning": {
+          "fa": "خوب",
+          "en": "fine; nice"
+        },
+        "example": {
+          "text": "Good, tell him the building is a gray one with a green roof, two floors high.",
+          "translation": {
+            "en": "Good, tell him the building is a gray one with a green roof, two floors high.",
+            "fa": "خوب است، به او بگویید ساختمان خاکستری با سقف سبز و دو طبقه است."
+          }
+        }
+      },
+      {
+        "id": "tell",
+        "text": "tell",
+        "pronunciation": {
+          "faReading": "تِل",
+          "ipa": "/tel/"
+        },
+        "meaning": {
+          "fa": "گفتن",
+          "en": "say to someone"
+        },
+        "example": {
+          "text": "Good, tell him the building is a gray one with a green roof, two floors high.",
+          "translation": {
+            "en": "Good, tell him the building is a gray one with a green roof, two floors high.",
+            "fa": "خوب است، به او بگویید ساختمان خاکستری با سقف سبز و دو طبقه است."
+          }
+        }
+      },
+      {
+        "id": "building",
+        "text": "building",
+        "pronunciation": {
+          "faReading": "بیلدینگ",
+          "ipa": "/ˈbɪldɪŋ/"
+        },
+        "meaning": {
+          "fa": "ساختمان",
+          "en": "a structure with walls and a roof"
+        },
+        "example": {
+          "text": "Good, tell him the building is a gray one with a green roof, two floors high.",
+          "translation": {
+            "en": "Good, tell him the building is a gray one with a green roof, two floors high.",
+            "fa": "خوب است، به او بگویید ساختمان خاکستری با سقف سبز و دو طبقه است."
+          }
+        }
+      },
+      {
+        "id": "is",
+        "text": "is",
+        "pronunciation": {
+          "faReading": "اِز",
+          "ipa": "/ɪz/"
+        },
+        "meaning": {
+          "fa": "است",
+          "en": "he/she/it is"
+        },
+        "example": {
+          "text": "Good, tell him the building is a gray one with a green roof, two floors high.",
+          "translation": {
+            "en": "Good, tell him the building is a gray one with a green roof, two floors high.",
+            "fa": "خوب است، به او بگویید ساختمان خاکستری با سقف سبز و دو طبقه است."
+          }
+        }
+      },
+      {
+        "id": "a",
+        "text": "a",
+        "pronunciation": {
+          "faReading": "اَ",
+          "ipa": "/ə/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "one; any"
+        },
+        "example": {
+          "text": "Good, tell him the building is a gray one with a green roof, two floors high.",
+          "translation": {
+            "en": "Good, tell him the building is a gray one with a green roof, two floors high.",
+            "fa": "خوب است، به او بگویید ساختمان خاکستری با سقف سبز و دو طبقه است."
+          }
+        }
+      },
+      {
+        "id": "gray",
+        "text": "gray",
+        "pronunciation": {
+          "faReading": "گِری",
+          "ipa": "/ɡreɪ/"
+        },
+        "meaning": {
+          "fa": "خاکستری",
+          "en": "black-and-white color"
+        },
+        "example": {
+          "text": "Good, tell him the building is a gray one with a green roof, two floors high.",
+          "translation": {
+            "en": "Good, tell him the building is a gray one with a green roof, two floors high.",
+            "fa": "خوب است، به او بگویید ساختمان خاکستری با سقف سبز و دو طبقه است."
+          }
+        }
+      },
+      {
+        "id": "one",
+        "text": "one",
+        "pronunciation": {
+          "faReading": "وَن",
+          "ipa": "/wʌn/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "single"
+        },
+        "example": {
+          "text": "Good, tell him the building is a gray one with a green roof, two floors high.",
+          "translation": {
+            "en": "Good, tell him the building is a gray one with a green roof, two floors high.",
+            "fa": "خوب است، به او بگویید ساختمان خاکستری با سقف سبز و دو طبقه است."
+          }
+        }
+      },
+      {
+        "id": "with",
+        "text": "with",
+        "pronunciation": {
+          "faReading": "وید",
+          "ipa": "/wɪð/"
+        },
+        "meaning": {
+          "fa": "با",
+          "en": "together"
+        },
+        "example": {
+          "text": "Good, tell him the building is a gray one with a green roof, two floors high.",
+          "translation": {
+            "en": "Good, tell him the building is a gray one with a green roof, two floors high.",
+            "fa": "خوب است، به او بگویید ساختمان خاکستری با سقف سبز و دو طبقه است."
+          }
+        }
+      },
+      {
+        "id": "green",
+        "text": "green",
+        "pronunciation": {
+          "faReading": "گرین",
+          "ipa": "/ɡriːn/"
+        },
+        "meaning": {
+          "fa": "سبز",
+          "en": "the color of grass"
+        },
+        "example": {
+          "text": "Good, tell him the building is a gray one with a green roof, two floors high.",
+          "translation": {
+            "en": "Good, tell him the building is a gray one with a green roof, two floors high.",
+            "fa": "خوب است، به او بگویید ساختمان خاکستری با سقف سبز و دو طبقه است."
+          }
+        }
+      },
+      {
+        "id": "roof",
+        "text": "roof",
+        "pronunciation": {
+          "faReading": "روف",
+          "ipa": "/ruːf/"
+        },
+        "meaning": {
+          "fa": "سقف",
+          "en": "the top of a car"
+        },
+        "example": {
+          "text": "Good, tell him the building is a gray one with a green roof, two floors high.",
+          "translation": {
+            "en": "Good, tell him the building is a gray one with a green roof, two floors high.",
+            "fa": "خوب است، به او بگویید ساختمان خاکستری با سقف سبز و دو طبقه است."
+          }
+        }
+      },
+      {
+        "id": "two",
+        "text": "two",
+        "pronunciation": {
+          "faReading": "تو",
+          "ipa": "/tuː/"
+        },
+        "meaning": {
+          "fa": "دو",
+          "en": "the number 2"
+        },
+        "example": {
+          "text": "Good, tell him the building is a gray one with a green roof, two floors high.",
+          "translation": {
+            "en": "Good, tell him the building is a gray one with a green roof, two floors high.",
+            "fa": "خوب است، به او بگویید ساختمان خاکستری با سقف سبز و دو طبقه است."
+          }
+        }
+      },
+      {
+        "id": "floors",
+        "text": "floors",
+        "pronunciation": {
+          "faReading": "فلُرز",
+          "ipa": "/flɔːrz/"
+        },
+        "meaning": {
+          "fa": "طبقه‌ها",
+          "en": "levels of a building"
+        },
+        "example": {
+          "text": "Good, tell him the building is a gray one with a green roof, two floors high.",
+          "translation": {
+            "en": "Good, tell him the building is a gray one with a green roof, two floors high.",
+            "fa": "خوب است، به او بگویید ساختمان خاکستری با سقف سبز و دو طبقه است."
+          }
+        }
+      },
+      {
+        "id": "high",
+        "text": "high",
+        "pronunciation": {
+          "faReading": "های",
+          "ipa": "/haɪ/"
+        },
+        "meaning": {
+          "fa": "بلند (ارتفاع)",
+          "en": "tall; measuring from bottom to top"
+        },
+        "example": {
+          "text": "Good, tell him the building is a gray one with a green roof, two floors high.",
+          "translation": {
+            "en": "Good, tell him the building is a gray one with a green roof, two floors high.",
+            "fa": "خوب است، به او بگویید ساختمان خاکستری با سقف سبز و دو طبقه است."
+          }
+        }
+      },
+      {
+        "id": "apartment",
+        "text": "apartment",
+        "pronunciation": {
+          "faReading": "اَپارتمِنت",
+          "ipa": "/əˈpɑːrtmənt/"
+        },
+        "meaning": {
+          "fa": "آپارتمان",
+          "en": "a set of rooms to live in"
+        },
+        "example": {
+          "text": "And the apartment is on the ground floor, with a red door and a potted plant next to it.",
+          "translation": {
+            "en": "And the apartment is on the ground floor, with a red door and a potted plant next to it.",
+            "fa": "و واحد در طبقهٔ همکف است، با در قرمز و یک گلدان کنارش."
+          }
+        }
+      },
+      {
+        "id": "on",
+        "text": "on",
+        "pronunciation": {
+          "faReading": "آن",
+          "ipa": "/ɑːn/"
+        },
+        "meaning": {
+          "fa": "روی",
+          "en": "touching the top"
+        },
+        "example": {
+          "text": "And the apartment is on the ground floor, with a red door and a potted plant next to it.",
+          "translation": {
+            "en": "And the apartment is on the ground floor, with a red door and a potted plant next to it.",
+            "fa": "و واحد در طبقهٔ همکف است، با در قرمز و یک گلدان کنارش."
+          }
+        }
+      },
+      {
+        "id": "ground",
+        "text": "ground",
+        "pronunciation": {
+          "faReading": "گراوند",
+          "ipa": "/ɡraʊnd/"
+        },
+        "meaning": {
+          "fa": "همکف (ground floor)",
+          "en": "the floor at street level (ground floor)"
+        },
+        "example": {
+          "text": "And the apartment is on the ground floor, with a red door and a potted plant next to it.",
+          "translation": {
+            "en": "And the apartment is on the ground floor, with a red door and a potted plant next to it.",
+            "fa": "و واحد در طبقهٔ همکف است، با در قرمز و یک گلدان کنارش."
+          }
+        }
+      },
+      {
+        "id": "floor",
+        "text": "floor",
+        "pronunciation": {
+          "faReading": "فلُر",
+          "ipa": "/flɔːr/"
+        },
+        "meaning": {
+          "fa": "طبقه",
+          "en": "a level of a building"
+        },
+        "example": {
+          "text": "And the apartment is on the ground floor, with a red door and a potted plant next to it.",
+          "translation": {
+            "en": "And the apartment is on the ground floor, with a red door and a potted plant next to it.",
+            "fa": "و واحد در طبقهٔ همکف است، با در قرمز و یک گلدان کنارش."
+          }
+        }
+      },
+      {
+        "id": "red",
+        "text": "red",
+        "pronunciation": {
+          "faReading": "رِد",
+          "ipa": "/red/"
+        },
+        "meaning": {
+          "fa": "قرمز",
+          "en": "the color of blood"
+        },
+        "example": {
+          "text": "And the apartment is on the ground floor, with a red door and a potted plant next to it.",
+          "translation": {
+            "en": "And the apartment is on the ground floor, with a red door and a potted plant next to it.",
+            "fa": "و واحد در طبقهٔ همکف است، با در قرمز و یک گلدان کنارش."
+          }
+        }
+      },
+      {
+        "id": "door",
+        "text": "door",
+        "pronunciation": {
+          "faReading": "دُر",
+          "ipa": "/dɔːr/"
+        },
+        "meaning": {
+          "fa": "در",
+          "en": "entrance"
+        },
+        "example": {
+          "text": "And the apartment is on the ground floor, with a red door and a potted plant next to it.",
+          "translation": {
+            "en": "And the apartment is on the ground floor, with a red door and a potted plant next to it.",
+            "fa": "و واحد در طبقهٔ همکف است، با در قرمز و یک گلدان کنارش."
+          }
+        }
+      },
+      {
+        "id": "potted",
+        "text": "potted",
+        "pronunciation": {
+          "faReading": "پاتید",
+          "ipa": "/ˈpɑːtɪd/"
+        },
+        "meaning": {
+          "fa": "گلدانی",
+          "en": "growing in a pot"
+        },
+        "example": {
+          "text": "And the apartment is on the ground floor, with a red door and a potted plant next to it.",
+          "translation": {
+            "en": "And the apartment is on the ground floor, with a red door and a potted plant next to it.",
+            "fa": "و واحد در طبقهٔ همکف است، با در قرمز و یک گلدان کنارش."
+          }
+        }
+      },
+      {
+        "id": "plant",
+        "text": "plant",
+        "pronunciation": {
+          "faReading": "پلَنت",
+          "ipa": "/plænt/"
+        },
+        "meaning": {
+          "fa": "گیاه",
+          "en": "a living green thing"
+        },
+        "example": {
+          "text": "And the apartment is on the ground floor, with a red door and a potted plant next to it.",
+          "translation": {
+            "en": "And the apartment is on the ground floor, with a red door and a potted plant next to it.",
+            "fa": "و واحد در طبقهٔ همکف است، با در قرمز و یک گلدان کنارش."
+          }
+        }
+      },
+      {
+        "id": "next",
+        "text": "next",
+        "pronunciation": {
+          "faReading": "نِکست",
+          "ipa": "/nekst/"
+        },
+        "meaning": {
+          "fa": "بعدی",
+          "en": "the one after"
+        },
+        "example": {
+          "text": "And the apartment is on the ground floor, with a red door and a potted plant next to it.",
+          "translation": {
+            "en": "And the apartment is on the ground floor, with a red door and a potted plant next to it.",
+            "fa": "و واحد در طبقهٔ همکف است، با در قرمز و یک گلدان کنارش."
+          }
+        }
+      },
+      {
+        "id": "it",
+        "text": "it",
+        "pronunciation": {
+          "faReading": "اِت",
+          "ipa": "/ɪt/"
+        },
+        "meaning": {
+          "fa": "آن",
+          "en": "a thing"
+        },
+        "example": {
+          "text": "And the apartment is on the ground floor, with a red door and a potted plant next to it.",
+          "translation": {
+            "en": "And the apartment is on the ground floor, with a red door and a potted plant next to it.",
+            "fa": "و واحد در طبقهٔ همکف است، با در قرمز و یک گلدان کنارش."
+          }
+        }
+      },
+      {
+        "id": "that",
+        "text": "that",
+        "pronunciation": {
+          "faReading": "ذَت",
+          "ipa": "/ðæt/"
+        },
+        "meaning": {
+          "fa": "که؛ آن",
+          "en": "the one mentioned"
+        },
+        "example": {
+          "text": "That is very clear, and give him your phone number again in case he needs to call.",
+          "translation": {
+            "en": "That is very clear, and give him your phone number again in case he needs to call.",
+            "fa": "خیلی روشن است، و شماره‌تان را دوباره به او بدهید محض اینکه لازم شد تماس بگیرد."
+          }
+        }
+      },
+      {
+        "id": "very",
+        "text": "very",
+        "pronunciation": {
+          "faReading": "وِری",
+          "ipa": "/ˈveri/"
+        },
+        "meaning": {
+          "fa": "خیلی",
+          "en": "to a high degree"
+        },
+        "example": {
+          "text": "That is very clear, and give him your phone number again in case he needs to call.",
+          "translation": {
+            "en": "That is very clear, and give him your phone number again in case he needs to call.",
+            "fa": "خیلی روشن است، و شماره‌تان را دوباره به او بدهید محض اینکه لازم شد تماس بگیرد."
+          }
+        }
+      },
+      {
+        "id": "your",
+        "text": "your",
+        "pronunciation": {
+          "faReading": "یور",
+          "ipa": "/jʊr/"
+        },
+        "meaning": {
+          "fa": "مال شما",
+          "en": "belonging to you"
+        },
+        "example": {
+          "text": "That is very clear, and give him your phone number again in case he needs to call.",
+          "translation": {
+            "en": "That is very clear, and give him your phone number again in case he needs to call.",
+            "fa": "خیلی روشن است، و شماره‌تان را دوباره به او بدهید محض اینکه لازم شد تماس بگیرد."
+          }
+        }
+      },
+      {
+        "id": "phone",
+        "text": "phone",
+        "pronunciation": {
+          "faReading": "فُون",
+          "ipa": "/foʊn/"
+        },
+        "meaning": {
+          "fa": "تلفن",
+          "en": "telephone"
+        },
+        "example": {
+          "text": "That is very clear, and give him your phone number again in case he needs to call.",
+          "translation": {
+            "en": "That is very clear, and give him your phone number again in case he needs to call.",
+            "fa": "خیلی روشن است، و شماره‌تان را دوباره به او بدهید محض اینکه لازم شد تماس بگیرد."
+          }
+        }
+      },
+      {
+        "id": "number",
+        "text": "number",
+        "pronunciation": {
+          "faReading": "نَمبر",
+          "ipa": "/ˈnʌmbər/"
+        },
+        "meaning": {
+          "fa": "شماره",
+          "en": "a code made of figures"
+        },
+        "example": {
+          "text": "That is very clear, and give him your phone number again in case he needs to call.",
+          "translation": {
+            "en": "That is very clear, and give him your phone number again in case he needs to call.",
+            "fa": "خیلی روشن است، و شماره‌تان را دوباره به او بدهید محض اینکه لازم شد تماس بگیرد."
+          }
+        }
+      },
+      {
+        "id": "again",
+        "text": "again",
+        "pronunciation": {
+          "faReading": "اَگِن",
+          "ipa": "/əˈɡen/"
+        },
+        "meaning": {
+          "fa": "دوباره",
+          "en": "one more time"
+        },
+        "example": {
+          "text": "That is very clear, and give him your phone number again in case he needs to call.",
+          "translation": {
+            "en": "That is very clear, and give him your phone number again in case he needs to call.",
+            "fa": "خیلی روشن است، و شماره‌تان را دوباره به او بدهید محض اینکه لازم شد تماس بگیرد."
+          }
+        }
+      },
+      {
+        "id": "in",
+        "text": "in",
+        "pronunciation": {
+          "faReading": "اِن",
+          "ipa": "/ɪn/"
+        },
+        "meaning": {
+          "fa": "در",
+          "en": "inside"
+        },
+        "example": {
+          "text": "That is very clear, and give him your phone number again in case he needs to call.",
+          "translation": {
+            "en": "That is very clear, and give him your phone number again in case he needs to call.",
+            "fa": "خیلی روشن است، و شماره‌تان را دوباره به او بدهید محض اینکه لازم شد تماس بگیرد."
+          }
+        }
+      },
+      {
+        "id": "case",
+        "text": "case",
+        "pronunciation": {
+          "faReading": "کِیس",
+          "ipa": "/keɪs/"
+        },
+        "meaning": {
+          "fa": "مورد (in case: برای احتیاط)",
+          "en": "a situation (just in case)"
+        },
+        "example": {
+          "text": "That is very clear, and give him your phone number again in case he needs to call.",
+          "translation": {
+            "en": "That is very clear, and give him your phone number again in case he needs to call.",
+            "fa": "خیلی روشن است، و شماره‌تان را دوباره به او بدهید محض اینکه لازم شد تماس بگیرد."
+          }
+        }
+      },
+      {
+        "id": "needs",
+        "text": "needs",
+        "pronunciation": {
+          "faReading": "نیدز",
+          "ipa": "/niːdz/"
+        },
+        "meaning": {
+          "fa": "لازم دارد",
+          "en": "must have"
+        },
+        "example": {
+          "text": "That is very clear, and give him your phone number again in case he needs to call.",
+          "translation": {
+            "en": "That is very clear, and give him your phone number again in case he needs to call.",
+            "fa": "خیلی روشن است، و شماره‌تان را دوباره به او بدهید محض اینکه لازم شد تماس بگیرد."
+          }
+        }
+      },
+      {
+        "id": "call",
+        "text": "call",
+        "pronunciation": {
+          "faReading": "کال",
+          "ipa": "/kɔːl/"
+        },
+        "meaning": {
+          "fa": "تماس گرفتن؛ صدا زدن",
+          "en": "phone someone; ask someone to come"
+        },
+        "example": {
+          "text": "That is very clear, and give him your phone number again in case he needs to call.",
+          "translation": {
+            "en": "That is very clear, and give him your phone number again in case he needs to call.",
+            "fa": "خیلی روشن است، و شماره‌تان را دوباره به او بدهید محض اینکه لازم شد تماس بگیرد."
+          }
+        }
+      },
+      {
+        "id": "have",
+        "text": "have",
+        "pronunciation": {
+          "faReading": "هَو",
+          "ipa": "/hæv/"
+        },
+        "meaning": {
+          "fa": "داشتن",
+          "en": "own"
+        },
+        "example": {
+          "text": "I have already given it, and I am waiting for him to arrive within ten minutes.",
+          "translation": {
+            "en": "I have already given it, and I am waiting for him to arrive within ten minutes.",
+            "fa": "قبلاً داده‌ام و منتظرم ظرف ده دقیقه برسد."
+          }
+        }
+      },
+      {
+        "id": "already",
+        "text": "already",
+        "pronunciation": {
+          "faReading": "آل‌رِدی",
+          "ipa": "/ɔlˈrɛdi/"
+        },
+        "meaning": {
+          "fa": "از قبل؛ هم‌اکنون",
+          "en": "already; by this time"
+        },
+        "example": {
+          "text": "I have already given it, and I am waiting for him to arrive within ten minutes.",
+          "translation": {
+            "en": "I have already given it, and I am waiting for him to arrive within ten minutes.",
+            "fa": "قبلاً داده‌ام و منتظرم ظرف ده دقیقه برسد."
+          }
+        }
+      },
+      {
+        "id": "given",
+        "text": "given",
+        "pronunciation": {
+          "faReading": "گیوِن",
+          "ipa": "/ˈɡɪvn/"
+        },
+        "meaning": {
+          "fa": "داده است",
+          "en": "handed, provided"
+        },
+        "example": {
+          "text": "I have already given it, and I am waiting for him to arrive within ten minutes.",
+          "translation": {
+            "en": "I have already given it, and I am waiting for him to arrive within ten minutes.",
+            "fa": "قبلاً داده‌ام و منتظرم ظرف ده دقیقه برسد."
+          }
+        }
+      },
+      {
+        "id": "waiting",
+        "text": "waiting",
+        "pronunciation": {
+          "faReading": "وِیتینگ",
+          "ipa": "/ˈweɪtɪŋ/"
+        },
+        "meaning": {
+          "fa": "منتظر ماندن",
+          "en": "staying until something comes"
+        },
+        "example": {
+          "text": "I have already given it, and I am waiting for him to arrive within ten minutes.",
+          "translation": {
+            "en": "I have already given it, and I am waiting for him to arrive within ten minutes.",
+            "fa": "قبلاً داده‌ام و منتظرم ظرف ده دقیقه برسد."
+          }
+        }
+      },
+      {
+        "id": "arrive",
+        "text": "arrive",
+        "pronunciation": {
+          "faReading": "اَرایو",
+          "ipa": "/əˈraɪv/"
+        },
+        "meaning": {
+          "fa": "رسیدن",
+          "en": "arrive; to get to a place"
+        },
+        "example": {
+          "text": "I have already given it, and I am waiting for him to arrive within ten minutes.",
+          "translation": {
+            "en": "I have already given it, and I am waiting for him to arrive within ten minutes.",
+            "fa": "قبلاً داده‌ام و منتظرم ظرف ده دقیقه برسد."
+          }
+        }
+      },
+      {
+        "id": "within",
+        "text": "within",
+        "pronunciation": {
+          "faReading": "ویدین",
+          "ipa": "/wɪˈðɪn/"
+        },
+        "meaning": {
+          "fa": "ظرف",
+          "en": "inside (a time)"
+        },
+        "example": {
+          "text": "I have already given it, and I am waiting for him to arrive within ten minutes.",
+          "translation": {
+            "en": "I have already given it, and I am waiting for him to arrive within ten minutes.",
+            "fa": "قبلاً داده‌ام و منتظرم ظرف ده دقیقه برسد."
+          }
+        }
+      },
+      {
+        "id": "ten",
+        "text": "ten",
+        "pronunciation": {
+          "faReading": "تِن",
+          "ipa": "/ten/"
+        },
+        "meaning": {
+          "fa": "ده",
+          "en": "the number 10"
+        },
+        "example": {
+          "text": "I have already given it, and I am waiting for him to arrive within ten minutes.",
+          "translation": {
+            "en": "I have already given it, and I am waiting for him to arrive within ten minutes.",
+            "fa": "قبلاً داده‌ام و منتظرم ظرف ده دقیقه برسد."
+          }
+        }
+      },
+      {
+        "id": "minutes",
+        "text": "minutes",
+        "pronunciation": {
+          "faReading": "مینیتس",
+          "ipa": "/ˈmɪnɪts/"
+        },
+        "meaning": {
+          "fa": "دقیقه‌ها",
+          "en": "units of 60 seconds"
+        },
+        "example": {
+          "text": "I have already given it, and I am waiting for him to arrive within ten minutes.",
+          "translation": {
+            "en": "I have already given it, and I am waiting for him to arrive within ten minutes.",
+            "fa": "قبلاً داده‌ام و منتظرم ظرف ده دقیقه برسد."
+          }
+        }
+      },
+      {
+        "id": "stay",
+        "text": "stay",
+        "pronunciation": {
+          "faReading": "اِستِی",
+          "ipa": "/steɪ/"
+        },
+        "meaning": {
+          "fa": "ماندن",
+          "en": "remain in a place"
+        },
+        "example": {
+          "text": "Then stay near the door, so he can see you when he arrives, this will make it faster.",
+          "translation": {
+            "en": "Then stay near the door, so he can see you when he arrives, this will make it faster.",
+            "fa": "پس نزدیک در بمانید تا وقتی رسید شما را ببیند، این کار را سریع‌تر می‌کند."
+          }
+        }
+      },
+      {
+        "id": "near",
+        "text": "near",
+        "pronunciation": {
+          "faReading": "نیر",
+          "ipa": "/nɪr/"
+        },
+        "meaning": {
+          "fa": "نزدیک",
+          "en": "close to"
+        },
+        "example": {
+          "text": "Then stay near the door, so he can see you when he arrives, this will make it faster.",
+          "translation": {
+            "en": "Then stay near the door, so he can see you when he arrives, this will make it faster.",
+            "fa": "پس نزدیک در بمانید تا وقتی رسید شما را ببیند، این کار را سریع‌تر می‌کند."
+          }
+        }
+      },
+      {
+        "id": "so",
+        "text": "so",
+        "pronunciation": {
+          "faReading": "سو",
+          "ipa": "/soʊ/"
+        },
+        "meaning": {
+          "fa": "پس",
+          "en": "therefore"
+        },
+        "example": {
+          "text": "Then stay near the door, so he can see you when he arrives, this will make it faster.",
+          "translation": {
+            "en": "Then stay near the door, so he can see you when he arrives, this will make it faster.",
+            "fa": "پس نزدیک در بمانید تا وقتی رسید شما را ببیند، این کار را سریع‌تر می‌کند."
+          }
+        }
+      },
+      {
+        "id": "can",
+        "text": "can",
+        "pronunciation": {
+          "faReading": "کَن",
+          "ipa": "/kæn/"
+        },
+        "meaning": {
+          "fa": "می‌توانم",
+          "en": "be able"
+        },
+        "example": {
+          "text": "Then stay near the door, so he can see you when he arrives, this will make it faster.",
+          "translation": {
+            "en": "Then stay near the door, so he can see you when he arrives, this will make it faster.",
+            "fa": "پس نزدیک در بمانید تا وقتی رسید شما را ببیند، این کار را سریع‌تر می‌کند."
+          }
+        }
+      },
+      {
+        "id": "see",
+        "text": "see",
+        "pronunciation": {
+          "faReading": "سی",
+          "ipa": "/siː/"
+        },
+        "meaning": {
+          "fa": "دیدن",
+          "en": "notice with eyes"
+        },
+        "example": {
+          "text": "Then stay near the door, so he can see you when he arrives, this will make it faster.",
+          "translation": {
+            "en": "Then stay near the door, so he can see you when he arrives, this will make it faster.",
+            "fa": "پس نزدیک در بمانید تا وقتی رسید شما را ببیند، این کار را سریع‌تر می‌کند."
+          }
+        }
+      },
+      {
+        "id": "you",
+        "text": "you",
+        "pronunciation": {
+          "faReading": "یو",
+          "ipa": "/juː/"
+        },
+        "meaning": {
+          "fa": "تو/شما",
+          "en": "the listener"
+        },
+        "example": {
+          "text": "Then stay near the door, so he can see you when he arrives, this will make it faster.",
+          "translation": {
+            "en": "Then stay near the door, so he can see you when he arrives, this will make it faster.",
+            "fa": "پس نزدیک در بمانید تا وقتی رسید شما را ببیند، این کار را سریع‌تر می‌کند."
+          }
+        }
+      },
+      {
+        "id": "when",
+        "text": "when",
+        "pronunciation": {
+          "faReading": "وِن",
+          "ipa": "/wɛn/"
+        },
+        "meaning": {
+          "fa": "کی",
+          "en": "when; at what time"
+        },
+        "example": {
+          "text": "Then stay near the door, so he can see you when he arrives, this will make it faster.",
+          "translation": {
+            "en": "Then stay near the door, so he can see you when he arrives, this will make it faster.",
+            "fa": "پس نزدیک در بمانید تا وقتی رسید شما را ببیند، این کار را سریع‌تر می‌کند."
+          }
+        }
+      },
+      {
+        "id": "arrives",
+        "text": "arrives",
+        "pronunciation": {
+          "faReading": "اَرایوز",
+          "ipa": "/əˈraɪvz/"
+        },
+        "meaning": {
+          "fa": "می‌رسد",
+          "en": "comes to a place"
+        },
+        "example": {
+          "text": "Then stay near the door, so he can see you when he arrives, this will make it faster.",
+          "translation": {
+            "en": "Then stay near the door, so he can see you when he arrives, this will make it faster.",
+            "fa": "پس نزدیک در بمانید تا وقتی رسید شما را ببیند، این کار را سریع‌تر می‌کند."
+          }
+        }
+      },
+      {
+        "id": "this",
+        "text": "this",
+        "pronunciation": {
+          "faReading": "ذیس",
+          "ipa": "/ðɪs/"
+        },
+        "meaning": {
+          "fa": "این",
+          "en": "the one here"
+        },
+        "example": {
+          "text": "Then stay near the door, so he can see you when he arrives, this will make it faster.",
+          "translation": {
+            "en": "Then stay near the door, so he can see you when he arrives, this will make it faster.",
+            "fa": "پس نزدیک در بمانید تا وقتی رسید شما را ببیند، این کار را سریع‌تر می‌کند."
+          }
+        }
+      },
+      {
+        "id": "will",
+        "text": "will",
+        "pronunciation": {
+          "faReading": "ویل",
+          "ipa": "/wɪl/"
+        },
+        "meaning": {
+          "fa": "خواهم",
+          "en": "future word"
+        },
+        "example": {
+          "text": "Then stay near the door, so he can see you when he arrives, this will make it faster.",
+          "translation": {
+            "en": "Then stay near the door, so he can see you when he arrives, this will make it faster.",
+            "fa": "پس نزدیک در بمانید تا وقتی رسید شما را ببیند، این کار را سریع‌تر می‌کند."
+          }
+        }
+      },
+      {
+        "id": "make",
+        "text": "make",
+        "pronunciation": {
+          "faReading": "مِیک",
+          "ipa": "/meɪk/"
+        },
+        "meaning": {
+          "fa": "ساختن",
+          "en": "build; produce"
+        },
+        "example": {
+          "text": "Then stay near the door, so he can see you when he arrives, this will make it faster.",
+          "translation": {
+            "en": "Then stay near the door, so he can see you when he arrives, this will make it faster.",
+            "fa": "پس نزدیک در بمانید تا وقتی رسید شما را ببیند، این کار را سریع‌تر می‌کند."
+          }
+        }
+      },
+      {
+        "id": "faster",
+        "text": "faster",
+        "pronunciation": {
+          "faReading": "فَستِر",
+          "ipa": "/ˈfæstər/"
+        },
+        "meaning": {
+          "fa": "سریع‌تر",
+          "en": "more fast"
+        },
+        "example": {
+          "text": "Then stay near the door, so he can see you when he arrives, this will make it faster.",
+          "translation": {
+            "en": "Then stay near the door, so he can see you when he arrives, this will make it faster.",
+            "fa": "پس نزدیک در بمانید تا وقتی رسید شما را ببیند، این کار را سریع‌تر می‌کند."
+          }
+        }
+      },
+      {
+        "id": "idea",
+        "text": "idea",
+        "pronunciation": {
+          "faReading": "آیدیا",
+          "ipa": "/aɪˈdiːə/"
+        },
+        "meaning": {
+          "fa": "ایده",
+          "en": "a thought or plan"
+        },
+        "example": {
+          "text": "That is a good idea, I will stand at the entrance and watch for the van.",
+          "translation": {
+            "en": "That is a good idea, I will stand at the entrance and watch for the van.",
+            "fa": "فکر خوبی است، کنار ورودی می‌ایستم و مراقب رسیدن ون هستم."
+          }
+        }
+      },
+      {
+        "id": "stand",
+        "text": "stand",
+        "pronunciation": {
+          "faReading": "اِستَند",
+          "ipa": "/stænd/"
+        },
+        "meaning": {
+          "fa": "ایستادن",
+          "en": "be on your feet"
+        },
+        "example": {
+          "text": "That is a good idea, I will stand at the entrance and watch for the van.",
+          "translation": {
+            "en": "That is a good idea, I will stand at the entrance and watch for the van.",
+            "fa": "فکر خوبی است، کنار ورودی می‌ایستم و مراقب رسیدن ون هستم."
+          }
+        }
+      },
+      {
+        "id": "entrance",
+        "text": "entrance",
+        "pronunciation": {
+          "faReading": "اِنتْرَنس",
+          "ipa": "/ˈɛntrəns/"
+        },
+        "meaning": {
+          "fa": "ورودی",
+          "en": "entrance; a way in"
+        },
+        "example": {
+          "text": "That is a good idea, I will stand at the entrance and watch for the van.",
+          "translation": {
+            "en": "That is a good idea, I will stand at the entrance and watch for the van.",
+            "fa": "فکر خوبی است، کنار ورودی می‌ایستم و مراقب رسیدن ون هستم."
+          }
+        }
+      },
+      {
+        "id": "watch",
+        "text": "watch",
+        "pronunciation": {
+          "faReading": "واچ",
+          "ipa": "/wɑːtʃ/"
+        },
+        "meaning": {
+          "fa": "مراقب بودن؛ نگاه کردن",
+          "en": "look carefully (watch for)"
+        },
+        "example": {
+          "text": "That is a good idea, I will stand at the entrance and watch for the van.",
+          "translation": {
+            "en": "That is a good idea, I will stand at the entrance and watch for the van.",
+            "fa": "فکر خوبی است، کنار ورودی می‌ایستم و مراقب رسیدن ون هستم."
+          }
+        }
+      },
+      {
+        "id": "van",
+        "text": "van",
+        "pronunciation": {
+          "faReading": "وَن",
+          "ipa": "/væn/"
+        },
+        "meaning": {
+          "fa": "ون",
+          "en": "a small truck"
+        },
+        "example": {
+          "text": "That is a good idea, I will stand at the entrance and watch for the van.",
+          "translation": {
+            "en": "That is a good idea, I will stand at the entrance and watch for the van.",
+            "fa": "فکر خوبی است، کنار ورودی می‌ایستم و مراقب رسیدن ون هستم."
+          }
+        }
+      },
+      {
+        "id": "perfect",
+        "text": "perfect",
+        "pronunciation": {
+          "faReading": "پِرفِکت",
+          "ipa": "/ˈpɜːrfɪkt/"
+        },
+        "meaning": {
+          "fa": "بی‌نقص",
+          "en": "without fault"
+        },
+        "example": {
+          "text": "Perfect, and if there is still a problem, call me, I will contact him directly.",
+          "translation": {
+            "en": "Perfect, and if there is still a problem, call me, I will contact him directly.",
+            "fa": "عالی است، و اگر باز هم مشکلی بود به من زنگ بزنید، مستقیم با او تماس می‌گیرم."
+          }
+        }
+      },
+      {
+        "id": "if",
+        "text": "if",
+        "pronunciation": {
+          "faReading": "اِیف",
+          "ipa": "/ɪf/"
+        },
+        "meaning": {
+          "fa": "اگر",
+          "en": "on condition"
+        },
+        "example": {
+          "text": "Perfect, and if there is still a problem, call me, I will contact him directly.",
+          "translation": {
+            "en": "Perfect, and if there is still a problem, call me, I will contact him directly.",
+            "fa": "عالی است، و اگر باز هم مشکلی بود به من زنگ بزنید، مستقیم با او تماس می‌گیرم."
+          }
+        }
+      },
+      {
+        "id": "there",
+        "text": "there",
+        "pronunciation": {
+          "faReading": "ذِر",
+          "ipa": "/ðer/"
+        },
+        "meaning": {
+          "fa": "آنجا",
+          "en": "in that place"
+        },
+        "example": {
+          "text": "Perfect, and if there is still a problem, call me, I will contact him directly.",
+          "translation": {
+            "en": "Perfect, and if there is still a problem, call me, I will contact him directly.",
+            "fa": "عالی است، و اگر باز هم مشکلی بود به من زنگ بزنید، مستقیم با او تماس می‌گیرم."
+          }
+        }
+      },
+      {
+        "id": "still",
+        "text": "still",
+        "pronunciation": {
+          "faReading": "اِستیل",
+          "ipa": "/stɪl/"
+        },
+        "meaning": {
+          "fa": "هنوز",
+          "en": "still; even now"
+        },
+        "example": {
+          "text": "Perfect, and if there is still a problem, call me, I will contact him directly.",
+          "translation": {
+            "en": "Perfect, and if there is still a problem, call me, I will contact him directly.",
+            "fa": "عالی است، و اگر باز هم مشکلی بود به من زنگ بزنید، مستقیم با او تماس می‌گیرم."
+          }
+        }
+      },
+      {
+        "id": "problem",
+        "text": "problem",
+        "pronunciation": {
+          "faReading": "پرابِلِم",
+          "ipa": "/ˈprɑːbləm/"
+        },
+        "meaning": {
+          "fa": "مشکل",
+          "en": "something wrong"
+        },
+        "example": {
+          "text": "Perfect, and if there is still a problem, call me, I will contact him directly.",
+          "translation": {
+            "en": "Perfect, and if there is still a problem, call me, I will contact him directly.",
+            "fa": "عالی است، و اگر باز هم مشکلی بود به من زنگ بزنید، مستقیم با او تماس می‌گیرم."
+          }
+        }
+      },
+      {
+        "id": "me",
+        "text": "me",
+        "pronunciation": {
+          "faReading": "می",
+          "ipa": "/miː/"
+        },
+        "meaning": {
+          "fa": "به من",
+          "en": "this speaker"
+        },
+        "example": {
+          "text": "Perfect, and if there is still a problem, call me, I will contact him directly.",
+          "translation": {
+            "en": "Perfect, and if there is still a problem, call me, I will contact him directly.",
+            "fa": "عالی است، و اگر باز هم مشکلی بود به من زنگ بزنید، مستقیم با او تماس می‌گیرم."
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "text": "contact",
+        "pronunciation": {
+          "faReading": "کانتَکت",
+          "ipa": "/ˈkɑntækt/"
+        },
+        "meaning": {
+          "fa": "تماس گرفتن",
+          "en": "contact; to reach by message"
+        },
+        "example": {
+          "text": "Perfect, and if there is still a problem, call me, I will contact him directly.",
+          "translation": {
+            "en": "Perfect, and if there is still a problem, call me, I will contact him directly.",
+            "fa": "عالی است، و اگر باز هم مشکلی بود به من زنگ بزنید، مستقیم با او تماس می‌گیرم."
+          }
+        }
+      },
+      {
+        "id": "directly",
+        "text": "directly",
+        "pronunciation": {
+          "faReading": "دیرِکتلی",
+          "ipa": "/dəˈrektli/"
+        },
+        "meaning": {
+          "fa": "مستقیماً",
+          "en": "with nothing in between"
+        },
+        "example": {
+          "text": "Perfect, and if there is still a problem, call me, I will contact him directly.",
+          "translation": {
+            "en": "Perfect, and if there is still a problem, call me, I will contact him directly.",
+            "fa": "عالی است، و اگر باز هم مشکلی بود به من زنگ بزنید، مستقیم با او تماس می‌گیرم."
+          }
+        }
+      },
+      {
+        "id": "thank",
+        "text": "thank",
+        "pronunciation": {
+          "faReading": "ثَنک",
+          "ipa": "/θæŋk/"
+        },
+        "meaning": {
+          "fa": "تشکر",
+          "en": "say thanks"
+        },
+        "example": {
+          "text": "Thank you, I am glad the problem is being solved step by step.",
+          "translation": {
+            "en": "Thank you, I am glad the problem is being solved step by step.",
+            "fa": "ممنون، خوشحالم که مشکل قدم‌به‌قدم دارد حل می‌شود."
+          }
+        }
+      },
+      {
+        "id": "glad",
+        "text": "glad",
+        "pronunciation": {
+          "faReading": "گلَد",
+          "ipa": "/ɡlæd/"
+        },
+        "meaning": {
+          "fa": "خوشحال",
+          "en": "happy"
+        },
+        "example": {
+          "text": "Thank you, I am glad the problem is being solved step by step.",
+          "translation": {
+            "en": "Thank you, I am glad the problem is being solved step by step.",
+            "fa": "ممنون، خوشحالم که مشکل قدم‌به‌قدم دارد حل می‌شود."
+          }
+        }
+      },
+      {
+        "id": "being",
+        "text": "being",
+        "pronunciation": {
+          "faReading": "بیینگ",
+          "ipa": "/ˈbiːɪŋ/"
+        },
+        "meaning": {
+          "fa": "بودن؛ شدن",
+          "en": "the state of being"
+        },
+        "example": {
+          "text": "Thank you, I am glad the problem is being solved step by step.",
+          "translation": {
+            "en": "Thank you, I am glad the problem is being solved step by step.",
+            "fa": "ممنون، خوشحالم که مشکل قدم‌به‌قدم دارد حل می‌شود."
+          }
+        }
+      },
+      {
+        "id": "solved",
+        "text": "solved",
+        "pronunciation": {
+          "faReading": "سالوْد",
+          "ipa": "/sɑːlvd/"
+        },
+        "meaning": {
+          "fa": "حل شود",
+          "en": "fixed"
+        },
+        "example": {
+          "text": "Thank you, I am glad the problem is being solved step by step.",
+          "translation": {
+            "en": "Thank you, I am glad the problem is being solved step by step.",
+            "fa": "ممنون، خوشحالم که مشکل قدم‌به‌قدم دارد حل می‌شود."
+          }
+        }
+      },
+      {
+        "id": "step",
+        "text": "step",
+        "pronunciation": {
+          "faReading": "اِستِپ",
+          "ipa": "/step/"
+        },
+        "meaning": {
+          "fa": "قدم",
+          "en": "one movement of the foot; a stage (step by step)"
+        },
+        "example": {
+          "text": "Thank you, I am glad the problem is being solved step by step.",
+          "translation": {
+            "en": "Thank you, I am glad the problem is being solved step by step.",
+            "fa": "ممنون، خوشحالم که مشکل قدم‌به‌قدم دارد حل می‌شود."
+          }
+        }
+      },
+      {
+        "id": "by",
+        "text": "by",
+        "pronunciation": {
+          "faReading": "بای",
+          "ipa": "/baɪ/"
+        },
+        "meaning": {
+          "fa": "تا؛ توسط",
+          "en": "not later than; through"
+        },
+        "example": {
+          "text": "Thank you, I am glad the problem is being solved step by step.",
+          "translation": {
+            "en": "Thank you, I am glad the problem is being solved step by step.",
+            "fa": "ممنون، خوشحالم که مشکل قدم‌به‌قدم دارد حل می‌شود."
+          }
+        }
+      },
+      {
+        "id": "are",
+        "text": "are",
+        "pronunciation": {
+          "faReading": "آر",
+          "ipa": "/ɑːr/"
+        },
+        "meaning": {
+          "fa": "هستید/هستند",
+          "en": "you/they are"
+        },
+        "example": {
+          "text": "You are welcome, a clear description is the key to reaching any address quickly.",
+          "translation": {
+            "en": "You are welcome, a clear description is the key to reaching any address quickly.",
+            "fa": "خواهش می‌کنم، توصیف روشن کلید رسیدن سریع به هر نشانی است."
+          }
+        }
+      },
+      {
+        "id": "welcome",
+        "text": "welcome",
+        "pronunciation": {
+          "faReading": "وِلکِم",
+          "ipa": "/ˈwelkəm/"
+        },
+        "meaning": {
+          "fa": "خواهش می‌کنم",
+          "en": "polite reply to thanks"
+        },
+        "example": {
+          "text": "You are welcome, a clear description is the key to reaching any address quickly.",
+          "translation": {
+            "en": "You are welcome, a clear description is the key to reaching any address quickly.",
+            "fa": "خواهش می‌کنم، توصیف روشن کلید رسیدن سریع به هر نشانی است."
+          }
+        }
+      },
+      {
+        "id": "description",
+        "text": "description",
+        "pronunciation": {
+          "faReading": "دیسکریپشِن",
+          "ipa": "/dɪˈskrɪpʃn/"
+        },
+        "meaning": {
+          "fa": "توصیف",
+          "en": "words that say what something is like"
+        },
+        "example": {
+          "text": "You are welcome, a clear description is the key to reaching any address quickly.",
+          "translation": {
+            "en": "You are welcome, a clear description is the key to reaching any address quickly.",
+            "fa": "خواهش می‌کنم، توصیف روشن کلید رسیدن سریع به هر نشانی است."
+          }
+        }
+      },
+      {
+        "id": "key",
+        "text": "key",
+        "pronunciation": {
+          "faReading": "کی",
+          "ipa": "/kiː/"
+        },
+        "meaning": {
+          "fa": "کلید؛ نکتهٔ اصلی",
+          "en": "the most important part"
+        },
+        "example": {
+          "text": "You are welcome, a clear description is the key to reaching any address quickly.",
+          "translation": {
+            "en": "You are welcome, a clear description is the key to reaching any address quickly.",
+            "fa": "خواهش می‌کنم، توصیف روشن کلید رسیدن سریع به هر نشانی است."
+          }
+        }
+      },
+      {
+        "id": "reaching",
+        "text": "reaching",
+        "pronunciation": {
+          "faReading": "ریچینگ",
+          "ipa": "/ˈriːtʃɪŋ/"
+        },
+        "meaning": {
+          "fa": "رسیدن به",
+          "en": "arriving at"
+        },
+        "example": {
+          "text": "You are welcome, a clear description is the key to reaching any address quickly.",
+          "translation": {
+            "en": "You are welcome, a clear description is the key to reaching any address quickly.",
+            "fa": "خواهش می‌کنم، توصیف روشن کلید رسیدن سریع به هر نشانی است."
+          }
+        }
+      },
+      {
+        "id": "any",
+        "text": "any",
+        "pronunciation": {
+          "faReading": "اِنی",
+          "ipa": "/ˈeni/"
+        },
+        "meaning": {
+          "fa": "هیچ، هر",
+          "en": "some; no matter which"
+        },
+        "example": {
+          "text": "You are welcome, a clear description is the key to reaching any address quickly.",
+          "translation": {
+            "en": "You are welcome, a clear description is the key to reaching any address quickly.",
+            "fa": "خواهش می‌کنم، توصیف روشن کلید رسیدن سریع به هر نشانی است."
+          }
+        }
+      },
+      {
+        "id": "quickly",
+        "text": "quickly",
+        "pronunciation": {
+          "faReading": "کوییکلی",
+          "ipa": "/ˈkwɪkli/"
+        },
+        "meaning": {
+          "fa": "به‌سرعت",
+          "en": "in a fast way"
+        },
+        "example": {
+          "text": "You are welcome, a clear description is the key to reaching any address quickly.",
+          "translation": {
+            "en": "You are welcome, a clear description is the key to reaching any address quickly.",
+            "fa": "خواهش می‌کنم، توصیف روشن کلید رسیدن سریع به هر نشانی است."
+          }
+        }
+      },
+      {
+        "id": "remember",
+        "text": "remember",
+        "pronunciation": {
+          "faReading": "ری‌مِمبِر",
+          "ipa": "/rɪˈmembər/"
+        },
+        "meaning": {
+          "fa": "به یاد داشتن",
+          "en": "keep in memory"
+        },
+        "example": {
+          "text": "I will remember this for the next time I need to guide someone.",
+          "translation": {
+            "en": "I will remember this for the next time I need to guide someone.",
+            "fa": "این را برای دفعهٔ بعد که لازم شد کسی را راهنمایی کنم یادم می‌ماند."
+          }
+        }
+      },
+      {
+        "id": "time",
+        "text": "time",
+        "pronunciation": {
+          "faReading": "تایم",
+          "ipa": "/taɪm/"
+        },
+        "meaning": {
+          "fa": "وقت",
+          "en": "hours and minutes"
+        },
+        "example": {
+          "text": "I will remember this for the next time I need to guide someone.",
+          "translation": {
+            "en": "I will remember this for the next time I need to guide someone.",
+            "fa": "این را برای دفعهٔ بعد که لازم شد کسی را راهنمایی کنم یادم می‌ماند."
+          }
+        }
+      },
+      {
+        "id": "someone",
+        "text": "someone",
+        "pronunciation": {
+          "faReading": "سَم‌وَن",
+          "ipa": "/ˈsʌmwʌn/"
+        },
+        "meaning": {
+          "fa": "کسی",
+          "en": "a person"
+        },
+        "example": {
+          "text": "I will remember this for the next time I need to guide someone.",
+          "translation": {
+            "en": "I will remember this for the next time I need to guide someone.",
+            "fa": "این را برای دفعهٔ بعد که لازم شد کسی را راهنمایی کنم یادم می‌ماند."
+          }
+        }
+      },
+      {
+        "id": "habit",
+        "text": "habit",
+        "pronunciation": {
+          "faReading": "هَبیت",
+          "ipa": "/ˈhæbɪt/"
+        },
+        "meaning": {
+          "fa": "عادت",
+          "en": "something done regularly"
+        },
+        "example": {
+          "text": "That is a good habit, and it helps everyone arrive without stress.",
+          "translation": {
+            "en": "That is a good habit, and it helps everyone arrive without stress.",
+            "fa": "عادت خوبی است و کمک می‌کند همه بدون استرس برسند."
+          }
+        }
+      },
+      {
+        "id": "helps",
+        "text": "helps",
+        "pronunciation": {
+          "faReading": "هِلپس",
+          "ipa": "/helps/"
+        },
+        "meaning": {
+          "fa": "کمک می‌کند",
+          "en": "is useful"
+        },
+        "example": {
+          "text": "That is a good habit, and it helps everyone arrive without stress.",
+          "translation": {
+            "en": "That is a good habit, and it helps everyone arrive without stress.",
+            "fa": "عادت خوبی است و کمک می‌کند همه بدون استرس برسند."
+          }
+        }
+      },
+      {
+        "id": "everyone",
+        "text": "everyone",
+        "pronunciation": {
+          "faReading": "اِوری‌وَن",
+          "ipa": "/ˈevriwʌn/"
+        },
+        "meaning": {
+          "fa": "همه",
+          "en": "all people"
+        },
+        "example": {
+          "text": "That is a good habit, and it helps everyone arrive without stress.",
+          "translation": {
+            "en": "That is a good habit, and it helps everyone arrive without stress.",
+            "fa": "عادت خوبی است و کمک می‌کند همه بدون استرس برسند."
+          }
+        }
+      },
+      {
+        "id": "without",
+        "text": "without",
+        "pronunciation": {
+          "faReading": "ویداوت",
+          "ipa": "/wɪˈðaʊt/"
+        },
+        "meaning": {
+          "fa": "بدون",
+          "en": "not having"
+        },
+        "example": {
+          "text": "That is a good habit, and it helps everyone arrive without stress.",
+          "translation": {
+            "en": "That is a good habit, and it helps everyone arrive without stress.",
+            "fa": "عادت خوبی است و کمک می‌کند همه بدون استرس برسند."
+          }
+        }
+      },
+      {
+        "id": "stress",
+        "text": "stress",
+        "pronunciation": {
+          "faReading": "اِسترِس",
+          "ipa": "/stres/"
+        },
+        "meaning": {
+          "fa": "استرس",
+          "en": "worry and pressure"
+        },
+        "example": {
+          "text": "That is a good habit, and it helps everyone arrive without stress.",
+          "translation": {
+            "en": "That is a good habit, and it helps everyone arrive without stress.",
+            "fa": "عادت خوبی است و کمک می‌کند همه بدون استرس برسند."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "reported-speech",
+        "title": {
+          "en": "The driver said he could not find the address.",
+          "fa": "راننده گفت نشانی را پیدا نمی‌کند."
+        },
+        "explanation": {
+          "en": "In reported speech, can often moves back to could after a past verb like said.",
+          "fa": "در نقل‌قول غیرمستقیم، بعد از فعل گذشته‌ای مثل said معمولاً can به could تبدیل می‌شود."
+        },
+        "example": {
+          "text": "The delivery driver called and said he could not find the address, I need to guide him.",
+          "translation": {
+            "en": "The delivery driver called and said he could not find the address, I need to guide him.",
+            "fa": "پیک زنگ زد و گفت نشانی را پیدا نمی‌کند، باید راهنمایی‌اش کنم."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'he said he could not …' to report a problem.",
+          "fa": "برای گزارش مشکل از he said he could not … استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Reported speech",
+              "fa": "نقل‌قول غیرمستقیم"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "the delivery driver called and said he could not find the address"
+                },
+                {
+                  "en": "said + he could not + verb",
+                  "fa": "گفت نمی‌تواند …"
+                },
+                {
+                  "en": "Report",
+                  "fa": "گزارش"
+                }
+              ],
+              [
+                {
+                  "text": "i need to guide him"
+                },
+                {
+                  "en": "I need to + verb + him",
+                  "fa": "باید او را …"
+                },
+                {
+                  "en": "Next step",
+                  "fa": "قدم بعد"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "not-just",
+        "title": {
+          "en": "Give him clear landmarks and distances, not just the street name.",
+          "fa": "نشانه‌ها و فاصله‌های روشن بده، نه فقط نام خیابان."
+        },
+        "explanation": {
+          "en": "Not just + noun means 'not only'. It adds that something more is needed.",
+          "fa": "Not just + اسم یعنی «نه فقط» و می‌گوید چیز بیشتری لازم است."
+        },
+        "example": {
+          "text": "Do not worry, give him clear landmarks and distances, not just the street name.",
+          "translation": {
+            "en": "Do not worry, give him clear landmarks and distances, not just the street name.",
+            "fa": "نگران نباشید، نشانه‌ها و فاصله‌های روشن به او بدهید، نه فقط نام خیابان."
+          }
+        },
+        "takeaway": {
+          "en": "Use '…, not just …' to correct a weak approach.",
+          "fa": "برای اصلاح یک روش ناکافی از …, not just … استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Not just",
+              "fa": "not just"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "give him clear landmarks and distances , not just the street name"
+                },
+                {
+                  "en": "imperative + noun , not just + noun",
+                  "fa": "… بده ، نه فقط …"
+                },
+                {
+                  "en": "Advise",
+                  "fa": "توصیه"
+                }
+              ],
+              [
+                {
+                  "text": "do not worry"
+                },
+                {
+                  "en": "Do not + verb",
+                  "fa": "… نکن"
+                },
+                {
+                  "en": "Calm",
+                  "fa": "آرام کردن"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tell-object-to",
+        "title": {
+          "en": "I am telling him to look for the big supermarket.",
+          "fa": "به او می‌گویم دنبال سوپرمارکت بزرگ بگردد."
+        },
+        "explanation": {
+          "en": "Tell + person + to + verb gives an instruction in reported form. The present continuous shows it is happening now.",
+          "fa": "Tell + شخص + to + فعل دستوری را به شکل غیرمستقیم می‌گوید و حال استمراری نشان می‌دهد الان در جریان است."
+        },
+        "example": {
+          "text": "I am telling him to look for the big supermarket at the corner, then turn into the second street.",
+          "translation": {
+            "en": "I am telling him to look for the big supermarket at the corner, then turn into the second street.",
+            "fa": "به او می‌گویم دنبال سوپرمارکت بزرگ سر نبش بگردد، بعد به خیابان دوم بپیچد."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'I am telling him to …' when you pass on instructions.",
+          "fa": "برای انتقال دستور از I am telling him to … استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Tell + object + to",
+              "fa": "tell + مفعول + to"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "i am telling him to look for the big supermarket at the corner"
+                },
+                {
+                  "en": "I am telling + him + to + verb",
+                  "fa": "به او می‌گویم …"
+                },
+                {
+                  "en": "Pass on instructions",
+                  "fa": "انتقال دستور"
+                }
+              ],
+              [
+                {
+                  "text": "then turn into the second street"
+                },
+                {
+                  "en": "then turn into + the + ordinal + street",
+                  "fa": "بعد به خیابان … بپیچد"
+                },
+                {
+                  "en": "Next step",
+                  "fa": "قدم بعد"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "in-case",
+        "title": {
+          "en": "Give him your phone number again in case he needs to call.",
+          "fa": "شماره‌ات را دوباره به او بده، اگر لازم شد تماس بگیرد."
+        },
+        "explanation": {
+          "en": "In case + present simple means 'because it might happen'. It is not the same as if.",
+          "fa": "In case + حال ساده یعنی «چون ممکن است رخ دهد» و با if یکی نیست."
+        },
+        "example": {
+          "text": "That is very clear, and give him your phone number again in case he needs to call.",
+          "translation": {
+            "en": "That is very clear, and give him your phone number again in case he needs to call.",
+            "fa": "خیلی روشن است، و شماره‌تان را دوباره به او بدهید محض اینکه لازم شد تماس بگیرد."
+          }
+        },
+        "takeaway": {
+          "en": "Use '… in case + present' to explain a precaution.",
+          "fa": "برای توضیح یک اقدام احتیاطی از … in case + حال ساده استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "In case vs if",
+              "fa": "in case در برابر if"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "give him your phone number again in case he needs to call"
+                },
+                {
+                  "en": "imperative + in case + present",
+                  "fa": "… محض اینکه …"
+                },
+                {
+                  "en": "Precaution",
+                  "fa": "احتیاط"
+                }
+              ],
+              [
+                {
+                  "text": "i have already given it"
+                },
+                {
+                  "en": "I have already + past participle",
+                  "fa": "قبلاً … ام"
+                },
+                {
+                  "en": "Already done",
+                  "fa": "انجام‌شده"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "waiting-for-to",
+        "title": {
+          "en": "I am waiting for him to arrive within ten minutes.",
+          "fa": "منتظرم ظرف ده دقیقه برسد."
+        },
+        "explanation": {
+          "en": "Wait for + person + to + verb says what you expect someone to do.",
+          "fa": "Wait for + شخص + to + فعل می‌گوید انتظار داری کسی چه کاری بکند."
+        },
+        "example": {
+          "text": "I have already given it, and I am waiting for him to arrive within ten minutes.",
+          "translation": {
+            "en": "I have already given it, and I am waiting for him to arrive within ten minutes.",
+            "fa": "قبلاً داده‌ام و منتظرم ظرف ده دقیقه برسد."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'I am waiting for … to …' for expected arrivals.",
+          "fa": "برای انتظار رسیدن کسی از I am waiting for … to … استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Wait for + object + to",
+              "fa": "wait for + مفعول + to"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "i am waiting for him to arrive within ten minutes"
+                },
+                {
+                  "en": "I am waiting for + him + to + verb + within + time",
+                  "fa": "منتظرم … ظرف … …"
+                },
+                {
+                  "en": "Expectation",
+                  "fa": "انتظار"
+                }
+              ],
+              [
+                {
+                  "text": "stay near the door , so he can see you when he arrives"
+                },
+                {
+                  "en": "imperative , so he can + verb + when + present",
+                  "fa": "… تا وقتی رسید … ببیند"
+                },
+                {
+                  "en": "Purpose",
+                  "fa": "هدف"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "being-solved",
+        "title": {
+          "en": "I am glad the problem is being solved step by step.",
+          "fa": "خوشحالم که مشکل قدم‌به‌قدم دارد حل می‌شود."
+        },
+        "explanation": {
+          "en": "Is being + past participle is the present continuous passive. Step by step means gradually.",
+          "fa": "Is being + اسم مفعول مجهول حال استمراری است و step by step یعنی قدم‌به‌قدم."
+        },
+        "example": {
+          "text": "Thank you, I am glad the problem is being solved step by step.",
+          "translation": {
+            "en": "Thank you, I am glad the problem is being solved step by step.",
+            "fa": "ممنون، خوشحالم که مشکل قدم‌به‌قدم دارد حل می‌شود."
+          }
+        },
+        "takeaway": {
+          "en": "Use '… is being solved/handled' for problems in progress.",
+          "fa": "برای مشکلات در حال حل از … is being solved/handled استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Present continuous passive",
+              "fa": "مجهول حال استمراری"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "i am glad the problem is being solved step by step"
+                },
+                {
+                  "en": "noun + is being + past participle + step by step",
+                  "fa": "… قدم‌به‌قدم دارد … می‌شود"
+                },
+                {
+                  "en": "Progress",
+                  "fa": "پیشرفت"
+                }
+              ],
+              [
+                {
+                  "text": "a clear description is the key to reaching any address quickly"
+                },
+                {
+                  "en": "noun + is the key to + verb-ing",
+                  "fa": "… کلید … است"
+                },
+                {
+                  "en": "Conclude",
+                  "fa": "نتیجه‌گیری"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "delivery-driver",
+        "text": "delivery driver",
+        "pronunciation": {
+          "faReading": "دیلیوِری دِرایوِر",
+          "ipa": "/dɪˈlɪvəri ˈdraɪvər/"
+        },
+        "meaning": {
+          "en": "a person who brings orders",
+          "fa": "پیک"
+        },
+        "context": {
+          "en": "Who could not find the address.",
+          "fa": "کسی که نشانی را پیدا نکرد."
+        },
+        "example": {
+          "text": "The delivery driver called and said he could not find the address, I need to guide him.",
+          "translation": {
+            "en": "The delivery driver called and said he could not find the address, I need to guide him.",
+            "fa": "پیک زنگ زد و گفت نشانی را پیدا نمی‌کند، باید راهنمایی‌اش کنم."
+          }
+        }
+      },
+      {
+        "id": "landmarks-and-distances",
+        "text": "landmarks and distances",
+        "pronunciation": {
+          "faReading": "لَندمارکس اَند دیستِنسیز",
+          "ipa": "/ˈlændmɑːrks ənd ˈdɪstənsɪz/"
+        },
+        "meaning": {
+          "en": "easy-to-see places and how far they are",
+          "fa": "نشانه‌ها و فاصله‌ها"
+        },
+        "context": {
+          "en": "The agent's main advice.",
+          "fa": "توصیهٔ اصلی کارشناس."
+        },
+        "example": {
+          "text": "Do not worry, give him clear landmarks and distances, not just the street name.",
+          "translation": {
+            "en": "Do not worry, give him clear landmarks and distances, not just the street name.",
+            "fa": "نگران نباشید، نشانه‌ها و فاصله‌های روشن به او بدهید، نه فقط نام خیابان."
+          }
+        }
+      },
+      {
+        "id": "turn-into-the-second-street",
+        "text": "turn into the second street",
+        "pronunciation": {
+          "faReading": "تِرن اینتو ذِ سِکِند اِستریت",
+          "ipa": "/tɜːrn ˈɪntuː ðə ˈsekənd striːt/"
+        },
+        "meaning": {
+          "en": "take the second street",
+          "fa": "به خیابان دوم بپیچید"
+        },
+        "context": {
+          "en": "Part of Elham's directions.",
+          "fa": "بخشی از راهنمایی الهام."
+        },
+        "example": {
+          "text": "I am telling him to look for the big supermarket at the corner, then turn into the second street.",
+          "translation": {
+            "en": "I am telling him to look for the big supermarket at the corner, then turn into the second street.",
+            "fa": "به او می‌گویم دنبال سوپرمارکت بزرگ سر نبش بگردد، بعد به خیابان دوم بپیچد."
+          }
+        }
+      },
+      {
+        "id": "potted-plant",
+        "text": "potted plant",
+        "pronunciation": {
+          "faReading": "پاتید پلَنت",
+          "ipa": "/ˈpɑːtɪd plænt/"
+        },
+        "meaning": {
+          "en": "a plant in a pot",
+          "fa": "گلدان گیاه"
+        },
+        "context": {
+          "en": "Next to the red door.",
+          "fa": "کنار در قرمز."
+        },
+        "example": {
+          "text": "And the apartment is on the ground floor, with a red door and a potted plant next to it.",
+          "translation": {
+            "en": "And the apartment is on the ground floor, with a red door and a potted plant next to it.",
+            "fa": "و واحد در طبقهٔ همکف است، با در قرمز و یک گلدان کنارش."
+          }
+        }
+      },
+      {
+        "id": "watch-for-the-van",
+        "text": "watch for the van",
+        "pronunciation": {
+          "faReading": "واچ فُر ذِ وَن",
+          "ipa": "/wɑːtʃ fɔːr ðə væn/"
+        },
+        "meaning": {
+          "en": "look carefully for the van",
+          "fa": "مراقب رسیدن ون باشم"
+        },
+        "context": {
+          "en": "What Elham will do at the entrance.",
+          "fa": "کار الهام کنار ورودی."
+        },
+        "example": {
+          "text": "That is a good idea, I will stand at the entrance and watch for the van.",
+          "translation": {
+            "en": "That is a good idea, I will stand at the entrance and watch for the van.",
+            "fa": "فکر خوبی است، کنار ورودی می‌ایستم و مراقب رسیدن ون هستم."
+          }
+        }
+      },
+      {
+        "id": "step-by-step",
+        "text": "step by step",
+        "pronunciation": {
+          "faReading": "اِستِپ بای اِستِپ",
+          "ipa": "/step baɪ step/"
+        },
+        "meaning": {
+          "en": "gradually, one stage at a time",
+          "fa": "قدم‌به‌قدم"
+        },
+        "context": {
+          "en": "How the problem is solved.",
+          "fa": "روش حل مشکل."
+        },
+        "example": {
+          "text": "Thank you, I am glad the problem is being solved step by step.",
+          "translation": {
+            "en": "Thank you, I am glad the problem is being solved step by step.",
+            "fa": "ممنون، خوشحالم که مشکل قدم‌به‌قدم دارد حل می‌شود."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "gist-problem",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "What is the situation?",
+          "fa": "وضعیت چیست؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "a delivery driver cannot find Elham's address",
+              "fa": "پیکی نشانی الهام را پیدا نمی‌کند"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Elham is lost in the city",
+              "fa": "الهام در شهر گم شده"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Elham's order is late because of traffic",
+              "fa": "سفارش الهام به‌خاطر ترافیک دیر شده"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "the agent cannot find Elham",
+              "fa": "کارشناس الهام را پیدا نمی‌کند"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "The delivery driver called and said he could not find the address.",
+          "fa": "پیک زنگ زد و گفت نشانی را پیدا نمی‌کند."
+        },
+        "evidenceTurnIds": [
+          "t01"
+        ]
+      },
+      {
+        "id": "detail-first",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "What is the first landmark Elham gives?",
+          "fa": "اولین نشانه‌ای که الهام می‌دهد چیست؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "the big supermarket at the corner",
+              "fa": "سوپرمارکت بزرگ سر نبش"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "a park",
+              "fa": "پارک"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "a gas station",
+              "fa": "پمپ بنزین"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "a school",
+              "fa": "مدرسه"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "I am telling him to look for the big supermarket at the corner.",
+          "fa": "به او می‌گویم دنبال سوپرمارکت بزرگ سر نبش بگردد."
+        },
+        "evidenceTurnIds": [
+          "t03"
+        ]
+      },
+      {
+        "id": "detail-building",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "What does the building look like?",
+          "fa": "ساختمان چه شکلی است؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "gray with a green roof, two floors high",
+              "fa": "خاکستری با سقف سبز، دوطبقه"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "white with a red roof",
+              "fa": "سفید با سقف قرمز"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "a tall glass tower",
+              "fa": "برج شیشه‌ای بلند"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "a blue house",
+              "fa": "خانهٔ آبی"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "The building is a gray one with a green roof, two floors high.",
+          "fa": "ساختمان خاکستری با سقف سبز و دو طبقه است."
+        },
+        "evidenceTurnIds": [
+          "t04"
+        ]
+      },
+      {
+        "id": "detail-apartment",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "How can the driver recognize the apartment?",
+          "fa": "پیک چطور واحد را می‌شناسد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "ground floor, red door, potted plant next to it",
+              "fa": "طبقهٔ همکف، در قرمز، گلدان کنارش"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "top floor, blue door",
+              "fa": "طبقهٔ آخر، در آبی"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "a number on the gate",
+              "fa": "پلاک روی دروازه"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "a green sign",
+              "fa": "تابلوی سبز"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "The apartment is on the ground floor, with a red door and a potted plant next to it.",
+          "fa": "واحد در طبقهٔ همکف است، با در قرمز و گلدانی کنارش."
+        },
+        "evidenceTurnIds": [
+          "t05"
+        ]
+      },
+      {
+        "id": "detail-wait",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "Where will Elham wait?",
+          "fa": "الهام کجا منتظر می‌ماند؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "at the entrance",
+              "fa": "کنار ورودی"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "inside her apartment",
+              "fa": "داخل آپارتمانش"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "at the supermarket",
+              "fa": "در سوپرمارکت"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "at the agent's office",
+              "fa": "در دفتر کارشناس"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "Stay near the door. — I will stand at the entrance and watch for the van.",
+          "fa": "نزدیک در بمان. — کنار ورودی می‌ایستم و مراقب ون هستم."
+        },
+        "evidenceTurnIds": [
+          "t08",
+          "t09"
+        ]
+      },
+      {
+        "id": "review-lesson",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "What is the main lesson of this conversation?",
+          "fa": "درس اصلی این گفت‌وگو چیست؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "a clear description is the key to reaching an address",
+              "fa": "توصیف روشن کلید رسیدن به نشانی است"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "always use GPS",
+              "fa": "همیشه از جی‌پی‌اس استفاده کن"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "never order deliveries",
+              "fa": "هرگز سفارش ارسالی نده"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "only give the street name",
+              "fa": "فقط نام خیابان را بده"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "A clear description is the key to reaching any address quickly.",
+          "fa": "توصیف روشن کلید رسیدن سریع به هر نشانی است."
+        },
+        "evidenceTurnIds": [
+          "t12"
+        ]
+      }
+    ]
+  }
+}

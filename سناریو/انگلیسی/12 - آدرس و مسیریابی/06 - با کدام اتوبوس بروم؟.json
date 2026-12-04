@@ -1,0 +1,4356 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "en-t12-s06",
+  "categoryId": "directions-and-addresses",
+  "targetLanguage": "en",
+  "locale": "en-US",
+  "level": "A2",
+  "title": {
+    "fa": "با کدام اتوبوس بروم؟",
+    "en": "Which Bus Should I Take?"
+  },
+  "objective": {
+    "fa": "پرسیدن مسیر با وسایل نقلیه عمومی",
+    "en": "Ask which bus goes to the central square, how often it runs and how to pay."
+  },
+  "speakers": [
+    {
+      "id": "arman",
+      "name": "Arman",
+      "gender": "man"
+    },
+    {
+      "id": "local",
+      "name": "Local",
+      "gender": "woman"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "arman",
+      "text": "Which bus should I take to reach the central square, do you know?",
+      "translation": {
+        "en": "Which bus should I take to reach the central square, do you know?",
+        "fa": "برای رسیدن به میدان مرکزی کدام اتوبوس را سوار شوم؟ می‌دانید؟"
+      },
+      "tokens": [
+        {
+          "surface": "Which",
+          "gloss": {
+            "fa": "کدام",
+            "en": "which one"
+          }
+        },
+        {
+          "surface": "bus",
+          "gloss": {
+            "fa": "اتوبوس",
+            "en": "a large public road vehicle"
+          }
+        },
+        {
+          "surface": "should",
+          "gloss": {
+            "fa": "باید",
+            "en": "advice word"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "take",
+          "gloss": {
+            "fa": "بردن؛ سوار شدن؛ طول کشیدن",
+            "en": "carry someone; use (a line); need (time)"
+          }
+        },
+        {
+          "surface": "to",
+          "gloss": {
+            "fa": "به",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "reach",
+          "gloss": {
+            "fa": "رسیدن به",
+            "en": "arrive at"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "central",
+          "gloss": {
+            "fa": "مرکزی",
+            "en": "in the center"
+          }
+        },
+        {
+          "surface": "square,",
+          "gloss": {
+            "fa": "میدان",
+            "en": "an open area in a town"
+          }
+        },
+        {
+          "surface": "do",
+          "gloss": {
+            "fa": "انجام دادن",
+            "en": "perform an action"
+          }
+        },
+        {
+          "surface": "you",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "know?",
+          "gloss": {
+            "fa": "دانستن",
+            "en": "have in mind"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "local",
+      "text": "You need bus number twenty three, it stops at the stop right here on this corner.",
+      "translation": {
+        "en": "You need bus number twenty three, it stops at the stop right here on this corner.",
+        "fa": "اتوبوس شمارهٔ بیست‌وسه را لازم دارید، در ایستگاه همین‌جا سر این نبش می‌ایستد."
+      },
+      "tokens": [
+        {
+          "surface": "You",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "need",
+          "gloss": {
+            "fa": "لازم داشتن",
+            "en": "must have"
+          }
+        },
+        {
+          "surface": "bus",
+          "gloss": {
+            "fa": "اتوبوس",
+            "en": "a large public road vehicle"
+          }
+        },
+        {
+          "surface": "number",
+          "gloss": {
+            "fa": "شماره",
+            "en": "a code made of figures"
+          }
+        },
+        {
+          "surface": "twenty",
+          "gloss": {
+            "fa": "بیست",
+            "en": "the number 20"
+          }
+        },
+        {
+          "surface": "three,",
+          "gloss": {
+            "fa": "سه",
+            "en": "the number 3"
+          }
+        },
+        {
+          "surface": "it",
+          "gloss": {
+            "fa": "آن",
+            "en": "a thing"
+          }
+        },
+        {
+          "surface": "stops",
+          "gloss": {
+            "fa": "توقف می‌کند",
+            "en": "comes to a stop"
+          }
+        },
+        {
+          "surface": "at",
+          "gloss": {
+            "fa": "در",
+            "en": "in a place"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "stop",
+          "gloss": {
+            "fa": "ایستگاه",
+            "en": "a place where buses stop"
+          }
+        },
+        {
+          "surface": "right",
+          "gloss": {
+            "fa": "راست؛ درست؛ مناسب",
+            "en": "the side opposite left; correct; suitable"
+          }
+        },
+        {
+          "surface": "here",
+          "gloss": {
+            "fa": "اینجا",
+            "en": "in this place"
+          }
+        },
+        {
+          "surface": "on",
+          "gloss": {
+            "fa": "روی",
+            "en": "touching the top"
+          }
+        },
+        {
+          "surface": "this",
+          "gloss": {
+            "fa": "این",
+            "en": "the one here"
+          }
+        },
+        {
+          "surface": "corner.",
+          "gloss": {
+            "fa": "گوشه",
+            "en": "corner; where two sides meet"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "arman",
+      "text": "Does this bus go directly to the central square, or do I need to change buses?",
+      "translation": {
+        "en": "Does this bus go directly to the central square, or do I need to change buses?",
+        "fa": "این اتوبوس مستقیم به میدان مرکزی می‌رود یا باید اتوبوس عوض کنم؟"
+      },
+      "tokens": [
+        {
+          "surface": "Does",
+          "gloss": {
+            "fa": "انجام می‌دهد",
+            "en": "performs (he/she/it)"
+          }
+        },
+        {
+          "surface": "this",
+          "gloss": {
+            "fa": "این",
+            "en": "the one here"
+          }
+        },
+        {
+          "surface": "bus",
+          "gloss": {
+            "fa": "اتوبوس",
+            "en": "a large public road vehicle"
+          }
+        },
+        {
+          "surface": "go",
+          "gloss": {
+            "fa": "رفتن",
+            "en": "move away"
+          }
+        },
+        {
+          "surface": "directly",
+          "gloss": {
+            "fa": "مستقیماً",
+            "en": "with nothing in between"
+          }
+        },
+        {
+          "surface": "to",
+          "gloss": {
+            "fa": "به",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "central",
+          "gloss": {
+            "fa": "مرکزی",
+            "en": "in the center"
+          }
+        },
+        {
+          "surface": "square,",
+          "gloss": {
+            "fa": "میدان",
+            "en": "an open area in a town"
+          }
+        },
+        {
+          "surface": "or",
+          "gloss": {
+            "fa": "یا",
+            "en": "one of two"
+          }
+        },
+        {
+          "surface": "do",
+          "gloss": {
+            "fa": "انجام دادن",
+            "en": "perform an action"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "need",
+          "gloss": {
+            "fa": "لازم داشتن",
+            "en": "must have"
+          }
+        },
+        {
+          "surface": "to",
+          "gloss": {
+            "fa": "به",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "change",
+          "gloss": {
+            "fa": "عوض کردن",
+            "en": "move from one to another"
+          }
+        },
+        {
+          "surface": "buses?",
+          "gloss": {
+            "fa": "اتوبوس‌ها",
+            "en": "more than one bus"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "local",
+      "text": "It goes directly, no need to change, it passes through the central square on its route.",
+      "translation": {
+        "en": "It goes directly, no need to change, it passes through the central square on its route.",
+        "fa": "مستقیم می‌رود، نیازی به تعویض نیست، در مسیرش از میدان مرکزی می‌گذرد."
+      },
+      "tokens": [
+        {
+          "surface": "It",
+          "gloss": {
+            "fa": "آن",
+            "en": "a thing"
+          }
+        },
+        {
+          "surface": "goes",
+          "gloss": {
+            "fa": "می‌رود",
+            "en": "moves away"
+          }
+        },
+        {
+          "surface": "directly,",
+          "gloss": {
+            "fa": "مستقیماً",
+            "en": "with nothing in between"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه",
+            "en": "not any"
+          }
+        },
+        {
+          "surface": "need",
+          "gloss": {
+            "fa": "لازم داشتن",
+            "en": "must have"
+          }
+        },
+        {
+          "surface": "to",
+          "gloss": {
+            "fa": "به",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "change,",
+          "gloss": {
+            "fa": "عوض کردن",
+            "en": "move from one to another"
+          }
+        },
+        {
+          "surface": "it",
+          "gloss": {
+            "fa": "آن",
+            "en": "a thing"
+          }
+        },
+        {
+          "surface": "passes",
+          "gloss": {
+            "fa": "می‌گذرد",
+            "en": "goes through"
+          }
+        },
+        {
+          "surface": "through",
+          "gloss": {
+            "fa": "از طریق",
+            "en": "by means of"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "central",
+          "gloss": {
+            "fa": "مرکزی",
+            "en": "in the center"
+          }
+        },
+        {
+          "surface": "square",
+          "gloss": {
+            "fa": "میدان",
+            "en": "an open area in a town"
+          }
+        },
+        {
+          "surface": "on",
+          "gloss": {
+            "fa": "روی",
+            "en": "touching the top"
+          }
+        },
+        {
+          "surface": "its",
+          "gloss": {
+            "fa": "مال آن",
+            "en": "belonging to it"
+          }
+        },
+        {
+          "surface": "route.",
+          "gloss": {
+            "fa": "مسیر",
+            "en": "the way you travel"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "arman",
+      "text": "How often does the bus come, and how long is the ride to the square?",
+      "translation": {
+        "en": "How often does the bus come, and how long is the ride to the square?",
+        "fa": "اتوبوس هر چند وقت یک‌بار می‌آید و مسیر تا میدان چقدر طول می‌کشد؟"
+      },
+      "tokens": [
+        {
+          "surface": "How",
+          "gloss": {
+            "fa": "چقدر، چطور",
+            "en": "in what way"
+          }
+        },
+        {
+          "surface": "often",
+          "gloss": {
+            "fa": "اغلب",
+            "en": "many times"
+          }
+        },
+        {
+          "surface": "does",
+          "gloss": {
+            "fa": "انجام می‌دهد",
+            "en": "performs (he/she/it)"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "bus",
+          "gloss": {
+            "fa": "اتوبوس",
+            "en": "a large public road vehicle"
+          }
+        },
+        {
+          "surface": "come,",
+          "gloss": {
+            "fa": "آمدن",
+            "en": "move here"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "how",
+          "gloss": {
+            "fa": "چقدر، چطور",
+            "en": "in what way"
+          }
+        },
+        {
+          "surface": "long",
+          "gloss": {
+            "fa": "طولانی",
+            "en": "not short"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "ride",
+          "gloss": {
+            "fa": "مسیر (با اتوبوس)",
+            "en": "a trip in a vehicle"
+          }
+        },
+        {
+          "surface": "to",
+          "gloss": {
+            "fa": "به",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "square?",
+          "gloss": {
+            "fa": "میدان",
+            "en": "an open area in a town"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "local",
+      "text": "The bus comes every ten minutes, and the ride to the square is about twenty minutes.",
+      "translation": {
+        "en": "The bus comes every ten minutes, and the ride to the square is about twenty minutes.",
+        "fa": "اتوبوس هر ده دقیقه می‌آید و مسیر تا میدان حدود بیست دقیقه است."
+      },
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "bus",
+          "gloss": {
+            "fa": "اتوبوس",
+            "en": "a large public road vehicle"
+          }
+        },
+        {
+          "surface": "comes",
+          "gloss": {
+            "fa": "می‌آید",
+            "en": "moves here"
+          }
+        },
+        {
+          "surface": "every",
+          "gloss": {
+            "fa": "هر",
+            "en": "each one"
+          }
+        },
+        {
+          "surface": "ten",
+          "gloss": {
+            "fa": "ده",
+            "en": "the number 10"
+          }
+        },
+        {
+          "surface": "minutes,",
+          "gloss": {
+            "fa": "دقیقه‌ها",
+            "en": "units of 60 seconds"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "ride",
+          "gloss": {
+            "fa": "مسیر (با اتوبوس)",
+            "en": "a trip in a vehicle"
+          }
+        },
+        {
+          "surface": "to",
+          "gloss": {
+            "fa": "به",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "square",
+          "gloss": {
+            "fa": "میدان",
+            "en": "an open area in a town"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "about",
+          "gloss": {
+            "fa": "دربارهٔ",
+            "en": "on the subject of"
+          }
+        },
+        {
+          "surface": "twenty",
+          "gloss": {
+            "fa": "بیست",
+            "en": "the number 20"
+          }
+        },
+        {
+          "surface": "minutes.",
+          "gloss": {
+            "fa": "دقیقه‌ها",
+            "en": "units of 60 seconds"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "arman",
+      "text": "Is there a single ticket, or do I need to buy the ticket from the driver?",
+      "translation": {
+        "en": "Is there a single ticket, or do I need to buy the ticket from the driver?",
+        "fa": "بلیت تک‌سفره هست یا باید بلیت را از راننده بخرم؟"
+      },
+      "tokens": [
+        {
+          "surface": "Is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "there",
+          "gloss": {
+            "fa": "آنجا",
+            "en": "in that place"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "یک",
+            "en": "one; any"
+          }
+        },
+        {
+          "surface": "single",
+          "gloss": {
+            "fa": "تکی؛ یک‌سفره",
+            "en": "for one trip only"
+          }
+        },
+        {
+          "surface": "ticket,",
+          "gloss": {
+            "fa": "بلیت",
+            "en": "a paper or card to travel"
+          }
+        },
+        {
+          "surface": "or",
+          "gloss": {
+            "fa": "یا",
+            "en": "one of two"
+          }
+        },
+        {
+          "surface": "do",
+          "gloss": {
+            "fa": "انجام دادن",
+            "en": "perform an action"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "need",
+          "gloss": {
+            "fa": "لازم داشتن",
+            "en": "must have"
+          }
+        },
+        {
+          "surface": "to",
+          "gloss": {
+            "fa": "به",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "buy",
+          "gloss": {
+            "fa": "خریدن",
+            "en": "get with money"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "ticket",
+          "gloss": {
+            "fa": "بلیت",
+            "en": "a paper or card to travel"
+          }
+        },
+        {
+          "surface": "from",
+          "gloss": {
+            "fa": "از",
+            "en": "starting at"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "driver?",
+          "gloss": {
+            "fa": "راننده",
+            "en": "a person who drives"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "local",
+      "text": "You can buy the ticket from the driver, or use the rechargeable card at the machine.",
+      "translation": {
+        "en": "You can buy the ticket from the driver, or use the rechargeable card at the machine.",
+        "fa": "می‌توانید بلیت را از راننده بخرید یا از کارت قابل شارژ در دستگاه استفاده کنید."
+      },
+      "tokens": [
+        {
+          "surface": "You",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "can",
+          "gloss": {
+            "fa": "می‌توانم",
+            "en": "be able"
+          }
+        },
+        {
+          "surface": "buy",
+          "gloss": {
+            "fa": "خریدن",
+            "en": "get with money"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "ticket",
+          "gloss": {
+            "fa": "بلیت",
+            "en": "a paper or card to travel"
+          }
+        },
+        {
+          "surface": "from",
+          "gloss": {
+            "fa": "از",
+            "en": "starting at"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "driver,",
+          "gloss": {
+            "fa": "راننده",
+            "en": "a person who drives"
+          }
+        },
+        {
+          "surface": "or",
+          "gloss": {
+            "fa": "یا",
+            "en": "one of two"
+          }
+        },
+        {
+          "surface": "use",
+          "gloss": {
+            "fa": "استفاده کردن؛ استفاده",
+            "en": "do something with"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "rechargeable",
+          "gloss": {
+            "fa": "قابل شارژ",
+            "en": "can be filled again"
+          }
+        },
+        {
+          "surface": "card",
+          "gloss": {
+            "fa": "کارت",
+            "en": "card; a payment card"
+          }
+        },
+        {
+          "surface": "at",
+          "gloss": {
+            "fa": "در",
+            "en": "in a place"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "machine.",
+          "gloss": {
+            "fa": "دستگاه",
+            "en": "an automatic device (ticket machine)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "arman",
+      "text": "That is convenient, and where should I stand to wait for the bus?",
+      "translation": {
+        "en": "That is convenient, and where should I stand to wait for the bus?",
+        "fa": "راحت است، برای منتظر ماندن اتوبوس کجا بایستم؟"
+      },
+      "tokens": [
+        {
+          "surface": "That",
+          "gloss": {
+            "fa": "که؛ آن",
+            "en": "the one mentioned"
+          }
+        },
+        {
+          "surface": "is",
+          "gloss": {
+            "fa": "است",
+            "en": "he/she/it is"
+          }
+        },
+        {
+          "surface": "convenient,",
+          "gloss": {
+            "fa": "راحت؛ مناسب",
+            "en": "easy and useful"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "where",
+          "gloss": {
+            "fa": "کجا",
+            "en": "where; at what place"
+          }
+        },
+        {
+          "surface": "should",
+          "gloss": {
+            "fa": "باید",
+            "en": "advice word"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "stand",
+          "gloss": {
+            "fa": "ایستادن",
+            "en": "be on your feet"
+          }
+        },
+        {
+          "surface": "to",
+          "gloss": {
+            "fa": "به",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "wait",
+          "gloss": {
+            "fa": "صبر کردن",
+            "en": "stay until"
+          }
+        },
+        {
+          "surface": "for",
+          "gloss": {
+            "fa": "برای",
+            "en": "intended for"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "bus?",
+          "gloss": {
+            "fa": "اتوبوس",
+            "en": "a large public road vehicle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "local",
+      "text": "Stand at the bus stop sign, on this corner, the bus stops right in front of you.",
+      "translation": {
+        "en": "Stand at the bus stop sign, on this corner, the bus stops right in front of you.",
+        "fa": "کنار تابلوی ایستگاه اتوبوس، سر همین نبش بایستید، اتوبوس درست جلوی شما می‌ایستد."
+      },
+      "tokens": [
+        {
+          "surface": "Stand",
+          "gloss": {
+            "fa": "ایستادن",
+            "en": "be on your feet"
+          }
+        },
+        {
+          "surface": "at",
+          "gloss": {
+            "fa": "در",
+            "en": "in a place"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "bus",
+          "gloss": {
+            "fa": "اتوبوس",
+            "en": "a large public road vehicle"
+          }
+        },
+        {
+          "surface": "stop",
+          "gloss": {
+            "fa": "ایستگاه",
+            "en": "a place where buses stop"
+          }
+        },
+        {
+          "surface": "sign,",
+          "gloss": {
+            "fa": "تابلو؛ نشانه",
+            "en": "a board with information; something that shows"
+          }
+        },
+        {
+          "surface": "on",
+          "gloss": {
+            "fa": "روی",
+            "en": "touching the top"
+          }
+        },
+        {
+          "surface": "this",
+          "gloss": {
+            "fa": "این",
+            "en": "the one here"
+          }
+        },
+        {
+          "surface": "corner,",
+          "gloss": {
+            "fa": "گوشه",
+            "en": "corner; where two sides meet"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "bus",
+          "gloss": {
+            "fa": "اتوبوس",
+            "en": "a large public road vehicle"
+          }
+        },
+        {
+          "surface": "stops",
+          "gloss": {
+            "fa": "توقف می‌کند",
+            "en": "comes to a stop"
+          }
+        },
+        {
+          "surface": "right",
+          "gloss": {
+            "fa": "راست؛ درست؛ مناسب",
+            "en": "the side opposite left; correct; suitable"
+          }
+        },
+        {
+          "surface": "in",
+          "gloss": {
+            "fa": "در",
+            "en": "inside"
+          }
+        },
+        {
+          "surface": "front",
+          "gloss": {
+            "fa": "جلو",
+            "en": "front; the forward part"
+          }
+        },
+        {
+          "surface": "of",
+          "gloss": {
+            "fa": "از",
+            "en": "belonging to; part of"
+          }
+        },
+        {
+          "surface": "you.",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "speakerId": "arman",
+      "text": "I understand, and does the bus run late in the evening as well?",
+      "translation": {
+        "en": "I understand, and does the bus run late in the evening as well?",
+        "fa": "متوجه شدم، اتوبوس عصرها تا دیروقت هم کار می‌کند؟"
+      },
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "understand,",
+          "gloss": {
+            "fa": "می‌فهمم",
+            "en": "know why"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "does",
+          "gloss": {
+            "fa": "انجام می‌دهد",
+            "en": "performs (he/she/it)"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "bus",
+          "gloss": {
+            "fa": "اتوبوس",
+            "en": "a large public road vehicle"
+          }
+        },
+        {
+          "surface": "run",
+          "gloss": {
+            "fa": "کار کردن (سرویس‌دهی)",
+            "en": "operate on a route"
+          }
+        },
+        {
+          "surface": "late",
+          "gloss": {
+            "fa": "دیر",
+            "en": "after the expected time"
+          }
+        },
+        {
+          "surface": "in",
+          "gloss": {
+            "fa": "در",
+            "en": "inside"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "evening",
+          "gloss": {
+            "fa": "عصر",
+            "en": "late part of the day"
+          }
+        },
+        {
+          "surface": "as",
+          "gloss": {
+            "fa": "همان‌طور که",
+            "en": "in the way that"
+          }
+        },
+        {
+          "surface": "well?",
+          "gloss": {
+            "fa": "خوب",
+            "en": "in a good way"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "speakerId": "local",
+      "text": "Yes, it runs until eleven at night, so you have plenty of time for the return trip.",
+      "translation": {
+        "en": "Yes, it runs until eleven at night, so you have plenty of time for the return trip.",
+        "fa": "بله، تا یازده شب کار می‌کند، پس برای برگشت وقت زیادی دارید."
+      },
+      "tokens": [
+        {
+          "surface": "Yes,",
+          "gloss": {
+            "fa": "بله",
+            "en": "positive answer"
+          }
+        },
+        {
+          "surface": "it",
+          "gloss": {
+            "fa": "آن",
+            "en": "a thing"
+          }
+        },
+        {
+          "surface": "runs",
+          "gloss": {
+            "fa": "کار می‌کند (سرویس می‌دهد)",
+            "en": "operates"
+          }
+        },
+        {
+          "surface": "until",
+          "gloss": {
+            "fa": "تا وقتی که",
+            "en": "up to the time when"
+          }
+        },
+        {
+          "surface": "eleven",
+          "gloss": {
+            "fa": "یازده",
+            "en": "the number 11"
+          }
+        },
+        {
+          "surface": "at",
+          "gloss": {
+            "fa": "در",
+            "en": "in a place"
+          }
+        },
+        {
+          "surface": "night,",
+          "gloss": {
+            "fa": "شب",
+            "en": "the dark part of the day"
+          }
+        },
+        {
+          "surface": "so",
+          "gloss": {
+            "fa": "پس",
+            "en": "therefore"
+          }
+        },
+        {
+          "surface": "you",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "have",
+          "gloss": {
+            "fa": "داشتن",
+            "en": "own"
+          }
+        },
+        {
+          "surface": "plenty",
+          "gloss": {
+            "fa": "فراوان (plenty of)",
+            "en": "a lot (plenty of)"
+          }
+        },
+        {
+          "surface": "of",
+          "gloss": {
+            "fa": "از",
+            "en": "belonging to; part of"
+          }
+        },
+        {
+          "surface": "time",
+          "gloss": {
+            "fa": "وقت",
+            "en": "hours and minutes"
+          }
+        },
+        {
+          "surface": "for",
+          "gloss": {
+            "fa": "برای",
+            "en": "intended for"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "return",
+          "gloss": {
+            "fa": "برگشت",
+            "en": "the trip back"
+          }
+        },
+        {
+          "surface": "trip.",
+          "gloss": {
+            "fa": "سفر؛ رفتن",
+            "en": "trip; a short journey"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t13",
+      "speakerId": "arman",
+      "text": "Thank you for the complete information, I feel ready to travel now.",
+      "translation": {
+        "en": "Thank you for the complete information, I feel ready to travel now.",
+        "fa": "ممنون بابت اطلاعات کامل، حالا برای سفر آماده‌ام."
+      },
+      "tokens": [
+        {
+          "surface": "Thank",
+          "gloss": {
+            "fa": "تشکر",
+            "en": "say thanks"
+          }
+        },
+        {
+          "surface": "you",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "for",
+          "gloss": {
+            "fa": "برای",
+            "en": "intended for"
+          }
+        },
+        {
+          "surface": "the",
+          "gloss": {
+            "fa": "ذی",
+            "en": "definite article"
+          }
+        },
+        {
+          "surface": "complete",
+          "gloss": {
+            "fa": "کامل؛ انجام‌شده",
+            "en": "finished"
+          }
+        },
+        {
+          "surface": "information,",
+          "gloss": {
+            "fa": "اطلاعات",
+            "en": "facts, details"
+          }
+        },
+        {
+          "surface": "I",
+          "gloss": {
+            "fa": "من",
+            "en": "the speaker"
+          }
+        },
+        {
+          "surface": "feel",
+          "gloss": {
+            "fa": "حس کردن",
+            "en": "touch; sense"
+          }
+        },
+        {
+          "surface": "ready",
+          "gloss": {
+            "fa": "آماده",
+            "en": "set to use"
+          }
+        },
+        {
+          "surface": "to",
+          "gloss": {
+            "fa": "به",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "travel",
+          "gloss": {
+            "fa": "سفر کردن",
+            "en": "go on trips"
+          }
+        },
+        {
+          "surface": "now.",
+          "gloss": {
+            "fa": "الان",
+            "en": "at this time"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t14",
+      "speakerId": "local",
+      "text": "You are welcome, and have a pleasant trip.",
+      "translation": {
+        "en": "You are welcome, and have a pleasant trip.",
+        "fa": "خواهش می‌کنم، سفر خوشی داشته باشید."
+      },
+      "tokens": [
+        {
+          "surface": "You",
+          "gloss": {
+            "fa": "تو/شما",
+            "en": "the listener"
+          }
+        },
+        {
+          "surface": "are",
+          "gloss": {
+            "fa": "هستید/هستند",
+            "en": "you/they are"
+          }
+        },
+        {
+          "surface": "welcome,",
+          "gloss": {
+            "fa": "خواهش می‌کنم",
+            "en": "polite reply to thanks"
+          }
+        },
+        {
+          "surface": "and",
+          "gloss": {
+            "fa": "و",
+            "en": "plus; with"
+          }
+        },
+        {
+          "surface": "have",
+          "gloss": {
+            "fa": "داشتن",
+            "en": "own"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "یک",
+            "en": "one; any"
+          }
+        },
+        {
+          "surface": "pleasant",
+          "gloss": {
+            "fa": "خوشایند",
+            "en": "nice"
+          }
+        },
+        {
+          "surface": "trip.",
+          "gloss": {
+            "fa": "سفر؛ رفتن",
+            "en": "trip; a short journey"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "which",
+        "text": "which",
+        "pronunciation": {
+          "faReading": "ویچ",
+          "ipa": "/wɪtʃ/"
+        },
+        "meaning": {
+          "fa": "کدام",
+          "en": "which one"
+        },
+        "example": {
+          "text": "Which bus should I take to reach the central square, do you know?",
+          "translation": {
+            "en": "Which bus should I take to reach the central square, do you know?",
+            "fa": "برای رسیدن به میدان مرکزی کدام اتوبوس را سوار شوم؟ می‌دانید؟"
+          }
+        }
+      },
+      {
+        "id": "bus",
+        "text": "bus",
+        "pronunciation": {
+          "faReading": "باس",
+          "ipa": "/bʌs/"
+        },
+        "meaning": {
+          "fa": "اتوبوس",
+          "en": "a large public road vehicle"
+        },
+        "example": {
+          "text": "Which bus should I take to reach the central square, do you know?",
+          "translation": {
+            "en": "Which bus should I take to reach the central square, do you know?",
+            "fa": "برای رسیدن به میدان مرکزی کدام اتوبوس را سوار شوم؟ می‌دانید؟"
+          }
+        }
+      },
+      {
+        "id": "should",
+        "text": "should",
+        "pronunciation": {
+          "faReading": "شود",
+          "ipa": "/ʃʊd/"
+        },
+        "meaning": {
+          "fa": "باید",
+          "en": "advice word"
+        },
+        "example": {
+          "text": "Which bus should I take to reach the central square, do you know?",
+          "translation": {
+            "en": "Which bus should I take to reach the central square, do you know?",
+            "fa": "برای رسیدن به میدان مرکزی کدام اتوبوس را سوار شوم؟ می‌دانید؟"
+          }
+        }
+      },
+      {
+        "id": "i",
+        "text": "i",
+        "pronunciation": {
+          "faReading": "آی",
+          "ipa": "/aɪ/"
+        },
+        "meaning": {
+          "fa": "من",
+          "en": "the speaker"
+        },
+        "example": {
+          "text": "Which bus should I take to reach the central square, do you know?",
+          "translation": {
+            "en": "Which bus should I take to reach the central square, do you know?",
+            "fa": "برای رسیدن به میدان مرکزی کدام اتوبوس را سوار شوم؟ می‌دانید؟"
+          }
+        }
+      },
+      {
+        "id": "take",
+        "text": "take",
+        "pronunciation": {
+          "faReading": "تِیک",
+          "ipa": "/teɪk/"
+        },
+        "meaning": {
+          "fa": "بردن؛ سوار شدن؛ طول کشیدن",
+          "en": "carry someone; use (a line); need (time)"
+        },
+        "example": {
+          "text": "Which bus should I take to reach the central square, do you know?",
+          "translation": {
+            "en": "Which bus should I take to reach the central square, do you know?",
+            "fa": "برای رسیدن به میدان مرکزی کدام اتوبوس را سوار شوم؟ می‌دانید؟"
+          }
+        }
+      },
+      {
+        "id": "to",
+        "text": "to",
+        "pronunciation": {
+          "faReading": "تو",
+          "ipa": "/tuː/"
+        },
+        "meaning": {
+          "fa": "به",
+          "en": "toward"
+        },
+        "example": {
+          "text": "Which bus should I take to reach the central square, do you know?",
+          "translation": {
+            "en": "Which bus should I take to reach the central square, do you know?",
+            "fa": "برای رسیدن به میدان مرکزی کدام اتوبوس را سوار شوم؟ می‌دانید؟"
+          }
+        }
+      },
+      {
+        "id": "reach",
+        "text": "reach",
+        "pronunciation": {
+          "faReading": "ریچ",
+          "ipa": "/riːtʃ/"
+        },
+        "meaning": {
+          "fa": "رسیدن به",
+          "en": "arrive at"
+        },
+        "example": {
+          "text": "Which bus should I take to reach the central square, do you know?",
+          "translation": {
+            "en": "Which bus should I take to reach the central square, do you know?",
+            "fa": "برای رسیدن به میدان مرکزی کدام اتوبوس را سوار شوم؟ می‌دانید؟"
+          }
+        }
+      },
+      {
+        "id": "the",
+        "text": "the",
+        "pronunciation": {
+          "faReading": "ذِ",
+          "ipa": "/ðə/"
+        },
+        "meaning": {
+          "fa": "ذی",
+          "en": "definite article"
+        },
+        "example": {
+          "text": "Which bus should I take to reach the central square, do you know?",
+          "translation": {
+            "en": "Which bus should I take to reach the central square, do you know?",
+            "fa": "برای رسیدن به میدان مرکزی کدام اتوبوس را سوار شوم؟ می‌دانید؟"
+          }
+        }
+      },
+      {
+        "id": "central",
+        "text": "central",
+        "pronunciation": {
+          "faReading": "سِنترِل",
+          "ipa": "/ˈsentrəl/"
+        },
+        "meaning": {
+          "fa": "مرکزی",
+          "en": "in the center"
+        },
+        "example": {
+          "text": "Which bus should I take to reach the central square, do you know?",
+          "translation": {
+            "en": "Which bus should I take to reach the central square, do you know?",
+            "fa": "برای رسیدن به میدان مرکزی کدام اتوبوس را سوار شوم؟ می‌دانید؟"
+          }
+        }
+      },
+      {
+        "id": "square",
+        "text": "square",
+        "pronunciation": {
+          "faReading": "اِسکوِر",
+          "ipa": "/skwer/"
+        },
+        "meaning": {
+          "fa": "میدان",
+          "en": "an open area in a town"
+        },
+        "example": {
+          "text": "Which bus should I take to reach the central square, do you know?",
+          "translation": {
+            "en": "Which bus should I take to reach the central square, do you know?",
+            "fa": "برای رسیدن به میدان مرکزی کدام اتوبوس را سوار شوم؟ می‌دانید؟"
+          }
+        }
+      },
+      {
+        "id": "do",
+        "text": "do",
+        "pronunciation": {
+          "faReading": "دو",
+          "ipa": "/duː/"
+        },
+        "meaning": {
+          "fa": "انجام دادن",
+          "en": "perform an action"
+        },
+        "example": {
+          "text": "Which bus should I take to reach the central square, do you know?",
+          "translation": {
+            "en": "Which bus should I take to reach the central square, do you know?",
+            "fa": "برای رسیدن به میدان مرکزی کدام اتوبوس را سوار شوم؟ می‌دانید؟"
+          }
+        }
+      },
+      {
+        "id": "you",
+        "text": "you",
+        "pronunciation": {
+          "faReading": "یو",
+          "ipa": "/juː/"
+        },
+        "meaning": {
+          "fa": "تو/شما",
+          "en": "the listener"
+        },
+        "example": {
+          "text": "Which bus should I take to reach the central square, do you know?",
+          "translation": {
+            "en": "Which bus should I take to reach the central square, do you know?",
+            "fa": "برای رسیدن به میدان مرکزی کدام اتوبوس را سوار شوم؟ می‌دانید؟"
+          }
+        }
+      },
+      {
+        "id": "know",
+        "text": "know",
+        "pronunciation": {
+          "faReading": "نو",
+          "ipa": "/noʊ/"
+        },
+        "meaning": {
+          "fa": "دانستن",
+          "en": "have in mind"
+        },
+        "example": {
+          "text": "Which bus should I take to reach the central square, do you know?",
+          "translation": {
+            "en": "Which bus should I take to reach the central square, do you know?",
+            "fa": "برای رسیدن به میدان مرکزی کدام اتوبوس را سوار شوم؟ می‌دانید؟"
+          }
+        }
+      },
+      {
+        "id": "need",
+        "text": "need",
+        "pronunciation": {
+          "faReading": "نید",
+          "ipa": "/niːd/"
+        },
+        "meaning": {
+          "fa": "لازم داشتن",
+          "en": "must have"
+        },
+        "example": {
+          "text": "You need bus number twenty three, it stops at the stop right here on this corner.",
+          "translation": {
+            "en": "You need bus number twenty three, it stops at the stop right here on this corner.",
+            "fa": "اتوبوس شمارهٔ بیست‌وسه را لازم دارید، در ایستگاه همین‌جا سر این نبش می‌ایستد."
+          }
+        }
+      },
+      {
+        "id": "number",
+        "text": "number",
+        "pronunciation": {
+          "faReading": "نَمبر",
+          "ipa": "/ˈnʌmbər/"
+        },
+        "meaning": {
+          "fa": "شماره",
+          "en": "a code made of figures"
+        },
+        "example": {
+          "text": "You need bus number twenty three, it stops at the stop right here on this corner.",
+          "translation": {
+            "en": "You need bus number twenty three, it stops at the stop right here on this corner.",
+            "fa": "اتوبوس شمارهٔ بیست‌وسه را لازم دارید، در ایستگاه همین‌جا سر این نبش می‌ایستد."
+          }
+        }
+      },
+      {
+        "id": "twenty",
+        "text": "twenty",
+        "pronunciation": {
+          "faReading": "توِنتی",
+          "ipa": "/ˈtwenti/"
+        },
+        "meaning": {
+          "fa": "بیست",
+          "en": "the number 20"
+        },
+        "example": {
+          "text": "You need bus number twenty three, it stops at the stop right here on this corner.",
+          "translation": {
+            "en": "You need bus number twenty three, it stops at the stop right here on this corner.",
+            "fa": "اتوبوس شمارهٔ بیست‌وسه را لازم دارید، در ایستگاه همین‌جا سر این نبش می‌ایستد."
+          }
+        }
+      },
+      {
+        "id": "three",
+        "text": "three",
+        "pronunciation": {
+          "faReading": "ثری",
+          "ipa": "/θriː/"
+        },
+        "meaning": {
+          "fa": "سه",
+          "en": "the number 3"
+        },
+        "example": {
+          "text": "You need bus number twenty three, it stops at the stop right here on this corner.",
+          "translation": {
+            "en": "You need bus number twenty three, it stops at the stop right here on this corner.",
+            "fa": "اتوبوس شمارهٔ بیست‌وسه را لازم دارید، در ایستگاه همین‌جا سر این نبش می‌ایستد."
+          }
+        }
+      },
+      {
+        "id": "it",
+        "text": "it",
+        "pronunciation": {
+          "faReading": "اِت",
+          "ipa": "/ɪt/"
+        },
+        "meaning": {
+          "fa": "آن",
+          "en": "a thing"
+        },
+        "example": {
+          "text": "You need bus number twenty three, it stops at the stop right here on this corner.",
+          "translation": {
+            "en": "You need bus number twenty three, it stops at the stop right here on this corner.",
+            "fa": "اتوبوس شمارهٔ بیست‌وسه را لازم دارید، در ایستگاه همین‌جا سر این نبش می‌ایستد."
+          }
+        }
+      },
+      {
+        "id": "stops",
+        "text": "stops",
+        "pronunciation": {
+          "faReading": "اِستاپس",
+          "ipa": "/stɑːps/"
+        },
+        "meaning": {
+          "fa": "توقف می‌کند",
+          "en": "comes to a stop"
+        },
+        "example": {
+          "text": "You need bus number twenty three, it stops at the stop right here on this corner.",
+          "translation": {
+            "en": "You need bus number twenty three, it stops at the stop right here on this corner.",
+            "fa": "اتوبوس شمارهٔ بیست‌وسه را لازم دارید، در ایستگاه همین‌جا سر این نبش می‌ایستد."
+          }
+        }
+      },
+      {
+        "id": "at",
+        "text": "at",
+        "pronunciation": {
+          "faReading": "اَت",
+          "ipa": "/æt/"
+        },
+        "meaning": {
+          "fa": "در",
+          "en": "in a place"
+        },
+        "example": {
+          "text": "You need bus number twenty three, it stops at the stop right here on this corner.",
+          "translation": {
+            "en": "You need bus number twenty three, it stops at the stop right here on this corner.",
+            "fa": "اتوبوس شمارهٔ بیست‌وسه را لازم دارید، در ایستگاه همین‌جا سر این نبش می‌ایستد."
+          }
+        }
+      },
+      {
+        "id": "stop",
+        "text": "stop",
+        "pronunciation": {
+          "faReading": "اِستاپ",
+          "ipa": "/stɑːp/"
+        },
+        "meaning": {
+          "fa": "ایستگاه",
+          "en": "a place where buses stop"
+        },
+        "example": {
+          "text": "You need bus number twenty three, it stops at the stop right here on this corner.",
+          "translation": {
+            "en": "You need bus number twenty three, it stops at the stop right here on this corner.",
+            "fa": "اتوبوس شمارهٔ بیست‌وسه را لازم دارید، در ایستگاه همین‌جا سر این نبش می‌ایستد."
+          }
+        }
+      },
+      {
+        "id": "right",
+        "text": "right",
+        "pronunciation": {
+          "faReading": "رایت",
+          "ipa": "/raɪt/"
+        },
+        "meaning": {
+          "fa": "راست؛ درست؛ مناسب",
+          "en": "the side opposite left; correct; suitable"
+        },
+        "example": {
+          "text": "You need bus number twenty three, it stops at the stop right here on this corner.",
+          "translation": {
+            "en": "You need bus number twenty three, it stops at the stop right here on this corner.",
+            "fa": "اتوبوس شمارهٔ بیست‌وسه را لازم دارید، در ایستگاه همین‌جا سر این نبش می‌ایستد."
+          }
+        }
+      },
+      {
+        "id": "here",
+        "text": "here",
+        "pronunciation": {
+          "faReading": "هیر",
+          "ipa": "/hɪr/"
+        },
+        "meaning": {
+          "fa": "اینجا",
+          "en": "in this place"
+        },
+        "example": {
+          "text": "You need bus number twenty three, it stops at the stop right here on this corner.",
+          "translation": {
+            "en": "You need bus number twenty three, it stops at the stop right here on this corner.",
+            "fa": "اتوبوس شمارهٔ بیست‌وسه را لازم دارید، در ایستگاه همین‌جا سر این نبش می‌ایستد."
+          }
+        }
+      },
+      {
+        "id": "on",
+        "text": "on",
+        "pronunciation": {
+          "faReading": "آن",
+          "ipa": "/ɑːn/"
+        },
+        "meaning": {
+          "fa": "روی",
+          "en": "touching the top"
+        },
+        "example": {
+          "text": "You need bus number twenty three, it stops at the stop right here on this corner.",
+          "translation": {
+            "en": "You need bus number twenty three, it stops at the stop right here on this corner.",
+            "fa": "اتوبوس شمارهٔ بیست‌وسه را لازم دارید، در ایستگاه همین‌جا سر این نبش می‌ایستد."
+          }
+        }
+      },
+      {
+        "id": "this",
+        "text": "this",
+        "pronunciation": {
+          "faReading": "ذیس",
+          "ipa": "/ðɪs/"
+        },
+        "meaning": {
+          "fa": "این",
+          "en": "the one here"
+        },
+        "example": {
+          "text": "You need bus number twenty three, it stops at the stop right here on this corner.",
+          "translation": {
+            "en": "You need bus number twenty three, it stops at the stop right here on this corner.",
+            "fa": "اتوبوس شمارهٔ بیست‌وسه را لازم دارید، در ایستگاه همین‌جا سر این نبش می‌ایستد."
+          }
+        }
+      },
+      {
+        "id": "corner",
+        "text": "corner",
+        "pronunciation": {
+          "faReading": "کورنر",
+          "ipa": "/ˈkɔrnər/"
+        },
+        "meaning": {
+          "fa": "گوشه",
+          "en": "corner; where two sides meet"
+        },
+        "example": {
+          "text": "You need bus number twenty three, it stops at the stop right here on this corner.",
+          "translation": {
+            "en": "You need bus number twenty three, it stops at the stop right here on this corner.",
+            "fa": "اتوبوس شمارهٔ بیست‌وسه را لازم دارید، در ایستگاه همین‌جا سر این نبش می‌ایستد."
+          }
+        }
+      },
+      {
+        "id": "does",
+        "text": "does",
+        "pronunciation": {
+          "faReading": "دَز",
+          "ipa": "/dʌz/"
+        },
+        "meaning": {
+          "fa": "انجام می‌دهد",
+          "en": "performs (he/she/it)"
+        },
+        "example": {
+          "text": "Does this bus go directly to the central square, or do I need to change buses?",
+          "translation": {
+            "en": "Does this bus go directly to the central square, or do I need to change buses?",
+            "fa": "این اتوبوس مستقیم به میدان مرکزی می‌رود یا باید اتوبوس عوض کنم؟"
+          }
+        }
+      },
+      {
+        "id": "go",
+        "text": "go",
+        "pronunciation": {
+          "faReading": "گو",
+          "ipa": "/ɡoʊ/"
+        },
+        "meaning": {
+          "fa": "رفتن",
+          "en": "move away"
+        },
+        "example": {
+          "text": "Does this bus go directly to the central square, or do I need to change buses?",
+          "translation": {
+            "en": "Does this bus go directly to the central square, or do I need to change buses?",
+            "fa": "این اتوبوس مستقیم به میدان مرکزی می‌رود یا باید اتوبوس عوض کنم؟"
+          }
+        }
+      },
+      {
+        "id": "directly",
+        "text": "directly",
+        "pronunciation": {
+          "faReading": "دیرِکتلی",
+          "ipa": "/dəˈrektli/"
+        },
+        "meaning": {
+          "fa": "مستقیماً",
+          "en": "with nothing in between"
+        },
+        "example": {
+          "text": "Does this bus go directly to the central square, or do I need to change buses?",
+          "translation": {
+            "en": "Does this bus go directly to the central square, or do I need to change buses?",
+            "fa": "این اتوبوس مستقیم به میدان مرکزی می‌رود یا باید اتوبوس عوض کنم؟"
+          }
+        }
+      },
+      {
+        "id": "or",
+        "text": "or",
+        "pronunciation": {
+          "faReading": "اُر",
+          "ipa": "/ɔːr/"
+        },
+        "meaning": {
+          "fa": "یا",
+          "en": "one of two"
+        },
+        "example": {
+          "text": "Does this bus go directly to the central square, or do I need to change buses?",
+          "translation": {
+            "en": "Does this bus go directly to the central square, or do I need to change buses?",
+            "fa": "این اتوبوس مستقیم به میدان مرکزی می‌رود یا باید اتوبوس عوض کنم؟"
+          }
+        }
+      },
+      {
+        "id": "change",
+        "text": "change",
+        "pronunciation": {
+          "faReading": "چِینج",
+          "ipa": "/tʃeɪndʒ/"
+        },
+        "meaning": {
+          "fa": "عوض کردن",
+          "en": "move from one to another"
+        },
+        "example": {
+          "text": "Does this bus go directly to the central square, or do I need to change buses?",
+          "translation": {
+            "en": "Does this bus go directly to the central square, or do I need to change buses?",
+            "fa": "این اتوبوس مستقیم به میدان مرکزی می‌رود یا باید اتوبوس عوض کنم؟"
+          }
+        }
+      },
+      {
+        "id": "buses",
+        "text": "buses",
+        "pronunciation": {
+          "faReading": "باسیز",
+          "ipa": "/ˈbʌsɪz/"
+        },
+        "meaning": {
+          "fa": "اتوبوس‌ها",
+          "en": "more than one bus"
+        },
+        "example": {
+          "text": "Does this bus go directly to the central square, or do I need to change buses?",
+          "translation": {
+            "en": "Does this bus go directly to the central square, or do I need to change buses?",
+            "fa": "این اتوبوس مستقیم به میدان مرکزی می‌رود یا باید اتوبوس عوض کنم؟"
+          }
+        }
+      },
+      {
+        "id": "goes",
+        "text": "goes",
+        "pronunciation": {
+          "faReading": "گوز",
+          "ipa": "/ɡoʊz/"
+        },
+        "meaning": {
+          "fa": "می‌رود",
+          "en": "moves away"
+        },
+        "example": {
+          "text": "It goes directly, no need to change, it passes through the central square on its route.",
+          "translation": {
+            "en": "It goes directly, no need to change, it passes through the central square on its route.",
+            "fa": "مستقیم می‌رود، نیازی به تعویض نیست، در مسیرش از میدان مرکزی می‌گذرد."
+          }
+        }
+      },
+      {
+        "id": "no",
+        "text": "no",
+        "pronunciation": {
+          "faReading": "نو",
+          "ipa": "/noʊ/"
+        },
+        "meaning": {
+          "fa": "نه",
+          "en": "not any"
+        },
+        "example": {
+          "text": "It goes directly, no need to change, it passes through the central square on its route.",
+          "translation": {
+            "en": "It goes directly, no need to change, it passes through the central square on its route.",
+            "fa": "مستقیم می‌رود، نیازی به تعویض نیست، در مسیرش از میدان مرکزی می‌گذرد."
+          }
+        }
+      },
+      {
+        "id": "passes",
+        "text": "passes",
+        "pronunciation": {
+          "faReading": "پَسیز",
+          "ipa": "/ˈpæsɪz/"
+        },
+        "meaning": {
+          "fa": "می‌گذرد",
+          "en": "goes through"
+        },
+        "example": {
+          "text": "It goes directly, no need to change, it passes through the central square on its route.",
+          "translation": {
+            "en": "It goes directly, no need to change, it passes through the central square on its route.",
+            "fa": "مستقیم می‌رود، نیازی به تعویض نیست، در مسیرش از میدان مرکزی می‌گذرد."
+          }
+        }
+      },
+      {
+        "id": "through",
+        "text": "through",
+        "pronunciation": {
+          "faReading": "ثرو",
+          "ipa": "/θruː/"
+        },
+        "meaning": {
+          "fa": "از طریق",
+          "en": "by means of"
+        },
+        "example": {
+          "text": "It goes directly, no need to change, it passes through the central square on its route.",
+          "translation": {
+            "en": "It goes directly, no need to change, it passes through the central square on its route.",
+            "fa": "مستقیم می‌رود، نیازی به تعویض نیست، در مسیرش از میدان مرکزی می‌گذرد."
+          }
+        }
+      },
+      {
+        "id": "its",
+        "text": "its",
+        "pronunciation": {
+          "faReading": "اِتس",
+          "ipa": "/ɪts/"
+        },
+        "meaning": {
+          "fa": "مال آن",
+          "en": "belonging to it"
+        },
+        "example": {
+          "text": "It goes directly, no need to change, it passes through the central square on its route.",
+          "translation": {
+            "en": "It goes directly, no need to change, it passes through the central square on its route.",
+            "fa": "مستقیم می‌رود، نیازی به تعویض نیست، در مسیرش از میدان مرکزی می‌گذرد."
+          }
+        }
+      },
+      {
+        "id": "route",
+        "text": "route",
+        "pronunciation": {
+          "faReading": "روت",
+          "ipa": "/ruːt/"
+        },
+        "meaning": {
+          "fa": "مسیر",
+          "en": "the way you travel"
+        },
+        "example": {
+          "text": "It goes directly, no need to change, it passes through the central square on its route.",
+          "translation": {
+            "en": "It goes directly, no need to change, it passes through the central square on its route.",
+            "fa": "مستقیم می‌رود، نیازی به تعویض نیست، در مسیرش از میدان مرکزی می‌گذرد."
+          }
+        }
+      },
+      {
+        "id": "how",
+        "text": "how",
+        "pronunciation": {
+          "faReading": "هاو",
+          "ipa": "/haʊ/"
+        },
+        "meaning": {
+          "fa": "چقدر، چطور",
+          "en": "in what way"
+        },
+        "example": {
+          "text": "How often does the bus come, and how long is the ride to the square?",
+          "translation": {
+            "en": "How often does the bus come, and how long is the ride to the square?",
+            "fa": "اتوبوس هر چند وقت یک‌بار می‌آید و مسیر تا میدان چقدر طول می‌کشد؟"
+          }
+        }
+      },
+      {
+        "id": "often",
+        "text": "often",
+        "pronunciation": {
+          "faReading": "اُفِن",
+          "ipa": "/ˈɔːfn/"
+        },
+        "meaning": {
+          "fa": "اغلب",
+          "en": "many times"
+        },
+        "example": {
+          "text": "How often does the bus come, and how long is the ride to the square?",
+          "translation": {
+            "en": "How often does the bus come, and how long is the ride to the square?",
+            "fa": "اتوبوس هر چند وقت یک‌بار می‌آید و مسیر تا میدان چقدر طول می‌کشد؟"
+          }
+        }
+      },
+      {
+        "id": "come",
+        "text": "come",
+        "pronunciation": {
+          "faReading": "کَم",
+          "ipa": "/kʌm/"
+        },
+        "meaning": {
+          "fa": "آمدن",
+          "en": "move here"
+        },
+        "example": {
+          "text": "How often does the bus come, and how long is the ride to the square?",
+          "translation": {
+            "en": "How often does the bus come, and how long is the ride to the square?",
+            "fa": "اتوبوس هر چند وقت یک‌بار می‌آید و مسیر تا میدان چقدر طول می‌کشد؟"
+          }
+        }
+      },
+      {
+        "id": "and",
+        "text": "and",
+        "pronunciation": {
+          "faReading": "اَند",
+          "ipa": "/ænd/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "plus; with"
+        },
+        "example": {
+          "text": "How often does the bus come, and how long is the ride to the square?",
+          "translation": {
+            "en": "How often does the bus come, and how long is the ride to the square?",
+            "fa": "اتوبوس هر چند وقت یک‌بار می‌آید و مسیر تا میدان چقدر طول می‌کشد؟"
+          }
+        }
+      },
+      {
+        "id": "long",
+        "text": "long",
+        "pronunciation": {
+          "faReading": "لُنگ",
+          "ipa": "/lɔːŋ/"
+        },
+        "meaning": {
+          "fa": "طولانی",
+          "en": "not short"
+        },
+        "example": {
+          "text": "How often does the bus come, and how long is the ride to the square?",
+          "translation": {
+            "en": "How often does the bus come, and how long is the ride to the square?",
+            "fa": "اتوبوس هر چند وقت یک‌بار می‌آید و مسیر تا میدان چقدر طول می‌کشد؟"
+          }
+        }
+      },
+      {
+        "id": "is",
+        "text": "is",
+        "pronunciation": {
+          "faReading": "اِز",
+          "ipa": "/ɪz/"
+        },
+        "meaning": {
+          "fa": "است",
+          "en": "he/she/it is"
+        },
+        "example": {
+          "text": "How often does the bus come, and how long is the ride to the square?",
+          "translation": {
+            "en": "How often does the bus come, and how long is the ride to the square?",
+            "fa": "اتوبوس هر چند وقت یک‌بار می‌آید و مسیر تا میدان چقدر طول می‌کشد؟"
+          }
+        }
+      },
+      {
+        "id": "ride",
+        "text": "ride",
+        "pronunciation": {
+          "faReading": "راید",
+          "ipa": "/raɪd/"
+        },
+        "meaning": {
+          "fa": "مسیر (با اتوبوس)",
+          "en": "a trip in a vehicle"
+        },
+        "example": {
+          "text": "How often does the bus come, and how long is the ride to the square?",
+          "translation": {
+            "en": "How often does the bus come, and how long is the ride to the square?",
+            "fa": "اتوبوس هر چند وقت یک‌بار می‌آید و مسیر تا میدان چقدر طول می‌کشد؟"
+          }
+        }
+      },
+      {
+        "id": "comes",
+        "text": "comes",
+        "pronunciation": {
+          "faReading": "کَمز",
+          "ipa": "/kʌmz/"
+        },
+        "meaning": {
+          "fa": "می‌آید",
+          "en": "moves here"
+        },
+        "example": {
+          "text": "The bus comes every ten minutes, and the ride to the square is about twenty minutes.",
+          "translation": {
+            "en": "The bus comes every ten minutes, and the ride to the square is about twenty minutes.",
+            "fa": "اتوبوس هر ده دقیقه می‌آید و مسیر تا میدان حدود بیست دقیقه است."
+          }
+        }
+      },
+      {
+        "id": "every",
+        "text": "every",
+        "pronunciation": {
+          "faReading": "اِوری",
+          "ipa": "/ˈevri/"
+        },
+        "meaning": {
+          "fa": "هر",
+          "en": "each one"
+        },
+        "example": {
+          "text": "The bus comes every ten minutes, and the ride to the square is about twenty minutes.",
+          "translation": {
+            "en": "The bus comes every ten minutes, and the ride to the square is about twenty minutes.",
+            "fa": "اتوبوس هر ده دقیقه می‌آید و مسیر تا میدان حدود بیست دقیقه است."
+          }
+        }
+      },
+      {
+        "id": "ten",
+        "text": "ten",
+        "pronunciation": {
+          "faReading": "تِن",
+          "ipa": "/ten/"
+        },
+        "meaning": {
+          "fa": "ده",
+          "en": "the number 10"
+        },
+        "example": {
+          "text": "The bus comes every ten minutes, and the ride to the square is about twenty minutes.",
+          "translation": {
+            "en": "The bus comes every ten minutes, and the ride to the square is about twenty minutes.",
+            "fa": "اتوبوس هر ده دقیقه می‌آید و مسیر تا میدان حدود بیست دقیقه است."
+          }
+        }
+      },
+      {
+        "id": "minutes",
+        "text": "minutes",
+        "pronunciation": {
+          "faReading": "مینیتس",
+          "ipa": "/ˈmɪnɪts/"
+        },
+        "meaning": {
+          "fa": "دقیقه‌ها",
+          "en": "units of 60 seconds"
+        },
+        "example": {
+          "text": "The bus comes every ten minutes, and the ride to the square is about twenty minutes.",
+          "translation": {
+            "en": "The bus comes every ten minutes, and the ride to the square is about twenty minutes.",
+            "fa": "اتوبوس هر ده دقیقه می‌آید و مسیر تا میدان حدود بیست دقیقه است."
+          }
+        }
+      },
+      {
+        "id": "about",
+        "text": "about",
+        "pronunciation": {
+          "faReading": "اَباوت",
+          "ipa": "/əˈbaʊt/"
+        },
+        "meaning": {
+          "fa": "دربارهٔ",
+          "en": "on the subject of"
+        },
+        "example": {
+          "text": "The bus comes every ten minutes, and the ride to the square is about twenty minutes.",
+          "translation": {
+            "en": "The bus comes every ten minutes, and the ride to the square is about twenty minutes.",
+            "fa": "اتوبوس هر ده دقیقه می‌آید و مسیر تا میدان حدود بیست دقیقه است."
+          }
+        }
+      },
+      {
+        "id": "there",
+        "text": "there",
+        "pronunciation": {
+          "faReading": "ذِر",
+          "ipa": "/ðer/"
+        },
+        "meaning": {
+          "fa": "آنجا",
+          "en": "in that place"
+        },
+        "example": {
+          "text": "Is there a single ticket, or do I need to buy the ticket from the driver?",
+          "translation": {
+            "en": "Is there a single ticket, or do I need to buy the ticket from the driver?",
+            "fa": "بلیت تک‌سفره هست یا باید بلیت را از راننده بخرم؟"
+          }
+        }
+      },
+      {
+        "id": "a",
+        "text": "a",
+        "pronunciation": {
+          "faReading": "اَ",
+          "ipa": "/ə/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "one; any"
+        },
+        "example": {
+          "text": "Is there a single ticket, or do I need to buy the ticket from the driver?",
+          "translation": {
+            "en": "Is there a single ticket, or do I need to buy the ticket from the driver?",
+            "fa": "بلیت تک‌سفره هست یا باید بلیت را از راننده بخرم؟"
+          }
+        }
+      },
+      {
+        "id": "single",
+        "text": "single",
+        "pronunciation": {
+          "faReading": "سینگِل",
+          "ipa": "/ˈsɪŋɡl/"
+        },
+        "meaning": {
+          "fa": "تکی؛ یک‌سفره",
+          "en": "for one trip only"
+        },
+        "example": {
+          "text": "Is there a single ticket, or do I need to buy the ticket from the driver?",
+          "translation": {
+            "en": "Is there a single ticket, or do I need to buy the ticket from the driver?",
+            "fa": "بلیت تک‌سفره هست یا باید بلیت را از راننده بخرم؟"
+          }
+        }
+      },
+      {
+        "id": "ticket",
+        "text": "ticket",
+        "pronunciation": {
+          "faReading": "تیکِت",
+          "ipa": "/ˈtɪkɪt/"
+        },
+        "meaning": {
+          "fa": "بلیت",
+          "en": "a paper or card to travel"
+        },
+        "example": {
+          "text": "Is there a single ticket, or do I need to buy the ticket from the driver?",
+          "translation": {
+            "en": "Is there a single ticket, or do I need to buy the ticket from the driver?",
+            "fa": "بلیت تک‌سفره هست یا باید بلیت را از راننده بخرم؟"
+          }
+        }
+      },
+      {
+        "id": "buy",
+        "text": "buy",
+        "pronunciation": {
+          "faReading": "بای",
+          "ipa": "/baɪ/"
+        },
+        "meaning": {
+          "fa": "خریدن",
+          "en": "get with money"
+        },
+        "example": {
+          "text": "Is there a single ticket, or do I need to buy the ticket from the driver?",
+          "translation": {
+            "en": "Is there a single ticket, or do I need to buy the ticket from the driver?",
+            "fa": "بلیت تک‌سفره هست یا باید بلیت را از راننده بخرم؟"
+          }
+        }
+      },
+      {
+        "id": "from",
+        "text": "from",
+        "pronunciation": {
+          "faReading": "فرام",
+          "ipa": "/frʌm/"
+        },
+        "meaning": {
+          "fa": "از",
+          "en": "starting at"
+        },
+        "example": {
+          "text": "Is there a single ticket, or do I need to buy the ticket from the driver?",
+          "translation": {
+            "en": "Is there a single ticket, or do I need to buy the ticket from the driver?",
+            "fa": "بلیت تک‌سفره هست یا باید بلیت را از راننده بخرم؟"
+          }
+        }
+      },
+      {
+        "id": "driver",
+        "text": "driver",
+        "pronunciation": {
+          "faReading": "درایوِر",
+          "ipa": "/ˈdraɪvər/"
+        },
+        "meaning": {
+          "fa": "راننده",
+          "en": "a person who drives"
+        },
+        "example": {
+          "text": "Is there a single ticket, or do I need to buy the ticket from the driver?",
+          "translation": {
+            "en": "Is there a single ticket, or do I need to buy the ticket from the driver?",
+            "fa": "بلیت تک‌سفره هست یا باید بلیت را از راننده بخرم؟"
+          }
+        }
+      },
+      {
+        "id": "can",
+        "text": "can",
+        "pronunciation": {
+          "faReading": "کَن",
+          "ipa": "/kæn/"
+        },
+        "meaning": {
+          "fa": "می‌توانم",
+          "en": "be able"
+        },
+        "example": {
+          "text": "You can buy the ticket from the driver, or use the rechargeable card at the machine.",
+          "translation": {
+            "en": "You can buy the ticket from the driver, or use the rechargeable card at the machine.",
+            "fa": "می‌توانید بلیت را از راننده بخرید یا از کارت قابل شارژ در دستگاه استفاده کنید."
+          }
+        }
+      },
+      {
+        "id": "use",
+        "text": "use",
+        "pronunciation": {
+          "faReading": "یوز",
+          "ipa": "/juːz/"
+        },
+        "meaning": {
+          "fa": "استفاده کردن؛ استفاده",
+          "en": "do something with"
+        },
+        "example": {
+          "text": "You can buy the ticket from the driver, or use the rechargeable card at the machine.",
+          "translation": {
+            "en": "You can buy the ticket from the driver, or use the rechargeable card at the machine.",
+            "fa": "می‌توانید بلیت را از راننده بخرید یا از کارت قابل شارژ در دستگاه استفاده کنید."
+          }
+        }
+      },
+      {
+        "id": "rechargeable",
+        "text": "rechargeable",
+        "pronunciation": {
+          "faReading": "ری‌چارجِبِل",
+          "ipa": "/riːˈtʃɑːrdʒəbl/"
+        },
+        "meaning": {
+          "fa": "قابل شارژ",
+          "en": "can be filled again"
+        },
+        "example": {
+          "text": "You can buy the ticket from the driver, or use the rechargeable card at the machine.",
+          "translation": {
+            "en": "You can buy the ticket from the driver, or use the rechargeable card at the machine.",
+            "fa": "می‌توانید بلیت را از راننده بخرید یا از کارت قابل شارژ در دستگاه استفاده کنید."
+          }
+        }
+      },
+      {
+        "id": "card",
+        "text": "card",
+        "pronunciation": {
+          "faReading": "کارد",
+          "ipa": "/kɑrd/"
+        },
+        "meaning": {
+          "fa": "کارت",
+          "en": "card; a payment card"
+        },
+        "example": {
+          "text": "You can buy the ticket from the driver, or use the rechargeable card at the machine.",
+          "translation": {
+            "en": "You can buy the ticket from the driver, or use the rechargeable card at the machine.",
+            "fa": "می‌توانید بلیت را از راننده بخرید یا از کارت قابل شارژ در دستگاه استفاده کنید."
+          }
+        }
+      },
+      {
+        "id": "machine",
+        "text": "machine",
+        "pronunciation": {
+          "faReading": "مِشین",
+          "ipa": "/məˈʃiːn/"
+        },
+        "meaning": {
+          "fa": "دستگاه",
+          "en": "an automatic device (ticket machine)"
+        },
+        "example": {
+          "text": "You can buy the ticket from the driver, or use the rechargeable card at the machine.",
+          "translation": {
+            "en": "You can buy the ticket from the driver, or use the rechargeable card at the machine.",
+            "fa": "می‌توانید بلیت را از راننده بخرید یا از کارت قابل شارژ در دستگاه استفاده کنید."
+          }
+        }
+      },
+      {
+        "id": "that",
+        "text": "that",
+        "pronunciation": {
+          "faReading": "ذَت",
+          "ipa": "/ðæt/"
+        },
+        "meaning": {
+          "fa": "که؛ آن",
+          "en": "the one mentioned"
+        },
+        "example": {
+          "text": "That is convenient, and where should I stand to wait for the bus?",
+          "translation": {
+            "en": "That is convenient, and where should I stand to wait for the bus?",
+            "fa": "راحت است، برای منتظر ماندن اتوبوس کجا بایستم؟"
+          }
+        }
+      },
+      {
+        "id": "convenient",
+        "text": "convenient",
+        "pronunciation": {
+          "faReading": "کانوینیِنت",
+          "ipa": "/kənˈviːniənt/"
+        },
+        "meaning": {
+          "fa": "راحت؛ مناسب",
+          "en": "easy and useful"
+        },
+        "example": {
+          "text": "That is convenient, and where should I stand to wait for the bus?",
+          "translation": {
+            "en": "That is convenient, and where should I stand to wait for the bus?",
+            "fa": "راحت است، برای منتظر ماندن اتوبوس کجا بایستم؟"
+          }
+        }
+      },
+      {
+        "id": "where",
+        "text": "where",
+        "pronunciation": {
+          "faReading": "وِر",
+          "ipa": "/wɛr/"
+        },
+        "meaning": {
+          "fa": "کجا",
+          "en": "where; at what place"
+        },
+        "example": {
+          "text": "That is convenient, and where should I stand to wait for the bus?",
+          "translation": {
+            "en": "That is convenient, and where should I stand to wait for the bus?",
+            "fa": "راحت است، برای منتظر ماندن اتوبوس کجا بایستم؟"
+          }
+        }
+      },
+      {
+        "id": "stand",
+        "text": "stand",
+        "pronunciation": {
+          "faReading": "اِستَند",
+          "ipa": "/stænd/"
+        },
+        "meaning": {
+          "fa": "ایستادن",
+          "en": "be on your feet"
+        },
+        "example": {
+          "text": "That is convenient, and where should I stand to wait for the bus?",
+          "translation": {
+            "en": "That is convenient, and where should I stand to wait for the bus?",
+            "fa": "راحت است، برای منتظر ماندن اتوبوس کجا بایستم؟"
+          }
+        }
+      },
+      {
+        "id": "wait",
+        "text": "wait",
+        "pronunciation": {
+          "faReading": "وِیت",
+          "ipa": "/weɪt/"
+        },
+        "meaning": {
+          "fa": "صبر کردن",
+          "en": "stay until"
+        },
+        "example": {
+          "text": "That is convenient, and where should I stand to wait for the bus?",
+          "translation": {
+            "en": "That is convenient, and where should I stand to wait for the bus?",
+            "fa": "راحت است، برای منتظر ماندن اتوبوس کجا بایستم؟"
+          }
+        }
+      },
+      {
+        "id": "for",
+        "text": "for",
+        "pronunciation": {
+          "faReading": "فُر",
+          "ipa": "/fɔːr/"
+        },
+        "meaning": {
+          "fa": "برای",
+          "en": "intended for"
+        },
+        "example": {
+          "text": "That is convenient, and where should I stand to wait for the bus?",
+          "translation": {
+            "en": "That is convenient, and where should I stand to wait for the bus?",
+            "fa": "راحت است، برای منتظر ماندن اتوبوس کجا بایستم؟"
+          }
+        }
+      },
+      {
+        "id": "sign",
+        "text": "sign",
+        "pronunciation": {
+          "faReading": "ساین",
+          "ipa": "/saɪn/"
+        },
+        "meaning": {
+          "fa": "تابلو؛ نشانه",
+          "en": "a board with information; something that shows"
+        },
+        "example": {
+          "text": "Stand at the bus stop sign, on this corner, the bus stops right in front of you.",
+          "translation": {
+            "en": "Stand at the bus stop sign, on this corner, the bus stops right in front of you.",
+            "fa": "کنار تابلوی ایستگاه اتوبوس، سر همین نبش بایستید، اتوبوس درست جلوی شما می‌ایستد."
+          }
+        }
+      },
+      {
+        "id": "in",
+        "text": "in",
+        "pronunciation": {
+          "faReading": "اِن",
+          "ipa": "/ɪn/"
+        },
+        "meaning": {
+          "fa": "در",
+          "en": "inside"
+        },
+        "example": {
+          "text": "Stand at the bus stop sign, on this corner, the bus stops right in front of you.",
+          "translation": {
+            "en": "Stand at the bus stop sign, on this corner, the bus stops right in front of you.",
+            "fa": "کنار تابلوی ایستگاه اتوبوس، سر همین نبش بایستید، اتوبوس درست جلوی شما می‌ایستد."
+          }
+        }
+      },
+      {
+        "id": "front",
+        "text": "front",
+        "pronunciation": {
+          "faReading": "فرانت",
+          "ipa": "/frʌnt/"
+        },
+        "meaning": {
+          "fa": "جلو",
+          "en": "front; the forward part"
+        },
+        "example": {
+          "text": "Stand at the bus stop sign, on this corner, the bus stops right in front of you.",
+          "translation": {
+            "en": "Stand at the bus stop sign, on this corner, the bus stops right in front of you.",
+            "fa": "کنار تابلوی ایستگاه اتوبوس، سر همین نبش بایستید، اتوبوس درست جلوی شما می‌ایستد."
+          }
+        }
+      },
+      {
+        "id": "of",
+        "text": "of",
+        "pronunciation": {
+          "faReading": "اَو",
+          "ipa": "/əv/"
+        },
+        "meaning": {
+          "fa": "از",
+          "en": "belonging to; part of"
+        },
+        "example": {
+          "text": "Stand at the bus stop sign, on this corner, the bus stops right in front of you.",
+          "translation": {
+            "en": "Stand at the bus stop sign, on this corner, the bus stops right in front of you.",
+            "fa": "کنار تابلوی ایستگاه اتوبوس، سر همین نبش بایستید، اتوبوس درست جلوی شما می‌ایستد."
+          }
+        }
+      },
+      {
+        "id": "understand",
+        "text": "understand",
+        "pronunciation": {
+          "faReading": "اَندِرس‌تَند",
+          "ipa": "/ˌʌndərˈstænd/"
+        },
+        "meaning": {
+          "fa": "می‌فهمم",
+          "en": "know why"
+        },
+        "example": {
+          "text": "I understand, and does the bus run late in the evening as well?",
+          "translation": {
+            "en": "I understand, and does the bus run late in the evening as well?",
+            "fa": "متوجه شدم، اتوبوس عصرها تا دیروقت هم کار می‌کند؟"
+          }
+        }
+      },
+      {
+        "id": "run",
+        "text": "run",
+        "pronunciation": {
+          "faReading": "ران",
+          "ipa": "/rʌn/"
+        },
+        "meaning": {
+          "fa": "کار کردن (سرویس‌دهی)",
+          "en": "operate on a route"
+        },
+        "example": {
+          "text": "I understand, and does the bus run late in the evening as well?",
+          "translation": {
+            "en": "I understand, and does the bus run late in the evening as well?",
+            "fa": "متوجه شدم، اتوبوس عصرها تا دیروقت هم کار می‌کند؟"
+          }
+        }
+      },
+      {
+        "id": "late",
+        "text": "late",
+        "pronunciation": {
+          "faReading": "لِیت",
+          "ipa": "/leɪt/"
+        },
+        "meaning": {
+          "fa": "دیر",
+          "en": "after the expected time"
+        },
+        "example": {
+          "text": "I understand, and does the bus run late in the evening as well?",
+          "translation": {
+            "en": "I understand, and does the bus run late in the evening as well?",
+            "fa": "متوجه شدم، اتوبوس عصرها تا دیروقت هم کار می‌کند؟"
+          }
+        }
+      },
+      {
+        "id": "evening",
+        "text": "evening",
+        "pronunciation": {
+          "faReading": "ایونینگ",
+          "ipa": "/ˈiːvnɪŋ/"
+        },
+        "meaning": {
+          "fa": "عصر",
+          "en": "late part of the day"
+        },
+        "example": {
+          "text": "I understand, and does the bus run late in the evening as well?",
+          "translation": {
+            "en": "I understand, and does the bus run late in the evening as well?",
+            "fa": "متوجه شدم، اتوبوس عصرها تا دیروقت هم کار می‌کند؟"
+          }
+        }
+      },
+      {
+        "id": "as",
+        "text": "as",
+        "pronunciation": {
+          "faReading": "اَز",
+          "ipa": "/æz/"
+        },
+        "meaning": {
+          "fa": "همان‌طور که",
+          "en": "in the way that"
+        },
+        "example": {
+          "text": "I understand, and does the bus run late in the evening as well?",
+          "translation": {
+            "en": "I understand, and does the bus run late in the evening as well?",
+            "fa": "متوجه شدم، اتوبوس عصرها تا دیروقت هم کار می‌کند؟"
+          }
+        }
+      },
+      {
+        "id": "well",
+        "text": "well",
+        "pronunciation": {
+          "faReading": "وِل",
+          "ipa": "/wel/"
+        },
+        "meaning": {
+          "fa": "خوب",
+          "en": "in a good way"
+        },
+        "example": {
+          "text": "I understand, and does the bus run late in the evening as well?",
+          "translation": {
+            "en": "I understand, and does the bus run late in the evening as well?",
+            "fa": "متوجه شدم، اتوبوس عصرها تا دیروقت هم کار می‌کند؟"
+          }
+        }
+      },
+      {
+        "id": "yes",
+        "text": "yes",
+        "pronunciation": {
+          "faReading": "یِس",
+          "ipa": "/jes/"
+        },
+        "meaning": {
+          "fa": "بله",
+          "en": "positive answer"
+        },
+        "example": {
+          "text": "Yes, it runs until eleven at night, so you have plenty of time for the return trip.",
+          "translation": {
+            "en": "Yes, it runs until eleven at night, so you have plenty of time for the return trip.",
+            "fa": "بله، تا یازده شب کار می‌کند، پس برای برگشت وقت زیادی دارید."
+          }
+        }
+      },
+      {
+        "id": "runs",
+        "text": "runs",
+        "pronunciation": {
+          "faReading": "رانز",
+          "ipa": "/rʌnz/"
+        },
+        "meaning": {
+          "fa": "کار می‌کند (سرویس می‌دهد)",
+          "en": "operates"
+        },
+        "example": {
+          "text": "Yes, it runs until eleven at night, so you have plenty of time for the return trip.",
+          "translation": {
+            "en": "Yes, it runs until eleven at night, so you have plenty of time for the return trip.",
+            "fa": "بله، تا یازده شب کار می‌کند، پس برای برگشت وقت زیادی دارید."
+          }
+        }
+      },
+      {
+        "id": "until",
+        "text": "until",
+        "pronunciation": {
+          "faReading": "آنتیل",
+          "ipa": "/ənˈtɪl/"
+        },
+        "meaning": {
+          "fa": "تا وقتی که",
+          "en": "up to the time when"
+        },
+        "example": {
+          "text": "Yes, it runs until eleven at night, so you have plenty of time for the return trip.",
+          "translation": {
+            "en": "Yes, it runs until eleven at night, so you have plenty of time for the return trip.",
+            "fa": "بله، تا یازده شب کار می‌کند، پس برای برگشت وقت زیادی دارید."
+          }
+        }
+      },
+      {
+        "id": "eleven",
+        "text": "eleven",
+        "pronunciation": {
+          "faReading": "ایلِوِن",
+          "ipa": "/ɪˈlevn/"
+        },
+        "meaning": {
+          "fa": "یازده",
+          "en": "the number 11"
+        },
+        "example": {
+          "text": "Yes, it runs until eleven at night, so you have plenty of time for the return trip.",
+          "translation": {
+            "en": "Yes, it runs until eleven at night, so you have plenty of time for the return trip.",
+            "fa": "بله، تا یازده شب کار می‌کند، پس برای برگشت وقت زیادی دارید."
+          }
+        }
+      },
+      {
+        "id": "night",
+        "text": "night",
+        "pronunciation": {
+          "faReading": "نایت",
+          "ipa": "/naɪt/"
+        },
+        "meaning": {
+          "fa": "شب",
+          "en": "the dark part of the day"
+        },
+        "example": {
+          "text": "Yes, it runs until eleven at night, so you have plenty of time for the return trip.",
+          "translation": {
+            "en": "Yes, it runs until eleven at night, so you have plenty of time for the return trip.",
+            "fa": "بله، تا یازده شب کار می‌کند، پس برای برگشت وقت زیادی دارید."
+          }
+        }
+      },
+      {
+        "id": "so",
+        "text": "so",
+        "pronunciation": {
+          "faReading": "سو",
+          "ipa": "/soʊ/"
+        },
+        "meaning": {
+          "fa": "پس",
+          "en": "therefore"
+        },
+        "example": {
+          "text": "Yes, it runs until eleven at night, so you have plenty of time for the return trip.",
+          "translation": {
+            "en": "Yes, it runs until eleven at night, so you have plenty of time for the return trip.",
+            "fa": "بله، تا یازده شب کار می‌کند، پس برای برگشت وقت زیادی دارید."
+          }
+        }
+      },
+      {
+        "id": "have",
+        "text": "have",
+        "pronunciation": {
+          "faReading": "هَو",
+          "ipa": "/hæv/"
+        },
+        "meaning": {
+          "fa": "داشتن",
+          "en": "own"
+        },
+        "example": {
+          "text": "Yes, it runs until eleven at night, so you have plenty of time for the return trip.",
+          "translation": {
+            "en": "Yes, it runs until eleven at night, so you have plenty of time for the return trip.",
+            "fa": "بله، تا یازده شب کار می‌کند، پس برای برگشت وقت زیادی دارید."
+          }
+        }
+      },
+      {
+        "id": "plenty",
+        "text": "plenty",
+        "pronunciation": {
+          "faReading": "پلِنتی",
+          "ipa": "/ˈplenti/"
+        },
+        "meaning": {
+          "fa": "فراوان (plenty of)",
+          "en": "a lot (plenty of)"
+        },
+        "example": {
+          "text": "Yes, it runs until eleven at night, so you have plenty of time for the return trip.",
+          "translation": {
+            "en": "Yes, it runs until eleven at night, so you have plenty of time for the return trip.",
+            "fa": "بله، تا یازده شب کار می‌کند، پس برای برگشت وقت زیادی دارید."
+          }
+        }
+      },
+      {
+        "id": "time",
+        "text": "time",
+        "pronunciation": {
+          "faReading": "تایم",
+          "ipa": "/taɪm/"
+        },
+        "meaning": {
+          "fa": "وقت",
+          "en": "hours and minutes"
+        },
+        "example": {
+          "text": "Yes, it runs until eleven at night, so you have plenty of time for the return trip.",
+          "translation": {
+            "en": "Yes, it runs until eleven at night, so you have plenty of time for the return trip.",
+            "fa": "بله، تا یازده شب کار می‌کند، پس برای برگشت وقت زیادی دارید."
+          }
+        }
+      },
+      {
+        "id": "return",
+        "text": "return",
+        "pronunciation": {
+          "faReading": "ری‌تِرن",
+          "ipa": "/rɪˈtɜːrn/"
+        },
+        "meaning": {
+          "fa": "برگشت",
+          "en": "the trip back"
+        },
+        "example": {
+          "text": "Yes, it runs until eleven at night, so you have plenty of time for the return trip.",
+          "translation": {
+            "en": "Yes, it runs until eleven at night, so you have plenty of time for the return trip.",
+            "fa": "بله، تا یازده شب کار می‌کند، پس برای برگشت وقت زیادی دارید."
+          }
+        }
+      },
+      {
+        "id": "trip",
+        "text": "trip",
+        "pronunciation": {
+          "faReading": "تریپ",
+          "ipa": "/trɪp/"
+        },
+        "meaning": {
+          "fa": "سفر؛ رفتن",
+          "en": "trip; a short journey"
+        },
+        "example": {
+          "text": "Yes, it runs until eleven at night, so you have plenty of time for the return trip.",
+          "translation": {
+            "en": "Yes, it runs until eleven at night, so you have plenty of time for the return trip.",
+            "fa": "بله، تا یازده شب کار می‌کند، پس برای برگشت وقت زیادی دارید."
+          }
+        }
+      },
+      {
+        "id": "thank",
+        "text": "thank",
+        "pronunciation": {
+          "faReading": "ثَنک",
+          "ipa": "/θæŋk/"
+        },
+        "meaning": {
+          "fa": "تشکر",
+          "en": "say thanks"
+        },
+        "example": {
+          "text": "Thank you for the complete information, I feel ready to travel now.",
+          "translation": {
+            "en": "Thank you for the complete information, I feel ready to travel now.",
+            "fa": "ممنون بابت اطلاعات کامل، حالا برای سفر آماده‌ام."
+          }
+        }
+      },
+      {
+        "id": "complete",
+        "text": "complete",
+        "pronunciation": {
+          "faReading": "کِمپلیت",
+          "ipa": "/kəmˈpliːt/"
+        },
+        "meaning": {
+          "fa": "کامل؛ انجام‌شده",
+          "en": "finished"
+        },
+        "example": {
+          "text": "Thank you for the complete information, I feel ready to travel now.",
+          "translation": {
+            "en": "Thank you for the complete information, I feel ready to travel now.",
+            "fa": "ممنون بابت اطلاعات کامل، حالا برای سفر آماده‌ام."
+          }
+        }
+      },
+      {
+        "id": "information",
+        "text": "information",
+        "pronunciation": {
+          "faReading": "اینفُرمِیشن",
+          "ipa": "/ˌɪnfərˈmeɪʃn/"
+        },
+        "meaning": {
+          "fa": "اطلاعات",
+          "en": "facts, details"
+        },
+        "example": {
+          "text": "Thank you for the complete information, I feel ready to travel now.",
+          "translation": {
+            "en": "Thank you for the complete information, I feel ready to travel now.",
+            "fa": "ممنون بابت اطلاعات کامل، حالا برای سفر آماده‌ام."
+          }
+        }
+      },
+      {
+        "id": "feel",
+        "text": "feel",
+        "pronunciation": {
+          "faReading": "فیل",
+          "ipa": "/fiːl/"
+        },
+        "meaning": {
+          "fa": "حس کردن",
+          "en": "touch; sense"
+        },
+        "example": {
+          "text": "Thank you for the complete information, I feel ready to travel now.",
+          "translation": {
+            "en": "Thank you for the complete information, I feel ready to travel now.",
+            "fa": "ممنون بابت اطلاعات کامل، حالا برای سفر آماده‌ام."
+          }
+        }
+      },
+      {
+        "id": "ready",
+        "text": "ready",
+        "pronunciation": {
+          "faReading": "رِدی",
+          "ipa": "/ˈredi/"
+        },
+        "meaning": {
+          "fa": "آماده",
+          "en": "set to use"
+        },
+        "example": {
+          "text": "Thank you for the complete information, I feel ready to travel now.",
+          "translation": {
+            "en": "Thank you for the complete information, I feel ready to travel now.",
+            "fa": "ممنون بابت اطلاعات کامل، حالا برای سفر آماده‌ام."
+          }
+        }
+      },
+      {
+        "id": "travel",
+        "text": "travel",
+        "pronunciation": {
+          "faReading": "ترَوِل",
+          "ipa": "/ˈtrævl/"
+        },
+        "meaning": {
+          "fa": "سفر کردن",
+          "en": "go on trips"
+        },
+        "example": {
+          "text": "Thank you for the complete information, I feel ready to travel now.",
+          "translation": {
+            "en": "Thank you for the complete information, I feel ready to travel now.",
+            "fa": "ممنون بابت اطلاعات کامل، حالا برای سفر آماده‌ام."
+          }
+        }
+      },
+      {
+        "id": "now",
+        "text": "now",
+        "pronunciation": {
+          "faReading": "ناو",
+          "ipa": "/naʊ/"
+        },
+        "meaning": {
+          "fa": "الان",
+          "en": "at this time"
+        },
+        "example": {
+          "text": "Thank you for the complete information, I feel ready to travel now.",
+          "translation": {
+            "en": "Thank you for the complete information, I feel ready to travel now.",
+            "fa": "ممنون بابت اطلاعات کامل، حالا برای سفر آماده‌ام."
+          }
+        }
+      },
+      {
+        "id": "are",
+        "text": "are",
+        "pronunciation": {
+          "faReading": "آر",
+          "ipa": "/ɑːr/"
+        },
+        "meaning": {
+          "fa": "هستید/هستند",
+          "en": "you/they are"
+        },
+        "example": {
+          "text": "You are welcome, and have a pleasant trip.",
+          "translation": {
+            "en": "You are welcome, and have a pleasant trip.",
+            "fa": "خواهش می‌کنم، سفر خوشی داشته باشید."
+          }
+        }
+      },
+      {
+        "id": "welcome",
+        "text": "welcome",
+        "pronunciation": {
+          "faReading": "وِلکِم",
+          "ipa": "/ˈwelkəm/"
+        },
+        "meaning": {
+          "fa": "خواهش می‌کنم",
+          "en": "polite reply to thanks"
+        },
+        "example": {
+          "text": "You are welcome, and have a pleasant trip.",
+          "translation": {
+            "en": "You are welcome, and have a pleasant trip.",
+            "fa": "خواهش می‌کنم، سفر خوشی داشته باشید."
+          }
+        }
+      },
+      {
+        "id": "pleasant",
+        "text": "pleasant",
+        "pronunciation": {
+          "faReading": "پلِزِنت",
+          "ipa": "/ˈpleznt/"
+        },
+        "meaning": {
+          "fa": "خوشایند",
+          "en": "nice"
+        },
+        "example": {
+          "text": "You are welcome, and have a pleasant trip.",
+          "translation": {
+            "en": "You are welcome, and have a pleasant trip.",
+            "fa": "خواهش می‌کنم، سفر خوشی داشته باشید."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "which-should-i-take",
+        "title": {
+          "en": "Which bus should I take to reach the central square?",
+          "fa": "برای رسیدن به میدان مرکزی کدام اتوبوس را سوار شوم؟"
+        },
+        "explanation": {
+          "en": "Which + noun + should I + verb? asks for advice between options. To + verb gives the purpose.",
+          "fa": "Which + اسم + should I + فعل؟ بین گزینه‌ها راهنمایی می‌خواهد و to + فعل هدف را می‌گوید."
+        },
+        "example": {
+          "text": "Which bus should I take to reach the central square, do you know?",
+          "translation": {
+            "en": "Which bus should I take to reach the central square, do you know?",
+            "fa": "برای رسیدن به میدان مرکزی کدام اتوبوس را سوار شوم؟ می‌دانید؟"
+          }
+        },
+        "takeaway": {
+          "en": "Use 'which bus/train should I take to …?' to plan a trip.",
+          "fa": "برای برنامه‌ریزی سفر از which bus/train should I take to …? استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Which … should I …?",
+              "fa": "Which … should I …؟"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "which bus should i take to reach the central square"
+                },
+                {
+                  "en": "Which + noun + should I take + to + verb?",
+                  "fa": "برای … کدام … را سوار شوم؟"
+                },
+                {
+                  "en": "Ask advice",
+                  "fa": "درخواست راهنمایی"
+                }
+              ],
+              [
+                {
+                  "text": "you need bus number twenty three"
+                },
+                {
+                  "en": "You need + noun + number",
+                  "fa": "… شمارهٔ … لازم دارید"
+                },
+                {
+                  "en": "Answer",
+                  "fa": "پاسخ"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "directly-or-change",
+        "title": {
+          "en": "Does this bus go directly, or do I need to change buses?",
+          "fa": "این اتوبوس مستقیم می‌رود یا باید اتوبوس عوض کنم؟"
+        },
+        "explanation": {
+          "en": "Change buses uses a plural noun because you move from one bus to another.",
+          "fa": "Change buses با اسم جمع می‌آید چون از یک اتوبوس به اتوبوس دیگر می‌روی."
+        },
+        "example": {
+          "text": "Does this bus go directly to the central square, or do I need to change buses?",
+          "translation": {
+            "en": "Does this bus go directly to the central square, or do I need to change buses?",
+            "fa": "این اتوبوس مستقیم به میدان مرکزی می‌رود یا باید اتوبوس عوض کنم؟"
+          }
+        },
+        "takeaway": {
+          "en": "Use 'do I need to change buses/trains?' to ask about transfers.",
+          "fa": "برای پرسیدن تعویض وسیله از do I need to change buses/trains? استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Change + plural noun",
+              "fa": "change و اسم جمع"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "does this bus go directly to the central square , or do i need to change buses"
+                },
+                {
+                  "en": "Does + noun + go directly … , or do I need to change + plural?",
+                  "fa": "مستقیم می‌رود یا باید … عوض کنم؟"
+                },
+                {
+                  "en": "Ask about transfers",
+                  "fa": "پرسیدن تعویض"
+                }
+              ],
+              [
+                {
+                  "text": "it goes directly , no need to change"
+                },
+                {
+                  "en": "it goes directly , no need to + verb",
+                  "fa": "مستقیم می‌رود ، نیازی به … نیست"
+                },
+                {
+                  "en": "Answer",
+                  "fa": "پاسخ"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "how-often",
+        "title": {
+          "en": "How often does the bus come?",
+          "fa": "اتوبوس هر چند وقت یک‌بار می‌آید؟"
+        },
+        "explanation": {
+          "en": "How often asks about frequency. How long asks about duration.",
+          "fa": "How often دفعات را می‌پرسد و how long مدت را."
+        },
+        "example": {
+          "text": "How often does the bus come, and how long is the ride to the square?",
+          "translation": {
+            "en": "How often does the bus come, and how long is the ride to the square?",
+            "fa": "اتوبوس هر چند وقت یک‌بار می‌آید و مسیر تا میدان چقدر طول می‌کشد؟"
+          }
+        },
+        "takeaway": {
+          "en": "Use 'how often …?' and 'how long is the ride?' for timetables.",
+          "fa": "برای جدول زمانی از how often …? و how long is the ride? استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "How often / how long",
+              "fa": "How often و how long"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "how often does the bus come"
+                },
+                {
+                  "en": "How often does + noun + verb?",
+                  "fa": "… هر چند وقت …؟"
+                },
+                {
+                  "en": "Ask frequency",
+                  "fa": "پرسیدن دفعات"
+                }
+              ],
+              [
+                {
+                  "text": "and how long is the ride to the square"
+                },
+                {
+                  "en": "how long is the + noun + to + place?",
+                  "fa": "… تا … چقدر است؟"
+                },
+                {
+                  "en": "Ask duration",
+                  "fa": "پرسیدن مدت"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "every-ten-minutes",
+        "title": {
+          "en": "The bus comes every ten minutes.",
+          "fa": "اتوبوس هر ده دقیقه می‌آید."
+        },
+        "explanation": {
+          "en": "Every + number + plural time noun gives a regular interval. Present simple is used for timetables.",
+          "fa": "Every + عدد + اسم جمع زمان فاصلهٔ منظم را می‌گوید و حال ساده برای جدول زمانی است."
+        },
+        "example": {
+          "text": "The bus comes every ten minutes, and the ride to the square is about twenty minutes.",
+          "translation": {
+            "en": "The bus comes every ten minutes, and the ride to the square is about twenty minutes.",
+            "fa": "اتوبوس هر ده دقیقه می‌آید و مسیر تا میدان حدود بیست دقیقه است."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'every … minutes' to describe frequency.",
+          "fa": "برای توصیف دفعات از every … minutes استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Frequency with every",
+              "fa": "دفعات با every"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "the bus comes every ten minutes"
+                },
+                {
+                  "en": "noun + comes every + number + minutes",
+                  "fa": "… هر … دقیقه می‌آید"
+                },
+                {
+                  "en": "Give frequency",
+                  "fa": "گفتن دفعات"
+                }
+              ],
+              [
+                {
+                  "text": "the ride to the square is about twenty minutes"
+                },
+                {
+                  "en": "the ride + is about + time",
+                  "fa": "مسیر حدود … است"
+                },
+                {
+                  "en": "Give duration",
+                  "fa": "گفتن مدت"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "can-or",
+        "title": {
+          "en": "You can buy the ticket from the driver, or use the card at the machine.",
+          "fa": "می‌توانید بلیت را از راننده بخرید یا از کارت در دستگاه استفاده کنید."
+        },
+        "explanation": {
+          "en": "Can + verb, or + verb gives two possible ways. From the driver / at the machine says where.",
+          "fa": "Can + فعل، or + فعل دو راه ممکن می‌دهد و from the driver / at the machine محل را می‌گوید."
+        },
+        "example": {
+          "text": "You can buy the ticket from the driver, or use the rechargeable card at the machine.",
+          "translation": {
+            "en": "You can buy the ticket from the driver, or use the rechargeable card at the machine.",
+            "fa": "می‌توانید بلیت را از راننده بخرید یا از کارت قابل شارژ در دستگاه استفاده کنید."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'you can …, or …' to give options.",
+          "fa": "برای دادن گزینه از you can …, or … استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Giving options",
+              "fa": "دادن گزینه"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "you can buy the ticket from the driver , or use the rechargeable card at the machine"
+                },
+                {
+                  "en": "You can + verb … , or + verb …",
+                  "fa": "می‌توانید … یا …"
+                },
+                {
+                  "en": "Options",
+                  "fa": "گزینه‌ها"
+                }
+              ],
+              [
+                {
+                  "text": "is there a single ticket"
+                },
+                {
+                  "en": "Is there a + adj + noun?",
+                  "fa": "… هست؟"
+                },
+                {
+                  "en": "Ask",
+                  "fa": "پرسیدن"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "until-so",
+        "title": {
+          "en": "It runs until eleven at night, so you have plenty of time.",
+          "fa": "تا یازده شب کار می‌کند، پس وقت زیادی دارید."
+        },
+        "explanation": {
+          "en": "Run here means operate. Until + time gives the end. So + clause gives the result.",
+          "fa": "Run در اینجا یعنی سرویس‌دهی، until + زمان پایان را می‌گوید و so + بند نتیجه را."
+        },
+        "example": {
+          "text": "Yes, it runs until eleven at night, so you have plenty of time for the return trip.",
+          "translation": {
+            "en": "Yes, it runs until eleven at night, so you have plenty of time for the return trip.",
+            "fa": "بله، تا یازده شب کار می‌کند، پس برای برگشت وقت زیادی دارید."
+          }
+        },
+        "takeaway": {
+          "en": "Use 'it runs until …, so …' to explain last services.",
+          "fa": "برای توضیح آخرین سرویس از it runs until …, so … استفاده کن."
+        },
+        "tables": [
+          {
+            "title": {
+              "en": "Until and so",
+              "fa": "until و so"
+            },
+            "columns": [
+              {
+                "en": "From the dialogue",
+                "fa": "از گفت‌وگو"
+              },
+              {
+                "en": "Pattern",
+                "fa": "الگو"
+              },
+              {
+                "en": "Use",
+                "fa": "کاربرد"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "it runs until eleven at night , so you have plenty of time for the return trip"
+                },
+                {
+                  "en": "it runs until + time , so + clause",
+                  "fa": "تا … کار می‌کند ، پس …"
+                },
+                {
+                  "en": "End time + result",
+                  "fa": "زمان پایان و نتیجه"
+                }
+              ],
+              [
+                {
+                  "text": "does the bus run late in the evening as well"
+                },
+                {
+                  "en": "Does + noun + run late … as well?",
+                  "fa": "… دیروقت هم کار می‌کند؟"
+                },
+                {
+                  "en": "Ask",
+                  "fa": "پرسیدن"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "central-square",
+        "text": "central square",
+        "pronunciation": {
+          "faReading": "سِنترِل اِسکوِر",
+          "ipa": "/ˈsentrəl skwer/"
+        },
+        "meaning": {
+          "en": "the main square of the city",
+          "fa": "میدان مرکزی"
+        },
+        "context": {
+          "en": "Arman's destination.",
+          "fa": "مقصد آرمان."
+        },
+        "example": {
+          "text": "Which bus should I take to reach the central square, do you know?",
+          "translation": {
+            "en": "Which bus should I take to reach the central square, do you know?",
+            "fa": "برای رسیدن به میدان مرکزی کدام اتوبوس را سوار شوم؟ می‌دانید؟"
+          }
+        }
+      },
+      {
+        "id": "change-buses",
+        "text": "change buses",
+        "pronunciation": {
+          "faReading": "چِینج باسیز",
+          "ipa": "/tʃeɪndʒ ˈbʌsɪz/"
+        },
+        "meaning": {
+          "en": "move from one bus to another",
+          "fa": "اتوبوس عوض کردن"
+        },
+        "context": {
+          "en": "Not needed on this route.",
+          "fa": "در این مسیر لازم نیست."
+        },
+        "example": {
+          "text": "Does this bus go directly to the central square, or do I need to change buses?",
+          "translation": {
+            "en": "Does this bus go directly to the central square, or do I need to change buses?",
+            "fa": "این اتوبوس مستقیم به میدان مرکزی می‌رود یا باید اتوبوس عوض کنم؟"
+          }
+        }
+      },
+      {
+        "id": "how-often",
+        "text": "How often",
+        "pronunciation": {
+          "faReading": "هاو آفِن",
+          "ipa": "/haʊ ˈɔːfn/"
+        },
+        "meaning": {
+          "en": "how many times in a period",
+          "fa": "هر چند وقت یک‌بار"
+        },
+        "context": {
+          "en": "Arman's question about the bus.",
+          "fa": "سؤال آرمان دربارهٔ اتوبوس."
+        },
+        "example": {
+          "text": "How often does the bus come, and how long is the ride to the square?",
+          "translation": {
+            "en": "How often does the bus come, and how long is the ride to the square?",
+            "fa": "اتوبوس هر چند وقت یک‌بار می‌آید و مسیر تا میدان چقدر طول می‌کشد؟"
+          }
+        }
+      },
+      {
+        "id": "rechargeable-card",
+        "text": "rechargeable card",
+        "pronunciation": {
+          "faReading": "ری‌چارجِبِل کارد",
+          "ipa": "/riːˈtʃɑːrdʒəbl kɑːrd/"
+        },
+        "meaning": {
+          "en": "a travel card you can top up",
+          "fa": "کارت قابل شارژ"
+        },
+        "context": {
+          "en": "One way to pay.",
+          "fa": "یک راه پرداخت."
+        },
+        "example": {
+          "text": "You can buy the ticket from the driver, or use the rechargeable card at the machine.",
+          "translation": {
+            "en": "You can buy the ticket from the driver, or use the rechargeable card at the machine.",
+            "fa": "می‌توانید بلیت را از راننده بخرید یا از کارت قابل شارژ در دستگاه استفاده کنید."
+          }
+        }
+      },
+      {
+        "id": "bus-stop-sign",
+        "text": "bus stop sign",
+        "pronunciation": {
+          "faReading": "باس اِستاپ ساین",
+          "ipa": "/bʌs stɑːp saɪn/"
+        },
+        "meaning": {
+          "en": "the sign that shows where the bus stops",
+          "fa": "تابلوی ایستگاه اتوبوس"
+        },
+        "context": {
+          "en": "Where to stand.",
+          "fa": "جای ایستادن."
+        },
+        "example": {
+          "text": "Stand at the bus stop sign, on this corner, the bus stops right in front of you.",
+          "translation": {
+            "en": "Stand at the bus stop sign, on this corner, the bus stops right in front of you.",
+            "fa": "کنار تابلوی ایستگاه اتوبوس، سر همین نبش بایستید، اتوبوس درست جلوی شما می‌ایستد."
+          }
+        }
+      },
+      {
+        "id": "return-trip",
+        "text": "return trip",
+        "pronunciation": {
+          "faReading": "ری‌تِرن تریپ",
+          "ipa": "/rɪˈtɜːrn trɪp/"
+        },
+        "meaning": {
+          "en": "the journey back",
+          "fa": "مسیر برگشت"
+        },
+        "context": {
+          "en": "Why the late service matters.",
+          "fa": "اهمیت سرویس دیروقت."
+        },
+        "example": {
+          "text": "Yes, it runs until eleven at night, so you have plenty of time for the return trip.",
+          "translation": {
+            "en": "Yes, it runs until eleven at night, so you have plenty of time for the return trip.",
+            "fa": "بله، تا یازده شب کار می‌کند، پس برای برگشت وقت زیادی دارید."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "gist-question",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "What does Arman want to know?",
+          "fa": "آرمان می‌خواهد چه چیزی بداند؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "which bus goes to the central square",
+              "fa": "کدام اتوبوس به میدان مرکزی می‌رود"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "where the metro is",
+              "fa": "مترو کجاست"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "how to rent a bike",
+              "fa": "چطور دوچرخه کرایه کند"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "where to park",
+              "fa": "کجا پارک کند"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "Which bus should I take to reach the central square?",
+          "fa": "برای رسیدن به میدان مرکزی کدام اتوبوس را سوار شوم؟"
+        },
+        "evidenceTurnIds": [
+          "t01"
+        ]
+      },
+      {
+        "id": "detail-number",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "Which bus number does Arman need?",
+          "fa": "آرمان اتوبوس شمارهٔ چند را لازم دارد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "23",
+              "fa": "۲۳"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "32",
+              "fa": "۳۲"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "13",
+              "fa": "۱۳"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "20",
+              "fa": "۲۰"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "You need bus number twenty three.",
+          "fa": "اتوبوس شمارهٔ بیست‌وسه را لازم دارید."
+        },
+        "evidenceTurnIds": [
+          "t02"
+        ]
+      },
+      {
+        "id": "detail-change",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "Does Arman need to change buses?",
+          "fa": "آرمان باید اتوبوس عوض کند؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "no, it goes directly",
+              "fa": "نه، مستقیم می‌رود"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "yes, once",
+              "fa": "بله، یک‌بار"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "yes, twice",
+              "fa": "بله، دو بار"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "only at night",
+              "fa": "فقط شب"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "It goes directly, no need to change.",
+          "fa": "مستقیم می‌رود و نیازی به تعویض نیست."
+        },
+        "evidenceTurnIds": [
+          "t04"
+        ]
+      },
+      {
+        "id": "detail-timing",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "How often does the bus come, and how long is the ride?",
+          "fa": "اتوبوس هر چند وقت می‌آید و مسیر چقدر طول می‌کشد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "every ten minutes; about twenty minutes",
+              "fa": "هر ده دقیقه؛ حدود بیست دقیقه"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "every twenty minutes; about ten minutes",
+              "fa": "هر بیست دقیقه؛ حدود ده دقیقه"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "every hour; about an hour",
+              "fa": "هر ساعت؛ حدود یک ساعت"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "every five minutes; five minutes",
+              "fa": "هر پنج دقیقه؛ پنج دقیقه"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "The bus comes every ten minutes, and the ride to the square is about twenty minutes.",
+          "fa": "اتوبوس هر ده دقیقه می‌آید و مسیر تا میدان حدود بیست دقیقه است."
+        },
+        "evidenceTurnIds": [
+          "t06"
+        ]
+      },
+      {
+        "id": "detail-ticket",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "How can Arman pay?",
+          "fa": "آرمان چطور می‌تواند پرداخت کند؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "buy from the driver or use a rechargeable card",
+              "fa": "از راننده بخرد یا کارت قابل شارژ"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "only online",
+              "fa": "فقط آنلاین"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "only in cash at a shop",
+              "fa": "فقط نقدی در مغازه"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "the bus is free",
+              "fa": "اتوبوس رایگان است"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "You can buy the ticket from the driver, or use the rechargeable card at the machine.",
+          "fa": "می‌توانید بلیت را از راننده بخرید یا از کارت قابل شارژ در دستگاه استفاده کنید."
+        },
+        "evidenceTurnIds": [
+          "t08"
+        ]
+      },
+      {
+        "id": "review-late",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "en": "Until when does the bus run?",
+          "fa": "اتوبوس تا کی کار می‌کند؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "until eleven at night",
+              "fa": "تا یازده شب"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "until nine at night",
+              "fa": "تا نه شب"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "until midnight",
+              "fa": "تا نیمه‌شب"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "only in the daytime",
+              "fa": "فقط روز"
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "It runs until eleven at night, so you have plenty of time for the return trip.",
+          "fa": "تا یازده شب کار می‌کند، پس برای برگشت وقت زیادی دارید."
+        },
+        "evidenceTurnIds": [
+          "t12"
+        ]
+      }
+    ]
+  }
+}
