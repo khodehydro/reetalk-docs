@@ -3,7 +3,7 @@
 
 Default: preserve the repository's source dialogue (4+ turns per speaker).
 --studio: additionally enforce the proposed Studio minimum (5+ per speaker).
---language tr: validate Turkish drafts (default: en).
+--language tr / es: validate Turkish / Spanish drafts (default: en).
 --category 01: limit validation/completeness to one numbered chapter.
 --require-complete: fail if any selected source text has no matching draft.
 Structural validation is not a substitute for bilingual editorial review.
@@ -16,11 +16,17 @@ import json
 from pathlib import Path
 import re
 import sys
+import unicodedata
 
 ROOT = Path(__file__).resolve().parents[1]
 ENGLISH = ROOT / "سناریو" / "انگلیسی"
 TURKISH = ROOT / "سناریو" / "ترکی"
-LANGUAGES = {"en": (ENGLISH, "en-US", "English"), "tr": (TURKISH, "tr-TR", "Turkish")}
+SPANISH = ROOT / "سناریو" / "اسپانیایی"
+LANGUAGES = {
+    "en": (ENGLISH, "en-US", "English"),
+    "tr": (TURKISH, "tr-TR", "Turkish"),
+    "es": (SPANISH, "es-419", "Spanish"),
+}
 SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*\Z")
 # Only names actually spoken in authored lessons; ordinary words still need cards.
 PROPER_NAMES = {
@@ -90,9 +96,11 @@ def pronunciation(value, at):
 
 
 def word_key(text, language="en"):
-    """Keep internal apostrophes/dots; use Turkish-aware case folding."""
+    """Keep internal dots/apostrophes and accents; normalize Spanish edge punctuation."""
     if language == "tr":
         text = text.translate(str.maketrans({"I": "ı", "İ": "i"}))
+    if language == "es":
+        return unicodedata.normalize("NFC", text).strip(".,!?¡¿;:").lower()
     return text.strip(".,!?").lower()
 
 
