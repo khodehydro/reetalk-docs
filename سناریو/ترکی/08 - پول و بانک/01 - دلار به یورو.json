@@ -1,0 +1,2141 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "tr-t08-s01",
+  "categoryId": "money-and-banking",
+  "targetLanguage": "tr",
+  "locale": "tr-TR",
+  "level": "A1",
+  "title": {
+    "fa": "دلار به یورو",
+    "en": "Dollars into Euros"
+  },
+  "objective": {
+    "fa": "نرخ و کمیسیون و سقف تبدیل ارز را از مبلغ انتخابی جدا کن و مبلغ دریافتی را بفهم.",
+    "en": "Distinguish an exchange rate, commission, and limit from the selected amount and identify the payout."
+  },
+  "speakers": [
+    {
+      "id": "reza",
+      "name": "Reza",
+      "gender": "man"
+    },
+    {
+      "id": "banker",
+      "name": "Banker",
+      "gender": "woman"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "reza",
+      "text": "Doları avroya çevirmek istiyorum, kur ne kadar?",
+      "translation": {
+        "fa": "می‌خواهم دلار را به یورو تبدیل کنم؛ نرخ چقدر است؟",
+        "en": "I would like to exchange dollars for euros; what is the rate?"
+      },
+      "tokens": [
+        {
+          "surface": "Doları",
+          "gloss": {
+            "fa": "دلار را",
+            "en": "dollars (object)"
+          }
+        },
+        {
+          "surface": "avroya",
+          "gloss": {
+            "fa": "به یورو",
+            "en": "into euros"
+          }
+        },
+        {
+          "surface": "çevirmek",
+          "gloss": {
+            "fa": "تبدیل‌کردن",
+            "en": "to exchange"
+          }
+        },
+        {
+          "surface": "istiyorum,",
+          "gloss": {
+            "fa": "می‌خواهم",
+            "en": "I want"
+          }
+        },
+        {
+          "surface": "kur",
+          "gloss": {
+            "fa": "نرخ ارز",
+            "en": "exchange rate"
+          }
+        },
+        {
+          "surface": "ne",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "kadar?",
+          "gloss": {
+            "fa": "تا؛ در ne kadar: چقدر",
+            "en": "up to; with ne: how much or how long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "banker",
+      "text": "Bu işlem için bir dolar doksan avro senti.",
+      "translation": {
+        "fa": "برای این معامله هر دلار نود سنت یورو است.",
+        "en": "For this transaction, one dollar is ninety euro cents."
+      },
+      "tokens": [
+        {
+          "surface": "Bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "işlem",
+          "gloss": {
+            "fa": "تراکنش؛ عملیات",
+            "en": "transaction; process"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "bir",
+          "gloss": {
+            "fa": "یک",
+            "en": "a; one"
+          }
+        },
+        {
+          "surface": "dolar",
+          "gloss": {
+            "fa": "دلار",
+            "en": "dollar"
+          }
+        },
+        {
+          "surface": "doksan",
+          "gloss": {
+            "fa": "نود",
+            "en": "ninety"
+          }
+        },
+        {
+          "surface": "avro",
+          "gloss": {
+            "fa": "یورو",
+            "en": "euros"
+          }
+        },
+        {
+          "surface": "senti.",
+          "gloss": {
+            "fa": "سنت؛ جزء ترکیب یورو",
+            "en": "cents (compound form)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "reza",
+      "text": "Başka yerlerde de aynı mı?",
+      "translation": {
+        "fa": "در جاهای دیگر هم همین است؟",
+        "en": "Is it the same elsewhere?"
+      },
+      "tokens": [
+        {
+          "surface": "Başka",
+          "gloss": {
+            "fa": "دیگر",
+            "en": "other; else"
+          }
+        },
+        {
+          "surface": "yerlerde",
+          "gloss": {
+            "fa": "در جاها",
+            "en": "elsewhere; in places"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "aynı",
+          "gloss": {
+            "fa": "همان",
+            "en": "same"
+          }
+        },
+        {
+          "surface": "mı?",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "banker",
+      "text": "Kurlar değişebilir, burada bu işlem için komisyon yok.",
+      "translation": {
+        "fa": "نرخ‌ها ممکن است متفاوت باشند؛ اینجا برای این معامله کمیسیون نداریم.",
+        "en": "Rates can differ; there is no commission here for this transaction."
+      },
+      "tokens": [
+        {
+          "surface": "Kurlar",
+          "gloss": {
+            "fa": "نرخ‌های ارز",
+            "en": "exchange rates"
+          }
+        },
+        {
+          "surface": "değişebilir,",
+          "gloss": {
+            "fa": "می‌تواند متفاوت باشد",
+            "en": "may vary"
+          }
+        },
+        {
+          "surface": "burada",
+          "gloss": {
+            "fa": "اینجا",
+            "en": "here"
+          }
+        },
+        {
+          "surface": "bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "işlem",
+          "gloss": {
+            "fa": "تراکنش؛ عملیات",
+            "en": "transaction; process"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "komisyon",
+          "gloss": {
+            "fa": "کمیسیون",
+            "en": "commission"
+          }
+        },
+        {
+          "surface": "yok.",
+          "gloss": {
+            "fa": "نیست",
+            "en": "there is not; have no"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "reza",
+      "text": "Ne kadar çevirebilirim, bir sınır var mı?",
+      "translation": {
+        "fa": "چقدر می‌توانم تبدیل کنم؛ سقفی دارد؟",
+        "en": "How much can I exchange; is there a limit?"
+      },
+      "tokens": [
+        {
+          "surface": "Ne",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "kadar",
+          "gloss": {
+            "fa": "تا؛ در ne kadar: چقدر",
+            "en": "up to; with ne: how much or how long"
+          }
+        },
+        {
+          "surface": "çevirebilirim,",
+          "gloss": {
+            "fa": "می‌توانم تبدیل کنم",
+            "en": "I can exchange"
+          }
+        },
+        {
+          "surface": "bir",
+          "gloss": {
+            "fa": "یک",
+            "en": "a; one"
+          }
+        },
+        {
+          "surface": "sınır",
+          "gloss": {
+            "fa": "سقف؛ محدودیت",
+            "en": "limit"
+          }
+        },
+        {
+          "surface": "var",
+          "gloss": {
+            "fa": "هست؛ وجود دارد",
+            "en": "there is; have"
+          }
+        },
+        {
+          "surface": "mı?",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "banker",
+      "text": "Bu işlemde sınır beş yüz dolar, kimlik belgesi gerekiyor.",
+      "translation": {
+        "fa": "در این معامله سقف پانصد دلار است؛ مدرک شناسایی لازم است.",
+        "en": "For this transaction the limit is five hundred dollars; an identity document is required."
+      },
+      "tokens": [
+        {
+          "surface": "Bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "işlemde",
+          "gloss": {
+            "fa": "در معامله",
+            "en": "in the transaction"
+          }
+        },
+        {
+          "surface": "sınır",
+          "gloss": {
+            "fa": "سقف؛ محدودیت",
+            "en": "limit"
+          }
+        },
+        {
+          "surface": "beş",
+          "gloss": {
+            "fa": "پنج",
+            "en": "five"
+          }
+        },
+        {
+          "surface": "yüz",
+          "gloss": {
+            "fa": "صد",
+            "en": "hundred"
+          }
+        },
+        {
+          "surface": "dolar,",
+          "gloss": {
+            "fa": "دلار",
+            "en": "dollar"
+          }
+        },
+        {
+          "surface": "kimlik",
+          "gloss": {
+            "fa": "هویت؛ شناسایی",
+            "en": "identity"
+          }
+        },
+        {
+          "surface": "belgesi",
+          "gloss": {
+            "fa": "مدرک؛ جزء ترکیب",
+            "en": "document (compound form)"
+          }
+        },
+        {
+          "surface": "gerekiyor.",
+          "gloss": {
+            "fa": "لازم است",
+            "en": "is necessary"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "reza",
+      "text": "Pasaportum var, yeterli mi?",
+      "translation": {
+        "fa": "گذرنامه دارم؛ کافی است؟",
+        "en": "I have my passport; is that enough?"
+      },
+      "tokens": [
+        {
+          "surface": "Pasaportum",
+          "gloss": {
+            "fa": "گذرنامه‌ام",
+            "en": "my passport"
+          }
+        },
+        {
+          "surface": "var,",
+          "gloss": {
+            "fa": "هست؛ وجود دارد",
+            "en": "there is; have"
+          }
+        },
+        {
+          "surface": "yeterli",
+          "gloss": {
+            "fa": "کافی",
+            "en": "enough"
+          }
+        },
+        {
+          "surface": "mi?",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "banker",
+      "text": "Bu işlem için yeterli, ne kadar çevireceksiniz?",
+      "translation": {
+        "fa": "برای این معامله کافی است؛ چقدر تبدیل می‌کنید؟",
+        "en": "It is enough for this transaction; how much will you exchange?"
+      },
+      "tokens": [
+        {
+          "surface": "Bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "işlem",
+          "gloss": {
+            "fa": "تراکنش؛ عملیات",
+            "en": "transaction; process"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "yeterli,",
+          "gloss": {
+            "fa": "کافی",
+            "en": "enough"
+          }
+        },
+        {
+          "surface": "ne",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "kadar",
+          "gloss": {
+            "fa": "تا؛ در ne kadar: چقدر",
+            "en": "up to; with ne: how much or how long"
+          }
+        },
+        {
+          "surface": "çevireceksiniz?",
+          "gloss": {
+            "fa": "تبدیل خواهید کرد",
+            "en": "you will exchange"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "reza",
+      "text": "Yüz dolar, para ve pasaportum burada.",
+      "translation": {
+        "fa": "صد دلار؛ پول و گذرنامه‌ام اینجاست.",
+        "en": "One hundred dollars; here are the money and my passport."
+      },
+      "tokens": [
+        {
+          "surface": "Yüz",
+          "gloss": {
+            "fa": "صد",
+            "en": "hundred"
+          }
+        },
+        {
+          "surface": "dolar,",
+          "gloss": {
+            "fa": "دلار",
+            "en": "dollar"
+          }
+        },
+        {
+          "surface": "para",
+          "gloss": {
+            "fa": "پول",
+            "en": "money"
+          }
+        },
+        {
+          "surface": "ve",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "pasaportum",
+          "gloss": {
+            "fa": "گذرنامه‌ام",
+            "en": "my passport"
+          }
+        },
+        {
+          "surface": "burada.",
+          "gloss": {
+            "fa": "اینجا",
+            "en": "here"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "banker",
+      "text": "İşlemi tamamladım, doksan avro ve fişiniz burada.",
+      "translation": {
+        "fa": "معامله را کامل کردم؛ نود یورو و رسیدتان اینجاست.",
+        "en": "I have completed the transaction; here are ninety euros and your receipt."
+      },
+      "tokens": [
+        {
+          "surface": "İşlemi",
+          "gloss": {
+            "fa": "معامله را",
+            "en": "the transaction (object)"
+          }
+        },
+        {
+          "surface": "tamamladım,",
+          "gloss": {
+            "fa": "کامل کردم",
+            "en": "I completed"
+          }
+        },
+        {
+          "surface": "doksan",
+          "gloss": {
+            "fa": "نود",
+            "en": "ninety"
+          }
+        },
+        {
+          "surface": "avro",
+          "gloss": {
+            "fa": "یورو",
+            "en": "euros"
+          }
+        },
+        {
+          "surface": "ve",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "fişiniz",
+          "gloss": {
+            "fa": "رسید شما",
+            "en": "your receipt"
+          }
+        },
+        {
+          "surface": "burada.",
+          "gloss": {
+            "fa": "اینجا",
+            "en": "here"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "doları",
+        "pronunciation": {
+          "faReading": "داُلآراِ",
+          "ipa": "/dolaɾɯ/"
+        },
+        "meaning": {
+          "fa": "دلار را",
+          "en": "dollars (object)"
+        },
+        "example": {
+          "text": "Doları avroya çevirmek istiyorum, kur ne kadar?",
+          "translation": {
+            "fa": "می‌خواهم دلار را به یورو تبدیل کنم؛ نرخ چقدر است؟",
+            "en": "I would like to exchange dollars for euros; what is the rate?"
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "avroya",
+        "pronunciation": {
+          "faReading": "آوراُیآ",
+          "ipa": "/avɾoja/"
+        },
+        "meaning": {
+          "fa": "به یورو",
+          "en": "into euros"
+        },
+        "example": {
+          "text": "Doları avroya çevirmek istiyorum, kur ne kadar?",
+          "translation": {
+            "fa": "می‌خواهم دلار را به یورو تبدیل کنم؛ نرخ چقدر است؟",
+            "en": "I would like to exchange dollars for euros; what is the rate?"
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "çevirmek",
+        "pronunciation": {
+          "faReading": "چاِوایرماِک",
+          "ipa": "/tʃeviɾmek/"
+        },
+        "meaning": {
+          "fa": "تبدیل‌کردن",
+          "en": "to exchange"
+        },
+        "example": {
+          "text": "Doları avroya çevirmek istiyorum, kur ne kadar?",
+          "translation": {
+            "fa": "می‌خواهم دلار را به یورو تبدیل کنم؛ نرخ چقدر است؟",
+            "en": "I would like to exchange dollars for euros; what is the rate?"
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "istiyorum",
+        "pronunciation": {
+          "faReading": "یستییُروم",
+          "ipa": "/istijoɾum/"
+        },
+        "meaning": {
+          "fa": "می‌خواهم",
+          "en": "I want"
+        },
+        "example": {
+          "text": "Doları avroya çevirmek istiyorum, kur ne kadar?",
+          "translation": {
+            "fa": "می‌خواهم دلار را به یورو تبدیل کنم؛ نرخ چقدر است؟",
+            "en": "I would like to exchange dollars for euros; what is the rate?"
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "kur",
+        "pronunciation": {
+          "faReading": "کاور",
+          "ipa": "/kuɾ/"
+        },
+        "meaning": {
+          "fa": "نرخ ارز",
+          "en": "exchange rate"
+        },
+        "example": {
+          "text": "Doları avroya çevirmek istiyorum, kur ne kadar?",
+          "translation": {
+            "fa": "می‌خواهم دلار را به یورو تبدیل کنم؛ نرخ چقدر است؟",
+            "en": "I would like to exchange dollars for euros; what is the rate?"
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "ne",
+        "pronunciation": {
+          "faReading": "نِ",
+          "ipa": "/ne/"
+        },
+        "meaning": {
+          "fa": "چه",
+          "en": "what"
+        },
+        "example": {
+          "text": "Doları avroya çevirmek istiyorum, kur ne kadar?",
+          "translation": {
+            "fa": "می‌خواهم دلار را به یورو تبدیل کنم؛ نرخ چقدر است؟",
+            "en": "I would like to exchange dollars for euros; what is the rate?"
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "kadar",
+        "pronunciation": {
+          "faReading": "کادار",
+          "ipa": "/kadaɾ/"
+        },
+        "meaning": {
+          "fa": "تا؛ در ne kadar: چقدر",
+          "en": "up to; with ne: how much or how long"
+        },
+        "example": {
+          "text": "Doları avroya çevirmek istiyorum, kur ne kadar?",
+          "translation": {
+            "fa": "می‌خواهم دلار را به یورو تبدیل کنم؛ نرخ چقدر است؟",
+            "en": "I would like to exchange dollars for euros; what is the rate?"
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "bu",
+        "pronunciation": {
+          "faReading": "بو",
+          "ipa": "/bu/"
+        },
+        "meaning": {
+          "fa": "این",
+          "en": "this"
+        },
+        "example": {
+          "text": "Bu işlem için bir dolar doksan avro senti.",
+          "translation": {
+            "fa": "برای این معامله هر دلار نود سنت یورو است.",
+            "en": "For this transaction, one dollar is ninety euro cents."
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "işlem",
+        "pronunciation": {
+          "faReading": "یشلِم",
+          "ipa": "/iʃlem/"
+        },
+        "meaning": {
+          "fa": "تراکنش؛ عملیات",
+          "en": "transaction; process"
+        },
+        "example": {
+          "text": "Bu işlem için bir dolar doksan avro senti.",
+          "translation": {
+            "fa": "برای این معامله هر دلار نود سنت یورو است.",
+            "en": "For this transaction, one dollar is ninety euro cents."
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "için",
+        "pronunciation": {
+          "faReading": "یچین",
+          "ipa": "/itʃin/"
+        },
+        "meaning": {
+          "fa": "برای؛ به‌خاطر",
+          "en": "for; because of"
+        },
+        "example": {
+          "text": "Bu işlem için bir dolar doksan avro senti.",
+          "translation": {
+            "fa": "برای این معامله هر دلار نود سنت یورو است.",
+            "en": "For this transaction, one dollar is ninety euro cents."
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "bir",
+        "pronunciation": {
+          "faReading": "بیر",
+          "ipa": "/biɾ/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "a; one"
+        },
+        "example": {
+          "text": "Bu işlem için bir dolar doksan avro senti.",
+          "translation": {
+            "fa": "برای این معامله هر دلار نود سنت یورو است.",
+            "en": "For this transaction, one dollar is ninety euro cents."
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "dolar",
+        "pronunciation": {
+          "faReading": "داُلآر",
+          "ipa": "/dolaɾ/"
+        },
+        "meaning": {
+          "fa": "دلار",
+          "en": "dollar"
+        },
+        "example": {
+          "text": "Bu işlem için bir dolar doksan avro senti.",
+          "translation": {
+            "fa": "برای این معامله هر دلار نود سنت یورو است.",
+            "en": "For this transaction, one dollar is ninety euro cents."
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "doksan",
+        "pronunciation": {
+          "faReading": "داُکسآن",
+          "ipa": "/doksan/"
+        },
+        "meaning": {
+          "fa": "نود",
+          "en": "ninety"
+        },
+        "example": {
+          "text": "Bu işlem için bir dolar doksan avro senti.",
+          "translation": {
+            "fa": "برای این معامله هر دلار نود سنت یورو است.",
+            "en": "For this transaction, one dollar is ninety euro cents."
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "avro",
+        "pronunciation": {
+          "faReading": "اَورُ",
+          "ipa": "/avɾo/"
+        },
+        "meaning": {
+          "fa": "یورو",
+          "en": "euros"
+        },
+        "example": {
+          "text": "Bu işlem için bir dolar doksan avro senti.",
+          "translation": {
+            "fa": "برای این معامله هر دلار نود سنت یورو است.",
+            "en": "For this transaction, one dollar is ninety euro cents."
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "senti",
+        "pronunciation": {
+          "faReading": "ساِنتای",
+          "ipa": "/senti/"
+        },
+        "meaning": {
+          "fa": "سنت؛ جزء ترکیب یورو",
+          "en": "cents (compound form)"
+        },
+        "example": {
+          "text": "Bu işlem için bir dolar doksan avro senti.",
+          "translation": {
+            "fa": "برای این معامله هر دلار نود سنت یورو است.",
+            "en": "For this transaction, one dollar is ninety euro cents."
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "başka",
+        "pronunciation": {
+          "faReading": "باشکا",
+          "ipa": "/baʃka/"
+        },
+        "meaning": {
+          "fa": "دیگر",
+          "en": "other; else"
+        },
+        "example": {
+          "text": "Başka yerlerde de aynı mı?",
+          "translation": {
+            "fa": "در جاهای دیگر هم همین است؟",
+            "en": "Is it the same elsewhere?"
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "yerlerde",
+        "pronunciation": {
+          "faReading": "یاِرلاِرداِ",
+          "ipa": "/jeɾleɾde/"
+        },
+        "meaning": {
+          "fa": "در جاها",
+          "en": "elsewhere; in places"
+        },
+        "example": {
+          "text": "Başka yerlerde de aynı mı?",
+          "translation": {
+            "fa": "در جاهای دیگر هم همین است؟",
+            "en": "Is it the same elsewhere?"
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "de",
+        "pronunciation": {
+          "faReading": "دِ",
+          "ipa": "/de/"
+        },
+        "meaning": {
+          "fa": "هم؛ نیز",
+          "en": "also; too"
+        },
+        "example": {
+          "text": "Başka yerlerde de aynı mı?",
+          "translation": {
+            "fa": "در جاهای دیگر هم همین است؟",
+            "en": "Is it the same elsewhere?"
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "aynı",
+        "pronunciation": {
+          "faReading": "ایناِ",
+          "ipa": "/ajnɯ/"
+        },
+        "meaning": {
+          "fa": "همان",
+          "en": "same"
+        },
+        "example": {
+          "text": "Başka yerlerde de aynı mı?",
+          "translation": {
+            "fa": "در جاهای دیگر هم همین است؟",
+            "en": "Is it the same elsewhere?"
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "mı",
+        "pronunciation": {
+          "faReading": "ماِ",
+          "ipa": "/mɯ/"
+        },
+        "meaning": {
+          "fa": "آیا؛ جزء پرسشی",
+          "en": "question particle"
+        },
+        "example": {
+          "text": "Başka yerlerde de aynı mı?",
+          "translation": {
+            "fa": "در جاهای دیگر هم همین است؟",
+            "en": "Is it the same elsewhere?"
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "kurlar",
+        "pronunciation": {
+          "faReading": "کاورلآر",
+          "ipa": "/kuɾlaɾ/"
+        },
+        "meaning": {
+          "fa": "نرخ‌های ارز",
+          "en": "exchange rates"
+        },
+        "example": {
+          "text": "Kurlar değişebilir, burada bu işlem için komisyon yok.",
+          "translation": {
+            "fa": "نرخ‌ها ممکن است متفاوت باشند؛ اینجا برای این معامله کمیسیون نداریم.",
+            "en": "Rates can differ; there is no commission here for this transaction."
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "değişebilir",
+        "pronunciation": {
+          "faReading": "دِژیشِبیلیر",
+          "ipa": "/deʒiʃebiliɾ/"
+        },
+        "meaning": {
+          "fa": "می‌تواند متفاوت باشد",
+          "en": "may vary"
+        },
+        "example": {
+          "text": "Kurlar değişebilir, burada bu işlem için komisyon yok.",
+          "translation": {
+            "fa": "نرخ‌ها ممکن است متفاوت باشند؛ اینجا برای این معامله کمیسیون نداریم.",
+            "en": "Rates can differ; there is no commission here for this transaction."
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "burada",
+        "pronunciation": {
+          "faReading": "بورادا",
+          "ipa": "/buɾada/"
+        },
+        "meaning": {
+          "fa": "اینجا",
+          "en": "here"
+        },
+        "example": {
+          "text": "Kurlar değişebilir, burada bu işlem için komisyon yok.",
+          "translation": {
+            "fa": "نرخ‌ها ممکن است متفاوت باشند؛ اینجا برای این معامله کمیسیون نداریم.",
+            "en": "Rates can differ; there is no commission here for this transaction."
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "komisyon",
+        "pronunciation": {
+          "faReading": "کاُمایسیاُن",
+          "ipa": "/komisjon/"
+        },
+        "meaning": {
+          "fa": "کمیسیون",
+          "en": "commission"
+        },
+        "example": {
+          "text": "Kurlar değişebilir, burada bu işlem için komisyon yok.",
+          "translation": {
+            "fa": "نرخ‌ها ممکن است متفاوت باشند؛ اینجا برای این معامله کمیسیون نداریم.",
+            "en": "Rates can differ; there is no commission here for this transaction."
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "yok",
+        "pronunciation": {
+          "faReading": "یُک",
+          "ipa": "/jok/"
+        },
+        "meaning": {
+          "fa": "نیست",
+          "en": "there is not; have no"
+        },
+        "example": {
+          "text": "Kurlar değişebilir, burada bu işlem için komisyon yok.",
+          "translation": {
+            "fa": "نرخ‌ها ممکن است متفاوت باشند؛ اینجا برای این معامله کمیسیون نداریم.",
+            "en": "Rates can differ; there is no commission here for this transaction."
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "çevirebilirim",
+        "pronunciation": {
+          "faReading": "چاِوایراِبایلایرایم",
+          "ipa": "/tʃeviɾebiliɾim/"
+        },
+        "meaning": {
+          "fa": "می‌توانم تبدیل کنم",
+          "en": "I can exchange"
+        },
+        "example": {
+          "text": "Ne kadar çevirebilirim, bir sınır var mı?",
+          "translation": {
+            "fa": "چقدر می‌توانم تبدیل کنم؛ سقفی دارد؟",
+            "en": "How much can I exchange; is there a limit?"
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "sınır",
+        "pronunciation": {
+          "faReading": "ساِناِر",
+          "ipa": "/sɯnɯɾ/"
+        },
+        "meaning": {
+          "fa": "سقف؛ محدودیت",
+          "en": "limit"
+        },
+        "example": {
+          "text": "Ne kadar çevirebilirim, bir sınır var mı?",
+          "translation": {
+            "fa": "چقدر می‌توانم تبدیل کنم؛ سقفی دارد؟",
+            "en": "How much can I exchange; is there a limit?"
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "var",
+        "pronunciation": {
+          "faReading": "وار",
+          "ipa": "/vaɾ/"
+        },
+        "meaning": {
+          "fa": "هست؛ وجود دارد",
+          "en": "there is; have"
+        },
+        "example": {
+          "text": "Ne kadar çevirebilirim, bir sınır var mı?",
+          "translation": {
+            "fa": "چقدر می‌توانم تبدیل کنم؛ سقفی دارد؟",
+            "en": "How much can I exchange; is there a limit?"
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "işlemde",
+        "pronunciation": {
+          "faReading": "ایشلاِمداِ",
+          "ipa": "/iʃlemde/"
+        },
+        "meaning": {
+          "fa": "در معامله",
+          "en": "in the transaction"
+        },
+        "example": {
+          "text": "Bu işlemde sınır beş yüz dolar, kimlik belgesi gerekiyor.",
+          "translation": {
+            "fa": "در این معامله سقف پانصد دلار است؛ مدرک شناسایی لازم است.",
+            "en": "For this transaction the limit is five hundred dollars; an identity document is required."
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "beş",
+        "pronunciation": {
+          "faReading": "بِش",
+          "ipa": "/beʃ/"
+        },
+        "meaning": {
+          "fa": "پنج",
+          "en": "five"
+        },
+        "example": {
+          "text": "Bu işlemde sınır beş yüz dolar, kimlik belgesi gerekiyor.",
+          "translation": {
+            "fa": "در این معامله سقف پانصد دلار است؛ مدرک شناسایی لازم است.",
+            "en": "For this transaction the limit is five hundred dollars; an identity document is required."
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "yüz",
+        "pronunciation": {
+          "faReading": "یوْز",
+          "ipa": "/jyz/"
+        },
+        "meaning": {
+          "fa": "صد",
+          "en": "hundred"
+        },
+        "example": {
+          "text": "Bu işlemde sınır beş yüz dolar, kimlik belgesi gerekiyor.",
+          "translation": {
+            "fa": "در این معامله سقف پانصد دلار است؛ مدرک شناسایی لازم است.",
+            "en": "For this transaction the limit is five hundred dollars; an identity document is required."
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "kimlik",
+        "pronunciation": {
+          "faReading": "کایملایک",
+          "ipa": "/kimlik/"
+        },
+        "meaning": {
+          "fa": "هویت؛ شناسایی",
+          "en": "identity"
+        },
+        "example": {
+          "text": "Bu işlemde sınır beş yüz dolar, kimlik belgesi gerekiyor.",
+          "translation": {
+            "fa": "در این معامله سقف پانصد دلار است؛ مدرک شناسایی لازم است.",
+            "en": "For this transaction the limit is five hundred dollars; an identity document is required."
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "belgesi",
+        "pronunciation": {
+          "faReading": "باِلگاِسای",
+          "ipa": "/belɡesi/"
+        },
+        "meaning": {
+          "fa": "مدرک؛ جزء ترکیب",
+          "en": "document (compound form)"
+        },
+        "example": {
+          "text": "Bu işlemde sınır beş yüz dolar, kimlik belgesi gerekiyor.",
+          "translation": {
+            "fa": "در این معامله سقف پانصد دلار است؛ مدرک شناسایی لازم است.",
+            "en": "For this transaction the limit is five hundred dollars; an identity document is required."
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "gerekiyor",
+        "pronunciation": {
+          "faReading": "گِرِکییُر",
+          "ipa": "/ɡeɾekijoɾ/"
+        },
+        "meaning": {
+          "fa": "لازم است",
+          "en": "is necessary"
+        },
+        "example": {
+          "text": "Bu işlemde sınır beş yüz dolar, kimlik belgesi gerekiyor.",
+          "translation": {
+            "fa": "در این معامله سقف پانصد دلار است؛ مدرک شناسایی لازم است.",
+            "en": "For this transaction the limit is five hundred dollars; an identity document is required."
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "pasaportum",
+        "pronunciation": {
+          "faReading": "پآسآپاُرتاوم",
+          "ipa": "/pasapoɾtum/"
+        },
+        "meaning": {
+          "fa": "گذرنامه‌ام",
+          "en": "my passport"
+        },
+        "example": {
+          "text": "Pasaportum var, yeterli mi?",
+          "translation": {
+            "fa": "گذرنامه دارم؛ کافی است؟",
+            "en": "I have my passport; is that enough?"
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "yeterli",
+        "pronunciation": {
+          "faReading": "یِتِرلی",
+          "ipa": "/jeteɾli/"
+        },
+        "meaning": {
+          "fa": "کافی",
+          "en": "enough"
+        },
+        "example": {
+          "text": "Pasaportum var, yeterli mi?",
+          "translation": {
+            "fa": "گذرنامه دارم؛ کافی است؟",
+            "en": "I have my passport; is that enough?"
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "mi",
+        "pronunciation": {
+          "faReading": "می",
+          "ipa": "/mi/"
+        },
+        "meaning": {
+          "fa": "آیا؛ جزء پرسشی",
+          "en": "question particle"
+        },
+        "example": {
+          "text": "Pasaportum var, yeterli mi?",
+          "translation": {
+            "fa": "گذرنامه دارم؛ کافی است؟",
+            "en": "I have my passport; is that enough?"
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "çevireceksiniz",
+        "pronunciation": {
+          "faReading": "چاِوایراِجاِکساینایز",
+          "ipa": "/tʃeviɾedʒeksiniz/"
+        },
+        "meaning": {
+          "fa": "تبدیل خواهید کرد",
+          "en": "you will exchange"
+        },
+        "example": {
+          "text": "Bu işlem için yeterli, ne kadar çevireceksiniz?",
+          "translation": {
+            "fa": "برای این معامله کافی است؛ چقدر تبدیل می‌کنید؟",
+            "en": "It is enough for this transaction; how much will you exchange?"
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "para",
+        "pronunciation": {
+          "faReading": "پارا",
+          "ipa": "/paɾa/"
+        },
+        "meaning": {
+          "fa": "پول",
+          "en": "money"
+        },
+        "example": {
+          "text": "Yüz dolar, para ve pasaportum burada.",
+          "translation": {
+            "fa": "صد دلار؛ پول و گذرنامه‌ام اینجاست.",
+            "en": "One hundred dollars; here are the money and my passport."
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "ve",
+        "pronunciation": {
+          "faReading": "وِ",
+          "ipa": "/ve/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "and"
+        },
+        "example": {
+          "text": "Yüz dolar, para ve pasaportum burada.",
+          "translation": {
+            "fa": "صد دلار؛ پول و گذرنامه‌ام اینجاست.",
+            "en": "One hundred dollars; here are the money and my passport."
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "işlemi",
+        "pronunciation": {
+          "faReading": "ایشلاِمای",
+          "ipa": "/iʃlemi/"
+        },
+        "meaning": {
+          "fa": "معامله را",
+          "en": "the transaction (object)"
+        },
+        "example": {
+          "text": "İşlemi tamamladım, doksan avro ve fişiniz burada.",
+          "translation": {
+            "fa": "معامله را کامل کردم؛ نود یورو و رسیدتان اینجاست.",
+            "en": "I have completed the transaction; here are ninety euros and your receipt."
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "tamamladım",
+        "pronunciation": {
+          "faReading": "تآمآملآداِم",
+          "ipa": "/tamamladɯm/"
+        },
+        "meaning": {
+          "fa": "کامل کردم",
+          "en": "I completed"
+        },
+        "example": {
+          "text": "İşlemi tamamladım, doksan avro ve fişiniz burada.",
+          "translation": {
+            "fa": "معامله را کامل کردم؛ نود یورو و رسیدتان اینجاست.",
+            "en": "I have completed the transaction; here are ninety euros and your receipt."
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "fişiniz",
+        "pronunciation": {
+          "faReading": "فیشینیز",
+          "ipa": "/fiʃiniz/"
+        },
+        "meaning": {
+          "fa": "رسید شما",
+          "en": "your receipt"
+        },
+        "example": {
+          "text": "İşlemi tamamladım, doksan avro ve fişiniz burada.",
+          "translation": {
+            "fa": "معامله را کامل کردم؛ نود یورو و رسیدتان اینجاست.",
+            "en": "I have completed the transaction; here are ninety euros and your receipt."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "ساخت: می‌خواهم دلار را به یورو تبدیل کنم",
+          "en": "Form: I want to exchange dollars for euros"
+        },
+        "explanation": {
+          "fa": "doları مفعول و avroya مقصد تبدیل است؛ istiyorum خواسته را بیان می‌کند.",
+          "en": "doları marks the object and avroya the target currency; istiyorum expresses a wish."
+        },
+        "example": {
+          "text": "Doları avroya çevirmek istiyorum, kur ne kadar?",
+          "translation": {
+            "fa": "می‌خواهم دلار را به یورو تبدیل کنم؛ نرخ چقدر است؟",
+            "en": "I would like to exchange dollars for euros; what is the rate?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: noun + -(y)I; noun + -(y)A; -mAk istiyorum",
+          "en": "Pattern for this use: noun + -(y)I; noun + -(y)A; -mAk istiyorum"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Doları avroya çevirmek istiyorum"
+                },
+                {
+                  "text": "noun + -(y)I; noun + -(y)A; -mAk istiyorum"
+                },
+                {
+                  "fa": "می‌خواهم دلار را به یورو تبدیل کنم",
+                  "en": "I want to exchange dollars for euros"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "ساخت: یک دلار نود سنت یورو است",
+          "en": "Form: One dollar is ninety euro cents"
+        },
+        "explanation": {
+          "fa": "برای این معامله نرخ نقل شده است؛ زمان حال سوم‌شخص می‌تواند بدون فعل ربطی بیاید. این نرخ واقعی بازار نیست.",
+          "en": "The rate is quoted for this transaction; a third-person present nominal predicate can omit a copula. This is not a live market rate."
+        },
+        "example": {
+          "text": "Bu işlem için bir dolar doksan avro senti.",
+          "translation": {
+            "fa": "برای این معامله هر دلار نود سنت یورو است.",
+            "en": "For this transaction, one dollar is ninety euro cents."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: number + currency; nominal predicate",
+          "en": "Pattern for this use: number + currency; nominal predicate"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "bir dolar doksan avro senti"
+                },
+                {
+                  "text": "number + currency; nominal predicate"
+                },
+                {
+                  "fa": "یک دلار نود سنت یورو است",
+                  "en": "One dollar is ninety euro cents"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "ساخت: نرخ‌ها ممکن است متفاوت باشند",
+          "en": "Form: Rates can differ"
+        },
+        "explanation": {
+          "fa": "değişebilir امکان تفاوت را می‌گوید؛ نرخ یکسان همهٔ بانک‌ها یا بهترین‌بودن این نرخ ادعا نمی‌شود.",
+          "en": "değişebilir expresses possibility; it does not claim all banks have the same rate or that this is the best one."
+        },
+        "example": {
+          "text": "Kurlar değişebilir, burada bu işlem için komisyon yok.",
+          "translation": {
+            "fa": "نرخ‌ها ممکن است متفاوت باشند؛ اینجا برای این معامله کمیسیون نداریم.",
+            "en": "Rates can differ; there is no commission here for this transaction."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: verb + -(y)Abilir",
+          "en": "Pattern for this use: verb + -(y)Abilir"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Kurlar değişebilir"
+                },
+                {
+                  "text": "verb + -(y)Abilir"
+                },
+                {
+                  "fa": "نرخ‌ها ممکن است متفاوت باشند",
+                  "en": "Rates can differ"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "ساخت: سقفی وجود دارد؟",
+          "en": "Form: Is there a limit?"
+        },
+        "explanation": {
+          "fa": "var mı موجودبودن محدودیت را می‌پرسد؛ پاسخ پانصد دلار برای همین معامله است، نه مبلغ انتخابی مشتری.",
+          "en": "var mı asks whether a limit exists; the reply gives five hundred dollars for this transaction, not the chosen amount."
+        },
+        "example": {
+          "text": "Ne kadar çevirebilirim, bir sınır var mı?",
+          "translation": {
+            "fa": "چقدر می‌توانم تبدیل کنم؛ سقفی دارد؟",
+            "en": "How much can I exchange; is there a limit?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: noun + var mı",
+          "en": "Pattern for this use: noun + var mı"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "bir sınır var mı"
+                },
+                {
+                  "text": "noun + var mı"
+                },
+                {
+                  "fa": "سقفی وجود دارد؟",
+                  "en": "Is there a limit?"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "ساخت: چقدر تبدیل خواهید کرد؟",
+          "en": "Form: How much will you exchange?"
+        },
+        "explanation": {
+          "fa": "آیندهٔ مؤدبانه دربارهٔ مبلغ موردنظر مشتری است؛ رضا صد دلار انتخاب می‌کند.",
+          "en": "The polite future asks the customer's intended amount; Reza chooses one hundred dollars."
+        },
+        "example": {
+          "text": "Bu işlem için yeterli, ne kadar çevireceksiniz?",
+          "translation": {
+            "fa": "برای این معامله کافی است؛ چقدر تبدیل می‌کنید؟",
+            "en": "It is enough for this transaction; how much will you exchange?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: ne kadar + verb + -(y)AcAksInIz",
+          "en": "Pattern for this use: ne kadar + verb + -(y)AcAksInIz"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "ne kadar çevireceksiniz"
+                },
+                {
+                  "text": "ne kadar + verb + -(y)AcAksInIz"
+                },
+                {
+                  "fa": "چقدر تبدیل خواهید کرد؟",
+                  "en": "How much will you exchange?"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g06",
+        "title": {
+          "fa": "ساخت: معامله را کامل کردم",
+          "en": "Form: I have completed the transaction"
+        },
+        "explanation": {
+          "fa": "گذشته انجام معامله را می‌گوید؛ صد دلار با نرخ ۰٫۹ و بدون کمیسیون به نود یورو تبدیل می‌شود.",
+          "en": "The past reports completion; one hundred dollars at 0.9 with no commission becomes ninety euros."
+        },
+        "example": {
+          "text": "İşlemi tamamladım, doksan avro ve fişiniz burada.",
+          "translation": {
+            "fa": "معامله را کامل کردم؛ نود یورو و رسیدتان اینجاست.",
+            "en": "I have completed the transaction; here are ninety euros and your receipt."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: noun + -(y)I; verb + -DI-m",
+          "en": "Pattern for this use: noun + -(y)I; verb + -DI-m"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "İşlemi tamamladım"
+                },
+                {
+                  "text": "noun + -(y)I; verb + -DI-m"
+                },
+                {
+                  "fa": "معامله را کامل کردم",
+                  "en": "I have completed the transaction"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "Doları avroya çevirmek istiyorum",
+        "pronunciation": {
+          "faReading": "داُلآراِ آوراُیآ چاِوایرماِک یستییُروم",
+          "ipa": "/dolaɾɯ avɾoja tʃeviɾmek istijoɾum/"
+        },
+        "meaning": {
+          "fa": "می‌خواهم دلار را به یورو تبدیل کنم",
+          "en": "I want to exchange dollars for euros"
+        },
+        "context": {
+          "fa": "doları مفعول و avroya مقصد تبدیل است؛ istiyorum خواسته را بیان می‌کند.",
+          "en": "doları marks the object and avroya the target currency; istiyorum expresses a wish."
+        },
+        "example": {
+          "text": "Doları avroya çevirmek istiyorum, kur ne kadar?",
+          "translation": {
+            "fa": "می‌خواهم دلار را به یورو تبدیل کنم؛ نرخ چقدر است؟",
+            "en": "I would like to exchange dollars for euros; what is the rate?"
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "bir dolar doksan avro senti",
+        "pronunciation": {
+          "faReading": "بیر داُلآر داُکسآن اَورُ ساِنتای",
+          "ipa": "/biɾ dolaɾ doksan avɾo senti/"
+        },
+        "meaning": {
+          "fa": "یک دلار نود سنت یورو است",
+          "en": "One dollar is ninety euro cents"
+        },
+        "context": {
+          "fa": "برای این معامله نرخ نقل شده است؛ زمان حال سوم‌شخص می‌تواند بدون فعل ربطی بیاید. این نرخ واقعی بازار نیست.",
+          "en": "The rate is quoted for this transaction; a third-person present nominal predicate can omit a copula. This is not a live market rate."
+        },
+        "example": {
+          "text": "Bu işlem için bir dolar doksan avro senti.",
+          "translation": {
+            "fa": "برای این معامله هر دلار نود سنت یورو است.",
+            "en": "For this transaction, one dollar is ninety euro cents."
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "Kurlar değişebilir",
+        "pronunciation": {
+          "faReading": "کاورلآر دِژیشِبیلیر",
+          "ipa": "/kuɾlaɾ deʒiʃebiliɾ/"
+        },
+        "meaning": {
+          "fa": "نرخ‌ها ممکن است متفاوت باشند",
+          "en": "Rates can differ"
+        },
+        "context": {
+          "fa": "değişebilir امکان تفاوت را می‌گوید؛ نرخ یکسان همهٔ بانک‌ها یا بهترین‌بودن این نرخ ادعا نمی‌شود.",
+          "en": "değişebilir expresses possibility; it does not claim all banks have the same rate or that this is the best one."
+        },
+        "example": {
+          "text": "Kurlar değişebilir, burada bu işlem için komisyon yok.",
+          "translation": {
+            "fa": "نرخ‌ها ممکن است متفاوت باشند؛ اینجا برای این معامله کمیسیون نداریم.",
+            "en": "Rates can differ; there is no commission here for this transaction."
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "bir sınır var mı",
+        "pronunciation": {
+          "faReading": "بیر ساِناِر وار ماِ",
+          "ipa": "/biɾ sɯnɯɾ vaɾ mɯ/"
+        },
+        "meaning": {
+          "fa": "سقفی وجود دارد؟",
+          "en": "Is there a limit?"
+        },
+        "context": {
+          "fa": "var mı موجودبودن محدودیت را می‌پرسد؛ پاسخ پانصد دلار برای همین معامله است، نه مبلغ انتخابی مشتری.",
+          "en": "var mı asks whether a limit exists; the reply gives five hundred dollars for this transaction, not the chosen amount."
+        },
+        "example": {
+          "text": "Ne kadar çevirebilirim, bir sınır var mı?",
+          "translation": {
+            "fa": "چقدر می‌توانم تبدیل کنم؛ سقفی دارد؟",
+            "en": "How much can I exchange; is there a limit?"
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "ne kadar çevireceksiniz",
+        "pronunciation": {
+          "faReading": "نِ کادار چاِوایراِجاِکساینایز",
+          "ipa": "/ne kadaɾ tʃeviɾedʒeksiniz/"
+        },
+        "meaning": {
+          "fa": "چقدر تبدیل خواهید کرد؟",
+          "en": "How much will you exchange?"
+        },
+        "context": {
+          "fa": "آیندهٔ مؤدبانه دربارهٔ مبلغ موردنظر مشتری است؛ رضا صد دلار انتخاب می‌کند.",
+          "en": "The polite future asks the customer's intended amount; Reza chooses one hundred dollars."
+        },
+        "example": {
+          "text": "Bu işlem için yeterli, ne kadar çevireceksiniz?",
+          "translation": {
+            "fa": "برای این معامله کافی است؛ چقدر تبدیل می‌کنید؟",
+            "en": "It is enough for this transaction; how much will you exchange?"
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "İşlemi tamamladım",
+        "pronunciation": {
+          "faReading": "ایشلاِمای تآمآملآداِم",
+          "ipa": "/iʃlemi tamamladɯm/"
+        },
+        "meaning": {
+          "fa": "معامله را کامل کردم",
+          "en": "I have completed the transaction"
+        },
+        "context": {
+          "fa": "گذشته انجام معامله را می‌گوید؛ صد دلار با نرخ ۰٫۹ و بدون کمیسیون به نود یورو تبدیل می‌شود.",
+          "en": "The past reports completion; one hundred dollars at 0.9 with no commission becomes ninety euros."
+        },
+        "example": {
+          "text": "İşlemi tamamladım, doksan avro ve fişiniz burada.",
+          "translation": {
+            "fa": "معامله را کامل کردم؛ نود یورو و رسیدتان اینجاست.",
+            "en": "I have completed the transaction; here are ninety euros and your receipt."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "رضا چه مبلغی را به چه مبلغی تبدیل می‌کند؟",
+          "en": "What does Reza exchange and receive?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "پانصد دلار به صد یورو",
+              "en": "Five hundred dollars for one hundred euros"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "نود دلار به صد یورو",
+              "en": "Ninety dollars for one hundred euros"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "صد دلار به نود یورو",
+              "en": "One hundred dollars for ninety euros"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "مبلغ انتخابی صد دلار است و بانک تکمیل معامله و نود یورو را اعلام می‌کند.",
+          "en": "The chosen amount is one hundred dollars; the banker reports completion and ninety euros."
+        },
+        "evidenceTurnIds": [
+          "t01",
+          "t02",
+          "t09",
+          "t10"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "نرخ و کمیسیون همین معامله چیست؟",
+          "en": "What are the rate and commission for this transaction?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "هر دلار نود سنت یورو؛ بدون کمیسیون",
+              "en": "Ninety euro cents per dollar; no commission"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "هر یورو نود دلار؛ ده یورو کمیسیون",
+              "en": "Ninety dollars per euro; ten euros commission"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "هر دلار یک یورو؛ کمیسیون نامعلوم",
+              "en": "One euro per dollar; commission unknown"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "نرخِ نقل‌شده و نبود کمیسیون به همین معامله محدودند، نه نرخ زندهٔ بازار.",
+          "en": "The quoted rate and zero commission apply to this transaction, not a live market rate."
+        },
+        "evidenceTurnIds": [
+          "t02",
+          "t04"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "سقف با مبلغ انتخابی چه فرقی دارد؟",
+          "en": "How does the limit differ from the chosen amount?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "سقف صد دلار؛ انتخاب پانصد دلار",
+              "en": "Limit one hundred dollars; chosen amount five hundred dollars"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "سقف پانصد دلار؛ انتخاب صد دلار",
+              "en": "Limit five hundred dollars; chosen amount one hundred dollars"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "هر دو نود یورو هستند",
+              "en": "Both are ninety euros"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "بانک پانصد دلار را سقف می‌گوید، اما رضا فقط صد دلار تبدیل می‌کند.",
+          "en": "The banker names five hundred dollars as the limit, but Reza exchanges only one hundred."
+        },
+        "evidenceTurnIds": [
+          "t05",
+          "t06",
+          "t09"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "مدرک ارائه‌شده و وضعیت پذیرش آن چیست؟",
+          "en": "What document is offered, and is it accepted?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "گواهینامه؛ رد می‌شود",
+              "en": "Driving license; rejected"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "کارت دانشجویی؛ برای همهٔ بانک‌ها کافی است",
+              "en": "Student card; sufficient for every bank"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "گذرنامه؛ برای این معامله کافی است",
+              "en": "Passport; sufficient for this transaction"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "کفایت گذرنامه فقط برای این معامله تأیید می‌شود.",
+          "en": "Passport sufficiency is confirmed only for this transaction."
+        },
+        "evidenceTurnIds": [
+          "t06",
+          "t07",
+          "t08",
+          "t09"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "آیا یکسان‌بودن نرخ همه‌جا یا بهترین‌بودن این بانک ثابت شده؟",
+          "en": "Is an identical rate everywhere or this bank being best established?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "نه؛ نرخ‌ها می‌توانند متفاوت باشند",
+              "en": "No; rates can differ"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "بله؛ همهٔ بانک‌ها همین نرخ را دارند",
+              "en": "Yes; every bank uses this rate"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "بله؛ خیابان همیشه گران‌تر است",
+              "en": "Yes; the street is always dearer"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "değişebilir امکان تفاوت را می‌گوید؛ تکمیل معامله مقایسهٔ همهٔ ارائه‌دهندگان نیست.",
+          "en": "değişebilir allows variation; completing the transaction does not compare every provider."
+        },
+        "evidenceTurnIds": [
+          "t03",
+          "t04",
+          "t10"
+        ]
+      }
+    ]
+  }
+}
