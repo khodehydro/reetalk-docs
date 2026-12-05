@@ -1,0 +1,3150 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "tr-t09-s04",
+  "categoryId": "city-transport",
+  "targetLanguage": "tr",
+  "locale": "tr-TR",
+  "level": "A2",
+  "title": {
+    "fa": "کارت ماهانه مترو",
+    "en": "A Monthly Metro Pass"
+  },
+  "objective": {
+    "fa": "پوشش مترو، هزینه و مدارک اشتراک را بپرس و ماه تقویمی را از سی روز پس از خرید جدا کن.",
+    "en": "Ask about metro-pass coverage, cost, and ID; distinguish a calendar month from thirty days after purchase."
+  },
+  "speakers": [
+    {
+      "id": "nima",
+      "name": "Nima",
+      "gender": "man"
+    },
+    {
+      "id": "employee",
+      "name": "Employee",
+      "gender": "woman"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "nima",
+      "text": "Metro için aylık abonman almak istiyorum, nereden alabilirim?",
+      "translation": {
+        "fa": "می‌خواهم اشتراک ماهانهٔ مترو بگیرم؛ از کجا می‌توانم بخرم؟",
+        "en": "I would like a monthly metro pass; where can I buy it?"
+      },
+      "tokens": [
+        {
+          "surface": "Metro",
+          "gloss": {
+            "fa": "مترو",
+            "en": "metro"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "aylık",
+          "gloss": {
+            "fa": "ماهانه",
+            "en": "monthly"
+          }
+        },
+        {
+          "surface": "abonman",
+          "gloss": {
+            "fa": "اشتراک؛ کارت دوره‌ای",
+            "en": "pass; season ticket"
+          }
+        },
+        {
+          "surface": "almak",
+          "gloss": {
+            "fa": "خریدن؛ گرفتن",
+            "en": "to buy; to get"
+          }
+        },
+        {
+          "surface": "istiyorum,",
+          "gloss": {
+            "fa": "می‌خواهم",
+            "en": "I want"
+          }
+        },
+        {
+          "surface": "nereden",
+          "gloss": {
+            "fa": "از کجا",
+            "en": "from where"
+          }
+        },
+        {
+          "surface": "alabilirim?",
+          "gloss": {
+            "fa": "می‌توانم بخرم؛ بگیرم",
+            "en": "I can buy; get"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "employee",
+      "text": "Gişeden veya girişin yanındaki bilet makinesinden alabilirsiniz.",
+      "translation": {
+        "fa": "از باجه یا دستگاه بلیت کنار ورودی می‌توانید بگیرید.",
+        "en": "You can buy it at the counter or the ticket machine beside the entrance."
+      },
+      "tokens": [
+        {
+          "surface": "Gişeden",
+          "gloss": {
+            "fa": "از باجه",
+            "en": "at; from the counter"
+          }
+        },
+        {
+          "surface": "veya",
+          "gloss": {
+            "fa": "یا",
+            "en": "or"
+          }
+        },
+        {
+          "surface": "girişin",
+          "gloss": {
+            "fa": "ورودیِ؛ از ورودی",
+            "en": "of the entrance"
+          }
+        },
+        {
+          "surface": "yanındaki",
+          "gloss": {
+            "fa": "کنارِ؛ که کنار است",
+            "en": "next to; alongside"
+          }
+        },
+        {
+          "surface": "bilet",
+          "gloss": {
+            "fa": "بلیت",
+            "en": "ticket"
+          }
+        },
+        {
+          "surface": "makinesinden",
+          "gloss": {
+            "fa": "از دستگاه آن",
+            "en": "from the machine"
+          }
+        },
+        {
+          "surface": "alabilirsiniz.",
+          "gloss": {
+            "fa": "می‌توانید بخرید؛ بگیرید",
+            "en": "you can buy; get (polite)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "nima",
+      "text": "Aylık abonman ne kadar, bütün hatları kapsıyor mu?",
+      "translation": {
+        "fa": "اشتراک ماهانه چقدر است؛ همهٔ خط‌ها را پوشش می‌دهد؟",
+        "en": "How much is the monthly pass, and does it cover all lines?"
+      },
+      "tokens": [
+        {
+          "surface": "Aylık",
+          "gloss": {
+            "fa": "ماهانه",
+            "en": "monthly"
+          }
+        },
+        {
+          "surface": "abonman",
+          "gloss": {
+            "fa": "اشتراک؛ کارت دوره‌ای",
+            "en": "pass; season ticket"
+          }
+        },
+        {
+          "surface": "ne",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "kadar,",
+          "gloss": {
+            "fa": "تا؛ در ne kadar: چقدر",
+            "en": "up to; with ne: how much or how long"
+          }
+        },
+        {
+          "surface": "bütün",
+          "gloss": {
+            "fa": "تمام",
+            "en": "whole; all"
+          }
+        },
+        {
+          "surface": "hatları",
+          "gloss": {
+            "fa": "خط‌ها را",
+            "en": "lines (object)"
+          }
+        },
+        {
+          "surface": "kapsıyor",
+          "gloss": {
+            "fa": "پوشش می‌دهد",
+            "en": "covers"
+          }
+        },
+        {
+          "surface": "mu?",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "employee",
+      "text": "Bu abonman kırk avro, bu sistemdeki bütün metro hatlarında sınırsız yolculuk için.",
+      "translation": {
+        "fa": "این اشتراک چهل یوروست؛ برای سفر نامحدود در همهٔ خط‌های متروی این سامانه است.",
+        "en": "This pass is forty euros, for unlimited travel on all metro lines in this system."
+      },
+      "tokens": [
+        {
+          "surface": "Bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "abonman",
+          "gloss": {
+            "fa": "اشتراک؛ کارت دوره‌ای",
+            "en": "pass; season ticket"
+          }
+        },
+        {
+          "surface": "kırk",
+          "gloss": {
+            "fa": "چهل",
+            "en": "forty"
+          }
+        },
+        {
+          "surface": "avro,",
+          "gloss": {
+            "fa": "یورو",
+            "en": "euros"
+          }
+        },
+        {
+          "surface": "bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "sistemdeki",
+          "gloss": {
+            "fa": "در این سامانه",
+            "en": "in the system (modifier)"
+          }
+        },
+        {
+          "surface": "bütün",
+          "gloss": {
+            "fa": "تمام",
+            "en": "whole; all"
+          }
+        },
+        {
+          "surface": "metro",
+          "gloss": {
+            "fa": "مترو",
+            "en": "metro"
+          }
+        },
+        {
+          "surface": "hatlarında",
+          "gloss": {
+            "fa": "در خط‌های آن",
+            "en": "on its lines"
+          }
+        },
+        {
+          "surface": "sınırsız",
+          "gloss": {
+            "fa": "نامحدود",
+            "en": "unlimited"
+          }
+        },
+        {
+          "surface": "yolculuk",
+          "gloss": {
+            "fa": "سفر",
+            "en": "journey"
+          }
+        },
+        {
+          "surface": "için.",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "nima",
+      "text": "Otobüste de geçerli mi, yoksa sadece metroda mı?",
+      "translation": {
+        "fa": "در اتوبوس هم معتبر است یا فقط مترو؟",
+        "en": "Is it valid on buses too, or only on the metro?"
+      },
+      "tokens": [
+        {
+          "surface": "Otobüste",
+          "gloss": {
+            "fa": "در اتوبوس",
+            "en": "on buses"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "geçerli",
+          "gloss": {
+            "fa": "معتبر؛ برقرار",
+            "en": "valid; applicable"
+          }
+        },
+        {
+          "surface": "mi,",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        },
+        {
+          "surface": "yoksa",
+          "gloss": {
+            "fa": "یا؛ در انتخاب دو حالت",
+            "en": "or (between alternatives)"
+          }
+        },
+        {
+          "surface": "sadece",
+          "gloss": {
+            "fa": "فقط",
+            "en": "only"
+          }
+        },
+        {
+          "surface": "metroda",
+          "gloss": {
+            "fa": "در مترو",
+            "en": "on the metro"
+          }
+        },
+        {
+          "surface": "mı?",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "employee",
+      "text": "Sadece metroda, otobüs için ayrı bilet veya abonman gerekiyor.",
+      "translation": {
+        "fa": "فقط مترو؛ برای اتوبوس بلیت یا اشتراک جدا لازم است.",
+        "en": "Only on the metro; buses require a separate ticket or pass."
+      },
+      "tokens": [
+        {
+          "surface": "Sadece",
+          "gloss": {
+            "fa": "فقط",
+            "en": "only"
+          }
+        },
+        {
+          "surface": "metroda,",
+          "gloss": {
+            "fa": "در مترو",
+            "en": "on the metro"
+          }
+        },
+        {
+          "surface": "otobüs",
+          "gloss": {
+            "fa": "اتوبوس",
+            "en": "bus"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "ayrı",
+          "gloss": {
+            "fa": "جدا؛ دیگر",
+            "en": "separate; another"
+          }
+        },
+        {
+          "surface": "bilet",
+          "gloss": {
+            "fa": "بلیت",
+            "en": "ticket"
+          }
+        },
+        {
+          "surface": "veya",
+          "gloss": {
+            "fa": "یا",
+            "en": "or"
+          }
+        },
+        {
+          "surface": "abonman",
+          "gloss": {
+            "fa": "اشتراک؛ کارت دوره‌ای",
+            "en": "pass; season ticket"
+          }
+        },
+        {
+          "surface": "gerekiyor.",
+          "gloss": {
+            "fa": "لازم است",
+            "en": "is necessary"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "nima",
+      "text": "Kart şeklinde mi, kâğıt bilet mi?",
+      "translation": {
+        "fa": "به شکل کارت است یا بلیت کاغذی؟",
+        "en": "Is it a card or a paper ticket?"
+      },
+      "tokens": [
+        {
+          "surface": "Kart",
+          "gloss": {
+            "fa": "کارت",
+            "en": "card"
+          }
+        },
+        {
+          "surface": "şeklinde",
+          "gloss": {
+            "fa": "به شکل",
+            "en": "in the form of"
+          }
+        },
+        {
+          "surface": "mi,",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        },
+        {
+          "surface": "kâğıt",
+          "gloss": {
+            "fa": "کاغذی؛ کاغذ",
+            "en": "paper"
+          }
+        },
+        {
+          "surface": "bilet",
+          "gloss": {
+            "fa": "بلیت",
+            "en": "ticket"
+          }
+        },
+        {
+          "surface": "mi?",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "employee",
+      "text": "Yeniden yüklenebilen bir kart, her ay aynı karta yükleyebilirsiniz.",
+      "translation": {
+        "fa": "کارت قابل شارژ مجدد است؛ هر ماه می‌توانید روی همان کارت بارگذاری کنید.",
+        "en": "It is a reloadable card; you can load the pass onto the same card each month."
+      },
+      "tokens": [
+        {
+          "surface": "Yeniden",
+          "gloss": {
+            "fa": "دوباره",
+            "en": "again; re-"
+          }
+        },
+        {
+          "surface": "yüklenebilen",
+          "gloss": {
+            "fa": "قابل بارگذاری مجدد",
+            "en": "reloadable"
+          }
+        },
+        {
+          "surface": "bir",
+          "gloss": {
+            "fa": "یک",
+            "en": "a; one"
+          }
+        },
+        {
+          "surface": "kart,",
+          "gloss": {
+            "fa": "کارت",
+            "en": "card"
+          }
+        },
+        {
+          "surface": "her",
+          "gloss": {
+            "fa": "هر",
+            "en": "every"
+          }
+        },
+        {
+          "surface": "ay",
+          "gloss": {
+            "fa": "ماه",
+            "en": "month"
+          }
+        },
+        {
+          "surface": "aynı",
+          "gloss": {
+            "fa": "همان",
+            "en": "same"
+          }
+        },
+        {
+          "surface": "karta",
+          "gloss": {
+            "fa": "روی کارت؛ به کارت",
+            "en": "onto the card"
+          }
+        },
+        {
+          "surface": "yükleyebilirsiniz.",
+          "gloss": {
+            "fa": "می‌توانید بارگذاری کنید",
+            "en": "you can load"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "nima",
+      "text": "Almak için kimlik belgesi gerekli mi?",
+      "translation": {
+        "fa": "برای گرفتنش مدرک هویت لازم است؟",
+        "en": "Do I need an identity document to get it?"
+      },
+      "tokens": [
+        {
+          "surface": "Almak",
+          "gloss": {
+            "fa": "گرفتن؛ تهیه‌کردن اشتراک",
+            "en": "to obtain (the pass)"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "kimlik",
+          "gloss": {
+            "fa": "هویت؛ شناسایی",
+            "en": "identity"
+          }
+        },
+        {
+          "surface": "belgesi",
+          "gloss": {
+            "fa": "مدرک؛ جزء ترکیب",
+            "en": "document (compound form)"
+          }
+        },
+        {
+          "surface": "gerekli",
+          "gloss": {
+            "fa": "لازم",
+            "en": "necessary"
+          }
+        },
+        {
+          "surface": "mi?",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "employee",
+      "text": "Evet, bu abonman adınıza kayıtlı, kimlik belgenizi getirin.",
+      "translation": {
+        "fa": "بله؛ این اشتراک به نام شما ثبت می‌شود؛ مدرک هویتتان را بیاورید.",
+        "en": "Yes; this pass is registered in your name; bring your identity document."
+      },
+      "tokens": [
+        {
+          "surface": "Evet,",
+          "gloss": {
+            "fa": "بله",
+            "en": "yes"
+          }
+        },
+        {
+          "surface": "bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "abonman",
+          "gloss": {
+            "fa": "اشتراک؛ کارت دوره‌ای",
+            "en": "pass; season ticket"
+          }
+        },
+        {
+          "surface": "adınıza",
+          "gloss": {
+            "fa": "به نام شما",
+            "en": "in your name"
+          }
+        },
+        {
+          "surface": "kayıtlı,",
+          "gloss": {
+            "fa": "ثبت‌شده",
+            "en": "registered"
+          }
+        },
+        {
+          "surface": "kimlik",
+          "gloss": {
+            "fa": "هویت؛ شناسایی",
+            "en": "identity"
+          }
+        },
+        {
+          "surface": "belgenizi",
+          "gloss": {
+            "fa": "مدرکتان را",
+            "en": "your document (object)"
+          }
+        },
+        {
+          "surface": "getirin.",
+          "gloss": {
+            "fa": "بیاورید",
+            "en": "bring (polite imperative)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "speakerId": "nima",
+      "text": "Anladım, şimdi gişeye gidip koşulları kontrol edeceğim.",
+      "translation": {
+        "fa": "فهمیدم؛ الان به باجه می‌روم و شرایط را بررسی می‌کنم.",
+        "en": "I see; I will go to the counter now and check the terms."
+      },
+      "tokens": [
+        {
+          "surface": "Anladım,",
+          "gloss": {
+            "fa": "فهمیدم",
+            "en": "I understood"
+          }
+        },
+        {
+          "surface": "şimdi",
+          "gloss": {
+            "fa": "اکنون",
+            "en": "now"
+          }
+        },
+        {
+          "surface": "gişeye",
+          "gloss": {
+            "fa": "به باجه",
+            "en": "to the counter"
+          }
+        },
+        {
+          "surface": "gidip",
+          "gloss": {
+            "fa": "رفتن و سپس",
+            "en": "going, then"
+          }
+        },
+        {
+          "surface": "koşulları",
+          "gloss": {
+            "fa": "شرایط را",
+            "en": "conditions (object)"
+          }
+        },
+        {
+          "surface": "kontrol",
+          "gloss": {
+            "fa": "بررسی؛ همراه etmek",
+            "en": "checking (with etmek)"
+          }
+        },
+        {
+          "surface": "edeceğim.",
+          "gloss": {
+            "fa": "خواهم کرد؛ با kontrol: بررسی خواهم کرد",
+            "en": "I will do; with kontrol: I will check"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "speakerId": "employee",
+      "text": "Bu abonman ilgili takvim ayının ilk gününden son gününe kadar geçerli, satın aldığınız günden itibaren otuz gün değil.",
+      "translation": {
+        "fa": "این اشتراک از روز اول تا آخر ماه تقویمی مربوط معتبر است؛ نه سی روز از روز خرید.",
+        "en": "This pass is valid from the first to the last day of its calendar month, not thirty days from purchase."
+      },
+      "tokens": [
+        {
+          "surface": "Bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "abonman",
+          "gloss": {
+            "fa": "اشتراک؛ کارت دوره‌ای",
+            "en": "pass; season ticket"
+          }
+        },
+        {
+          "surface": "ilgili",
+          "gloss": {
+            "fa": "مربوط؛ موردنظر",
+            "en": "relevant; corresponding"
+          }
+        },
+        {
+          "surface": "takvim",
+          "gloss": {
+            "fa": "تقویم؛ تقویمی",
+            "en": "calendar"
+          }
+        },
+        {
+          "surface": "ayının",
+          "gloss": {
+            "fa": "ماه آن؛ در ترکیب ملکی",
+            "en": "of its month"
+          }
+        },
+        {
+          "surface": "ilk",
+          "gloss": {
+            "fa": "اولین",
+            "en": "first"
+          }
+        },
+        {
+          "surface": "gününden",
+          "gloss": {
+            "fa": "از روز آن",
+            "en": "from its day"
+          }
+        },
+        {
+          "surface": "son",
+          "gloss": {
+            "fa": "آخر؛ آخرین",
+            "en": "last; final"
+          }
+        },
+        {
+          "surface": "gününe",
+          "gloss": {
+            "fa": "تا روز آن؛ با kadar",
+            "en": "to its day (with kadar: until)"
+          }
+        },
+        {
+          "surface": "kadar",
+          "gloss": {
+            "fa": "تا؛ تعیین پایان بازه",
+            "en": "until; through (end of an interval)"
+          }
+        },
+        {
+          "surface": "geçerli,",
+          "gloss": {
+            "fa": "معتبر؛ برقرار",
+            "en": "valid; applicable"
+          }
+        },
+        {
+          "surface": "satın",
+          "gloss": {
+            "fa": "جزء ترکیب خریدن با almak",
+            "en": "part of satın almak: buy"
+          }
+        },
+        {
+          "surface": "aldığınız",
+          "gloss": {
+            "fa": "که خریده‌اید؛ در satın aldığınız",
+            "en": "that you purchased (with satın)"
+          }
+        },
+        {
+          "surface": "günden",
+          "gloss": {
+            "fa": "از روز",
+            "en": "from the day"
+          }
+        },
+        {
+          "surface": "itibaren",
+          "gloss": {
+            "fa": "از؛ از زمانِ",
+            "en": "from; starting from"
+          }
+        },
+        {
+          "surface": "otuz",
+          "gloss": {
+            "fa": "سی",
+            "en": "thirty"
+          }
+        },
+        {
+          "surface": "gün",
+          "gloss": {
+            "fa": "روز",
+            "en": "day"
+          }
+        },
+        {
+          "surface": "değil.",
+          "gloss": {
+            "fa": "نیست",
+            "en": "not"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "metro",
+        "pronunciation": {
+          "faReading": "ماِتراُ",
+          "ipa": "/metɾo/"
+        },
+        "meaning": {
+          "fa": "مترو",
+          "en": "metro"
+        },
+        "example": {
+          "text": "Metro için aylık abonman almak istiyorum, nereden alabilirim?",
+          "translation": {
+            "fa": "می‌خواهم اشتراک ماهانهٔ مترو بگیرم؛ از کجا می‌توانم بخرم؟",
+            "en": "I would like a monthly metro pass; where can I buy it?"
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "için",
+        "pronunciation": {
+          "faReading": "یچین",
+          "ipa": "/itʃin/"
+        },
+        "meaning": {
+          "fa": "برای؛ به‌خاطر",
+          "en": "for; because of"
+        },
+        "example": {
+          "text": "Metro için aylık abonman almak istiyorum, nereden alabilirim?",
+          "translation": {
+            "fa": "می‌خواهم اشتراک ماهانهٔ مترو بگیرم؛ از کجا می‌توانم بخرم؟",
+            "en": "I would like a monthly metro pass; where can I buy it?"
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "aylık",
+        "pronunciation": {
+          "faReading": "ایلاِک",
+          "ipa": "/ajlɯk/"
+        },
+        "meaning": {
+          "fa": "ماهانه",
+          "en": "monthly"
+        },
+        "example": {
+          "text": "Metro için aylık abonman almak istiyorum, nereden alabilirim?",
+          "translation": {
+            "fa": "می‌خواهم اشتراک ماهانهٔ مترو بگیرم؛ از کجا می‌توانم بخرم؟",
+            "en": "I would like a monthly metro pass; where can I buy it?"
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "abonman",
+        "pronunciation": {
+          "faReading": "آباُنمآن",
+          "ipa": "/abonman/"
+        },
+        "meaning": {
+          "fa": "اشتراک؛ کارت دوره‌ای",
+          "en": "pass; season ticket"
+        },
+        "example": {
+          "text": "Metro için aylık abonman almak istiyorum, nereden alabilirim?",
+          "translation": {
+            "fa": "می‌خواهم اشتراک ماهانهٔ مترو بگیرم؛ از کجا می‌توانم بخرم؟",
+            "en": "I would like a monthly metro pass; where can I buy it?"
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "almak",
+        "pronunciation": {
+          "faReading": "الماک",
+          "ipa": "/almak/"
+        },
+        "meaning": {
+          "fa": "خریدن؛ گرفتن",
+          "en": "to buy; to get"
+        },
+        "example": {
+          "text": "Metro için aylık abonman almak istiyorum, nereden alabilirim?",
+          "translation": {
+            "fa": "می‌خواهم اشتراک ماهانهٔ مترو بگیرم؛ از کجا می‌توانم بخرم؟",
+            "en": "I would like a monthly metro pass; where can I buy it?"
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "istiyorum",
+        "pronunciation": {
+          "faReading": "یستییُروم",
+          "ipa": "/istijoɾum/"
+        },
+        "meaning": {
+          "fa": "می‌خواهم",
+          "en": "I want"
+        },
+        "example": {
+          "text": "Metro için aylık abonman almak istiyorum, nereden alabilirim?",
+          "translation": {
+            "fa": "می‌خواهم اشتراک ماهانهٔ مترو بگیرم؛ از کجا می‌توانم بخرم؟",
+            "en": "I would like a monthly metro pass; where can I buy it?"
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "nereden",
+        "pronunciation": {
+          "faReading": "نِرِدِن",
+          "ipa": "/neɾeden/"
+        },
+        "meaning": {
+          "fa": "از کجا",
+          "en": "from where"
+        },
+        "example": {
+          "text": "Metro için aylık abonman almak istiyorum, nereden alabilirim?",
+          "translation": {
+            "fa": "می‌خواهم اشتراک ماهانهٔ مترو بگیرم؛ از کجا می‌توانم بخرم؟",
+            "en": "I would like a monthly metro pass; where can I buy it?"
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "alabilirim",
+        "pronunciation": {
+          "faReading": "الابیلیریم",
+          "ipa": "/alabiliɾim/"
+        },
+        "meaning": {
+          "fa": "می‌توانم بخرم؛ بگیرم",
+          "en": "I can buy; get"
+        },
+        "example": {
+          "text": "Metro için aylık abonman almak istiyorum, nereden alabilirim?",
+          "translation": {
+            "fa": "می‌خواهم اشتراک ماهانهٔ مترو بگیرم؛ از کجا می‌توانم بخرم؟",
+            "en": "I would like a monthly metro pass; where can I buy it?"
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "gişeden",
+        "pronunciation": {
+          "faReading": "گایشاِداِن",
+          "ipa": "/ɡiʃeden/"
+        },
+        "meaning": {
+          "fa": "از باجه",
+          "en": "at; from the counter"
+        },
+        "example": {
+          "text": "Gişeden veya girişin yanındaki bilet makinesinden alabilirsiniz.",
+          "translation": {
+            "fa": "از باجه یا دستگاه بلیت کنار ورودی می‌توانید بگیرید.",
+            "en": "You can buy it at the counter or the ticket machine beside the entrance."
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "veya",
+        "pronunciation": {
+          "faReading": "وِیا",
+          "ipa": "/veja/"
+        },
+        "meaning": {
+          "fa": "یا",
+          "en": "or"
+        },
+        "example": {
+          "text": "Gişeden veya girişin yanındaki bilet makinesinden alabilirsiniz.",
+          "translation": {
+            "fa": "از باجه یا دستگاه بلیت کنار ورودی می‌توانید بگیرید.",
+            "en": "You can buy it at the counter or the ticket machine beside the entrance."
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "girişin",
+        "pronunciation": {
+          "faReading": "گایرایشاین",
+          "ipa": "/ɡiɾiʃin/"
+        },
+        "meaning": {
+          "fa": "ورودیِ؛ از ورودی",
+          "en": "of the entrance"
+        },
+        "example": {
+          "text": "Gişeden veya girişin yanındaki bilet makinesinden alabilirsiniz.",
+          "translation": {
+            "fa": "از باجه یا دستگاه بلیت کنار ورودی می‌توانید بگیرید.",
+            "en": "You can buy it at the counter or the ticket machine beside the entrance."
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "yanındaki",
+        "pronunciation": {
+          "faReading": "یاناِنداکی",
+          "ipa": "/janɯndaki/"
+        },
+        "meaning": {
+          "fa": "کنارِ؛ که کنار است",
+          "en": "next to; alongside"
+        },
+        "example": {
+          "text": "Gişeden veya girişin yanındaki bilet makinesinden alabilirsiniz.",
+          "translation": {
+            "fa": "از باجه یا دستگاه بلیت کنار ورودی می‌توانید بگیرید.",
+            "en": "You can buy it at the counter or the ticket machine beside the entrance."
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "bilet",
+        "pronunciation": {
+          "faReading": "بایلاِت",
+          "ipa": "/bilet/"
+        },
+        "meaning": {
+          "fa": "بلیت",
+          "en": "ticket"
+        },
+        "example": {
+          "text": "Gişeden veya girişin yanındaki bilet makinesinden alabilirsiniz.",
+          "translation": {
+            "fa": "از باجه یا دستگاه بلیت کنار ورودی می‌توانید بگیرید.",
+            "en": "You can buy it at the counter or the ticket machine beside the entrance."
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "makinesinden",
+        "pronunciation": {
+          "faReading": "مآکایناِساینداِن",
+          "ipa": "/makinesinden/"
+        },
+        "meaning": {
+          "fa": "از دستگاه آن",
+          "en": "from the machine"
+        },
+        "example": {
+          "text": "Gişeden veya girişin yanındaki bilet makinesinden alabilirsiniz.",
+          "translation": {
+            "fa": "از باجه یا دستگاه بلیت کنار ورودی می‌توانید بگیرید.",
+            "en": "You can buy it at the counter or the ticket machine beside the entrance."
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "alabilirsiniz",
+        "pronunciation": {
+          "faReading": "الابیلیرسینیز",
+          "ipa": "/alabiliɾsiniz/"
+        },
+        "meaning": {
+          "fa": "می‌توانید بخرید؛ بگیرید",
+          "en": "you can buy; get (polite)"
+        },
+        "example": {
+          "text": "Gişeden veya girişin yanındaki bilet makinesinden alabilirsiniz.",
+          "translation": {
+            "fa": "از باجه یا دستگاه بلیت کنار ورودی می‌توانید بگیرید.",
+            "en": "You can buy it at the counter or the ticket machine beside the entrance."
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "ne",
+        "pronunciation": {
+          "faReading": "نِ",
+          "ipa": "/ne/"
+        },
+        "meaning": {
+          "fa": "چه",
+          "en": "what"
+        },
+        "example": {
+          "text": "Aylık abonman ne kadar, bütün hatları kapsıyor mu?",
+          "translation": {
+            "fa": "اشتراک ماهانه چقدر است؛ همهٔ خط‌ها را پوشش می‌دهد؟",
+            "en": "How much is the monthly pass, and does it cover all lines?"
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "kadar",
+        "pronunciation": {
+          "faReading": "کادار",
+          "ipa": "/kadaɾ/"
+        },
+        "meaning": {
+          "fa": "تا؛ در ne kadar: چقدر",
+          "en": "up to; with ne: how much or how long"
+        },
+        "example": {
+          "text": "Aylık abonman ne kadar, bütün hatları kapsıyor mu?",
+          "translation": {
+            "fa": "اشتراک ماهانه چقدر است؛ همهٔ خط‌ها را پوشش می‌دهد؟",
+            "en": "How much is the monthly pass, and does it cover all lines?"
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "bütün",
+        "pronunciation": {
+          "faReading": "بوْتوْن",
+          "ipa": "/bytyn/"
+        },
+        "meaning": {
+          "fa": "تمام",
+          "en": "whole; all"
+        },
+        "example": {
+          "text": "Aylık abonman ne kadar, bütün hatları kapsıyor mu?",
+          "translation": {
+            "fa": "اشتراک ماهانه چقدر است؛ همهٔ خط‌ها را پوشش می‌دهد؟",
+            "en": "How much is the monthly pass, and does it cover all lines?"
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "hatları",
+        "pronunciation": {
+          "faReading": "هآتلآراِ",
+          "ipa": "/hatlaɾɯ/"
+        },
+        "meaning": {
+          "fa": "خط‌ها را",
+          "en": "lines (object)"
+        },
+        "example": {
+          "text": "Aylık abonman ne kadar, bütün hatları kapsıyor mu?",
+          "translation": {
+            "fa": "اشتراک ماهانه چقدر است؛ همهٔ خط‌ها را پوشش می‌دهد؟",
+            "en": "How much is the monthly pass, and does it cover all lines?"
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "kapsıyor",
+        "pronunciation": {
+          "faReading": "کآپساِیاُر",
+          "ipa": "/kapsɯjoɾ/"
+        },
+        "meaning": {
+          "fa": "پوشش می‌دهد",
+          "en": "covers"
+        },
+        "example": {
+          "text": "Aylık abonman ne kadar, bütün hatları kapsıyor mu?",
+          "translation": {
+            "fa": "اشتراک ماهانه چقدر است؛ همهٔ خط‌ها را پوشش می‌دهد؟",
+            "en": "How much is the monthly pass, and does it cover all lines?"
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "mu",
+        "pronunciation": {
+          "faReading": "مو",
+          "ipa": "/mu/"
+        },
+        "meaning": {
+          "fa": "آیا؛ جزء پرسشی",
+          "en": "question particle"
+        },
+        "example": {
+          "text": "Aylık abonman ne kadar, bütün hatları kapsıyor mu?",
+          "translation": {
+            "fa": "اشتراک ماهانه چقدر است؛ همهٔ خط‌ها را پوشش می‌دهد؟",
+            "en": "How much is the monthly pass, and does it cover all lines?"
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "bu",
+        "pronunciation": {
+          "faReading": "بو",
+          "ipa": "/bu/"
+        },
+        "meaning": {
+          "fa": "این",
+          "en": "this"
+        },
+        "example": {
+          "text": "Bu abonman kırk avro, bu sistemdeki bütün metro hatlarında sınırsız yolculuk için.",
+          "translation": {
+            "fa": "این اشتراک چهل یوروست؛ برای سفر نامحدود در همهٔ خط‌های متروی این سامانه است.",
+            "en": "This pass is forty euros, for unlimited travel on all metro lines in this system."
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "kırk",
+        "pronunciation": {
+          "faReading": "کاِرک",
+          "ipa": "/kɯɾk/"
+        },
+        "meaning": {
+          "fa": "چهل",
+          "en": "forty"
+        },
+        "example": {
+          "text": "Bu abonman kırk avro, bu sistemdeki bütün metro hatlarında sınırsız yolculuk için.",
+          "translation": {
+            "fa": "این اشتراک چهل یوروست؛ برای سفر نامحدود در همهٔ خط‌های متروی این سامانه است.",
+            "en": "This pass is forty euros, for unlimited travel on all metro lines in this system."
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "avro",
+        "pronunciation": {
+          "faReading": "اَورُ",
+          "ipa": "/avɾo/"
+        },
+        "meaning": {
+          "fa": "یورو",
+          "en": "euros"
+        },
+        "example": {
+          "text": "Bu abonman kırk avro, bu sistemdeki bütün metro hatlarında sınırsız yolculuk için.",
+          "translation": {
+            "fa": "این اشتراک چهل یوروست؛ برای سفر نامحدود در همهٔ خط‌های متروی این سامانه است.",
+            "en": "This pass is forty euros, for unlimited travel on all metro lines in this system."
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "sistemdeki",
+        "pronunciation": {
+          "faReading": "سایستاِمداِکای",
+          "ipa": "/sistemdeki/"
+        },
+        "meaning": {
+          "fa": "در این سامانه",
+          "en": "in the system (modifier)"
+        },
+        "example": {
+          "text": "Bu abonman kırk avro, bu sistemdeki bütün metro hatlarında sınırsız yolculuk için.",
+          "translation": {
+            "fa": "این اشتراک چهل یوروست؛ برای سفر نامحدود در همهٔ خط‌های متروی این سامانه است.",
+            "en": "This pass is forty euros, for unlimited travel on all metro lines in this system."
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "hatlarında",
+        "pronunciation": {
+          "faReading": "هآتلآراِندآ",
+          "ipa": "/hatlaɾɯnda/"
+        },
+        "meaning": {
+          "fa": "در خط‌های آن",
+          "en": "on its lines"
+        },
+        "example": {
+          "text": "Bu abonman kırk avro, bu sistemdeki bütün metro hatlarında sınırsız yolculuk için.",
+          "translation": {
+            "fa": "این اشتراک چهل یوروست؛ برای سفر نامحدود در همهٔ خط‌های متروی این سامانه است.",
+            "en": "This pass is forty euros, for unlimited travel on all metro lines in this system."
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "sınırsız",
+        "pronunciation": {
+          "faReading": "ساِناِرساِز",
+          "ipa": "/sɯnɯɾsɯz/"
+        },
+        "meaning": {
+          "fa": "نامحدود",
+          "en": "unlimited"
+        },
+        "example": {
+          "text": "Bu abonman kırk avro, bu sistemdeki bütün metro hatlarında sınırsız yolculuk için.",
+          "translation": {
+            "fa": "این اشتراک چهل یوروست؛ برای سفر نامحدود در همهٔ خط‌های متروی این سامانه است.",
+            "en": "This pass is forty euros, for unlimited travel on all metro lines in this system."
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "yolculuk",
+        "pronunciation": {
+          "faReading": "یُلجولوک",
+          "ipa": "/joldʒuluk/"
+        },
+        "meaning": {
+          "fa": "سفر",
+          "en": "journey"
+        },
+        "example": {
+          "text": "Bu abonman kırk avro, bu sistemdeki bütün metro hatlarında sınırsız yolculuk için.",
+          "translation": {
+            "fa": "این اشتراک چهل یوروست؛ برای سفر نامحدود در همهٔ خط‌های متروی این سامانه است.",
+            "en": "This pass is forty euros, for unlimited travel on all metro lines in this system."
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "otobüste",
+        "pronunciation": {
+          "faReading": "اُتاُبوْستاِ",
+          "ipa": "/otobyste/"
+        },
+        "meaning": {
+          "fa": "در اتوبوس",
+          "en": "on buses"
+        },
+        "example": {
+          "text": "Otobüste de geçerli mi, yoksa sadece metroda mı?",
+          "translation": {
+            "fa": "در اتوبوس هم معتبر است یا فقط مترو؟",
+            "en": "Is it valid on buses too, or only on the metro?"
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "de",
+        "pronunciation": {
+          "faReading": "دِ",
+          "ipa": "/de/"
+        },
+        "meaning": {
+          "fa": "هم؛ نیز",
+          "en": "also; too"
+        },
+        "example": {
+          "text": "Otobüste de geçerli mi, yoksa sadece metroda mı?",
+          "translation": {
+            "fa": "در اتوبوس هم معتبر است یا فقط مترو؟",
+            "en": "Is it valid on buses too, or only on the metro?"
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "geçerli",
+        "pronunciation": {
+          "faReading": "گاِچاِرلای",
+          "ipa": "/ɡetʃeɾli/"
+        },
+        "meaning": {
+          "fa": "معتبر؛ برقرار",
+          "en": "valid; applicable"
+        },
+        "example": {
+          "text": "Otobüste de geçerli mi, yoksa sadece metroda mı?",
+          "translation": {
+            "fa": "در اتوبوس هم معتبر است یا فقط مترو؟",
+            "en": "Is it valid on buses too, or only on the metro?"
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "mi",
+        "pronunciation": {
+          "faReading": "می",
+          "ipa": "/mi/"
+        },
+        "meaning": {
+          "fa": "آیا؛ جزء پرسشی",
+          "en": "question particle"
+        },
+        "example": {
+          "text": "Otobüste de geçerli mi, yoksa sadece metroda mı?",
+          "translation": {
+            "fa": "در اتوبوس هم معتبر است یا فقط مترو؟",
+            "en": "Is it valid on buses too, or only on the metro?"
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "yoksa",
+        "pronunciation": {
+          "faReading": "یُکسا",
+          "ipa": "/joksa/"
+        },
+        "meaning": {
+          "fa": "یا؛ در انتخاب دو حالت",
+          "en": "or (between alternatives)"
+        },
+        "example": {
+          "text": "Otobüste de geçerli mi, yoksa sadece metroda mı?",
+          "translation": {
+            "fa": "در اتوبوس هم معتبر است یا فقط مترو؟",
+            "en": "Is it valid on buses too, or only on the metro?"
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "sadece",
+        "pronunciation": {
+          "faReading": "سادِجِ",
+          "ipa": "/sadedʒe/"
+        },
+        "meaning": {
+          "fa": "فقط",
+          "en": "only"
+        },
+        "example": {
+          "text": "Otobüste de geçerli mi, yoksa sadece metroda mı?",
+          "translation": {
+            "fa": "در اتوبوس هم معتبر است یا فقط مترو؟",
+            "en": "Is it valid on buses too, or only on the metro?"
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "metroda",
+        "pronunciation": {
+          "faReading": "ماِتراُدآ",
+          "ipa": "/metɾoda/"
+        },
+        "meaning": {
+          "fa": "در مترو",
+          "en": "on the metro"
+        },
+        "example": {
+          "text": "Otobüste de geçerli mi, yoksa sadece metroda mı?",
+          "translation": {
+            "fa": "در اتوبوس هم معتبر است یا فقط مترو؟",
+            "en": "Is it valid on buses too, or only on the metro?"
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "mı",
+        "pronunciation": {
+          "faReading": "ماِ",
+          "ipa": "/mɯ/"
+        },
+        "meaning": {
+          "fa": "آیا؛ جزء پرسشی",
+          "en": "question particle"
+        },
+        "example": {
+          "text": "Otobüste de geçerli mi, yoksa sadece metroda mı?",
+          "translation": {
+            "fa": "در اتوبوس هم معتبر است یا فقط مترو؟",
+            "en": "Is it valid on buses too, or only on the metro?"
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "otobüs",
+        "pronunciation": {
+          "faReading": "اُتاُبوْس",
+          "ipa": "/otobys/"
+        },
+        "meaning": {
+          "fa": "اتوبوس",
+          "en": "bus"
+        },
+        "example": {
+          "text": "Sadece metroda, otobüs için ayrı bilet veya abonman gerekiyor.",
+          "translation": {
+            "fa": "فقط مترو؛ برای اتوبوس بلیت یا اشتراک جدا لازم است.",
+            "en": "Only on the metro; buses require a separate ticket or pass."
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "ayrı",
+        "pronunciation": {
+          "faReading": "ایراِ",
+          "ipa": "/ajɾɯ/"
+        },
+        "meaning": {
+          "fa": "جدا؛ دیگر",
+          "en": "separate; another"
+        },
+        "example": {
+          "text": "Sadece metroda, otobüs için ayrı bilet veya abonman gerekiyor.",
+          "translation": {
+            "fa": "فقط مترو؛ برای اتوبوس بلیت یا اشتراک جدا لازم است.",
+            "en": "Only on the metro; buses require a separate ticket or pass."
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "gerekiyor",
+        "pronunciation": {
+          "faReading": "گِرِکییُر",
+          "ipa": "/ɡeɾekijoɾ/"
+        },
+        "meaning": {
+          "fa": "لازم است",
+          "en": "is necessary"
+        },
+        "example": {
+          "text": "Sadece metroda, otobüs için ayrı bilet veya abonman gerekiyor.",
+          "translation": {
+            "fa": "فقط مترو؛ برای اتوبوس بلیت یا اشتراک جدا لازم است.",
+            "en": "Only on the metro; buses require a separate ticket or pass."
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "kart",
+        "pronunciation": {
+          "faReading": "کآرت",
+          "ipa": "/kaɾt/"
+        },
+        "meaning": {
+          "fa": "کارت",
+          "en": "card"
+        },
+        "example": {
+          "text": "Kart şeklinde mi, kâğıt bilet mi?",
+          "translation": {
+            "fa": "به شکل کارت است یا بلیت کاغذی؟",
+            "en": "Is it a card or a paper ticket?"
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "şeklinde",
+        "pronunciation": {
+          "faReading": "شاِکلاینداِ",
+          "ipa": "/ʃeklinde/"
+        },
+        "meaning": {
+          "fa": "به شکل",
+          "en": "in the form of"
+        },
+        "example": {
+          "text": "Kart şeklinde mi, kâğıt bilet mi?",
+          "translation": {
+            "fa": "به شکل کارت است یا بلیت کاغذی؟",
+            "en": "Is it a card or a paper ticket?"
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "kâğıt",
+        "pronunciation": {
+          "faReading": "کآاِت",
+          "ipa": "/kaːɯt/"
+        },
+        "meaning": {
+          "fa": "کاغذی؛ کاغذ",
+          "en": "paper"
+        },
+        "example": {
+          "text": "Kart şeklinde mi, kâğıt bilet mi?",
+          "translation": {
+            "fa": "به شکل کارت است یا بلیت کاغذی؟",
+            "en": "Is it a card or a paper ticket?"
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "yeniden",
+        "pronunciation": {
+          "faReading": "یِنیدِن",
+          "ipa": "/jeniden/"
+        },
+        "meaning": {
+          "fa": "دوباره",
+          "en": "again; re-"
+        },
+        "example": {
+          "text": "Yeniden yüklenebilen bir kart, her ay aynı karta yükleyebilirsiniz.",
+          "translation": {
+            "fa": "کارت قابل شارژ مجدد است؛ هر ماه می‌توانید روی همان کارت بارگذاری کنید.",
+            "en": "It is a reloadable card; you can load the pass onto the same card each month."
+          }
+        }
+      },
+      {
+        "id": "w044",
+        "text": "yüklenebilen",
+        "pronunciation": {
+          "faReading": "یوْکلاِناِبایلاِن",
+          "ipa": "/jyklenebilen/"
+        },
+        "meaning": {
+          "fa": "قابل بارگذاری مجدد",
+          "en": "reloadable"
+        },
+        "example": {
+          "text": "Yeniden yüklenebilen bir kart, her ay aynı karta yükleyebilirsiniz.",
+          "translation": {
+            "fa": "کارت قابل شارژ مجدد است؛ هر ماه می‌توانید روی همان کارت بارگذاری کنید.",
+            "en": "It is a reloadable card; you can load the pass onto the same card each month."
+          }
+        }
+      },
+      {
+        "id": "w045",
+        "text": "bir",
+        "pronunciation": {
+          "faReading": "بیر",
+          "ipa": "/biɾ/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "a; one"
+        },
+        "example": {
+          "text": "Yeniden yüklenebilen bir kart, her ay aynı karta yükleyebilirsiniz.",
+          "translation": {
+            "fa": "کارت قابل شارژ مجدد است؛ هر ماه می‌توانید روی همان کارت بارگذاری کنید.",
+            "en": "It is a reloadable card; you can load the pass onto the same card each month."
+          }
+        }
+      },
+      {
+        "id": "w046",
+        "text": "her",
+        "pronunciation": {
+          "faReading": "هِر",
+          "ipa": "/heɾ/"
+        },
+        "meaning": {
+          "fa": "هر",
+          "en": "every"
+        },
+        "example": {
+          "text": "Yeniden yüklenebilen bir kart, her ay aynı karta yükleyebilirsiniz.",
+          "translation": {
+            "fa": "کارت قابل شارژ مجدد است؛ هر ماه می‌توانید روی همان کارت بارگذاری کنید.",
+            "en": "It is a reloadable card; you can load the pass onto the same card each month."
+          }
+        }
+      },
+      {
+        "id": "w047",
+        "text": "ay",
+        "pronunciation": {
+          "faReading": "ای",
+          "ipa": "/aj/"
+        },
+        "meaning": {
+          "fa": "ماه",
+          "en": "month"
+        },
+        "example": {
+          "text": "Yeniden yüklenebilen bir kart, her ay aynı karta yükleyebilirsiniz.",
+          "translation": {
+            "fa": "کارت قابل شارژ مجدد است؛ هر ماه می‌توانید روی همان کارت بارگذاری کنید.",
+            "en": "It is a reloadable card; you can load the pass onto the same card each month."
+          }
+        }
+      },
+      {
+        "id": "w048",
+        "text": "aynı",
+        "pronunciation": {
+          "faReading": "ایناِ",
+          "ipa": "/ajnɯ/"
+        },
+        "meaning": {
+          "fa": "همان",
+          "en": "same"
+        },
+        "example": {
+          "text": "Yeniden yüklenebilen bir kart, her ay aynı karta yükleyebilirsiniz.",
+          "translation": {
+            "fa": "کارت قابل شارژ مجدد است؛ هر ماه می‌توانید روی همان کارت بارگذاری کنید.",
+            "en": "It is a reloadable card; you can load the pass onto the same card each month."
+          }
+        }
+      },
+      {
+        "id": "w049",
+        "text": "karta",
+        "pronunciation": {
+          "faReading": "کآرتآ",
+          "ipa": "/kaɾta/"
+        },
+        "meaning": {
+          "fa": "روی کارت؛ به کارت",
+          "en": "onto the card"
+        },
+        "example": {
+          "text": "Yeniden yüklenebilen bir kart, her ay aynı karta yükleyebilirsiniz.",
+          "translation": {
+            "fa": "کارت قابل شارژ مجدد است؛ هر ماه می‌توانید روی همان کارت بارگذاری کنید.",
+            "en": "It is a reloadable card; you can load the pass onto the same card each month."
+          }
+        }
+      },
+      {
+        "id": "w050",
+        "text": "yükleyebilirsiniz",
+        "pronunciation": {
+          "faReading": "یوْکلاِیاِبایلایرساینایز",
+          "ipa": "/jyklejebiliɾsiniz/"
+        },
+        "meaning": {
+          "fa": "می‌توانید بارگذاری کنید",
+          "en": "you can load"
+        },
+        "example": {
+          "text": "Yeniden yüklenebilen bir kart, her ay aynı karta yükleyebilirsiniz.",
+          "translation": {
+            "fa": "کارت قابل شارژ مجدد است؛ هر ماه می‌توانید روی همان کارت بارگذاری کنید.",
+            "en": "It is a reloadable card; you can load the pass onto the same card each month."
+          }
+        }
+      },
+      {
+        "id": "w051",
+        "text": "almak",
+        "pronunciation": {
+          "faReading": "الماک",
+          "ipa": "/almak/"
+        },
+        "meaning": {
+          "fa": "گرفتن؛ تهیه‌کردن اشتراک",
+          "en": "to obtain (the pass)"
+        },
+        "example": {
+          "text": "Almak için kimlik belgesi gerekli mi?",
+          "translation": {
+            "fa": "برای گرفتنش مدرک هویت لازم است؟",
+            "en": "Do I need an identity document to get it?"
+          }
+        }
+      },
+      {
+        "id": "w052",
+        "text": "kimlik",
+        "pronunciation": {
+          "faReading": "کایملایک",
+          "ipa": "/kimlik/"
+        },
+        "meaning": {
+          "fa": "هویت؛ شناسایی",
+          "en": "identity"
+        },
+        "example": {
+          "text": "Almak için kimlik belgesi gerekli mi?",
+          "translation": {
+            "fa": "برای گرفتنش مدرک هویت لازم است؟",
+            "en": "Do I need an identity document to get it?"
+          }
+        }
+      },
+      {
+        "id": "w053",
+        "text": "belgesi",
+        "pronunciation": {
+          "faReading": "باِلگاِسای",
+          "ipa": "/belɡesi/"
+        },
+        "meaning": {
+          "fa": "مدرک؛ جزء ترکیب",
+          "en": "document (compound form)"
+        },
+        "example": {
+          "text": "Almak için kimlik belgesi gerekli mi?",
+          "translation": {
+            "fa": "برای گرفتنش مدرک هویت لازم است؟",
+            "en": "Do I need an identity document to get it?"
+          }
+        }
+      },
+      {
+        "id": "w054",
+        "text": "gerekli",
+        "pronunciation": {
+          "faReading": "گاِراِکلای",
+          "ipa": "/ɡeɾekli/"
+        },
+        "meaning": {
+          "fa": "لازم",
+          "en": "necessary"
+        },
+        "example": {
+          "text": "Almak için kimlik belgesi gerekli mi?",
+          "translation": {
+            "fa": "برای گرفتنش مدرک هویت لازم است؟",
+            "en": "Do I need an identity document to get it?"
+          }
+        }
+      },
+      {
+        "id": "w055",
+        "text": "evet",
+        "pronunciation": {
+          "faReading": "اِوِت",
+          "ipa": "/evet/"
+        },
+        "meaning": {
+          "fa": "بله",
+          "en": "yes"
+        },
+        "example": {
+          "text": "Evet, bu abonman adınıza kayıtlı, kimlik belgenizi getirin.",
+          "translation": {
+            "fa": "بله؛ این اشتراک به نام شما ثبت می‌شود؛ مدرک هویتتان را بیاورید.",
+            "en": "Yes; this pass is registered in your name; bring your identity document."
+          }
+        }
+      },
+      {
+        "id": "w056",
+        "text": "adınıza",
+        "pronunciation": {
+          "faReading": "اداِناِزا",
+          "ipa": "/adɯnɯza/"
+        },
+        "meaning": {
+          "fa": "به نام شما",
+          "en": "in your name"
+        },
+        "example": {
+          "text": "Evet, bu abonman adınıza kayıtlı, kimlik belgenizi getirin.",
+          "translation": {
+            "fa": "بله؛ این اشتراک به نام شما ثبت می‌شود؛ مدرک هویتتان را بیاورید.",
+            "en": "Yes; this pass is registered in your name; bring your identity document."
+          }
+        }
+      },
+      {
+        "id": "w057",
+        "text": "kayıtlı",
+        "pronunciation": {
+          "faReading": "کآیاِتلاِ",
+          "ipa": "/kajɯtlɯ/"
+        },
+        "meaning": {
+          "fa": "ثبت‌شده",
+          "en": "registered"
+        },
+        "example": {
+          "text": "Evet, bu abonman adınıza kayıtlı, kimlik belgenizi getirin.",
+          "translation": {
+            "fa": "بله؛ این اشتراک به نام شما ثبت می‌شود؛ مدرک هویتتان را بیاورید.",
+            "en": "Yes; this pass is registered in your name; bring your identity document."
+          }
+        }
+      },
+      {
+        "id": "w058",
+        "text": "belgenizi",
+        "pronunciation": {
+          "faReading": "باِلگاِنایزای",
+          "ipa": "/belɡenizi/"
+        },
+        "meaning": {
+          "fa": "مدرکتان را",
+          "en": "your document (object)"
+        },
+        "example": {
+          "text": "Evet, bu abonman adınıza kayıtlı, kimlik belgenizi getirin.",
+          "translation": {
+            "fa": "بله؛ این اشتراک به نام شما ثبت می‌شود؛ مدرک هویتتان را بیاورید.",
+            "en": "Yes; this pass is registered in your name; bring your identity document."
+          }
+        }
+      },
+      {
+        "id": "w059",
+        "text": "getirin",
+        "pronunciation": {
+          "faReading": "گاِتایراین",
+          "ipa": "/ɡetiɾin/"
+        },
+        "meaning": {
+          "fa": "بیاورید",
+          "en": "bring (polite imperative)"
+        },
+        "example": {
+          "text": "Evet, bu abonman adınıza kayıtlı, kimlik belgenizi getirin.",
+          "translation": {
+            "fa": "بله؛ این اشتراک به نام شما ثبت می‌شود؛ مدرک هویتتان را بیاورید.",
+            "en": "Yes; this pass is registered in your name; bring your identity document."
+          }
+        }
+      },
+      {
+        "id": "w060",
+        "text": "anladım",
+        "pronunciation": {
+          "faReading": "انلاداِم",
+          "ipa": "/anladɯm/"
+        },
+        "meaning": {
+          "fa": "فهمیدم",
+          "en": "I understood"
+        },
+        "example": {
+          "text": "Anladım, şimdi gişeye gidip koşulları kontrol edeceğim.",
+          "translation": {
+            "fa": "فهمیدم؛ الان به باجه می‌روم و شرایط را بررسی می‌کنم.",
+            "en": "I see; I will go to the counter now and check the terms."
+          }
+        }
+      },
+      {
+        "id": "w061",
+        "text": "şimdi",
+        "pronunciation": {
+          "faReading": "شیمدی",
+          "ipa": "/ʃimdi/"
+        },
+        "meaning": {
+          "fa": "اکنون",
+          "en": "now"
+        },
+        "example": {
+          "text": "Anladım, şimdi gişeye gidip koşulları kontrol edeceğim.",
+          "translation": {
+            "fa": "فهمیدم؛ الان به باجه می‌روم و شرایط را بررسی می‌کنم.",
+            "en": "I see; I will go to the counter now and check the terms."
+          }
+        }
+      },
+      {
+        "id": "w062",
+        "text": "gişeye",
+        "pronunciation": {
+          "faReading": "گایشاِیاِ",
+          "ipa": "/ɡiʃeje/"
+        },
+        "meaning": {
+          "fa": "به باجه",
+          "en": "to the counter"
+        },
+        "example": {
+          "text": "Anladım, şimdi gişeye gidip koşulları kontrol edeceğim.",
+          "translation": {
+            "fa": "فهمیدم؛ الان به باجه می‌روم و شرایط را بررسی می‌کنم.",
+            "en": "I see; I will go to the counter now and check the terms."
+          }
+        }
+      },
+      {
+        "id": "w063",
+        "text": "gidip",
+        "pronunciation": {
+          "faReading": "گایدایپ",
+          "ipa": "/ɡidip/"
+        },
+        "meaning": {
+          "fa": "رفتن و سپس",
+          "en": "going, then"
+        },
+        "example": {
+          "text": "Anladım, şimdi gişeye gidip koşulları kontrol edeceğim.",
+          "translation": {
+            "fa": "فهمیدم؛ الان به باجه می‌روم و شرایط را بررسی می‌کنم.",
+            "en": "I see; I will go to the counter now and check the terms."
+          }
+        }
+      },
+      {
+        "id": "w064",
+        "text": "koşulları",
+        "pronunciation": {
+          "faReading": "کُشوللاراِ",
+          "ipa": "/koʃullaɾɯ/"
+        },
+        "meaning": {
+          "fa": "شرایط را",
+          "en": "conditions (object)"
+        },
+        "example": {
+          "text": "Anladım, şimdi gişeye gidip koşulları kontrol edeceğim.",
+          "translation": {
+            "fa": "فهمیدم؛ الان به باجه می‌روم و شرایط را بررسی می‌کنم.",
+            "en": "I see; I will go to the counter now and check the terms."
+          }
+        }
+      },
+      {
+        "id": "w065",
+        "text": "kontrol",
+        "pronunciation": {
+          "faReading": "کُنترُل",
+          "ipa": "/kontɾol/"
+        },
+        "meaning": {
+          "fa": "بررسی؛ همراه etmek",
+          "en": "checking (with etmek)"
+        },
+        "example": {
+          "text": "Anladım, şimdi gişeye gidip koşulları kontrol edeceğim.",
+          "translation": {
+            "fa": "فهمیدم؛ الان به باجه می‌روم و شرایط را بررسی می‌کنم.",
+            "en": "I see; I will go to the counter now and check the terms."
+          }
+        }
+      },
+      {
+        "id": "w066",
+        "text": "edeceğim",
+        "pronunciation": {
+          "faReading": "اِدِجِژیم",
+          "ipa": "/ededʒeʒim/"
+        },
+        "meaning": {
+          "fa": "خواهم کرد؛ با kontrol: بررسی خواهم کرد",
+          "en": "I will do; with kontrol: I will check"
+        },
+        "example": {
+          "text": "Anladım, şimdi gişeye gidip koşulları kontrol edeceğim.",
+          "translation": {
+            "fa": "فهمیدم؛ الان به باجه می‌روم و شرایط را بررسی می‌کنم.",
+            "en": "I see; I will go to the counter now and check the terms."
+          }
+        }
+      },
+      {
+        "id": "w067",
+        "text": "ilgili",
+        "pronunciation": {
+          "faReading": "یلگیلی",
+          "ipa": "/ilɡili/"
+        },
+        "meaning": {
+          "fa": "مربوط؛ موردنظر",
+          "en": "relevant; corresponding"
+        },
+        "example": {
+          "text": "Bu abonman ilgili takvim ayının ilk gününden son gününe kadar geçerli, satın aldığınız günden itibaren otuz gün değil.",
+          "translation": {
+            "fa": "این اشتراک از روز اول تا آخر ماه تقویمی مربوط معتبر است؛ نه سی روز از روز خرید.",
+            "en": "This pass is valid from the first to the last day of its calendar month, not thirty days from purchase."
+          }
+        }
+      },
+      {
+        "id": "w068",
+        "text": "takvim",
+        "pronunciation": {
+          "faReading": "تآکوایم",
+          "ipa": "/takvim/"
+        },
+        "meaning": {
+          "fa": "تقویم؛ تقویمی",
+          "en": "calendar"
+        },
+        "example": {
+          "text": "Bu abonman ilgili takvim ayının ilk gününden son gününe kadar geçerli, satın aldığınız günden itibaren otuz gün değil.",
+          "translation": {
+            "fa": "این اشتراک از روز اول تا آخر ماه تقویمی مربوط معتبر است؛ نه سی روز از روز خرید.",
+            "en": "This pass is valid from the first to the last day of its calendar month, not thirty days from purchase."
+          }
+        }
+      },
+      {
+        "id": "w069",
+        "text": "ayının",
+        "pronunciation": {
+          "faReading": "آیاِناِن",
+          "ipa": "/ajɯnɯn/"
+        },
+        "meaning": {
+          "fa": "ماه آن؛ در ترکیب ملکی",
+          "en": "of its month"
+        },
+        "example": {
+          "text": "Bu abonman ilgili takvim ayının ilk gününden son gününe kadar geçerli, satın aldığınız günden itibaren otuz gün değil.",
+          "translation": {
+            "fa": "این اشتراک از روز اول تا آخر ماه تقویمی مربوط معتبر است؛ نه سی روز از روز خرید.",
+            "en": "This pass is valid from the first to the last day of its calendar month, not thirty days from purchase."
+          }
+        }
+      },
+      {
+        "id": "w070",
+        "text": "ilk",
+        "pronunciation": {
+          "faReading": "یلک",
+          "ipa": "/ilk/"
+        },
+        "meaning": {
+          "fa": "اولین",
+          "en": "first"
+        },
+        "example": {
+          "text": "Bu abonman ilgili takvim ayının ilk gününden son gününe kadar geçerli, satın aldığınız günden itibaren otuz gün değil.",
+          "translation": {
+            "fa": "این اشتراک از روز اول تا آخر ماه تقویمی مربوط معتبر است؛ نه سی روز از روز خرید.",
+            "en": "This pass is valid from the first to the last day of its calendar month, not thirty days from purchase."
+          }
+        }
+      },
+      {
+        "id": "w071",
+        "text": "gününden",
+        "pronunciation": {
+          "faReading": "گوْنوْنداِن",
+          "ipa": "/ɡynynden/"
+        },
+        "meaning": {
+          "fa": "از روز آن",
+          "en": "from its day"
+        },
+        "example": {
+          "text": "Bu abonman ilgili takvim ayının ilk gününden son gününe kadar geçerli, satın aldığınız günden itibaren otuz gün değil.",
+          "translation": {
+            "fa": "این اشتراک از روز اول تا آخر ماه تقویمی مربوط معتبر است؛ نه سی روز از روز خرید.",
+            "en": "This pass is valid from the first to the last day of its calendar month, not thirty days from purchase."
+          }
+        }
+      },
+      {
+        "id": "w072",
+        "text": "son",
+        "pronunciation": {
+          "faReading": "سُن",
+          "ipa": "/son/"
+        },
+        "meaning": {
+          "fa": "آخر؛ آخرین",
+          "en": "last; final"
+        },
+        "example": {
+          "text": "Bu abonman ilgili takvim ayının ilk gününden son gününe kadar geçerli, satın aldığınız günden itibaren otuz gün değil.",
+          "translation": {
+            "fa": "این اشتراک از روز اول تا آخر ماه تقویمی مربوط معتبر است؛ نه سی روز از روز خرید.",
+            "en": "This pass is valid from the first to the last day of its calendar month, not thirty days from purchase."
+          }
+        }
+      },
+      {
+        "id": "w073",
+        "text": "gününe",
+        "pronunciation": {
+          "faReading": "گوْنوْناِ",
+          "ipa": "/ɡynyne/"
+        },
+        "meaning": {
+          "fa": "تا روز آن؛ با kadar",
+          "en": "to its day (with kadar: until)"
+        },
+        "example": {
+          "text": "Bu abonman ilgili takvim ayının ilk gününden son gününe kadar geçerli, satın aldığınız günden itibaren otuz gün değil.",
+          "translation": {
+            "fa": "این اشتراک از روز اول تا آخر ماه تقویمی مربوط معتبر است؛ نه سی روز از روز خرید.",
+            "en": "This pass is valid from the first to the last day of its calendar month, not thirty days from purchase."
+          }
+        }
+      },
+      {
+        "id": "w074",
+        "text": "kadar",
+        "pronunciation": {
+          "faReading": "کادار",
+          "ipa": "/kadaɾ/"
+        },
+        "meaning": {
+          "fa": "تا؛ تعیین پایان بازه",
+          "en": "until; through (end of an interval)"
+        },
+        "example": {
+          "text": "Bu abonman ilgili takvim ayının ilk gününden son gününe kadar geçerli, satın aldığınız günden itibaren otuz gün değil.",
+          "translation": {
+            "fa": "این اشتراک از روز اول تا آخر ماه تقویمی مربوط معتبر است؛ نه سی روز از روز خرید.",
+            "en": "This pass is valid from the first to the last day of its calendar month, not thirty days from purchase."
+          }
+        }
+      },
+      {
+        "id": "w075",
+        "text": "satın",
+        "pronunciation": {
+          "faReading": "سآتاِن",
+          "ipa": "/satɯn/"
+        },
+        "meaning": {
+          "fa": "جزء ترکیب خریدن با almak",
+          "en": "part of satın almak: buy"
+        },
+        "example": {
+          "text": "Bu abonman ilgili takvim ayının ilk gününden son gününe kadar geçerli, satın aldığınız günden itibaren otuz gün değil.",
+          "translation": {
+            "fa": "این اشتراک از روز اول تا آخر ماه تقویمی مربوط معتبر است؛ نه سی روز از روز خرید.",
+            "en": "This pass is valid from the first to the last day of its calendar month, not thirty days from purchase."
+          }
+        }
+      },
+      {
+        "id": "w076",
+        "text": "aldığınız",
+        "pronunciation": {
+          "faReading": "آلداِاِناِز",
+          "ipa": "/aldɯːnɯz/"
+        },
+        "meaning": {
+          "fa": "که خریده‌اید؛ در satın aldığınız",
+          "en": "that you purchased (with satın)"
+        },
+        "example": {
+          "text": "Bu abonman ilgili takvim ayının ilk gününden son gününe kadar geçerli, satın aldığınız günden itibaren otuz gün değil.",
+          "translation": {
+            "fa": "این اشتراک از روز اول تا آخر ماه تقویمی مربوط معتبر است؛ نه سی روز از روز خرید.",
+            "en": "This pass is valid from the first to the last day of its calendar month, not thirty days from purchase."
+          }
+        }
+      },
+      {
+        "id": "w077",
+        "text": "günden",
+        "pronunciation": {
+          "faReading": "گوْنداِن",
+          "ipa": "/ɡynden/"
+        },
+        "meaning": {
+          "fa": "از روز",
+          "en": "from the day"
+        },
+        "example": {
+          "text": "Bu abonman ilgili takvim ayının ilk gününden son gününe kadar geçerli, satın aldığınız günden itibaren otuz gün değil.",
+          "translation": {
+            "fa": "این اشتراک از روز اول تا آخر ماه تقویمی مربوط معتبر است؛ نه سی روز از روز خرید.",
+            "en": "This pass is valid from the first to the last day of its calendar month, not thirty days from purchase."
+          }
+        }
+      },
+      {
+        "id": "w078",
+        "text": "itibaren",
+        "pronunciation": {
+          "faReading": "یتیبارِن",
+          "ipa": "/itibaɾen/"
+        },
+        "meaning": {
+          "fa": "از؛ از زمانِ",
+          "en": "from; starting from"
+        },
+        "example": {
+          "text": "Bu abonman ilgili takvim ayının ilk gününden son gününe kadar geçerli, satın aldığınız günden itibaren otuz gün değil.",
+          "translation": {
+            "fa": "این اشتراک از روز اول تا آخر ماه تقویمی مربوط معتبر است؛ نه سی روز از روز خرید.",
+            "en": "This pass is valid from the first to the last day of its calendar month, not thirty days from purchase."
+          }
+        }
+      },
+      {
+        "id": "w079",
+        "text": "otuz",
+        "pronunciation": {
+          "faReading": "اُتاوز",
+          "ipa": "/otuz/"
+        },
+        "meaning": {
+          "fa": "سی",
+          "en": "thirty"
+        },
+        "example": {
+          "text": "Bu abonman ilgili takvim ayının ilk gününden son gününe kadar geçerli, satın aldığınız günden itibaren otuz gün değil.",
+          "translation": {
+            "fa": "این اشتراک از روز اول تا آخر ماه تقویمی مربوط معتبر است؛ نه سی روز از روز خرید.",
+            "en": "This pass is valid from the first to the last day of its calendar month, not thirty days from purchase."
+          }
+        }
+      },
+      {
+        "id": "w080",
+        "text": "gün",
+        "pronunciation": {
+          "faReading": "گوْن",
+          "ipa": "/ɡyn/"
+        },
+        "meaning": {
+          "fa": "روز",
+          "en": "day"
+        },
+        "example": {
+          "text": "Bu abonman ilgili takvim ayının ilk gününden son gününe kadar geçerli, satın aldığınız günden itibaren otuz gün değil.",
+          "translation": {
+            "fa": "این اشتراک از روز اول تا آخر ماه تقویمی مربوط معتبر است؛ نه سی روز از روز خرید.",
+            "en": "This pass is valid from the first to the last day of its calendar month, not thirty days from purchase."
+          }
+        }
+      },
+      {
+        "id": "w081",
+        "text": "değil",
+        "pronunciation": {
+          "faReading": "دِییل",
+          "ipa": "/dejil/"
+        },
+        "meaning": {
+          "fa": "نیست",
+          "en": "not"
+        },
+        "example": {
+          "text": "Bu abonman ilgili takvim ayının ilk gününden son gününe kadar geçerli, satın aldığınız günden itibaren otuz gün değil.",
+          "translation": {
+            "fa": "این اشتراک از روز اول تا آخر ماه تقویمی مربوط معتبر است؛ نه سی روز از روز خرید.",
+            "en": "This pass is valid from the first to the last day of its calendar month, not thirty days from purchase."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "ساخت: اشتراک ماهانه می‌خواهم",
+          "en": "Form: I would like a monthly pass"
+        },
+        "explanation": {
+          "fa": "aylık دورهٔ ماهانه را می‌گوید؛ معنای دقیق اعتبار از جملهٔ آخر روشن می‌شود، نه از حدس سی‌روزه‌بودن.",
+          "en": "aylık means monthly; the final line specifies the validity rather than assuming a rolling thirty days."
+        },
+        "example": {
+          "text": "Metro için aylık abonman almak istiyorum, nereden alabilirim?",
+          "translation": {
+            "fa": "می‌خواهم اشتراک ماهانهٔ مترو بگیرم؛ از کجا می‌توانم بخرم؟",
+            "en": "I would like a monthly metro pass; where can I buy it?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: time noun + -lIk; -mAk istiyorum",
+          "en": "Pattern for this use: time noun + -lIk; -mAk istiyorum"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "aylık abonman almak istiyorum"
+                },
+                {
+                  "text": "time noun + -lIk; -mAk istiyorum"
+                },
+                {
+                  "fa": "اشتراک ماهانه می‌خواهم",
+                  "en": "I would like a monthly pass"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "ساخت: از باجه یا دستگاه بلیت کنار ورودی",
+          "en": "Form: At the counter or machine beside the entrance"
+        },
+        "explanation": {
+          "fa": "پسوند -den منبع خرید است و yanındaki جای دستگاه را وصف می‌کند.",
+          "en": "-den marks the source of purchase and yanındaki locates the machine."
+        },
+        "example": {
+          "text": "Gişeden veya girişin yanındaki bilet makinesinden alabilirsiniz.",
+          "translation": {
+            "fa": "از باجه یا دستگاه بلیت کنار ورودی می‌توانید بگیرید.",
+            "en": "You can buy it at the counter or the ticket machine beside the entrance."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: noun + -DAn; location + -ki",
+          "en": "Pattern for this use: noun + -DAn; location + -ki"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Gişeden veya girişin yanındaki bilet makinesinden"
+                },
+                {
+                  "text": "noun + -DAn; location + -ki"
+                },
+                {
+                  "fa": "از باجه یا دستگاه بلیت کنار ورودی",
+                  "en": "At the counter or machine beside the entrance"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "ساخت: در اتوبوس هم معتبر است؟",
+          "en": "Form: Is it valid on buses too?"
+        },
+        "explanation": {
+          "fa": "de یعنی هم و جدا نوشته می‌شود؛ پاسخ محدودهٔ مترو را از اتوبوس جدا می‌کند.",
+          "en": "Separate de means too; the reply distinguishes metro coverage from buses."
+        },
+        "example": {
+          "text": "Otobüste de geçerli mi, yoksa sadece metroda mı?",
+          "translation": {
+            "fa": "در اتوبوس هم معتبر است یا فقط مترو؟",
+            "en": "Is it valid on buses too, or only on the metro?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: noun + -DA + de; question particle",
+          "en": "Pattern for this use: noun + -DA + de; question particle"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Otobüste de geçerli mi"
+                },
+                {
+                  "text": "noun + -DA + de; question particle"
+                },
+                {
+                  "fa": "در اتوبوس هم معتبر است؟",
+                  "en": "Is it valid on buses too?"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "ساخت: کارت قابل شارژ مجدد",
+          "en": "Form: A reloadable card"
+        },
+        "explanation": {
+          "fa": "yüklenebilen توانِ مجهولِ بارگذاری را وصف می‌کند؛ هر ماه همان کارت قابل استفاده است.",
+          "en": "yüklenebilen is a passive ability modifier; the same card can be loaded each month."
+        },
+        "example": {
+          "text": "Yeniden yüklenebilen bir kart, her ay aynı karta yükleyebilirsiniz.",
+          "translation": {
+            "fa": "کارت قابل شارژ مجدد است؛ هر ماه می‌توانید روی همان کارت بارگذاری کنید.",
+            "en": "It is a reloadable card; you can load the pass onto the same card each month."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: passive verb + ability + relative -An",
+          "en": "Pattern for this use: passive verb + ability + relative -An"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Yeniden yüklenebilen bir kart"
+                },
+                {
+                  "text": "passive verb + ability + relative -An"
+                },
+                {
+                  "fa": "کارت قابل شارژ مجدد",
+                  "en": "A reloadable card"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "ساخت: به نام شما ثبت‌شده",
+          "en": "Form: Registered in your name"
+        },
+        "explanation": {
+          "fa": "adınıza در این بافت نامِ مخاطب است، نه نام‌گذاری مکان؛ مدرک هویت برای همین اشتراک خواسته می‌شود.",
+          "en": "adınıza means in your name, not naming a place; ID is requested for this pass."
+        },
+        "example": {
+          "text": "Evet, bu abonman adınıza kayıtlı, kimlik belgenizi getirin.",
+          "translation": {
+            "fa": "بله؛ این اشتراک به نام شما ثبت می‌شود؛ مدرک هویتتان را بیاورید.",
+            "en": "Yes; this pass is registered in your name; bring your identity document."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: noun + possession + -(n)A; predicate",
+          "en": "Pattern for this use: noun + possession + -(n)A; predicate"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "adınıza kayıtlı"
+                },
+                {
+                  "text": "noun + possession + -(n)A; predicate"
+                },
+                {
+                  "fa": "به نام شما ثبت‌شده",
+                  "en": "Registered in your name"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g06",
+        "title": {
+          "fa": "ساخت: از روز اول تا آخر معتبر",
+          "en": "Form: Valid from the first day to the last"
+        },
+        "explanation": {
+          "fa": "ترکیب مبدأ و پایان به ماه تقویمی مربوط است؛ شروع اعتبار با سی روز از روز خرید یکی نیست.",
+          "en": "The start and end refer to a calendar month; validity is not thirty days starting from purchase."
+        },
+        "example": {
+          "text": "Bu abonman ilgili takvim ayının ilk gününden son gününe kadar geçerli, satın aldığınız günden itibaren otuz gün değil.",
+          "translation": {
+            "fa": "این اشتراک از روز اول تا آخر ماه تقویمی مربوط معتبر است؛ نه سی روز از روز خرید.",
+            "en": "This pass is valid from the first to the last day of its calendar month, not thirty days from purchase."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: from + -DAn; to + -(y)A kadar",
+          "en": "Pattern for this use: from + -DAn; to + -(y)A kadar"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "ilk gününden son gününe kadar geçerli"
+                },
+                {
+                  "text": "from + -DAn; to + -(y)A kadar"
+                },
+                {
+                  "fa": "از روز اول تا آخر معتبر",
+                  "en": "Valid from the first day to the last"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "aylık abonman almak istiyorum",
+        "pronunciation": {
+          "faReading": "ایلاِک آباُنمآن الماک یستییُروم",
+          "ipa": "/ajlɯk abonman almak istijoɾum/"
+        },
+        "meaning": {
+          "fa": "اشتراک ماهانه می‌خواهم",
+          "en": "I would like a monthly pass"
+        },
+        "context": {
+          "fa": "aylık دورهٔ ماهانه را می‌گوید؛ معنای دقیق اعتبار از جملهٔ آخر روشن می‌شود، نه از حدس سی‌روزه‌بودن.",
+          "en": "aylık means monthly; the final line specifies the validity rather than assuming a rolling thirty days."
+        },
+        "example": {
+          "text": "Metro için aylık abonman almak istiyorum, nereden alabilirim?",
+          "translation": {
+            "fa": "می‌خواهم اشتراک ماهانهٔ مترو بگیرم؛ از کجا می‌توانم بخرم؟",
+            "en": "I would like a monthly metro pass; where can I buy it?"
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "Gişeden veya girişin yanındaki bilet makinesinden",
+        "pronunciation": {
+          "faReading": "گایشاِداِن وِیا گایرایشاین یاناِنداکی بایلاِت مآکایناِساینداِن",
+          "ipa": "/ɡiʃeden veja ɡiɾiʃin janɯndaki bilet makinesinden/"
+        },
+        "meaning": {
+          "fa": "از باجه یا دستگاه بلیت کنار ورودی",
+          "en": "At the counter or machine beside the entrance"
+        },
+        "context": {
+          "fa": "پسوند -den منبع خرید است و yanındaki جای دستگاه را وصف می‌کند.",
+          "en": "-den marks the source of purchase and yanındaki locates the machine."
+        },
+        "example": {
+          "text": "Gişeden veya girişin yanındaki bilet makinesinden alabilirsiniz.",
+          "translation": {
+            "fa": "از باجه یا دستگاه بلیت کنار ورودی می‌توانید بگیرید.",
+            "en": "You can buy it at the counter or the ticket machine beside the entrance."
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "Otobüste de geçerli mi",
+        "pronunciation": {
+          "faReading": "اُتاُبوْستاِ دِ گاِچاِرلای می",
+          "ipa": "/otobyste de ɡetʃeɾli mi/"
+        },
+        "meaning": {
+          "fa": "در اتوبوس هم معتبر است؟",
+          "en": "Is it valid on buses too?"
+        },
+        "context": {
+          "fa": "de یعنی هم و جدا نوشته می‌شود؛ پاسخ محدودهٔ مترو را از اتوبوس جدا می‌کند.",
+          "en": "Separate de means too; the reply distinguishes metro coverage from buses."
+        },
+        "example": {
+          "text": "Otobüste de geçerli mi, yoksa sadece metroda mı?",
+          "translation": {
+            "fa": "در اتوبوس هم معتبر است یا فقط مترو؟",
+            "en": "Is it valid on buses too, or only on the metro?"
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "Yeniden yüklenebilen bir kart",
+        "pronunciation": {
+          "faReading": "یِنیدِن یوْکلاِناِبایلاِن بیر کآرت",
+          "ipa": "/jeniden jyklenebilen biɾ kaɾt/"
+        },
+        "meaning": {
+          "fa": "کارت قابل شارژ مجدد",
+          "en": "A reloadable card"
+        },
+        "context": {
+          "fa": "yüklenebilen توانِ مجهولِ بارگذاری را وصف می‌کند؛ هر ماه همان کارت قابل استفاده است.",
+          "en": "yüklenebilen is a passive ability modifier; the same card can be loaded each month."
+        },
+        "example": {
+          "text": "Yeniden yüklenebilen bir kart, her ay aynı karta yükleyebilirsiniz.",
+          "translation": {
+            "fa": "کارت قابل شارژ مجدد است؛ هر ماه می‌توانید روی همان کارت بارگذاری کنید.",
+            "en": "It is a reloadable card; you can load the pass onto the same card each month."
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "adınıza kayıtlı",
+        "pronunciation": {
+          "faReading": "اداِناِزا کآیاِتلاِ",
+          "ipa": "/adɯnɯza kajɯtlɯ/"
+        },
+        "meaning": {
+          "fa": "به نام شما ثبت‌شده",
+          "en": "Registered in your name"
+        },
+        "context": {
+          "fa": "adınıza در این بافت نامِ مخاطب است، نه نام‌گذاری مکان؛ مدرک هویت برای همین اشتراک خواسته می‌شود.",
+          "en": "adınıza means in your name, not naming a place; ID is requested for this pass."
+        },
+        "example": {
+          "text": "Evet, bu abonman adınıza kayıtlı, kimlik belgenizi getirin.",
+          "translation": {
+            "fa": "بله؛ این اشتراک به نام شما ثبت می‌شود؛ مدرک هویتتان را بیاورید.",
+            "en": "Yes; this pass is registered in your name; bring your identity document."
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "ilk gününden son gününe kadar geçerli",
+        "pronunciation": {
+          "faReading": "یلک گوْنوْنداِن سُن گوْنوْناِ کادار گاِچاِرلای",
+          "ipa": "/ilk ɡynynden son ɡynyne kadaɾ ɡetʃeɾli/"
+        },
+        "meaning": {
+          "fa": "از روز اول تا آخر معتبر",
+          "en": "Valid from the first day to the last"
+        },
+        "context": {
+          "fa": "ترکیب مبدأ و پایان به ماه تقویمی مربوط است؛ شروع اعتبار با سی روز از روز خرید یکی نیست.",
+          "en": "The start and end refer to a calendar month; validity is not thirty days starting from purchase."
+        },
+        "example": {
+          "text": "Bu abonman ilgili takvim ayının ilk gününden son gününe kadar geçerli, satın aldığınız günden itibaren otuz gün değil.",
+          "translation": {
+            "fa": "این اشتراک از روز اول تا آخر ماه تقویمی مربوط معتبر است؛ نه سی روز از روز خرید.",
+            "en": "This pass is valid from the first to the last day of its calendar month, not thirty days from purchase."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "اشتراک چه چیزی را پوشش می‌دهد؟",
+          "en": "What does the pass cover?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "همهٔ قطارهای کشور و تاکسی‌ها",
+              "en": "All national trains and taxis"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "فقط یک سفر اتوبوس",
+              "en": "Only one bus trip"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "مترو در همین سامانه، نه اتوبوس",
+              "en": "Metro in this system, not buses"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "پوشش نامحدود مربوط به خط‌های متروست و اتوبوس بلیت/اشتراک جدا می‌خواهد.",
+          "en": "Unlimited coverage is for metro lines; buses need a separate ticket or pass."
+        },
+        "evidenceTurnIds": [
+          "t01",
+          "t04",
+          "t05",
+          "t06"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "کجا تهیه می‌شود و چه شکلی دارد؟",
+          "en": "Where is it available and in what form?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "باجه یا دستگاه کنار ورودی؛ کارت قابل شارژ مجدد",
+              "en": "Counter or machine beside entrance; reloadable card"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "فقط داخل اتوبوس؛ کاغذ یک‌بارمصرف",
+              "en": "Only on a bus; single-use paper"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "فقط آنلاین؛ کارت بانکی",
+              "en": "Only online; debit card"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "گزینه‌های خرید و استفادهٔ دوباره از همان کارت صریح‌اند.",
+          "en": "Purchase options and reloading the same card are explicit."
+        },
+        "evidenceTurnIds": [
+          "t02",
+          "t07",
+          "t08"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "قیمت و مدرک همین اشتراک چیست؟",
+          "en": "What are this pass's price and document requirement?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "چهار یورو؛ بدون هیچ مدرک",
+              "en": "Four euros; no document"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "چهل یورو؛ مدرک هویت برای ثبت به نام شخص",
+              "en": "Forty euros; ID for personal registration"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "صد یورو؛ فقط شمارهٔ تلفن",
+              "en": "One hundred euros; only a phone number"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "kırk چهل است و ثبت به نام مخاطب نیاز به مدرک را توضیح می‌دهد.",
+          "en": "kırk is forty; personal registration explains the ID requirement."
+        },
+        "evidenceTurnIds": [
+          "t03",
+          "t04",
+          "t09",
+          "t10"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "دورهٔ اعتبار چگونه است؟",
+          "en": "What is the validity period?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "سی روز از هر روز خرید",
+              "en": "Thirty days from any purchase day"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "یک سال کامل از فعال‌سازی",
+              "en": "A full year from activation"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "اول تا آخر ماه تقویمی مربوط، نه سی روز از خرید",
+              "en": "First through last day of the relevant calendar month, not thirty days from purchase"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "جملهٔ آخر این تمایز را صریح می‌کند.",
+          "en": "The last line makes this distinction explicit."
+        },
+        "evidenceTurnIds": [
+          "t12"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "آیا خرید و فعال‌شدن اشتراک نیما گزارش شده؟",
+          "en": "Is Nima's purchase and activation reported?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "نه؛ قصد رفتن به باجه و بررسی شرایط دارد",
+              "en": "No; he plans to go to the counter and check terms"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "بله؛ کارت تحویل شده و استفاده کرده",
+              "en": "Yes; the card was delivered and used"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "بله؛ برای اتوبوس هم فعال شده",
+              "en": "Yes; it was activated for buses too"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "gideceğim و kontrol edeceğim برنامهٔ آینده‌اند، نه خرید تکمیل‌شده.",
+          "en": "gideceğim and kontrol edeceğim are future plans, not a completed purchase."
+        },
+        "evidenceTurnIds": [
+          "t08",
+          "t11",
+          "t12"
+        ]
+      }
+    ]
+  }
+}

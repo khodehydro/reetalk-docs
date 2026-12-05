@@ -1,0 +1,2344 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "tr-t09-s01",
+  "categoryId": "city-transport",
+  "targetLanguage": "tr",
+  "locale": "tr-TR",
+  "level": "A1",
+  "title": {
+    "fa": "یک بلیت تا مرکز شهر",
+    "en": "One Ticket to the City Center"
+  },
+  "objective": {
+    "fa": "مرکز شهر و کرایه را بپرس و تخمین مدت را از تضمین رسیدن به جلسه جدا کن.",
+    "en": "Ask for the city center and fare; separate a duration estimate from a meeting-arrival guarantee."
+  },
+  "speakers": [
+    {
+      "id": "passenger",
+      "name": "Passenger",
+      "gender": "woman"
+    },
+    {
+      "id": "driver",
+      "name": "Driver",
+      "gender": "man"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "passenger",
+      "text": "Şehir merkezine bir bilet, lütfen.",
+      "translation": {
+        "fa": "یک بلیت تا مرکز شهر لطفاً.",
+        "en": "One ticket to the city center, please."
+      },
+      "tokens": [
+        {
+          "surface": "Şehir",
+          "gloss": {
+            "fa": "شهر",
+            "en": "city"
+          }
+        },
+        {
+          "surface": "merkezine",
+          "gloss": {
+            "fa": "به مرکزِ شهر",
+            "en": "to the center (of the city)"
+          }
+        },
+        {
+          "surface": "bir",
+          "gloss": {
+            "fa": "یک",
+            "en": "a; one"
+          }
+        },
+        {
+          "surface": "bilet,",
+          "gloss": {
+            "fa": "بلیت",
+            "en": "ticket"
+          }
+        },
+        {
+          "surface": "lütfen.",
+          "gloss": {
+            "fa": "لطفاً",
+            "en": "please"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "driver",
+      "text": "Tabii, bu yolculuk için bir avro, buyurun.",
+      "translation": {
+        "fa": "البته؛ برای این مسیر یک یورو؛ بفرمایید.",
+        "en": "Of course; one euro for this journey; please come aboard."
+      },
+      "tokens": [
+        {
+          "surface": "Tabii,",
+          "gloss": {
+            "fa": "البته",
+            "en": "of course"
+          }
+        },
+        {
+          "surface": "bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "yolculuk",
+          "gloss": {
+            "fa": "سفر",
+            "en": "journey"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "bir",
+          "gloss": {
+            "fa": "یک",
+            "en": "a; one"
+          }
+        },
+        {
+          "surface": "avro,",
+          "gloss": {
+            "fa": "یورو؛ یک یورو",
+            "en": "euro (singular after one)"
+          }
+        },
+        {
+          "surface": "buyurun.",
+          "gloss": {
+            "fa": "بفرمایید؛ اجازهٔ سوارشدن",
+            "en": "please come aboard"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "passenger",
+      "text": "Teşekkürler, yolculuk ne kadar sürer?",
+      "translation": {
+        "fa": "ممنون؛ مسیر چقدر طول می‌کشد؟",
+        "en": "Thank you; how long does the journey take?"
+      },
+      "tokens": [
+        {
+          "surface": "Teşekkürler,",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        },
+        {
+          "surface": "yolculuk",
+          "gloss": {
+            "fa": "سفر",
+            "en": "journey"
+          }
+        },
+        {
+          "surface": "ne",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "kadar",
+          "gloss": {
+            "fa": "تا؛ در ne kadar: چقدر",
+            "en": "up to; with ne: how much or how long"
+          }
+        },
+        {
+          "surface": "sürer?",
+          "gloss": {
+            "fa": "طول می‌کشد",
+            "en": "takes (time)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "driver",
+      "text": "Trafiğe göre yaklaşık yirmi dakika.",
+      "translation": {
+        "fa": "بسته به ترافیک حدود بیست دقیقه.",
+        "en": "About twenty minutes, depending on traffic."
+      },
+      "tokens": [
+        {
+          "surface": "Trafiğe",
+          "gloss": {
+            "fa": "به ترافیک؛ بسته به ترافیک",
+            "en": "on traffic"
+          }
+        },
+        {
+          "surface": "göre",
+          "gloss": {
+            "fa": "طبق؛ بسته به",
+            "en": "according to; depending on"
+          }
+        },
+        {
+          "surface": "yaklaşık",
+          "gloss": {
+            "fa": "حدود",
+            "en": "approximately"
+          }
+        },
+        {
+          "surface": "yirmi",
+          "gloss": {
+            "fa": "بیست",
+            "en": "twenty"
+          }
+        },
+        {
+          "surface": "dakika.",
+          "gloss": {
+            "fa": "دقیقه",
+            "en": "minute"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "passenger",
+      "text": "Bu yol daha hızlı mı?",
+      "translation": {
+        "fa": "این مسیر سریع‌تر است؟",
+        "en": "Is this route faster?"
+      },
+      "tokens": [
+        {
+          "surface": "Bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "yol",
+          "gloss": {
+            "fa": "راه؛ مسیر",
+            "en": "road; route"
+          }
+        },
+        {
+          "surface": "daha",
+          "gloss": {
+            "fa": "بیشتر؛ نشان مقایسه",
+            "en": "more; comparative marker"
+          }
+        },
+        {
+          "surface": "hızlı",
+          "gloss": {
+            "fa": "سریع",
+            "en": "quick"
+          }
+        },
+        {
+          "surface": "mı?",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "driver",
+      "text": "Ana caddedeki yoğunluktan kaçınıyor, genelde daha hızlı, ama süre değişebilir.",
+      "translation": {
+        "fa": "از شلوغی خیابان اصلی دوری می‌کند؛ معمولاً سریع‌تر است، اما زمان ممکن است تغییر کند.",
+        "en": "It avoids the main street's congestion and is usually faster, but the time can vary."
+      },
+      "tokens": [
+        {
+          "surface": "Ana",
+          "gloss": {
+            "fa": "اصلی",
+            "en": "main"
+          }
+        },
+        {
+          "surface": "caddedeki",
+          "gloss": {
+            "fa": "در خیابان",
+            "en": "on the street"
+          }
+        },
+        {
+          "surface": "yoğunluktan",
+          "gloss": {
+            "fa": "از شلوغی",
+            "en": "from congestion"
+          }
+        },
+        {
+          "surface": "kaçınıyor,",
+          "gloss": {
+            "fa": "دوری می‌کند",
+            "en": "avoids"
+          }
+        },
+        {
+          "surface": "genelde",
+          "gloss": {
+            "fa": "معمولاً",
+            "en": "usually"
+          }
+        },
+        {
+          "surface": "daha",
+          "gloss": {
+            "fa": "بیشتر؛ نشان مقایسه",
+            "en": "more; comparative marker"
+          }
+        },
+        {
+          "surface": "hızlı,",
+          "gloss": {
+            "fa": "سریع",
+            "en": "quick"
+          }
+        },
+        {
+          "surface": "ama",
+          "gloss": {
+            "fa": "اما",
+            "en": "but"
+          }
+        },
+        {
+          "surface": "süre",
+          "gloss": {
+            "fa": "مدت",
+            "en": "period of time"
+          }
+        },
+        {
+          "surface": "değişebilir.",
+          "gloss": {
+            "fa": "می‌تواند متفاوت باشد",
+            "en": "may vary"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "passenger",
+      "text": "Yirmi dakika sonra toplantım var, yetişir miyim?",
+      "translation": {
+        "fa": "بیست دقیقهٔ دیگر جلسه دارم؛ می‌رسم؟",
+        "en": "I have a meeting in twenty minutes; will I make it?"
+      },
+      "tokens": [
+        {
+          "surface": "Yirmi",
+          "gloss": {
+            "fa": "بیست",
+            "en": "twenty"
+          }
+        },
+        {
+          "surface": "dakika",
+          "gloss": {
+            "fa": "دقیقه",
+            "en": "minute"
+          }
+        },
+        {
+          "surface": "sonra",
+          "gloss": {
+            "fa": "پس از؛ سپس",
+            "en": "after; then"
+          }
+        },
+        {
+          "surface": "toplantım",
+          "gloss": {
+            "fa": "جلسه‌ام",
+            "en": "my meeting"
+          }
+        },
+        {
+          "surface": "var,",
+          "gloss": {
+            "fa": "هست؛ وجود دارد",
+            "en": "there is; have"
+          }
+        },
+        {
+          "surface": "yetişir",
+          "gloss": {
+            "fa": "می‌رسد؛ با miyim: می‌رسم؟",
+            "en": "makes it; with miyim: will I make it?"
+          }
+        },
+        {
+          "surface": "miyim?",
+          "gloss": {
+            "fa": "آیا من ...؟؛ جزء پرسشی",
+            "en": "first-person question ending"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "driver",
+      "text": "Şu an trafik hafif, ama zamanında varmayı garanti edemem.",
+      "translation": {
+        "fa": "الان ترافیک سبک است، اما رسیدن به‌موقع را تضمین نمی‌کنم.",
+        "en": "Traffic is light now, but I cannot guarantee an on-time arrival."
+      },
+      "tokens": [
+        {
+          "surface": "Şu",
+          "gloss": {
+            "fa": "این؛ با an: اکنون",
+            "en": "this; with an: right now"
+          }
+        },
+        {
+          "surface": "an",
+          "gloss": {
+            "fa": "لحظه؛ با şu: اکنون",
+            "en": "moment; with şu: now"
+          }
+        },
+        {
+          "surface": "trafik",
+          "gloss": {
+            "fa": "ترافیک",
+            "en": "traffic"
+          }
+        },
+        {
+          "surface": "hafif,",
+          "gloss": {
+            "fa": "سبک؛ دربارهٔ ترافیک",
+            "en": "light (of traffic)"
+          }
+        },
+        {
+          "surface": "ama",
+          "gloss": {
+            "fa": "اما",
+            "en": "but"
+          }
+        },
+        {
+          "surface": "zamanında",
+          "gloss": {
+            "fa": "به‌موقع",
+            "en": "on time"
+          }
+        },
+        {
+          "surface": "varmayı",
+          "gloss": {
+            "fa": "رسیدن را",
+            "en": "arriving (object)"
+          }
+        },
+        {
+          "surface": "garanti",
+          "gloss": {
+            "fa": "تضمین؛ با etmek: تضمین‌کردن",
+            "en": "guarantee (with etmek)"
+          }
+        },
+        {
+          "surface": "edemem.",
+          "gloss": {
+            "fa": "نمی‌توانم بکنم؛ با garanti: تضمین نمی‌کنم",
+            "en": "I cannot do; with garanti: I cannot guarantee"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "passenger",
+      "text": "Anladım, bilet parası burada, teşekkürler.",
+      "translation": {
+        "fa": "فهمیدم؛ بفرمایید پول بلیت؛ ممنون.",
+        "en": "I understand; here is the fare; thank you."
+      },
+      "tokens": [
+        {
+          "surface": "Anladım,",
+          "gloss": {
+            "fa": "فهمیدم",
+            "en": "I understood"
+          }
+        },
+        {
+          "surface": "bilet",
+          "gloss": {
+            "fa": "بلیت",
+            "en": "ticket"
+          }
+        },
+        {
+          "surface": "parası",
+          "gloss": {
+            "fa": "پول؛ جزء ترکیب",
+            "en": "money (compound form)"
+          }
+        },
+        {
+          "surface": "burada,",
+          "gloss": {
+            "fa": "اینجا",
+            "en": "here"
+          }
+        },
+        {
+          "surface": "teşekkürler.",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "driver",
+      "text": "Rica ederim, merkeze geldik, ineceğiniz durak burası.",
+      "translation": {
+        "fa": "خواهش می‌کنم؛ به مرکز رسیدیم؛ ایستگاهی که پیاده می‌شوید همین‌جاست.",
+        "en": "You are welcome; we have reached the center; this is your stop."
+      },
+      "tokens": [
+        {
+          "surface": "Rica",
+          "gloss": {
+            "fa": "خواهش؛ در پاسخ تشکر",
+            "en": "request (in you're welcome)"
+          }
+        },
+        {
+          "surface": "ederim,",
+          "gloss": {
+            "fa": "می‌کنم؛ در تشکر یا پاسخ آن",
+            "en": "I do (in thanking or responding)"
+          }
+        },
+        {
+          "surface": "merkeze",
+          "gloss": {
+            "fa": "به مرکز",
+            "en": "to the center"
+          }
+        },
+        {
+          "surface": "geldik,",
+          "gloss": {
+            "fa": "رسیدیم",
+            "en": "we have arrived"
+          }
+        },
+        {
+          "surface": "ineceğiniz",
+          "gloss": {
+            "fa": "که پیاده خواهید شد",
+            "en": "where you will get off"
+          }
+        },
+        {
+          "surface": "durak",
+          "gloss": {
+            "fa": "ایستگاه",
+            "en": "stop"
+          }
+        },
+        {
+          "surface": "burası.",
+          "gloss": {
+            "fa": "اینجا؛ این محل",
+            "en": "here; this place"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "şehir",
+        "pronunciation": {
+          "faReading": "شِهیر",
+          "ipa": "/ʃehiɾ/"
+        },
+        "meaning": {
+          "fa": "شهر",
+          "en": "city"
+        },
+        "example": {
+          "text": "Şehir merkezine bir bilet, lütfen.",
+          "translation": {
+            "fa": "یک بلیت تا مرکز شهر لطفاً.",
+            "en": "One ticket to the city center, please."
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "merkezine",
+        "pronunciation": {
+          "faReading": "مِرکِزینِ",
+          "ipa": "/meɾkezine/"
+        },
+        "meaning": {
+          "fa": "به مرکزِ شهر",
+          "en": "to the center (of the city)"
+        },
+        "example": {
+          "text": "Şehir merkezine bir bilet, lütfen.",
+          "translation": {
+            "fa": "یک بلیت تا مرکز شهر لطفاً.",
+            "en": "One ticket to the city center, please."
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "bir",
+        "pronunciation": {
+          "faReading": "بیر",
+          "ipa": "/biɾ/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "a; one"
+        },
+        "example": {
+          "text": "Şehir merkezine bir bilet, lütfen.",
+          "translation": {
+            "fa": "یک بلیت تا مرکز شهر لطفاً.",
+            "en": "One ticket to the city center, please."
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "bilet",
+        "pronunciation": {
+          "faReading": "بایلاِت",
+          "ipa": "/bilet/"
+        },
+        "meaning": {
+          "fa": "بلیت",
+          "en": "ticket"
+        },
+        "example": {
+          "text": "Şehir merkezine bir bilet, lütfen.",
+          "translation": {
+            "fa": "یک بلیت تا مرکز شهر لطفاً.",
+            "en": "One ticket to the city center, please."
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "lütfen",
+        "pronunciation": {
+          "faReading": "لوْتفِن",
+          "ipa": "/lytfen/"
+        },
+        "meaning": {
+          "fa": "لطفاً",
+          "en": "please"
+        },
+        "example": {
+          "text": "Şehir merkezine bir bilet, lütfen.",
+          "translation": {
+            "fa": "یک بلیت تا مرکز شهر لطفاً.",
+            "en": "One ticket to the city center, please."
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "tabii",
+        "pronunciation": {
+          "faReading": "تابیی",
+          "ipa": "/tabii/"
+        },
+        "meaning": {
+          "fa": "البته",
+          "en": "of course"
+        },
+        "example": {
+          "text": "Tabii, bu yolculuk için bir avro, buyurun.",
+          "translation": {
+            "fa": "البته؛ برای این مسیر یک یورو؛ بفرمایید.",
+            "en": "Of course; one euro for this journey; please come aboard."
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "bu",
+        "pronunciation": {
+          "faReading": "بو",
+          "ipa": "/bu/"
+        },
+        "meaning": {
+          "fa": "این",
+          "en": "this"
+        },
+        "example": {
+          "text": "Tabii, bu yolculuk için bir avro, buyurun.",
+          "translation": {
+            "fa": "البته؛ برای این مسیر یک یورو؛ بفرمایید.",
+            "en": "Of course; one euro for this journey; please come aboard."
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "yolculuk",
+        "pronunciation": {
+          "faReading": "یُلجولوک",
+          "ipa": "/joldʒuluk/"
+        },
+        "meaning": {
+          "fa": "سفر",
+          "en": "journey"
+        },
+        "example": {
+          "text": "Tabii, bu yolculuk için bir avro, buyurun.",
+          "translation": {
+            "fa": "البته؛ برای این مسیر یک یورو؛ بفرمایید.",
+            "en": "Of course; one euro for this journey; please come aboard."
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "için",
+        "pronunciation": {
+          "faReading": "یچین",
+          "ipa": "/itʃin/"
+        },
+        "meaning": {
+          "fa": "برای؛ به‌خاطر",
+          "en": "for; because of"
+        },
+        "example": {
+          "text": "Tabii, bu yolculuk için bir avro, buyurun.",
+          "translation": {
+            "fa": "البته؛ برای این مسیر یک یورو؛ بفرمایید.",
+            "en": "Of course; one euro for this journey; please come aboard."
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "avro",
+        "pronunciation": {
+          "faReading": "اَورُ",
+          "ipa": "/avɾo/"
+        },
+        "meaning": {
+          "fa": "یورو؛ یک یورو",
+          "en": "euro (singular after one)"
+        },
+        "example": {
+          "text": "Tabii, bu yolculuk için bir avro, buyurun.",
+          "translation": {
+            "fa": "البته؛ برای این مسیر یک یورو؛ بفرمایید.",
+            "en": "Of course; one euro for this journey; please come aboard."
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "buyurun",
+        "pronunciation": {
+          "faReading": "بویورون",
+          "ipa": "/bujuɾun/"
+        },
+        "meaning": {
+          "fa": "بفرمایید؛ اجازهٔ سوارشدن",
+          "en": "please come aboard"
+        },
+        "example": {
+          "text": "Tabii, bu yolculuk için bir avro, buyurun.",
+          "translation": {
+            "fa": "البته؛ برای این مسیر یک یورو؛ بفرمایید.",
+            "en": "Of course; one euro for this journey; please come aboard."
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "teşekkürler",
+        "pronunciation": {
+          "faReading": "تِشِکّوْرلِر",
+          "ipa": "/teʃekkyɾleɾ/"
+        },
+        "meaning": {
+          "fa": "ممنون",
+          "en": "thanks"
+        },
+        "example": {
+          "text": "Teşekkürler, yolculuk ne kadar sürer?",
+          "translation": {
+            "fa": "ممنون؛ مسیر چقدر طول می‌کشد؟",
+            "en": "Thank you; how long does the journey take?"
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "ne",
+        "pronunciation": {
+          "faReading": "نِ",
+          "ipa": "/ne/"
+        },
+        "meaning": {
+          "fa": "چه",
+          "en": "what"
+        },
+        "example": {
+          "text": "Teşekkürler, yolculuk ne kadar sürer?",
+          "translation": {
+            "fa": "ممنون؛ مسیر چقدر طول می‌کشد؟",
+            "en": "Thank you; how long does the journey take?"
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "kadar",
+        "pronunciation": {
+          "faReading": "کادار",
+          "ipa": "/kadaɾ/"
+        },
+        "meaning": {
+          "fa": "تا؛ در ne kadar: چقدر",
+          "en": "up to; with ne: how much or how long"
+        },
+        "example": {
+          "text": "Teşekkürler, yolculuk ne kadar sürer?",
+          "translation": {
+            "fa": "ممنون؛ مسیر چقدر طول می‌کشد؟",
+            "en": "Thank you; how long does the journey take?"
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "sürer",
+        "pronunciation": {
+          "faReading": "سوْرِر",
+          "ipa": "/syɾeɾ/"
+        },
+        "meaning": {
+          "fa": "طول می‌کشد",
+          "en": "takes (time)"
+        },
+        "example": {
+          "text": "Teşekkürler, yolculuk ne kadar sürer?",
+          "translation": {
+            "fa": "ممنون؛ مسیر چقدر طول می‌کشد؟",
+            "en": "Thank you; how long does the journey take?"
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "trafiğe",
+        "pronunciation": {
+          "faReading": "ترآفایاِ",
+          "ipa": "/tɾafie/"
+        },
+        "meaning": {
+          "fa": "به ترافیک؛ بسته به ترافیک",
+          "en": "on traffic"
+        },
+        "example": {
+          "text": "Trafiğe göre yaklaşık yirmi dakika.",
+          "translation": {
+            "fa": "بسته به ترافیک حدود بیست دقیقه.",
+            "en": "About twenty minutes, depending on traffic."
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "göre",
+        "pronunciation": {
+          "faReading": "گؤرِ",
+          "ipa": "/ɡøɾe/"
+        },
+        "meaning": {
+          "fa": "طبق؛ بسته به",
+          "en": "according to; depending on"
+        },
+        "example": {
+          "text": "Trafiğe göre yaklaşık yirmi dakika.",
+          "translation": {
+            "fa": "بسته به ترافیک حدود بیست دقیقه.",
+            "en": "About twenty minutes, depending on traffic."
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "yaklaşık",
+        "pronunciation": {
+          "faReading": "یاکلاشاِک",
+          "ipa": "/jaklaʃɯk/"
+        },
+        "meaning": {
+          "fa": "حدود",
+          "en": "approximately"
+        },
+        "example": {
+          "text": "Trafiğe göre yaklaşık yirmi dakika.",
+          "translation": {
+            "fa": "بسته به ترافیک حدود بیست دقیقه.",
+            "en": "About twenty minutes, depending on traffic."
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "yirmi",
+        "pronunciation": {
+          "faReading": "ییرمی",
+          "ipa": "/jiɾmi/"
+        },
+        "meaning": {
+          "fa": "بیست",
+          "en": "twenty"
+        },
+        "example": {
+          "text": "Trafiğe göre yaklaşık yirmi dakika.",
+          "translation": {
+            "fa": "بسته به ترافیک حدود بیست دقیقه.",
+            "en": "About twenty minutes, depending on traffic."
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "dakika",
+        "pronunciation": {
+          "faReading": "داکیکا",
+          "ipa": "/dakika/"
+        },
+        "meaning": {
+          "fa": "دقیقه",
+          "en": "minute"
+        },
+        "example": {
+          "text": "Trafiğe göre yaklaşık yirmi dakika.",
+          "translation": {
+            "fa": "بسته به ترافیک حدود بیست دقیقه.",
+            "en": "About twenty minutes, depending on traffic."
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "yol",
+        "pronunciation": {
+          "faReading": "یُل",
+          "ipa": "/jol/"
+        },
+        "meaning": {
+          "fa": "راه؛ مسیر",
+          "en": "road; route"
+        },
+        "example": {
+          "text": "Bu yol daha hızlı mı?",
+          "translation": {
+            "fa": "این مسیر سریع‌تر است؟",
+            "en": "Is this route faster?"
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "daha",
+        "pronunciation": {
+          "faReading": "داها",
+          "ipa": "/daha/"
+        },
+        "meaning": {
+          "fa": "بیشتر؛ نشان مقایسه",
+          "en": "more; comparative marker"
+        },
+        "example": {
+          "text": "Bu yol daha hızlı mı?",
+          "translation": {
+            "fa": "این مسیر سریع‌تر است؟",
+            "en": "Is this route faster?"
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "hızlı",
+        "pronunciation": {
+          "faReading": "هاِزلاِ",
+          "ipa": "/hɯzlɯ/"
+        },
+        "meaning": {
+          "fa": "سریع",
+          "en": "quick"
+        },
+        "example": {
+          "text": "Bu yol daha hızlı mı?",
+          "translation": {
+            "fa": "این مسیر سریع‌تر است؟",
+            "en": "Is this route faster?"
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "mı",
+        "pronunciation": {
+          "faReading": "ماِ",
+          "ipa": "/mɯ/"
+        },
+        "meaning": {
+          "fa": "آیا؛ جزء پرسشی",
+          "en": "question particle"
+        },
+        "example": {
+          "text": "Bu yol daha hızlı mı?",
+          "translation": {
+            "fa": "این مسیر سریع‌تر است؟",
+            "en": "Is this route faster?"
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "ana",
+        "pronunciation": {
+          "faReading": "انا",
+          "ipa": "/ana/"
+        },
+        "meaning": {
+          "fa": "اصلی",
+          "en": "main"
+        },
+        "example": {
+          "text": "Ana caddedeki yoğunluktan kaçınıyor, genelde daha hızlı, ama süre değişebilir.",
+          "translation": {
+            "fa": "از شلوغی خیابان اصلی دوری می‌کند؛ معمولاً سریع‌تر است، اما زمان ممکن است تغییر کند.",
+            "en": "It avoids the main street's congestion and is usually faster, but the time can vary."
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "caddedeki",
+        "pronunciation": {
+          "faReading": "جاددِدِکی",
+          "ipa": "/dʒaddedeki/"
+        },
+        "meaning": {
+          "fa": "در خیابان",
+          "en": "on the street"
+        },
+        "example": {
+          "text": "Ana caddedeki yoğunluktan kaçınıyor, genelde daha hızlı, ama süre değişebilir.",
+          "translation": {
+            "fa": "از شلوغی خیابان اصلی دوری می‌کند؛ معمولاً سریع‌تر است، اما زمان ممکن است تغییر کند.",
+            "en": "It avoids the main street's congestion and is usually faster, but the time can vary."
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "yoğunluktan",
+        "pronunciation": {
+          "faReading": "یاُاونلاوکتآن",
+          "ipa": "/jounluktan/"
+        },
+        "meaning": {
+          "fa": "از شلوغی",
+          "en": "from congestion"
+        },
+        "example": {
+          "text": "Ana caddedeki yoğunluktan kaçınıyor, genelde daha hızlı, ama süre değişebilir.",
+          "translation": {
+            "fa": "از شلوغی خیابان اصلی دوری می‌کند؛ معمولاً سریع‌تر است، اما زمان ممکن است تغییر کند.",
+            "en": "It avoids the main street's congestion and is usually faster, but the time can vary."
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "kaçınıyor",
+        "pronunciation": {
+          "faReading": "کآچاِناِیاُر",
+          "ipa": "/katʃɯnɯjoɾ/"
+        },
+        "meaning": {
+          "fa": "دوری می‌کند",
+          "en": "avoids"
+        },
+        "example": {
+          "text": "Ana caddedeki yoğunluktan kaçınıyor, genelde daha hızlı, ama süre değişebilir.",
+          "translation": {
+            "fa": "از شلوغی خیابان اصلی دوری می‌کند؛ معمولاً سریع‌تر است، اما زمان ممکن است تغییر کند.",
+            "en": "It avoids the main street's congestion and is usually faster, but the time can vary."
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "genelde",
+        "pronunciation": {
+          "faReading": "گِنِلدِ",
+          "ipa": "/ɡenelde/"
+        },
+        "meaning": {
+          "fa": "معمولاً",
+          "en": "usually"
+        },
+        "example": {
+          "text": "Ana caddedeki yoğunluktan kaçınıyor, genelde daha hızlı, ama süre değişebilir.",
+          "translation": {
+            "fa": "از شلوغی خیابان اصلی دوری می‌کند؛ معمولاً سریع‌تر است، اما زمان ممکن است تغییر کند.",
+            "en": "It avoids the main street's congestion and is usually faster, but the time can vary."
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "ama",
+        "pronunciation": {
+          "faReading": "اما",
+          "ipa": "/ama/"
+        },
+        "meaning": {
+          "fa": "اما",
+          "en": "but"
+        },
+        "example": {
+          "text": "Ana caddedeki yoğunluktan kaçınıyor, genelde daha hızlı, ama süre değişebilir.",
+          "translation": {
+            "fa": "از شلوغی خیابان اصلی دوری می‌کند؛ معمولاً سریع‌تر است، اما زمان ممکن است تغییر کند.",
+            "en": "It avoids the main street's congestion and is usually faster, but the time can vary."
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "süre",
+        "pronunciation": {
+          "faReading": "سوْرِ",
+          "ipa": "/syɾe/"
+        },
+        "meaning": {
+          "fa": "مدت",
+          "en": "period of time"
+        },
+        "example": {
+          "text": "Ana caddedeki yoğunluktan kaçınıyor, genelde daha hızlı, ama süre değişebilir.",
+          "translation": {
+            "fa": "از شلوغی خیابان اصلی دوری می‌کند؛ معمولاً سریع‌تر است، اما زمان ممکن است تغییر کند.",
+            "en": "It avoids the main street's congestion and is usually faster, but the time can vary."
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "değişebilir",
+        "pronunciation": {
+          "faReading": "دِژیشِبیلیر",
+          "ipa": "/deʒiʃebiliɾ/"
+        },
+        "meaning": {
+          "fa": "می‌تواند متفاوت باشد",
+          "en": "may vary"
+        },
+        "example": {
+          "text": "Ana caddedeki yoğunluktan kaçınıyor, genelde daha hızlı, ama süre değişebilir.",
+          "translation": {
+            "fa": "از شلوغی خیابان اصلی دوری می‌کند؛ معمولاً سریع‌تر است، اما زمان ممکن است تغییر کند.",
+            "en": "It avoids the main street's congestion and is usually faster, but the time can vary."
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "sonra",
+        "pronunciation": {
+          "faReading": "سُنرا",
+          "ipa": "/sonɾa/"
+        },
+        "meaning": {
+          "fa": "پس از؛ سپس",
+          "en": "after; then"
+        },
+        "example": {
+          "text": "Yirmi dakika sonra toplantım var, yetişir miyim?",
+          "translation": {
+            "fa": "بیست دقیقهٔ دیگر جلسه دارم؛ می‌رسم؟",
+            "en": "I have a meeting in twenty minutes; will I make it?"
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "toplantım",
+        "pronunciation": {
+          "faReading": "تُپلانتاِم",
+          "ipa": "/toplantɯm/"
+        },
+        "meaning": {
+          "fa": "جلسه‌ام",
+          "en": "my meeting"
+        },
+        "example": {
+          "text": "Yirmi dakika sonra toplantım var, yetişir miyim?",
+          "translation": {
+            "fa": "بیست دقیقهٔ دیگر جلسه دارم؛ می‌رسم؟",
+            "en": "I have a meeting in twenty minutes; will I make it?"
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "var",
+        "pronunciation": {
+          "faReading": "وار",
+          "ipa": "/vaɾ/"
+        },
+        "meaning": {
+          "fa": "هست؛ وجود دارد",
+          "en": "there is; have"
+        },
+        "example": {
+          "text": "Yirmi dakika sonra toplantım var, yetişir miyim?",
+          "translation": {
+            "fa": "بیست دقیقهٔ دیگر جلسه دارم؛ می‌رسم؟",
+            "en": "I have a meeting in twenty minutes; will I make it?"
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "yetişir",
+        "pronunciation": {
+          "faReading": "یاِتایشایر",
+          "ipa": "/jetiʃiɾ/"
+        },
+        "meaning": {
+          "fa": "می‌رسد؛ با miyim: می‌رسم؟",
+          "en": "makes it; with miyim: will I make it?"
+        },
+        "example": {
+          "text": "Yirmi dakika sonra toplantım var, yetişir miyim?",
+          "translation": {
+            "fa": "بیست دقیقهٔ دیگر جلسه دارم؛ می‌رسم؟",
+            "en": "I have a meeting in twenty minutes; will I make it?"
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "miyim",
+        "pronunciation": {
+          "faReading": "میییم",
+          "ipa": "/mijim/"
+        },
+        "meaning": {
+          "fa": "آیا من ...؟؛ جزء پرسشی",
+          "en": "first-person question ending"
+        },
+        "example": {
+          "text": "Yirmi dakika sonra toplantım var, yetişir miyim?",
+          "translation": {
+            "fa": "بیست دقیقهٔ دیگر جلسه دارم؛ می‌رسم؟",
+            "en": "I have a meeting in twenty minutes; will I make it?"
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "şu",
+        "pronunciation": {
+          "faReading": "شو",
+          "ipa": "/ʃu/"
+        },
+        "meaning": {
+          "fa": "این؛ با an: اکنون",
+          "en": "this; with an: right now"
+        },
+        "example": {
+          "text": "Şu an trafik hafif, ama zamanında varmayı garanti edemem.",
+          "translation": {
+            "fa": "الان ترافیک سبک است، اما رسیدن به‌موقع را تضمین نمی‌کنم.",
+            "en": "Traffic is light now, but I cannot guarantee an on-time arrival."
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "an",
+        "pronunciation": {
+          "faReading": "آن",
+          "ipa": "/an/"
+        },
+        "meaning": {
+          "fa": "لحظه؛ با şu: اکنون",
+          "en": "moment; with şu: now"
+        },
+        "example": {
+          "text": "Şu an trafik hafif, ama zamanında varmayı garanti edemem.",
+          "translation": {
+            "fa": "الان ترافیک سبک است، اما رسیدن به‌موقع را تضمین نمی‌کنم.",
+            "en": "Traffic is light now, but I cannot guarantee an on-time arrival."
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "trafik",
+        "pronunciation": {
+          "faReading": "ترآفایک",
+          "ipa": "/tɾafik/"
+        },
+        "meaning": {
+          "fa": "ترافیک",
+          "en": "traffic"
+        },
+        "example": {
+          "text": "Şu an trafik hafif, ama zamanında varmayı garanti edemem.",
+          "translation": {
+            "fa": "الان ترافیک سبک است، اما رسیدن به‌موقع را تضمین نمی‌کنم.",
+            "en": "Traffic is light now, but I cannot guarantee an on-time arrival."
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "hafif",
+        "pronunciation": {
+          "faReading": "هافیف",
+          "ipa": "/hafif/"
+        },
+        "meaning": {
+          "fa": "سبک؛ دربارهٔ ترافیک",
+          "en": "light (of traffic)"
+        },
+        "example": {
+          "text": "Şu an trafik hafif, ama zamanında varmayı garanti edemem.",
+          "translation": {
+            "fa": "الان ترافیک سبک است، اما رسیدن به‌موقع را تضمین نمی‌کنم.",
+            "en": "Traffic is light now, but I cannot guarantee an on-time arrival."
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "zamanında",
+        "pronunciation": {
+          "faReading": "زاماناِندا",
+          "ipa": "/zamanɯnda/"
+        },
+        "meaning": {
+          "fa": "به‌موقع",
+          "en": "on time"
+        },
+        "example": {
+          "text": "Şu an trafik hafif, ama zamanında varmayı garanti edemem.",
+          "translation": {
+            "fa": "الان ترافیک سبک است، اما رسیدن به‌موقع را تضمین نمی‌کنم.",
+            "en": "Traffic is light now, but I cannot guarantee an on-time arrival."
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "varmayı",
+        "pronunciation": {
+          "faReading": "وآرمآیاِ",
+          "ipa": "/vaɾmajɯ/"
+        },
+        "meaning": {
+          "fa": "رسیدن را",
+          "en": "arriving (object)"
+        },
+        "example": {
+          "text": "Şu an trafik hafif, ama zamanında varmayı garanti edemem.",
+          "translation": {
+            "fa": "الان ترافیک سبک است، اما رسیدن به‌موقع را تضمین نمی‌کنم.",
+            "en": "Traffic is light now, but I cannot guarantee an on-time arrival."
+          }
+        }
+      },
+      {
+        "id": "w044",
+        "text": "garanti",
+        "pronunciation": {
+          "faReading": "گارانتی",
+          "ipa": "/ɡaɾanti/"
+        },
+        "meaning": {
+          "fa": "تضمین؛ با etmek: تضمین‌کردن",
+          "en": "guarantee (with etmek)"
+        },
+        "example": {
+          "text": "Şu an trafik hafif, ama zamanında varmayı garanti edemem.",
+          "translation": {
+            "fa": "الان ترافیک سبک است، اما رسیدن به‌موقع را تضمین نمی‌کنم.",
+            "en": "Traffic is light now, but I cannot guarantee an on-time arrival."
+          }
+        }
+      },
+      {
+        "id": "w045",
+        "text": "edemem",
+        "pronunciation": {
+          "faReading": "اِداِماِم",
+          "ipa": "/edemem/"
+        },
+        "meaning": {
+          "fa": "نمی‌توانم بکنم؛ با garanti: تضمین نمی‌کنم",
+          "en": "I cannot do; with garanti: I cannot guarantee"
+        },
+        "example": {
+          "text": "Şu an trafik hafif, ama zamanında varmayı garanti edemem.",
+          "translation": {
+            "fa": "الان ترافیک سبک است، اما رسیدن به‌موقع را تضمین نمی‌کنم.",
+            "en": "Traffic is light now, but I cannot guarantee an on-time arrival."
+          }
+        }
+      },
+      {
+        "id": "w046",
+        "text": "anladım",
+        "pronunciation": {
+          "faReading": "انلاداِم",
+          "ipa": "/anladɯm/"
+        },
+        "meaning": {
+          "fa": "فهمیدم",
+          "en": "I understood"
+        },
+        "example": {
+          "text": "Anladım, bilet parası burada, teşekkürler.",
+          "translation": {
+            "fa": "فهمیدم؛ بفرمایید پول بلیت؛ ممنون.",
+            "en": "I understand; here is the fare; thank you."
+          }
+        }
+      },
+      {
+        "id": "w047",
+        "text": "parası",
+        "pronunciation": {
+          "faReading": "پآرآساِ",
+          "ipa": "/paɾasɯ/"
+        },
+        "meaning": {
+          "fa": "پول؛ جزء ترکیب",
+          "en": "money (compound form)"
+        },
+        "example": {
+          "text": "Anladım, bilet parası burada, teşekkürler.",
+          "translation": {
+            "fa": "فهمیدم؛ بفرمایید پول بلیت؛ ممنون.",
+            "en": "I understand; here is the fare; thank you."
+          }
+        }
+      },
+      {
+        "id": "w048",
+        "text": "burada",
+        "pronunciation": {
+          "faReading": "بورادا",
+          "ipa": "/buɾada/"
+        },
+        "meaning": {
+          "fa": "اینجا",
+          "en": "here"
+        },
+        "example": {
+          "text": "Anladım, bilet parası burada, teşekkürler.",
+          "translation": {
+            "fa": "فهمیدم؛ بفرمایید پول بلیت؛ ممنون.",
+            "en": "I understand; here is the fare; thank you."
+          }
+        }
+      },
+      {
+        "id": "w049",
+        "text": "rica",
+        "pronunciation": {
+          "faReading": "ریجا",
+          "ipa": "/ɾidʒaː/"
+        },
+        "meaning": {
+          "fa": "خواهش؛ در پاسخ تشکر",
+          "en": "request (in you're welcome)"
+        },
+        "example": {
+          "text": "Rica ederim, merkeze geldik, ineceğiniz durak burası.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ به مرکز رسیدیم؛ ایستگاهی که پیاده می‌شوید همین‌جاست.",
+            "en": "You are welcome; we have reached the center; this is your stop."
+          }
+        }
+      },
+      {
+        "id": "w050",
+        "text": "ederim",
+        "pronunciation": {
+          "faReading": "اِدِریم",
+          "ipa": "/edeɾim/"
+        },
+        "meaning": {
+          "fa": "می‌کنم؛ در تشکر یا پاسخ آن",
+          "en": "I do (in thanking or responding)"
+        },
+        "example": {
+          "text": "Rica ederim, merkeze geldik, ineceğiniz durak burası.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ به مرکز رسیدیم؛ ایستگاهی که پیاده می‌شوید همین‌جاست.",
+            "en": "You are welcome; we have reached the center; this is your stop."
+          }
+        }
+      },
+      {
+        "id": "w051",
+        "text": "merkeze",
+        "pronunciation": {
+          "faReading": "ماِرکاِزاِ",
+          "ipa": "/meɾkeze/"
+        },
+        "meaning": {
+          "fa": "به مرکز",
+          "en": "to the center"
+        },
+        "example": {
+          "text": "Rica ederim, merkeze geldik, ineceğiniz durak burası.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ به مرکز رسیدیم؛ ایستگاهی که پیاده می‌شوید همین‌جاست.",
+            "en": "You are welcome; we have reached the center; this is your stop."
+          }
+        }
+      },
+      {
+        "id": "w052",
+        "text": "geldik",
+        "pronunciation": {
+          "faReading": "گاِلدایک",
+          "ipa": "/ɡeldik/"
+        },
+        "meaning": {
+          "fa": "رسیدیم",
+          "en": "we have arrived"
+        },
+        "example": {
+          "text": "Rica ederim, merkeze geldik, ineceğiniz durak burası.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ به مرکز رسیدیم؛ ایستگاهی که پیاده می‌شوید همین‌جاست.",
+            "en": "You are welcome; we have reached the center; this is your stop."
+          }
+        }
+      },
+      {
+        "id": "w053",
+        "text": "ineceğiniz",
+        "pronunciation": {
+          "faReading": "ایناِجاِاینایز",
+          "ipa": "/inedʒeiniz/"
+        },
+        "meaning": {
+          "fa": "که پیاده خواهید شد",
+          "en": "where you will get off"
+        },
+        "example": {
+          "text": "Rica ederim, merkeze geldik, ineceğiniz durak burası.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ به مرکز رسیدیم؛ ایستگاهی که پیاده می‌شوید همین‌جاست.",
+            "en": "You are welcome; we have reached the center; this is your stop."
+          }
+        }
+      },
+      {
+        "id": "w054",
+        "text": "durak",
+        "pronunciation": {
+          "faReading": "داورآک",
+          "ipa": "/duɾak/"
+        },
+        "meaning": {
+          "fa": "ایستگاه",
+          "en": "stop"
+        },
+        "example": {
+          "text": "Rica ederim, merkeze geldik, ineceğiniz durak burası.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ به مرکز رسیدیم؛ ایستگاهی که پیاده می‌شوید همین‌جاست.",
+            "en": "You are welcome; we have reached the center; this is your stop."
+          }
+        }
+      },
+      {
+        "id": "w055",
+        "text": "burası",
+        "pronunciation": {
+          "faReading": "باورآساِ",
+          "ipa": "/buɾasɯ/"
+        },
+        "meaning": {
+          "fa": "اینجا؛ این محل",
+          "en": "here; this place"
+        },
+        "example": {
+          "text": "Rica ederim, merkeze geldik, ineceğiniz durak burası.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ به مرکز رسیدیم؛ ایستگاهی که پیاده می‌شوید همین‌جاست.",
+            "en": "You are welcome; we have reached the center; this is your stop."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "ساخت: یک بلیت تا مرکز شهر",
+          "en": "Form: One ticket to the city center"
+        },
+        "explanation": {
+          "fa": "merkezine مقصد است؛ در درخواست کوتاه بلیت، فعل istemek را می‌توان حذف کرد.",
+          "en": "merkezine marks destination; a short ticket request can omit istemek, to want."
+        },
+        "example": {
+          "text": "Şehir merkezine bir bilet, lütfen.",
+          "translation": {
+            "fa": "یک بلیت تا مرکز شهر لطفاً.",
+            "en": "One ticket to the city center, please."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: compound noun + -(n)A; bir + noun",
+          "en": "Pattern for this use: compound noun + -(n)A; bir + noun"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Şehir merkezine bir bilet"
+                },
+                {
+                  "text": "compound noun + -(n)A; bir + noun"
+                },
+                {
+                  "fa": "یک بلیت تا مرکز شهر",
+                  "en": "One ticket to the city center"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "ساخت: برای این سفر یک یورو",
+          "en": "Form: One euro for this journey"
+        },
+        "explanation": {
+          "fa": "için دامنهٔ قیمت را مشخص می‌کند؛ کرایهٔ یک یورو به همین سفر داستانی مربوط است.",
+          "en": "için sets the scope of the fare; one euro applies to this fictional journey."
+        },
+        "example": {
+          "text": "Tabii, bu yolculuk için bir avro, buyurun.",
+          "translation": {
+            "fa": "البته؛ برای این مسیر یک یورو؛ بفرمایید.",
+            "en": "Of course; one euro for this journey; please come aboard."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: noun + için; price",
+          "en": "Pattern for this use: noun + için; price"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "bu yolculuk için bir avro"
+                },
+                {
+                  "text": "noun + için; price"
+                },
+                {
+                  "fa": "برای این سفر یک یورو",
+                  "en": "One euro for this journey"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "ساخت: سفر چقدر طول می‌کشد؟",
+          "en": "Form: How long does the journey take?"
+        },
+        "explanation": {
+          "fa": "ne kadar با sürmek مدت را می‌پرسد، نه قیمت بلیت؛ پاسخ زمان تخمینی است.",
+          "en": "ne kadar with sürmek asks duration, not ticket price; the reply is an estimate."
+        },
+        "example": {
+          "text": "Teşekkürler, yolculuk ne kadar sürer?",
+          "translation": {
+            "fa": "ممنون؛ مسیر چقدر طول می‌کشد؟",
+            "en": "Thank you; how long does the journey take?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: ne kadar + sürer",
+          "en": "Pattern for this use: ne kadar + sürer"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "yolculuk ne kadar sürer"
+                },
+                {
+                  "text": "ne kadar + sürer"
+                },
+                {
+                  "fa": "سفر چقدر طول می‌کشد؟",
+                  "en": "How long does the journey take?"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "ساخت: بسته به ترافیک حدود بیست دقیقه",
+          "en": "Form: About twenty minutes depending on traffic"
+        },
+        "explanation": {
+          "fa": "trafik پیش از پسوند واکه‌ای به trafiğ- تبدیل می‌شود؛ yaklaşık قطعیت زمان را کم می‌کند.",
+          "en": "trafik softens to trafiğ- before the vowel suffix; yaklaşık marks approximate timing."
+        },
+        "example": {
+          "text": "Trafiğe göre yaklaşık yirmi dakika.",
+          "translation": {
+            "fa": "بسته به ترافیک حدود بیست دقیقه.",
+            "en": "About twenty minutes, depending on traffic."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: noun + -(y)A göre; yaklaşık",
+          "en": "Pattern for this use: noun + -(y)A göre; yaklaşık"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Trafiğe göre yaklaşık yirmi dakika"
+                },
+                {
+                  "text": "noun + -(y)A göre; yaklaşık"
+                },
+                {
+                  "fa": "بسته به ترافیک حدود بیست دقیقه",
+                  "en": "About twenty minutes depending on traffic"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "ساخت: می‌رسم؟",
+          "en": "Form: Will I make it?"
+        },
+        "explanation": {
+          "fa": "پسوند اول‌شخص در miyim است؛ داشتن جلسه در بیست دقیقه با تضمین رسیدن یکی نیست.",
+          "en": "First-person marking is in miyim; a meeting in twenty minutes is not a guarantee of making it."
+        },
+        "example": {
+          "text": "Yirmi dakika sonra toplantım var, yetişir miyim?",
+          "translation": {
+            "fa": "بیست دقیقهٔ دیگر جلسه دارم؛ می‌رسم؟",
+            "en": "I have a meeting in twenty minutes; will I make it?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: verb + -(I)r + miyim",
+          "en": "Pattern for this use: verb + -(I)r + miyim"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "yetişir miyim"
+                },
+                {
+                  "text": "verb + -(I)r + miyim"
+                },
+                {
+                  "fa": "می‌رسم؟",
+                  "en": "Will I make it?"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g06",
+        "title": {
+          "fa": "ساخت: به مرکز رسیدیم",
+          "en": "Form: We have reached the center"
+        },
+        "explanation": {
+          "fa": "گذشتهٔ جمع رسیدن به ایستگاه را گزارش می‌کند؛ حضور در جلسه یا رسیدن به‌موقع آن گزارش نشده است.",
+          "en": "The plural past reports reaching the stop; attendance or punctuality at the meeting is not reported."
+        },
+        "example": {
+          "text": "Rica ederim, merkeze geldik, ineceğiniz durak burası.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ به مرکز رسیدیم؛ ایستگاهی که پیاده می‌شوید همین‌جاست.",
+            "en": "You are welcome; we have reached the center; this is your stop."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: noun + -(y)A; verb + -DI-k",
+          "en": "Pattern for this use: noun + -(y)A; verb + -DI-k"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "merkeze geldik"
+                },
+                {
+                  "text": "noun + -(y)A; verb + -DI-k"
+                },
+                {
+                  "fa": "به مرکز رسیدیم",
+                  "en": "We have reached the center"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "Şehir merkezine bir bilet",
+        "pronunciation": {
+          "faReading": "شِهیر مِرکِزینِ بیر بایلاِت",
+          "ipa": "/ʃehiɾ meɾkezine biɾ bilet/"
+        },
+        "meaning": {
+          "fa": "یک بلیت تا مرکز شهر",
+          "en": "One ticket to the city center"
+        },
+        "context": {
+          "fa": "merkezine مقصد است؛ در درخواست کوتاه بلیت، فعل istemek را می‌توان حذف کرد.",
+          "en": "merkezine marks destination; a short ticket request can omit istemek, to want."
+        },
+        "example": {
+          "text": "Şehir merkezine bir bilet, lütfen.",
+          "translation": {
+            "fa": "یک بلیت تا مرکز شهر لطفاً.",
+            "en": "One ticket to the city center, please."
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "bu yolculuk için bir avro",
+        "pronunciation": {
+          "faReading": "بو یُلجولوک یچین بیر اَورُ",
+          "ipa": "/bu joldʒuluk itʃin biɾ avɾo/"
+        },
+        "meaning": {
+          "fa": "برای این سفر یک یورو",
+          "en": "One euro for this journey"
+        },
+        "context": {
+          "fa": "için دامنهٔ قیمت را مشخص می‌کند؛ کرایهٔ یک یورو به همین سفر داستانی مربوط است.",
+          "en": "için sets the scope of the fare; one euro applies to this fictional journey."
+        },
+        "example": {
+          "text": "Tabii, bu yolculuk için bir avro, buyurun.",
+          "translation": {
+            "fa": "البته؛ برای این مسیر یک یورو؛ بفرمایید.",
+            "en": "Of course; one euro for this journey; please come aboard."
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "yolculuk ne kadar sürer",
+        "pronunciation": {
+          "faReading": "یُلجولوک نِ کادار سوْرِر",
+          "ipa": "/joldʒuluk ne kadaɾ syɾeɾ/"
+        },
+        "meaning": {
+          "fa": "سفر چقدر طول می‌کشد؟",
+          "en": "How long does the journey take?"
+        },
+        "context": {
+          "fa": "ne kadar با sürmek مدت را می‌پرسد، نه قیمت بلیت؛ پاسخ زمان تخمینی است.",
+          "en": "ne kadar with sürmek asks duration, not ticket price; the reply is an estimate."
+        },
+        "example": {
+          "text": "Teşekkürler, yolculuk ne kadar sürer?",
+          "translation": {
+            "fa": "ممنون؛ مسیر چقدر طول می‌کشد؟",
+            "en": "Thank you; how long does the journey take?"
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "Trafiğe göre yaklaşık yirmi dakika",
+        "pronunciation": {
+          "faReading": "ترآفایاِ گؤرِ یاکلاشاِک ییرمی داکیکا",
+          "ipa": "/tɾafie ɡøɾe jaklaʃɯk jiɾmi dakika/"
+        },
+        "meaning": {
+          "fa": "بسته به ترافیک حدود بیست دقیقه",
+          "en": "About twenty minutes depending on traffic"
+        },
+        "context": {
+          "fa": "trafik پیش از پسوند واکه‌ای به trafiğ- تبدیل می‌شود؛ yaklaşık قطعیت زمان را کم می‌کند.",
+          "en": "trafik softens to trafiğ- before the vowel suffix; yaklaşık marks approximate timing."
+        },
+        "example": {
+          "text": "Trafiğe göre yaklaşık yirmi dakika.",
+          "translation": {
+            "fa": "بسته به ترافیک حدود بیست دقیقه.",
+            "en": "About twenty minutes, depending on traffic."
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "yetişir miyim",
+        "pronunciation": {
+          "faReading": "یاِتایشایر میییم",
+          "ipa": "/jetiʃiɾ mijim/"
+        },
+        "meaning": {
+          "fa": "می‌رسم؟",
+          "en": "Will I make it?"
+        },
+        "context": {
+          "fa": "پسوند اول‌شخص در miyim است؛ داشتن جلسه در بیست دقیقه با تضمین رسیدن یکی نیست.",
+          "en": "First-person marking is in miyim; a meeting in twenty minutes is not a guarantee of making it."
+        },
+        "example": {
+          "text": "Yirmi dakika sonra toplantım var, yetişir miyim?",
+          "translation": {
+            "fa": "بیست دقیقهٔ دیگر جلسه دارم؛ می‌رسم؟",
+            "en": "I have a meeting in twenty minutes; will I make it?"
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "merkeze geldik",
+        "pronunciation": {
+          "faReading": "ماِرکاِزاِ گاِلدایک",
+          "ipa": "/meɾkeze ɡeldik/"
+        },
+        "meaning": {
+          "fa": "به مرکز رسیدیم",
+          "en": "We have reached the center"
+        },
+        "context": {
+          "fa": "گذشتهٔ جمع رسیدن به ایستگاه را گزارش می‌کند؛ حضور در جلسه یا رسیدن به‌موقع آن گزارش نشده است.",
+          "en": "The plural past reports reaching the stop; attendance or punctuality at the meeting is not reported."
+        },
+        "example": {
+          "text": "Rica ederim, merkeze geldik, ineceğiniz durak burası.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ به مرکز رسیدیم؛ ایستگاهی که پیاده می‌شوید همین‌جاست.",
+            "en": "You are welcome; we have reached the center; this is your stop."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "مسافر چه می‌خواهد و در پایان به کجا رسیده است؟",
+          "en": "What does the passenger want, and where have they arrived at the end?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "بلیت فرودگاه؛ به پرواز رسیده‌اند",
+              "en": "An airport ticket; they have caught the flight"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "بلیت قطار؛ به ازمیر رسیده‌اند",
+              "en": "A train ticket; they have arrived in Izmir"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "بلیت یک‌یورویی تا مرکز؛ به ایستگاه مرکز رسیده‌اند",
+              "en": "A one-euro ticket to the center; they have reached the center stop"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "درخواست و قیمت مربوط به مرکز شهر است و جملهٔ آخر رسیدن به همان ایستگاه را اعلام می‌کند.",
+          "en": "The request and price concern the city center; the last line reports reaching that stop."
+        },
+        "evidenceTurnIds": [
+          "t01",
+          "t02",
+          "t09",
+          "t10"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "مدت سفر چطور بیان می‌شود؟",
+          "en": "How is the journey time expressed?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "حدود بیست دقیقه بسته به ترافیک",
+              "en": "About twenty minutes depending on traffic"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "دقیقاً بیست دقیقه در هر شرایط",
+              "en": "Exactly twenty minutes in all conditions"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "بیست یورو",
+              "en": "Twenty euros"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "yaklaşık و Trafiğe göre تخمینی‌بودن زمان را مشخص می‌کنند.",
+          "en": "yaklaşık and Trafiğe göre mark an estimate."
+        },
+        "evidenceTurnIds": [
+          "t03",
+          "t04"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "دربارهٔ سریع‌تر‌بودن مسیر چه گفته می‌شود؟",
+          "en": "What is said about the faster route?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "همیشه سریع‌ترین مسیر جهان است",
+              "en": "It is always the fastest route in the world"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "معمولاً از شلوغی خیابان اصلی دوری می‌کند؛ زمان ممکن است فرق کند",
+              "en": "It usually avoids main-street congestion; timing may vary"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "همهٔ خیابان‌ها بسته‌اند",
+              "en": "Every street is closed"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "genelde و değişebilir ادعای همیشگی را محدود می‌کنند.",
+          "en": "genelde and değişebilir limit any universal claim."
+        },
+        "evidenceTurnIds": [
+          "t05",
+          "t06"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "جلسهٔ مسافر چه زمانی است و راننده چه تضمینی می‌دهد؟",
+          "en": "When is the meeting, and what does the driver guarantee?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "دو ساعت دیگر؛ تضمین کامل می‌دهد",
+              "en": "In two hours; a full guarantee"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "زمان جلسه معلوم نیست؛ پرواز تضمین است",
+              "en": "Meeting time unknown; flight guaranteed"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "بیست دقیقهٔ دیگر؛ تضمین رسیدن نمی‌دهد",
+              "en": "In twenty minutes; no punctuality guarantee"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "زمان جلسه صریح است، اما garanti edemem تضمین را رد می‌کند.",
+          "en": "The meeting time is explicit, but garanti edemem rejects a guarantee."
+        },
+        "evidenceTurnIds": [
+          "t07",
+          "t08"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "کدام نتیجه در پایان معلوم نیست؟",
+          "en": "Which outcome is unknown at the end?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "آیا مسافر به جلسه به‌موقع رسیده است",
+              "en": "Whether the passenger made the meeting on time"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "آیا به ایستگاه مرکز رسیده‌اند",
+              "en": "Whether they reached the center stop"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "اینکه راننده تضمین رسیدن را رد کرده",
+              "en": "That the driver declined to guarantee punctuality"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "رسیدن به مرکز تأیید شده، اما شرکت در جلسه گزارش نشده است.",
+          "en": "Center arrival is confirmed, but attending the meeting is not reported."
+        },
+        "evidenceTurnIds": [
+          "t08",
+          "t10"
+        ]
+      }
+    ]
+  }
+}

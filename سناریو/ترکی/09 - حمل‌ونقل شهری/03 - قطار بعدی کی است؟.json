@@ -1,0 +1,2660 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "tr-t09-s03",
+  "categoryId": "city-transport",
+  "targetLanguage": "tr",
+  "locale": "tr-TR",
+  "level": "A1",
+  "title": {
+    "fa": "قطار بعدی کی است؟",
+    "en": "When Is the Next Train?"
+  },
+  "objective": {
+    "fa": "ساعت حرکت، مدت سفر، درجه و قیمت بلیت قطار را تفکیک کن و صندلی موجود بخواه.",
+    "en": "Distinguish train departure time, journey duration, class, and fare; ask for an available seat."
+  },
+  "speakers": [
+    {
+      "id": "passenger",
+      "name": "Passenger",
+      "gender": "man"
+    },
+    {
+      "id": "agent",
+      "name": "Agent",
+      "gender": "woman"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "passenger",
+      "text": "İzmir'e giden bir sonraki tren ne zaman?",
+      "translation": {
+        "fa": "قطار بعدی به ازمیر کی است؟",
+        "en": "When is the next train to Izmir?"
+      },
+      "tokens": [
+        {
+          "surface": "İzmir'e",
+          "gloss": {
+            "fa": "به ازمیر",
+            "en": "to Izmir"
+          }
+        },
+        {
+          "surface": "giden",
+          "gloss": {
+            "fa": "عازم؛ که می‌رود",
+            "en": "going to"
+          }
+        },
+        {
+          "surface": "bir",
+          "gloss": {
+            "fa": "یک",
+            "en": "a; one"
+          }
+        },
+        {
+          "surface": "sonraki",
+          "gloss": {
+            "fa": "بعدی",
+            "en": "next"
+          }
+        },
+        {
+          "surface": "tren",
+          "gloss": {
+            "fa": "قطار",
+            "en": "train"
+          }
+        },
+        {
+          "surface": "ne",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "zaman?",
+          "gloss": {
+            "fa": "زمان؛ با o: پس",
+            "en": "time; with o: then"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "agent",
+      "text": "Bir sonraki tren sabah on otuzda kalkıyor.",
+      "translation": {
+        "fa": "قطار بعدی ساعت ده‌ونیم صبح حرکت می‌کند.",
+        "en": "The next train leaves at ten thirty in the morning."
+      },
+      "tokens": [
+        {
+          "surface": "Bir",
+          "gloss": {
+            "fa": "یک",
+            "en": "a; one"
+          }
+        },
+        {
+          "surface": "sonraki",
+          "gloss": {
+            "fa": "بعدی",
+            "en": "next"
+          }
+        },
+        {
+          "surface": "tren",
+          "gloss": {
+            "fa": "قطار",
+            "en": "train"
+          }
+        },
+        {
+          "surface": "sabah",
+          "gloss": {
+            "fa": "صبح",
+            "en": "morning"
+          }
+        },
+        {
+          "surface": "on",
+          "gloss": {
+            "fa": "ده",
+            "en": "ten"
+          }
+        },
+        {
+          "surface": "otuzda",
+          "gloss": {
+            "fa": "در دقیقهٔ سی؛ ساعت و نیم",
+            "en": "at thirty minutes past"
+          }
+        },
+        {
+          "surface": "kalkıyor.",
+          "gloss": {
+            "fa": "حرکت می‌کند",
+            "en": "departs"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "passenger",
+      "text": "Öğleden sonra da tren var mı?",
+      "translation": {
+        "fa": "بعدازظهر هم قطار هست؟",
+        "en": "Is there an afternoon train too?"
+      },
+      "tokens": [
+        {
+          "surface": "Öğleden",
+          "gloss": {
+            "fa": "از ظهر؛ در öğleden sonra: بعدازظهر",
+            "en": "noon; with sonra: afternoon"
+          }
+        },
+        {
+          "surface": "sonra",
+          "gloss": {
+            "fa": "پس از؛ سپس",
+            "en": "after; then"
+          }
+        },
+        {
+          "surface": "da",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "tren",
+          "gloss": {
+            "fa": "قطار",
+            "en": "train"
+          }
+        },
+        {
+          "surface": "var",
+          "gloss": {
+            "fa": "هست؛ وجود دارد",
+            "en": "there is; have"
+          }
+        },
+        {
+          "surface": "mı?",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "agent",
+      "text": "Evet, öğleden sonra üçte, bir de akşam altıda var.",
+      "translation": {
+        "fa": "بله؛ سه بعدازظهر و یکی هم شش عصر هست.",
+        "en": "Yes; one at three in the afternoon and another at six in the evening."
+      },
+      "tokens": [
+        {
+          "surface": "Evet,",
+          "gloss": {
+            "fa": "بله",
+            "en": "yes"
+          }
+        },
+        {
+          "surface": "öğleden",
+          "gloss": {
+            "fa": "از ظهر؛ در öğleden sonra: بعدازظهر",
+            "en": "noon; with sonra: afternoon"
+          }
+        },
+        {
+          "surface": "sonra",
+          "gloss": {
+            "fa": "پس از؛ سپس",
+            "en": "after; then"
+          }
+        },
+        {
+          "surface": "üçte,",
+          "gloss": {
+            "fa": "ساعت سه",
+            "en": "at three"
+          }
+        },
+        {
+          "surface": "bir",
+          "gloss": {
+            "fa": "یک",
+            "en": "a; one"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "akşam",
+          "gloss": {
+            "fa": "عصر؛ در her akşam: هر شب",
+            "en": "evening"
+          }
+        },
+        {
+          "surface": "altıda",
+          "gloss": {
+            "fa": "ساعت شش",
+            "en": "at six"
+          }
+        },
+        {
+          "surface": "var.",
+          "gloss": {
+            "fa": "هست؛ وجود دارد",
+            "en": "there is; have"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "passenger",
+      "text": "İzmir'e yolculuk ne kadar sürüyor?",
+      "translation": {
+        "fa": "سفر تا ازمیر چقدر طول می‌کشد؟",
+        "en": "How long does the journey to Izmir take?"
+      },
+      "tokens": [
+        {
+          "surface": "İzmir'e",
+          "gloss": {
+            "fa": "به ازمیر",
+            "en": "to Izmir"
+          }
+        },
+        {
+          "surface": "yolculuk",
+          "gloss": {
+            "fa": "سفر",
+            "en": "journey"
+          }
+        },
+        {
+          "surface": "ne",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "kadar",
+          "gloss": {
+            "fa": "تا؛ در ne kadar: چقدر",
+            "en": "up to; with ne: how much or how long"
+          }
+        },
+        {
+          "surface": "sürüyor?",
+          "gloss": {
+            "fa": "طول می‌کشد",
+            "en": "takes (a duration)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "agent",
+      "text": "Bu ekspres trenle yaklaşık dört saat.",
+      "translation": {
+        "fa": "با این قطار سریع‌السیر حدود چهار ساعت.",
+        "en": "About four hours on this express train."
+      },
+      "tokens": [
+        {
+          "surface": "Bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "ekspres",
+          "gloss": {
+            "fa": "سریع؛ اکسپرس",
+            "en": "express"
+          }
+        },
+        {
+          "surface": "trenle",
+          "gloss": {
+            "fa": "با قطار",
+            "en": "by train"
+          }
+        },
+        {
+          "surface": "yaklaşık",
+          "gloss": {
+            "fa": "حدود",
+            "en": "approximately"
+          }
+        },
+        {
+          "surface": "dört",
+          "gloss": {
+            "fa": "چهار",
+            "en": "four"
+          }
+        },
+        {
+          "surface": "saat.",
+          "gloss": {
+            "fa": "ساعت؛ مدت",
+            "en": "hour (duration)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "passenger",
+      "text": "Bilette koltuk numarası var mı, istediğim yere oturabilir miyim?",
+      "translation": {
+        "fa": "روی بلیت شمارهٔ صندلی هست؛ می‌توانم هر جا خواستم بنشینم؟",
+        "en": "Is there a seat number on the ticket, or can I sit anywhere?"
+      },
+      "tokens": [
+        {
+          "surface": "Bilette",
+          "gloss": {
+            "fa": "روی بلیت",
+            "en": "on the ticket"
+          }
+        },
+        {
+          "surface": "koltuk",
+          "gloss": {
+            "fa": "صندلی",
+            "en": "seat"
+          }
+        },
+        {
+          "surface": "numarası",
+          "gloss": {
+            "fa": "شمارهٔ آن",
+            "en": "its number"
+          }
+        },
+        {
+          "surface": "var",
+          "gloss": {
+            "fa": "هست؛ وجود دارد",
+            "en": "there is; have"
+          }
+        },
+        {
+          "surface": "mı,",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        },
+        {
+          "surface": "istediğim",
+          "gloss": {
+            "fa": "که می‌خواهم",
+            "en": "that I want"
+          }
+        },
+        {
+          "surface": "yere",
+          "gloss": {
+            "fa": "به جا؛ در اینجا جای نشستن",
+            "en": "in a place (here: a seat location)"
+          }
+        },
+        {
+          "surface": "oturabilir",
+          "gloss": {
+            "fa": "می‌تواند بنشیند؛ با miyim: می‌توانم بنشینم؟",
+            "en": "can sit; with miyim: may I sit?"
+          }
+        },
+        {
+          "surface": "miyim?",
+          "gloss": {
+            "fa": "آیا من ...؟؛ جزء پرسشی",
+            "en": "first-person question ending"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "agent",
+      "text": "Bu trende koltuklar numaralı, bilet alırken uygun koltuğu seçebiliriz.",
+      "translation": {
+        "fa": "در این قطار صندلی‌ها شماره دارند؛ هنگام خرید می‌توانیم صندلی موجود را انتخاب کنیم.",
+        "en": "Seats on this train are numbered; we can select an available seat when buying the ticket."
+      },
+      "tokens": [
+        {
+          "surface": "Bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "trende",
+          "gloss": {
+            "fa": "در قطار",
+            "en": "on the train"
+          }
+        },
+        {
+          "surface": "koltuklar",
+          "gloss": {
+            "fa": "صندلی‌ها",
+            "en": "seats"
+          }
+        },
+        {
+          "surface": "numaralı,",
+          "gloss": {
+            "fa": "به شمارهٔ؛ شماره‌دار",
+            "en": "numbered"
+          }
+        },
+        {
+          "surface": "bilet",
+          "gloss": {
+            "fa": "بلیت",
+            "en": "ticket"
+          }
+        },
+        {
+          "surface": "alırken",
+          "gloss": {
+            "fa": "هنگام خرید",
+            "en": "while buying"
+          }
+        },
+        {
+          "surface": "uygun",
+          "gloss": {
+            "fa": "موجود؛ مناسب برای انتخاب",
+            "en": "available; suitable for selection"
+          }
+        },
+        {
+          "surface": "koltuğu",
+          "gloss": {
+            "fa": "صندلی را",
+            "en": "the seat (object)"
+          }
+        },
+        {
+          "surface": "seçebiliriz.",
+          "gloss": {
+            "fa": "می‌توانیم انتخاب کنیم",
+            "en": "we could choose"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "passenger",
+      "text": "İkinci sınıf bilet ne kadar?",
+      "translation": {
+        "fa": "بلیت درجه‌دو چقدر است؟",
+        "en": "How much is a second-class ticket?"
+      },
+      "tokens": [
+        {
+          "surface": "İkinci",
+          "gloss": {
+            "fa": "دوم",
+            "en": "second"
+          }
+        },
+        {
+          "surface": "sınıf",
+          "gloss": {
+            "fa": "درجه؛ کلاس",
+            "en": "class"
+          }
+        },
+        {
+          "surface": "bilet",
+          "gloss": {
+            "fa": "بلیت",
+            "en": "ticket"
+          }
+        },
+        {
+          "surface": "ne",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "kadar?",
+          "gloss": {
+            "fa": "تا؛ در ne kadar: چقدر",
+            "en": "up to; with ne: how much or how long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "agent",
+      "text": "Bu yolculukta ikinci sınıf sekiz avro, birinci sınıf on iki avro.",
+      "translation": {
+        "fa": "برای این مسیر درجه‌دو هشت یورو و درجه‌یک دوازده یوروست.",
+        "en": "For this journey second class is eight euros and first class twelve euros."
+      },
+      "tokens": [
+        {
+          "surface": "Bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "yolculukta",
+          "gloss": {
+            "fa": "در سفر",
+            "en": "on a journey"
+          }
+        },
+        {
+          "surface": "ikinci",
+          "gloss": {
+            "fa": "دوم",
+            "en": "second"
+          }
+        },
+        {
+          "surface": "sınıf",
+          "gloss": {
+            "fa": "درجه؛ کلاس",
+            "en": "class"
+          }
+        },
+        {
+          "surface": "sekiz",
+          "gloss": {
+            "fa": "هشت",
+            "en": "eight"
+          }
+        },
+        {
+          "surface": "avro,",
+          "gloss": {
+            "fa": "یورو",
+            "en": "euros"
+          }
+        },
+        {
+          "surface": "birinci",
+          "gloss": {
+            "fa": "اول؛ درجه‌یک",
+            "en": "first; first class"
+          }
+        },
+        {
+          "surface": "sınıf",
+          "gloss": {
+            "fa": "درجه؛ کلاس",
+            "en": "class"
+          }
+        },
+        {
+          "surface": "on",
+          "gloss": {
+            "fa": "ده",
+            "en": "ten"
+          }
+        },
+        {
+          "surface": "iki",
+          "gloss": {
+            "fa": "دو",
+            "en": "two"
+          }
+        },
+        {
+          "surface": "avro.",
+          "gloss": {
+            "fa": "یورو",
+            "en": "euros"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "speakerId": "passenger",
+      "text": "Öğleden sonra üçteki tren için ikinci sınıf bilet istiyorum.",
+      "translation": {
+        "fa": "برای قطار ساعت سهٔ بعدازظهر بلیت درجه‌دو می‌خواهم.",
+        "en": "I would like a second-class ticket for the three o'clock afternoon train."
+      },
+      "tokens": [
+        {
+          "surface": "Öğleden",
+          "gloss": {
+            "fa": "از ظهر؛ در öğleden sonra: بعدازظهر",
+            "en": "noon; with sonra: afternoon"
+          }
+        },
+        {
+          "surface": "sonra",
+          "gloss": {
+            "fa": "پس از؛ سپس",
+            "en": "after; then"
+          }
+        },
+        {
+          "surface": "üçteki",
+          "gloss": {
+            "fa": "ساعت سه؛ مربوط به ساعت سه",
+            "en": "at three (modifier)"
+          }
+        },
+        {
+          "surface": "tren",
+          "gloss": {
+            "fa": "قطار",
+            "en": "train"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "ikinci",
+          "gloss": {
+            "fa": "دوم",
+            "en": "second"
+          }
+        },
+        {
+          "surface": "sınıf",
+          "gloss": {
+            "fa": "درجه؛ کلاس",
+            "en": "class"
+          }
+        },
+        {
+          "surface": "bilet",
+          "gloss": {
+            "fa": "بلیت",
+            "en": "ticket"
+          }
+        },
+        {
+          "surface": "istiyorum.",
+          "gloss": {
+            "fa": "می‌خواهم",
+            "en": "I want"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "speakerId": "agent",
+      "text": "Peki, bileti hazırlıyorum, koltuk seçimini şimdi yapalım.",
+      "translation": {
+        "fa": "بسیار خوب؛ بلیت را آماده می‌کنم؛ حالا صندلی را انتخاب کنیم.",
+        "en": "All right; I am preparing the ticket; let us select the seat now."
+      },
+      "tokens": [
+        {
+          "surface": "Peki,",
+          "gloss": {
+            "fa": "بسیار خوب",
+            "en": "all right"
+          }
+        },
+        {
+          "surface": "bileti",
+          "gloss": {
+            "fa": "بلیت را",
+            "en": "the ticket (object)"
+          }
+        },
+        {
+          "surface": "hazırlıyorum,",
+          "gloss": {
+            "fa": "آماده می‌کنم",
+            "en": "I am preparing"
+          }
+        },
+        {
+          "surface": "koltuk",
+          "gloss": {
+            "fa": "صندلی",
+            "en": "seat"
+          }
+        },
+        {
+          "surface": "seçimini",
+          "gloss": {
+            "fa": "انتخاب آن را",
+            "en": "its selection (object)"
+          }
+        },
+        {
+          "surface": "şimdi",
+          "gloss": {
+            "fa": "اکنون",
+            "en": "now"
+          }
+        },
+        {
+          "surface": "yapalım.",
+          "gloss": {
+            "fa": "انجام بدهیم",
+            "en": "let us do"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "izmir'e",
+        "pronunciation": {
+          "faReading": "ایزمایراِ",
+          "ipa": "/izmiɾe/"
+        },
+        "meaning": {
+          "fa": "به ازمیر",
+          "en": "to Izmir"
+        },
+        "example": {
+          "text": "İzmir'e giden bir sonraki tren ne zaman?",
+          "translation": {
+            "fa": "قطار بعدی به ازمیر کی است؟",
+            "en": "When is the next train to Izmir?"
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "giden",
+        "pronunciation": {
+          "faReading": "گیدِن",
+          "ipa": "/ɡiden/"
+        },
+        "meaning": {
+          "fa": "عازم؛ که می‌رود",
+          "en": "going to"
+        },
+        "example": {
+          "text": "İzmir'e giden bir sonraki tren ne zaman?",
+          "translation": {
+            "fa": "قطار بعدی به ازمیر کی است؟",
+            "en": "When is the next train to Izmir?"
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "bir",
+        "pronunciation": {
+          "faReading": "بیر",
+          "ipa": "/biɾ/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "a; one"
+        },
+        "example": {
+          "text": "İzmir'e giden bir sonraki tren ne zaman?",
+          "translation": {
+            "fa": "قطار بعدی به ازمیر کی است؟",
+            "en": "When is the next train to Izmir?"
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "sonraki",
+        "pronunciation": {
+          "faReading": "سُنراکی",
+          "ipa": "/sonɾaki/"
+        },
+        "meaning": {
+          "fa": "بعدی",
+          "en": "next"
+        },
+        "example": {
+          "text": "İzmir'e giden bir sonraki tren ne zaman?",
+          "translation": {
+            "fa": "قطار بعدی به ازمیر کی است؟",
+            "en": "When is the next train to Izmir?"
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "tren",
+        "pronunciation": {
+          "faReading": "تراِن",
+          "ipa": "/tɾen/"
+        },
+        "meaning": {
+          "fa": "قطار",
+          "en": "train"
+        },
+        "example": {
+          "text": "İzmir'e giden bir sonraki tren ne zaman?",
+          "translation": {
+            "fa": "قطار بعدی به ازمیر کی است؟",
+            "en": "When is the next train to Izmir?"
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "ne",
+        "pronunciation": {
+          "faReading": "نِ",
+          "ipa": "/ne/"
+        },
+        "meaning": {
+          "fa": "چه",
+          "en": "what"
+        },
+        "example": {
+          "text": "İzmir'e giden bir sonraki tren ne zaman?",
+          "translation": {
+            "fa": "قطار بعدی به ازمیر کی است؟",
+            "en": "When is the next train to Izmir?"
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "zaman",
+        "pronunciation": {
+          "faReading": "زامان",
+          "ipa": "/zaman/"
+        },
+        "meaning": {
+          "fa": "زمان؛ با o: پس",
+          "en": "time; with o: then"
+        },
+        "example": {
+          "text": "İzmir'e giden bir sonraki tren ne zaman?",
+          "translation": {
+            "fa": "قطار بعدی به ازمیر کی است؟",
+            "en": "When is the next train to Izmir?"
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "sabah",
+        "pronunciation": {
+          "faReading": "ساباه",
+          "ipa": "/sabah/"
+        },
+        "meaning": {
+          "fa": "صبح",
+          "en": "morning"
+        },
+        "example": {
+          "text": "Bir sonraki tren sabah on otuzda kalkıyor.",
+          "translation": {
+            "fa": "قطار بعدی ساعت ده‌ونیم صبح حرکت می‌کند.",
+            "en": "The next train leaves at ten thirty in the morning."
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "on",
+        "pronunciation": {
+          "faReading": "اُن",
+          "ipa": "/on/"
+        },
+        "meaning": {
+          "fa": "ده",
+          "en": "ten"
+        },
+        "example": {
+          "text": "Bir sonraki tren sabah on otuzda kalkıyor.",
+          "translation": {
+            "fa": "قطار بعدی ساعت ده‌ونیم صبح حرکت می‌کند.",
+            "en": "The next train leaves at ten thirty in the morning."
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "otuzda",
+        "pronunciation": {
+          "faReading": "اُتاوزدآ",
+          "ipa": "/otuzda/"
+        },
+        "meaning": {
+          "fa": "در دقیقهٔ سی؛ ساعت و نیم",
+          "en": "at thirty minutes past"
+        },
+        "example": {
+          "text": "Bir sonraki tren sabah on otuzda kalkıyor.",
+          "translation": {
+            "fa": "قطار بعدی ساعت ده‌ونیم صبح حرکت می‌کند.",
+            "en": "The next train leaves at ten thirty in the morning."
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "kalkıyor",
+        "pronunciation": {
+          "faReading": "کآلکاِیاُر",
+          "ipa": "/kalkɯjoɾ/"
+        },
+        "meaning": {
+          "fa": "حرکت می‌کند",
+          "en": "departs"
+        },
+        "example": {
+          "text": "Bir sonraki tren sabah on otuzda kalkıyor.",
+          "translation": {
+            "fa": "قطار بعدی ساعت ده‌ونیم صبح حرکت می‌کند.",
+            "en": "The next train leaves at ten thirty in the morning."
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "öğleden",
+        "pronunciation": {
+          "faReading": "ؤ:لِدِن",
+          "ipa": "/øːleden/"
+        },
+        "meaning": {
+          "fa": "از ظهر؛ در öğleden sonra: بعدازظهر",
+          "en": "noon; with sonra: afternoon"
+        },
+        "example": {
+          "text": "Öğleden sonra da tren var mı?",
+          "translation": {
+            "fa": "بعدازظهر هم قطار هست؟",
+            "en": "Is there an afternoon train too?"
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "sonra",
+        "pronunciation": {
+          "faReading": "سُنرا",
+          "ipa": "/sonɾa/"
+        },
+        "meaning": {
+          "fa": "پس از؛ سپس",
+          "en": "after; then"
+        },
+        "example": {
+          "text": "Öğleden sonra da tren var mı?",
+          "translation": {
+            "fa": "بعدازظهر هم قطار هست؟",
+            "en": "Is there an afternoon train too?"
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "da",
+        "pronunciation": {
+          "faReading": "دا",
+          "ipa": "/da/"
+        },
+        "meaning": {
+          "fa": "هم؛ نیز",
+          "en": "also; too"
+        },
+        "example": {
+          "text": "Öğleden sonra da tren var mı?",
+          "translation": {
+            "fa": "بعدازظهر هم قطار هست؟",
+            "en": "Is there an afternoon train too?"
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "var",
+        "pronunciation": {
+          "faReading": "وار",
+          "ipa": "/vaɾ/"
+        },
+        "meaning": {
+          "fa": "هست؛ وجود دارد",
+          "en": "there is; have"
+        },
+        "example": {
+          "text": "Öğleden sonra da tren var mı?",
+          "translation": {
+            "fa": "بعدازظهر هم قطار هست؟",
+            "en": "Is there an afternoon train too?"
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "mı",
+        "pronunciation": {
+          "faReading": "ماِ",
+          "ipa": "/mɯ/"
+        },
+        "meaning": {
+          "fa": "آیا؛ جزء پرسشی",
+          "en": "question particle"
+        },
+        "example": {
+          "text": "Öğleden sonra da tren var mı?",
+          "translation": {
+            "fa": "بعدازظهر هم قطار هست؟",
+            "en": "Is there an afternoon train too?"
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "evet",
+        "pronunciation": {
+          "faReading": "اِوِت",
+          "ipa": "/evet/"
+        },
+        "meaning": {
+          "fa": "بله",
+          "en": "yes"
+        },
+        "example": {
+          "text": "Evet, öğleden sonra üçte, bir de akşam altıda var.",
+          "translation": {
+            "fa": "بله؛ سه بعدازظهر و یکی هم شش عصر هست.",
+            "en": "Yes; one at three in the afternoon and another at six in the evening."
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "üçte",
+        "pronunciation": {
+          "faReading": "وْچتِ",
+          "ipa": "/ytʃte/"
+        },
+        "meaning": {
+          "fa": "ساعت سه",
+          "en": "at three"
+        },
+        "example": {
+          "text": "Evet, öğleden sonra üçte, bir de akşam altıda var.",
+          "translation": {
+            "fa": "بله؛ سه بعدازظهر و یکی هم شش عصر هست.",
+            "en": "Yes; one at three in the afternoon and another at six in the evening."
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "de",
+        "pronunciation": {
+          "faReading": "دِ",
+          "ipa": "/de/"
+        },
+        "meaning": {
+          "fa": "هم؛ نیز",
+          "en": "also; too"
+        },
+        "example": {
+          "text": "Evet, öğleden sonra üçte, bir de akşam altıda var.",
+          "translation": {
+            "fa": "بله؛ سه بعدازظهر و یکی هم شش عصر هست.",
+            "en": "Yes; one at three in the afternoon and another at six in the evening."
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "akşam",
+        "pronunciation": {
+          "faReading": "اکشام",
+          "ipa": "/akʃam/"
+        },
+        "meaning": {
+          "fa": "عصر؛ در her akşam: هر شب",
+          "en": "evening"
+        },
+        "example": {
+          "text": "Evet, öğleden sonra üçte, bir de akşam altıda var.",
+          "translation": {
+            "fa": "بله؛ سه بعدازظهر و یکی هم شش عصر هست.",
+            "en": "Yes; one at three in the afternoon and another at six in the evening."
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "altıda",
+        "pronunciation": {
+          "faReading": "التاِدا",
+          "ipa": "/altɯda/"
+        },
+        "meaning": {
+          "fa": "ساعت شش",
+          "en": "at six"
+        },
+        "example": {
+          "text": "Evet, öğleden sonra üçte, bir de akşam altıda var.",
+          "translation": {
+            "fa": "بله؛ سه بعدازظهر و یکی هم شش عصر هست.",
+            "en": "Yes; one at three in the afternoon and another at six in the evening."
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "yolculuk",
+        "pronunciation": {
+          "faReading": "یُلجولوک",
+          "ipa": "/joldʒuluk/"
+        },
+        "meaning": {
+          "fa": "سفر",
+          "en": "journey"
+        },
+        "example": {
+          "text": "İzmir'e yolculuk ne kadar sürüyor?",
+          "translation": {
+            "fa": "سفر تا ازمیر چقدر طول می‌کشد؟",
+            "en": "How long does the journey to Izmir take?"
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "kadar",
+        "pronunciation": {
+          "faReading": "کادار",
+          "ipa": "/kadaɾ/"
+        },
+        "meaning": {
+          "fa": "تا؛ در ne kadar: چقدر",
+          "en": "up to; with ne: how much or how long"
+        },
+        "example": {
+          "text": "İzmir'e yolculuk ne kadar sürüyor?",
+          "translation": {
+            "fa": "سفر تا ازمیر چقدر طول می‌کشد؟",
+            "en": "How long does the journey to Izmir take?"
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "sürüyor",
+        "pronunciation": {
+          "faReading": "سوْروْیُر",
+          "ipa": "/syɾyjoɾ/"
+        },
+        "meaning": {
+          "fa": "طول می‌کشد",
+          "en": "takes (a duration)"
+        },
+        "example": {
+          "text": "İzmir'e yolculuk ne kadar sürüyor?",
+          "translation": {
+            "fa": "سفر تا ازمیر چقدر طول می‌کشد؟",
+            "en": "How long does the journey to Izmir take?"
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "bu",
+        "pronunciation": {
+          "faReading": "بو",
+          "ipa": "/bu/"
+        },
+        "meaning": {
+          "fa": "این",
+          "en": "this"
+        },
+        "example": {
+          "text": "Bu ekspres trenle yaklaşık dört saat.",
+          "translation": {
+            "fa": "با این قطار سریع‌السیر حدود چهار ساعت.",
+            "en": "About four hours on this express train."
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "ekspres",
+        "pronunciation": {
+          "faReading": "اِکسپرِس",
+          "ipa": "/ekspɾes/"
+        },
+        "meaning": {
+          "fa": "سریع؛ اکسپرس",
+          "en": "express"
+        },
+        "example": {
+          "text": "Bu ekspres trenle yaklaşık dört saat.",
+          "translation": {
+            "fa": "با این قطار سریع‌السیر حدود چهار ساعت.",
+            "en": "About four hours on this express train."
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "trenle",
+        "pronunciation": {
+          "faReading": "ترِنلِ",
+          "ipa": "/tɾenle/"
+        },
+        "meaning": {
+          "fa": "با قطار",
+          "en": "by train"
+        },
+        "example": {
+          "text": "Bu ekspres trenle yaklaşık dört saat.",
+          "translation": {
+            "fa": "با این قطار سریع‌السیر حدود چهار ساعت.",
+            "en": "About four hours on this express train."
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "yaklaşık",
+        "pronunciation": {
+          "faReading": "یاکلاشاِک",
+          "ipa": "/jaklaʃɯk/"
+        },
+        "meaning": {
+          "fa": "حدود",
+          "en": "approximately"
+        },
+        "example": {
+          "text": "Bu ekspres trenle yaklaşık dört saat.",
+          "translation": {
+            "fa": "با این قطار سریع‌السیر حدود چهار ساعت.",
+            "en": "About four hours on this express train."
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "dört",
+        "pronunciation": {
+          "faReading": "دؤرت",
+          "ipa": "/døɾt/"
+        },
+        "meaning": {
+          "fa": "چهار",
+          "en": "four"
+        },
+        "example": {
+          "text": "Bu ekspres trenle yaklaşık dört saat.",
+          "translation": {
+            "fa": "با این قطار سریع‌السیر حدود چهار ساعت.",
+            "en": "About four hours on this express train."
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "saat",
+        "pronunciation": {
+          "faReading": "ساآت",
+          "ipa": "/saːt/"
+        },
+        "meaning": {
+          "fa": "ساعت؛ مدت",
+          "en": "hour (duration)"
+        },
+        "example": {
+          "text": "Bu ekspres trenle yaklaşık dört saat.",
+          "translation": {
+            "fa": "با این قطار سریع‌السیر حدود چهار ساعت.",
+            "en": "About four hours on this express train."
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "bilette",
+        "pronunciation": {
+          "faReading": "بایلاِتتاِ",
+          "ipa": "/bilette/"
+        },
+        "meaning": {
+          "fa": "روی بلیت",
+          "en": "on the ticket"
+        },
+        "example": {
+          "text": "Bilette koltuk numarası var mı, istediğim yere oturabilir miyim?",
+          "translation": {
+            "fa": "روی بلیت شمارهٔ صندلی هست؛ می‌توانم هر جا خواستم بنشینم؟",
+            "en": "Is there a seat number on the ticket, or can I sit anywhere?"
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "koltuk",
+        "pronunciation": {
+          "faReading": "کُلتوک",
+          "ipa": "/koltuk/"
+        },
+        "meaning": {
+          "fa": "صندلی",
+          "en": "seat"
+        },
+        "example": {
+          "text": "Bilette koltuk numarası var mı, istediğim yere oturabilir miyim?",
+          "translation": {
+            "fa": "روی بلیت شمارهٔ صندلی هست؛ می‌توانم هر جا خواستم بنشینم؟",
+            "en": "Is there a seat number on the ticket, or can I sit anywhere?"
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "numarası",
+        "pronunciation": {
+          "faReading": "ناومآرآساِ",
+          "ipa": "/numaɾasɯ/"
+        },
+        "meaning": {
+          "fa": "شمارهٔ آن",
+          "en": "its number"
+        },
+        "example": {
+          "text": "Bilette koltuk numarası var mı, istediğim yere oturabilir miyim?",
+          "translation": {
+            "fa": "روی بلیت شمارهٔ صندلی هست؛ می‌توانم هر جا خواستم بنشینم؟",
+            "en": "Is there a seat number on the ticket, or can I sit anywhere?"
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "istediğim",
+        "pronunciation": {
+          "faReading": "یستِدی:م",
+          "ipa": "/istediːm/"
+        },
+        "meaning": {
+          "fa": "که می‌خواهم",
+          "en": "that I want"
+        },
+        "example": {
+          "text": "Bilette koltuk numarası var mı, istediğim yere oturabilir miyim?",
+          "translation": {
+            "fa": "روی بلیت شمارهٔ صندلی هست؛ می‌توانم هر جا خواستم بنشینم؟",
+            "en": "Is there a seat number on the ticket, or can I sit anywhere?"
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "yere",
+        "pronunciation": {
+          "faReading": "یِرِ",
+          "ipa": "/jeɾe/"
+        },
+        "meaning": {
+          "fa": "به جا؛ در اینجا جای نشستن",
+          "en": "in a place (here: a seat location)"
+        },
+        "example": {
+          "text": "Bilette koltuk numarası var mı, istediğim yere oturabilir miyim?",
+          "translation": {
+            "fa": "روی بلیت شمارهٔ صندلی هست؛ می‌توانم هر جا خواستم بنشینم؟",
+            "en": "Is there a seat number on the ticket, or can I sit anywhere?"
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "oturabilir",
+        "pronunciation": {
+          "faReading": "اُتورابیلیر",
+          "ipa": "/otuɾabiliɾ/"
+        },
+        "meaning": {
+          "fa": "می‌تواند بنشیند؛ با miyim: می‌توانم بنشینم؟",
+          "en": "can sit; with miyim: may I sit?"
+        },
+        "example": {
+          "text": "Bilette koltuk numarası var mı, istediğim yere oturabilir miyim?",
+          "translation": {
+            "fa": "روی بلیت شمارهٔ صندلی هست؛ می‌توانم هر جا خواستم بنشینم؟",
+            "en": "Is there a seat number on the ticket, or can I sit anywhere?"
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "miyim",
+        "pronunciation": {
+          "faReading": "میییم",
+          "ipa": "/mijim/"
+        },
+        "meaning": {
+          "fa": "آیا من ...؟؛ جزء پرسشی",
+          "en": "first-person question ending"
+        },
+        "example": {
+          "text": "Bilette koltuk numarası var mı, istediğim yere oturabilir miyim?",
+          "translation": {
+            "fa": "روی بلیت شمارهٔ صندلی هست؛ می‌توانم هر جا خواستم بنشینم؟",
+            "en": "Is there a seat number on the ticket, or can I sit anywhere?"
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "trende",
+        "pronunciation": {
+          "faReading": "تراِنداِ",
+          "ipa": "/tɾende/"
+        },
+        "meaning": {
+          "fa": "در قطار",
+          "en": "on the train"
+        },
+        "example": {
+          "text": "Bu trende koltuklar numaralı, bilet alırken uygun koltuğu seçebiliriz.",
+          "translation": {
+            "fa": "در این قطار صندلی‌ها شماره دارند؛ هنگام خرید می‌توانیم صندلی موجود را انتخاب کنیم.",
+            "en": "Seats on this train are numbered; we can select an available seat when buying the ticket."
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "koltuklar",
+        "pronunciation": {
+          "faReading": "کاُلتاوکلآر",
+          "ipa": "/koltuklaɾ/"
+        },
+        "meaning": {
+          "fa": "صندلی‌ها",
+          "en": "seats"
+        },
+        "example": {
+          "text": "Bu trende koltuklar numaralı, bilet alırken uygun koltuğu seçebiliriz.",
+          "translation": {
+            "fa": "در این قطار صندلی‌ها شماره دارند؛ هنگام خرید می‌توانیم صندلی موجود را انتخاب کنیم.",
+            "en": "Seats on this train are numbered; we can select an available seat when buying the ticket."
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "numaralı",
+        "pronunciation": {
+          "faReading": "نومارالاِ",
+          "ipa": "/numaɾalɯ/"
+        },
+        "meaning": {
+          "fa": "به شمارهٔ؛ شماره‌دار",
+          "en": "numbered"
+        },
+        "example": {
+          "text": "Bu trende koltuklar numaralı, bilet alırken uygun koltuğu seçebiliriz.",
+          "translation": {
+            "fa": "در این قطار صندلی‌ها شماره دارند؛ هنگام خرید می‌توانیم صندلی موجود را انتخاب کنیم.",
+            "en": "Seats on this train are numbered; we can select an available seat when buying the ticket."
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "bilet",
+        "pronunciation": {
+          "faReading": "بایلاِت",
+          "ipa": "/bilet/"
+        },
+        "meaning": {
+          "fa": "بلیت",
+          "en": "ticket"
+        },
+        "example": {
+          "text": "Bu trende koltuklar numaralı, bilet alırken uygun koltuğu seçebiliriz.",
+          "translation": {
+            "fa": "در این قطار صندلی‌ها شماره دارند؛ هنگام خرید می‌توانیم صندلی موجود را انتخاب کنیم.",
+            "en": "Seats on this train are numbered; we can select an available seat when buying the ticket."
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "alırken",
+        "pronunciation": {
+          "faReading": "آلاِرکاِن",
+          "ipa": "/alɯɾken/"
+        },
+        "meaning": {
+          "fa": "هنگام خرید",
+          "en": "while buying"
+        },
+        "example": {
+          "text": "Bu trende koltuklar numaralı, bilet alırken uygun koltuğu seçebiliriz.",
+          "translation": {
+            "fa": "در این قطار صندلی‌ها شماره دارند؛ هنگام خرید می‌توانیم صندلی موجود را انتخاب کنیم.",
+            "en": "Seats on this train are numbered; we can select an available seat when buying the ticket."
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "uygun",
+        "pronunciation": {
+          "faReading": "ویگون",
+          "ipa": "/ujɡun/"
+        },
+        "meaning": {
+          "fa": "موجود؛ مناسب برای انتخاب",
+          "en": "available; suitable for selection"
+        },
+        "example": {
+          "text": "Bu trende koltuklar numaralı, bilet alırken uygun koltuğu seçebiliriz.",
+          "translation": {
+            "fa": "در این قطار صندلی‌ها شماره دارند؛ هنگام خرید می‌توانیم صندلی موجود را انتخاب کنیم.",
+            "en": "Seats on this train are numbered; we can select an available seat when buying the ticket."
+          }
+        }
+      },
+      {
+        "id": "w044",
+        "text": "koltuğu",
+        "pronunciation": {
+          "faReading": "کاُلتاواو",
+          "ipa": "/koltuː/"
+        },
+        "meaning": {
+          "fa": "صندلی را",
+          "en": "the seat (object)"
+        },
+        "example": {
+          "text": "Bu trende koltuklar numaralı, bilet alırken uygun koltuğu seçebiliriz.",
+          "translation": {
+            "fa": "در این قطار صندلی‌ها شماره دارند؛ هنگام خرید می‌توانیم صندلی موجود را انتخاب کنیم.",
+            "en": "Seats on this train are numbered; we can select an available seat when buying the ticket."
+          }
+        }
+      },
+      {
+        "id": "w045",
+        "text": "seçebiliriz",
+        "pronunciation": {
+          "faReading": "سِچِبیلیریز",
+          "ipa": "/setʃebiliɾiz/"
+        },
+        "meaning": {
+          "fa": "می‌توانیم انتخاب کنیم",
+          "en": "we could choose"
+        },
+        "example": {
+          "text": "Bu trende koltuklar numaralı, bilet alırken uygun koltuğu seçebiliriz.",
+          "translation": {
+            "fa": "در این قطار صندلی‌ها شماره دارند؛ هنگام خرید می‌توانیم صندلی موجود را انتخاب کنیم.",
+            "en": "Seats on this train are numbered; we can select an available seat when buying the ticket."
+          }
+        }
+      },
+      {
+        "id": "w046",
+        "text": "ikinci",
+        "pronunciation": {
+          "faReading": "یکینجی",
+          "ipa": "/ikindʒi/"
+        },
+        "meaning": {
+          "fa": "دوم",
+          "en": "second"
+        },
+        "example": {
+          "text": "İkinci sınıf bilet ne kadar?",
+          "translation": {
+            "fa": "بلیت درجه‌دو چقدر است؟",
+            "en": "How much is a second-class ticket?"
+          }
+        }
+      },
+      {
+        "id": "w047",
+        "text": "sınıf",
+        "pronunciation": {
+          "faReading": "ساِناِف",
+          "ipa": "/sɯnɯf/"
+        },
+        "meaning": {
+          "fa": "درجه؛ کلاس",
+          "en": "class"
+        },
+        "example": {
+          "text": "İkinci sınıf bilet ne kadar?",
+          "translation": {
+            "fa": "بلیت درجه‌دو چقدر است؟",
+            "en": "How much is a second-class ticket?"
+          }
+        }
+      },
+      {
+        "id": "w048",
+        "text": "yolculukta",
+        "pronunciation": {
+          "faReading": "یاُلجاولاوکتآ",
+          "ipa": "/joldʒulukta/"
+        },
+        "meaning": {
+          "fa": "در سفر",
+          "en": "on a journey"
+        },
+        "example": {
+          "text": "Bu yolculukta ikinci sınıf sekiz avro, birinci sınıf on iki avro.",
+          "translation": {
+            "fa": "برای این مسیر درجه‌دو هشت یورو و درجه‌یک دوازده یوروست.",
+            "en": "For this journey second class is eight euros and first class twelve euros."
+          }
+        }
+      },
+      {
+        "id": "w049",
+        "text": "sekiz",
+        "pronunciation": {
+          "faReading": "سِکیز",
+          "ipa": "/sekiz/"
+        },
+        "meaning": {
+          "fa": "هشت",
+          "en": "eight"
+        },
+        "example": {
+          "text": "Bu yolculukta ikinci sınıf sekiz avro, birinci sınıf on iki avro.",
+          "translation": {
+            "fa": "برای این مسیر درجه‌دو هشت یورو و درجه‌یک دوازده یوروست.",
+            "en": "For this journey second class is eight euros and first class twelve euros."
+          }
+        }
+      },
+      {
+        "id": "w050",
+        "text": "avro",
+        "pronunciation": {
+          "faReading": "اَورُ",
+          "ipa": "/avɾo/"
+        },
+        "meaning": {
+          "fa": "یورو",
+          "en": "euros"
+        },
+        "example": {
+          "text": "Bu yolculukta ikinci sınıf sekiz avro, birinci sınıf on iki avro.",
+          "translation": {
+            "fa": "برای این مسیر درجه‌دو هشت یورو و درجه‌یک دوازده یوروست.",
+            "en": "For this journey second class is eight euros and first class twelve euros."
+          }
+        }
+      },
+      {
+        "id": "w051",
+        "text": "birinci",
+        "pronunciation": {
+          "faReading": "بایراینجای",
+          "ipa": "/biɾindʒi/"
+        },
+        "meaning": {
+          "fa": "اول؛ درجه‌یک",
+          "en": "first; first class"
+        },
+        "example": {
+          "text": "Bu yolculukta ikinci sınıf sekiz avro, birinci sınıf on iki avro.",
+          "translation": {
+            "fa": "برای این مسیر درجه‌دو هشت یورو و درجه‌یک دوازده یوروست.",
+            "en": "For this journey second class is eight euros and first class twelve euros."
+          }
+        }
+      },
+      {
+        "id": "w052",
+        "text": "iki",
+        "pronunciation": {
+          "faReading": "یکی",
+          "ipa": "/iki/"
+        },
+        "meaning": {
+          "fa": "دو",
+          "en": "two"
+        },
+        "example": {
+          "text": "Bu yolculukta ikinci sınıf sekiz avro, birinci sınıf on iki avro.",
+          "translation": {
+            "fa": "برای این مسیر درجه‌دو هشت یورو و درجه‌یک دوازده یوروست.",
+            "en": "For this journey second class is eight euros and first class twelve euros."
+          }
+        }
+      },
+      {
+        "id": "w053",
+        "text": "üçteki",
+        "pronunciation": {
+          "faReading": "وْچتاِکای",
+          "ipa": "/ytʃteki/"
+        },
+        "meaning": {
+          "fa": "ساعت سه؛ مربوط به ساعت سه",
+          "en": "at three (modifier)"
+        },
+        "example": {
+          "text": "Öğleden sonra üçteki tren için ikinci sınıf bilet istiyorum.",
+          "translation": {
+            "fa": "برای قطار ساعت سهٔ بعدازظهر بلیت درجه‌دو می‌خواهم.",
+            "en": "I would like a second-class ticket for the three o'clock afternoon train."
+          }
+        }
+      },
+      {
+        "id": "w054",
+        "text": "için",
+        "pronunciation": {
+          "faReading": "یچین",
+          "ipa": "/itʃin/"
+        },
+        "meaning": {
+          "fa": "برای؛ به‌خاطر",
+          "en": "for; because of"
+        },
+        "example": {
+          "text": "Öğleden sonra üçteki tren için ikinci sınıf bilet istiyorum.",
+          "translation": {
+            "fa": "برای قطار ساعت سهٔ بعدازظهر بلیت درجه‌دو می‌خواهم.",
+            "en": "I would like a second-class ticket for the three o'clock afternoon train."
+          }
+        }
+      },
+      {
+        "id": "w055",
+        "text": "istiyorum",
+        "pronunciation": {
+          "faReading": "یستییُروم",
+          "ipa": "/istijoɾum/"
+        },
+        "meaning": {
+          "fa": "می‌خواهم",
+          "en": "I want"
+        },
+        "example": {
+          "text": "Öğleden sonra üçteki tren için ikinci sınıf bilet istiyorum.",
+          "translation": {
+            "fa": "برای قطار ساعت سهٔ بعدازظهر بلیت درجه‌دو می‌خواهم.",
+            "en": "I would like a second-class ticket for the three o'clock afternoon train."
+          }
+        }
+      },
+      {
+        "id": "w056",
+        "text": "peki",
+        "pronunciation": {
+          "faReading": "پِکی",
+          "ipa": "/peki/"
+        },
+        "meaning": {
+          "fa": "بسیار خوب",
+          "en": "all right"
+        },
+        "example": {
+          "text": "Peki, bileti hazırlıyorum, koltuk seçimini şimdi yapalım.",
+          "translation": {
+            "fa": "بسیار خوب؛ بلیت را آماده می‌کنم؛ حالا صندلی را انتخاب کنیم.",
+            "en": "All right; I am preparing the ticket; let us select the seat now."
+          }
+        }
+      },
+      {
+        "id": "w057",
+        "text": "bileti",
+        "pronunciation": {
+          "faReading": "بایلاِتای",
+          "ipa": "/bileti/"
+        },
+        "meaning": {
+          "fa": "بلیت را",
+          "en": "the ticket (object)"
+        },
+        "example": {
+          "text": "Peki, bileti hazırlıyorum, koltuk seçimini şimdi yapalım.",
+          "translation": {
+            "fa": "بسیار خوب؛ بلیت را آماده می‌کنم؛ حالا صندلی را انتخاب کنیم.",
+            "en": "All right; I am preparing the ticket; let us select the seat now."
+          }
+        }
+      },
+      {
+        "id": "w058",
+        "text": "hazırlıyorum",
+        "pronunciation": {
+          "faReading": "هآزاِرلاِیاُراوم",
+          "ipa": "/hazɯɾlɯjoɾum/"
+        },
+        "meaning": {
+          "fa": "آماده می‌کنم",
+          "en": "I am preparing"
+        },
+        "example": {
+          "text": "Peki, bileti hazırlıyorum, koltuk seçimini şimdi yapalım.",
+          "translation": {
+            "fa": "بسیار خوب؛ بلیت را آماده می‌کنم؛ حالا صندلی را انتخاب کنیم.",
+            "en": "All right; I am preparing the ticket; let us select the seat now."
+          }
+        }
+      },
+      {
+        "id": "w059",
+        "text": "seçimini",
+        "pronunciation": {
+          "faReading": "ساِچایماینای",
+          "ipa": "/setʃimini/"
+        },
+        "meaning": {
+          "fa": "انتخاب آن را",
+          "en": "its selection (object)"
+        },
+        "example": {
+          "text": "Peki, bileti hazırlıyorum, koltuk seçimini şimdi yapalım.",
+          "translation": {
+            "fa": "بسیار خوب؛ بلیت را آماده می‌کنم؛ حالا صندلی را انتخاب کنیم.",
+            "en": "All right; I am preparing the ticket; let us select the seat now."
+          }
+        }
+      },
+      {
+        "id": "w060",
+        "text": "şimdi",
+        "pronunciation": {
+          "faReading": "شیمدی",
+          "ipa": "/ʃimdi/"
+        },
+        "meaning": {
+          "fa": "اکنون",
+          "en": "now"
+        },
+        "example": {
+          "text": "Peki, bileti hazırlıyorum, koltuk seçimini şimdi yapalım.",
+          "translation": {
+            "fa": "بسیار خوب؛ بلیت را آماده می‌کنم؛ حالا صندلی را انتخاب کنیم.",
+            "en": "All right; I am preparing the ticket; let us select the seat now."
+          }
+        }
+      },
+      {
+        "id": "w061",
+        "text": "yapalım",
+        "pronunciation": {
+          "faReading": "یاپالاِم",
+          "ipa": "/japalɯm/"
+        },
+        "meaning": {
+          "fa": "انجام بدهیم",
+          "en": "let us do"
+        },
+        "example": {
+          "text": "Peki, bileti hazırlıyorum, koltuk seçimini şimdi yapalım.",
+          "translation": {
+            "fa": "بسیار خوب؛ بلیت را آماده می‌کنم؛ حالا صندلی را انتخاب کنیم.",
+            "en": "All right; I am preparing the ticket; let us select the seat now."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "ساخت: قطار بعدی که به ازمیر می‌رود",
+          "en": "Form: The next train going to Izmir"
+        },
+        "explanation": {
+          "fa": "پسوند نام خاص با آپاستروف جدا می‌شود؛ giden بند وصفی برای tren است.",
+          "en": "The proper-name suffix is separated by an apostrophe; giden is a relative modifier of tren."
+        },
+        "example": {
+          "text": "İzmir'e giden bir sonraki tren ne zaman?",
+          "translation": {
+            "fa": "قطار بعدی به ازمیر کی است؟",
+            "en": "When is the next train to Izmir?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: proper noun + -(y)A; verb + -(y)An",
+          "en": "Pattern for this use: proper noun + -(y)A; verb + -(y)An"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "İzmir'e giden bir sonraki tren"
+                },
+                {
+                  "text": "proper noun + -(y)A; verb + -(y)An"
+                },
+                {
+                  "fa": "قطار بعدی که به ازمیر می‌رود",
+                  "en": "The next train going to Izmir"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "ساخت: ساعت ده‌ونیم صبح حرکت می‌کند",
+          "en": "Form: It leaves at ten thirty in the morning"
+        },
+        "explanation": {
+          "fa": "on otuz ساعت ده‌وسی است؛ -da به بخش آخر زمان اضافه می‌شود و زمان حال برنامهٔ حرکت را می‌رساند.",
+          "en": "on otuz is ten thirty; -da attaches to the final time element and the present progressive gives a schedule."
+        },
+        "example": {
+          "text": "Bir sonraki tren sabah on otuzda kalkıyor.",
+          "translation": {
+            "fa": "قطار بعدی ساعت ده‌ونیم صبح حرکت می‌کند.",
+            "en": "The next train leaves at ten thirty in the morning."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: time + -DA; present progressive",
+          "en": "Pattern for this use: time + -DA; present progressive"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "sabah on otuzda kalkıyor"
+                },
+                {
+                  "text": "time + -DA; present progressive"
+                },
+                {
+                  "fa": "ساعت ده‌ونیم صبح حرکت می‌کند",
+                  "en": "It leaves at ten thirty in the morning"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "ساخت: سه بعدازظهر",
+          "en": "Form: At three in the afternoon"
+        },
+        "explanation": {
+          "fa": "سه بعدازظهر با عبارت öğleden sonra مشخص است؛ در سه‌ساعته‌بودن سفر کاربرد ندارد.",
+          "en": "öğleden sonra specifies three in the afternoon; this is not a three-hour journey duration."
+        },
+        "example": {
+          "text": "Evet, öğleden sonra üçte, bir de akşam altıda var.",
+          "translation": {
+            "fa": "بله؛ سه بعدازظهر و یکی هم شش عصر هست.",
+            "en": "Yes; one at three in the afternoon and another at six in the evening."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: time expression + -DA",
+          "en": "Pattern for this use: time expression + -DA"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "öğleden sonra üçte"
+                },
+                {
+                  "text": "time expression + -DA"
+                },
+                {
+                  "fa": "سه بعدازظهر",
+                  "en": "At three in the afternoon"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "ساخت: حدود چهار ساعت",
+          "en": "Form: About four hours"
+        },
+        "explanation": {
+          "fa": "واحد بعد از عدد مفرد می‌ماند؛ این مدت سفر است، نه ساعت حرکت.",
+          "en": "The unit after a number stays singular; this is journey duration, not departure time."
+        },
+        "example": {
+          "text": "Bu ekspres trenle yaklaşık dört saat.",
+          "translation": {
+            "fa": "با این قطار سریع‌السیر حدود چهار ساعت.",
+            "en": "About four hours on this express train."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: yaklaşık + number + singular unit",
+          "en": "Pattern for this use: yaklaşık + number + singular unit"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "yaklaşık dört saat"
+                },
+                {
+                  "text": "yaklaşık + number + singular unit"
+                },
+                {
+                  "fa": "حدود چهار ساعت",
+                  "en": "About four hours"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "ساخت: هنگام خرید بلیت می‌توانیم صندلی موجود را انتخاب کنیم",
+          "en": "Form: We can select an available seat when buying the ticket"
+        },
+        "explanation": {
+          "fa": "alırken هم‌زمانی را می‌گوید؛ صندلی شماره‌دار است و هر صندلی دلخواه آزاد نیست.",
+          "en": "alırken marks simultaneous activity; seats are numbered, not freely interchangeable."
+        },
+        "example": {
+          "text": "Bu trende koltuklar numaralı, bilet alırken uygun koltuğu seçebiliriz.",
+          "translation": {
+            "fa": "در این قطار صندلی‌ها شماره دارند؛ هنگام خرید می‌توانیم صندلی موجود را انتخاب کنیم.",
+            "en": "Seats on this train are numbered; we can select an available seat when buying the ticket."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: verb + -(A)rken; -(y)Abiliriz",
+          "en": "Pattern for this use: verb + -(A)rken; -(y)Abiliriz"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "bilet alırken uygun koltuğu seçebiliriz"
+                },
+                {
+                  "text": "verb + -(A)rken; -(y)Abiliriz"
+                },
+                {
+                  "fa": "هنگام خرید بلیت می‌توانیم صندلی موجود را انتخاب کنیم",
+                  "en": "We can select an available seat when buying the ticket"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g06",
+        "title": {
+          "fa": "ساخت: بلیت درجه‌دو برای قطار ساعت سه",
+          "en": "Form: A second-class ticket for the three o'clock train"
+        },
+        "explanation": {
+          "fa": "üçteki زمان را به صفتِ tren تبدیل می‌کند؛ انتخاب مشتری ساعت سه و درجه‌دوست، نه سفر سه‌ساعته.",
+          "en": "üçteki turns a time into a modifier of tren; the customer chooses three o'clock and second class, not a three-hour trip."
+        },
+        "example": {
+          "text": "Öğleden sonra üçteki tren için ikinci sınıf bilet istiyorum.",
+          "translation": {
+            "fa": "برای قطار ساعت سهٔ بعدازظهر بلیت درجه‌دو می‌خواهم.",
+            "en": "I would like a second-class ticket for the three o'clock afternoon train."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: time + -ki; class + noun",
+          "en": "Pattern for this use: time + -ki; class + noun"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "üçteki tren için ikinci sınıf bilet"
+                },
+                {
+                  "text": "time + -ki; class + noun"
+                },
+                {
+                  "fa": "بلیت درجه‌دو برای قطار ساعت سه",
+                  "en": "A second-class ticket for the three o'clock train"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "İzmir'e giden bir sonraki tren",
+        "pronunciation": {
+          "faReading": "ایزمایراِ گیدِن بیر سُنراکی تراِن",
+          "ipa": "/izmiɾe ɡiden biɾ sonɾaki tɾen/"
+        },
+        "meaning": {
+          "fa": "قطار بعدی که به ازمیر می‌رود",
+          "en": "The next train going to Izmir"
+        },
+        "context": {
+          "fa": "پسوند نام خاص با آپاستروف جدا می‌شود؛ giden بند وصفی برای tren است.",
+          "en": "The proper-name suffix is separated by an apostrophe; giden is a relative modifier of tren."
+        },
+        "example": {
+          "text": "İzmir'e giden bir sonraki tren ne zaman?",
+          "translation": {
+            "fa": "قطار بعدی به ازمیر کی است؟",
+            "en": "When is the next train to Izmir?"
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "sabah on otuzda kalkıyor",
+        "pronunciation": {
+          "faReading": "ساباه اُن اُتاوزدآ کآلکاِیاُر",
+          "ipa": "/sabah on otuzda kalkɯjoɾ/"
+        },
+        "meaning": {
+          "fa": "ساعت ده‌ونیم صبح حرکت می‌کند",
+          "en": "It leaves at ten thirty in the morning"
+        },
+        "context": {
+          "fa": "on otuz ساعت ده‌وسی است؛ -da به بخش آخر زمان اضافه می‌شود و زمان حال برنامهٔ حرکت را می‌رساند.",
+          "en": "on otuz is ten thirty; -da attaches to the final time element and the present progressive gives a schedule."
+        },
+        "example": {
+          "text": "Bir sonraki tren sabah on otuzda kalkıyor.",
+          "translation": {
+            "fa": "قطار بعدی ساعت ده‌ونیم صبح حرکت می‌کند.",
+            "en": "The next train leaves at ten thirty in the morning."
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "öğleden sonra üçte",
+        "pronunciation": {
+          "faReading": "ؤ:لِدِن سُنرا وْچتِ",
+          "ipa": "/øːleden sonɾa ytʃte/"
+        },
+        "meaning": {
+          "fa": "سه بعدازظهر",
+          "en": "At three in the afternoon"
+        },
+        "context": {
+          "fa": "سه بعدازظهر با عبارت öğleden sonra مشخص است؛ در سه‌ساعته‌بودن سفر کاربرد ندارد.",
+          "en": "öğleden sonra specifies three in the afternoon; this is not a three-hour journey duration."
+        },
+        "example": {
+          "text": "Evet, öğleden sonra üçte, bir de akşam altıda var.",
+          "translation": {
+            "fa": "بله؛ سه بعدازظهر و یکی هم شش عصر هست.",
+            "en": "Yes; one at three in the afternoon and another at six in the evening."
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "yaklaşık dört saat",
+        "pronunciation": {
+          "faReading": "یاکلاشاِک دؤرت ساآت",
+          "ipa": "/jaklaʃɯk døɾt saːt/"
+        },
+        "meaning": {
+          "fa": "حدود چهار ساعت",
+          "en": "About four hours"
+        },
+        "context": {
+          "fa": "واحد بعد از عدد مفرد می‌ماند؛ این مدت سفر است، نه ساعت حرکت.",
+          "en": "The unit after a number stays singular; this is journey duration, not departure time."
+        },
+        "example": {
+          "text": "Bu ekspres trenle yaklaşık dört saat.",
+          "translation": {
+            "fa": "با این قطار سریع‌السیر حدود چهار ساعت.",
+            "en": "About four hours on this express train."
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "bilet alırken uygun koltuğu seçebiliriz",
+        "pronunciation": {
+          "faReading": "بایلاِت آلاِرکاِن ویگون کاُلتاواو سِچِبیلیریز",
+          "ipa": "/bilet alɯɾken ujɡun koltuː setʃebiliɾiz/"
+        },
+        "meaning": {
+          "fa": "هنگام خرید بلیت می‌توانیم صندلی موجود را انتخاب کنیم",
+          "en": "We can select an available seat when buying the ticket"
+        },
+        "context": {
+          "fa": "alırken هم‌زمانی را می‌گوید؛ صندلی شماره‌دار است و هر صندلی دلخواه آزاد نیست.",
+          "en": "alırken marks simultaneous activity; seats are numbered, not freely interchangeable."
+        },
+        "example": {
+          "text": "Bu trende koltuklar numaralı, bilet alırken uygun koltuğu seçebiliriz.",
+          "translation": {
+            "fa": "در این قطار صندلی‌ها شماره دارند؛ هنگام خرید می‌توانیم صندلی موجود را انتخاب کنیم.",
+            "en": "Seats on this train are numbered; we can select an available seat when buying the ticket."
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "üçteki tren için ikinci sınıf bilet",
+        "pronunciation": {
+          "faReading": "وْچتاِکای تراِن یچین یکینجی ساِناِف بایلاِت",
+          "ipa": "/ytʃteki tɾen itʃin ikindʒi sɯnɯf bilet/"
+        },
+        "meaning": {
+          "fa": "بلیت درجه‌دو برای قطار ساعت سه",
+          "en": "A second-class ticket for the three o'clock train"
+        },
+        "context": {
+          "fa": "üçteki زمان را به صفتِ tren تبدیل می‌کند؛ انتخاب مشتری ساعت سه و درجه‌دوست، نه سفر سه‌ساعته.",
+          "en": "üçteki turns a time into a modifier of tren; the customer chooses three o'clock and second class, not a three-hour trip."
+        },
+        "example": {
+          "text": "Öğleden sonra üçteki tren için ikinci sınıf bilet istiyorum.",
+          "translation": {
+            "fa": "برای قطار ساعت سهٔ بعدازظهر بلیت درجه‌دو می‌خواهم.",
+            "en": "I would like a second-class ticket for the three o'clock afternoon train."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "مسافر کدام قطار و کلاس را انتخاب می‌کند؟",
+          "en": "Which train and class does the passenger choose?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "سه‌ساعته، درجه‌یک",
+              "en": "A three-hour trip, first class"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "سهٔ بعدازظهر، درجه‌دو",
+              "en": "Three in the afternoon, second class"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "شش صبح، درجه‌دو",
+              "en": "Six in the morning, second class"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "üçteki قطارِ ساعت سه است؛ انتخاب درجه‌دو صریح است.",
+          "en": "üçteki means the three o'clock train, and second class is explicit."
+        },
+        "evidenceTurnIds": [
+          "t01",
+          "t09",
+          "t10",
+          "t11",
+          "t12"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "زمان‌های حرکت اعلام‌شده چیست؟",
+          "en": "Which departure times are stated?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "ده صبح، چهار بعدازظهر و نیمه‌شب",
+              "en": "Ten morning, four afternoon, and midnight"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "فقط سه صبح",
+              "en": "Only three in the morning"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "ده‌ونیم صبح، سهٔ بعدازظهر و شش عصر",
+              "en": "Ten thirty morning, three afternoon, and six evening"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "سه زمان با صبح، بعدازظهر و عصر مشخص می‌شوند.",
+          "en": "The three times are qualified by morning, afternoon, and evening."
+        },
+        "evidenceTurnIds": [
+          "t02",
+          "t03",
+          "t04"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "سفر سریع‌السیر تا ازمیر چقدر طول می‌کشد؟",
+          "en": "How long is the express journey to Izmir?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "حدود چهار ساعت",
+              "en": "About four hours"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "دقیقاً سه ساعت",
+              "en": "Exactly three hours"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "دوازده دقیقه",
+              "en": "Twelve minutes"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "dört saat مدت است؛ سه، ساعت حرکتِ انتخابی است.",
+          "en": "dört saat is duration; three is the selected departure time."
+        },
+        "evidenceTurnIds": [
+          "t05",
+          "t06"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "وضعیت صندلی چیست؟",
+          "en": "What is the seating arrangement?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "هر صندلی دلخواه بدون شماره",
+              "en": "Any unnumbered seat at will"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "شماره‌دار؛ صندلی موجود هنگام خرید انتخاب می‌شود",
+              "en": "Numbered; an available seat is selected during purchase"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "همه ایستاده سفر می‌کنند",
+              "en": "Everyone stands"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "انتخاب صندلی هنوز گام بعدی است؛ شمارهٔ خاصی داده نشده است.",
+          "en": "Seat selection is still the next step; no specific seat number is given."
+        },
+        "evidenceTurnIds": [
+          "t07",
+          "t08",
+          "t12"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "قیمت انتخابی و وضعیت صدور چیست؟",
+          "en": "What is the selected fare and issuing status?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "دوازده یورو؛ همهٔ مراحل و پرداخت تأیید شده",
+              "en": "Twelve euros; all steps and payment confirmed"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "چهار یورو؛ قطار رسیده است",
+              "en": "Four euros; train arrived"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "هشت یورو؛ بلیت در حال آماده‌سازی و انتخاب صندلی باقی است",
+              "en": "Eight euros; ticket being prepared with seat selection still pending"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "درجه‌دو هشت یوروست؛ hazırlıyorum آماده‌سازی است، نه تأیید پرداخت و صدور کامل.",
+          "en": "Second class costs eight euros; hazırlıyorum is preparation, not confirmed payment and completed issuance."
+        },
+        "evidenceTurnIds": [
+          "t09",
+          "t10",
+          "t11",
+          "t12"
+        ]
+      }
+    ]
+  }
+}

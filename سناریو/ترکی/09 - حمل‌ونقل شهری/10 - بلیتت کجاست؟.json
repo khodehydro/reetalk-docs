@@ -1,0 +1,3047 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "tr-t09-s10",
+  "categoryId": "city-transport",
+  "targetLanguage": "tr",
+  "locale": "tr-TR",
+  "level": "B1",
+  "title": {
+    "fa": "بلیتت کجاست؟",
+    "en": "Where Is Your Ticket?"
+  },
+  "objective": {
+    "fa": "چاپ مجدد بلیت را با بررسی رزرو پیگیری و آماده‌شدن بلیت را از سوارشدن قطار جدا کن.",
+    "en": "Request a ticket reprint with booking verification; distinguish a ready ticket from boarding."
+  },
+  "speakers": [
+    {
+      "id": "hossein",
+      "name": "Hossein",
+      "gender": "man"
+    },
+    {
+      "id": "agent",
+      "name": "Agent",
+      "gender": "woman"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "hossein",
+      "text": "Biletimi bulamıyorum, trenim yakında kalkacak.",
+      "translation": {
+        "fa": "بلیت را پیدا نمی‌کنم؛ قطارم به‌زودی حرکت می‌کند.",
+        "en": "I cannot find my ticket; my train leaves soon."
+      },
+      "tokens": [
+        {
+          "surface": "Biletimi",
+          "gloss": {
+            "fa": "بلیتم را",
+            "en": "my ticket (object)"
+          }
+        },
+        {
+          "surface": "bulamıyorum,",
+          "gloss": {
+            "fa": "پیدا نمی‌کنم؛ نمی‌توانم پیدا کنم",
+            "en": "I cannot find"
+          }
+        },
+        {
+          "surface": "trenim",
+          "gloss": {
+            "fa": "قطارم",
+            "en": "my train"
+          }
+        },
+        {
+          "surface": "yakında",
+          "gloss": {
+            "fa": "به‌زودی",
+            "en": "soon"
+          }
+        },
+        {
+          "surface": "kalkacak.",
+          "gloss": {
+            "fa": "حرکت خواهد کرد",
+            "en": "will depart"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "agent",
+      "text": "Kimliğinizle rezervasyon kaydınızı kontrol edelim, yeniden basım mümkün mü bakalım.",
+      "translation": {
+        "fa": "با مدرک هویت، سابقهٔ رزروتان را بررسی کنیم و ببینیم چاپ مجدد ممکن است یا نه.",
+        "en": "Let us check the booking record with your ID and see whether reprinting is possible."
+      },
+      "tokens": [
+        {
+          "surface": "Kimliğinizle",
+          "gloss": {
+            "fa": "با مدرک هویتتان",
+            "en": "with your ID"
+          }
+        },
+        {
+          "surface": "rezervasyon",
+          "gloss": {
+            "fa": "رزرو",
+            "en": "reservation"
+          }
+        },
+        {
+          "surface": "kaydınızı",
+          "gloss": {
+            "fa": "سابقهٔ شما را",
+            "en": "your record (polite, object)"
+          }
+        },
+        {
+          "surface": "kontrol",
+          "gloss": {
+            "fa": "بررسی؛ همراه etmek",
+            "en": "checking (with etmek)"
+          }
+        },
+        {
+          "surface": "edelim,",
+          "gloss": {
+            "fa": "بکنیم؛ با kontrol: بررسی کنیم",
+            "en": "let us do; with kontrol: let us check"
+          }
+        },
+        {
+          "surface": "yeniden",
+          "gloss": {
+            "fa": "دوباره",
+            "en": "again; re-"
+          }
+        },
+        {
+          "surface": "basım",
+          "gloss": {
+            "fa": "چاپ",
+            "en": "printing"
+          }
+        },
+        {
+          "surface": "mümkün",
+          "gloss": {
+            "fa": "ممکن",
+            "en": "possible"
+          }
+        },
+        {
+          "surface": "mü",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        },
+        {
+          "surface": "bakalım.",
+          "gloss": {
+            "fa": "نگاه کنیم",
+            "en": "let us look"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "hossein",
+      "text": "Pasaportum burada, yeniden basım için ücret var mı?",
+      "translation": {
+        "fa": "گذرنامه‌ام اینجاست؛ چاپ مجدد هزینه دارد؟",
+        "en": "Here is my passport; is there a reprint fee?"
+      },
+      "tokens": [
+        {
+          "surface": "Pasaportum",
+          "gloss": {
+            "fa": "گذرنامه‌ام",
+            "en": "my passport"
+          }
+        },
+        {
+          "surface": "burada,",
+          "gloss": {
+            "fa": "اینجا",
+            "en": "here"
+          }
+        },
+        {
+          "surface": "yeniden",
+          "gloss": {
+            "fa": "دوباره",
+            "en": "again; re-"
+          }
+        },
+        {
+          "surface": "basım",
+          "gloss": {
+            "fa": "چاپ",
+            "en": "printing"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "ücret",
+          "gloss": {
+            "fa": "هزینه؛ دستمزد",
+            "en": "charge; fee"
+          }
+        },
+        {
+          "surface": "var",
+          "gloss": {
+            "fa": "وجود دارد؛ در پرسش هزینه",
+            "en": "there is (asking about a fee)"
+          }
+        },
+        {
+          "surface": "mı?",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "agent",
+      "text": "Kaydı buldum, bu biletin yeniden basımı ücretsiz, yeni yolculuk satın almıyorsunuz.",
+      "translation": {
+        "fa": "سابقه را پیدا کردم؛ چاپ مجدد این بلیت رایگان است؛ سفر تازه‌ای نمی‌خرید.",
+        "en": "I found the record; reprinting this ticket is free; you are not buying a new journey."
+      },
+      "tokens": [
+        {
+          "surface": "Kaydı",
+          "gloss": {
+            "fa": "سابقه را",
+            "en": "the record (object)"
+          }
+        },
+        {
+          "surface": "buldum,",
+          "gloss": {
+            "fa": "پیدا کردم",
+            "en": "I found"
+          }
+        },
+        {
+          "surface": "bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "biletin",
+          "gloss": {
+            "fa": "بلیتِ؛ از بلیت",
+            "en": "of the ticket"
+          }
+        },
+        {
+          "surface": "yeniden",
+          "gloss": {
+            "fa": "دوباره",
+            "en": "again; re-"
+          }
+        },
+        {
+          "surface": "basımı",
+          "gloss": {
+            "fa": "چاپ آن؛ جزء ترکیب",
+            "en": "printing (compound form)"
+          }
+        },
+        {
+          "surface": "ücretsiz,",
+          "gloss": {
+            "fa": "رایگان",
+            "en": "free of charge"
+          }
+        },
+        {
+          "surface": "yeni",
+          "gloss": {
+            "fa": "جدید",
+            "en": "new"
+          }
+        },
+        {
+          "surface": "yolculuk",
+          "gloss": {
+            "fa": "سفر",
+            "en": "journey"
+          }
+        },
+        {
+          "surface": "satın",
+          "gloss": {
+            "fa": "جزء ترکیب خریدن با almak",
+            "en": "part of satın almak: buy"
+          }
+        },
+        {
+          "surface": "almıyorsunuz.",
+          "gloss": {
+            "fa": "نمی‌خرید",
+            "en": "you are not buying"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "hossein",
+      "text": "Rahatladım, basılması ne kadar sürer?",
+      "translation": {
+        "fa": "خیالم راحت شد؛ چاپش چقدر طول می‌کشد؟",
+        "en": "That is a relief; how long will printing take?"
+      },
+      "tokens": [
+        {
+          "surface": "Rahatladım,",
+          "gloss": {
+            "fa": "خیالم راحت شد",
+            "en": "I feel relieved"
+          }
+        },
+        {
+          "surface": "basılması",
+          "gloss": {
+            "fa": "چاپ‌شدن آن",
+            "en": "its being printed"
+          }
+        },
+        {
+          "surface": "ne",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "kadar",
+          "gloss": {
+            "fa": "تا؛ در ne kadar: چقدر",
+            "en": "up to; with ne: how much or how long"
+          }
+        },
+        {
+          "surface": "sürer?",
+          "gloss": {
+            "fa": "طول می‌کشد",
+            "en": "takes (time)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "agent",
+      "text": "Yaklaşık bir dakika, lütfen gişenin yanında bekleyin.",
+      "translation": {
+        "fa": "حدود یک دقیقه؛ لطفاً کنار باجه منتظر بمانید.",
+        "en": "About a minute; please wait beside the counter."
+      },
+      "tokens": [
+        {
+          "surface": "Yaklaşık",
+          "gloss": {
+            "fa": "حدود",
+            "en": "approximately"
+          }
+        },
+        {
+          "surface": "bir",
+          "gloss": {
+            "fa": "یک",
+            "en": "a; one"
+          }
+        },
+        {
+          "surface": "dakika,",
+          "gloss": {
+            "fa": "دقیقه",
+            "en": "minute"
+          }
+        },
+        {
+          "surface": "lütfen",
+          "gloss": {
+            "fa": "لطفاً",
+            "en": "please"
+          }
+        },
+        {
+          "surface": "gişenin",
+          "gloss": {
+            "fa": "باجهٔ؛ از باجه",
+            "en": "of the counter"
+          }
+        },
+        {
+          "surface": "yanında",
+          "gloss": {
+            "fa": "کنارِ؛ همراهِ",
+            "en": "alongside; with"
+          }
+        },
+        {
+          "surface": "bekleyin.",
+          "gloss": {
+            "fa": "منتظر بمانید",
+            "en": "wait (polite imperative)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "hossein",
+      "text": "Tren beş dakika sonra kalkıyor, umarım yetişirim.",
+      "translation": {
+        "fa": "قطار پنج دقیقهٔ دیگر حرکت می‌کند؛ امیدوارم برسم.",
+        "en": "The train leaves in five minutes; I hope I make it."
+      },
+      "tokens": [
+        {
+          "surface": "Tren",
+          "gloss": {
+            "fa": "قطار",
+            "en": "train"
+          }
+        },
+        {
+          "surface": "beş",
+          "gloss": {
+            "fa": "پنج",
+            "en": "five"
+          }
+        },
+        {
+          "surface": "dakika",
+          "gloss": {
+            "fa": "دقیقه",
+            "en": "minute"
+          }
+        },
+        {
+          "surface": "sonra",
+          "gloss": {
+            "fa": "پس از؛ سپس",
+            "en": "after; then"
+          }
+        },
+        {
+          "surface": "kalkıyor,",
+          "gloss": {
+            "fa": "حرکت می‌کند",
+            "en": "departs"
+          }
+        },
+        {
+          "surface": "umarım",
+          "gloss": {
+            "fa": "امیدوارم",
+            "en": "I hope"
+          }
+        },
+        {
+          "surface": "yetişirim.",
+          "gloss": {
+            "fa": "می‌رسم؛ به‌موقع می‌رسم",
+            "en": "I will make it"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "agent",
+      "text": "Biletiniz hazır, kapı solunuzda, yetişmeniz kapının kapanış saatine bağlı.",
+      "translation": {
+        "fa": "بلیتتان آماده است؛ دروازه سمت چپ شماست؛ رسیدن به زمان بسته‌شدن دروازه بستگی دارد.",
+        "en": "Your ticket is ready; the gate is on your left; making it depends on the gate closing time."
+      },
+      "tokens": [
+        {
+          "surface": "Biletiniz",
+          "gloss": {
+            "fa": "بلیتتان",
+            "en": "your ticket"
+          }
+        },
+        {
+          "surface": "hazır,",
+          "gloss": {
+            "fa": "آماده",
+            "en": "ready"
+          }
+        },
+        {
+          "surface": "kapı",
+          "gloss": {
+            "fa": "در؛ دروازهٔ سوارشدن",
+            "en": "gate; door"
+          }
+        },
+        {
+          "surface": "solunuzda,",
+          "gloss": {
+            "fa": "سمت چپ شما",
+            "en": "on your left"
+          }
+        },
+        {
+          "surface": "yetişmeniz",
+          "gloss": {
+            "fa": "رسیدن شما",
+            "en": "your making it"
+          }
+        },
+        {
+          "surface": "kapının",
+          "gloss": {
+            "fa": "دروازهٔ؛ از دروازه",
+            "en": "of the gate"
+          }
+        },
+        {
+          "surface": "kapanış",
+          "gloss": {
+            "fa": "بسته‌شدن",
+            "en": "closing"
+          }
+        },
+        {
+          "surface": "saatine",
+          "gloss": {
+            "fa": "به زمان آن؛ وابسته به آن",
+            "en": "on its time"
+          }
+        },
+        {
+          "surface": "bağlı.",
+          "gloss": {
+            "fa": "وابسته است؛ بستگی دارد",
+            "en": "depends on"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "hossein",
+      "text": "Teşekkürler, güvenli şekilde kapıya gideceğim.",
+      "translation": {
+        "fa": "ممنون؛ با رعایت ایمنی به دروازه می‌روم.",
+        "en": "Thank you; I will go to the gate safely."
+      },
+      "tokens": [
+        {
+          "surface": "Teşekkürler,",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        },
+        {
+          "surface": "güvenli",
+          "gloss": {
+            "fa": "امن",
+            "en": "safe"
+          }
+        },
+        {
+          "surface": "şekilde",
+          "gloss": {
+            "fa": "به روش؛ به نحو",
+            "en": "in a way"
+          }
+        },
+        {
+          "surface": "kapıya",
+          "gloss": {
+            "fa": "به دروازه",
+            "en": "to the gate"
+          }
+        },
+        {
+          "surface": "gideceğim.",
+          "gloss": {
+            "fa": "خواهم رفت",
+            "en": "I will go"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "agent",
+      "text": "Dijital kopya bu seferde kabul ediliyorsa telefonunuzda da saklayabilirsiniz.",
+      "translation": {
+        "fa": "اگر نسخهٔ دیجیتال در این سرویس پذیرفته است، می‌توانید در تلفن هم نگه دارید.",
+        "en": "If a digital copy is accepted on this service, you can keep it on your phone too."
+      },
+      "tokens": [
+        {
+          "surface": "Dijital",
+          "gloss": {
+            "fa": "دیجیتال",
+            "en": "digital"
+          }
+        },
+        {
+          "surface": "kopya",
+          "gloss": {
+            "fa": "نسخه",
+            "en": "copy"
+          }
+        },
+        {
+          "surface": "bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "seferde",
+          "gloss": {
+            "fa": "در این سرویس؛ در این سفر برنامه‌ای",
+            "en": "on this service; scheduled journey"
+          }
+        },
+        {
+          "surface": "kabul",
+          "gloss": {
+            "fa": "پذیرش؛ همراه etmek",
+            "en": "acceptance (with etmek)"
+          }
+        },
+        {
+          "surface": "ediliyorsa",
+          "gloss": {
+            "fa": "اگر می‌شود؛ با kabul: اگر پذیرفته می‌شود",
+            "en": "if it is done; with kabul: if accepted"
+          }
+        },
+        {
+          "surface": "telefonunuzda",
+          "gloss": {
+            "fa": "در تلفن شما",
+            "en": "on your phone"
+          }
+        },
+        {
+          "surface": "da",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "saklayabilirsiniz.",
+          "gloss": {
+            "fa": "می‌توانید نگه دارید",
+            "en": "you can keep"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "speakerId": "hossein",
+      "text": "İyi fikir, kabul koşullarını kontrol edeceğim.",
+      "translation": {
+        "fa": "فکر خوبی است؛ شرایط پذیرش را بررسی می‌کنم.",
+        "en": "Good idea; I will check the acceptance conditions."
+      },
+      "tokens": [
+        {
+          "surface": "İyi",
+          "gloss": {
+            "fa": "خوب",
+            "en": "good"
+          }
+        },
+        {
+          "surface": "fikir,",
+          "gloss": {
+            "fa": "فکر؛ ایده",
+            "en": "idea"
+          }
+        },
+        {
+          "surface": "kabul",
+          "gloss": {
+            "fa": "پذیرش؛ همراه etmek",
+            "en": "acceptance (with etmek)"
+          }
+        },
+        {
+          "surface": "koşullarını",
+          "gloss": {
+            "fa": "شرایطش را",
+            "en": "its terms (object)"
+          }
+        },
+        {
+          "surface": "kontrol",
+          "gloss": {
+            "fa": "بررسی؛ همراه etmek",
+            "en": "checking (with etmek)"
+          }
+        },
+        {
+          "surface": "edeceğim.",
+          "gloss": {
+            "fa": "خواهم کرد؛ با kontrol: بررسی خواهم کرد",
+            "en": "I will do; with kontrol: I will check"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "speakerId": "agent",
+      "text": "İyi yolculuklar, yön tabelalarını takip edin.",
+      "translation": {
+        "fa": "سفر خوبی داشته باشید؛ تابلوهای مسیر را دنبال کنید.",
+        "en": "Have a good journey; follow the direction signs."
+      },
+      "tokens": [
+        {
+          "surface": "İyi",
+          "gloss": {
+            "fa": "خوب",
+            "en": "good"
+          }
+        },
+        {
+          "surface": "yolculuklar,",
+          "gloss": {
+            "fa": "سفرها",
+            "en": "journeys"
+          }
+        },
+        {
+          "surface": "yön",
+          "gloss": {
+            "fa": "جهت",
+            "en": "direction"
+          }
+        },
+        {
+          "surface": "tabelalarını",
+          "gloss": {
+            "fa": "تابلوهای آن را",
+            "en": "its signs (object)"
+          }
+        },
+        {
+          "surface": "takip",
+          "gloss": {
+            "fa": "دنبال‌کردن؛ با etmek",
+            "en": "following (with etmek)"
+          }
+        },
+        {
+          "surface": "edin.",
+          "gloss": {
+            "fa": "بکنید؛ با takip: دنبال کنید",
+            "en": "do; with takip: follow"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "biletimi",
+        "pronunciation": {
+          "faReading": "بایلاِتایمای",
+          "ipa": "/biletimi/"
+        },
+        "meaning": {
+          "fa": "بلیتم را",
+          "en": "my ticket (object)"
+        },
+        "example": {
+          "text": "Biletimi bulamıyorum, trenim yakında kalkacak.",
+          "translation": {
+            "fa": "بلیت را پیدا نمی‌کنم؛ قطارم به‌زودی حرکت می‌کند.",
+            "en": "I cannot find my ticket; my train leaves soon."
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "bulamıyorum",
+        "pronunciation": {
+          "faReading": "بولاماِیُروم",
+          "ipa": "/bulamɯjoɾum/"
+        },
+        "meaning": {
+          "fa": "پیدا نمی‌کنم؛ نمی‌توانم پیدا کنم",
+          "en": "I cannot find"
+        },
+        "example": {
+          "text": "Biletimi bulamıyorum, trenim yakında kalkacak.",
+          "translation": {
+            "fa": "بلیت را پیدا نمی‌کنم؛ قطارم به‌زودی حرکت می‌کند.",
+            "en": "I cannot find my ticket; my train leaves soon."
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "trenim",
+        "pronunciation": {
+          "faReading": "تراِنایم",
+          "ipa": "/tɾenim/"
+        },
+        "meaning": {
+          "fa": "قطارم",
+          "en": "my train"
+        },
+        "example": {
+          "text": "Biletimi bulamıyorum, trenim yakında kalkacak.",
+          "translation": {
+            "fa": "بلیت را پیدا نمی‌کنم؛ قطارم به‌زودی حرکت می‌کند.",
+            "en": "I cannot find my ticket; my train leaves soon."
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "yakında",
+        "pronunciation": {
+          "faReading": "یآکاِندآ",
+          "ipa": "/jakɯnda/"
+        },
+        "meaning": {
+          "fa": "به‌زودی",
+          "en": "soon"
+        },
+        "example": {
+          "text": "Biletimi bulamıyorum, trenim yakında kalkacak.",
+          "translation": {
+            "fa": "بلیت را پیدا نمی‌کنم؛ قطارم به‌زودی حرکت می‌کند.",
+            "en": "I cannot find my ticket; my train leaves soon."
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "kalkacak",
+        "pronunciation": {
+          "faReading": "کآلکآجآک",
+          "ipa": "/kalkadʒak/"
+        },
+        "meaning": {
+          "fa": "حرکت خواهد کرد",
+          "en": "will depart"
+        },
+        "example": {
+          "text": "Biletimi bulamıyorum, trenim yakında kalkacak.",
+          "translation": {
+            "fa": "بلیت را پیدا نمی‌کنم؛ قطارم به‌زودی حرکت می‌کند.",
+            "en": "I cannot find my ticket; my train leaves soon."
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "kimliğinizle",
+        "pronunciation": {
+          "faReading": "کایملایاینایزلاِ",
+          "ipa": "/kimliːnizle/"
+        },
+        "meaning": {
+          "fa": "با مدرک هویتتان",
+          "en": "with your ID"
+        },
+        "example": {
+          "text": "Kimliğinizle rezervasyon kaydınızı kontrol edelim, yeniden basım mümkün mü bakalım.",
+          "translation": {
+            "fa": "با مدرک هویت، سابقهٔ رزروتان را بررسی کنیم و ببینیم چاپ مجدد ممکن است یا نه.",
+            "en": "Let us check the booking record with your ID and see whether reprinting is possible."
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "rezervasyon",
+        "pronunciation": {
+          "faReading": "رِزِرواسیُن",
+          "ipa": "/ɾezeɾvasjon/"
+        },
+        "meaning": {
+          "fa": "رزرو",
+          "en": "reservation"
+        },
+        "example": {
+          "text": "Kimliğinizle rezervasyon kaydınızı kontrol edelim, yeniden basım mümkün mü bakalım.",
+          "translation": {
+            "fa": "با مدرک هویت، سابقهٔ رزروتان را بررسی کنیم و ببینیم چاپ مجدد ممکن است یا نه.",
+            "en": "Let us check the booking record with your ID and see whether reprinting is possible."
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "kaydınızı",
+        "pronunciation": {
+          "faReading": "کآیداِناِزاِ",
+          "ipa": "/kajdɯnɯzɯ/"
+        },
+        "meaning": {
+          "fa": "سابقهٔ شما را",
+          "en": "your record (polite, object)"
+        },
+        "example": {
+          "text": "Kimliğinizle rezervasyon kaydınızı kontrol edelim, yeniden basım mümkün mü bakalım.",
+          "translation": {
+            "fa": "با مدرک هویت، سابقهٔ رزروتان را بررسی کنیم و ببینیم چاپ مجدد ممکن است یا نه.",
+            "en": "Let us check the booking record with your ID and see whether reprinting is possible."
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "kontrol",
+        "pronunciation": {
+          "faReading": "کُنترُل",
+          "ipa": "/kontɾol/"
+        },
+        "meaning": {
+          "fa": "بررسی؛ همراه etmek",
+          "en": "checking (with etmek)"
+        },
+        "example": {
+          "text": "Kimliğinizle rezervasyon kaydınızı kontrol edelim, yeniden basım mümkün mü bakalım.",
+          "translation": {
+            "fa": "با مدرک هویت، سابقهٔ رزروتان را بررسی کنیم و ببینیم چاپ مجدد ممکن است یا نه.",
+            "en": "Let us check the booking record with your ID and see whether reprinting is possible."
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "edelim",
+        "pronunciation": {
+          "faReading": "اِدِلیم",
+          "ipa": "/edelim/"
+        },
+        "meaning": {
+          "fa": "بکنیم؛ با kontrol: بررسی کنیم",
+          "en": "let us do; with kontrol: let us check"
+        },
+        "example": {
+          "text": "Kimliğinizle rezervasyon kaydınızı kontrol edelim, yeniden basım mümkün mü bakalım.",
+          "translation": {
+            "fa": "با مدرک هویت، سابقهٔ رزروتان را بررسی کنیم و ببینیم چاپ مجدد ممکن است یا نه.",
+            "en": "Let us check the booking record with your ID and see whether reprinting is possible."
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "yeniden",
+        "pronunciation": {
+          "faReading": "یِنیدِن",
+          "ipa": "/jeniden/"
+        },
+        "meaning": {
+          "fa": "دوباره",
+          "en": "again; re-"
+        },
+        "example": {
+          "text": "Kimliğinizle rezervasyon kaydınızı kontrol edelim, yeniden basım mümkün mü bakalım.",
+          "translation": {
+            "fa": "با مدرک هویت، سابقهٔ رزروتان را بررسی کنیم و ببینیم چاپ مجدد ممکن است یا نه.",
+            "en": "Let us check the booking record with your ID and see whether reprinting is possible."
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "basım",
+        "pronunciation": {
+          "faReading": "بآساِم",
+          "ipa": "/basɯm/"
+        },
+        "meaning": {
+          "fa": "چاپ",
+          "en": "printing"
+        },
+        "example": {
+          "text": "Kimliğinizle rezervasyon kaydınızı kontrol edelim, yeniden basım mümkün mü bakalım.",
+          "translation": {
+            "fa": "با مدرک هویت، سابقهٔ رزروتان را بررسی کنیم و ببینیم چاپ مجدد ممکن است یا نه.",
+            "en": "Let us check the booking record with your ID and see whether reprinting is possible."
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "mümkün",
+        "pronunciation": {
+          "faReading": "موْمکوْن",
+          "ipa": "/mymkyn/"
+        },
+        "meaning": {
+          "fa": "ممکن",
+          "en": "possible"
+        },
+        "example": {
+          "text": "Kimliğinizle rezervasyon kaydınızı kontrol edelim, yeniden basım mümkün mü bakalım.",
+          "translation": {
+            "fa": "با مدرک هویت، سابقهٔ رزروتان را بررسی کنیم و ببینیم چاپ مجدد ممکن است یا نه.",
+            "en": "Let us check the booking record with your ID and see whether reprinting is possible."
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "mü",
+        "pronunciation": {
+          "faReading": "موْ",
+          "ipa": "/my/"
+        },
+        "meaning": {
+          "fa": "آیا؛ جزء پرسشی",
+          "en": "question particle"
+        },
+        "example": {
+          "text": "Kimliğinizle rezervasyon kaydınızı kontrol edelim, yeniden basım mümkün mü bakalım.",
+          "translation": {
+            "fa": "با مدرک هویت، سابقهٔ رزروتان را بررسی کنیم و ببینیم چاپ مجدد ممکن است یا نه.",
+            "en": "Let us check the booking record with your ID and see whether reprinting is possible."
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "bakalım",
+        "pronunciation": {
+          "faReading": "باکالاِم",
+          "ipa": "/bakalɯm/"
+        },
+        "meaning": {
+          "fa": "نگاه کنیم",
+          "en": "let us look"
+        },
+        "example": {
+          "text": "Kimliğinizle rezervasyon kaydınızı kontrol edelim, yeniden basım mümkün mü bakalım.",
+          "translation": {
+            "fa": "با مدرک هویت، سابقهٔ رزروتان را بررسی کنیم و ببینیم چاپ مجدد ممکن است یا نه.",
+            "en": "Let us check the booking record with your ID and see whether reprinting is possible."
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "pasaportum",
+        "pronunciation": {
+          "faReading": "پآسآپاُرتاوم",
+          "ipa": "/pasapoɾtum/"
+        },
+        "meaning": {
+          "fa": "گذرنامه‌ام",
+          "en": "my passport"
+        },
+        "example": {
+          "text": "Pasaportum burada, yeniden basım için ücret var mı?",
+          "translation": {
+            "fa": "گذرنامه‌ام اینجاست؛ چاپ مجدد هزینه دارد؟",
+            "en": "Here is my passport; is there a reprint fee?"
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "burada",
+        "pronunciation": {
+          "faReading": "بورادا",
+          "ipa": "/buɾada/"
+        },
+        "meaning": {
+          "fa": "اینجا",
+          "en": "here"
+        },
+        "example": {
+          "text": "Pasaportum burada, yeniden basım için ücret var mı?",
+          "translation": {
+            "fa": "گذرنامه‌ام اینجاست؛ چاپ مجدد هزینه دارد؟",
+            "en": "Here is my passport; is there a reprint fee?"
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "için",
+        "pronunciation": {
+          "faReading": "یچین",
+          "ipa": "/itʃin/"
+        },
+        "meaning": {
+          "fa": "برای؛ به‌خاطر",
+          "en": "for; because of"
+        },
+        "example": {
+          "text": "Pasaportum burada, yeniden basım için ücret var mı?",
+          "translation": {
+            "fa": "گذرنامه‌ام اینجاست؛ چاپ مجدد هزینه دارد؟",
+            "en": "Here is my passport; is there a reprint fee?"
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "ücret",
+        "pronunciation": {
+          "faReading": "وْجرِت",
+          "ipa": "/ydʒɾet/"
+        },
+        "meaning": {
+          "fa": "هزینه؛ دستمزد",
+          "en": "charge; fee"
+        },
+        "example": {
+          "text": "Pasaportum burada, yeniden basım için ücret var mı?",
+          "translation": {
+            "fa": "گذرنامه‌ام اینجاست؛ چاپ مجدد هزینه دارد؟",
+            "en": "Here is my passport; is there a reprint fee?"
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "var",
+        "pronunciation": {
+          "faReading": "وار",
+          "ipa": "/vaɾ/"
+        },
+        "meaning": {
+          "fa": "وجود دارد؛ در پرسش هزینه",
+          "en": "there is (asking about a fee)"
+        },
+        "example": {
+          "text": "Pasaportum burada, yeniden basım için ücret var mı?",
+          "translation": {
+            "fa": "گذرنامه‌ام اینجاست؛ چاپ مجدد هزینه دارد؟",
+            "en": "Here is my passport; is there a reprint fee?"
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "mı",
+        "pronunciation": {
+          "faReading": "ماِ",
+          "ipa": "/mɯ/"
+        },
+        "meaning": {
+          "fa": "آیا؛ جزء پرسشی",
+          "en": "question particle"
+        },
+        "example": {
+          "text": "Pasaportum burada, yeniden basım için ücret var mı?",
+          "translation": {
+            "fa": "گذرنامه‌ام اینجاست؛ چاپ مجدد هزینه دارد؟",
+            "en": "Here is my passport; is there a reprint fee?"
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "kaydı",
+        "pronunciation": {
+          "faReading": "کایداِ",
+          "ipa": "/kajdɯ/"
+        },
+        "meaning": {
+          "fa": "سابقه را",
+          "en": "the record (object)"
+        },
+        "example": {
+          "text": "Kaydı buldum, bu biletin yeniden basımı ücretsiz, yeni yolculuk satın almıyorsunuz.",
+          "translation": {
+            "fa": "سابقه را پیدا کردم؛ چاپ مجدد این بلیت رایگان است؛ سفر تازه‌ای نمی‌خرید.",
+            "en": "I found the record; reprinting this ticket is free; you are not buying a new journey."
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "buldum",
+        "pronunciation": {
+          "faReading": "باولداوم",
+          "ipa": "/buldum/"
+        },
+        "meaning": {
+          "fa": "پیدا کردم",
+          "en": "I found"
+        },
+        "example": {
+          "text": "Kaydı buldum, bu biletin yeniden basımı ücretsiz, yeni yolculuk satın almıyorsunuz.",
+          "translation": {
+            "fa": "سابقه را پیدا کردم؛ چاپ مجدد این بلیت رایگان است؛ سفر تازه‌ای نمی‌خرید.",
+            "en": "I found the record; reprinting this ticket is free; you are not buying a new journey."
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "bu",
+        "pronunciation": {
+          "faReading": "بو",
+          "ipa": "/bu/"
+        },
+        "meaning": {
+          "fa": "این",
+          "en": "this"
+        },
+        "example": {
+          "text": "Kaydı buldum, bu biletin yeniden basımı ücretsiz, yeni yolculuk satın almıyorsunuz.",
+          "translation": {
+            "fa": "سابقه را پیدا کردم؛ چاپ مجدد این بلیت رایگان است؛ سفر تازه‌ای نمی‌خرید.",
+            "en": "I found the record; reprinting this ticket is free; you are not buying a new journey."
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "biletin",
+        "pronunciation": {
+          "faReading": "بایلاِتاین",
+          "ipa": "/biletin/"
+        },
+        "meaning": {
+          "fa": "بلیتِ؛ از بلیت",
+          "en": "of the ticket"
+        },
+        "example": {
+          "text": "Kaydı buldum, bu biletin yeniden basımı ücretsiz, yeni yolculuk satın almıyorsunuz.",
+          "translation": {
+            "fa": "سابقه را پیدا کردم؛ چاپ مجدد این بلیت رایگان است؛ سفر تازه‌ای نمی‌خرید.",
+            "en": "I found the record; reprinting this ticket is free; you are not buying a new journey."
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "basımı",
+        "pronunciation": {
+          "faReading": "بآساِماِ",
+          "ipa": "/basɯmɯ/"
+        },
+        "meaning": {
+          "fa": "چاپ آن؛ جزء ترکیب",
+          "en": "printing (compound form)"
+        },
+        "example": {
+          "text": "Kaydı buldum, bu biletin yeniden basımı ücretsiz, yeni yolculuk satın almıyorsunuz.",
+          "translation": {
+            "fa": "سابقه را پیدا کردم؛ چاپ مجدد این بلیت رایگان است؛ سفر تازه‌ای نمی‌خرید.",
+            "en": "I found the record; reprinting this ticket is free; you are not buying a new journey."
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "ücretsiz",
+        "pronunciation": {
+          "faReading": "وْجرِتسیز",
+          "ipa": "/ydʒɾetsiz/"
+        },
+        "meaning": {
+          "fa": "رایگان",
+          "en": "free of charge"
+        },
+        "example": {
+          "text": "Kaydı buldum, bu biletin yeniden basımı ücretsiz, yeni yolculuk satın almıyorsunuz.",
+          "translation": {
+            "fa": "سابقه را پیدا کردم؛ چاپ مجدد این بلیت رایگان است؛ سفر تازه‌ای نمی‌خرید.",
+            "en": "I found the record; reprinting this ticket is free; you are not buying a new journey."
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "yeni",
+        "pronunciation": {
+          "faReading": "یِنی",
+          "ipa": "/jeni/"
+        },
+        "meaning": {
+          "fa": "جدید",
+          "en": "new"
+        },
+        "example": {
+          "text": "Kaydı buldum, bu biletin yeniden basımı ücretsiz, yeni yolculuk satın almıyorsunuz.",
+          "translation": {
+            "fa": "سابقه را پیدا کردم؛ چاپ مجدد این بلیت رایگان است؛ سفر تازه‌ای نمی‌خرید.",
+            "en": "I found the record; reprinting this ticket is free; you are not buying a new journey."
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "yolculuk",
+        "pronunciation": {
+          "faReading": "یُلجولوک",
+          "ipa": "/joldʒuluk/"
+        },
+        "meaning": {
+          "fa": "سفر",
+          "en": "journey"
+        },
+        "example": {
+          "text": "Kaydı buldum, bu biletin yeniden basımı ücretsiz, yeni yolculuk satın almıyorsunuz.",
+          "translation": {
+            "fa": "سابقه را پیدا کردم؛ چاپ مجدد این بلیت رایگان است؛ سفر تازه‌ای نمی‌خرید.",
+            "en": "I found the record; reprinting this ticket is free; you are not buying a new journey."
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "satın",
+        "pronunciation": {
+          "faReading": "سآتاِن",
+          "ipa": "/satɯn/"
+        },
+        "meaning": {
+          "fa": "جزء ترکیب خریدن با almak",
+          "en": "part of satın almak: buy"
+        },
+        "example": {
+          "text": "Kaydı buldum, bu biletin yeniden basımı ücretsiz, yeni yolculuk satın almıyorsunuz.",
+          "translation": {
+            "fa": "سابقه را پیدا کردم؛ چاپ مجدد این بلیت رایگان است؛ سفر تازه‌ای نمی‌خرید.",
+            "en": "I found the record; reprinting this ticket is free; you are not buying a new journey."
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "almıyorsunuz",
+        "pronunciation": {
+          "faReading": "آلماِیاُرساوناوز",
+          "ipa": "/almɯjoɾsunuz/"
+        },
+        "meaning": {
+          "fa": "نمی‌خرید",
+          "en": "you are not buying"
+        },
+        "example": {
+          "text": "Kaydı buldum, bu biletin yeniden basımı ücretsiz, yeni yolculuk satın almıyorsunuz.",
+          "translation": {
+            "fa": "سابقه را پیدا کردم؛ چاپ مجدد این بلیت رایگان است؛ سفر تازه‌ای نمی‌خرید.",
+            "en": "I found the record; reprinting this ticket is free; you are not buying a new journey."
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "rahatladım",
+        "pronunciation": {
+          "faReading": "رآهآتلآداِم",
+          "ipa": "/ɾahatladɯm/"
+        },
+        "meaning": {
+          "fa": "خیالم راحت شد",
+          "en": "I feel relieved"
+        },
+        "example": {
+          "text": "Rahatladım, basılması ne kadar sürer?",
+          "translation": {
+            "fa": "خیالم راحت شد؛ چاپش چقدر طول می‌کشد؟",
+            "en": "That is a relief; how long will printing take?"
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "basılması",
+        "pronunciation": {
+          "faReading": "بآساِلمآساِ",
+          "ipa": "/basɯlmasɯ/"
+        },
+        "meaning": {
+          "fa": "چاپ‌شدن آن",
+          "en": "its being printed"
+        },
+        "example": {
+          "text": "Rahatladım, basılması ne kadar sürer?",
+          "translation": {
+            "fa": "خیالم راحت شد؛ چاپش چقدر طول می‌کشد؟",
+            "en": "That is a relief; how long will printing take?"
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "ne",
+        "pronunciation": {
+          "faReading": "نِ",
+          "ipa": "/ne/"
+        },
+        "meaning": {
+          "fa": "چه",
+          "en": "what"
+        },
+        "example": {
+          "text": "Rahatladım, basılması ne kadar sürer?",
+          "translation": {
+            "fa": "خیالم راحت شد؛ چاپش چقدر طول می‌کشد؟",
+            "en": "That is a relief; how long will printing take?"
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "kadar",
+        "pronunciation": {
+          "faReading": "کادار",
+          "ipa": "/kadaɾ/"
+        },
+        "meaning": {
+          "fa": "تا؛ در ne kadar: چقدر",
+          "en": "up to; with ne: how much or how long"
+        },
+        "example": {
+          "text": "Rahatladım, basılması ne kadar sürer?",
+          "translation": {
+            "fa": "خیالم راحت شد؛ چاپش چقدر طول می‌کشد؟",
+            "en": "That is a relief; how long will printing take?"
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "sürer",
+        "pronunciation": {
+          "faReading": "سوْرِر",
+          "ipa": "/syɾeɾ/"
+        },
+        "meaning": {
+          "fa": "طول می‌کشد",
+          "en": "takes (time)"
+        },
+        "example": {
+          "text": "Rahatladım, basılması ne kadar sürer?",
+          "translation": {
+            "fa": "خیالم راحت شد؛ چاپش چقدر طول می‌کشد؟",
+            "en": "That is a relief; how long will printing take?"
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "yaklaşık",
+        "pronunciation": {
+          "faReading": "یاکلاشاِک",
+          "ipa": "/jaklaʃɯk/"
+        },
+        "meaning": {
+          "fa": "حدود",
+          "en": "approximately"
+        },
+        "example": {
+          "text": "Yaklaşık bir dakika, lütfen gişenin yanında bekleyin.",
+          "translation": {
+            "fa": "حدود یک دقیقه؛ لطفاً کنار باجه منتظر بمانید.",
+            "en": "About a minute; please wait beside the counter."
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "bir",
+        "pronunciation": {
+          "faReading": "بیر",
+          "ipa": "/biɾ/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "a; one"
+        },
+        "example": {
+          "text": "Yaklaşık bir dakika, lütfen gişenin yanında bekleyin.",
+          "translation": {
+            "fa": "حدود یک دقیقه؛ لطفاً کنار باجه منتظر بمانید.",
+            "en": "About a minute; please wait beside the counter."
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "dakika",
+        "pronunciation": {
+          "faReading": "داکیکا",
+          "ipa": "/dakika/"
+        },
+        "meaning": {
+          "fa": "دقیقه",
+          "en": "minute"
+        },
+        "example": {
+          "text": "Yaklaşık bir dakika, lütfen gişenin yanında bekleyin.",
+          "translation": {
+            "fa": "حدود یک دقیقه؛ لطفاً کنار باجه منتظر بمانید.",
+            "en": "About a minute; please wait beside the counter."
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "lütfen",
+        "pronunciation": {
+          "faReading": "لوْتفِن",
+          "ipa": "/lytfen/"
+        },
+        "meaning": {
+          "fa": "لطفاً",
+          "en": "please"
+        },
+        "example": {
+          "text": "Yaklaşık bir dakika, lütfen gişenin yanında bekleyin.",
+          "translation": {
+            "fa": "حدود یک دقیقه؛ لطفاً کنار باجه منتظر بمانید.",
+            "en": "About a minute; please wait beside the counter."
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "gişenin",
+        "pronunciation": {
+          "faReading": "گایشاِناین",
+          "ipa": "/ɡiʃenin/"
+        },
+        "meaning": {
+          "fa": "باجهٔ؛ از باجه",
+          "en": "of the counter"
+        },
+        "example": {
+          "text": "Yaklaşık bir dakika, lütfen gişenin yanında bekleyin.",
+          "translation": {
+            "fa": "حدود یک دقیقه؛ لطفاً کنار باجه منتظر بمانید.",
+            "en": "About a minute; please wait beside the counter."
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "yanında",
+        "pronunciation": {
+          "faReading": "یاناِندا",
+          "ipa": "/janɯnda/"
+        },
+        "meaning": {
+          "fa": "کنارِ؛ همراهِ",
+          "en": "alongside; with"
+        },
+        "example": {
+          "text": "Yaklaşık bir dakika, lütfen gişenin yanında bekleyin.",
+          "translation": {
+            "fa": "حدود یک دقیقه؛ لطفاً کنار باجه منتظر بمانید.",
+            "en": "About a minute; please wait beside the counter."
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "bekleyin",
+        "pronunciation": {
+          "faReading": "باِکلاِیاین",
+          "ipa": "/beklejin/"
+        },
+        "meaning": {
+          "fa": "منتظر بمانید",
+          "en": "wait (polite imperative)"
+        },
+        "example": {
+          "text": "Yaklaşık bir dakika, lütfen gişenin yanında bekleyin.",
+          "translation": {
+            "fa": "حدود یک دقیقه؛ لطفاً کنار باجه منتظر بمانید.",
+            "en": "About a minute; please wait beside the counter."
+          }
+        }
+      },
+      {
+        "id": "w044",
+        "text": "tren",
+        "pronunciation": {
+          "faReading": "تراِن",
+          "ipa": "/tɾen/"
+        },
+        "meaning": {
+          "fa": "قطار",
+          "en": "train"
+        },
+        "example": {
+          "text": "Tren beş dakika sonra kalkıyor, umarım yetişirim.",
+          "translation": {
+            "fa": "قطار پنج دقیقهٔ دیگر حرکت می‌کند؛ امیدوارم برسم.",
+            "en": "The train leaves in five minutes; I hope I make it."
+          }
+        }
+      },
+      {
+        "id": "w045",
+        "text": "beş",
+        "pronunciation": {
+          "faReading": "بِش",
+          "ipa": "/beʃ/"
+        },
+        "meaning": {
+          "fa": "پنج",
+          "en": "five"
+        },
+        "example": {
+          "text": "Tren beş dakika sonra kalkıyor, umarım yetişirim.",
+          "translation": {
+            "fa": "قطار پنج دقیقهٔ دیگر حرکت می‌کند؛ امیدوارم برسم.",
+            "en": "The train leaves in five minutes; I hope I make it."
+          }
+        }
+      },
+      {
+        "id": "w046",
+        "text": "sonra",
+        "pronunciation": {
+          "faReading": "سُنرا",
+          "ipa": "/sonɾa/"
+        },
+        "meaning": {
+          "fa": "پس از؛ سپس",
+          "en": "after; then"
+        },
+        "example": {
+          "text": "Tren beş dakika sonra kalkıyor, umarım yetişirim.",
+          "translation": {
+            "fa": "قطار پنج دقیقهٔ دیگر حرکت می‌کند؛ امیدوارم برسم.",
+            "en": "The train leaves in five minutes; I hope I make it."
+          }
+        }
+      },
+      {
+        "id": "w047",
+        "text": "kalkıyor",
+        "pronunciation": {
+          "faReading": "کآلکاِیاُر",
+          "ipa": "/kalkɯjoɾ/"
+        },
+        "meaning": {
+          "fa": "حرکت می‌کند",
+          "en": "departs"
+        },
+        "example": {
+          "text": "Tren beş dakika sonra kalkıyor, umarım yetişirim.",
+          "translation": {
+            "fa": "قطار پنج دقیقهٔ دیگر حرکت می‌کند؛ امیدوارم برسم.",
+            "en": "The train leaves in five minutes; I hope I make it."
+          }
+        }
+      },
+      {
+        "id": "w048",
+        "text": "umarım",
+        "pronunciation": {
+          "faReading": "وماراِم",
+          "ipa": "/umaɾɯm/"
+        },
+        "meaning": {
+          "fa": "امیدوارم",
+          "en": "I hope"
+        },
+        "example": {
+          "text": "Tren beş dakika sonra kalkıyor, umarım yetişirim.",
+          "translation": {
+            "fa": "قطار پنج دقیقهٔ دیگر حرکت می‌کند؛ امیدوارم برسم.",
+            "en": "The train leaves in five minutes; I hope I make it."
+          }
+        }
+      },
+      {
+        "id": "w049",
+        "text": "yetişirim",
+        "pronunciation": {
+          "faReading": "یاِتایشایرایم",
+          "ipa": "/jetiʃiɾim/"
+        },
+        "meaning": {
+          "fa": "می‌رسم؛ به‌موقع می‌رسم",
+          "en": "I will make it"
+        },
+        "example": {
+          "text": "Tren beş dakika sonra kalkıyor, umarım yetişirim.",
+          "translation": {
+            "fa": "قطار پنج دقیقهٔ دیگر حرکت می‌کند؛ امیدوارم برسم.",
+            "en": "The train leaves in five minutes; I hope I make it."
+          }
+        }
+      },
+      {
+        "id": "w050",
+        "text": "biletiniz",
+        "pronunciation": {
+          "faReading": "بایلاِتاینایز",
+          "ipa": "/biletiniz/"
+        },
+        "meaning": {
+          "fa": "بلیتتان",
+          "en": "your ticket"
+        },
+        "example": {
+          "text": "Biletiniz hazır, kapı solunuzda, yetişmeniz kapının kapanış saatine bağlı.",
+          "translation": {
+            "fa": "بلیتتان آماده است؛ دروازه سمت چپ شماست؛ رسیدن به زمان بسته‌شدن دروازه بستگی دارد.",
+            "en": "Your ticket is ready; the gate is on your left; making it depends on the gate closing time."
+          }
+        }
+      },
+      {
+        "id": "w051",
+        "text": "hazır",
+        "pronunciation": {
+          "faReading": "هازاِر",
+          "ipa": "/hazɯɾ/"
+        },
+        "meaning": {
+          "fa": "آماده",
+          "en": "ready"
+        },
+        "example": {
+          "text": "Biletiniz hazır, kapı solunuzda, yetişmeniz kapının kapanış saatine bağlı.",
+          "translation": {
+            "fa": "بلیتتان آماده است؛ دروازه سمت چپ شماست؛ رسیدن به زمان بسته‌شدن دروازه بستگی دارد.",
+            "en": "Your ticket is ready; the gate is on your left; making it depends on the gate closing time."
+          }
+        }
+      },
+      {
+        "id": "w052",
+        "text": "kapı",
+        "pronunciation": {
+          "faReading": "کآپاِ",
+          "ipa": "/kapɯ/"
+        },
+        "meaning": {
+          "fa": "در؛ دروازهٔ سوارشدن",
+          "en": "gate; door"
+        },
+        "example": {
+          "text": "Biletiniz hazır, kapı solunuzda, yetişmeniz kapının kapanış saatine bağlı.",
+          "translation": {
+            "fa": "بلیتتان آماده است؛ دروازه سمت چپ شماست؛ رسیدن به زمان بسته‌شدن دروازه بستگی دارد.",
+            "en": "Your ticket is ready; the gate is on your left; making it depends on the gate closing time."
+          }
+        }
+      },
+      {
+        "id": "w053",
+        "text": "solunuzda",
+        "pronunciation": {
+          "faReading": "ساُلاوناوزدآ",
+          "ipa": "/solunuzda/"
+        },
+        "meaning": {
+          "fa": "سمت چپ شما",
+          "en": "on your left"
+        },
+        "example": {
+          "text": "Biletiniz hazır, kapı solunuzda, yetişmeniz kapının kapanış saatine bağlı.",
+          "translation": {
+            "fa": "بلیتتان آماده است؛ دروازه سمت چپ شماست؛ رسیدن به زمان بسته‌شدن دروازه بستگی دارد.",
+            "en": "Your ticket is ready; the gate is on your left; making it depends on the gate closing time."
+          }
+        }
+      },
+      {
+        "id": "w054",
+        "text": "yetişmeniz",
+        "pronunciation": {
+          "faReading": "یاِتایشماِنایز",
+          "ipa": "/jetiʃmeniz/"
+        },
+        "meaning": {
+          "fa": "رسیدن شما",
+          "en": "your making it"
+        },
+        "example": {
+          "text": "Biletiniz hazır, kapı solunuzda, yetişmeniz kapının kapanış saatine bağlı.",
+          "translation": {
+            "fa": "بلیتتان آماده است؛ دروازه سمت چپ شماست؛ رسیدن به زمان بسته‌شدن دروازه بستگی دارد.",
+            "en": "Your ticket is ready; the gate is on your left; making it depends on the gate closing time."
+          }
+        }
+      },
+      {
+        "id": "w055",
+        "text": "kapının",
+        "pronunciation": {
+          "faReading": "کآپاِناِن",
+          "ipa": "/kapɯnɯn/"
+        },
+        "meaning": {
+          "fa": "دروازهٔ؛ از دروازه",
+          "en": "of the gate"
+        },
+        "example": {
+          "text": "Biletiniz hazır, kapı solunuzda, yetişmeniz kapının kapanış saatine bağlı.",
+          "translation": {
+            "fa": "بلیتتان آماده است؛ دروازه سمت چپ شماست؛ رسیدن به زمان بسته‌شدن دروازه بستگی دارد.",
+            "en": "Your ticket is ready; the gate is on your left; making it depends on the gate closing time."
+          }
+        }
+      },
+      {
+        "id": "w056",
+        "text": "kapanış",
+        "pronunciation": {
+          "faReading": "کآپآناِش",
+          "ipa": "/kapanɯʃ/"
+        },
+        "meaning": {
+          "fa": "بسته‌شدن",
+          "en": "closing"
+        },
+        "example": {
+          "text": "Biletiniz hazır, kapı solunuzda, yetişmeniz kapının kapanış saatine bağlı.",
+          "translation": {
+            "fa": "بلیتتان آماده است؛ دروازه سمت چپ شماست؛ رسیدن به زمان بسته‌شدن دروازه بستگی دارد.",
+            "en": "Your ticket is ready; the gate is on your left; making it depends on the gate closing time."
+          }
+        }
+      },
+      {
+        "id": "w057",
+        "text": "saatine",
+        "pronunciation": {
+          "faReading": "سآآتایناِ",
+          "ipa": "/saatine/"
+        },
+        "meaning": {
+          "fa": "به زمان آن؛ وابسته به آن",
+          "en": "on its time"
+        },
+        "example": {
+          "text": "Biletiniz hazır, kapı solunuzda, yetişmeniz kapının kapanış saatine bağlı.",
+          "translation": {
+            "fa": "بلیتتان آماده است؛ دروازه سمت چپ شماست؛ رسیدن به زمان بسته‌شدن دروازه بستگی دارد.",
+            "en": "Your ticket is ready; the gate is on your left; making it depends on the gate closing time."
+          }
+        }
+      },
+      {
+        "id": "w058",
+        "text": "bağlı",
+        "pronunciation": {
+          "faReading": "بآلاِ",
+          "ipa": "/balɯ/"
+        },
+        "meaning": {
+          "fa": "وابسته است؛ بستگی دارد",
+          "en": "depends on"
+        },
+        "example": {
+          "text": "Biletiniz hazır, kapı solunuzda, yetişmeniz kapının kapanış saatine bağlı.",
+          "translation": {
+            "fa": "بلیتتان آماده است؛ دروازه سمت چپ شماست؛ رسیدن به زمان بسته‌شدن دروازه بستگی دارد.",
+            "en": "Your ticket is ready; the gate is on your left; making it depends on the gate closing time."
+          }
+        }
+      },
+      {
+        "id": "w059",
+        "text": "teşekkürler",
+        "pronunciation": {
+          "faReading": "تِشِکّوْرلِر",
+          "ipa": "/teʃekkyɾleɾ/"
+        },
+        "meaning": {
+          "fa": "ممنون",
+          "en": "thanks"
+        },
+        "example": {
+          "text": "Teşekkürler, güvenli şekilde kapıya gideceğim.",
+          "translation": {
+            "fa": "ممنون؛ با رعایت ایمنی به دروازه می‌روم.",
+            "en": "Thank you; I will go to the gate safely."
+          }
+        }
+      },
+      {
+        "id": "w060",
+        "text": "güvenli",
+        "pronunciation": {
+          "faReading": "گوْوِنلی",
+          "ipa": "/ɡyvenli/"
+        },
+        "meaning": {
+          "fa": "امن",
+          "en": "safe"
+        },
+        "example": {
+          "text": "Teşekkürler, güvenli şekilde kapıya gideceğim.",
+          "translation": {
+            "fa": "ممنون؛ با رعایت ایمنی به دروازه می‌روم.",
+            "en": "Thank you; I will go to the gate safely."
+          }
+        }
+      },
+      {
+        "id": "w061",
+        "text": "şekilde",
+        "pronunciation": {
+          "faReading": "شِکیلدِ",
+          "ipa": "/ʃekilde/"
+        },
+        "meaning": {
+          "fa": "به روش؛ به نحو",
+          "en": "in a way"
+        },
+        "example": {
+          "text": "Teşekkürler, güvenli şekilde kapıya gideceğim.",
+          "translation": {
+            "fa": "ممنون؛ با رعایت ایمنی به دروازه می‌روم.",
+            "en": "Thank you; I will go to the gate safely."
+          }
+        }
+      },
+      {
+        "id": "w062",
+        "text": "kapıya",
+        "pronunciation": {
+          "faReading": "کاپاِیا",
+          "ipa": "/kapɯja/"
+        },
+        "meaning": {
+          "fa": "به دروازه",
+          "en": "to the gate"
+        },
+        "example": {
+          "text": "Teşekkürler, güvenli şekilde kapıya gideceğim.",
+          "translation": {
+            "fa": "ممنون؛ با رعایت ایمنی به دروازه می‌روم.",
+            "en": "Thank you; I will go to the gate safely."
+          }
+        }
+      },
+      {
+        "id": "w063",
+        "text": "gideceğim",
+        "pronunciation": {
+          "faReading": "گایداِجاِایم",
+          "ipa": "/ɡidedʒeim/"
+        },
+        "meaning": {
+          "fa": "خواهم رفت",
+          "en": "I will go"
+        },
+        "example": {
+          "text": "Teşekkürler, güvenli şekilde kapıya gideceğim.",
+          "translation": {
+            "fa": "ممنون؛ با رعایت ایمنی به دروازه می‌روم.",
+            "en": "Thank you; I will go to the gate safely."
+          }
+        }
+      },
+      {
+        "id": "w064",
+        "text": "dijital",
+        "pronunciation": {
+          "faReading": "دایژایتآل",
+          "ipa": "/diʒital/"
+        },
+        "meaning": {
+          "fa": "دیجیتال",
+          "en": "digital"
+        },
+        "example": {
+          "text": "Dijital kopya bu seferde kabul ediliyorsa telefonunuzda da saklayabilirsiniz.",
+          "translation": {
+            "fa": "اگر نسخهٔ دیجیتال در این سرویس پذیرفته است، می‌توانید در تلفن هم نگه دارید.",
+            "en": "If a digital copy is accepted on this service, you can keep it on your phone too."
+          }
+        }
+      },
+      {
+        "id": "w065",
+        "text": "kopya",
+        "pronunciation": {
+          "faReading": "کاُپیآ",
+          "ipa": "/kopja/"
+        },
+        "meaning": {
+          "fa": "نسخه",
+          "en": "copy"
+        },
+        "example": {
+          "text": "Dijital kopya bu seferde kabul ediliyorsa telefonunuzda da saklayabilirsiniz.",
+          "translation": {
+            "fa": "اگر نسخهٔ دیجیتال در این سرویس پذیرفته است، می‌توانید در تلفن هم نگه دارید.",
+            "en": "If a digital copy is accepted on this service, you can keep it on your phone too."
+          }
+        }
+      },
+      {
+        "id": "w066",
+        "text": "seferde",
+        "pronunciation": {
+          "faReading": "سِفِردِ",
+          "ipa": "/sefeɾde/"
+        },
+        "meaning": {
+          "fa": "در این سرویس؛ در این سفر برنامه‌ای",
+          "en": "on this service; scheduled journey"
+        },
+        "example": {
+          "text": "Dijital kopya bu seferde kabul ediliyorsa telefonunuzda da saklayabilirsiniz.",
+          "translation": {
+            "fa": "اگر نسخهٔ دیجیتال در این سرویس پذیرفته است، می‌توانید در تلفن هم نگه دارید.",
+            "en": "If a digital copy is accepted on this service, you can keep it on your phone too."
+          }
+        }
+      },
+      {
+        "id": "w067",
+        "text": "kabul",
+        "pronunciation": {
+          "faReading": "کابول",
+          "ipa": "/kabul/"
+        },
+        "meaning": {
+          "fa": "پذیرش؛ همراه etmek",
+          "en": "acceptance (with etmek)"
+        },
+        "example": {
+          "text": "Dijital kopya bu seferde kabul ediliyorsa telefonunuzda da saklayabilirsiniz.",
+          "translation": {
+            "fa": "اگر نسخهٔ دیجیتال در این سرویس پذیرفته است، می‌توانید در تلفن هم نگه دارید.",
+            "en": "If a digital copy is accepted on this service, you can keep it on your phone too."
+          }
+        }
+      },
+      {
+        "id": "w068",
+        "text": "ediliyorsa",
+        "pronunciation": {
+          "faReading": "اِدایلاییاُرسآ",
+          "ipa": "/edilijoɾsa/"
+        },
+        "meaning": {
+          "fa": "اگر می‌شود؛ با kabul: اگر پذیرفته می‌شود",
+          "en": "if it is done; with kabul: if accepted"
+        },
+        "example": {
+          "text": "Dijital kopya bu seferde kabul ediliyorsa telefonunuzda da saklayabilirsiniz.",
+          "translation": {
+            "fa": "اگر نسخهٔ دیجیتال در این سرویس پذیرفته است، می‌توانید در تلفن هم نگه دارید.",
+            "en": "If a digital copy is accepted on this service, you can keep it on your phone too."
+          }
+        }
+      },
+      {
+        "id": "w069",
+        "text": "telefonunuzda",
+        "pronunciation": {
+          "faReading": "تاِلاِفاُناوناوزدآ",
+          "ipa": "/telefonunuzda/"
+        },
+        "meaning": {
+          "fa": "در تلفن شما",
+          "en": "on your phone"
+        },
+        "example": {
+          "text": "Dijital kopya bu seferde kabul ediliyorsa telefonunuzda da saklayabilirsiniz.",
+          "translation": {
+            "fa": "اگر نسخهٔ دیجیتال در این سرویس پذیرفته است، می‌توانید در تلفن هم نگه دارید.",
+            "en": "If a digital copy is accepted on this service, you can keep it on your phone too."
+          }
+        }
+      },
+      {
+        "id": "w070",
+        "text": "da",
+        "pronunciation": {
+          "faReading": "دا",
+          "ipa": "/da/"
+        },
+        "meaning": {
+          "fa": "هم؛ نیز",
+          "en": "also; too"
+        },
+        "example": {
+          "text": "Dijital kopya bu seferde kabul ediliyorsa telefonunuzda da saklayabilirsiniz.",
+          "translation": {
+            "fa": "اگر نسخهٔ دیجیتال در این سرویس پذیرفته است، می‌توانید در تلفن هم نگه دارید.",
+            "en": "If a digital copy is accepted on this service, you can keep it on your phone too."
+          }
+        }
+      },
+      {
+        "id": "w071",
+        "text": "saklayabilirsiniz",
+        "pronunciation": {
+          "faReading": "سآکلآیآبایلایرساینایز",
+          "ipa": "/saklajabiliɾsiniz/"
+        },
+        "meaning": {
+          "fa": "می‌توانید نگه دارید",
+          "en": "you can keep"
+        },
+        "example": {
+          "text": "Dijital kopya bu seferde kabul ediliyorsa telefonunuzda da saklayabilirsiniz.",
+          "translation": {
+            "fa": "اگر نسخهٔ دیجیتال در این سرویس پذیرفته است، می‌توانید در تلفن هم نگه دارید.",
+            "en": "If a digital copy is accepted on this service, you can keep it on your phone too."
+          }
+        }
+      },
+      {
+        "id": "w072",
+        "text": "iyi",
+        "pronunciation": {
+          "faReading": "ای‌یی",
+          "ipa": "/iji/"
+        },
+        "meaning": {
+          "fa": "خوب",
+          "en": "good"
+        },
+        "example": {
+          "text": "İyi fikir, kabul koşullarını kontrol edeceğim.",
+          "translation": {
+            "fa": "فکر خوبی است؛ شرایط پذیرش را بررسی می‌کنم.",
+            "en": "Good idea; I will check the acceptance conditions."
+          }
+        }
+      },
+      {
+        "id": "w073",
+        "text": "fikir",
+        "pronunciation": {
+          "faReading": "فیکیر",
+          "ipa": "/fikiɾ/"
+        },
+        "meaning": {
+          "fa": "فکر؛ ایده",
+          "en": "idea"
+        },
+        "example": {
+          "text": "İyi fikir, kabul koşullarını kontrol edeceğim.",
+          "translation": {
+            "fa": "فکر خوبی است؛ شرایط پذیرش را بررسی می‌کنم.",
+            "en": "Good idea; I will check the acceptance conditions."
+          }
+        }
+      },
+      {
+        "id": "w074",
+        "text": "koşullarını",
+        "pronunciation": {
+          "faReading": "کُشوللاراِناِ",
+          "ipa": "/koʃullaɾɯnɯ/"
+        },
+        "meaning": {
+          "fa": "شرایطش را",
+          "en": "its terms (object)"
+        },
+        "example": {
+          "text": "İyi fikir, kabul koşullarını kontrol edeceğim.",
+          "translation": {
+            "fa": "فکر خوبی است؛ شرایط پذیرش را بررسی می‌کنم.",
+            "en": "Good idea; I will check the acceptance conditions."
+          }
+        }
+      },
+      {
+        "id": "w075",
+        "text": "edeceğim",
+        "pronunciation": {
+          "faReading": "اِدِجِژیم",
+          "ipa": "/ededʒeʒim/"
+        },
+        "meaning": {
+          "fa": "خواهم کرد؛ با kontrol: بررسی خواهم کرد",
+          "en": "I will do; with kontrol: I will check"
+        },
+        "example": {
+          "text": "İyi fikir, kabul koşullarını kontrol edeceğim.",
+          "translation": {
+            "fa": "فکر خوبی است؛ شرایط پذیرش را بررسی می‌کنم.",
+            "en": "Good idea; I will check the acceptance conditions."
+          }
+        }
+      },
+      {
+        "id": "w076",
+        "text": "yolculuklar",
+        "pronunciation": {
+          "faReading": "یاُلجاولاوکلآر",
+          "ipa": "/joldʒuluklaɾ/"
+        },
+        "meaning": {
+          "fa": "سفرها",
+          "en": "journeys"
+        },
+        "example": {
+          "text": "İyi yolculuklar, yön tabelalarını takip edin.",
+          "translation": {
+            "fa": "سفر خوبی داشته باشید؛ تابلوهای مسیر را دنبال کنید.",
+            "en": "Have a good journey; follow the direction signs."
+          }
+        }
+      },
+      {
+        "id": "w077",
+        "text": "yön",
+        "pronunciation": {
+          "faReading": "یؤن",
+          "ipa": "/jøn/"
+        },
+        "meaning": {
+          "fa": "جهت",
+          "en": "direction"
+        },
+        "example": {
+          "text": "İyi yolculuklar, yön tabelalarını takip edin.",
+          "translation": {
+            "fa": "سفر خوبی داشته باشید؛ تابلوهای مسیر را دنبال کنید.",
+            "en": "Have a good journey; follow the direction signs."
+          }
+        }
+      },
+      {
+        "id": "w078",
+        "text": "tabelalarını",
+        "pronunciation": {
+          "faReading": "تآباِلآلآراِناِ",
+          "ipa": "/tabelalaɾɯnɯ/"
+        },
+        "meaning": {
+          "fa": "تابلوهای آن را",
+          "en": "its signs (object)"
+        },
+        "example": {
+          "text": "İyi yolculuklar, yön tabelalarını takip edin.",
+          "translation": {
+            "fa": "سفر خوبی داشته باشید؛ تابلوهای مسیر را دنبال کنید.",
+            "en": "Have a good journey; follow the direction signs."
+          }
+        }
+      },
+      {
+        "id": "w079",
+        "text": "takip",
+        "pronunciation": {
+          "faReading": "تاکیپ",
+          "ipa": "/takip/"
+        },
+        "meaning": {
+          "fa": "دنبال‌کردن؛ با etmek",
+          "en": "following (with etmek)"
+        },
+        "example": {
+          "text": "İyi yolculuklar, yön tabelalarını takip edin.",
+          "translation": {
+            "fa": "سفر خوبی داشته باشید؛ تابلوهای مسیر را دنبال کنید.",
+            "en": "Have a good journey; follow the direction signs."
+          }
+        }
+      },
+      {
+        "id": "w080",
+        "text": "edin",
+        "pronunciation": {
+          "faReading": "اِدین",
+          "ipa": "/edin/"
+        },
+        "meaning": {
+          "fa": "بکنید؛ با takip: دنبال کنید",
+          "en": "do; with takip: follow"
+        },
+        "example": {
+          "text": "İyi yolculuklar, yön tabelalarını takip edin.",
+          "translation": {
+            "fa": "سفر خوبی داشته باشید؛ تابلوهای مسیر را دنبال کنید.",
+            "en": "Have a good journey; follow the direction signs."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "ساخت: بلیتم را پیدا نمی‌کنم",
+          "en": "Form: I cannot find my ticket"
+        },
+        "explanation": {
+          "fa": "bulamıyorum ناتوانی فعلی است؛ با istemiyorum یعنی نمی‌خواهم فرق دارد.",
+          "en": "bulamıyorum is current inability, unlike istemiyorum meaning I do not want to."
+        },
+        "example": {
+          "text": "Biletimi bulamıyorum, trenim yakında kalkacak.",
+          "translation": {
+            "fa": "بلیت را پیدا نمی‌کنم؛ قطارم به‌زودی حرکت می‌کند.",
+            "en": "I cannot find my ticket; my train leaves soon."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: possessed object; negative ability progressive",
+          "en": "Pattern for this use: possessed object; negative ability progressive"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Biletimi bulamıyorum"
+                },
+                {
+                  "text": "possessed object; negative ability progressive"
+                },
+                {
+                  "fa": "بلیتم را پیدا نمی‌کنم",
+                  "en": "I cannot find my ticket"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "ساخت: با مدرک هویت سابقهٔ رزروتان را بررسی کنیم",
+          "en": "Form: Let us check the booking record with your ID"
+        },
+        "explanation": {
+          "fa": "مدرک هویت همراه بررسی رزرو است، نه تضمین چاپ بلیت صرفاً با نشان‌دادن گذرنامه.",
+          "en": "ID is used with a booking check, not a guarantee of reprinting merely by showing a passport."
+        },
+        "example": {
+          "text": "Kimliğinizle rezervasyon kaydınızı kontrol edelim, yeniden basım mümkün mü bakalım.",
+          "translation": {
+            "fa": "با مدرک هویت، سابقهٔ رزروتان را بررسی کنیم و ببینیم چاپ مجدد ممکن است یا نه.",
+            "en": "Let us check the booking record with your ID and see whether reprinting is possible."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: instrument + possessed object + -AlIm",
+          "en": "Pattern for this use: instrument + possessed object + -AlIm"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Kimliğinizle rezervasyon kaydınızı kontrol edelim"
+                },
+                {
+                  "text": "instrument + possessed object + -AlIm"
+                },
+                {
+                  "fa": "با مدرک هویت سابقهٔ رزروتان را بررسی کنیم",
+                  "en": "Let us check the booking record with your ID"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "ساخت: چاپ مجدد همین بلیت رایگان است",
+          "en": "Form: Reprinting this ticket is free"
+        },
+        "explanation": {
+          "fa": "همان رزرو دوباره چاپ می‌شود؛ خرید سفر جدید یا تضمین رایگان‌بودن همهٔ چاپ‌ها نیست.",
+          "en": "The same booking is reprinted; this is neither a new journey nor a universal free-reprint rule."
+        },
+        "example": {
+          "text": "Kaydı buldum, bu biletin yeniden basımı ücretsiz, yeni yolculuk satın almıyorsunuz.",
+          "translation": {
+            "fa": "سابقه را پیدا کردم؛ چاپ مجدد این بلیت رایگان است؛ سفر تازه‌ای نمی‌خرید.",
+            "en": "I found the record; reprinting this ticket is free; you are not buying a new journey."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: genitive compound + nominal predicate",
+          "en": "Pattern for this use: genitive compound + nominal predicate"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "bu biletin yeniden basımı ücretsiz"
+                },
+                {
+                  "text": "genitive compound + nominal predicate"
+                },
+                {
+                  "fa": "چاپ مجدد همین بلیت رایگان است",
+                  "en": "Reprinting this ticket is free"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "ساخت: کنار باجه منتظر بمانید",
+          "en": "Form: Wait beside the counter"
+        },
+        "explanation": {
+          "fa": "yanında محل انتظار را مشخص می‌کند؛ تخمین چاپ یک دقیقه است، نه زمان قطعی رسیدن به قطار.",
+          "en": "yanında locates the waiting place; one minute estimates printing, not guaranteed train access."
+        },
+        "example": {
+          "text": "Yaklaşık bir dakika, lütfen gişenin yanında bekleyin.",
+          "translation": {
+            "fa": "حدود یک دقیقه؛ لطفاً کنار باجه منتظر بمانید.",
+            "en": "About a minute; please wait beside the counter."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: genitive + location; polite imperative",
+          "en": "Pattern for this use: genitive + location; polite imperative"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "gişenin yanında bekleyin"
+                },
+                {
+                  "text": "genitive + location; polite imperative"
+                },
+                {
+                  "fa": "کنار باجه منتظر بمانید",
+                  "en": "Wait beside the counter"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "ساخت: رسیدن به زمان بسته‌شدن دروازه بستگی دارد",
+          "en": "Form: Making it depends on gate closing time"
+        },
+        "explanation": {
+          "fa": "چاپ کامل و دروازهٔ سمت چپ روشن است؛ سوارشدن موفق هنوز تأیید نمی‌شود.",
+          "en": "Printing is complete and the gate is to the left; successful boarding is not yet confirmed."
+        },
+        "example": {
+          "text": "Biletiniz hazır, kapı solunuzda, yetişmeniz kapının kapanış saatine bağlı.",
+          "translation": {
+            "fa": "بلیتتان آماده است؛ دروازه سمت چپ شماست؛ رسیدن به زمان بسته‌شدن دروازه بستگی دارد.",
+            "en": "Your ticket is ready; the gate is on your left; making it depends on the gate closing time."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: action noun + genitive compound dative + bağlı",
+          "en": "Pattern for this use: action noun + genitive compound dative + bağlı"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "yetişmeniz kapının kapanış saatine bağlı"
+                },
+                {
+                  "text": "action noun + genitive compound dative + bağlı"
+                },
+                {
+                  "fa": "رسیدن به زمان بسته‌شدن دروازه بستگی دارد",
+                  "en": "Making it depends on gate closing time"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g06",
+        "title": {
+          "fa": "ساخت: اگر نسخهٔ دیجیتال در این سرویس پذیرفته است",
+          "en": "Form: If a digital copy is accepted on this service"
+        },
+        "explanation": {
+          "fa": "ediliyorsa شرط مجهول است؛ ذخیره در تلفن فقط در صورت پذیرش همین سرویس پیشنهاد می‌شود.",
+          "en": "ediliyorsa is a passive condition; phone storage is suggested only if accepted on this service."
+        },
+        "example": {
+          "text": "Dijital kopya bu seferde kabul ediliyorsa telefonunuzda da saklayabilirsiniz.",
+          "translation": {
+            "fa": "اگر نسخهٔ دیجیتال در این سرویس پذیرفته است، می‌توانید در تلفن هم نگه دارید.",
+            "en": "If a digital copy is accepted on this service, you can keep it on your phone too."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: passive progressive + -sA",
+          "en": "Pattern for this use: passive progressive + -sA"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Dijital kopya bu seferde kabul ediliyorsa"
+                },
+                {
+                  "text": "passive progressive + -sA"
+                },
+                {
+                  "fa": "اگر نسخهٔ دیجیتال در این سرویس پذیرفته است",
+                  "en": "If a digital copy is accepted on this service"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "Biletimi bulamıyorum",
+        "pronunciation": {
+          "faReading": "بایلاِتایمای بولاماِیُروم",
+          "ipa": "/biletimi bulamɯjoɾum/"
+        },
+        "meaning": {
+          "fa": "بلیتم را پیدا نمی‌کنم",
+          "en": "I cannot find my ticket"
+        },
+        "context": {
+          "fa": "bulamıyorum ناتوانی فعلی است؛ با istemiyorum یعنی نمی‌خواهم فرق دارد.",
+          "en": "bulamıyorum is current inability, unlike istemiyorum meaning I do not want to."
+        },
+        "example": {
+          "text": "Biletimi bulamıyorum, trenim yakında kalkacak.",
+          "translation": {
+            "fa": "بلیت را پیدا نمی‌کنم؛ قطارم به‌زودی حرکت می‌کند.",
+            "en": "I cannot find my ticket; my train leaves soon."
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "Kimliğinizle rezervasyon kaydınızı kontrol edelim",
+        "pronunciation": {
+          "faReading": "کایملایاینایزلاِ رِزِرواسیُن کآیداِناِزاِ کُنترُل اِدِلیم",
+          "ipa": "/kimliːnizle ɾezeɾvasjon kajdɯnɯzɯ kontɾol edelim/"
+        },
+        "meaning": {
+          "fa": "با مدرک هویت سابقهٔ رزروتان را بررسی کنیم",
+          "en": "Let us check the booking record with your ID"
+        },
+        "context": {
+          "fa": "مدرک هویت همراه بررسی رزرو است، نه تضمین چاپ بلیت صرفاً با نشان‌دادن گذرنامه.",
+          "en": "ID is used with a booking check, not a guarantee of reprinting merely by showing a passport."
+        },
+        "example": {
+          "text": "Kimliğinizle rezervasyon kaydınızı kontrol edelim, yeniden basım mümkün mü bakalım.",
+          "translation": {
+            "fa": "با مدرک هویت، سابقهٔ رزروتان را بررسی کنیم و ببینیم چاپ مجدد ممکن است یا نه.",
+            "en": "Let us check the booking record with your ID and see whether reprinting is possible."
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "bu biletin yeniden basımı ücretsiz",
+        "pronunciation": {
+          "faReading": "بو بایلاِتاین یِنیدِن بآساِماِ وْجرِتسیز",
+          "ipa": "/bu biletin jeniden basɯmɯ ydʒɾetsiz/"
+        },
+        "meaning": {
+          "fa": "چاپ مجدد همین بلیت رایگان است",
+          "en": "Reprinting this ticket is free"
+        },
+        "context": {
+          "fa": "همان رزرو دوباره چاپ می‌شود؛ خرید سفر جدید یا تضمین رایگان‌بودن همهٔ چاپ‌ها نیست.",
+          "en": "The same booking is reprinted; this is neither a new journey nor a universal free-reprint rule."
+        },
+        "example": {
+          "text": "Kaydı buldum, bu biletin yeniden basımı ücretsiz, yeni yolculuk satın almıyorsunuz.",
+          "translation": {
+            "fa": "سابقه را پیدا کردم؛ چاپ مجدد این بلیت رایگان است؛ سفر تازه‌ای نمی‌خرید.",
+            "en": "I found the record; reprinting this ticket is free; you are not buying a new journey."
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "gişenin yanında bekleyin",
+        "pronunciation": {
+          "faReading": "گایشاِناین یاناِندا باِکلاِیاین",
+          "ipa": "/ɡiʃenin janɯnda beklejin/"
+        },
+        "meaning": {
+          "fa": "کنار باجه منتظر بمانید",
+          "en": "Wait beside the counter"
+        },
+        "context": {
+          "fa": "yanında محل انتظار را مشخص می‌کند؛ تخمین چاپ یک دقیقه است، نه زمان قطعی رسیدن به قطار.",
+          "en": "yanında locates the waiting place; one minute estimates printing, not guaranteed train access."
+        },
+        "example": {
+          "text": "Yaklaşık bir dakika, lütfen gişenin yanında bekleyin.",
+          "translation": {
+            "fa": "حدود یک دقیقه؛ لطفاً کنار باجه منتظر بمانید.",
+            "en": "About a minute; please wait beside the counter."
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "yetişmeniz kapının kapanış saatine bağlı",
+        "pronunciation": {
+          "faReading": "یاِتایشماِنایز کآپاِناِن کآپآناِش سآآتایناِ بآلاِ",
+          "ipa": "/jetiʃmeniz kapɯnɯn kapanɯʃ saatine balɯ/"
+        },
+        "meaning": {
+          "fa": "رسیدن به زمان بسته‌شدن دروازه بستگی دارد",
+          "en": "Making it depends on gate closing time"
+        },
+        "context": {
+          "fa": "چاپ کامل و دروازهٔ سمت چپ روشن است؛ سوارشدن موفق هنوز تأیید نمی‌شود.",
+          "en": "Printing is complete and the gate is to the left; successful boarding is not yet confirmed."
+        },
+        "example": {
+          "text": "Biletiniz hazır, kapı solunuzda, yetişmeniz kapının kapanış saatine bağlı.",
+          "translation": {
+            "fa": "بلیتتان آماده است؛ دروازه سمت چپ شماست؛ رسیدن به زمان بسته‌شدن دروازه بستگی دارد.",
+            "en": "Your ticket is ready; the gate is on your left; making it depends on the gate closing time."
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "Dijital kopya bu seferde kabul ediliyorsa",
+        "pronunciation": {
+          "faReading": "دایژایتآل کاُپیآ بو سِفِردِ کابول اِدایلاییاُرسآ",
+          "ipa": "/diʒital kopja bu sefeɾde kabul edilijoɾsa/"
+        },
+        "meaning": {
+          "fa": "اگر نسخهٔ دیجیتال در این سرویس پذیرفته است",
+          "en": "If a digital copy is accepted on this service"
+        },
+        "context": {
+          "fa": "ediliyorsa شرط مجهول است؛ ذخیره در تلفن فقط در صورت پذیرش همین سرویس پیشنهاد می‌شود.",
+          "en": "ediliyorsa is a passive condition; phone storage is suggested only if accepted on this service."
+        },
+        "example": {
+          "text": "Dijital kopya bu seferde kabul ediliyorsa telefonunuzda da saklayabilirsiniz.",
+          "translation": {
+            "fa": "اگر نسخهٔ دیجیتال در این سرویس پذیرفته است، می‌توانید در تلفن هم نگه دارید.",
+            "en": "If a digital copy is accepted on this service, you can keep it on your phone too."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "برای بلیت حسین چه راه‌حلی انجام می‌شود؟",
+          "en": "What solution is completed for Hossein's ticket?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "بلیت سفر جدید می‌خرد",
+              "en": "He buys a new journey ticket"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "بدون بررسی هویت هر بلیتی چاپ می‌شود",
+              "en": "Any ticket is printed without ID checks"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "پس از بررسی رزرو، همان بلیت رایگان دوباره چاپ و آماده می‌شود",
+              "en": "After booking check, the same ticket is reprinted free and ready"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "ابتدا سابقه پیدا می‌شود و سپس آماده‌بودن بلیت اعلام می‌شود.",
+          "en": "The record is found first, then ticket readiness is reported."
+        },
+        "evidenceTurnIds": [
+          "t01",
+          "t02",
+          "t04",
+          "t08"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "گذرنامه چه جایگاهی دارد؟",
+          "en": "What is the passport's role?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "همراه بررسی سابقهٔ رزرو است، نه تضمین چاپ هر بلیت",
+              "en": "Used with a booking check, not a guarantee to print any ticket"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "تنها مدرک کافی برای سفر رایگان همه‌جا",
+              "en": "The only document needed for free travel everywhere"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "هیچ بررسی‌ای لازم نیست",
+              "en": "No check is needed"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "کارمند اول امکان چاپ را بررسی می‌کند و بعد سابقه را پیدا می‌کند.",
+          "en": "The agent checks reprint eligibility first, then finds the record."
+        },
+        "evidenceTurnIds": [
+          "t02",
+          "t03",
+          "t04"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "یک دقیقه و پنج دقیقه چه معنایی دارند؟",
+          "en": "What do one minute and five minutes mean?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "پنج دقیقه چاپ؛ یک دقیقه سفر",
+              "en": "Five minutes printing; one minute journey"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "حدود یک دقیقه برای چاپ؛ پنج دقیقه تا حرکت قطار",
+              "en": "About one minute for printing; five until train departure"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "هر دو زمان قطعی سوارشدن‌اند",
+              "en": "Both are guaranteed boarding times"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "برآورد چاپ با زمان حرکت فرق دارد و تضمین سوارشدن نیست.",
+          "en": "The print estimate differs from departure time and does not guarantee boarding."
+        },
+        "evidenceTurnIds": [
+          "t05",
+          "t06",
+          "t07"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "دروازه کجاست و رسیدن به چه وابسته است؟",
+          "en": "Where is the gate and what conditions making it?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "سمت راست؛ فقط رنگ بلیت",
+              "en": "On the right; only ticket color"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "داخل تاکسی؛ سرعت راننده",
+              "en": "Inside a taxi; driver speed"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "سمت چپ؛ زمان بسته‌شدن دروازه",
+              "en": "On the left; gate closing time"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "بلیت آماده است، ولی موفقیت در سوارشدن گزارش نشده است.",
+          "en": "The ticket is ready, but successful boarding is not reported."
+        },
+        "evidenceTurnIds": [
+          "t08",
+          "t09"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "نسخهٔ تلفنی چه شرطی دارد؟",
+          "en": "What condition applies to a phone copy?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "اگر در همین سرویس پذیرفته باشد؛ شرایط باید بررسی شود",
+              "en": "If accepted on this service; conditions should be checked"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "همهٔ سرویس‌ها همیشه هر عکسی را قبول می‌کنند",
+              "en": "All services always accept any photo"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "فقط با خرید دوبارهٔ همان سفر",
+              "en": "Only by repurchasing the same trip"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "ediliyorsa شرط پذیرش است، نه قانون همگانی دیجیتال.",
+          "en": "ediliyorsa conditions acceptance, not a universal digital-ticket rule."
+        },
+        "evidenceTurnIds": [
+          "t10",
+          "t11"
+        ]
+      },
+      {
+        "id": "q06",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "کدام نتیجه هنوز معلوم نیست؟",
+          "en": "Which outcome remains unknown?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "اینکه بلیت آماده است",
+              "en": "That the ticket is ready"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "اینکه حسین واقعاً به قطار رسیده و سوار شده",
+              "en": "Whether Hossein actually made and boarded the train"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "اینکه دروازه سمت چپ است",
+              "en": "That the gate is to the left"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "پایان مکالمه آرزوی سفر خوب است، نه گزارش سوارشدن.",
+          "en": "The ending wishes him a good journey rather than reporting boarding."
+        },
+        "evidenceTurnIds": [
+          "t07",
+          "t08",
+          "t09",
+          "t12"
+        ]
+      }
+    ]
+  }
+}
