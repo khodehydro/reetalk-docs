@@ -1,0 +1,3563 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "tr-t10-s06",
+  "categoryId": "travel-and-airport",
+  "targetLanguage": "tr",
+  "locale": "tr-TR",
+  "level": "B1",
+  "title": {
+    "fa": "چمدانم کجاست؟",
+    "en": "Where Is My Suitcase?"
+  },
+  "objective": {
+    "fa": "نرسیدن بار را گزارش کن و احتمال علت، ثبت گزارش، زمان نامعلوم و شرایط هزینه را جدا کن.",
+    "en": "Report missing baggage; separate possible cause, reporting, unknown timing, and expense conditions."
+  },
+  "speakers": [
+    {
+      "id": "niloufar",
+      "name": "Niloufar",
+      "gender": "woman"
+    },
+    {
+      "id": "officer",
+      "name": "Officer",
+      "gender": "man"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "niloufar",
+      "text": "Bagaj teslim alanında uzun süredir bekliyorum, valizim gelmedi.",
+      "translation": {
+        "fa": "مدت زیادی در محل تحویل بار منتظرم؛ چمدانم نیامده.",
+        "en": "I have been waiting at baggage claim a long time; my suitcase has not arrived."
+      },
+      "tokens": [
+        {
+          "surface": "Bagaj",
+          "gloss": {
+            "fa": "بار؛ چمدان سفر",
+            "en": "baggage; luggage"
+          }
+        },
+        {
+          "surface": "teslim",
+          "gloss": {
+            "fa": "تحویل؛ دریافت",
+            "en": "delivery"
+          }
+        },
+        {
+          "surface": "alanında",
+          "gloss": {
+            "fa": "در محل؛ در محوطه",
+            "en": "in the area"
+          }
+        },
+        {
+          "surface": "uzun",
+          "gloss": {
+            "fa": "طولانی",
+            "en": "long"
+          }
+        },
+        {
+          "surface": "süredir",
+          "gloss": {
+            "fa": "مدت است",
+            "en": "for a period of time"
+          }
+        },
+        {
+          "surface": "bekliyorum,",
+          "gloss": {
+            "fa": "منتظرم",
+            "en": "I am waiting"
+          }
+        },
+        {
+          "surface": "valizim",
+          "gloss": {
+            "fa": "چمدانم",
+            "en": "my suitcase"
+          }
+        },
+        {
+          "surface": "gelmedi.",
+          "gloss": {
+            "fa": "نیامده؛ نرسیده",
+            "en": "has not arrived"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "officer",
+      "text": "Hangi uçuşla geldiniz, bagaj etiketinizi görebilir miyim?",
+      "translation": {
+        "fa": "با کدام پرواز آمدید؛ برچسب بارتان را می‌بینم؟",
+        "en": "Which flight did you arrive on, and may I see your baggage tag?"
+      },
+      "tokens": [
+        {
+          "surface": "Hangi",
+          "gloss": {
+            "fa": "کدام",
+            "en": "which"
+          }
+        },
+        {
+          "surface": "uçuşla",
+          "gloss": {
+            "fa": "با پرواز",
+            "en": "on the flight"
+          }
+        },
+        {
+          "surface": "geldiniz,",
+          "gloss": {
+            "fa": "آمدید؛ رسیدید",
+            "en": "you arrived"
+          }
+        },
+        {
+          "surface": "bagaj",
+          "gloss": {
+            "fa": "بار؛ چمدان سفر",
+            "en": "baggage; luggage"
+          }
+        },
+        {
+          "surface": "etiketinizi",
+          "gloss": {
+            "fa": "برچسبتان را",
+            "en": "your tag (object)"
+          }
+        },
+        {
+          "surface": "görebilir",
+          "gloss": {
+            "fa": "می‌تواند ببیند؛ با miyim: می‌توانم ببینم؟",
+            "en": "can view; with miyim: can I view?"
+          }
+        },
+        {
+          "surface": "miyim?",
+          "gloss": {
+            "fa": "آیا من ...؟؛ جزء پرسشی",
+            "en": "first-person question ending"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "niloufar",
+      "text": "İstanbul'dan yedi üç iki numaralı uçuşla geldim, etiketim numaralı mavi bir çıkartma.",
+      "translation": {
+        "fa": "با پرواز شمارهٔ هفت سه دو از استانبول آمدم؛ برچسبم یک برچسب آبی شماره‌دار است.",
+        "en": "I arrived on flight seven three two from Istanbul; my tag is a numbered blue sticker."
+      },
+      "tokens": [
+        {
+          "surface": "İstanbul'dan",
+          "gloss": {
+            "fa": "از استانبول",
+            "en": "from Istanbul"
+          }
+        },
+        {
+          "surface": "yedi",
+          "gloss": {
+            "fa": "هفت",
+            "en": "seven"
+          }
+        },
+        {
+          "surface": "üç",
+          "gloss": {
+            "fa": "سه",
+            "en": "three"
+          }
+        },
+        {
+          "surface": "iki",
+          "gloss": {
+            "fa": "دو",
+            "en": "two"
+          }
+        },
+        {
+          "surface": "numaralı",
+          "gloss": {
+            "fa": "به شمارهٔ؛ شماره‌دار",
+            "en": "numbered"
+          }
+        },
+        {
+          "surface": "uçuşla",
+          "gloss": {
+            "fa": "با پرواز",
+            "en": "on the flight"
+          }
+        },
+        {
+          "surface": "geldim,",
+          "gloss": {
+            "fa": "آمدم",
+            "en": "I arrived"
+          }
+        },
+        {
+          "surface": "etiketim",
+          "gloss": {
+            "fa": "برچسبم",
+            "en": "my tag"
+          }
+        },
+        {
+          "surface": "numaralı",
+          "gloss": {
+            "fa": "به شمارهٔ؛ شماره‌دار",
+            "en": "numbered"
+          }
+        },
+        {
+          "surface": "mavi",
+          "gloss": {
+            "fa": "آبی",
+            "en": "blue"
+          }
+        },
+        {
+          "surface": "bir",
+          "gloss": {
+            "fa": "یک",
+            "en": "a; one"
+          }
+        },
+        {
+          "surface": "çıkartma.",
+          "gloss": {
+            "fa": "برچسب",
+            "en": "sticker"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "officer",
+      "text": "Bagaj ofisiyle kontrol edelim, başka uçuşa yüklenmiş olabilir ama henüz bilmiyoruz.",
+      "translation": {
+        "fa": "با دفتر بار بررسی کنیم؛ ممکن است در پرواز دیگری بارگیری شده باشد، اما هنوز نمی‌دانیم.",
+        "en": "Let us check with the baggage office; it may have been loaded onto another flight, but we do not know yet."
+      },
+      "tokens": [
+        {
+          "surface": "Bagaj",
+          "gloss": {
+            "fa": "بار؛ چمدان سفر",
+            "en": "baggage; luggage"
+          }
+        },
+        {
+          "surface": "ofisiyle",
+          "gloss": {
+            "fa": "با دفتر بار",
+            "en": "with the baggage office"
+          }
+        },
+        {
+          "surface": "kontrol",
+          "gloss": {
+            "fa": "بررسی؛ همراه etmek",
+            "en": "checking (with etmek)"
+          }
+        },
+        {
+          "surface": "edelim,",
+          "gloss": {
+            "fa": "بکنیم؛ با kontrol: بررسی کنیم",
+            "en": "let us do; with kontrol: let us check"
+          }
+        },
+        {
+          "surface": "başka",
+          "gloss": {
+            "fa": "دیگر",
+            "en": "other; else"
+          }
+        },
+        {
+          "surface": "uçuşa",
+          "gloss": {
+            "fa": "به پرواز؛ محل بارگیری",
+            "en": "onto a flight (loading destination)"
+          }
+        },
+        {
+          "surface": "yüklenmiş",
+          "gloss": {
+            "fa": "بارگیری شده؛ با olabilir: شاید بارگیری شده",
+            "en": "has been loaded (with olabilir: may have been loaded)"
+          }
+        },
+        {
+          "surface": "olabilir",
+          "gloss": {
+            "fa": "ممکن است باشد",
+            "en": "may be; could be"
+          }
+        },
+        {
+          "surface": "ama",
+          "gloss": {
+            "fa": "اما",
+            "en": "but"
+          }
+        },
+        {
+          "surface": "henüz",
+          "gloss": {
+            "fa": "هنوز؛ در منفی: هنوز نه",
+            "en": "yet (in a negative statement)"
+          }
+        },
+        {
+          "surface": "bilmiyoruz.",
+          "gloss": {
+            "fa": "نمی‌دانیم",
+            "en": "we do not know"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "niloufar",
+      "text": "Valize ihtiyacım var, içinde önemli belgelerim var.",
+      "translation": {
+        "fa": "به چمدان نیاز دارم؛ مدارک مهمم داخلش است.",
+        "en": "I need the suitcase; my important documents are inside."
+      },
+      "tokens": [
+        {
+          "surface": "Valize",
+          "gloss": {
+            "fa": "به چمدان؛ با ihtiyaç: نیاز به چمدان",
+            "en": "the suitcase (dative with need)"
+          }
+        },
+        {
+          "surface": "ihtiyacım",
+          "gloss": {
+            "fa": "نیاز من؛ با var: نیاز دارم",
+            "en": "my need; with var: I need"
+          }
+        },
+        {
+          "surface": "var,",
+          "gloss": {
+            "fa": "هست؛ وجود دارد",
+            "en": "there is; have"
+          }
+        },
+        {
+          "surface": "içinde",
+          "gloss": {
+            "fa": "داخل؛ درون",
+            "en": "inside"
+          }
+        },
+        {
+          "surface": "önemli",
+          "gloss": {
+            "fa": "مهم",
+            "en": "important"
+          }
+        },
+        {
+          "surface": "belgelerim",
+          "gloss": {
+            "fa": "مدارکم",
+            "en": "my documents"
+          }
+        },
+        {
+          "surface": "var.",
+          "gloss": {
+            "fa": "هست؛ وجود دارد",
+            "en": "there is; have"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "officer",
+      "text": "Gecikmiş bagaj kaydı açalım, takip numarasını ve iletişim kanalını size vereceğim.",
+      "translation": {
+        "fa": "گزارش تأخیر بار ثبت کنیم؛ شمارهٔ پیگیری و راه تماس را به شما می‌دهم.",
+        "en": "Let us open a delayed-baggage report; I will give you the tracking number and contact channel."
+      },
+      "tokens": [
+        {
+          "surface": "Gecikmiş",
+          "gloss": {
+            "fa": "با تأخیر؛ تأخیردار",
+            "en": "delayed"
+          }
+        },
+        {
+          "surface": "bagaj",
+          "gloss": {
+            "fa": "بار؛ چمدان سفر",
+            "en": "baggage; luggage"
+          }
+        },
+        {
+          "surface": "kaydı",
+          "gloss": {
+            "fa": "گزارش را؛ در ثبت گزارش تأخیر بار",
+            "en": "the report (object, delayed-baggage record)"
+          }
+        },
+        {
+          "surface": "açalım,",
+          "gloss": {
+            "fa": "باز کنیم؛ با kayıt: گزارش ثبت کنیم",
+            "en": "let us open (a report, with kayıt)"
+          }
+        },
+        {
+          "surface": "takip",
+          "gloss": {
+            "fa": "دنبال‌کردن؛ با etmek",
+            "en": "following; monitoring (with etmek)"
+          }
+        },
+        {
+          "surface": "numarasını",
+          "gloss": {
+            "fa": "شماره‌اش را",
+            "en": "the number (object)"
+          }
+        },
+        {
+          "surface": "ve",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "iletişim",
+          "gloss": {
+            "fa": "ارتباط؛ در اطلاعات تماس",
+            "en": "communication; contact"
+          }
+        },
+        {
+          "surface": "kanalını",
+          "gloss": {
+            "fa": "راه تماس را",
+            "en": "the channel (object)"
+          }
+        },
+        {
+          "surface": "size",
+          "gloss": {
+            "fa": "به شما؛ برای شما",
+            "en": "to you"
+          }
+        },
+        {
+          "surface": "vereceğim.",
+          "gloss": {
+            "fa": "خواهم داد",
+            "en": "I will give"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "niloufar",
+      "text": "Arama ne kadar sürer, bulunmazsa ne yapmalıyım?",
+      "translation": {
+        "fa": "جست‌وجو چقدر طول می‌کشد؛ اگر پیدا نشد چه کنم؟",
+        "en": "How long will the search take, and what should I do if it is not found?"
+      },
+      "tokens": [
+        {
+          "surface": "Arama",
+          "gloss": {
+            "fa": "جست‌وجو",
+            "en": "search"
+          }
+        },
+        {
+          "surface": "ne",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "kadar",
+          "gloss": {
+            "fa": "تا؛ در ne kadar: چقدر",
+            "en": "up to; with ne: how much or how long"
+          }
+        },
+        {
+          "surface": "sürer,",
+          "gloss": {
+            "fa": "طول می‌کشد",
+            "en": "takes (time)"
+          }
+        },
+        {
+          "surface": "bulunmazsa",
+          "gloss": {
+            "fa": "اگر پیدا نشود",
+            "en": "if it is not found"
+          }
+        },
+        {
+          "surface": "ne",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "yapmalıyım?",
+          "gloss": {
+            "fa": "باید انجام دهم",
+            "en": "I should do"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "officer",
+      "text": "Kesin süre veremem, başvuru ve masraf koşulları için yazılı bilgiyi inceleyin, tazminat otomatik değil.",
+      "translation": {
+        "fa": "زمان قطعی نمی‌دهم؛ برای شرایط درخواست و هزینه‌ها اطلاعات کتبی را بخوانید؛ غرامت خودکار نیست.",
+        "en": "I cannot give a definite time; read the written information on claims and expenses; compensation is not automatic."
+      },
+      "tokens": [
+        {
+          "surface": "Kesin",
+          "gloss": {
+            "fa": "قطعی",
+            "en": "final; definite"
+          }
+        },
+        {
+          "surface": "süre",
+          "gloss": {
+            "fa": "مدت",
+            "en": "period of time"
+          }
+        },
+        {
+          "surface": "veremem,",
+          "gloss": {
+            "fa": "نمی‌توانم بدهم",
+            "en": "I cannot give"
+          }
+        },
+        {
+          "surface": "başvuru",
+          "gloss": {
+            "fa": "درخواست",
+            "en": "application"
+          }
+        },
+        {
+          "surface": "ve",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "masraf",
+          "gloss": {
+            "fa": "هزینه",
+            "en": "expense"
+          }
+        },
+        {
+          "surface": "koşulları",
+          "gloss": {
+            "fa": "شرایط؛ جزء ترکیب اسمی",
+            "en": "conditions (compound form)"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "yazılı",
+          "gloss": {
+            "fa": "نوشته‌شده",
+            "en": "written"
+          }
+        },
+        {
+          "surface": "bilgiyi",
+          "gloss": {
+            "fa": "اطلاعات را",
+            "en": "the information (object)"
+          }
+        },
+        {
+          "surface": "inceleyin,",
+          "gloss": {
+            "fa": "بررسی کنید",
+            "en": "examine (polite imperative)"
+          }
+        },
+        {
+          "surface": "tazminat",
+          "gloss": {
+            "fa": "غرامت",
+            "en": "compensation"
+          }
+        },
+        {
+          "surface": "otomatik",
+          "gloss": {
+            "fa": "خودکار",
+            "en": "automatic"
+          }
+        },
+        {
+          "surface": "değil.",
+          "gloss": {
+            "fa": "نیست",
+            "en": "not"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "niloufar",
+      "text": "İletişim bilgilerimi nereye yazmalıyım?",
+      "translation": {
+        "fa": "اطلاعات تماسم را کجا بنویسم؟",
+        "en": "Where should I write my contact details?"
+      },
+      "tokens": [
+        {
+          "surface": "İletişim",
+          "gloss": {
+            "fa": "ارتباط؛ در اطلاعات تماس",
+            "en": "communication; contact"
+          }
+        },
+        {
+          "surface": "bilgilerimi",
+          "gloss": {
+            "fa": "اطلاعاتم را",
+            "en": "my details (object)"
+          }
+        },
+        {
+          "surface": "nereye",
+          "gloss": {
+            "fa": "به کجا",
+            "en": "where to"
+          }
+        },
+        {
+          "surface": "yazmalıyım?",
+          "gloss": {
+            "fa": "باید بنویسم",
+            "en": "I should write"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "officer",
+      "text": "Bu resmî forma yazın, haber olduğunda arayacağız, gerekli harcamaların fişlerini saklayın.",
+      "translation": {
+        "fa": "در این فرم رسمی بنویسید؛ خبری شد تماس می‌گیریم؛ رسید هزینه‌های ضروری را نگه دارید.",
+        "en": "Write them on this official form; we will call when there is news; keep receipts for necessary expenses."
+      },
+      "tokens": [
+        {
+          "surface": "Bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "resmî",
+          "gloss": {
+            "fa": "رسمی",
+            "en": "official"
+          }
+        },
+        {
+          "surface": "forma",
+          "gloss": {
+            "fa": "در فرم؛ به فرم",
+            "en": "on the form"
+          }
+        },
+        {
+          "surface": "yazın,",
+          "gloss": {
+            "fa": "بنویسید",
+            "en": "write down (polite imperative)"
+          }
+        },
+        {
+          "surface": "haber",
+          "gloss": {
+            "fa": "خبر؛ اطلاعات تازه",
+            "en": "news; an update"
+          }
+        },
+        {
+          "surface": "olduğunda",
+          "gloss": {
+            "fa": "وقتی هست",
+            "en": "when it is"
+          }
+        },
+        {
+          "surface": "arayacağız,",
+          "gloss": {
+            "fa": "تماس خواهیم گرفت",
+            "en": "we will call"
+          }
+        },
+        {
+          "surface": "gerekli",
+          "gloss": {
+            "fa": "لازم",
+            "en": "necessary"
+          }
+        },
+        {
+          "surface": "harcamaların",
+          "gloss": {
+            "fa": "هزینه‌ها؛ در ترکیب ملکی",
+            "en": "of expenses"
+          }
+        },
+        {
+          "surface": "fişlerini",
+          "gloss": {
+            "fa": "رسیدهای آن را",
+            "en": "their receipts (object)"
+          }
+        },
+        {
+          "surface": "saklayın.",
+          "gloss": {
+            "fa": "نگه دارید",
+            "en": "keep (polite)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "speakerId": "niloufar",
+      "text": "Formu dolduracağım, valiz henüz bulunmadı, umarım yakında haber gelir.",
+      "translation": {
+        "fa": "فرم را پر می‌کنم؛ چمدان هنوز پیدا نشده؛ امیدوارم زود خبر برسد.",
+        "en": "I will fill in the form; the suitcase has not been found yet; I hope there is news soon."
+      },
+      "tokens": [
+        {
+          "surface": "Formu",
+          "gloss": {
+            "fa": "فرم را",
+            "en": "the form (object)"
+          }
+        },
+        {
+          "surface": "dolduracağım,",
+          "gloss": {
+            "fa": "پر خواهم کرد",
+            "en": "I will fill in"
+          }
+        },
+        {
+          "surface": "valiz",
+          "gloss": {
+            "fa": "چمدان",
+            "en": "suitcase"
+          }
+        },
+        {
+          "surface": "henüz",
+          "gloss": {
+            "fa": "هنوز؛ در منفی: هنوز نه",
+            "en": "yet (in a negative statement)"
+          }
+        },
+        {
+          "surface": "bulunmadı,",
+          "gloss": {
+            "fa": "پیدا نشده",
+            "en": "has not been found"
+          }
+        },
+        {
+          "surface": "umarım",
+          "gloss": {
+            "fa": "امیدوارم",
+            "en": "I hope"
+          }
+        },
+        {
+          "surface": "yakında",
+          "gloss": {
+            "fa": "به‌زودی",
+            "en": "soon"
+          }
+        },
+        {
+          "surface": "haber",
+          "gloss": {
+            "fa": "خبر",
+            "en": "news"
+          }
+        },
+        {
+          "surface": "gelir.",
+          "gloss": {
+            "fa": "برسد؛ دربارهٔ خبر",
+            "en": "arrives (of news)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "speakerId": "officer",
+      "text": "Biz de umuyoruz, temel ihtiyaç desteğinin bu durumdaki koşullarını da kontrol edelim.",
+      "translation": {
+        "fa": "ما هم امیدواریم؛ شرایط کمک برای نیازهای اساسی در این وضعیت را هم بررسی کنیم.",
+        "en": "We hope so too; let us also check the conditions for basic-needs assistance in this situation."
+      },
+      "tokens": [
+        {
+          "surface": "Biz",
+          "gloss": {
+            "fa": "ما",
+            "en": "we"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "umuyoruz,",
+          "gloss": {
+            "fa": "امیدواریم",
+            "en": "we hope"
+          }
+        },
+        {
+          "surface": "temel",
+          "gloss": {
+            "fa": "ضروری؛ اساسی",
+            "en": "essential"
+          }
+        },
+        {
+          "surface": "ihtiyaç",
+          "gloss": {
+            "fa": "نیاز",
+            "en": "need"
+          }
+        },
+        {
+          "surface": "desteğinin",
+          "gloss": {
+            "fa": "کمکِ؛ در ترکیب ملکی",
+            "en": "of the assistance"
+          }
+        },
+        {
+          "surface": "bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "durumdaki",
+          "gloss": {
+            "fa": "در این وضعیت؛ وصفی",
+            "en": "in the situation (modifier)"
+          }
+        },
+        {
+          "surface": "koşullarını",
+          "gloss": {
+            "fa": "شرایطش را",
+            "en": "its terms (object)"
+          }
+        },
+        {
+          "surface": "da",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "kontrol",
+          "gloss": {
+            "fa": "بررسی؛ همراه etmek",
+            "en": "checking (with etmek)"
+          }
+        },
+        {
+          "surface": "edelim.",
+          "gloss": {
+            "fa": "بکنیم؛ با kontrol: بررسی کنیم",
+            "en": "let us do; with kontrol: let us check"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "bagaj",
+        "pronunciation": {
+          "faReading": "بآگآژ",
+          "ipa": "/baɡaʒ/"
+        },
+        "meaning": {
+          "fa": "بار؛ چمدان سفر",
+          "en": "baggage; luggage"
+        },
+        "example": {
+          "text": "Bagaj teslim alanında uzun süredir bekliyorum, valizim gelmedi.",
+          "translation": {
+            "fa": "مدت زیادی در محل تحویل بار منتظرم؛ چمدانم نیامده.",
+            "en": "I have been waiting at baggage claim a long time; my suitcase has not arrived."
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "teslim",
+        "pronunciation": {
+          "faReading": "تِسلیم",
+          "ipa": "/teslim/"
+        },
+        "meaning": {
+          "fa": "تحویل؛ دریافت",
+          "en": "delivery"
+        },
+        "example": {
+          "text": "Bagaj teslim alanında uzun süredir bekliyorum, valizim gelmedi.",
+          "translation": {
+            "fa": "مدت زیادی در محل تحویل بار منتظرم؛ چمدانم نیامده.",
+            "en": "I have been waiting at baggage claim a long time; my suitcase has not arrived."
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "alanında",
+        "pronunciation": {
+          "faReading": "الاناِندا",
+          "ipa": "/alanɯnda/"
+        },
+        "meaning": {
+          "fa": "در محل؛ در محوطه",
+          "en": "in the area"
+        },
+        "example": {
+          "text": "Bagaj teslim alanında uzun süredir bekliyorum, valizim gelmedi.",
+          "translation": {
+            "fa": "مدت زیادی در محل تحویل بار منتظرم؛ چمدانم نیامده.",
+            "en": "I have been waiting at baggage claim a long time; my suitcase has not arrived."
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "uzun",
+        "pronunciation": {
+          "faReading": "وزون",
+          "ipa": "/uzun/"
+        },
+        "meaning": {
+          "fa": "طولانی",
+          "en": "long"
+        },
+        "example": {
+          "text": "Bagaj teslim alanında uzun süredir bekliyorum, valizim gelmedi.",
+          "translation": {
+            "fa": "مدت زیادی در محل تحویل بار منتظرم؛ چمدانم نیامده.",
+            "en": "I have been waiting at baggage claim a long time; my suitcase has not arrived."
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "süredir",
+        "pronunciation": {
+          "faReading": "سوْرِدیر",
+          "ipa": "/syɾediɾ/"
+        },
+        "meaning": {
+          "fa": "مدت است",
+          "en": "for a period of time"
+        },
+        "example": {
+          "text": "Bagaj teslim alanında uzun süredir bekliyorum, valizim gelmedi.",
+          "translation": {
+            "fa": "مدت زیادی در محل تحویل بار منتظرم؛ چمدانم نیامده.",
+            "en": "I have been waiting at baggage claim a long time; my suitcase has not arrived."
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "bekliyorum",
+        "pronunciation": {
+          "faReading": "بِکلییُروم",
+          "ipa": "/beklijoɾum/"
+        },
+        "meaning": {
+          "fa": "منتظرم",
+          "en": "I am waiting"
+        },
+        "example": {
+          "text": "Bagaj teslim alanında uzun süredir bekliyorum, valizim gelmedi.",
+          "translation": {
+            "fa": "مدت زیادی در محل تحویل بار منتظرم؛ چمدانم نیامده.",
+            "en": "I have been waiting at baggage claim a long time; my suitcase has not arrived."
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "valizim",
+        "pronunciation": {
+          "faReading": "وآلایزایم",
+          "ipa": "/valizim/"
+        },
+        "meaning": {
+          "fa": "چمدانم",
+          "en": "my suitcase"
+        },
+        "example": {
+          "text": "Bagaj teslim alanında uzun süredir bekliyorum, valizim gelmedi.",
+          "translation": {
+            "fa": "مدت زیادی در محل تحویل بار منتظرم؛ چمدانم نیامده.",
+            "en": "I have been waiting at baggage claim a long time; my suitcase has not arrived."
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "gelmedi",
+        "pronunciation": {
+          "faReading": "گِلمِدی",
+          "ipa": "/ɡelmedi/"
+        },
+        "meaning": {
+          "fa": "نیامده؛ نرسیده",
+          "en": "has not arrived"
+        },
+        "example": {
+          "text": "Bagaj teslim alanında uzun süredir bekliyorum, valizim gelmedi.",
+          "translation": {
+            "fa": "مدت زیادی در محل تحویل بار منتظرم؛ چمدانم نیامده.",
+            "en": "I have been waiting at baggage claim a long time; my suitcase has not arrived."
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "hangi",
+        "pronunciation": {
+          "faReading": "هانگی",
+          "ipa": "/hanɡi/"
+        },
+        "meaning": {
+          "fa": "کدام",
+          "en": "which"
+        },
+        "example": {
+          "text": "Hangi uçuşla geldiniz, bagaj etiketinizi görebilir miyim?",
+          "translation": {
+            "fa": "با کدام پرواز آمدید؛ برچسب بارتان را می‌بینم؟",
+            "en": "Which flight did you arrive on, and may I see your baggage tag?"
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "uçuşla",
+        "pronunciation": {
+          "faReading": "اوچاوشلآ",
+          "ipa": "/utʃuʃla/"
+        },
+        "meaning": {
+          "fa": "با پرواز",
+          "en": "on the flight"
+        },
+        "example": {
+          "text": "Hangi uçuşla geldiniz, bagaj etiketinizi görebilir miyim?",
+          "translation": {
+            "fa": "با کدام پرواز آمدید؛ برچسب بارتان را می‌بینم؟",
+            "en": "Which flight did you arrive on, and may I see your baggage tag?"
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "geldiniz",
+        "pronunciation": {
+          "faReading": "گِلدینیز",
+          "ipa": "/ɡeldiniz/"
+        },
+        "meaning": {
+          "fa": "آمدید؛ رسیدید",
+          "en": "you arrived"
+        },
+        "example": {
+          "text": "Hangi uçuşla geldiniz, bagaj etiketinizi görebilir miyim?",
+          "translation": {
+            "fa": "با کدام پرواز آمدید؛ برچسب بارتان را می‌بینم؟",
+            "en": "Which flight did you arrive on, and may I see your baggage tag?"
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "etiketinizi",
+        "pronunciation": {
+          "faReading": "اِتایکاِتاینایزای",
+          "ipa": "/etiketinizi/"
+        },
+        "meaning": {
+          "fa": "برچسبتان را",
+          "en": "your tag (object)"
+        },
+        "example": {
+          "text": "Hangi uçuşla geldiniz, bagaj etiketinizi görebilir miyim?",
+          "translation": {
+            "fa": "با کدام پرواز آمدید؛ برچسب بارتان را می‌بینم؟",
+            "en": "Which flight did you arrive on, and may I see your baggage tag?"
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "görebilir",
+        "pronunciation": {
+          "faReading": "گؤراِبایلایر",
+          "ipa": "/ɡøɾebiliɾ/"
+        },
+        "meaning": {
+          "fa": "می‌تواند ببیند؛ با miyim: می‌توانم ببینم؟",
+          "en": "can view; with miyim: can I view?"
+        },
+        "example": {
+          "text": "Hangi uçuşla geldiniz, bagaj etiketinizi görebilir miyim?",
+          "translation": {
+            "fa": "با کدام پرواز آمدید؛ برچسب بارتان را می‌بینم؟",
+            "en": "Which flight did you arrive on, and may I see your baggage tag?"
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "miyim",
+        "pronunciation": {
+          "faReading": "میییم",
+          "ipa": "/mijim/"
+        },
+        "meaning": {
+          "fa": "آیا من ...؟؛ جزء پرسشی",
+          "en": "first-person question ending"
+        },
+        "example": {
+          "text": "Hangi uçuşla geldiniz, bagaj etiketinizi görebilir miyim?",
+          "translation": {
+            "fa": "با کدام پرواز آمدید؛ برچسب بارتان را می‌بینم؟",
+            "en": "Which flight did you arrive on, and may I see your baggage tag?"
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "istanbul'dan",
+        "pronunciation": {
+          "faReading": "ایستآنباولدآن",
+          "ipa": "/istanbuldan/"
+        },
+        "meaning": {
+          "fa": "از استانبول",
+          "en": "from Istanbul"
+        },
+        "example": {
+          "text": "İstanbul'dan yedi üç iki numaralı uçuşla geldim, etiketim numaralı mavi bir çıkartma.",
+          "translation": {
+            "fa": "با پرواز شمارهٔ هفت سه دو از استانبول آمدم؛ برچسبم یک برچسب آبی شماره‌دار است.",
+            "en": "I arrived on flight seven three two from Istanbul; my tag is a numbered blue sticker."
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "yedi",
+        "pronunciation": {
+          "faReading": "یِدی",
+          "ipa": "/jedi/"
+        },
+        "meaning": {
+          "fa": "هفت",
+          "en": "seven"
+        },
+        "example": {
+          "text": "İstanbul'dan yedi üç iki numaralı uçuşla geldim, etiketim numaralı mavi bir çıkartma.",
+          "translation": {
+            "fa": "با پرواز شمارهٔ هفت سه دو از استانبول آمدم؛ برچسبم یک برچسب آبی شماره‌دار است.",
+            "en": "I arrived on flight seven three two from Istanbul; my tag is a numbered blue sticker."
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "üç",
+        "pronunciation": {
+          "faReading": "وْچ",
+          "ipa": "/ytʃ/"
+        },
+        "meaning": {
+          "fa": "سه",
+          "en": "three"
+        },
+        "example": {
+          "text": "İstanbul'dan yedi üç iki numaralı uçuşla geldim, etiketim numaralı mavi bir çıkartma.",
+          "translation": {
+            "fa": "با پرواز شمارهٔ هفت سه دو از استانبول آمدم؛ برچسبم یک برچسب آبی شماره‌دار است.",
+            "en": "I arrived on flight seven three two from Istanbul; my tag is a numbered blue sticker."
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "iki",
+        "pronunciation": {
+          "faReading": "یکی",
+          "ipa": "/iki/"
+        },
+        "meaning": {
+          "fa": "دو",
+          "en": "two"
+        },
+        "example": {
+          "text": "İstanbul'dan yedi üç iki numaralı uçuşla geldim, etiketim numaralı mavi bir çıkartma.",
+          "translation": {
+            "fa": "با پرواز شمارهٔ هفت سه دو از استانبول آمدم؛ برچسبم یک برچسب آبی شماره‌دار است.",
+            "en": "I arrived on flight seven three two from Istanbul; my tag is a numbered blue sticker."
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "numaralı",
+        "pronunciation": {
+          "faReading": "نومارالاِ",
+          "ipa": "/numaɾalɯ/"
+        },
+        "meaning": {
+          "fa": "به شمارهٔ؛ شماره‌دار",
+          "en": "numbered"
+        },
+        "example": {
+          "text": "İstanbul'dan yedi üç iki numaralı uçuşla geldim, etiketim numaralı mavi bir çıkartma.",
+          "translation": {
+            "fa": "با پرواز شمارهٔ هفت سه دو از استانبول آمدم؛ برچسبم یک برچسب آبی شماره‌دار است.",
+            "en": "I arrived on flight seven three two from Istanbul; my tag is a numbered blue sticker."
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "geldim",
+        "pronunciation": {
+          "faReading": "گاِلدایم",
+          "ipa": "/ɡeldim/"
+        },
+        "meaning": {
+          "fa": "آمدم",
+          "en": "I arrived"
+        },
+        "example": {
+          "text": "İstanbul'dan yedi üç iki numaralı uçuşla geldim, etiketim numaralı mavi bir çıkartma.",
+          "translation": {
+            "fa": "با پرواز شمارهٔ هفت سه دو از استانبول آمدم؛ برچسبم یک برچسب آبی شماره‌دار است.",
+            "en": "I arrived on flight seven three two from Istanbul; my tag is a numbered blue sticker."
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "etiketim",
+        "pronunciation": {
+          "faReading": "اِتایکاِتایم",
+          "ipa": "/etiketim/"
+        },
+        "meaning": {
+          "fa": "برچسبم",
+          "en": "my tag"
+        },
+        "example": {
+          "text": "İstanbul'dan yedi üç iki numaralı uçuşla geldim, etiketim numaralı mavi bir çıkartma.",
+          "translation": {
+            "fa": "با پرواز شمارهٔ هفت سه دو از استانبول آمدم؛ برچسبم یک برچسب آبی شماره‌دار است.",
+            "en": "I arrived on flight seven three two from Istanbul; my tag is a numbered blue sticker."
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "mavi",
+        "pronunciation": {
+          "faReading": "مآوای",
+          "ipa": "/mavi/"
+        },
+        "meaning": {
+          "fa": "آبی",
+          "en": "blue"
+        },
+        "example": {
+          "text": "İstanbul'dan yedi üç iki numaralı uçuşla geldim, etiketim numaralı mavi bir çıkartma.",
+          "translation": {
+            "fa": "با پرواز شمارهٔ هفت سه دو از استانبول آمدم؛ برچسبم یک برچسب آبی شماره‌دار است.",
+            "en": "I arrived on flight seven three two from Istanbul; my tag is a numbered blue sticker."
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "bir",
+        "pronunciation": {
+          "faReading": "بیر",
+          "ipa": "/biɾ/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "a; one"
+        },
+        "example": {
+          "text": "İstanbul'dan yedi üç iki numaralı uçuşla geldim, etiketim numaralı mavi bir çıkartma.",
+          "translation": {
+            "fa": "با پرواز شمارهٔ هفت سه دو از استانبول آمدم؛ برچسبم یک برچسب آبی شماره‌دار است.",
+            "en": "I arrived on flight seven three two from Istanbul; my tag is a numbered blue sticker."
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "çıkartma",
+        "pronunciation": {
+          "faReading": "چاِکآرتمآ",
+          "ipa": "/tʃɯkaɾtma/"
+        },
+        "meaning": {
+          "fa": "برچسب",
+          "en": "sticker"
+        },
+        "example": {
+          "text": "İstanbul'dan yedi üç iki numaralı uçuşla geldim, etiketim numaralı mavi bir çıkartma.",
+          "translation": {
+            "fa": "با پرواز شمارهٔ هفت سه دو از استانبول آمدم؛ برچسبم یک برچسب آبی شماره‌دار است.",
+            "en": "I arrived on flight seven three two from Istanbul; my tag is a numbered blue sticker."
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "ofisiyle",
+        "pronunciation": {
+          "faReading": "اُفایساییلاِ",
+          "ipa": "/ofisijle/"
+        },
+        "meaning": {
+          "fa": "با دفتر بار",
+          "en": "with the baggage office"
+        },
+        "example": {
+          "text": "Bagaj ofisiyle kontrol edelim, başka uçuşa yüklenmiş olabilir ama henüz bilmiyoruz.",
+          "translation": {
+            "fa": "با دفتر بار بررسی کنیم؛ ممکن است در پرواز دیگری بارگیری شده باشد، اما هنوز نمی‌دانیم.",
+            "en": "Let us check with the baggage office; it may have been loaded onto another flight, but we do not know yet."
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "kontrol",
+        "pronunciation": {
+          "faReading": "کُنترُل",
+          "ipa": "/kontɾol/"
+        },
+        "meaning": {
+          "fa": "بررسی؛ همراه etmek",
+          "en": "checking (with etmek)"
+        },
+        "example": {
+          "text": "Bagaj ofisiyle kontrol edelim, başka uçuşa yüklenmiş olabilir ama henüz bilmiyoruz.",
+          "translation": {
+            "fa": "با دفتر بار بررسی کنیم؛ ممکن است در پرواز دیگری بارگیری شده باشد، اما هنوز نمی‌دانیم.",
+            "en": "Let us check with the baggage office; it may have been loaded onto another flight, but we do not know yet."
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "edelim",
+        "pronunciation": {
+          "faReading": "اِدِلیم",
+          "ipa": "/edelim/"
+        },
+        "meaning": {
+          "fa": "بکنیم؛ با kontrol: بررسی کنیم",
+          "en": "let us do; with kontrol: let us check"
+        },
+        "example": {
+          "text": "Bagaj ofisiyle kontrol edelim, başka uçuşa yüklenmiş olabilir ama henüz bilmiyoruz.",
+          "translation": {
+            "fa": "با دفتر بار بررسی کنیم؛ ممکن است در پرواز دیگری بارگیری شده باشد، اما هنوز نمی‌دانیم.",
+            "en": "Let us check with the baggage office; it may have been loaded onto another flight, but we do not know yet."
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "başka",
+        "pronunciation": {
+          "faReading": "باشکا",
+          "ipa": "/baʃka/"
+        },
+        "meaning": {
+          "fa": "دیگر",
+          "en": "other; else"
+        },
+        "example": {
+          "text": "Bagaj ofisiyle kontrol edelim, başka uçuşa yüklenmiş olabilir ama henüz bilmiyoruz.",
+          "translation": {
+            "fa": "با دفتر بار بررسی کنیم؛ ممکن است در پرواز دیگری بارگیری شده باشد، اما هنوز نمی‌دانیم.",
+            "en": "Let us check with the baggage office; it may have been loaded onto another flight, but we do not know yet."
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "uçuşa",
+        "pronunciation": {
+          "faReading": "اوچاوشآ",
+          "ipa": "/utʃuʃa/"
+        },
+        "meaning": {
+          "fa": "به پرواز؛ محل بارگیری",
+          "en": "onto a flight (loading destination)"
+        },
+        "example": {
+          "text": "Bagaj ofisiyle kontrol edelim, başka uçuşa yüklenmiş olabilir ama henüz bilmiyoruz.",
+          "translation": {
+            "fa": "با دفتر بار بررسی کنیم؛ ممکن است در پرواز دیگری بارگیری شده باشد، اما هنوز نمی‌دانیم.",
+            "en": "Let us check with the baggage office; it may have been loaded onto another flight, but we do not know yet."
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "yüklenmiş",
+        "pronunciation": {
+          "faReading": "یوْکلاِنمایش",
+          "ipa": "/jyklenmiʃ/"
+        },
+        "meaning": {
+          "fa": "بارگیری شده؛ با olabilir: شاید بارگیری شده",
+          "en": "has been loaded (with olabilir: may have been loaded)"
+        },
+        "example": {
+          "text": "Bagaj ofisiyle kontrol edelim, başka uçuşa yüklenmiş olabilir ama henüz bilmiyoruz.",
+          "translation": {
+            "fa": "با دفتر بار بررسی کنیم؛ ممکن است در پرواز دیگری بارگیری شده باشد، اما هنوز نمی‌دانیم.",
+            "en": "Let us check with the baggage office; it may have been loaded onto another flight, but we do not know yet."
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "olabilir",
+        "pronunciation": {
+          "faReading": "اُلابیلیر",
+          "ipa": "/olabiliɾ/"
+        },
+        "meaning": {
+          "fa": "ممکن است باشد",
+          "en": "may be; could be"
+        },
+        "example": {
+          "text": "Bagaj ofisiyle kontrol edelim, başka uçuşa yüklenmiş olabilir ama henüz bilmiyoruz.",
+          "translation": {
+            "fa": "با دفتر بار بررسی کنیم؛ ممکن است در پرواز دیگری بارگیری شده باشد، اما هنوز نمی‌دانیم.",
+            "en": "Let us check with the baggage office; it may have been loaded onto another flight, but we do not know yet."
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "ama",
+        "pronunciation": {
+          "faReading": "اما",
+          "ipa": "/ama/"
+        },
+        "meaning": {
+          "fa": "اما",
+          "en": "but"
+        },
+        "example": {
+          "text": "Bagaj ofisiyle kontrol edelim, başka uçuşa yüklenmiş olabilir ama henüz bilmiyoruz.",
+          "translation": {
+            "fa": "با دفتر بار بررسی کنیم؛ ممکن است در پرواز دیگری بارگیری شده باشد، اما هنوز نمی‌دانیم.",
+            "en": "Let us check with the baggage office; it may have been loaded onto another flight, but we do not know yet."
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "henüz",
+        "pronunciation": {
+          "faReading": "هِنوْز",
+          "ipa": "/henyz/"
+        },
+        "meaning": {
+          "fa": "هنوز؛ در منفی: هنوز نه",
+          "en": "yet (in a negative statement)"
+        },
+        "example": {
+          "text": "Bagaj ofisiyle kontrol edelim, başka uçuşa yüklenmiş olabilir ama henüz bilmiyoruz.",
+          "translation": {
+            "fa": "با دفتر بار بررسی کنیم؛ ممکن است در پرواز دیگری بارگیری شده باشد، اما هنوز نمی‌دانیم.",
+            "en": "Let us check with the baggage office; it may have been loaded onto another flight, but we do not know yet."
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "bilmiyoruz",
+        "pronunciation": {
+          "faReading": "بایلماییاُراوز",
+          "ipa": "/bilmijoɾuz/"
+        },
+        "meaning": {
+          "fa": "نمی‌دانیم",
+          "en": "we do not know"
+        },
+        "example": {
+          "text": "Bagaj ofisiyle kontrol edelim, başka uçuşa yüklenmiş olabilir ama henüz bilmiyoruz.",
+          "translation": {
+            "fa": "با دفتر بار بررسی کنیم؛ ممکن است در پرواز دیگری بارگیری شده باشد، اما هنوز نمی‌دانیم.",
+            "en": "Let us check with the baggage office; it may have been loaded onto another flight, but we do not know yet."
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "valize",
+        "pronunciation": {
+          "faReading": "وآلایزاِ",
+          "ipa": "/valize/"
+        },
+        "meaning": {
+          "fa": "به چمدان؛ با ihtiyaç: نیاز به چمدان",
+          "en": "the suitcase (dative with need)"
+        },
+        "example": {
+          "text": "Valize ihtiyacım var, içinde önemli belgelerim var.",
+          "translation": {
+            "fa": "به چمدان نیاز دارم؛ مدارک مهمم داخلش است.",
+            "en": "I need the suitcase; my important documents are inside."
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "ihtiyacım",
+        "pronunciation": {
+          "faReading": "یهتییاجاِم",
+          "ipa": "/ihtijadʒɯm/"
+        },
+        "meaning": {
+          "fa": "نیاز من؛ با var: نیاز دارم",
+          "en": "my need; with var: I need"
+        },
+        "example": {
+          "text": "Valize ihtiyacım var, içinde önemli belgelerim var.",
+          "translation": {
+            "fa": "به چمدان نیاز دارم؛ مدارک مهمم داخلش است.",
+            "en": "I need the suitcase; my important documents are inside."
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "var",
+        "pronunciation": {
+          "faReading": "وار",
+          "ipa": "/vaɾ/"
+        },
+        "meaning": {
+          "fa": "هست؛ وجود دارد",
+          "en": "there is; have"
+        },
+        "example": {
+          "text": "Valize ihtiyacım var, içinde önemli belgelerim var.",
+          "translation": {
+            "fa": "به چمدان نیاز دارم؛ مدارک مهمم داخلش است.",
+            "en": "I need the suitcase; my important documents are inside."
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "içinde",
+        "pronunciation": {
+          "faReading": "یچیندِ",
+          "ipa": "/itʃinde/"
+        },
+        "meaning": {
+          "fa": "داخل؛ درون",
+          "en": "inside"
+        },
+        "example": {
+          "text": "Valize ihtiyacım var, içinde önemli belgelerim var.",
+          "translation": {
+            "fa": "به چمدان نیاز دارم؛ مدارک مهمم داخلش است.",
+            "en": "I need the suitcase; my important documents are inside."
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "önemli",
+        "pronunciation": {
+          "faReading": "ؤنِملی",
+          "ipa": "/ønemli/"
+        },
+        "meaning": {
+          "fa": "مهم",
+          "en": "important"
+        },
+        "example": {
+          "text": "Valize ihtiyacım var, içinde önemli belgelerim var.",
+          "translation": {
+            "fa": "به چمدان نیاز دارم؛ مدارک مهمم داخلش است.",
+            "en": "I need the suitcase; my important documents are inside."
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "belgelerim",
+        "pronunciation": {
+          "faReading": "باِلگاِلاِرایم",
+          "ipa": "/belɡeleɾim/"
+        },
+        "meaning": {
+          "fa": "مدارکم",
+          "en": "my documents"
+        },
+        "example": {
+          "text": "Valize ihtiyacım var, içinde önemli belgelerim var.",
+          "translation": {
+            "fa": "به چمدان نیاز دارم؛ مدارک مهمم داخلش است.",
+            "en": "I need the suitcase; my important documents are inside."
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "gecikmiş",
+        "pronunciation": {
+          "faReading": "گاِجایکمایش",
+          "ipa": "/ɡedʒikmiʃ/"
+        },
+        "meaning": {
+          "fa": "با تأخیر؛ تأخیردار",
+          "en": "delayed"
+        },
+        "example": {
+          "text": "Gecikmiş bagaj kaydı açalım, takip numarasını ve iletişim kanalını size vereceğim.",
+          "translation": {
+            "fa": "گزارش تأخیر بار ثبت کنیم؛ شمارهٔ پیگیری و راه تماس را به شما می‌دهم.",
+            "en": "Let us open a delayed-baggage report; I will give you the tracking number and contact channel."
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "kaydı",
+        "pronunciation": {
+          "faReading": "کایداِ",
+          "ipa": "/kajdɯ/"
+        },
+        "meaning": {
+          "fa": "گزارش را؛ در ثبت گزارش تأخیر بار",
+          "en": "the report (object, delayed-baggage record)"
+        },
+        "example": {
+          "text": "Gecikmiş bagaj kaydı açalım, takip numarasını ve iletişim kanalını size vereceğim.",
+          "translation": {
+            "fa": "گزارش تأخیر بار ثبت کنیم؛ شمارهٔ پیگیری و راه تماس را به شما می‌دهم.",
+            "en": "Let us open a delayed-baggage report; I will give you the tracking number and contact channel."
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "açalım",
+        "pronunciation": {
+          "faReading": "آچآلاِم",
+          "ipa": "/atʃalɯm/"
+        },
+        "meaning": {
+          "fa": "باز کنیم؛ با kayıt: گزارش ثبت کنیم",
+          "en": "let us open (a report, with kayıt)"
+        },
+        "example": {
+          "text": "Gecikmiş bagaj kaydı açalım, takip numarasını ve iletişim kanalını size vereceğim.",
+          "translation": {
+            "fa": "گزارش تأخیر بار ثبت کنیم؛ شمارهٔ پیگیری و راه تماس را به شما می‌دهم.",
+            "en": "Let us open a delayed-baggage report; I will give you the tracking number and contact channel."
+          }
+        }
+      },
+      {
+        "id": "w044",
+        "text": "takip",
+        "pronunciation": {
+          "faReading": "تاکیپ",
+          "ipa": "/takip/"
+        },
+        "meaning": {
+          "fa": "دنبال‌کردن؛ با etmek",
+          "en": "following; monitoring (with etmek)"
+        },
+        "example": {
+          "text": "Gecikmiş bagaj kaydı açalım, takip numarasını ve iletişim kanalını size vereceğim.",
+          "translation": {
+            "fa": "گزارش تأخیر بار ثبت کنیم؛ شمارهٔ پیگیری و راه تماس را به شما می‌دهم.",
+            "en": "Let us open a delayed-baggage report; I will give you the tracking number and contact channel."
+          }
+        }
+      },
+      {
+        "id": "w045",
+        "text": "numarasını",
+        "pronunciation": {
+          "faReading": "نوماراساِناِ",
+          "ipa": "/numaɾasɯnɯ/"
+        },
+        "meaning": {
+          "fa": "شماره‌اش را",
+          "en": "the number (object)"
+        },
+        "example": {
+          "text": "Gecikmiş bagaj kaydı açalım, takip numarasını ve iletişim kanalını size vereceğim.",
+          "translation": {
+            "fa": "گزارش تأخیر بار ثبت کنیم؛ شمارهٔ پیگیری و راه تماس را به شما می‌دهم.",
+            "en": "Let us open a delayed-baggage report; I will give you the tracking number and contact channel."
+          }
+        }
+      },
+      {
+        "id": "w046",
+        "text": "ve",
+        "pronunciation": {
+          "faReading": "وِ",
+          "ipa": "/ve/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "and"
+        },
+        "example": {
+          "text": "Gecikmiş bagaj kaydı açalım, takip numarasını ve iletişim kanalını size vereceğim.",
+          "translation": {
+            "fa": "گزارش تأخیر بار ثبت کنیم؛ شمارهٔ پیگیری و راه تماس را به شما می‌دهم.",
+            "en": "Let us open a delayed-baggage report; I will give you the tracking number and contact channel."
+          }
+        }
+      },
+      {
+        "id": "w047",
+        "text": "iletişim",
+        "pronunciation": {
+          "faReading": "یلِتیشیم",
+          "ipa": "/iletiʃim/"
+        },
+        "meaning": {
+          "fa": "ارتباط؛ در اطلاعات تماس",
+          "en": "communication; contact"
+        },
+        "example": {
+          "text": "Gecikmiş bagaj kaydı açalım, takip numarasını ve iletişim kanalını size vereceğim.",
+          "translation": {
+            "fa": "گزارش تأخیر بار ثبت کنیم؛ شمارهٔ پیگیری و راه تماس را به شما می‌دهم.",
+            "en": "Let us open a delayed-baggage report; I will give you the tracking number and contact channel."
+          }
+        }
+      },
+      {
+        "id": "w048",
+        "text": "kanalını",
+        "pronunciation": {
+          "faReading": "کآنآلاِناِ",
+          "ipa": "/kanalɯnɯ/"
+        },
+        "meaning": {
+          "fa": "راه تماس را",
+          "en": "the channel (object)"
+        },
+        "example": {
+          "text": "Gecikmiş bagaj kaydı açalım, takip numarasını ve iletişim kanalını size vereceğim.",
+          "translation": {
+            "fa": "گزارش تأخیر بار ثبت کنیم؛ شمارهٔ پیگیری و راه تماس را به شما می‌دهم.",
+            "en": "Let us open a delayed-baggage report; I will give you the tracking number and contact channel."
+          }
+        }
+      },
+      {
+        "id": "w049",
+        "text": "size",
+        "pronunciation": {
+          "faReading": "سیزِ",
+          "ipa": "/size/"
+        },
+        "meaning": {
+          "fa": "به شما؛ برای شما",
+          "en": "to you"
+        },
+        "example": {
+          "text": "Gecikmiş bagaj kaydı açalım, takip numarasını ve iletişim kanalını size vereceğim.",
+          "translation": {
+            "fa": "گزارش تأخیر بار ثبت کنیم؛ شمارهٔ پیگیری و راه تماس را به شما می‌دهم.",
+            "en": "Let us open a delayed-baggage report; I will give you the tracking number and contact channel."
+          }
+        }
+      },
+      {
+        "id": "w050",
+        "text": "vereceğim",
+        "pronunciation": {
+          "faReading": "وِرِجِژیم",
+          "ipa": "/veɾedʒeʒim/"
+        },
+        "meaning": {
+          "fa": "خواهم داد",
+          "en": "I will give"
+        },
+        "example": {
+          "text": "Gecikmiş bagaj kaydı açalım, takip numarasını ve iletişim kanalını size vereceğim.",
+          "translation": {
+            "fa": "گزارش تأخیر بار ثبت کنیم؛ شمارهٔ پیگیری و راه تماس را به شما می‌دهم.",
+            "en": "Let us open a delayed-baggage report; I will give you the tracking number and contact channel."
+          }
+        }
+      },
+      {
+        "id": "w051",
+        "text": "arama",
+        "pronunciation": {
+          "faReading": "آرآمآ",
+          "ipa": "/aɾama/"
+        },
+        "meaning": {
+          "fa": "جست‌وجو",
+          "en": "search"
+        },
+        "example": {
+          "text": "Arama ne kadar sürer, bulunmazsa ne yapmalıyım?",
+          "translation": {
+            "fa": "جست‌وجو چقدر طول می‌کشد؛ اگر پیدا نشد چه کنم؟",
+            "en": "How long will the search take, and what should I do if it is not found?"
+          }
+        }
+      },
+      {
+        "id": "w052",
+        "text": "ne",
+        "pronunciation": {
+          "faReading": "نِ",
+          "ipa": "/ne/"
+        },
+        "meaning": {
+          "fa": "چه",
+          "en": "what"
+        },
+        "example": {
+          "text": "Arama ne kadar sürer, bulunmazsa ne yapmalıyım?",
+          "translation": {
+            "fa": "جست‌وجو چقدر طول می‌کشد؛ اگر پیدا نشد چه کنم؟",
+            "en": "How long will the search take, and what should I do if it is not found?"
+          }
+        }
+      },
+      {
+        "id": "w053",
+        "text": "kadar",
+        "pronunciation": {
+          "faReading": "کادار",
+          "ipa": "/kadaɾ/"
+        },
+        "meaning": {
+          "fa": "تا؛ در ne kadar: چقدر",
+          "en": "up to; with ne: how much or how long"
+        },
+        "example": {
+          "text": "Arama ne kadar sürer, bulunmazsa ne yapmalıyım?",
+          "translation": {
+            "fa": "جست‌وجو چقدر طول می‌کشد؛ اگر پیدا نشد چه کنم؟",
+            "en": "How long will the search take, and what should I do if it is not found?"
+          }
+        }
+      },
+      {
+        "id": "w054",
+        "text": "sürer",
+        "pronunciation": {
+          "faReading": "سوْرِر",
+          "ipa": "/syɾeɾ/"
+        },
+        "meaning": {
+          "fa": "طول می‌کشد",
+          "en": "takes (time)"
+        },
+        "example": {
+          "text": "Arama ne kadar sürer, bulunmazsa ne yapmalıyım?",
+          "translation": {
+            "fa": "جست‌وجو چقدر طول می‌کشد؛ اگر پیدا نشد چه کنم؟",
+            "en": "How long will the search take, and what should I do if it is not found?"
+          }
+        }
+      },
+      {
+        "id": "w055",
+        "text": "bulunmazsa",
+        "pronunciation": {
+          "faReading": "باولاونمآزسآ",
+          "ipa": "/bulunmazsa/"
+        },
+        "meaning": {
+          "fa": "اگر پیدا نشود",
+          "en": "if it is not found"
+        },
+        "example": {
+          "text": "Arama ne kadar sürer, bulunmazsa ne yapmalıyım?",
+          "translation": {
+            "fa": "جست‌وجو چقدر طول می‌کشد؛ اگر پیدا نشد چه کنم؟",
+            "en": "How long will the search take, and what should I do if it is not found?"
+          }
+        }
+      },
+      {
+        "id": "w056",
+        "text": "yapmalıyım",
+        "pronunciation": {
+          "faReading": "یاپمالاِیاِم",
+          "ipa": "/japmalɯjɯm/"
+        },
+        "meaning": {
+          "fa": "باید انجام دهم",
+          "en": "I should do"
+        },
+        "example": {
+          "text": "Arama ne kadar sürer, bulunmazsa ne yapmalıyım?",
+          "translation": {
+            "fa": "جست‌وجو چقدر طول می‌کشد؛ اگر پیدا نشد چه کنم؟",
+            "en": "How long will the search take, and what should I do if it is not found?"
+          }
+        }
+      },
+      {
+        "id": "w057",
+        "text": "kesin",
+        "pronunciation": {
+          "faReading": "کِسین",
+          "ipa": "/kesin/"
+        },
+        "meaning": {
+          "fa": "قطعی",
+          "en": "final; definite"
+        },
+        "example": {
+          "text": "Kesin süre veremem, başvuru ve masraf koşulları için yazılı bilgiyi inceleyin, tazminat otomatik değil.",
+          "translation": {
+            "fa": "زمان قطعی نمی‌دهم؛ برای شرایط درخواست و هزینه‌ها اطلاعات کتبی را بخوانید؛ غرامت خودکار نیست.",
+            "en": "I cannot give a definite time; read the written information on claims and expenses; compensation is not automatic."
+          }
+        }
+      },
+      {
+        "id": "w058",
+        "text": "süre",
+        "pronunciation": {
+          "faReading": "سوْرِ",
+          "ipa": "/syɾe/"
+        },
+        "meaning": {
+          "fa": "مدت",
+          "en": "period of time"
+        },
+        "example": {
+          "text": "Kesin süre veremem, başvuru ve masraf koşulları için yazılı bilgiyi inceleyin, tazminat otomatik değil.",
+          "translation": {
+            "fa": "زمان قطعی نمی‌دهم؛ برای شرایط درخواست و هزینه‌ها اطلاعات کتبی را بخوانید؛ غرامت خودکار نیست.",
+            "en": "I cannot give a definite time; read the written information on claims and expenses; compensation is not automatic."
+          }
+        }
+      },
+      {
+        "id": "w059",
+        "text": "veremem",
+        "pronunciation": {
+          "faReading": "واِراِماِم",
+          "ipa": "/veɾemem/"
+        },
+        "meaning": {
+          "fa": "نمی‌توانم بدهم",
+          "en": "I cannot give"
+        },
+        "example": {
+          "text": "Kesin süre veremem, başvuru ve masraf koşulları için yazılı bilgiyi inceleyin, tazminat otomatik değil.",
+          "translation": {
+            "fa": "زمان قطعی نمی‌دهم؛ برای شرایط درخواست و هزینه‌ها اطلاعات کتبی را بخوانید؛ غرامت خودکار نیست.",
+            "en": "I cannot give a definite time; read the written information on claims and expenses; compensation is not automatic."
+          }
+        }
+      },
+      {
+        "id": "w060",
+        "text": "başvuru",
+        "pronunciation": {
+          "faReading": "باشوورو",
+          "ipa": "/baʃvuɾu/"
+        },
+        "meaning": {
+          "fa": "درخواست",
+          "en": "application"
+        },
+        "example": {
+          "text": "Kesin süre veremem, başvuru ve masraf koşulları için yazılı bilgiyi inceleyin, tazminat otomatik değil.",
+          "translation": {
+            "fa": "زمان قطعی نمی‌دهم؛ برای شرایط درخواست و هزینه‌ها اطلاعات کتبی را بخوانید؛ غرامت خودکار نیست.",
+            "en": "I cannot give a definite time; read the written information on claims and expenses; compensation is not automatic."
+          }
+        }
+      },
+      {
+        "id": "w061",
+        "text": "masraf",
+        "pronunciation": {
+          "faReading": "مآسرآف",
+          "ipa": "/masɾaf/"
+        },
+        "meaning": {
+          "fa": "هزینه",
+          "en": "expense"
+        },
+        "example": {
+          "text": "Kesin süre veremem, başvuru ve masraf koşulları için yazılı bilgiyi inceleyin, tazminat otomatik değil.",
+          "translation": {
+            "fa": "زمان قطعی نمی‌دهم؛ برای شرایط درخواست و هزینه‌ها اطلاعات کتبی را بخوانید؛ غرامت خودکار نیست.",
+            "en": "I cannot give a definite time; read the written information on claims and expenses; compensation is not automatic."
+          }
+        }
+      },
+      {
+        "id": "w062",
+        "text": "koşulları",
+        "pronunciation": {
+          "faReading": "کُشوللاراِ",
+          "ipa": "/koʃullaɾɯ/"
+        },
+        "meaning": {
+          "fa": "شرایط؛ جزء ترکیب اسمی",
+          "en": "conditions (compound form)"
+        },
+        "example": {
+          "text": "Kesin süre veremem, başvuru ve masraf koşulları için yazılı bilgiyi inceleyin, tazminat otomatik değil.",
+          "translation": {
+            "fa": "زمان قطعی نمی‌دهم؛ برای شرایط درخواست و هزینه‌ها اطلاعات کتبی را بخوانید؛ غرامت خودکار نیست.",
+            "en": "I cannot give a definite time; read the written information on claims and expenses; compensation is not automatic."
+          }
+        }
+      },
+      {
+        "id": "w063",
+        "text": "için",
+        "pronunciation": {
+          "faReading": "یچین",
+          "ipa": "/itʃin/"
+        },
+        "meaning": {
+          "fa": "برای؛ به‌خاطر",
+          "en": "for; because of"
+        },
+        "example": {
+          "text": "Kesin süre veremem, başvuru ve masraf koşulları için yazılı bilgiyi inceleyin, tazminat otomatik değil.",
+          "translation": {
+            "fa": "زمان قطعی نمی‌دهم؛ برای شرایط درخواست و هزینه‌ها اطلاعات کتبی را بخوانید؛ غرامت خودکار نیست.",
+            "en": "I cannot give a definite time; read the written information on claims and expenses; compensation is not automatic."
+          }
+        }
+      },
+      {
+        "id": "w064",
+        "text": "yazılı",
+        "pronunciation": {
+          "faReading": "یازاِلاِ",
+          "ipa": "/jazɯlɯ/"
+        },
+        "meaning": {
+          "fa": "نوشته‌شده",
+          "en": "written"
+        },
+        "example": {
+          "text": "Kesin süre veremem, başvuru ve masraf koşulları için yazılı bilgiyi inceleyin, tazminat otomatik değil.",
+          "translation": {
+            "fa": "زمان قطعی نمی‌دهم؛ برای شرایط درخواست و هزینه‌ها اطلاعات کتبی را بخوانید؛ غرامت خودکار نیست.",
+            "en": "I cannot give a definite time; read the written information on claims and expenses; compensation is not automatic."
+          }
+        }
+      },
+      {
+        "id": "w065",
+        "text": "bilgiyi",
+        "pronunciation": {
+          "faReading": "بایلگاییای",
+          "ipa": "/bilɡiji/"
+        },
+        "meaning": {
+          "fa": "اطلاعات را",
+          "en": "the information (object)"
+        },
+        "example": {
+          "text": "Kesin süre veremem, başvuru ve masraf koşulları için yazılı bilgiyi inceleyin, tazminat otomatik değil.",
+          "translation": {
+            "fa": "زمان قطعی نمی‌دهم؛ برای شرایط درخواست و هزینه‌ها اطلاعات کتبی را بخوانید؛ غرامت خودکار نیست.",
+            "en": "I cannot give a definite time; read the written information on claims and expenses; compensation is not automatic."
+          }
+        }
+      },
+      {
+        "id": "w066",
+        "text": "inceleyin",
+        "pronunciation": {
+          "faReading": "اینجاِلاِیاین",
+          "ipa": "/indʒelejin/"
+        },
+        "meaning": {
+          "fa": "بررسی کنید",
+          "en": "examine (polite imperative)"
+        },
+        "example": {
+          "text": "Kesin süre veremem, başvuru ve masraf koşulları için yazılı bilgiyi inceleyin, tazminat otomatik değil.",
+          "translation": {
+            "fa": "زمان قطعی نمی‌دهم؛ برای شرایط درخواست و هزینه‌ها اطلاعات کتبی را بخوانید؛ غرامت خودکار نیست.",
+            "en": "I cannot give a definite time; read the written information on claims and expenses; compensation is not automatic."
+          }
+        }
+      },
+      {
+        "id": "w067",
+        "text": "tazminat",
+        "pronunciation": {
+          "faReading": "تآزماینآت",
+          "ipa": "/tazminat/"
+        },
+        "meaning": {
+          "fa": "غرامت",
+          "en": "compensation"
+        },
+        "example": {
+          "text": "Kesin süre veremem, başvuru ve masraf koşulları için yazılı bilgiyi inceleyin, tazminat otomatik değil.",
+          "translation": {
+            "fa": "زمان قطعی نمی‌دهم؛ برای شرایط درخواست و هزینه‌ها اطلاعات کتبی را بخوانید؛ غرامت خودکار نیست.",
+            "en": "I cannot give a definite time; read the written information on claims and expenses; compensation is not automatic."
+          }
+        }
+      },
+      {
+        "id": "w068",
+        "text": "otomatik",
+        "pronunciation": {
+          "faReading": "اُتُماتیک",
+          "ipa": "/otomatik/"
+        },
+        "meaning": {
+          "fa": "خودکار",
+          "en": "automatic"
+        },
+        "example": {
+          "text": "Kesin süre veremem, başvuru ve masraf koşulları için yazılı bilgiyi inceleyin, tazminat otomatik değil.",
+          "translation": {
+            "fa": "زمان قطعی نمی‌دهم؛ برای شرایط درخواست و هزینه‌ها اطلاعات کتبی را بخوانید؛ غرامت خودکار نیست.",
+            "en": "I cannot give a definite time; read the written information on claims and expenses; compensation is not automatic."
+          }
+        }
+      },
+      {
+        "id": "w069",
+        "text": "değil",
+        "pronunciation": {
+          "faReading": "دِییل",
+          "ipa": "/dejil/"
+        },
+        "meaning": {
+          "fa": "نیست",
+          "en": "not"
+        },
+        "example": {
+          "text": "Kesin süre veremem, başvuru ve masraf koşulları için yazılı bilgiyi inceleyin, tazminat otomatik değil.",
+          "translation": {
+            "fa": "زمان قطعی نمی‌دهم؛ برای شرایط درخواست و هزینه‌ها اطلاعات کتبی را بخوانید؛ غرامت خودکار نیست.",
+            "en": "I cannot give a definite time; read the written information on claims and expenses; compensation is not automatic."
+          }
+        }
+      },
+      {
+        "id": "w070",
+        "text": "bilgilerimi",
+        "pronunciation": {
+          "faReading": "بایلگایلاِرایمای",
+          "ipa": "/bilɡileɾimi/"
+        },
+        "meaning": {
+          "fa": "اطلاعاتم را",
+          "en": "my details (object)"
+        },
+        "example": {
+          "text": "İletişim bilgilerimi nereye yazmalıyım?",
+          "translation": {
+            "fa": "اطلاعات تماسم را کجا بنویسم؟",
+            "en": "Where should I write my contact details?"
+          }
+        }
+      },
+      {
+        "id": "w071",
+        "text": "nereye",
+        "pronunciation": {
+          "faReading": "ناِراِیاِ",
+          "ipa": "/neɾeje/"
+        },
+        "meaning": {
+          "fa": "به کجا",
+          "en": "where to"
+        },
+        "example": {
+          "text": "İletişim bilgilerimi nereye yazmalıyım?",
+          "translation": {
+            "fa": "اطلاعات تماسم را کجا بنویسم؟",
+            "en": "Where should I write my contact details?"
+          }
+        }
+      },
+      {
+        "id": "w072",
+        "text": "yazmalıyım",
+        "pronunciation": {
+          "faReading": "یآزمآلاِیاِم",
+          "ipa": "/jazmalɯjɯm/"
+        },
+        "meaning": {
+          "fa": "باید بنویسم",
+          "en": "I should write"
+        },
+        "example": {
+          "text": "İletişim bilgilerimi nereye yazmalıyım?",
+          "translation": {
+            "fa": "اطلاعات تماسم را کجا بنویسم؟",
+            "en": "Where should I write my contact details?"
+          }
+        }
+      },
+      {
+        "id": "w073",
+        "text": "bu",
+        "pronunciation": {
+          "faReading": "بو",
+          "ipa": "/bu/"
+        },
+        "meaning": {
+          "fa": "این",
+          "en": "this"
+        },
+        "example": {
+          "text": "Bu resmî forma yazın, haber olduğunda arayacağız, gerekli harcamaların fişlerini saklayın.",
+          "translation": {
+            "fa": "در این فرم رسمی بنویسید؛ خبری شد تماس می‌گیریم؛ رسید هزینه‌های ضروری را نگه دارید.",
+            "en": "Write them on this official form; we will call when there is news; keep receipts for necessary expenses."
+          }
+        }
+      },
+      {
+        "id": "w074",
+        "text": "resmî",
+        "pronunciation": {
+          "faReading": "رِسمی",
+          "ipa": "/ɾesmiː/"
+        },
+        "meaning": {
+          "fa": "رسمی",
+          "en": "official"
+        },
+        "example": {
+          "text": "Bu resmî forma yazın, haber olduğunda arayacağız, gerekli harcamaların fişlerini saklayın.",
+          "translation": {
+            "fa": "در این فرم رسمی بنویسید؛ خبری شد تماس می‌گیریم؛ رسید هزینه‌های ضروری را نگه دارید.",
+            "en": "Write them on this official form; we will call when there is news; keep receipts for necessary expenses."
+          }
+        }
+      },
+      {
+        "id": "w075",
+        "text": "forma",
+        "pronunciation": {
+          "faReading": "فاُرمآ",
+          "ipa": "/foɾma/"
+        },
+        "meaning": {
+          "fa": "در فرم؛ به فرم",
+          "en": "on the form"
+        },
+        "example": {
+          "text": "Bu resmî forma yazın, haber olduğunda arayacağız, gerekli harcamaların fişlerini saklayın.",
+          "translation": {
+            "fa": "در این فرم رسمی بنویسید؛ خبری شد تماس می‌گیریم؛ رسید هزینه‌های ضروری را نگه دارید.",
+            "en": "Write them on this official form; we will call when there is news; keep receipts for necessary expenses."
+          }
+        }
+      },
+      {
+        "id": "w076",
+        "text": "yazın",
+        "pronunciation": {
+          "faReading": "یآزاِن",
+          "ipa": "/jazɯn/"
+        },
+        "meaning": {
+          "fa": "بنویسید",
+          "en": "write down (polite imperative)"
+        },
+        "example": {
+          "text": "Bu resmî forma yazın, haber olduğunda arayacağız, gerekli harcamaların fişlerini saklayın.",
+          "translation": {
+            "fa": "در این فرم رسمی بنویسید؛ خبری شد تماس می‌گیریم؛ رسید هزینه‌های ضروری را نگه دارید.",
+            "en": "Write them on this official form; we will call when there is news; keep receipts for necessary expenses."
+          }
+        }
+      },
+      {
+        "id": "w077",
+        "text": "haber",
+        "pronunciation": {
+          "faReading": "هابِر",
+          "ipa": "/habeɾ/"
+        },
+        "meaning": {
+          "fa": "خبر؛ اطلاعات تازه",
+          "en": "news; an update"
+        },
+        "example": {
+          "text": "Bu resmî forma yazın, haber olduğunda arayacağız, gerekli harcamaların fişlerini saklayın.",
+          "translation": {
+            "fa": "در این فرم رسمی بنویسید؛ خبری شد تماس می‌گیریم؛ رسید هزینه‌های ضروری را نگه دارید.",
+            "en": "Write them on this official form; we will call when there is news; keep receipts for necessary expenses."
+          }
+        }
+      },
+      {
+        "id": "w078",
+        "text": "olduğunda",
+        "pronunciation": {
+          "faReading": "اُلدو:ندا",
+          "ipa": "/olduːnda/"
+        },
+        "meaning": {
+          "fa": "وقتی هست",
+          "en": "when it is"
+        },
+        "example": {
+          "text": "Bu resmî forma yazın, haber olduğunda arayacağız, gerekli harcamaların fişlerini saklayın.",
+          "translation": {
+            "fa": "در این فرم رسمی بنویسید؛ خبری شد تماس می‌گیریم؛ رسید هزینه‌های ضروری را نگه دارید.",
+            "en": "Write them on this official form; we will call when there is news; keep receipts for necessary expenses."
+          }
+        }
+      },
+      {
+        "id": "w079",
+        "text": "arayacağız",
+        "pronunciation": {
+          "faReading": "آرآیآجآاِز",
+          "ipa": "/aɾajadʒaɯz/"
+        },
+        "meaning": {
+          "fa": "تماس خواهیم گرفت",
+          "en": "we will call"
+        },
+        "example": {
+          "text": "Bu resmî forma yazın, haber olduğunda arayacağız, gerekli harcamaların fişlerini saklayın.",
+          "translation": {
+            "fa": "در این فرم رسمی بنویسید؛ خبری شد تماس می‌گیریم؛ رسید هزینه‌های ضروری را نگه دارید.",
+            "en": "Write them on this official form; we will call when there is news; keep receipts for necessary expenses."
+          }
+        }
+      },
+      {
+        "id": "w080",
+        "text": "gerekli",
+        "pronunciation": {
+          "faReading": "گاِراِکلای",
+          "ipa": "/ɡeɾekli/"
+        },
+        "meaning": {
+          "fa": "لازم",
+          "en": "necessary"
+        },
+        "example": {
+          "text": "Bu resmî forma yazın, haber olduğunda arayacağız, gerekli harcamaların fişlerini saklayın.",
+          "translation": {
+            "fa": "در این فرم رسمی بنویسید؛ خبری شد تماس می‌گیریم؛ رسید هزینه‌های ضروری را نگه دارید.",
+            "en": "Write them on this official form; we will call when there is news; keep receipts for necessary expenses."
+          }
+        }
+      },
+      {
+        "id": "w081",
+        "text": "harcamaların",
+        "pronunciation": {
+          "faReading": "هآرجآمآلآراِن",
+          "ipa": "/haɾdʒamalaɾɯn/"
+        },
+        "meaning": {
+          "fa": "هزینه‌ها؛ در ترکیب ملکی",
+          "en": "of expenses"
+        },
+        "example": {
+          "text": "Bu resmî forma yazın, haber olduğunda arayacağız, gerekli harcamaların fişlerini saklayın.",
+          "translation": {
+            "fa": "در این فرم رسمی بنویسید؛ خبری شد تماس می‌گیریم؛ رسید هزینه‌های ضروری را نگه دارید.",
+            "en": "Write them on this official form; we will call when there is news; keep receipts for necessary expenses."
+          }
+        }
+      },
+      {
+        "id": "w082",
+        "text": "fişlerini",
+        "pronunciation": {
+          "faReading": "فایشلاِراینای",
+          "ipa": "/fiʃleɾini/"
+        },
+        "meaning": {
+          "fa": "رسیدهای آن را",
+          "en": "their receipts (object)"
+        },
+        "example": {
+          "text": "Bu resmî forma yazın, haber olduğunda arayacağız, gerekli harcamaların fişlerini saklayın.",
+          "translation": {
+            "fa": "در این فرم رسمی بنویسید؛ خبری شد تماس می‌گیریم؛ رسید هزینه‌های ضروری را نگه دارید.",
+            "en": "Write them on this official form; we will call when there is news; keep receipts for necessary expenses."
+          }
+        }
+      },
+      {
+        "id": "w083",
+        "text": "saklayın",
+        "pronunciation": {
+          "faReading": "ساکلایاِن",
+          "ipa": "/saklajɯn/"
+        },
+        "meaning": {
+          "fa": "نگه دارید",
+          "en": "keep (polite)"
+        },
+        "example": {
+          "text": "Bu resmî forma yazın, haber olduğunda arayacağız, gerekli harcamaların fişlerini saklayın.",
+          "translation": {
+            "fa": "در این فرم رسمی بنویسید؛ خبری شد تماس می‌گیریم؛ رسید هزینه‌های ضروری را نگه دارید.",
+            "en": "Write them on this official form; we will call when there is news; keep receipts for necessary expenses."
+          }
+        }
+      },
+      {
+        "id": "w084",
+        "text": "formu",
+        "pronunciation": {
+          "faReading": "فاُرماو",
+          "ipa": "/foɾmu/"
+        },
+        "meaning": {
+          "fa": "فرم را",
+          "en": "the form (object)"
+        },
+        "example": {
+          "text": "Formu dolduracağım, valiz henüz bulunmadı, umarım yakında haber gelir.",
+          "translation": {
+            "fa": "فرم را پر می‌کنم؛ چمدان هنوز پیدا نشده؛ امیدوارم زود خبر برسد.",
+            "en": "I will fill in the form; the suitcase has not been found yet; I hope there is news soon."
+          }
+        }
+      },
+      {
+        "id": "w085",
+        "text": "dolduracağım",
+        "pronunciation": {
+          "faReading": "داُلداورآجآاِم",
+          "ipa": "/dolduɾadʒaɯm/"
+        },
+        "meaning": {
+          "fa": "پر خواهم کرد",
+          "en": "I will fill in"
+        },
+        "example": {
+          "text": "Formu dolduracağım, valiz henüz bulunmadı, umarım yakında haber gelir.",
+          "translation": {
+            "fa": "فرم را پر می‌کنم؛ چمدان هنوز پیدا نشده؛ امیدوارم زود خبر برسد.",
+            "en": "I will fill in the form; the suitcase has not been found yet; I hope there is news soon."
+          }
+        }
+      },
+      {
+        "id": "w086",
+        "text": "valiz",
+        "pronunciation": {
+          "faReading": "وآلایز",
+          "ipa": "/valiz/"
+        },
+        "meaning": {
+          "fa": "چمدان",
+          "en": "suitcase"
+        },
+        "example": {
+          "text": "Formu dolduracağım, valiz henüz bulunmadı, umarım yakında haber gelir.",
+          "translation": {
+            "fa": "فرم را پر می‌کنم؛ چمدان هنوز پیدا نشده؛ امیدوارم زود خبر برسد.",
+            "en": "I will fill in the form; the suitcase has not been found yet; I hope there is news soon."
+          }
+        }
+      },
+      {
+        "id": "w087",
+        "text": "bulunmadı",
+        "pronunciation": {
+          "faReading": "باولاونمآداِ",
+          "ipa": "/bulunmadɯ/"
+        },
+        "meaning": {
+          "fa": "پیدا نشده",
+          "en": "has not been found"
+        },
+        "example": {
+          "text": "Formu dolduracağım, valiz henüz bulunmadı, umarım yakında haber gelir.",
+          "translation": {
+            "fa": "فرم را پر می‌کنم؛ چمدان هنوز پیدا نشده؛ امیدوارم زود خبر برسد.",
+            "en": "I will fill in the form; the suitcase has not been found yet; I hope there is news soon."
+          }
+        }
+      },
+      {
+        "id": "w088",
+        "text": "umarım",
+        "pronunciation": {
+          "faReading": "وماراِم",
+          "ipa": "/umaɾɯm/"
+        },
+        "meaning": {
+          "fa": "امیدوارم",
+          "en": "I hope"
+        },
+        "example": {
+          "text": "Formu dolduracağım, valiz henüz bulunmadı, umarım yakında haber gelir.",
+          "translation": {
+            "fa": "فرم را پر می‌کنم؛ چمدان هنوز پیدا نشده؛ امیدوارم زود خبر برسد.",
+            "en": "I will fill in the form; the suitcase has not been found yet; I hope there is news soon."
+          }
+        }
+      },
+      {
+        "id": "w089",
+        "text": "yakında",
+        "pronunciation": {
+          "faReading": "یآکاِندآ",
+          "ipa": "/jakɯnda/"
+        },
+        "meaning": {
+          "fa": "به‌زودی",
+          "en": "soon"
+        },
+        "example": {
+          "text": "Formu dolduracağım, valiz henüz bulunmadı, umarım yakında haber gelir.",
+          "translation": {
+            "fa": "فرم را پر می‌کنم؛ چمدان هنوز پیدا نشده؛ امیدوارم زود خبر برسد.",
+            "en": "I will fill in the form; the suitcase has not been found yet; I hope there is news soon."
+          }
+        }
+      },
+      {
+        "id": "w090",
+        "text": "haber",
+        "pronunciation": {
+          "faReading": "هابِر",
+          "ipa": "/habeɾ/"
+        },
+        "meaning": {
+          "fa": "خبر",
+          "en": "news"
+        },
+        "example": {
+          "text": "Formu dolduracağım, valiz henüz bulunmadı, umarım yakında haber gelir.",
+          "translation": {
+            "fa": "فرم را پر می‌کنم؛ چمدان هنوز پیدا نشده؛ امیدوارم زود خبر برسد.",
+            "en": "I will fill in the form; the suitcase has not been found yet; I hope there is news soon."
+          }
+        }
+      },
+      {
+        "id": "w091",
+        "text": "gelir",
+        "pronunciation": {
+          "faReading": "گِلیر",
+          "ipa": "/ɡeliɾ/"
+        },
+        "meaning": {
+          "fa": "برسد؛ دربارهٔ خبر",
+          "en": "arrives (of news)"
+        },
+        "example": {
+          "text": "Formu dolduracağım, valiz henüz bulunmadı, umarım yakında haber gelir.",
+          "translation": {
+            "fa": "فرم را پر می‌کنم؛ چمدان هنوز پیدا نشده؛ امیدوارم زود خبر برسد.",
+            "en": "I will fill in the form; the suitcase has not been found yet; I hope there is news soon."
+          }
+        }
+      },
+      {
+        "id": "w092",
+        "text": "biz",
+        "pronunciation": {
+          "faReading": "بیز",
+          "ipa": "/biz/"
+        },
+        "meaning": {
+          "fa": "ما",
+          "en": "we"
+        },
+        "example": {
+          "text": "Biz de umuyoruz, temel ihtiyaç desteğinin bu durumdaki koşullarını da kontrol edelim.",
+          "translation": {
+            "fa": "ما هم امیدواریم؛ شرایط کمک برای نیازهای اساسی در این وضعیت را هم بررسی کنیم.",
+            "en": "We hope so too; let us also check the conditions for basic-needs assistance in this situation."
+          }
+        }
+      },
+      {
+        "id": "w093",
+        "text": "de",
+        "pronunciation": {
+          "faReading": "دِ",
+          "ipa": "/de/"
+        },
+        "meaning": {
+          "fa": "هم؛ نیز",
+          "en": "also; too"
+        },
+        "example": {
+          "text": "Biz de umuyoruz, temel ihtiyaç desteğinin bu durumdaki koşullarını da kontrol edelim.",
+          "translation": {
+            "fa": "ما هم امیدواریم؛ شرایط کمک برای نیازهای اساسی در این وضعیت را هم بررسی کنیم.",
+            "en": "We hope so too; let us also check the conditions for basic-needs assistance in this situation."
+          }
+        }
+      },
+      {
+        "id": "w094",
+        "text": "umuyoruz",
+        "pronunciation": {
+          "faReading": "اوماویاُراوز",
+          "ipa": "/umujoɾuz/"
+        },
+        "meaning": {
+          "fa": "امیدواریم",
+          "en": "we hope"
+        },
+        "example": {
+          "text": "Biz de umuyoruz, temel ihtiyaç desteğinin bu durumdaki koşullarını da kontrol edelim.",
+          "translation": {
+            "fa": "ما هم امیدواریم؛ شرایط کمک برای نیازهای اساسی در این وضعیت را هم بررسی کنیم.",
+            "en": "We hope so too; let us also check the conditions for basic-needs assistance in this situation."
+          }
+        }
+      },
+      {
+        "id": "w095",
+        "text": "temel",
+        "pronunciation": {
+          "faReading": "تِمِل",
+          "ipa": "/temel/"
+        },
+        "meaning": {
+          "fa": "ضروری؛ اساسی",
+          "en": "essential"
+        },
+        "example": {
+          "text": "Biz de umuyoruz, temel ihtiyaç desteğinin bu durumdaki koşullarını da kontrol edelim.",
+          "translation": {
+            "fa": "ما هم امیدواریم؛ شرایط کمک برای نیازهای اساسی در این وضعیت را هم بررسی کنیم.",
+            "en": "We hope so too; let us also check the conditions for basic-needs assistance in this situation."
+          }
+        }
+      },
+      {
+        "id": "w096",
+        "text": "ihtiyaç",
+        "pronunciation": {
+          "faReading": "یهتییاچ",
+          "ipa": "/ihtijatʃ/"
+        },
+        "meaning": {
+          "fa": "نیاز",
+          "en": "need"
+        },
+        "example": {
+          "text": "Biz de umuyoruz, temel ihtiyaç desteğinin bu durumdaki koşullarını da kontrol edelim.",
+          "translation": {
+            "fa": "ما هم امیدواریم؛ شرایط کمک برای نیازهای اساسی در این وضعیت را هم بررسی کنیم.",
+            "en": "We hope so too; let us also check the conditions for basic-needs assistance in this situation."
+          }
+        }
+      },
+      {
+        "id": "w097",
+        "text": "desteğinin",
+        "pronunciation": {
+          "faReading": "داِستاِایناین",
+          "ipa": "/desteinin/"
+        },
+        "meaning": {
+          "fa": "کمکِ؛ در ترکیب ملکی",
+          "en": "of the assistance"
+        },
+        "example": {
+          "text": "Biz de umuyoruz, temel ihtiyaç desteğinin bu durumdaki koşullarını da kontrol edelim.",
+          "translation": {
+            "fa": "ما هم امیدواریم؛ شرایط کمک برای نیازهای اساسی در این وضعیت را هم بررسی کنیم.",
+            "en": "We hope so too; let us also check the conditions for basic-needs assistance in this situation."
+          }
+        }
+      },
+      {
+        "id": "w098",
+        "text": "durumdaki",
+        "pronunciation": {
+          "faReading": "داوراومدآکای",
+          "ipa": "/duɾumdaki/"
+        },
+        "meaning": {
+          "fa": "در این وضعیت؛ وصفی",
+          "en": "in the situation (modifier)"
+        },
+        "example": {
+          "text": "Biz de umuyoruz, temel ihtiyaç desteğinin bu durumdaki koşullarını da kontrol edelim.",
+          "translation": {
+            "fa": "ما هم امیدواریم؛ شرایط کمک برای نیازهای اساسی در این وضعیت را هم بررسی کنیم.",
+            "en": "We hope so too; let us also check the conditions for basic-needs assistance in this situation."
+          }
+        }
+      },
+      {
+        "id": "w099",
+        "text": "koşullarını",
+        "pronunciation": {
+          "faReading": "کُشوللاراِناِ",
+          "ipa": "/koʃullaɾɯnɯ/"
+        },
+        "meaning": {
+          "fa": "شرایطش را",
+          "en": "its terms (object)"
+        },
+        "example": {
+          "text": "Biz de umuyoruz, temel ihtiyaç desteğinin bu durumdaki koşullarını da kontrol edelim.",
+          "translation": {
+            "fa": "ما هم امیدواریم؛ شرایط کمک برای نیازهای اساسی در این وضعیت را هم بررسی کنیم.",
+            "en": "We hope so too; let us also check the conditions for basic-needs assistance in this situation."
+          }
+        }
+      },
+      {
+        "id": "w100",
+        "text": "da",
+        "pronunciation": {
+          "faReading": "دا",
+          "ipa": "/da/"
+        },
+        "meaning": {
+          "fa": "هم؛ نیز",
+          "en": "also; too"
+        },
+        "example": {
+          "text": "Biz de umuyoruz, temel ihtiyaç desteğinin bu durumdaki koşullarını da kontrol edelim.",
+          "translation": {
+            "fa": "ما هم امیدواریم؛ شرایط کمک برای نیازهای اساسی در این وضعیت را هم بررسی کنیم.",
+            "en": "We hope so too; let us also check the conditions for basic-needs assistance in this situation."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "ساخت: مدت زیادی است منتظرم",
+          "en": "Form: I have been waiting a long time"
+        },
+        "explanation": {
+          "fa": "süredir تداوم تا اکنون را می‌گوید؛ gelmedi فقط نرسیدن بار را تأیید می‌کند، نه علت آن را.",
+          "en": "süredir marks duration continuing now; gelmedi confirms nonarrival, not its cause."
+        },
+        "example": {
+          "text": "Bagaj teslim alanında uzun süredir bekliyorum, valizim gelmedi.",
+          "translation": {
+            "fa": "مدت زیادی در محل تحویل بار منتظرم؛ چمدانم نیامده.",
+            "en": "I have been waiting at baggage claim a long time; my suitcase has not arrived."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: duration + -DIr; present progressive",
+          "en": "Pattern for this use: duration + -DIr; present progressive"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "uzun süredir bekliyorum"
+                },
+                {
+                  "text": "duration + -DIr; present progressive"
+                },
+                {
+                  "fa": "مدت زیادی است منتظرم",
+                  "en": "I have been waiting a long time"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "ساخت: با پرواز شمارهٔ هفت سه دو از استانبول آمدم",
+          "en": "Form: I arrived on flight seven three two from Istanbul"
+        },
+        "explanation": {
+          "fa": "عدد شناسهٔ پرواز رقم‌به‌رقم خوانده می‌شود؛ -dan مبدأ و -la وسیله/پرواز را نشان می‌دهند.",
+          "en": "The flight identifier is read digit by digit; -dan gives origin and -la the means or flight."
+        },
+        "example": {
+          "text": "İstanbul'dan yedi üç iki numaralı uçuşla geldim, etiketim numaralı mavi bir çıkartma.",
+          "translation": {
+            "fa": "با پرواز شمارهٔ هفت سه دو از استانبول آمدم؛ برچسبم یک برچسب آبی شماره‌دار است.",
+            "en": "I arrived on flight seven three two from Istanbul; my tag is a numbered blue sticker."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: proper noun + -DAn; number; -(y)lA",
+          "en": "Pattern for this use: proper noun + -DAn; number; -(y)lA"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "İstanbul'dan yedi üç iki numaralı uçuşla geldim"
+                },
+                {
+                  "text": "proper noun + -DAn; number; -(y)lA"
+                },
+                {
+                  "fa": "با پرواز شمارهٔ هفت سه دو از استانبول آمدم",
+                  "en": "I arrived on flight seven three two from Istanbul"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "ساخت: ممکن است در پرواز دیگری بارگیری شده باشد",
+          "en": "Form: It may have been loaded onto another flight"
+        },
+        "explanation": {
+          "fa": "گذشتهٔ مجهول با olabilir احتمال است؛ henüz bilmiyoruz نتیجه‌گیری قطعی دربارهٔ جای بار را رد می‌کند.",
+          "en": "A passive past with olabilir expresses possibility; henüz bilmiyoruz rejects certainty about the bag's location."
+        },
+        "example": {
+          "text": "Bagaj ofisiyle kontrol edelim, başka uçuşa yüklenmiş olabilir ama henüz bilmiyoruz.",
+          "translation": {
+            "fa": "با دفتر بار بررسی کنیم؛ ممکن است در پرواز دیگری بارگیری شده باشد، اما هنوز نمی‌دانیم.",
+            "en": "Let us check with the baggage office; it may have been loaded onto another flight, but we do not know yet."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: passive -n; -mIş olabilir",
+          "en": "Pattern for this use: passive -n; -mIş olabilir"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "başka uçuşa yüklenmiş olabilir"
+                },
+                {
+                  "text": "passive -n; -mIş olabilir"
+                },
+                {
+                  "fa": "ممکن است در پرواز دیگری بارگیری شده باشد",
+                  "en": "It may have been loaded onto another flight"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "ساخت: گزارش تأخیر بار ثبت کنیم",
+          "en": "Form: Let us open a delayed-baggage report"
+        },
+        "explanation": {
+          "fa": "kayıt açmak ثبت پرونده است؛ پیشنهاد ثبت و دادن شمارهٔ پیگیری به معنی پیداشدن بار نیست.",
+          "en": "kayıt açmak means open a record; proposing a report and tracking number does not mean the bag is found."
+        },
+        "example": {
+          "text": "Gecikmiş bagaj kaydı açalım, takip numarasını ve iletişim kanalını size vereceğim.",
+          "translation": {
+            "fa": "گزارش تأخیر بار ثبت کنیم؛ شمارهٔ پیگیری و راه تماس را به شما می‌دهم.",
+            "en": "Let us open a delayed-baggage report; I will give you the tracking number and contact channel."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: compound object; -AlIm",
+          "en": "Pattern for this use: compound object; -AlIm"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Gecikmiş bagaj kaydı açalım"
+                },
+                {
+                  "text": "compound object; -AlIm"
+                },
+                {
+                  "fa": "گزارش تأخیر بار ثبت کنیم",
+                  "en": "Let us open a delayed-baggage report"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "ساخت: غرامت خودکار نیست",
+          "en": "Form: Compensation is not automatic"
+        },
+        "explanation": {
+          "fa": "değil صفت اسمی را منفی می‌کند؛ زمان، شرایط درخواست و هزینه باید در اطلاعات کتبی بررسی شوند.",
+          "en": "değil negates the nominal predicate; timing, claim terms, and expenses require written information."
+        },
+        "example": {
+          "text": "Kesin süre veremem, başvuru ve masraf koşulları için yazılı bilgiyi inceleyin, tazminat otomatik değil.",
+          "translation": {
+            "fa": "زمان قطعی نمی‌دهم؛ برای شرایط درخواست و هزینه‌ها اطلاعات کتبی را بخوانید؛ غرامت خودکار نیست.",
+            "en": "I cannot give a definite time; read the written information on claims and expenses; compensation is not automatic."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: nominal predicate; değil",
+          "en": "Pattern for this use: nominal predicate; değil"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "tazminat otomatik değil"
+                },
+                {
+                  "text": "nominal predicate; değil"
+                },
+                {
+                  "fa": "غرامت خودکار نیست",
+                  "en": "Compensation is not automatic"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g06",
+        "title": {
+          "fa": "ساخت: رسید هزینه‌های ضروری را نگه دارید",
+          "en": "Form: Keep receipts for necessary expenses"
+        },
+        "explanation": {
+          "fa": "fişlerini مفعول جمع در ترکیب ملکی است؛ نگه‌داشتن رسید تضمین قبول همهٔ هزینه‌ها نیست.",
+          "en": "fişlerini is a plural object in a possessive construction; keeping receipts does not guarantee all costs are accepted."
+        },
+        "example": {
+          "text": "Bu resmî forma yazın, haber olduğunda arayacağız, gerekli harcamaların fişlerini saklayın.",
+          "translation": {
+            "fa": "در این فرم رسمی بنویسید؛ خبری شد تماس می‌گیریم؛ رسید هزینه‌های ضروری را نگه دارید.",
+            "en": "Write them on this official form; we will call when there is news; keep receipts for necessary expenses."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: genitive compound object; imperative",
+          "en": "Pattern for this use: genitive compound object; imperative"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "gerekli harcamaların fişlerini saklayın"
+                },
+                {
+                  "text": "genitive compound object; imperative"
+                },
+                {
+                  "fa": "رسید هزینه‌های ضروری را نگه دارید",
+                  "en": "Keep receipts for necessary expenses"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "uzun süredir bekliyorum",
+        "pronunciation": {
+          "faReading": "وزون سوْرِدیر بِکلییُروم",
+          "ipa": "/uzun syɾediɾ beklijoɾum/"
+        },
+        "meaning": {
+          "fa": "مدت زیادی است منتظرم",
+          "en": "I have been waiting a long time"
+        },
+        "context": {
+          "fa": "süredir تداوم تا اکنون را می‌گوید؛ gelmedi فقط نرسیدن بار را تأیید می‌کند، نه علت آن را.",
+          "en": "süredir marks duration continuing now; gelmedi confirms nonarrival, not its cause."
+        },
+        "example": {
+          "text": "Bagaj teslim alanında uzun süredir bekliyorum, valizim gelmedi.",
+          "translation": {
+            "fa": "مدت زیادی در محل تحویل بار منتظرم؛ چمدانم نیامده.",
+            "en": "I have been waiting at baggage claim a long time; my suitcase has not arrived."
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "İstanbul'dan yedi üç iki numaralı uçuşla geldim",
+        "pronunciation": {
+          "faReading": "ایستآنباولدآن یِدی وْچ یکی نومارالاِ اوچاوشلآ گاِلدایم",
+          "ipa": "/istanbuldan jedi ytʃ iki numaɾalɯ utʃuʃla ɡeldim/"
+        },
+        "meaning": {
+          "fa": "با پرواز شمارهٔ هفت سه دو از استانبول آمدم",
+          "en": "I arrived on flight seven three two from Istanbul"
+        },
+        "context": {
+          "fa": "عدد شناسهٔ پرواز رقم‌به‌رقم خوانده می‌شود؛ -dan مبدأ و -la وسیله/پرواز را نشان می‌دهند.",
+          "en": "The flight identifier is read digit by digit; -dan gives origin and -la the means or flight."
+        },
+        "example": {
+          "text": "İstanbul'dan yedi üç iki numaralı uçuşla geldim, etiketim numaralı mavi bir çıkartma.",
+          "translation": {
+            "fa": "با پرواز شمارهٔ هفت سه دو از استانبول آمدم؛ برچسبم یک برچسب آبی شماره‌دار است.",
+            "en": "I arrived on flight seven three two from Istanbul; my tag is a numbered blue sticker."
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "başka uçuşa yüklenmiş olabilir",
+        "pronunciation": {
+          "faReading": "باشکا اوچاوشآ یوْکلاِنمایش اُلابیلیر",
+          "ipa": "/baʃka utʃuʃa jyklenmiʃ olabiliɾ/"
+        },
+        "meaning": {
+          "fa": "ممکن است در پرواز دیگری بارگیری شده باشد",
+          "en": "It may have been loaded onto another flight"
+        },
+        "context": {
+          "fa": "گذشتهٔ مجهول با olabilir احتمال است؛ henüz bilmiyoruz نتیجه‌گیری قطعی دربارهٔ جای بار را رد می‌کند.",
+          "en": "A passive past with olabilir expresses possibility; henüz bilmiyoruz rejects certainty about the bag's location."
+        },
+        "example": {
+          "text": "Bagaj ofisiyle kontrol edelim, başka uçuşa yüklenmiş olabilir ama henüz bilmiyoruz.",
+          "translation": {
+            "fa": "با دفتر بار بررسی کنیم؛ ممکن است در پرواز دیگری بارگیری شده باشد، اما هنوز نمی‌دانیم.",
+            "en": "Let us check with the baggage office; it may have been loaded onto another flight, but we do not know yet."
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "Gecikmiş bagaj kaydı açalım",
+        "pronunciation": {
+          "faReading": "گاِجایکمایش بآگآژ کایداِ آچآلاِم",
+          "ipa": "/ɡedʒikmiʃ baɡaʒ kajdɯ atʃalɯm/"
+        },
+        "meaning": {
+          "fa": "گزارش تأخیر بار ثبت کنیم",
+          "en": "Let us open a delayed-baggage report"
+        },
+        "context": {
+          "fa": "kayıt açmak ثبت پرونده است؛ پیشنهاد ثبت و دادن شمارهٔ پیگیری به معنی پیداشدن بار نیست.",
+          "en": "kayıt açmak means open a record; proposing a report and tracking number does not mean the bag is found."
+        },
+        "example": {
+          "text": "Gecikmiş bagaj kaydı açalım, takip numarasını ve iletişim kanalını size vereceğim.",
+          "translation": {
+            "fa": "گزارش تأخیر بار ثبت کنیم؛ شمارهٔ پیگیری و راه تماس را به شما می‌دهم.",
+            "en": "Let us open a delayed-baggage report; I will give you the tracking number and contact channel."
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "tazminat otomatik değil",
+        "pronunciation": {
+          "faReading": "تآزماینآت اُتُماتیک دِییل",
+          "ipa": "/tazminat otomatik dejil/"
+        },
+        "meaning": {
+          "fa": "غرامت خودکار نیست",
+          "en": "Compensation is not automatic"
+        },
+        "context": {
+          "fa": "değil صفت اسمی را منفی می‌کند؛ زمان، شرایط درخواست و هزینه باید در اطلاعات کتبی بررسی شوند.",
+          "en": "değil negates the nominal predicate; timing, claim terms, and expenses require written information."
+        },
+        "example": {
+          "text": "Kesin süre veremem, başvuru ve masraf koşulları için yazılı bilgiyi inceleyin, tazminat otomatik değil.",
+          "translation": {
+            "fa": "زمان قطعی نمی‌دهم؛ برای شرایط درخواست و هزینه‌ها اطلاعات کتبی را بخوانید؛ غرامت خودکار نیست.",
+            "en": "I cannot give a definite time; read the written information on claims and expenses; compensation is not automatic."
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "gerekli harcamaların fişlerini saklayın",
+        "pronunciation": {
+          "faReading": "گاِراِکلای هآرجآمآلآراِن فایشلاِراینای ساکلایاِن",
+          "ipa": "/ɡeɾekli haɾdʒamalaɾɯn fiʃleɾini saklajɯn/"
+        },
+        "meaning": {
+          "fa": "رسید هزینه‌های ضروری را نگه دارید",
+          "en": "Keep receipts for necessary expenses"
+        },
+        "context": {
+          "fa": "fişlerini مفعول جمع در ترکیب ملکی است؛ نگه‌داشتن رسید تضمین قبول همهٔ هزینه‌ها نیست.",
+          "en": "fişlerini is a plural object in a possessive construction; keeping receipts does not guarantee all costs are accepted."
+        },
+        "example": {
+          "text": "Bu resmî forma yazın, haber olduğunda arayacağız, gerekli harcamaların fişlerini saklayın.",
+          "translation": {
+            "fa": "در این فرم رسمی بنویسید؛ خبری شد تماس می‌گیریم؛ رسید هزینه‌های ضروری را نگه دارید.",
+            "en": "Write them on this official form; we will call when there is news; keep receipts for necessary expenses."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "وضعیت چمدان نیلوفر چیست؟",
+          "en": "What is the status of Niloufar's suitcase?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "یافت شده و تحویل شده",
+              "en": "Found and returned"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "نرسیده و هنوز پیدا نشده؛ پیگیری پیشنهاد می‌شود",
+              "en": "It has not arrived or been found; follow-up is proposed"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "قطعاً در پرواز دیگری است",
+              "en": "Definitely on another flight"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "پیدانشدن صریح است؛ بارگیری در پرواز دیگر فقط احتمال است.",
+          "en": "Nonrecovery is explicit; loading onto another flight is only a possibility."
+        },
+        "evidenceTurnIds": [
+          "t01",
+          "t05",
+          "t06",
+          "t11"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "پرواز و برچسب چه مشخصاتی دارند؟",
+          "en": "What are the flight and tag details?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "پرواز دویست از ازمیر؛ برچسب قرمز",
+              "en": "Flight two hundred from Izmir; red tag"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "پرواز هفت صبح؛ بدون برچسب",
+              "en": "Seven in the morning; no tag"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "پرواز هفت سه دو از استانبول؛ برچسب آبی شماره‌دار",
+              "en": "Flight seven three two from Istanbul; numbered blue tag"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "هفت سه دو شناسهٔ پرواز است، نه ساعت حرکت.",
+          "en": "Seven three two is a flight identifier, not a departure time."
+        },
+        "evidenceTurnIds": [
+          "t02",
+          "t03"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "دربارهٔ علت و مدت جست‌وجو چه می‌دانیم؟",
+          "en": "What do we know about cause and search duration?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "جای بار نامعلوم و زمان قطعی داده نمی‌شود",
+              "en": "Bag location unknown; no definite duration given"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "قطعاً چند ساعت و سپس بازگشت",
+              "en": "Definitely a few hours and then return"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "بار حتماً دزدیده شده",
+              "en": "The bag was definitely stolen"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "olabilir و veremem از ادعای قطعی جلوگیری می‌کنند.",
+          "en": "olabilir and veremem prevent a certainty claim."
+        },
+        "evidenceTurnIds": [
+          "t04",
+          "t06",
+          "t07",
+          "t08"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "چه پیگیری‌ای توصیه می‌شود؟",
+          "en": "What follow-up is advised?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "تضمین بازپرداخت هر خرید بدون رسید",
+              "en": "Guaranteed reimbursement of every purchase without receipts"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "فرم رسمی، شرایط کتبی و نگه‌داشتن رسید هزینه‌های ضروری",
+              "en": "Official form, written terms, and receipts for necessary expenses"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "دادن رمز بانکی به راننده",
+              "en": "Giving a bank PIN to the driver"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "شرایط هزینه و کمک باید بررسی شود؛ رسید به‌تنهایی تضمین بازپرداخت نیست.",
+          "en": "Expense and assistance terms need checking; receipts alone do not guarantee reimbursement."
+        },
+        "evidenceTurnIds": [
+          "t08",
+          "t09",
+          "t10",
+          "t12"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "کدام نتیجه تضمین نشده است؟",
+          "en": "Which outcome is not guaranteed?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "وجود برچسب آبی",
+              "en": "The blue tag's existence"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "اهمیت مدارک داخل چمدان برای نیلوفر",
+              "en": "The importance of the documents to Niloufar"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "یافتن فوری، غرامت خودکار یا کمک بی‌قیدوشرط",
+              "en": "Immediate recovery, automatic compensation, or unconditional assistance"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "ثبت گزارش و بررسی شرایط با نتیجهٔ تضمینی یکی نیست.",
+          "en": "A report and eligibility check are not guaranteed outcomes."
+        },
+        "evidenceTurnIds": [
+          "t06",
+          "t08",
+          "t11",
+          "t12"
+        ]
+      }
+    ]
+  }
+}

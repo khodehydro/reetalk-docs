@@ -1,0 +1,3116 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "tr-t10-s08",
+  "categoryId": "travel-and-airport",
+  "targetLanguage": "tr",
+  "locale": "tr-TR",
+  "level": "B1",
+  "title": {
+    "fa": "چیزی برای اظهار دارید؟",
+    "en": "Anything to Declare?"
+  },
+  "objective": {
+    "fa": "پرسش‌های گمرک را پاسخ بده و باور اولیه، بررسی واقعی و قواعد محلی را تفکیک کن.",
+    "en": "Answer customs questions; distinguish initial belief, completed inspection, and local rules."
+  },
+  "speakers": [
+    {
+      "id": "officer",
+      "name": "Officer",
+      "gender": "woman"
+    },
+    {
+      "id": "traveler",
+      "name": "Traveler",
+      "gender": "man"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "officer",
+      "text": "Beyan etmeniz gereken bir eşya var mı, efendim?",
+      "translation": {
+        "fa": "آیا کالایی دارید که باید اظهار کنید؟",
+        "en": "Do you have any goods you need to declare, sir?"
+      },
+      "tokens": [
+        {
+          "surface": "Beyan",
+          "gloss": {
+            "fa": "اظهار؛ با etmek: اظهارکردن",
+            "en": "declaration (with etmek: declare)"
+          }
+        },
+        {
+          "surface": "etmeniz",
+          "gloss": {
+            "fa": "انجام‌دادن شما؛ با beyan: اظهار شما",
+            "en": "your doing; with beyan: your declaring"
+          }
+        },
+        {
+          "surface": "gereken",
+          "gloss": {
+            "fa": "لازم؛ که باید",
+            "en": "necessary; that one must"
+          }
+        },
+        {
+          "surface": "bir",
+          "gloss": {
+            "fa": "یک",
+            "en": "a; one"
+          }
+        },
+        {
+          "surface": "eşya",
+          "gloss": {
+            "fa": "وسیله؛ بار و بنه",
+            "en": "belongings; items"
+          }
+        },
+        {
+          "surface": "var",
+          "gloss": {
+            "fa": "هست؛ وجود دارد",
+            "en": "there is; have"
+          }
+        },
+        {
+          "surface": "mı,",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        },
+        {
+          "surface": "efendim?",
+          "gloss": {
+            "fa": "خطاب محترمانه؛ بفرمایید",
+            "en": "polite address; sir or madam"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "traveler",
+      "text": "Kişisel eşyalarım ve hediyelerim var, sınırları kontrol ettim, beyan gerektirmediğini düşünüyorum.",
+      "translation": {
+        "fa": "وسایل شخصی و هدیه دارم؛ محدودیت‌ها را بررسی کرده‌ام؛ فکر می‌کنم اظهار لازم ندارند.",
+        "en": "I have personal belongings and gifts; I checked the limits and believe they do not require a declaration."
+      },
+      "tokens": [
+        {
+          "surface": "Kişisel",
+          "gloss": {
+            "fa": "شخصی",
+            "en": "personal"
+          }
+        },
+        {
+          "surface": "eşyalarım",
+          "gloss": {
+            "fa": "وسایلم",
+            "en": "my belongings"
+          }
+        },
+        {
+          "surface": "ve",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "hediyelerim",
+          "gloss": {
+            "fa": "هدیه‌هایم",
+            "en": "my gifts"
+          }
+        },
+        {
+          "surface": "var,",
+          "gloss": {
+            "fa": "هست؛ وجود دارد",
+            "en": "there is; have"
+          }
+        },
+        {
+          "surface": "sınırları",
+          "gloss": {
+            "fa": "حدها را",
+            "en": "the limits (object)"
+          }
+        },
+        {
+          "surface": "kontrol",
+          "gloss": {
+            "fa": "بررسی؛ همراه etmek",
+            "en": "checking (with etmek)"
+          }
+        },
+        {
+          "surface": "ettim,",
+          "gloss": {
+            "fa": "کردم؛ با kontrol: بررسی کردم",
+            "en": "I did; with kontrol: I checked"
+          }
+        },
+        {
+          "surface": "beyan",
+          "gloss": {
+            "fa": "اظهار؛ با etmek: اظهارکردن",
+            "en": "declaration (with etmek: declare)"
+          }
+        },
+        {
+          "surface": "gerektirmediğini",
+          "gloss": {
+            "fa": "اینکه لازم ندارد",
+            "en": "that it does not require"
+          }
+        },
+        {
+          "surface": "düşünüyorum.",
+          "gloss": {
+            "fa": "فکر می‌کنم؛ نظرم این است",
+            "en": "I think; I believe"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "officer",
+      "text": "İzin verilen değeri aşan hediye veya beyan sınırını aşan nakit taşıyor musunuz?",
+      "translation": {
+        "fa": "هدیه‌ای بیش از ارزش مجاز یا پول نقد بیش از حد اظهار همراه دارید؟",
+        "en": "Are you carrying gifts above the permitted value or cash above the declaration threshold?"
+      },
+      "tokens": [
+        {
+          "surface": "İzin",
+          "gloss": {
+            "fa": "اجازه",
+            "en": "permission"
+          }
+        },
+        {
+          "surface": "verilen",
+          "gloss": {
+            "fa": "داده‌شده؛ با izin: مجاز",
+            "en": "given (with izin: permitted)"
+          }
+        },
+        {
+          "surface": "değeri",
+          "gloss": {
+            "fa": "ارزش را",
+            "en": "the value (object)"
+          }
+        },
+        {
+          "surface": "aşan",
+          "gloss": {
+            "fa": "که بیشتر است؛ تجاوزکننده",
+            "en": "exceeding"
+          }
+        },
+        {
+          "surface": "hediye",
+          "gloss": {
+            "fa": "هدیه",
+            "en": "gift"
+          }
+        },
+        {
+          "surface": "veya",
+          "gloss": {
+            "fa": "یا",
+            "en": "or"
+          }
+        },
+        {
+          "surface": "beyan",
+          "gloss": {
+            "fa": "اظهار؛ با etmek: اظهارکردن",
+            "en": "declaration (with etmek: declare)"
+          }
+        },
+        {
+          "surface": "sınırını",
+          "gloss": {
+            "fa": "حد را",
+            "en": "the limit (object)"
+          }
+        },
+        {
+          "surface": "aşan",
+          "gloss": {
+            "fa": "که بیشتر است؛ تجاوزکننده",
+            "en": "exceeding"
+          }
+        },
+        {
+          "surface": "nakit",
+          "gloss": {
+            "fa": "نقد",
+            "en": "cash"
+          }
+        },
+        {
+          "surface": "taşıyor",
+          "gloss": {
+            "fa": "حمل می‌کند؛ با musunuz: همراه دارید؟",
+            "en": "carries; with musunuz: are you carrying?"
+          }
+        },
+        {
+          "surface": "musunuz?",
+          "gloss": {
+            "fa": "آیا شما ...؟؛ جزء پرسشی مؤدبانه",
+            "en": "polite or plural question ending"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "traveler",
+      "text": "Bildiğim kadarıyla hayır, emin olmadığım bir şey varsa size soracağım.",
+      "translation": {
+        "fa": "تا جایی که می‌دانم نه؛ اگر دربارهٔ چیزی مطمئن نباشم از شما می‌پرسم.",
+        "en": "Not as far as I know; if I am unsure about anything, I will ask you."
+      },
+      "tokens": [
+        {
+          "surface": "Bildiğim",
+          "gloss": {
+            "fa": "که می‌دانم",
+            "en": "that I know"
+          }
+        },
+        {
+          "surface": "kadarıyla",
+          "gloss": {
+            "fa": "تا آنجا که",
+            "en": "as far as"
+          }
+        },
+        {
+          "surface": "hayır,",
+          "gloss": {
+            "fa": "نه",
+            "en": "no"
+          }
+        },
+        {
+          "surface": "emin",
+          "gloss": {
+            "fa": "مطمئن",
+            "en": "sure"
+          }
+        },
+        {
+          "surface": "olmadığım",
+          "gloss": {
+            "fa": "که نیستم",
+            "en": "that I am not"
+          }
+        },
+        {
+          "surface": "bir",
+          "gloss": {
+            "fa": "یک",
+            "en": "a; one"
+          }
+        },
+        {
+          "surface": "şey",
+          "gloss": {
+            "fa": "چیز",
+            "en": "thing"
+          }
+        },
+        {
+          "surface": "varsa",
+          "gloss": {
+            "fa": "اگر وجود داشته باشد",
+            "en": "if there is"
+          }
+        },
+        {
+          "surface": "size",
+          "gloss": {
+            "fa": "به شما؛ برای شما",
+            "en": "to you"
+          }
+        },
+        {
+          "surface": "soracağım.",
+          "gloss": {
+            "fa": "خواهم پرسید",
+            "en": "I will ask"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "officer",
+      "text": "Bu valizi kontrol için açın, lütfen.",
+      "translation": {
+        "fa": "لطفاً این چمدان را برای بررسی باز کنید.",
+        "en": "Please open this suitcase for inspection."
+      },
+      "tokens": [
+        {
+          "surface": "Bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "valizi",
+          "gloss": {
+            "fa": "چمدان را",
+            "en": "the suitcase (object)"
+          }
+        },
+        {
+          "surface": "kontrol",
+          "gloss": {
+            "fa": "بررسی؛ همراه etmek",
+            "en": "checking (with etmek)"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "açın,",
+          "gloss": {
+            "fa": "باز کنید",
+            "en": "open (polite imperative)"
+          }
+        },
+        {
+          "surface": "lütfen.",
+          "gloss": {
+            "fa": "لطفاً",
+            "en": "please"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "traveler",
+      "text": "Tabii, açıyorum, içinde giysiler ve kitaplar var.",
+      "translation": {
+        "fa": "البته؛ باز می‌کنم؛ لباس و کتاب داخلش است.",
+        "en": "Of course; I am opening it; there are clothes and books inside."
+      },
+      "tokens": [
+        {
+          "surface": "Tabii,",
+          "gloss": {
+            "fa": "البته",
+            "en": "of course"
+          }
+        },
+        {
+          "surface": "açıyorum,",
+          "gloss": {
+            "fa": "باز می‌کنم",
+            "en": "I am opening"
+          }
+        },
+        {
+          "surface": "içinde",
+          "gloss": {
+            "fa": "داخل؛ درون",
+            "en": "inside"
+          }
+        },
+        {
+          "surface": "giysiler",
+          "gloss": {
+            "fa": "لباس‌ها",
+            "en": "clothes"
+          }
+        },
+        {
+          "surface": "ve",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "kitaplar",
+          "gloss": {
+            "fa": "کتاب‌ها",
+            "en": "books"
+          }
+        },
+        {
+          "surface": "var.",
+          "gloss": {
+            "fa": "هست؛ وجود دارد",
+            "en": "there is; have"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "officer",
+      "text": "Bu inceleme tamamlandı, bu eşyalar için beyan gerekmiyor, geçebilirsiniz.",
+      "translation": {
+        "fa": "این بررسی تمام شد؛ برای این وسایل اظهار لازم نیست؛ می‌توانید عبور کنید.",
+        "en": "This inspection is complete; these items do not require a declaration; you may proceed."
+      },
+      "tokens": [
+        {
+          "surface": "Bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "inceleme",
+          "gloss": {
+            "fa": "بررسی؛ بازرسی",
+            "en": "inspection"
+          }
+        },
+        {
+          "surface": "tamamlandı,",
+          "gloss": {
+            "fa": "تمام شد",
+            "en": "was completed"
+          }
+        },
+        {
+          "surface": "bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "eşyalar",
+          "gloss": {
+            "fa": "وسایل",
+            "en": "items; belongings"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "beyan",
+          "gloss": {
+            "fa": "اظهار؛ با etmek: اظهارکردن",
+            "en": "declaration (with etmek: declare)"
+          }
+        },
+        {
+          "surface": "gerekmiyor,",
+          "gloss": {
+            "fa": "لازم نیست",
+            "en": "is not necessary"
+          }
+        },
+        {
+          "surface": "geçebilirsiniz.",
+          "gloss": {
+            "fa": "می‌توانید عبور کنید",
+            "en": "you may proceed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "traveler",
+      "text": "Teşekkürler, bu kararın buradaki eşyalara ve kurallara bağlı olduğunu anladım.",
+      "translation": {
+        "fa": "ممنون؛ فهمیدم این تصمیم به وسایل و قواعد اینجا مربوط است.",
+        "en": "Thank you; I understand that this decision depends on these items and the rules here."
+      },
+      "tokens": [
+        {
+          "surface": "Teşekkürler,",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        },
+        {
+          "surface": "bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "kararın",
+          "gloss": {
+            "fa": "تصمیمِ؛ در ترکیب ملکی",
+            "en": "of the decision"
+          }
+        },
+        {
+          "surface": "buradaki",
+          "gloss": {
+            "fa": "آنهایی که اینجا هستند",
+            "en": "here; located here"
+          }
+        },
+        {
+          "surface": "eşyalara",
+          "gloss": {
+            "fa": "به این وسایل؛ وابسته به آنها",
+            "en": "on these items"
+          }
+        },
+        {
+          "surface": "ve",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "kurallara",
+          "gloss": {
+            "fa": "به قواعد؛ وابسته به قواعد",
+            "en": "on the rules"
+          }
+        },
+        {
+          "surface": "bağlı",
+          "gloss": {
+            "fa": "بسته به؛ وابسته به",
+            "en": "depends on"
+          }
+        },
+        {
+          "surface": "olduğunu",
+          "gloss": {
+            "fa": "اینکه هست",
+            "en": "that it is"
+          }
+        },
+        {
+          "surface": "anladım.",
+          "gloss": {
+            "fa": "فهمیدم",
+            "en": "I understood"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "officer",
+      "text": "Evet, ülkeye ve eşyaya göre kurallar değişebilir, emin değilseniz resmî bilgi alın.",
+      "translation": {
+        "fa": "بله؛ قواعد بسته به کشور و کالا ممکن است متفاوت باشند؛ اگر مطمئن نیستید اطلاعات رسمی بگیرید.",
+        "en": "Yes; rules can vary by country and item; seek official information if unsure."
+      },
+      "tokens": [
+        {
+          "surface": "Evet,",
+          "gloss": {
+            "fa": "بله",
+            "en": "yes"
+          }
+        },
+        {
+          "surface": "ülkeye",
+          "gloss": {
+            "fa": "به کشور؛ با göre: بسته به کشور",
+            "en": "country; with göre: by country"
+          }
+        },
+        {
+          "surface": "ve",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "eşyaya",
+          "gloss": {
+            "fa": "به کالا؛ بسته به کالا",
+            "en": "on the item"
+          }
+        },
+        {
+          "surface": "göre",
+          "gloss": {
+            "fa": "طبق؛ بر اساس",
+            "en": "according to; based on"
+          }
+        },
+        {
+          "surface": "kurallar",
+          "gloss": {
+            "fa": "قواعد",
+            "en": "rules"
+          }
+        },
+        {
+          "surface": "değişebilir,",
+          "gloss": {
+            "fa": "می‌تواند متفاوت باشد",
+            "en": "may vary"
+          }
+        },
+        {
+          "surface": "emin",
+          "gloss": {
+            "fa": "مطمئن",
+            "en": "sure"
+          }
+        },
+        {
+          "surface": "değilseniz",
+          "gloss": {
+            "fa": "اگر نیستید",
+            "en": "if you are not (polite)"
+          }
+        },
+        {
+          "surface": "resmî",
+          "gloss": {
+            "fa": "رسمی",
+            "en": "official"
+          }
+        },
+        {
+          "surface": "bilgi",
+          "gloss": {
+            "fa": "اطلاعات؛ خبر",
+            "en": "information; an update"
+          }
+        },
+        {
+          "surface": "alın.",
+          "gloss": {
+            "fa": "بگیرید؛ اطلاعات دریافت کنید",
+            "en": "get; seek (information)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "traveler",
+      "text": "Bir sonraki seyahatte de güncel sınırları kontrol edeceğim.",
+      "translation": {
+        "fa": "در سفر بعد هم محدودیت‌های به‌روز را بررسی می‌کنم.",
+        "en": "I will check the current limits on my next trip too."
+      },
+      "tokens": [
+        {
+          "surface": "Bir",
+          "gloss": {
+            "fa": "یک",
+            "en": "a; one"
+          }
+        },
+        {
+          "surface": "sonraki",
+          "gloss": {
+            "fa": "بعدی",
+            "en": "next"
+          }
+        },
+        {
+          "surface": "seyahatte",
+          "gloss": {
+            "fa": "در سفر",
+            "en": "on the trip"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "güncel",
+          "gloss": {
+            "fa": "به‌روز",
+            "en": "current; up-to-date"
+          }
+        },
+        {
+          "surface": "sınırları",
+          "gloss": {
+            "fa": "حدها را",
+            "en": "the limits (object)"
+          }
+        },
+        {
+          "surface": "kontrol",
+          "gloss": {
+            "fa": "بررسی؛ همراه etmek",
+            "en": "checking (with etmek)"
+          }
+        },
+        {
+          "surface": "edeceğim.",
+          "gloss": {
+            "fa": "خواهم کرد؛ با kontrol: بررسی خواهم کرد",
+            "en": "I will do; with kontrol: I will check"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "speakerId": "officer",
+      "text": "İyi yolculuklar, eşyalarınızı yanınıza alın.",
+      "translation": {
+        "fa": "سفر خوبی داشته باشید؛ وسایلتان را بردارید.",
+        "en": "Have a good journey; take your belongings with you."
+      },
+      "tokens": [
+        {
+          "surface": "İyi",
+          "gloss": {
+            "fa": "خوب",
+            "en": "good"
+          }
+        },
+        {
+          "surface": "yolculuklar,",
+          "gloss": {
+            "fa": "سفرها",
+            "en": "journeys"
+          }
+        },
+        {
+          "surface": "eşyalarınızı",
+          "gloss": {
+            "fa": "وسایلتان را",
+            "en": "your belongings (object)"
+          }
+        },
+        {
+          "surface": "yanınıza",
+          "gloss": {
+            "fa": "همراه خودتان",
+            "en": "with you (take belongings)"
+          }
+        },
+        {
+          "surface": "alın.",
+          "gloss": {
+            "fa": "بردارید؛ با yanınıza: همراه ببرید",
+            "en": "take (your belongings with you)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "speakerId": "traveler",
+      "text": "Teşekkürler, hoşça kalın.",
+      "translation": {
+        "fa": "ممنون؛ خداحافظ.",
+        "en": "Thank you; goodbye."
+      },
+      "tokens": [
+        {
+          "surface": "Teşekkürler,",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        },
+        {
+          "surface": "hoşça",
+          "gloss": {
+            "fa": "خوش؛ با kalın: خدانگهدار",
+            "en": "well; with kalın: goodbye"
+          }
+        },
+        {
+          "surface": "kalın.",
+          "gloss": {
+            "fa": "بمانید؛ با hoşça: خداحافظ",
+            "en": "stay; with hoşça: goodbye"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "beyan",
+        "pronunciation": {
+          "faReading": "باِیآن",
+          "ipa": "/bejan/"
+        },
+        "meaning": {
+          "fa": "اظهار؛ با etmek: اظهارکردن",
+          "en": "declaration (with etmek: declare)"
+        },
+        "example": {
+          "text": "Beyan etmeniz gereken bir eşya var mı, efendim?",
+          "translation": {
+            "fa": "آیا کالایی دارید که باید اظهار کنید؟",
+            "en": "Do you have any goods you need to declare, sir?"
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "etmeniz",
+        "pronunciation": {
+          "faReading": "اِتماِنایز",
+          "ipa": "/etmeniz/"
+        },
+        "meaning": {
+          "fa": "انجام‌دادن شما؛ با beyan: اظهار شما",
+          "en": "your doing; with beyan: your declaring"
+        },
+        "example": {
+          "text": "Beyan etmeniz gereken bir eşya var mı, efendim?",
+          "translation": {
+            "fa": "آیا کالایی دارید که باید اظهار کنید؟",
+            "en": "Do you have any goods you need to declare, sir?"
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "gereken",
+        "pronunciation": {
+          "faReading": "گِرِکِن",
+          "ipa": "/ɡeɾeken/"
+        },
+        "meaning": {
+          "fa": "لازم؛ که باید",
+          "en": "necessary; that one must"
+        },
+        "example": {
+          "text": "Beyan etmeniz gereken bir eşya var mı, efendim?",
+          "translation": {
+            "fa": "آیا کالایی دارید که باید اظهار کنید؟",
+            "en": "Do you have any goods you need to declare, sir?"
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "bir",
+        "pronunciation": {
+          "faReading": "بیر",
+          "ipa": "/biɾ/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "a; one"
+        },
+        "example": {
+          "text": "Beyan etmeniz gereken bir eşya var mı, efendim?",
+          "translation": {
+            "fa": "آیا کالایی دارید که باید اظهار کنید؟",
+            "en": "Do you have any goods you need to declare, sir?"
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "eşya",
+        "pronunciation": {
+          "faReading": "اِشیآ",
+          "ipa": "/eʃja/"
+        },
+        "meaning": {
+          "fa": "وسیله؛ بار و بنه",
+          "en": "belongings; items"
+        },
+        "example": {
+          "text": "Beyan etmeniz gereken bir eşya var mı, efendim?",
+          "translation": {
+            "fa": "آیا کالایی دارید که باید اظهار کنید؟",
+            "en": "Do you have any goods you need to declare, sir?"
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "var",
+        "pronunciation": {
+          "faReading": "وار",
+          "ipa": "/vaɾ/"
+        },
+        "meaning": {
+          "fa": "هست؛ وجود دارد",
+          "en": "there is; have"
+        },
+        "example": {
+          "text": "Beyan etmeniz gereken bir eşya var mı, efendim?",
+          "translation": {
+            "fa": "آیا کالایی دارید که باید اظهار کنید؟",
+            "en": "Do you have any goods you need to declare, sir?"
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "mı",
+        "pronunciation": {
+          "faReading": "ماِ",
+          "ipa": "/mɯ/"
+        },
+        "meaning": {
+          "fa": "آیا؛ جزء پرسشی",
+          "en": "question particle"
+        },
+        "example": {
+          "text": "Beyan etmeniz gereken bir eşya var mı, efendim?",
+          "translation": {
+            "fa": "آیا کالایی دارید که باید اظهار کنید؟",
+            "en": "Do you have any goods you need to declare, sir?"
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "efendim",
+        "pronunciation": {
+          "faReading": "اِفاِندایم",
+          "ipa": "/efendim/"
+        },
+        "meaning": {
+          "fa": "خطاب محترمانه؛ بفرمایید",
+          "en": "polite address; sir or madam"
+        },
+        "example": {
+          "text": "Beyan etmeniz gereken bir eşya var mı, efendim?",
+          "translation": {
+            "fa": "آیا کالایی دارید که باید اظهار کنید؟",
+            "en": "Do you have any goods you need to declare, sir?"
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "kişisel",
+        "pronunciation": {
+          "faReading": "کیشیسِل",
+          "ipa": "/kiʃisel/"
+        },
+        "meaning": {
+          "fa": "شخصی",
+          "en": "personal"
+        },
+        "example": {
+          "text": "Kişisel eşyalarım ve hediyelerim var, sınırları kontrol ettim, beyan gerektirmediğini düşünüyorum.",
+          "translation": {
+            "fa": "وسایل شخصی و هدیه دارم؛ محدودیت‌ها را بررسی کرده‌ام؛ فکر می‌کنم اظهار لازم ندارند.",
+            "en": "I have personal belongings and gifts; I checked the limits and believe they do not require a declaration."
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "eşyalarım",
+        "pronunciation": {
+          "faReading": "اِشیآلآراِم",
+          "ipa": "/eʃjalaɾɯm/"
+        },
+        "meaning": {
+          "fa": "وسایلم",
+          "en": "my belongings"
+        },
+        "example": {
+          "text": "Kişisel eşyalarım ve hediyelerim var, sınırları kontrol ettim, beyan gerektirmediğini düşünüyorum.",
+          "translation": {
+            "fa": "وسایل شخصی و هدیه دارم؛ محدودیت‌ها را بررسی کرده‌ام؛ فکر می‌کنم اظهار لازم ندارند.",
+            "en": "I have personal belongings and gifts; I checked the limits and believe they do not require a declaration."
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "ve",
+        "pronunciation": {
+          "faReading": "وِ",
+          "ipa": "/ve/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "and"
+        },
+        "example": {
+          "text": "Kişisel eşyalarım ve hediyelerim var, sınırları kontrol ettim, beyan gerektirmediğini düşünüyorum.",
+          "translation": {
+            "fa": "وسایل شخصی و هدیه دارم؛ محدودیت‌ها را بررسی کرده‌ام؛ فکر می‌کنم اظهار لازم ندارند.",
+            "en": "I have personal belongings and gifts; I checked the limits and believe they do not require a declaration."
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "hediyelerim",
+        "pronunciation": {
+          "faReading": "هاِداییاِلاِرایم",
+          "ipa": "/hedijeleɾim/"
+        },
+        "meaning": {
+          "fa": "هدیه‌هایم",
+          "en": "my gifts"
+        },
+        "example": {
+          "text": "Kişisel eşyalarım ve hediyelerim var, sınırları kontrol ettim, beyan gerektirmediğini düşünüyorum.",
+          "translation": {
+            "fa": "وسایل شخصی و هدیه دارم؛ محدودیت‌ها را بررسی کرده‌ام؛ فکر می‌کنم اظهار لازم ندارند.",
+            "en": "I have personal belongings and gifts; I checked the limits and believe they do not require a declaration."
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "sınırları",
+        "pronunciation": {
+          "faReading": "ساِناِرلآراِ",
+          "ipa": "/sɯnɯɾlaɾɯ/"
+        },
+        "meaning": {
+          "fa": "حدها را",
+          "en": "the limits (object)"
+        },
+        "example": {
+          "text": "Kişisel eşyalarım ve hediyelerim var, sınırları kontrol ettim, beyan gerektirmediğini düşünüyorum.",
+          "translation": {
+            "fa": "وسایل شخصی و هدیه دارم؛ محدودیت‌ها را بررسی کرده‌ام؛ فکر می‌کنم اظهار لازم ندارند.",
+            "en": "I have personal belongings and gifts; I checked the limits and believe they do not require a declaration."
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "kontrol",
+        "pronunciation": {
+          "faReading": "کُنترُل",
+          "ipa": "/kontɾol/"
+        },
+        "meaning": {
+          "fa": "بررسی؛ همراه etmek",
+          "en": "checking (with etmek)"
+        },
+        "example": {
+          "text": "Kişisel eşyalarım ve hediyelerim var, sınırları kontrol ettim, beyan gerektirmediğini düşünüyorum.",
+          "translation": {
+            "fa": "وسایل شخصی و هدیه دارم؛ محدودیت‌ها را بررسی کرده‌ام؛ فکر می‌کنم اظهار لازم ندارند.",
+            "en": "I have personal belongings and gifts; I checked the limits and believe they do not require a declaration."
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "ettim",
+        "pronunciation": {
+          "faReading": "اِتتیم",
+          "ipa": "/ettim/"
+        },
+        "meaning": {
+          "fa": "کردم؛ با kontrol: بررسی کردم",
+          "en": "I did; with kontrol: I checked"
+        },
+        "example": {
+          "text": "Kişisel eşyalarım ve hediyelerim var, sınırları kontrol ettim, beyan gerektirmediğini düşünüyorum.",
+          "translation": {
+            "fa": "وسایل شخصی و هدیه دارم؛ محدودیت‌ها را بررسی کرده‌ام؛ فکر می‌کنم اظهار لازم ندارند.",
+            "en": "I have personal belongings and gifts; I checked the limits and believe they do not require a declaration."
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "gerektirmediğini",
+        "pronunciation": {
+          "faReading": "گاِراِکتایرماِدایاینای",
+          "ipa": "/ɡeɾektiɾmediːni/"
+        },
+        "meaning": {
+          "fa": "اینکه لازم ندارد",
+          "en": "that it does not require"
+        },
+        "example": {
+          "text": "Kişisel eşyalarım ve hediyelerim var, sınırları kontrol ettim, beyan gerektirmediğini düşünüyorum.",
+          "translation": {
+            "fa": "وسایل شخصی و هدیه دارم؛ محدودیت‌ها را بررسی کرده‌ام؛ فکر می‌کنم اظهار لازم ندارند.",
+            "en": "I have personal belongings and gifts; I checked the limits and believe they do not require a declaration."
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "düşünüyorum",
+        "pronunciation": {
+          "faReading": "دوْشوْنوْیُروم",
+          "ipa": "/dyʃynyjoɾum/"
+        },
+        "meaning": {
+          "fa": "فکر می‌کنم؛ نظرم این است",
+          "en": "I think; I believe"
+        },
+        "example": {
+          "text": "Kişisel eşyalarım ve hediyelerim var, sınırları kontrol ettim, beyan gerektirmediğini düşünüyorum.",
+          "translation": {
+            "fa": "وسایل شخصی و هدیه دارم؛ محدودیت‌ها را بررسی کرده‌ام؛ فکر می‌کنم اظهار لازم ندارند.",
+            "en": "I have personal belongings and gifts; I checked the limits and believe they do not require a declaration."
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "izin",
+        "pronunciation": {
+          "faReading": "یزین",
+          "ipa": "/izin/"
+        },
+        "meaning": {
+          "fa": "اجازه",
+          "en": "permission"
+        },
+        "example": {
+          "text": "İzin verilen değeri aşan hediye veya beyan sınırını aşan nakit taşıyor musunuz?",
+          "translation": {
+            "fa": "هدیه‌ای بیش از ارزش مجاز یا پول نقد بیش از حد اظهار همراه دارید؟",
+            "en": "Are you carrying gifts above the permitted value or cash above the declaration threshold?"
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "verilen",
+        "pronunciation": {
+          "faReading": "واِرایلاِن",
+          "ipa": "/veɾilen/"
+        },
+        "meaning": {
+          "fa": "داده‌شده؛ با izin: مجاز",
+          "en": "given (with izin: permitted)"
+        },
+        "example": {
+          "text": "İzin verilen değeri aşan hediye veya beyan sınırını aşan nakit taşıyor musunuz?",
+          "translation": {
+            "fa": "هدیه‌ای بیش از ارزش مجاز یا پول نقد بیش از حد اظهار همراه دارید؟",
+            "en": "Are you carrying gifts above the permitted value or cash above the declaration threshold?"
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "değeri",
+        "pronunciation": {
+          "faReading": "داِاِرای",
+          "ipa": "/deːɾi/"
+        },
+        "meaning": {
+          "fa": "ارزش را",
+          "en": "the value (object)"
+        },
+        "example": {
+          "text": "İzin verilen değeri aşan hediye veya beyan sınırını aşan nakit taşıyor musunuz?",
+          "translation": {
+            "fa": "هدیه‌ای بیش از ارزش مجاز یا پول نقد بیش از حد اظهار همراه دارید؟",
+            "en": "Are you carrying gifts above the permitted value or cash above the declaration threshold?"
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "aşan",
+        "pronunciation": {
+          "faReading": "آشآن",
+          "ipa": "/aʃan/"
+        },
+        "meaning": {
+          "fa": "که بیشتر است؛ تجاوزکننده",
+          "en": "exceeding"
+        },
+        "example": {
+          "text": "İzin verilen değeri aşan hediye veya beyan sınırını aşan nakit taşıyor musunuz?",
+          "translation": {
+            "fa": "هدیه‌ای بیش از ارزش مجاز یا پول نقد بیش از حد اظهار همراه دارید؟",
+            "en": "Are you carrying gifts above the permitted value or cash above the declaration threshold?"
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "hediye",
+        "pronunciation": {
+          "faReading": "هِدییِ",
+          "ipa": "/hedije/"
+        },
+        "meaning": {
+          "fa": "هدیه",
+          "en": "gift"
+        },
+        "example": {
+          "text": "İzin verilen değeri aşan hediye veya beyan sınırını aşan nakit taşıyor musunuz?",
+          "translation": {
+            "fa": "هدیه‌ای بیش از ارزش مجاز یا پول نقد بیش از حد اظهار همراه دارید؟",
+            "en": "Are you carrying gifts above the permitted value or cash above the declaration threshold?"
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "veya",
+        "pronunciation": {
+          "faReading": "وِیا",
+          "ipa": "/veja/"
+        },
+        "meaning": {
+          "fa": "یا",
+          "en": "or"
+        },
+        "example": {
+          "text": "İzin verilen değeri aşan hediye veya beyan sınırını aşan nakit taşıyor musunuz?",
+          "translation": {
+            "fa": "هدیه‌ای بیش از ارزش مجاز یا پول نقد بیش از حد اظهار همراه دارید؟",
+            "en": "Are you carrying gifts above the permitted value or cash above the declaration threshold?"
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "sınırını",
+        "pronunciation": {
+          "faReading": "ساِناِراِناِ",
+          "ipa": "/sɯnɯɾɯnɯ/"
+        },
+        "meaning": {
+          "fa": "حد را",
+          "en": "the limit (object)"
+        },
+        "example": {
+          "text": "İzin verilen değeri aşan hediye veya beyan sınırını aşan nakit taşıyor musunuz?",
+          "translation": {
+            "fa": "هدیه‌ای بیش از ارزش مجاز یا پول نقد بیش از حد اظهار همراه دارید؟",
+            "en": "Are you carrying gifts above the permitted value or cash above the declaration threshold?"
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "nakit",
+        "pronunciation": {
+          "faReading": "ناکیت",
+          "ipa": "/nakit/"
+        },
+        "meaning": {
+          "fa": "نقد",
+          "en": "cash"
+        },
+        "example": {
+          "text": "İzin verilen değeri aşan hediye veya beyan sınırını aşan nakit taşıyor musunuz?",
+          "translation": {
+            "fa": "هدیه‌ای بیش از ارزش مجاز یا پول نقد بیش از حد اظهار همراه دارید؟",
+            "en": "Are you carrying gifts above the permitted value or cash above the declaration threshold?"
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "taşıyor",
+        "pronunciation": {
+          "faReading": "تآشاِیاُر",
+          "ipa": "/taʃɯjoɾ/"
+        },
+        "meaning": {
+          "fa": "حمل می‌کند؛ با musunuz: همراه دارید؟",
+          "en": "carries; with musunuz: are you carrying?"
+        },
+        "example": {
+          "text": "İzin verilen değeri aşan hediye veya beyan sınırını aşan nakit taşıyor musunuz?",
+          "translation": {
+            "fa": "هدیه‌ای بیش از ارزش مجاز یا پول نقد بیش از حد اظهار همراه دارید؟",
+            "en": "Are you carrying gifts above the permitted value or cash above the declaration threshold?"
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "musunuz",
+        "pronunciation": {
+          "faReading": "موسونوز",
+          "ipa": "/musunuz/"
+        },
+        "meaning": {
+          "fa": "آیا شما ...؟؛ جزء پرسشی مؤدبانه",
+          "en": "polite or plural question ending"
+        },
+        "example": {
+          "text": "İzin verilen değeri aşan hediye veya beyan sınırını aşan nakit taşıyor musunuz?",
+          "translation": {
+            "fa": "هدیه‌ای بیش از ارزش مجاز یا پول نقد بیش از حد اظهار همراه دارید؟",
+            "en": "Are you carrying gifts above the permitted value or cash above the declaration threshold?"
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "bildiğim",
+        "pronunciation": {
+          "faReading": "بایلدایایم",
+          "ipa": "/bildiːm/"
+        },
+        "meaning": {
+          "fa": "که می‌دانم",
+          "en": "that I know"
+        },
+        "example": {
+          "text": "Bildiğim kadarıyla hayır, emin olmadığım bir şey varsa size soracağım.",
+          "translation": {
+            "fa": "تا جایی که می‌دانم نه؛ اگر دربارهٔ چیزی مطمئن نباشم از شما می‌پرسم.",
+            "en": "Not as far as I know; if I am unsure about anything, I will ask you."
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "kadarıyla",
+        "pronunciation": {
+          "faReading": "کاداراِیلا",
+          "ipa": "/kadaɾɯjla/"
+        },
+        "meaning": {
+          "fa": "تا آنجا که",
+          "en": "as far as"
+        },
+        "example": {
+          "text": "Bildiğim kadarıyla hayır, emin olmadığım bir şey varsa size soracağım.",
+          "translation": {
+            "fa": "تا جایی که می‌دانم نه؛ اگر دربارهٔ چیزی مطمئن نباشم از شما می‌پرسم.",
+            "en": "Not as far as I know; if I am unsure about anything, I will ask you."
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "hayır",
+        "pronunciation": {
+          "faReading": "هایاِر",
+          "ipa": "/hajɯɾ/"
+        },
+        "meaning": {
+          "fa": "نه",
+          "en": "no"
+        },
+        "example": {
+          "text": "Bildiğim kadarıyla hayır, emin olmadığım bir şey varsa size soracağım.",
+          "translation": {
+            "fa": "تا جایی که می‌دانم نه؛ اگر دربارهٔ چیزی مطمئن نباشم از شما می‌پرسم.",
+            "en": "Not as far as I know; if I am unsure about anything, I will ask you."
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "emin",
+        "pronunciation": {
+          "faReading": "اِماین",
+          "ipa": "/emin/"
+        },
+        "meaning": {
+          "fa": "مطمئن",
+          "en": "sure"
+        },
+        "example": {
+          "text": "Bildiğim kadarıyla hayır, emin olmadığım bir şey varsa size soracağım.",
+          "translation": {
+            "fa": "تا جایی که می‌دانم نه؛ اگر دربارهٔ چیزی مطمئن نباشم از شما می‌پرسم.",
+            "en": "Not as far as I know; if I am unsure about anything, I will ask you."
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "olmadığım",
+        "pronunciation": {
+          "faReading": "اُلمآداِاِم",
+          "ipa": "/olmadɯːm/"
+        },
+        "meaning": {
+          "fa": "که نیستم",
+          "en": "that I am not"
+        },
+        "example": {
+          "text": "Bildiğim kadarıyla hayır, emin olmadığım bir şey varsa size soracağım.",
+          "translation": {
+            "fa": "تا جایی که می‌دانم نه؛ اگر دربارهٔ چیزی مطمئن نباشم از شما می‌پرسم.",
+            "en": "Not as far as I know; if I am unsure about anything, I will ask you."
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "şey",
+        "pronunciation": {
+          "faReading": "شِی",
+          "ipa": "/ʃej/"
+        },
+        "meaning": {
+          "fa": "چیز",
+          "en": "thing"
+        },
+        "example": {
+          "text": "Bildiğim kadarıyla hayır, emin olmadığım bir şey varsa size soracağım.",
+          "translation": {
+            "fa": "تا جایی که می‌دانم نه؛ اگر دربارهٔ چیزی مطمئن نباشم از شما می‌پرسم.",
+            "en": "Not as far as I know; if I am unsure about anything, I will ask you."
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "varsa",
+        "pronunciation": {
+          "faReading": "وارسا",
+          "ipa": "/vaɾsa/"
+        },
+        "meaning": {
+          "fa": "اگر وجود داشته باشد",
+          "en": "if there is"
+        },
+        "example": {
+          "text": "Bildiğim kadarıyla hayır, emin olmadığım bir şey varsa size soracağım.",
+          "translation": {
+            "fa": "تا جایی که می‌دانم نه؛ اگر دربارهٔ چیزی مطمئن نباشم از شما می‌پرسم.",
+            "en": "Not as far as I know; if I am unsure about anything, I will ask you."
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "size",
+        "pronunciation": {
+          "faReading": "سیزِ",
+          "ipa": "/size/"
+        },
+        "meaning": {
+          "fa": "به شما؛ برای شما",
+          "en": "to you"
+        },
+        "example": {
+          "text": "Bildiğim kadarıyla hayır, emin olmadığım bir şey varsa size soracağım.",
+          "translation": {
+            "fa": "تا جایی که می‌دانم نه؛ اگر دربارهٔ چیزی مطمئن نباشم از شما می‌پرسم.",
+            "en": "Not as far as I know; if I am unsure about anything, I will ask you."
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "soracağım",
+        "pronunciation": {
+          "faReading": "سُراجااِم",
+          "ipa": "/soɾadʒaɯm/"
+        },
+        "meaning": {
+          "fa": "خواهم پرسید",
+          "en": "I will ask"
+        },
+        "example": {
+          "text": "Bildiğim kadarıyla hayır, emin olmadığım bir şey varsa size soracağım.",
+          "translation": {
+            "fa": "تا جایی که می‌دانم نه؛ اگر دربارهٔ چیزی مطمئن نباشم از شما می‌پرسم.",
+            "en": "Not as far as I know; if I am unsure about anything, I will ask you."
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "bu",
+        "pronunciation": {
+          "faReading": "بو",
+          "ipa": "/bu/"
+        },
+        "meaning": {
+          "fa": "این",
+          "en": "this"
+        },
+        "example": {
+          "text": "Bu valizi kontrol için açın, lütfen.",
+          "translation": {
+            "fa": "لطفاً این چمدان را برای بررسی باز کنید.",
+            "en": "Please open this suitcase for inspection."
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "valizi",
+        "pronunciation": {
+          "faReading": "وآلایزای",
+          "ipa": "/valizi/"
+        },
+        "meaning": {
+          "fa": "چمدان را",
+          "en": "the suitcase (object)"
+        },
+        "example": {
+          "text": "Bu valizi kontrol için açın, lütfen.",
+          "translation": {
+            "fa": "لطفاً این چمدان را برای بررسی باز کنید.",
+            "en": "Please open this suitcase for inspection."
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "için",
+        "pronunciation": {
+          "faReading": "یچین",
+          "ipa": "/itʃin/"
+        },
+        "meaning": {
+          "fa": "برای؛ به‌خاطر",
+          "en": "for; because of"
+        },
+        "example": {
+          "text": "Bu valizi kontrol için açın, lütfen.",
+          "translation": {
+            "fa": "لطفاً این چمدان را برای بررسی باز کنید.",
+            "en": "Please open this suitcase for inspection."
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "açın",
+        "pronunciation": {
+          "faReading": "آچاِن",
+          "ipa": "/atʃɯn/"
+        },
+        "meaning": {
+          "fa": "باز کنید",
+          "en": "open (polite imperative)"
+        },
+        "example": {
+          "text": "Bu valizi kontrol için açın, lütfen.",
+          "translation": {
+            "fa": "لطفاً این چمدان را برای بررسی باز کنید.",
+            "en": "Please open this suitcase for inspection."
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "lütfen",
+        "pronunciation": {
+          "faReading": "لوْتفِن",
+          "ipa": "/lytfen/"
+        },
+        "meaning": {
+          "fa": "لطفاً",
+          "en": "please"
+        },
+        "example": {
+          "text": "Bu valizi kontrol için açın, lütfen.",
+          "translation": {
+            "fa": "لطفاً این چمدان را برای بررسی باز کنید.",
+            "en": "Please open this suitcase for inspection."
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "tabii",
+        "pronunciation": {
+          "faReading": "تابیی",
+          "ipa": "/tabii/"
+        },
+        "meaning": {
+          "fa": "البته",
+          "en": "of course"
+        },
+        "example": {
+          "text": "Tabii, açıyorum, içinde giysiler ve kitaplar var.",
+          "translation": {
+            "fa": "البته؛ باز می‌کنم؛ لباس و کتاب داخلش است.",
+            "en": "Of course; I am opening it; there are clothes and books inside."
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "açıyorum",
+        "pronunciation": {
+          "faReading": "آچاِیاُراوم",
+          "ipa": "/atʃɯjoɾum/"
+        },
+        "meaning": {
+          "fa": "باز می‌کنم",
+          "en": "I am opening"
+        },
+        "example": {
+          "text": "Tabii, açıyorum, içinde giysiler ve kitaplar var.",
+          "translation": {
+            "fa": "البته؛ باز می‌کنم؛ لباس و کتاب داخلش است.",
+            "en": "Of course; I am opening it; there are clothes and books inside."
+          }
+        }
+      },
+      {
+        "id": "w044",
+        "text": "içinde",
+        "pronunciation": {
+          "faReading": "یچیندِ",
+          "ipa": "/itʃinde/"
+        },
+        "meaning": {
+          "fa": "داخل؛ درون",
+          "en": "inside"
+        },
+        "example": {
+          "text": "Tabii, açıyorum, içinde giysiler ve kitaplar var.",
+          "translation": {
+            "fa": "البته؛ باز می‌کنم؛ لباس و کتاب داخلش است.",
+            "en": "Of course; I am opening it; there are clothes and books inside."
+          }
+        }
+      },
+      {
+        "id": "w045",
+        "text": "giysiler",
+        "pronunciation": {
+          "faReading": "گاییسایلاِر",
+          "ipa": "/ɡijsileɾ/"
+        },
+        "meaning": {
+          "fa": "لباس‌ها",
+          "en": "clothes"
+        },
+        "example": {
+          "text": "Tabii, açıyorum, içinde giysiler ve kitaplar var.",
+          "translation": {
+            "fa": "البته؛ باز می‌کنم؛ لباس و کتاب داخلش است.",
+            "en": "Of course; I am opening it; there are clothes and books inside."
+          }
+        }
+      },
+      {
+        "id": "w046",
+        "text": "kitaplar",
+        "pronunciation": {
+          "faReading": "کیتاپلار",
+          "ipa": "/kitaplaɾ/"
+        },
+        "meaning": {
+          "fa": "کتاب‌ها",
+          "en": "books"
+        },
+        "example": {
+          "text": "Tabii, açıyorum, içinde giysiler ve kitaplar var.",
+          "translation": {
+            "fa": "البته؛ باز می‌کنم؛ لباس و کتاب داخلش است.",
+            "en": "Of course; I am opening it; there are clothes and books inside."
+          }
+        }
+      },
+      {
+        "id": "w047",
+        "text": "inceleme",
+        "pronunciation": {
+          "faReading": "ینجِلِمِ",
+          "ipa": "/indʒeleme/"
+        },
+        "meaning": {
+          "fa": "بررسی؛ بازرسی",
+          "en": "inspection"
+        },
+        "example": {
+          "text": "Bu inceleme tamamlandı, bu eşyalar için beyan gerekmiyor, geçebilirsiniz.",
+          "translation": {
+            "fa": "این بررسی تمام شد؛ برای این وسایل اظهار لازم نیست؛ می‌توانید عبور کنید.",
+            "en": "This inspection is complete; these items do not require a declaration; you may proceed."
+          }
+        }
+      },
+      {
+        "id": "w048",
+        "text": "tamamlandı",
+        "pronunciation": {
+          "faReading": "تآمآملآنداِ",
+          "ipa": "/tamamlandɯ/"
+        },
+        "meaning": {
+          "fa": "تمام شد",
+          "en": "was completed"
+        },
+        "example": {
+          "text": "Bu inceleme tamamlandı, bu eşyalar için beyan gerekmiyor, geçebilirsiniz.",
+          "translation": {
+            "fa": "این بررسی تمام شد؛ برای این وسایل اظهار لازم نیست؛ می‌توانید عبور کنید.",
+            "en": "This inspection is complete; these items do not require a declaration; you may proceed."
+          }
+        }
+      },
+      {
+        "id": "w049",
+        "text": "eşyalar",
+        "pronunciation": {
+          "faReading": "اِشیآلآر",
+          "ipa": "/eʃjalaɾ/"
+        },
+        "meaning": {
+          "fa": "وسایل",
+          "en": "items; belongings"
+        },
+        "example": {
+          "text": "Bu inceleme tamamlandı, bu eşyalar için beyan gerekmiyor, geçebilirsiniz.",
+          "translation": {
+            "fa": "این بررسی تمام شد؛ برای این وسایل اظهار لازم نیست؛ می‌توانید عبور کنید.",
+            "en": "This inspection is complete; these items do not require a declaration; you may proceed."
+          }
+        }
+      },
+      {
+        "id": "w050",
+        "text": "gerekmiyor",
+        "pronunciation": {
+          "faReading": "گاِراِکماییاُر",
+          "ipa": "/ɡeɾekmijoɾ/"
+        },
+        "meaning": {
+          "fa": "لازم نیست",
+          "en": "is not necessary"
+        },
+        "example": {
+          "text": "Bu inceleme tamamlandı, bu eşyalar için beyan gerekmiyor, geçebilirsiniz.",
+          "translation": {
+            "fa": "این بررسی تمام شد؛ برای این وسایل اظهار لازم نیست؛ می‌توانید عبور کنید.",
+            "en": "This inspection is complete; these items do not require a declaration; you may proceed."
+          }
+        }
+      },
+      {
+        "id": "w051",
+        "text": "geçebilirsiniz",
+        "pronunciation": {
+          "faReading": "گاِچاِبایلایرساینایز",
+          "ipa": "/ɡetʃebiliɾsiniz/"
+        },
+        "meaning": {
+          "fa": "می‌توانید عبور کنید",
+          "en": "you may proceed"
+        },
+        "example": {
+          "text": "Bu inceleme tamamlandı, bu eşyalar için beyan gerekmiyor, geçebilirsiniz.",
+          "translation": {
+            "fa": "این بررسی تمام شد؛ برای این وسایل اظهار لازم نیست؛ می‌توانید عبور کنید.",
+            "en": "This inspection is complete; these items do not require a declaration; you may proceed."
+          }
+        }
+      },
+      {
+        "id": "w052",
+        "text": "teşekkürler",
+        "pronunciation": {
+          "faReading": "تِشِکّوْرلِر",
+          "ipa": "/teʃekkyɾleɾ/"
+        },
+        "meaning": {
+          "fa": "ممنون",
+          "en": "thanks"
+        },
+        "example": {
+          "text": "Teşekkürler, bu kararın buradaki eşyalara ve kurallara bağlı olduğunu anladım.",
+          "translation": {
+            "fa": "ممنون؛ فهمیدم این تصمیم به وسایل و قواعد اینجا مربوط است.",
+            "en": "Thank you; I understand that this decision depends on these items and the rules here."
+          }
+        }
+      },
+      {
+        "id": "w053",
+        "text": "kararın",
+        "pronunciation": {
+          "faReading": "کآرآراِن",
+          "ipa": "/kaɾaɾɯn/"
+        },
+        "meaning": {
+          "fa": "تصمیمِ؛ در ترکیب ملکی",
+          "en": "of the decision"
+        },
+        "example": {
+          "text": "Teşekkürler, bu kararın buradaki eşyalara ve kurallara bağlı olduğunu anladım.",
+          "translation": {
+            "fa": "ممنون؛ فهمیدم این تصمیم به وسایل و قواعد اینجا مربوط است.",
+            "en": "Thank you; I understand that this decision depends on these items and the rules here."
+          }
+        }
+      },
+      {
+        "id": "w054",
+        "text": "buradaki",
+        "pronunciation": {
+          "faReading": "بوراداکی",
+          "ipa": "/buɾadaki/"
+        },
+        "meaning": {
+          "fa": "آنهایی که اینجا هستند",
+          "en": "here; located here"
+        },
+        "example": {
+          "text": "Teşekkürler, bu kararın buradaki eşyalara ve kurallara bağlı olduğunu anladım.",
+          "translation": {
+            "fa": "ممنون؛ فهمیدم این تصمیم به وسایل و قواعد اینجا مربوط است.",
+            "en": "Thank you; I understand that this decision depends on these items and the rules here."
+          }
+        }
+      },
+      {
+        "id": "w055",
+        "text": "eşyalara",
+        "pronunciation": {
+          "faReading": "اِشیآلآرآ",
+          "ipa": "/eʃjalaɾa/"
+        },
+        "meaning": {
+          "fa": "به این وسایل؛ وابسته به آنها",
+          "en": "on these items"
+        },
+        "example": {
+          "text": "Teşekkürler, bu kararın buradaki eşyalara ve kurallara bağlı olduğunu anladım.",
+          "translation": {
+            "fa": "ممنون؛ فهمیدم این تصمیم به وسایل و قواعد اینجا مربوط است.",
+            "en": "Thank you; I understand that this decision depends on these items and the rules here."
+          }
+        }
+      },
+      {
+        "id": "w056",
+        "text": "kurallara",
+        "pronunciation": {
+          "faReading": "کوراللارا",
+          "ipa": "/kuɾallaɾa/"
+        },
+        "meaning": {
+          "fa": "به قواعد؛ وابسته به قواعد",
+          "en": "on the rules"
+        },
+        "example": {
+          "text": "Teşekkürler, bu kararın buradaki eşyalara ve kurallara bağlı olduğunu anladım.",
+          "translation": {
+            "fa": "ممنون؛ فهمیدم این تصمیم به وسایل و قواعد اینجا مربوط است.",
+            "en": "Thank you; I understand that this decision depends on these items and the rules here."
+          }
+        }
+      },
+      {
+        "id": "w057",
+        "text": "bağlı",
+        "pronunciation": {
+          "faReading": "بآلاِ",
+          "ipa": "/balɯ/"
+        },
+        "meaning": {
+          "fa": "بسته به؛ وابسته به",
+          "en": "depends on"
+        },
+        "example": {
+          "text": "Teşekkürler, bu kararın buradaki eşyalara ve kurallara bağlı olduğunu anladım.",
+          "translation": {
+            "fa": "ممنون؛ فهمیدم این تصمیم به وسایل و قواعد اینجا مربوط است.",
+            "en": "Thank you; I understand that this decision depends on these items and the rules here."
+          }
+        }
+      },
+      {
+        "id": "w058",
+        "text": "olduğunu",
+        "pronunciation": {
+          "faReading": "اُلدو:نو",
+          "ipa": "/olduːnu/"
+        },
+        "meaning": {
+          "fa": "اینکه هست",
+          "en": "that it is"
+        },
+        "example": {
+          "text": "Teşekkürler, bu kararın buradaki eşyalara ve kurallara bağlı olduğunu anladım.",
+          "translation": {
+            "fa": "ممنون؛ فهمیدم این تصمیم به وسایل و قواعد اینجا مربوط است.",
+            "en": "Thank you; I understand that this decision depends on these items and the rules here."
+          }
+        }
+      },
+      {
+        "id": "w059",
+        "text": "anladım",
+        "pronunciation": {
+          "faReading": "انلاداِم",
+          "ipa": "/anladɯm/"
+        },
+        "meaning": {
+          "fa": "فهمیدم",
+          "en": "I understood"
+        },
+        "example": {
+          "text": "Teşekkürler, bu kararın buradaki eşyalara ve kurallara bağlı olduğunu anladım.",
+          "translation": {
+            "fa": "ممنون؛ فهمیدم این تصمیم به وسایل و قواعد اینجا مربوط است.",
+            "en": "Thank you; I understand that this decision depends on these items and the rules here."
+          }
+        }
+      },
+      {
+        "id": "w060",
+        "text": "evet",
+        "pronunciation": {
+          "faReading": "اِوِت",
+          "ipa": "/evet/"
+        },
+        "meaning": {
+          "fa": "بله",
+          "en": "yes"
+        },
+        "example": {
+          "text": "Evet, ülkeye ve eşyaya göre kurallar değişebilir, emin değilseniz resmî bilgi alın.",
+          "translation": {
+            "fa": "بله؛ قواعد بسته به کشور و کالا ممکن است متفاوت باشند؛ اگر مطمئن نیستید اطلاعات رسمی بگیرید.",
+            "en": "Yes; rules can vary by country and item; seek official information if unsure."
+          }
+        }
+      },
+      {
+        "id": "w061",
+        "text": "ülkeye",
+        "pronunciation": {
+          "faReading": "وْلکِیِ",
+          "ipa": "/ylkeje/"
+        },
+        "meaning": {
+          "fa": "به کشور؛ با göre: بسته به کشور",
+          "en": "country; with göre: by country"
+        },
+        "example": {
+          "text": "Evet, ülkeye ve eşyaya göre kurallar değişebilir, emin değilseniz resmî bilgi alın.",
+          "translation": {
+            "fa": "بله؛ قواعد بسته به کشور و کالا ممکن است متفاوت باشند؛ اگر مطمئن نیستید اطلاعات رسمی بگیرید.",
+            "en": "Yes; rules can vary by country and item; seek official information if unsure."
+          }
+        }
+      },
+      {
+        "id": "w062",
+        "text": "eşyaya",
+        "pronunciation": {
+          "faReading": "اِشیآیآ",
+          "ipa": "/eʃjaja/"
+        },
+        "meaning": {
+          "fa": "به کالا؛ بسته به کالا",
+          "en": "on the item"
+        },
+        "example": {
+          "text": "Evet, ülkeye ve eşyaya göre kurallar değişebilir, emin değilseniz resmî bilgi alın.",
+          "translation": {
+            "fa": "بله؛ قواعد بسته به کشور و کالا ممکن است متفاوت باشند؛ اگر مطمئن نیستید اطلاعات رسمی بگیرید.",
+            "en": "Yes; rules can vary by country and item; seek official information if unsure."
+          }
+        }
+      },
+      {
+        "id": "w063",
+        "text": "göre",
+        "pronunciation": {
+          "faReading": "گؤرِ",
+          "ipa": "/ɡøɾe/"
+        },
+        "meaning": {
+          "fa": "طبق؛ بر اساس",
+          "en": "according to; based on"
+        },
+        "example": {
+          "text": "Evet, ülkeye ve eşyaya göre kurallar değişebilir, emin değilseniz resmî bilgi alın.",
+          "translation": {
+            "fa": "بله؛ قواعد بسته به کشور و کالا ممکن است متفاوت باشند؛ اگر مطمئن نیستید اطلاعات رسمی بگیرید.",
+            "en": "Yes; rules can vary by country and item; seek official information if unsure."
+          }
+        }
+      },
+      {
+        "id": "w064",
+        "text": "kurallar",
+        "pronunciation": {
+          "faReading": "کاورآللآر",
+          "ipa": "/kuɾallaɾ/"
+        },
+        "meaning": {
+          "fa": "قواعد",
+          "en": "rules"
+        },
+        "example": {
+          "text": "Evet, ülkeye ve eşyaya göre kurallar değişebilir, emin değilseniz resmî bilgi alın.",
+          "translation": {
+            "fa": "بله؛ قواعد بسته به کشور و کالا ممکن است متفاوت باشند؛ اگر مطمئن نیستید اطلاعات رسمی بگیرید.",
+            "en": "Yes; rules can vary by country and item; seek official information if unsure."
+          }
+        }
+      },
+      {
+        "id": "w065",
+        "text": "değişebilir",
+        "pronunciation": {
+          "faReading": "دِژیشِبیلیر",
+          "ipa": "/deʒiʃebiliɾ/"
+        },
+        "meaning": {
+          "fa": "می‌تواند متفاوت باشد",
+          "en": "may vary"
+        },
+        "example": {
+          "text": "Evet, ülkeye ve eşyaya göre kurallar değişebilir, emin değilseniz resmî bilgi alın.",
+          "translation": {
+            "fa": "بله؛ قواعد بسته به کشور و کالا ممکن است متفاوت باشند؛ اگر مطمئن نیستید اطلاعات رسمی بگیرید.",
+            "en": "Yes; rules can vary by country and item; seek official information if unsure."
+          }
+        }
+      },
+      {
+        "id": "w066",
+        "text": "değilseniz",
+        "pronunciation": {
+          "faReading": "داِایلساِنایز",
+          "ipa": "/deilseniz/"
+        },
+        "meaning": {
+          "fa": "اگر نیستید",
+          "en": "if you are not (polite)"
+        },
+        "example": {
+          "text": "Evet, ülkeye ve eşyaya göre kurallar değişebilir, emin değilseniz resmî bilgi alın.",
+          "translation": {
+            "fa": "بله؛ قواعد بسته به کشور و کالا ممکن است متفاوت باشند؛ اگر مطمئن نیستید اطلاعات رسمی بگیرید.",
+            "en": "Yes; rules can vary by country and item; seek official information if unsure."
+          }
+        }
+      },
+      {
+        "id": "w067",
+        "text": "resmî",
+        "pronunciation": {
+          "faReading": "رِسمی",
+          "ipa": "/ɾesmiː/"
+        },
+        "meaning": {
+          "fa": "رسمی",
+          "en": "official"
+        },
+        "example": {
+          "text": "Evet, ülkeye ve eşyaya göre kurallar değişebilir, emin değilseniz resmî bilgi alın.",
+          "translation": {
+            "fa": "بله؛ قواعد بسته به کشور و کالا ممکن است متفاوت باشند؛ اگر مطمئن نیستید اطلاعات رسمی بگیرید.",
+            "en": "Yes; rules can vary by country and item; seek official information if unsure."
+          }
+        }
+      },
+      {
+        "id": "w068",
+        "text": "bilgi",
+        "pronunciation": {
+          "faReading": "بیلگی",
+          "ipa": "/bilɡi/"
+        },
+        "meaning": {
+          "fa": "اطلاعات؛ خبر",
+          "en": "information; an update"
+        },
+        "example": {
+          "text": "Evet, ülkeye ve eşyaya göre kurallar değişebilir, emin değilseniz resmî bilgi alın.",
+          "translation": {
+            "fa": "بله؛ قواعد بسته به کشور و کالا ممکن است متفاوت باشند؛ اگر مطمئن نیستید اطلاعات رسمی بگیرید.",
+            "en": "Yes; rules can vary by country and item; seek official information if unsure."
+          }
+        }
+      },
+      {
+        "id": "w069",
+        "text": "alın",
+        "pronunciation": {
+          "faReading": "آلاِن",
+          "ipa": "/alɯn/"
+        },
+        "meaning": {
+          "fa": "بگیرید؛ اطلاعات دریافت کنید",
+          "en": "get; seek (information)"
+        },
+        "example": {
+          "text": "Evet, ülkeye ve eşyaya göre kurallar değişebilir, emin değilseniz resmî bilgi alın.",
+          "translation": {
+            "fa": "بله؛ قواعد بسته به کشور و کالا ممکن است متفاوت باشند؛ اگر مطمئن نیستید اطلاعات رسمی بگیرید.",
+            "en": "Yes; rules can vary by country and item; seek official information if unsure."
+          }
+        }
+      },
+      {
+        "id": "w070",
+        "text": "sonraki",
+        "pronunciation": {
+          "faReading": "سُنراکی",
+          "ipa": "/sonɾaki/"
+        },
+        "meaning": {
+          "fa": "بعدی",
+          "en": "next"
+        },
+        "example": {
+          "text": "Bir sonraki seyahatte de güncel sınırları kontrol edeceğim.",
+          "translation": {
+            "fa": "در سفر بعد هم محدودیت‌های به‌روز را بررسی می‌کنم.",
+            "en": "I will check the current limits on my next trip too."
+          }
+        }
+      },
+      {
+        "id": "w071",
+        "text": "seyahatte",
+        "pronunciation": {
+          "faReading": "ساِیآهآتتاِ",
+          "ipa": "/sejahatte/"
+        },
+        "meaning": {
+          "fa": "در سفر",
+          "en": "on the trip"
+        },
+        "example": {
+          "text": "Bir sonraki seyahatte de güncel sınırları kontrol edeceğim.",
+          "translation": {
+            "fa": "در سفر بعد هم محدودیت‌های به‌روز را بررسی می‌کنم.",
+            "en": "I will check the current limits on my next trip too."
+          }
+        }
+      },
+      {
+        "id": "w072",
+        "text": "de",
+        "pronunciation": {
+          "faReading": "دِ",
+          "ipa": "/de/"
+        },
+        "meaning": {
+          "fa": "هم؛ نیز",
+          "en": "also; too"
+        },
+        "example": {
+          "text": "Bir sonraki seyahatte de güncel sınırları kontrol edeceğim.",
+          "translation": {
+            "fa": "در سفر بعد هم محدودیت‌های به‌روز را بررسی می‌کنم.",
+            "en": "I will check the current limits on my next trip too."
+          }
+        }
+      },
+      {
+        "id": "w073",
+        "text": "güncel",
+        "pronunciation": {
+          "faReading": "گوْنجاِل",
+          "ipa": "/ɡyndʒel/"
+        },
+        "meaning": {
+          "fa": "به‌روز",
+          "en": "current; up-to-date"
+        },
+        "example": {
+          "text": "Bir sonraki seyahatte de güncel sınırları kontrol edeceğim.",
+          "translation": {
+            "fa": "در سفر بعد هم محدودیت‌های به‌روز را بررسی می‌کنم.",
+            "en": "I will check the current limits on my next trip too."
+          }
+        }
+      },
+      {
+        "id": "w074",
+        "text": "edeceğim",
+        "pronunciation": {
+          "faReading": "اِدِجِژیم",
+          "ipa": "/ededʒeʒim/"
+        },
+        "meaning": {
+          "fa": "خواهم کرد؛ با kontrol: بررسی خواهم کرد",
+          "en": "I will do; with kontrol: I will check"
+        },
+        "example": {
+          "text": "Bir sonraki seyahatte de güncel sınırları kontrol edeceğim.",
+          "translation": {
+            "fa": "در سفر بعد هم محدودیت‌های به‌روز را بررسی می‌کنم.",
+            "en": "I will check the current limits on my next trip too."
+          }
+        }
+      },
+      {
+        "id": "w075",
+        "text": "iyi",
+        "pronunciation": {
+          "faReading": "ای‌یی",
+          "ipa": "/iji/"
+        },
+        "meaning": {
+          "fa": "خوب",
+          "en": "good"
+        },
+        "example": {
+          "text": "İyi yolculuklar, eşyalarınızı yanınıza alın.",
+          "translation": {
+            "fa": "سفر خوبی داشته باشید؛ وسایلتان را بردارید.",
+            "en": "Have a good journey; take your belongings with you."
+          }
+        }
+      },
+      {
+        "id": "w076",
+        "text": "yolculuklar",
+        "pronunciation": {
+          "faReading": "یاُلجاولاوکلآر",
+          "ipa": "/joldʒuluklaɾ/"
+        },
+        "meaning": {
+          "fa": "سفرها",
+          "en": "journeys"
+        },
+        "example": {
+          "text": "İyi yolculuklar, eşyalarınızı yanınıza alın.",
+          "translation": {
+            "fa": "سفر خوبی داشته باشید؛ وسایلتان را بردارید.",
+            "en": "Have a good journey; take your belongings with you."
+          }
+        }
+      },
+      {
+        "id": "w077",
+        "text": "eşyalarınızı",
+        "pronunciation": {
+          "faReading": "اِشیالاراِناِزاِ",
+          "ipa": "/eʃjalaɾɯnɯzɯ/"
+        },
+        "meaning": {
+          "fa": "وسایلتان را",
+          "en": "your belongings (object)"
+        },
+        "example": {
+          "text": "İyi yolculuklar, eşyalarınızı yanınıza alın.",
+          "translation": {
+            "fa": "سفر خوبی داشته باشید؛ وسایلتان را بردارید.",
+            "en": "Have a good journey; take your belongings with you."
+          }
+        }
+      },
+      {
+        "id": "w078",
+        "text": "yanınıza",
+        "pronunciation": {
+          "faReading": "یآناِناِزآ",
+          "ipa": "/janɯnɯza/"
+        },
+        "meaning": {
+          "fa": "همراه خودتان",
+          "en": "with you (take belongings)"
+        },
+        "example": {
+          "text": "İyi yolculuklar, eşyalarınızı yanınıza alın.",
+          "translation": {
+            "fa": "سفر خوبی داشته باشید؛ وسایلتان را بردارید.",
+            "en": "Have a good journey; take your belongings with you."
+          }
+        }
+      },
+      {
+        "id": "w079",
+        "text": "alın",
+        "pronunciation": {
+          "faReading": "آلاِن",
+          "ipa": "/alɯn/"
+        },
+        "meaning": {
+          "fa": "بردارید؛ با yanınıza: همراه ببرید",
+          "en": "take (your belongings with you)"
+        },
+        "example": {
+          "text": "İyi yolculuklar, eşyalarınızı yanınıza alın.",
+          "translation": {
+            "fa": "سفر خوبی داشته باشید؛ وسایلتان را بردارید.",
+            "en": "Have a good journey; take your belongings with you."
+          }
+        }
+      },
+      {
+        "id": "w080",
+        "text": "hoşça",
+        "pronunciation": {
+          "faReading": "هُشچا",
+          "ipa": "/hoʃtʃa/"
+        },
+        "meaning": {
+          "fa": "خوش؛ با kalın: خدانگهدار",
+          "en": "well; with kalın: goodbye"
+        },
+        "example": {
+          "text": "Teşekkürler, hoşça kalın.",
+          "translation": {
+            "fa": "ممنون؛ خداحافظ.",
+            "en": "Thank you; goodbye."
+          }
+        }
+      },
+      {
+        "id": "w081",
+        "text": "kalın",
+        "pronunciation": {
+          "faReading": "کالاِن",
+          "ipa": "/kalɯn/"
+        },
+        "meaning": {
+          "fa": "بمانید؛ با hoşça: خداحافظ",
+          "en": "stay; with hoşça: goodbye"
+        },
+        "example": {
+          "text": "Teşekkürler, hoşça kalın.",
+          "translation": {
+            "fa": "ممنون؛ خداحافظ.",
+            "en": "Thank you; goodbye."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "ساخت: کالایی که باید اظهار کنید",
+          "en": "Form: An item you need to declare"
+        },
+        "explanation": {
+          "fa": "gereken اسم eşya را با ضرورت اظهار وصف می‌کند؛ efendim خطاب محترمانه است.",
+          "en": "gereken modifies eşya with a requirement to declare; efendim is polite address."
+        },
+        "example": {
+          "text": "Beyan etmeniz gereken bir eşya var mı, efendim?",
+          "translation": {
+            "fa": "آیا کالایی دارید که باید اظهار کنید؟",
+            "en": "Do you have any goods you need to declare, sir?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: possessed action noun; gereken relative",
+          "en": "Pattern for this use: possessed action noun; gereken relative"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Beyan etmeniz gereken bir eşya"
+                },
+                {
+                  "text": "possessed action noun; gereken relative"
+                },
+                {
+                  "fa": "کالایی که باید اظهار کنید",
+                  "en": "An item you need to declare"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "ساخت: فکر می‌کنم اظهار لازم ندارند",
+          "en": "Form: I believe they do not require declaration"
+        },
+        "explanation": {
+          "fa": "gerektirmediğini بند مفعولی منفی است؛ این باور مسافر پیش از تصمیم مأمور است.",
+          "en": "gerektirmediğini is a negative object clause; this is the traveler's belief before the officer's decision."
+        },
+        "example": {
+          "text": "Kişisel eşyalarım ve hediyelerim var, sınırları kontrol ettim, beyan gerektirmediğini düşünüyorum.",
+          "translation": {
+            "fa": "وسایل شخصی و هدیه دارم؛ محدودیت‌ها را بررسی کرده‌ام؛ فکر می‌کنم اظهار لازم ندارند.",
+            "en": "I have personal belongings and gifts; I checked the limits and believe they do not require a declaration."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: negative nominal clause object + düşünmek",
+          "en": "Pattern for this use: negative nominal clause object + düşünmek"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "beyan gerektirmediğini düşünüyorum"
+                },
+                {
+                  "text": "negative nominal clause object + düşünmek"
+                },
+                {
+                  "fa": "فکر می‌کنم اظهار لازم ندارند",
+                  "en": "I believe they do not require declaration"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "ساخت: هدیه‌ای بیش از ارزش مجاز",
+          "en": "Form: A gift exceeding the permitted value"
+        },
+        "explanation": {
+          "fa": "verilen وصف مجهول و aşan وصف هدیه است؛ عدد یا کشورِ قانون در متن تعیین نشده.",
+          "en": "verilen is a passive modifier and aşan modifies the gift; no numerical threshold or legal country is specified."
+        },
+        "example": {
+          "text": "İzin verilen değeri aşan hediye veya beyan sınırını aşan nakit taşıyor musunuz?",
+          "translation": {
+            "fa": "هدیه‌ای بیش از ارزش مجاز یا پول نقد بیش از حد اظهار همراه دارید؟",
+            "en": "Are you carrying gifts above the permitted value or cash above the declaration threshold?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: passive relative; object; -(y)An",
+          "en": "Pattern for this use: passive relative; object; -(y)An"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "İzin verilen değeri aşan hediye"
+                },
+                {
+                  "text": "passive relative; object; -(y)An"
+                },
+                {
+                  "fa": "هدیه‌ای بیش از ارزش مجاز",
+                  "en": "A gift exceeding the permitted value"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "ساخت: تا جایی که می‌دانم نه",
+          "en": "Form: Not as far as I know"
+        },
+        "explanation": {
+          "fa": "kadarıyla دامنهٔ اطمینان را محدود می‌کند؛ مسافر در صورت تردید از مأمور می‌پرسد.",
+          "en": "kadarıyla limits certainty; the traveler will ask the officer when unsure."
+        },
+        "example": {
+          "text": "Bildiğim kadarıyla hayır, emin olmadığım bir şey varsa size soracağım.",
+          "translation": {
+            "fa": "تا جایی که می‌دانم نه؛ اگر دربارهٔ چیزی مطمئن نباشم از شما می‌پرسم.",
+            "en": "Not as far as I know; if I am unsure about anything, I will ask you."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: nominal relative + kadarıyla",
+          "en": "Pattern for this use: nominal relative + kadarıyla"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Bildiğim kadarıyla hayır"
+                },
+                {
+                  "text": "nominal relative + kadarıyla"
+                },
+                {
+                  "fa": "تا جایی که می‌دانم نه",
+                  "en": "Not as far as I know"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "ساخت: این بررسی تمام شد",
+          "en": "Form: This inspection is complete"
+        },
+        "explanation": {
+          "fa": "tamamlandı پایان همین بررسی و اجازهٔ عبور را تأیید می‌کند؛ معافیت همگانی همهٔ هدیه‌ها نیست.",
+          "en": "tamamlandı confirms completion of this inspection and permission to proceed, not a universal gift exemption."
+        },
+        "example": {
+          "text": "Bu inceleme tamamlandı, bu eşyalar için beyan gerekmiyor, geçebilirsiniz.",
+          "translation": {
+            "fa": "این بررسی تمام شد؛ برای این وسایل اظهار لازم نیست؛ می‌توانید عبور کنید.",
+            "en": "This inspection is complete; these items do not require a declaration; you may proceed."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: demonstrative + noun; passive past",
+          "en": "Pattern for this use: demonstrative + noun; passive past"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Bu inceleme tamamlandı"
+                },
+                {
+                  "text": "demonstrative + noun; passive past"
+                },
+                {
+                  "fa": "این بررسی تمام شد",
+                  "en": "This inspection is complete"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g06",
+        "title": {
+          "fa": "ساخت: قواعد بسته به کشور و کالا ممکن است فرق کنند",
+          "en": "Form: Rules may vary by country and item"
+        },
+        "explanation": {
+          "fa": "göre معیار تفاوت است؛ تغییرپذیری دلیل بررسی اطلاعات رسمی و به‌روز است.",
+          "en": "göre gives the basis of variation; variability motivates checking current official information."
+        },
+        "example": {
+          "text": "Evet, ülkeye ve eşyaya göre kurallar değişebilir, emin değilseniz resmî bilgi alın.",
+          "translation": {
+            "fa": "بله؛ قواعد بسته به کشور و کالا ممکن است متفاوت باشند؛ اگر مطمئن نیستید اطلاعات رسمی بگیرید.",
+            "en": "Yes; rules can vary by country and item; seek official information if unsure."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: dative + göre; ability aorist",
+          "en": "Pattern for this use: dative + göre; ability aorist"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "ülkeye ve eşyaya göre kurallar değişebilir"
+                },
+                {
+                  "text": "dative + göre; ability aorist"
+                },
+                {
+                  "fa": "قواعد بسته به کشور و کالا ممکن است فرق کنند",
+                  "en": "Rules may vary by country and item"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "Beyan etmeniz gereken bir eşya",
+        "pronunciation": {
+          "faReading": "باِیآن اِتماِنایز گِرِکِن بیر اِشیآ",
+          "ipa": "/bejan etmeniz ɡeɾeken biɾ eʃja/"
+        },
+        "meaning": {
+          "fa": "کالایی که باید اظهار کنید",
+          "en": "An item you need to declare"
+        },
+        "context": {
+          "fa": "gereken اسم eşya را با ضرورت اظهار وصف می‌کند؛ efendim خطاب محترمانه است.",
+          "en": "gereken modifies eşya with a requirement to declare; efendim is polite address."
+        },
+        "example": {
+          "text": "Beyan etmeniz gereken bir eşya var mı, efendim?",
+          "translation": {
+            "fa": "آیا کالایی دارید که باید اظهار کنید؟",
+            "en": "Do you have any goods you need to declare, sir?"
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "beyan gerektirmediğini düşünüyorum",
+        "pronunciation": {
+          "faReading": "باِیآن گاِراِکتایرماِدایاینای دوْشوْنوْیُروم",
+          "ipa": "/bejan ɡeɾektiɾmediːni dyʃynyjoɾum/"
+        },
+        "meaning": {
+          "fa": "فکر می‌کنم اظهار لازم ندارند",
+          "en": "I believe they do not require declaration"
+        },
+        "context": {
+          "fa": "gerektirmediğini بند مفعولی منفی است؛ این باور مسافر پیش از تصمیم مأمور است.",
+          "en": "gerektirmediğini is a negative object clause; this is the traveler's belief before the officer's decision."
+        },
+        "example": {
+          "text": "Kişisel eşyalarım ve hediyelerim var, sınırları kontrol ettim, beyan gerektirmediğini düşünüyorum.",
+          "translation": {
+            "fa": "وسایل شخصی و هدیه دارم؛ محدودیت‌ها را بررسی کرده‌ام؛ فکر می‌کنم اظهار لازم ندارند.",
+            "en": "I have personal belongings and gifts; I checked the limits and believe they do not require a declaration."
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "İzin verilen değeri aşan hediye",
+        "pronunciation": {
+          "faReading": "یزین واِرایلاِن داِاِرای آشآن هِدییِ",
+          "ipa": "/izin veɾilen deːɾi aʃan hedije/"
+        },
+        "meaning": {
+          "fa": "هدیه‌ای بیش از ارزش مجاز",
+          "en": "A gift exceeding the permitted value"
+        },
+        "context": {
+          "fa": "verilen وصف مجهول و aşan وصف هدیه است؛ عدد یا کشورِ قانون در متن تعیین نشده.",
+          "en": "verilen is a passive modifier and aşan modifies the gift; no numerical threshold or legal country is specified."
+        },
+        "example": {
+          "text": "İzin verilen değeri aşan hediye veya beyan sınırını aşan nakit taşıyor musunuz?",
+          "translation": {
+            "fa": "هدیه‌ای بیش از ارزش مجاز یا پول نقد بیش از حد اظهار همراه دارید؟",
+            "en": "Are you carrying gifts above the permitted value or cash above the declaration threshold?"
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "Bildiğim kadarıyla hayır",
+        "pronunciation": {
+          "faReading": "بایلدایایم کاداراِیلا هایاِر",
+          "ipa": "/bildiːm kadaɾɯjla hajɯɾ/"
+        },
+        "meaning": {
+          "fa": "تا جایی که می‌دانم نه",
+          "en": "Not as far as I know"
+        },
+        "context": {
+          "fa": "kadarıyla دامنهٔ اطمینان را محدود می‌کند؛ مسافر در صورت تردید از مأمور می‌پرسد.",
+          "en": "kadarıyla limits certainty; the traveler will ask the officer when unsure."
+        },
+        "example": {
+          "text": "Bildiğim kadarıyla hayır, emin olmadığım bir şey varsa size soracağım.",
+          "translation": {
+            "fa": "تا جایی که می‌دانم نه؛ اگر دربارهٔ چیزی مطمئن نباشم از شما می‌پرسم.",
+            "en": "Not as far as I know; if I am unsure about anything, I will ask you."
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "Bu inceleme tamamlandı",
+        "pronunciation": {
+          "faReading": "بو ینجِلِمِ تآمآملآنداِ",
+          "ipa": "/bu indʒeleme tamamlandɯ/"
+        },
+        "meaning": {
+          "fa": "این بررسی تمام شد",
+          "en": "This inspection is complete"
+        },
+        "context": {
+          "fa": "tamamlandı پایان همین بررسی و اجازهٔ عبور را تأیید می‌کند؛ معافیت همگانی همهٔ هدیه‌ها نیست.",
+          "en": "tamamlandı confirms completion of this inspection and permission to proceed, not a universal gift exemption."
+        },
+        "example": {
+          "text": "Bu inceleme tamamlandı, bu eşyalar için beyan gerekmiyor, geçebilirsiniz.",
+          "translation": {
+            "fa": "این بررسی تمام شد؛ برای این وسایل اظهار لازم نیست؛ می‌توانید عبور کنید.",
+            "en": "This inspection is complete; these items do not require a declaration; you may proceed."
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "ülkeye ve eşyaya göre kurallar değişebilir",
+        "pronunciation": {
+          "faReading": "وْلکِیِ وِ اِشیآیآ گؤرِ کاورآللآر دِژیشِبیلیر",
+          "ipa": "/ylkeje ve eʃjaja ɡøɾe kuɾallaɾ deʒiʃebiliɾ/"
+        },
+        "meaning": {
+          "fa": "قواعد بسته به کشور و کالا ممکن است فرق کنند",
+          "en": "Rules may vary by country and item"
+        },
+        "context": {
+          "fa": "göre معیار تفاوت است؛ تغییرپذیری دلیل بررسی اطلاعات رسمی و به‌روز است.",
+          "en": "göre gives the basis of variation; variability motivates checking current official information."
+        },
+        "example": {
+          "text": "Evet, ülkeye ve eşyaya göre kurallar değişebilir, emin değilseniz resmî bilgi alın.",
+          "translation": {
+            "fa": "بله؛ قواعد بسته به کشور و کالا ممکن است متفاوت باشند؛ اگر مطمئن نیستید اطلاعات رسمی بگیرید.",
+            "en": "Yes; rules can vary by country and item; seek official information if unsure."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "نتیجهٔ بررسی گمرکی این مسافر چیست؟",
+          "en": "What is the outcome of this traveler's customs inspection?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "این بررسی کامل است؛ برای این وسایل اظهار لازم نیست و اجازهٔ عبور دارد",
+              "en": "This inspection is complete; these items need no declaration and the traveler may proceed"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "همهٔ کالاها در همهٔ کشورها معاف‌اند",
+              "en": "All goods are exempt in every country"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "هنوز هیچ بررسی‌ای شروع نشده",
+              "en": "No inspection has started"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "اجازه مربوط به وسایل و قواعد همین بررسی است.",
+          "en": "Permission concerns the items and rules of this inspection."
+        },
+        "evidenceTurnIds": [
+          "t01",
+          "t02",
+          "t05",
+          "t06",
+          "t07"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "مسافر پیش از بررسی چه میزان اطمینانی دارد؟",
+          "en": "How certain is the traveler before inspection?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "قانون همهٔ کشورها را تضمین می‌کند",
+              "en": "Guarantees the rules of every country"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "فکر می‌کند اظهار لازم نیست و اگر مطمئن نباشد می‌پرسد",
+              "en": "Believes no declaration is needed and will ask if unsure"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "می‌گوید هیچ وسیله‌ای ندارد",
+              "en": "Says there are no belongings"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "düşünüyorum و Bildiğim kadarıyla اطمینان را محدود می‌کنند.",
+          "en": "düşünüyorum and Bildiğim kadarıyla limit certainty."
+        },
+        "evidenceTurnIds": [
+          "t02",
+          "t03",
+          "t04"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "چه حدهایی پرسیده می‌شود؟",
+          "en": "Which thresholds are asked about?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "حتماً ده هزار یورو برای همهٔ کشورها",
+              "en": "Definitely ten thousand euros for all countries"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "فقط تعداد کتاب‌ها",
+              "en": "Only the number of books"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "ارزش هدیه و حد اظهار پول نقد؛ بدون عدد مشخص",
+              "en": "Gift value and cash declaration threshold; no figures stated"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "عدد، کشور و ارز برای حد قانونی تعیین نشده‌اند.",
+          "en": "No numerical legal limit, country, or currency is specified."
+        },
+        "evidenceTurnIds": [
+          "t03",
+          "t04"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "در چمدانی که باز می‌شود چه هست؟",
+          "en": "What is in the opened suitcase?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "لباس و کتاب",
+              "en": "Clothes and books"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "دوچرخه و چمدان دیگر",
+              "en": "Bicycle and another suitcase"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "پول نقد با مبلغ اعلام‌شده",
+              "en": "Cash with a stated amount"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "لباس و کتاب در پاسخ به دستور بازکردن گفته می‌شوند.",
+          "en": "Clothes and books are named in response to the opening instruction."
+        },
+        "evidenceTurnIds": [
+          "t05",
+          "t06"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "این اجازه چه چیزی را ثابت نمی‌کند؟",
+          "en": "What does this permission not establish?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "پایان همین بررسی",
+              "en": "Completion of this inspection"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "معافیت عمومی هدیه‌ها یا قوانین یکسان همهٔ کشورها",
+              "en": "Universal gift exemption or identical rules in all countries"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "قصد بررسی حدهای جاری در سفر بعد",
+              "en": "Intent to check current limits next trip"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "قواعد بسته به کشور و کالا فرق می‌کنند؛ تصمیم اینجا دامنهٔ محدود دارد.",
+          "en": "Rules vary by country and item; this decision has limited scope."
+        },
+        "evidenceTurnIds": [
+          "t07",
+          "t08",
+          "t09",
+          "t10"
+        ]
+      }
+    ]
+  }
+}

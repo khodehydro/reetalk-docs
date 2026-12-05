@@ -1,0 +1,3932 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "tr-t10-s09",
+  "categoryId": "travel-and-airport",
+  "targetLanguage": "tr",
+  "locale": "tr-TR",
+  "level": "B2",
+  "title": {
+    "fa": "پروازم لغو شد!",
+    "en": "My Flight Was Canceled!"
+  },
+  "objective": {
+    "fa": "پس از لغو پرواز گزینه‌ها را بررسی و انتخاب را از صدور، بار و برخورداری هتل جدا کن.",
+    "en": "Review cancellation options; separate choice from issuance, baggage, and hotel eligibility."
+  },
+  "speakers": [
+    {
+      "id": "elham",
+      "name": "Elham",
+      "gender": "woman"
+    },
+    {
+      "id": "agent",
+      "name": "Agent",
+      "gender": "man"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "elham",
+      "text": "Uçuşum iptal edildi, yeniden rezervasyon için ne yapmalıyım?",
+      "translation": {
+        "fa": "پروازم لغو شده؛ برای رزرو مجدد چه کنم؟",
+        "en": "My flight has been cancelled; what should I do about rebooking?"
+      },
+      "tokens": [
+        {
+          "surface": "Uçuşum",
+          "gloss": {
+            "fa": "پروازم",
+            "en": "my flight"
+          }
+        },
+        {
+          "surface": "iptal",
+          "gloss": {
+            "fa": "لغو؛ با edilmek: لغوشدن",
+            "en": "cancellation (with edilmek: be cancelled)"
+          }
+        },
+        {
+          "surface": "edildi,",
+          "gloss": {
+            "fa": "شد؛ با iptal: لغو شد",
+            "en": "was done; with iptal: was cancelled"
+          }
+        },
+        {
+          "surface": "yeniden",
+          "gloss": {
+            "fa": "دوباره",
+            "en": "again; re-"
+          }
+        },
+        {
+          "surface": "rezervasyon",
+          "gloss": {
+            "fa": "رزرو",
+            "en": "reservation"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "ne",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "yapmalıyım?",
+          "gloss": {
+            "fa": "باید انجام دهم",
+            "en": "I should do"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "agent",
+      "text": "Üzgünüm, uygun uçuşları ve bu iptal için seçeneklerinizi kontrol edeyim.",
+      "translation": {
+        "fa": "متأسفم؛ پروازهای موجود و گزینه‌های شما برای این لغو را بررسی کنم.",
+        "en": "I am sorry; let me check available flights and your options for this cancellation."
+      },
+      "tokens": [
+        {
+          "surface": "Üzgünüm,",
+          "gloss": {
+            "fa": "متأسفم",
+            "en": "I am sorry"
+          }
+        },
+        {
+          "surface": "uygun",
+          "gloss": {
+            "fa": "مناسب",
+            "en": "suitable"
+          }
+        },
+        {
+          "surface": "uçuşları",
+          "gloss": {
+            "fa": "پروازها را",
+            "en": "the flights (object)"
+          }
+        },
+        {
+          "surface": "ve",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "iptal",
+          "gloss": {
+            "fa": "لغو؛ با edilmek: لغوشدن",
+            "en": "cancellation (with edilmek: be cancelled)"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "seçeneklerinizi",
+          "gloss": {
+            "fa": "گزینه‌هایتان را",
+            "en": "your options (object)"
+          }
+        },
+        {
+          "surface": "kontrol",
+          "gloss": {
+            "fa": "بررسی؛ همراه etmek",
+            "en": "checking (with etmek)"
+          }
+        },
+        {
+          "surface": "edeyim.",
+          "gloss": {
+            "fa": "بکنم؛ با kontrol: بررسی کنم",
+            "en": "let me do; with kontrol: let me check"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "elham",
+      "text": "Bugün varış noktama ulaşmak istiyorum, bugün başka uçuş var mı?",
+      "translation": {
+        "fa": "می‌خواهم امروز به مقصد برسم؛ امروز پرواز دیگری هست؟",
+        "en": "I want to reach my destination today; is there another flight today?"
+      },
+      "tokens": [
+        {
+          "surface": "Bugün",
+          "gloss": {
+            "fa": "امروز",
+            "en": "today"
+          }
+        },
+        {
+          "surface": "varış",
+          "gloss": {
+            "fa": "رسیدن",
+            "en": "arrival"
+          }
+        },
+        {
+          "surface": "noktama",
+          "gloss": {
+            "fa": "به نقطهٔ من؛ در varış noktama: به مقصدم",
+            "en": "to my point (with varış: to my destination)"
+          }
+        },
+        {
+          "surface": "ulaşmak",
+          "gloss": {
+            "fa": "رسیدن",
+            "en": "to reach"
+          }
+        },
+        {
+          "surface": "istiyorum,",
+          "gloss": {
+            "fa": "می‌خواهم",
+            "en": "I want"
+          }
+        },
+        {
+          "surface": "bugün",
+          "gloss": {
+            "fa": "امروز",
+            "en": "today"
+          }
+        },
+        {
+          "surface": "başka",
+          "gloss": {
+            "fa": "دیگر",
+            "en": "other; else"
+          }
+        },
+        {
+          "surface": "uçuş",
+          "gloss": {
+            "fa": "پرواز",
+            "en": "flight"
+          }
+        },
+        {
+          "surface": "var",
+          "gloss": {
+            "fa": "هست؛ وجود دارد",
+            "en": "there is; have"
+          }
+        },
+        {
+          "surface": "mı?",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "agent",
+      "text": "Bu gece dokuzda birkaç boş koltuk var, ama bugün varış garantisi veremem.",
+      "translation": {
+        "fa": "امشب ساعت نه چند صندلی خالی هست، اما رسیدن امروز را تضمین نمی‌کنم.",
+        "en": "There are a few seats at nine tonight, but I cannot guarantee arrival today."
+      },
+      "tokens": [
+        {
+          "surface": "Bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "gece",
+          "gloss": {
+            "fa": "شب",
+            "en": "night"
+          }
+        },
+        {
+          "surface": "dokuzda",
+          "gloss": {
+            "fa": "ساعت نه",
+            "en": "at nine"
+          }
+        },
+        {
+          "surface": "birkaç",
+          "gloss": {
+            "fa": "چند",
+            "en": "a few"
+          }
+        },
+        {
+          "surface": "boş",
+          "gloss": {
+            "fa": "خالی",
+            "en": "empty; free"
+          }
+        },
+        {
+          "surface": "koltuk",
+          "gloss": {
+            "fa": "صندلی",
+            "en": "seat"
+          }
+        },
+        {
+          "surface": "var,",
+          "gloss": {
+            "fa": "هست؛ وجود دارد",
+            "en": "there is; have"
+          }
+        },
+        {
+          "surface": "ama",
+          "gloss": {
+            "fa": "اما",
+            "en": "but"
+          }
+        },
+        {
+          "surface": "bugün",
+          "gloss": {
+            "fa": "امروز",
+            "en": "today"
+          }
+        },
+        {
+          "surface": "varış",
+          "gloss": {
+            "fa": "رسیدن",
+            "en": "arrival"
+          }
+        },
+        {
+          "surface": "garantisi",
+          "gloss": {
+            "fa": "تضمین؛ جزء ترکیب",
+            "en": "guarantee (compound form)"
+          }
+        },
+        {
+          "surface": "veremem.",
+          "gloss": {
+            "fa": "نمی‌توانم بدهم",
+            "en": "I cannot give"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "elham",
+      "text": "Bu uçuşu tercih ederim, değişiklik otomatik mi, ücret var mı?",
+      "translation": {
+        "fa": "این پرواز را ترجیح می‌دهم؛ تغییر خودکار است؛ هزینه دارد؟",
+        "en": "I would prefer this flight; is the change automatic, and is there a fee?"
+      },
+      "tokens": [
+        {
+          "surface": "Bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "uçuşu",
+          "gloss": {
+            "fa": "پرواز را",
+            "en": "the flight (object)"
+          }
+        },
+        {
+          "surface": "tercih",
+          "gloss": {
+            "fa": "ترجیح؛ با etmek: ترجیح‌دادن",
+            "en": "preference; with etmek: prefer"
+          }
+        },
+        {
+          "surface": "ederim,",
+          "gloss": {
+            "fa": "می‌کنم؛ با tercih: ترجیح می‌دهم",
+            "en": "I do; with tercih: I prefer"
+          }
+        },
+        {
+          "surface": "değişiklik",
+          "gloss": {
+            "fa": "تغییر",
+            "en": "change"
+          }
+        },
+        {
+          "surface": "otomatik",
+          "gloss": {
+            "fa": "خودکار",
+            "en": "automatic"
+          }
+        },
+        {
+          "surface": "mi,",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        },
+        {
+          "surface": "ücret",
+          "gloss": {
+            "fa": "هزینه؛ دستمزد",
+            "en": "charge; fee"
+          }
+        },
+        {
+          "surface": "var",
+          "gloss": {
+            "fa": "هست؛ وجود دارد",
+            "en": "there is; have"
+          }
+        },
+        {
+          "surface": "mı?",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "agent",
+      "text": "Bu operasyonel iptal için size ücretsiz değişiklik sunuyoruz, seçiminizi onaylamanız gerekiyor.",
+      "translation": {
+        "fa": "برای این لغو عملیاتی تغییر رایگان به شما پیشنهاد می‌کنیم؛ باید انتخابتان را تأیید کنید.",
+        "en": "For this operational cancellation we are offering you a free change; you need to confirm your choice."
+      },
+      "tokens": [
+        {
+          "surface": "Bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "operasyonel",
+          "gloss": {
+            "fa": "عملیاتی",
+            "en": "operational"
+          }
+        },
+        {
+          "surface": "iptal",
+          "gloss": {
+            "fa": "لغو؛ با edilmek: لغوشدن",
+            "en": "cancellation (with edilmek: be cancelled)"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "size",
+          "gloss": {
+            "fa": "به شما؛ برای شما",
+            "en": "to you"
+          }
+        },
+        {
+          "surface": "ücretsiz",
+          "gloss": {
+            "fa": "رایگان",
+            "en": "free of charge"
+          }
+        },
+        {
+          "surface": "değişiklik",
+          "gloss": {
+            "fa": "تغییر",
+            "en": "change"
+          }
+        },
+        {
+          "surface": "sunuyoruz,",
+          "gloss": {
+            "fa": "ارائه می‌کنیم",
+            "en": "we offer"
+          }
+        },
+        {
+          "surface": "seçiminizi",
+          "gloss": {
+            "fa": "انتخابتان را",
+            "en": "your choice (object)"
+          }
+        },
+        {
+          "surface": "onaylamanız",
+          "gloss": {
+            "fa": "تأییدکردن شما",
+            "en": "your confirming"
+          }
+        },
+        {
+          "surface": "gerekiyor.",
+          "gloss": {
+            "fa": "لازم است",
+            "en": "is necessary"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "elham",
+      "text": "Geceleme gerekirse otel desteği var mı?",
+      "translation": {
+        "fa": "اگر اقامت شبانه لازم شد کمک هتل هست؟",
+        "en": "Is there hotel assistance if an overnight stay is needed?"
+      },
+      "tokens": [
+        {
+          "surface": "Geceleme",
+          "gloss": {
+            "fa": "اقامت شبانه",
+            "en": "overnight stay"
+          }
+        },
+        {
+          "surface": "gerekirse",
+          "gloss": {
+            "fa": "اگر لازم شود؛ دربارهٔ اقامت شبانه",
+            "en": "if needed (an overnight stay)"
+          }
+        },
+        {
+          "surface": "otel",
+          "gloss": {
+            "fa": "هتل",
+            "en": "hotel"
+          }
+        },
+        {
+          "surface": "desteği",
+          "gloss": {
+            "fa": "کمک؛ جزء ترکیب",
+            "en": "assistance (compound form)"
+          }
+        },
+        {
+          "surface": "var",
+          "gloss": {
+            "fa": "هست؛ وجود دارد",
+            "en": "there is; have"
+          }
+        },
+        {
+          "surface": "mı?",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "agent",
+      "text": "Bu durumda uygunluğu kontrol edeceğiz, koşullar ve varsa kupon için yazılı bilgi vereceğiz.",
+      "translation": {
+        "fa": "در این وضعیت شرایط برخورداری را بررسی می‌کنیم؛ دربارهٔ شرایط و اگر موجود بود حواله، اطلاعات کتبی می‌دهیم.",
+        "en": "We will check eligibility in this situation and give written information about terms and any voucher."
+      },
+      "tokens": [
+        {
+          "surface": "Bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "durumda",
+          "gloss": {
+            "fa": "در وضعیت؛ با bu: در این صورت",
+            "en": "in a situation; with bu: in that case"
+          }
+        },
+        {
+          "surface": "uygunluğu",
+          "gloss": {
+            "fa": "شرایط برخورداری را",
+            "en": "eligibility (object)"
+          }
+        },
+        {
+          "surface": "kontrol",
+          "gloss": {
+            "fa": "بررسی؛ همراه etmek",
+            "en": "checking (with etmek)"
+          }
+        },
+        {
+          "surface": "edeceğiz,",
+          "gloss": {
+            "fa": "خواهیم کرد؛ با kontrol: بررسی خواهیم کرد",
+            "en": "we will do; with kontrol: we will check"
+          }
+        },
+        {
+          "surface": "koşullar",
+          "gloss": {
+            "fa": "شرایط",
+            "en": "conditions"
+          }
+        },
+        {
+          "surface": "ve",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "varsa",
+          "gloss": {
+            "fa": "اگر وجود داشته باشد",
+            "en": "if there is"
+          }
+        },
+        {
+          "surface": "kupon",
+          "gloss": {
+            "fa": "حواله؛ بن",
+            "en": "voucher"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "yazılı",
+          "gloss": {
+            "fa": "نوشته‌شده",
+            "en": "written"
+          }
+        },
+        {
+          "surface": "bilgi",
+          "gloss": {
+            "fa": "اطلاعات؛ خبر",
+            "en": "information; an update"
+          }
+        },
+        {
+          "surface": "vereceğiz.",
+          "gloss": {
+            "fa": "خواهیم داد",
+            "en": "we will give"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "elham",
+      "text": "Anladım, bagajım yeni uçuşa aktarıldı mı?",
+      "translation": {
+        "fa": "فهمیدم؛ بارم به پرواز جدید منتقل شده؟",
+        "en": "I see; has my luggage been transferred to the new flight?"
+      },
+      "tokens": [
+        {
+          "surface": "Anladım,",
+          "gloss": {
+            "fa": "فهمیدم",
+            "en": "I understood"
+          }
+        },
+        {
+          "surface": "bagajım",
+          "gloss": {
+            "fa": "بارم",
+            "en": "my luggage"
+          }
+        },
+        {
+          "surface": "yeni",
+          "gloss": {
+            "fa": "جدید",
+            "en": "new"
+          }
+        },
+        {
+          "surface": "uçuşa",
+          "gloss": {
+            "fa": "به پرواز",
+            "en": "for the flight"
+          }
+        },
+        {
+          "surface": "aktarıldı",
+          "gloss": {
+            "fa": "منتقل شده؛ دربارهٔ بار",
+            "en": "has been transferred (of baggage)"
+          }
+        },
+        {
+          "surface": "mı?",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "agent",
+      "text": "Henüz teyit edilmedi, bagaj birimiyle kontrol etmeliyiz, eski etiketinizi saklayın.",
+      "translation": {
+        "fa": "هنوز تأیید نشده؛ باید با بخش بار بررسی کنیم؛ برچسب قبلی را نگه دارید.",
+        "en": "It is not confirmed yet; we need to check with the baggage unit; keep your old tag."
+      },
+      "tokens": [
+        {
+          "surface": "Henüz",
+          "gloss": {
+            "fa": "هنوز؛ در منفی: هنوز نه",
+            "en": "yet (in a negative statement)"
+          }
+        },
+        {
+          "surface": "teyit",
+          "gloss": {
+            "fa": "تأیید؛ با etmek",
+            "en": "confirmation (with etmek)"
+          }
+        },
+        {
+          "surface": "edilmedi,",
+          "gloss": {
+            "fa": "نشده؛ با teyit: تأیید نشده",
+            "en": "has not been done; with teyit: not confirmed"
+          }
+        },
+        {
+          "surface": "bagaj",
+          "gloss": {
+            "fa": "بار؛ چمدان سفر",
+            "en": "baggage; luggage"
+          }
+        },
+        {
+          "surface": "birimiyle",
+          "gloss": {
+            "fa": "با بخش آن",
+            "en": "with the unit"
+          }
+        },
+        {
+          "surface": "kontrol",
+          "gloss": {
+            "fa": "بررسی؛ همراه etmek",
+            "en": "checking (with etmek)"
+          }
+        },
+        {
+          "surface": "etmeliyiz,",
+          "gloss": {
+            "fa": "باید بکنیم؛ با kontrol: باید بررسی کنیم",
+            "en": "we must do; with kontrol: must check"
+          }
+        },
+        {
+          "surface": "eski",
+          "gloss": {
+            "fa": "قبلی؛ دربارهٔ برچسب بار",
+            "en": "old; previous (of the baggage tag)"
+          }
+        },
+        {
+          "surface": "etiketinizi",
+          "gloss": {
+            "fa": "برچسبتان را",
+            "en": "your tag (object)"
+          }
+        },
+        {
+          "surface": "saklayın.",
+          "gloss": {
+            "fa": "نگه دارید",
+            "en": "keep (polite)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "speakerId": "elham",
+      "text": "Bu seçeneği onaylıyorum, yeni biletin ve bagajın durumunu ayrı ayrı kontrol edeceğim.",
+      "translation": {
+        "fa": "این گزینه را تأیید می‌کنم؛ وضعیت بلیت جدید و بار را جداگانه بررسی می‌کنم.",
+        "en": "I confirm this option; I will check the new ticket and luggage status separately."
+      },
+      "tokens": [
+        {
+          "surface": "Bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "seçeneği",
+          "gloss": {
+            "fa": "گزینه را",
+            "en": "the option (object)"
+          }
+        },
+        {
+          "surface": "onaylıyorum,",
+          "gloss": {
+            "fa": "تأیید می‌کنم",
+            "en": "I confirm"
+          }
+        },
+        {
+          "surface": "yeni",
+          "gloss": {
+            "fa": "جدید",
+            "en": "new"
+          }
+        },
+        {
+          "surface": "biletin",
+          "gloss": {
+            "fa": "بلیتِ؛ از بلیت",
+            "en": "of the ticket"
+          }
+        },
+        {
+          "surface": "ve",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "bagajın",
+          "gloss": {
+            "fa": "بار؛ در حالت ملکی",
+            "en": "of the luggage"
+          }
+        },
+        {
+          "surface": "durumunu",
+          "gloss": {
+            "fa": "وضعیت آن را",
+            "en": "its status (object)"
+          }
+        },
+        {
+          "surface": "ayrı",
+          "gloss": {
+            "fa": "جدا؛ با تکرار: جداگانه",
+            "en": "separately (repeated as ayrı ayrı)"
+          }
+        },
+        {
+          "surface": "ayrı",
+          "gloss": {
+            "fa": "جدا؛ با تکرار: جداگانه",
+            "en": "separately (repeated as ayrı ayrı)"
+          }
+        },
+        {
+          "surface": "kontrol",
+          "gloss": {
+            "fa": "بررسی؛ همراه etmek",
+            "en": "checking (with etmek)"
+          }
+        },
+        {
+          "surface": "edeceğim.",
+          "gloss": {
+            "fa": "خواهم کرد؛ با kontrol: بررسی خواهم کرد",
+            "en": "I will do; with kontrol: I will check"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "speakerId": "agent",
+      "text": "Talebinizi aldım, bilet düzenlenince telefonunuza göndereceğiz, şu an işlem tamamlanmadı.",
+      "translation": {
+        "fa": "درخواستتان را گرفتم؛ وقتی بلیت صادر شد به تلفنتان می‌فرستیم؛ فعلاً فرایند کامل نشده.",
+        "en": "I have received your request; we will send the ticket to your phone once issued; the process is not complete yet."
+      },
+      "tokens": [
+        {
+          "surface": "Talebinizi",
+          "gloss": {
+            "fa": "درخواستتان را",
+            "en": "your request (polite, object)"
+          }
+        },
+        {
+          "surface": "aldım,",
+          "gloss": {
+            "fa": "دریافت کردم",
+            "en": "I received"
+          }
+        },
+        {
+          "surface": "bilet",
+          "gloss": {
+            "fa": "بلیت",
+            "en": "ticket"
+          }
+        },
+        {
+          "surface": "düzenlenince",
+          "gloss": {
+            "fa": "وقتی صادر شود",
+            "en": "once issued"
+          }
+        },
+        {
+          "surface": "telefonunuza",
+          "gloss": {
+            "fa": "به تلفنتان",
+            "en": "to your phone"
+          }
+        },
+        {
+          "surface": "göndereceğiz,",
+          "gloss": {
+            "fa": "خواهیم فرستاد",
+            "en": "we will send"
+          }
+        },
+        {
+          "surface": "şu",
+          "gloss": {
+            "fa": "این؛ با an: اکنون",
+            "en": "this; with an: right now"
+          }
+        },
+        {
+          "surface": "an",
+          "gloss": {
+            "fa": "لحظه؛ با şu: اکنون",
+            "en": "moment; with şu: now"
+          }
+        },
+        {
+          "surface": "işlem",
+          "gloss": {
+            "fa": "فرایند؛ کار اداری",
+            "en": "process; procedure"
+          }
+        },
+        {
+          "surface": "tamamlanmadı.",
+          "gloss": {
+            "fa": "کامل نشده",
+            "en": "is not complete"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t13",
+      "speakerId": "elham",
+      "text": "Tamam, bekleme alanında resmî güncellemeleri takip edeceğim.",
+      "translation": {
+        "fa": "باشد؛ در محل انتظار خبرهای رسمی را دنبال می‌کنم.",
+        "en": "All right; I will follow official updates in the waiting area."
+      },
+      "tokens": [
+        {
+          "surface": "Tamam,",
+          "gloss": {
+            "fa": "باشد",
+            "en": "all right"
+          }
+        },
+        {
+          "surface": "bekleme",
+          "gloss": {
+            "fa": "انتظار",
+            "en": "waiting"
+          }
+        },
+        {
+          "surface": "alanında",
+          "gloss": {
+            "fa": "در محل؛ در محوطه",
+            "en": "in the area"
+          }
+        },
+        {
+          "surface": "resmî",
+          "gloss": {
+            "fa": "رسمی",
+            "en": "official"
+          }
+        },
+        {
+          "surface": "güncellemeleri",
+          "gloss": {
+            "fa": "خبرهای تازه را",
+            "en": "the updates (object)"
+          }
+        },
+        {
+          "surface": "takip",
+          "gloss": {
+            "fa": "دنبال‌کردن؛ با etmek",
+            "en": "following; monitoring (with etmek)"
+          }
+        },
+        {
+          "surface": "edeceğim.",
+          "gloss": {
+            "fa": "خواهم کرد؛ با takip: دنبال خواهم کرد",
+            "en": "I will do; with takip: I will monitor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t14",
+      "speakerId": "agent",
+      "text": "Teşekkürler, uçuş ve bagaj teyidini izleyin, diğer seçeneklerinizin koşullarını da yazılı bilgiden okuyun.",
+      "translation": {
+        "fa": "ممنون؛ تأیید پرواز و بار را دنبال کنید و شرایط گزینه‌های دیگرتان را هم در اطلاعات کتبی بخوانید.",
+        "en": "Thank you; track flight and baggage confirmation, and read the written terms of your other options too."
+      },
+      "tokens": [
+        {
+          "surface": "Teşekkürler,",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        },
+        {
+          "surface": "uçuş",
+          "gloss": {
+            "fa": "پرواز",
+            "en": "flight"
+          }
+        },
+        {
+          "surface": "ve",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "bagaj",
+          "gloss": {
+            "fa": "بار؛ چمدان سفر",
+            "en": "baggage; luggage"
+          }
+        },
+        {
+          "surface": "teyidini",
+          "gloss": {
+            "fa": "تأیید آن را",
+            "en": "its confirmation (object)"
+          }
+        },
+        {
+          "surface": "izleyin,",
+          "gloss": {
+            "fa": "دنبال کنید؛ پیگیری کنید",
+            "en": "monitor; track"
+          }
+        },
+        {
+          "surface": "diğer",
+          "gloss": {
+            "fa": "دیگر",
+            "en": "other"
+          }
+        },
+        {
+          "surface": "seçeneklerinizin",
+          "gloss": {
+            "fa": "گزینه‌هایتان؛ در ترکیب ملکی",
+            "en": "of your options"
+          }
+        },
+        {
+          "surface": "koşullarını",
+          "gloss": {
+            "fa": "شرایطش را",
+            "en": "its terms (object)"
+          }
+        },
+        {
+          "surface": "da",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "yazılı",
+          "gloss": {
+            "fa": "نوشته‌شده",
+            "en": "written"
+          }
+        },
+        {
+          "surface": "bilgiden",
+          "gloss": {
+            "fa": "از اطلاعات",
+            "en": "from the information"
+          }
+        },
+        {
+          "surface": "okuyun.",
+          "gloss": {
+            "fa": "بخوانید",
+            "en": "read (polite imperative)"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "uçuşum",
+        "pronunciation": {
+          "faReading": "اوچاوشاوم",
+          "ipa": "/utʃuʃum/"
+        },
+        "meaning": {
+          "fa": "پروازم",
+          "en": "my flight"
+        },
+        "example": {
+          "text": "Uçuşum iptal edildi, yeniden rezervasyon için ne yapmalıyım?",
+          "translation": {
+            "fa": "پروازم لغو شده؛ برای رزرو مجدد چه کنم؟",
+            "en": "My flight has been cancelled; what should I do about rebooking?"
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "iptal",
+        "pronunciation": {
+          "faReading": "ایپتآل",
+          "ipa": "/iptal/"
+        },
+        "meaning": {
+          "fa": "لغو؛ با edilmek: لغوشدن",
+          "en": "cancellation (with edilmek: be cancelled)"
+        },
+        "example": {
+          "text": "Uçuşum iptal edildi, yeniden rezervasyon için ne yapmalıyım?",
+          "translation": {
+            "fa": "پروازم لغو شده؛ برای رزرو مجدد چه کنم؟",
+            "en": "My flight has been cancelled; what should I do about rebooking?"
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "edildi",
+        "pronunciation": {
+          "faReading": "اِدایلدای",
+          "ipa": "/edildi/"
+        },
+        "meaning": {
+          "fa": "شد؛ با iptal: لغو شد",
+          "en": "was done; with iptal: was cancelled"
+        },
+        "example": {
+          "text": "Uçuşum iptal edildi, yeniden rezervasyon için ne yapmalıyım?",
+          "translation": {
+            "fa": "پروازم لغو شده؛ برای رزرو مجدد چه کنم؟",
+            "en": "My flight has been cancelled; what should I do about rebooking?"
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "yeniden",
+        "pronunciation": {
+          "faReading": "یِنیدِن",
+          "ipa": "/jeniden/"
+        },
+        "meaning": {
+          "fa": "دوباره",
+          "en": "again; re-"
+        },
+        "example": {
+          "text": "Uçuşum iptal edildi, yeniden rezervasyon için ne yapmalıyım?",
+          "translation": {
+            "fa": "پروازم لغو شده؛ برای رزرو مجدد چه کنم؟",
+            "en": "My flight has been cancelled; what should I do about rebooking?"
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "rezervasyon",
+        "pronunciation": {
+          "faReading": "رِزِرواسیُن",
+          "ipa": "/ɾezeɾvasjon/"
+        },
+        "meaning": {
+          "fa": "رزرو",
+          "en": "reservation"
+        },
+        "example": {
+          "text": "Uçuşum iptal edildi, yeniden rezervasyon için ne yapmalıyım?",
+          "translation": {
+            "fa": "پروازم لغو شده؛ برای رزرو مجدد چه کنم؟",
+            "en": "My flight has been cancelled; what should I do about rebooking?"
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "için",
+        "pronunciation": {
+          "faReading": "یچین",
+          "ipa": "/itʃin/"
+        },
+        "meaning": {
+          "fa": "برای؛ به‌خاطر",
+          "en": "for; because of"
+        },
+        "example": {
+          "text": "Uçuşum iptal edildi, yeniden rezervasyon için ne yapmalıyım?",
+          "translation": {
+            "fa": "پروازم لغو شده؛ برای رزرو مجدد چه کنم؟",
+            "en": "My flight has been cancelled; what should I do about rebooking?"
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "ne",
+        "pronunciation": {
+          "faReading": "نِ",
+          "ipa": "/ne/"
+        },
+        "meaning": {
+          "fa": "چه",
+          "en": "what"
+        },
+        "example": {
+          "text": "Uçuşum iptal edildi, yeniden rezervasyon için ne yapmalıyım?",
+          "translation": {
+            "fa": "پروازم لغو شده؛ برای رزرو مجدد چه کنم؟",
+            "en": "My flight has been cancelled; what should I do about rebooking?"
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "yapmalıyım",
+        "pronunciation": {
+          "faReading": "یاپمالاِیاِم",
+          "ipa": "/japmalɯjɯm/"
+        },
+        "meaning": {
+          "fa": "باید انجام دهم",
+          "en": "I should do"
+        },
+        "example": {
+          "text": "Uçuşum iptal edildi, yeniden rezervasyon için ne yapmalıyım?",
+          "translation": {
+            "fa": "پروازم لغو شده؛ برای رزرو مجدد چه کنم؟",
+            "en": "My flight has been cancelled; what should I do about rebooking?"
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "üzgünüm",
+        "pronunciation": {
+          "faReading": "وْزگوْنوْم",
+          "ipa": "/yzɡynym/"
+        },
+        "meaning": {
+          "fa": "متأسفم",
+          "en": "I am sorry"
+        },
+        "example": {
+          "text": "Üzgünüm, uygun uçuşları ve bu iptal için seçeneklerinizi kontrol edeyim.",
+          "translation": {
+            "fa": "متأسفم؛ پروازهای موجود و گزینه‌های شما برای این لغو را بررسی کنم.",
+            "en": "I am sorry; let me check available flights and your options for this cancellation."
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "uygun",
+        "pronunciation": {
+          "faReading": "ویگون",
+          "ipa": "/ujɡun/"
+        },
+        "meaning": {
+          "fa": "مناسب",
+          "en": "suitable"
+        },
+        "example": {
+          "text": "Üzgünüm, uygun uçuşları ve bu iptal için seçeneklerinizi kontrol edeyim.",
+          "translation": {
+            "fa": "متأسفم؛ پروازهای موجود و گزینه‌های شما برای این لغو را بررسی کنم.",
+            "en": "I am sorry; let me check available flights and your options for this cancellation."
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "uçuşları",
+        "pronunciation": {
+          "faReading": "اوچاوشلآراِ",
+          "ipa": "/utʃuʃlaɾɯ/"
+        },
+        "meaning": {
+          "fa": "پروازها را",
+          "en": "the flights (object)"
+        },
+        "example": {
+          "text": "Üzgünüm, uygun uçuşları ve bu iptal için seçeneklerinizi kontrol edeyim.",
+          "translation": {
+            "fa": "متأسفم؛ پروازهای موجود و گزینه‌های شما برای این لغو را بررسی کنم.",
+            "en": "I am sorry; let me check available flights and your options for this cancellation."
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "ve",
+        "pronunciation": {
+          "faReading": "وِ",
+          "ipa": "/ve/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "and"
+        },
+        "example": {
+          "text": "Üzgünüm, uygun uçuşları ve bu iptal için seçeneklerinizi kontrol edeyim.",
+          "translation": {
+            "fa": "متأسفم؛ پروازهای موجود و گزینه‌های شما برای این لغو را بررسی کنم.",
+            "en": "I am sorry; let me check available flights and your options for this cancellation."
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "bu",
+        "pronunciation": {
+          "faReading": "بو",
+          "ipa": "/bu/"
+        },
+        "meaning": {
+          "fa": "این",
+          "en": "this"
+        },
+        "example": {
+          "text": "Üzgünüm, uygun uçuşları ve bu iptal için seçeneklerinizi kontrol edeyim.",
+          "translation": {
+            "fa": "متأسفم؛ پروازهای موجود و گزینه‌های شما برای این لغو را بررسی کنم.",
+            "en": "I am sorry; let me check available flights and your options for this cancellation."
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "seçeneklerinizi",
+        "pronunciation": {
+          "faReading": "ساِچاِناِکلاِراینایزای",
+          "ipa": "/setʃenekleɾinizi/"
+        },
+        "meaning": {
+          "fa": "گزینه‌هایتان را",
+          "en": "your options (object)"
+        },
+        "example": {
+          "text": "Üzgünüm, uygun uçuşları ve bu iptal için seçeneklerinizi kontrol edeyim.",
+          "translation": {
+            "fa": "متأسفم؛ پروازهای موجود و گزینه‌های شما برای این لغو را بررسی کنم.",
+            "en": "I am sorry; let me check available flights and your options for this cancellation."
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "kontrol",
+        "pronunciation": {
+          "faReading": "کُنترُل",
+          "ipa": "/kontɾol/"
+        },
+        "meaning": {
+          "fa": "بررسی؛ همراه etmek",
+          "en": "checking (with etmek)"
+        },
+        "example": {
+          "text": "Üzgünüm, uygun uçuşları ve bu iptal için seçeneklerinizi kontrol edeyim.",
+          "translation": {
+            "fa": "متأسفم؛ پروازهای موجود و گزینه‌های شما برای این لغو را بررسی کنم.",
+            "en": "I am sorry; let me check available flights and your options for this cancellation."
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "edeyim",
+        "pronunciation": {
+          "faReading": "اِدِییم",
+          "ipa": "/edejim/"
+        },
+        "meaning": {
+          "fa": "بکنم؛ با kontrol: بررسی کنم",
+          "en": "let me do; with kontrol: let me check"
+        },
+        "example": {
+          "text": "Üzgünüm, uygun uçuşları ve bu iptal için seçeneklerinizi kontrol edeyim.",
+          "translation": {
+            "fa": "متأسفم؛ پروازهای موجود و گزینه‌های شما برای این لغو را بررسی کنم.",
+            "en": "I am sorry; let me check available flights and your options for this cancellation."
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "bugün",
+        "pronunciation": {
+          "faReading": "بوگوْن",
+          "ipa": "/buɡyn/"
+        },
+        "meaning": {
+          "fa": "امروز",
+          "en": "today"
+        },
+        "example": {
+          "text": "Bugün varış noktama ulaşmak istiyorum, bugün başka uçuş var mı?",
+          "translation": {
+            "fa": "می‌خواهم امروز به مقصد برسم؛ امروز پرواز دیگری هست؟",
+            "en": "I want to reach my destination today; is there another flight today?"
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "varış",
+        "pronunciation": {
+          "faReading": "وآراِش",
+          "ipa": "/vaɾɯʃ/"
+        },
+        "meaning": {
+          "fa": "رسیدن",
+          "en": "arrival"
+        },
+        "example": {
+          "text": "Bugün varış noktama ulaşmak istiyorum, bugün başka uçuş var mı?",
+          "translation": {
+            "fa": "می‌خواهم امروز به مقصد برسم؛ امروز پرواز دیگری هست؟",
+            "en": "I want to reach my destination today; is there another flight today?"
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "noktama",
+        "pronunciation": {
+          "faReading": "ناُکتآمآ",
+          "ipa": "/noktama/"
+        },
+        "meaning": {
+          "fa": "به نقطهٔ من؛ در varış noktama: به مقصدم",
+          "en": "to my point (with varış: to my destination)"
+        },
+        "example": {
+          "text": "Bugün varış noktama ulaşmak istiyorum, bugün başka uçuş var mı?",
+          "translation": {
+            "fa": "می‌خواهم امروز به مقصد برسم؛ امروز پرواز دیگری هست؟",
+            "en": "I want to reach my destination today; is there another flight today?"
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "ulaşmak",
+        "pronunciation": {
+          "faReading": "اولآشمآک",
+          "ipa": "/ulaʃmak/"
+        },
+        "meaning": {
+          "fa": "رسیدن",
+          "en": "to reach"
+        },
+        "example": {
+          "text": "Bugün varış noktama ulaşmak istiyorum, bugün başka uçuş var mı?",
+          "translation": {
+            "fa": "می‌خواهم امروز به مقصد برسم؛ امروز پرواز دیگری هست؟",
+            "en": "I want to reach my destination today; is there another flight today?"
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "istiyorum",
+        "pronunciation": {
+          "faReading": "یستییُروم",
+          "ipa": "/istijoɾum/"
+        },
+        "meaning": {
+          "fa": "می‌خواهم",
+          "en": "I want"
+        },
+        "example": {
+          "text": "Bugün varış noktama ulaşmak istiyorum, bugün başka uçuş var mı?",
+          "translation": {
+            "fa": "می‌خواهم امروز به مقصد برسم؛ امروز پرواز دیگری هست؟",
+            "en": "I want to reach my destination today; is there another flight today?"
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "başka",
+        "pronunciation": {
+          "faReading": "باشکا",
+          "ipa": "/baʃka/"
+        },
+        "meaning": {
+          "fa": "دیگر",
+          "en": "other; else"
+        },
+        "example": {
+          "text": "Bugün varış noktama ulaşmak istiyorum, bugün başka uçuş var mı?",
+          "translation": {
+            "fa": "می‌خواهم امروز به مقصد برسم؛ امروز پرواز دیگری هست؟",
+            "en": "I want to reach my destination today; is there another flight today?"
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "uçuş",
+        "pronunciation": {
+          "faReading": "اوچاوش",
+          "ipa": "/utʃuʃ/"
+        },
+        "meaning": {
+          "fa": "پرواز",
+          "en": "flight"
+        },
+        "example": {
+          "text": "Bugün varış noktama ulaşmak istiyorum, bugün başka uçuş var mı?",
+          "translation": {
+            "fa": "می‌خواهم امروز به مقصد برسم؛ امروز پرواز دیگری هست؟",
+            "en": "I want to reach my destination today; is there another flight today?"
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "var",
+        "pronunciation": {
+          "faReading": "وار",
+          "ipa": "/vaɾ/"
+        },
+        "meaning": {
+          "fa": "هست؛ وجود دارد",
+          "en": "there is; have"
+        },
+        "example": {
+          "text": "Bugün varış noktama ulaşmak istiyorum, bugün başka uçuş var mı?",
+          "translation": {
+            "fa": "می‌خواهم امروز به مقصد برسم؛ امروز پرواز دیگری هست؟",
+            "en": "I want to reach my destination today; is there another flight today?"
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "mı",
+        "pronunciation": {
+          "faReading": "ماِ",
+          "ipa": "/mɯ/"
+        },
+        "meaning": {
+          "fa": "آیا؛ جزء پرسشی",
+          "en": "question particle"
+        },
+        "example": {
+          "text": "Bugün varış noktama ulaşmak istiyorum, bugün başka uçuş var mı?",
+          "translation": {
+            "fa": "می‌خواهم امروز به مقصد برسم؛ امروز پرواز دیگری هست؟",
+            "en": "I want to reach my destination today; is there another flight today?"
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "gece",
+        "pronunciation": {
+          "faReading": "گاِجاِ",
+          "ipa": "/ɡedʒe/"
+        },
+        "meaning": {
+          "fa": "شب",
+          "en": "night"
+        },
+        "example": {
+          "text": "Bu gece dokuzda birkaç boş koltuk var, ama bugün varış garantisi veremem.",
+          "translation": {
+            "fa": "امشب ساعت نه چند صندلی خالی هست، اما رسیدن امروز را تضمین نمی‌کنم.",
+            "en": "There are a few seats at nine tonight, but I cannot guarantee arrival today."
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "dokuzda",
+        "pronunciation": {
+          "faReading": "دُکوزدا",
+          "ipa": "/dokuzda/"
+        },
+        "meaning": {
+          "fa": "ساعت نه",
+          "en": "at nine"
+        },
+        "example": {
+          "text": "Bu gece dokuzda birkaç boş koltuk var, ama bugün varış garantisi veremem.",
+          "translation": {
+            "fa": "امشب ساعت نه چند صندلی خالی هست، اما رسیدن امروز را تضمین نمی‌کنم.",
+            "en": "There are a few seats at nine tonight, but I cannot guarantee arrival today."
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "birkaç",
+        "pronunciation": {
+          "faReading": "بیرکاچ",
+          "ipa": "/biɾkatʃ/"
+        },
+        "meaning": {
+          "fa": "چند",
+          "en": "a few"
+        },
+        "example": {
+          "text": "Bu gece dokuzda birkaç boş koltuk var, ama bugün varış garantisi veremem.",
+          "translation": {
+            "fa": "امشب ساعت نه چند صندلی خالی هست، اما رسیدن امروز را تضمین نمی‌کنم.",
+            "en": "There are a few seats at nine tonight, but I cannot guarantee arrival today."
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "boş",
+        "pronunciation": {
+          "faReading": "بُش",
+          "ipa": "/boʃ/"
+        },
+        "meaning": {
+          "fa": "خالی",
+          "en": "empty; free"
+        },
+        "example": {
+          "text": "Bu gece dokuzda birkaç boş koltuk var, ama bugün varış garantisi veremem.",
+          "translation": {
+            "fa": "امشب ساعت نه چند صندلی خالی هست، اما رسیدن امروز را تضمین نمی‌کنم.",
+            "en": "There are a few seats at nine tonight, but I cannot guarantee arrival today."
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "koltuk",
+        "pronunciation": {
+          "faReading": "کُلتوک",
+          "ipa": "/koltuk/"
+        },
+        "meaning": {
+          "fa": "صندلی",
+          "en": "seat"
+        },
+        "example": {
+          "text": "Bu gece dokuzda birkaç boş koltuk var, ama bugün varış garantisi veremem.",
+          "translation": {
+            "fa": "امشب ساعت نه چند صندلی خالی هست، اما رسیدن امروز را تضمین نمی‌کنم.",
+            "en": "There are a few seats at nine tonight, but I cannot guarantee arrival today."
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "ama",
+        "pronunciation": {
+          "faReading": "اما",
+          "ipa": "/ama/"
+        },
+        "meaning": {
+          "fa": "اما",
+          "en": "but"
+        },
+        "example": {
+          "text": "Bu gece dokuzda birkaç boş koltuk var, ama bugün varış garantisi veremem.",
+          "translation": {
+            "fa": "امشب ساعت نه چند صندلی خالی هست، اما رسیدن امروز را تضمین نمی‌کنم.",
+            "en": "There are a few seats at nine tonight, but I cannot guarantee arrival today."
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "garantisi",
+        "pronunciation": {
+          "faReading": "گآرآنتایسای",
+          "ipa": "/ɡaɾantisi/"
+        },
+        "meaning": {
+          "fa": "تضمین؛ جزء ترکیب",
+          "en": "guarantee (compound form)"
+        },
+        "example": {
+          "text": "Bu gece dokuzda birkaç boş koltuk var, ama bugün varış garantisi veremem.",
+          "translation": {
+            "fa": "امشب ساعت نه چند صندلی خالی هست، اما رسیدن امروز را تضمین نمی‌کنم.",
+            "en": "There are a few seats at nine tonight, but I cannot guarantee arrival today."
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "veremem",
+        "pronunciation": {
+          "faReading": "واِراِماِم",
+          "ipa": "/veɾemem/"
+        },
+        "meaning": {
+          "fa": "نمی‌توانم بدهم",
+          "en": "I cannot give"
+        },
+        "example": {
+          "text": "Bu gece dokuzda birkaç boş koltuk var, ama bugün varış garantisi veremem.",
+          "translation": {
+            "fa": "امشب ساعت نه چند صندلی خالی هست، اما رسیدن امروز را تضمین نمی‌کنم.",
+            "en": "There are a few seats at nine tonight, but I cannot guarantee arrival today."
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "uçuşu",
+        "pronunciation": {
+          "faReading": "اوچاوشاو",
+          "ipa": "/utʃuʃu/"
+        },
+        "meaning": {
+          "fa": "پرواز را",
+          "en": "the flight (object)"
+        },
+        "example": {
+          "text": "Bu uçuşu tercih ederim, değişiklik otomatik mi, ücret var mı?",
+          "translation": {
+            "fa": "این پرواز را ترجیح می‌دهم؛ تغییر خودکار است؛ هزینه دارد؟",
+            "en": "I would prefer this flight; is the change automatic, and is there a fee?"
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "tercih",
+        "pronunciation": {
+          "faReading": "تِرجیه",
+          "ipa": "/teɾdʒih/"
+        },
+        "meaning": {
+          "fa": "ترجیح؛ با etmek: ترجیح‌دادن",
+          "en": "preference; with etmek: prefer"
+        },
+        "example": {
+          "text": "Bu uçuşu tercih ederim, değişiklik otomatik mi, ücret var mı?",
+          "translation": {
+            "fa": "این پرواز را ترجیح می‌دهم؛ تغییر خودکار است؛ هزینه دارد؟",
+            "en": "I would prefer this flight; is the change automatic, and is there a fee?"
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "ederim",
+        "pronunciation": {
+          "faReading": "اِدِریم",
+          "ipa": "/edeɾim/"
+        },
+        "meaning": {
+          "fa": "می‌کنم؛ با tercih: ترجیح می‌دهم",
+          "en": "I do; with tercih: I prefer"
+        },
+        "example": {
+          "text": "Bu uçuşu tercih ederim, değişiklik otomatik mi, ücret var mı?",
+          "translation": {
+            "fa": "این پرواز را ترجیح می‌دهم؛ تغییر خودکار است؛ هزینه دارد؟",
+            "en": "I would prefer this flight; is the change automatic, and is there a fee?"
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "değişiklik",
+        "pronunciation": {
+          "faReading": "داِایشایکلایک",
+          "ipa": "/deiʃiklik/"
+        },
+        "meaning": {
+          "fa": "تغییر",
+          "en": "change"
+        },
+        "example": {
+          "text": "Bu uçuşu tercih ederim, değişiklik otomatik mi, ücret var mı?",
+          "translation": {
+            "fa": "این پرواز را ترجیح می‌دهم؛ تغییر خودکار است؛ هزینه دارد؟",
+            "en": "I would prefer this flight; is the change automatic, and is there a fee?"
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "otomatik",
+        "pronunciation": {
+          "faReading": "اُتُماتیک",
+          "ipa": "/otomatik/"
+        },
+        "meaning": {
+          "fa": "خودکار",
+          "en": "automatic"
+        },
+        "example": {
+          "text": "Bu uçuşu tercih ederim, değişiklik otomatik mi, ücret var mı?",
+          "translation": {
+            "fa": "این پرواز را ترجیح می‌دهم؛ تغییر خودکار است؛ هزینه دارد؟",
+            "en": "I would prefer this flight; is the change automatic, and is there a fee?"
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "mi",
+        "pronunciation": {
+          "faReading": "می",
+          "ipa": "/mi/"
+        },
+        "meaning": {
+          "fa": "آیا؛ جزء پرسشی",
+          "en": "question particle"
+        },
+        "example": {
+          "text": "Bu uçuşu tercih ederim, değişiklik otomatik mi, ücret var mı?",
+          "translation": {
+            "fa": "این پرواز را ترجیح می‌دهم؛ تغییر خودکار است؛ هزینه دارد؟",
+            "en": "I would prefer this flight; is the change automatic, and is there a fee?"
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "ücret",
+        "pronunciation": {
+          "faReading": "وْجرِت",
+          "ipa": "/ydʒɾet/"
+        },
+        "meaning": {
+          "fa": "هزینه؛ دستمزد",
+          "en": "charge; fee"
+        },
+        "example": {
+          "text": "Bu uçuşu tercih ederim, değişiklik otomatik mi, ücret var mı?",
+          "translation": {
+            "fa": "این پرواز را ترجیح می‌دهم؛ تغییر خودکار است؛ هزینه دارد؟",
+            "en": "I would prefer this flight; is the change automatic, and is there a fee?"
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "operasyonel",
+        "pronunciation": {
+          "faReading": "اُپاِرآسیاُناِل",
+          "ipa": "/opeɾasjonel/"
+        },
+        "meaning": {
+          "fa": "عملیاتی",
+          "en": "operational"
+        },
+        "example": {
+          "text": "Bu operasyonel iptal için size ücretsiz değişiklik sunuyoruz, seçiminizi onaylamanız gerekiyor.",
+          "translation": {
+            "fa": "برای این لغو عملیاتی تغییر رایگان به شما پیشنهاد می‌کنیم؛ باید انتخابتان را تأیید کنید.",
+            "en": "For this operational cancellation we are offering you a free change; you need to confirm your choice."
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "size",
+        "pronunciation": {
+          "faReading": "سیزِ",
+          "ipa": "/size/"
+        },
+        "meaning": {
+          "fa": "به شما؛ برای شما",
+          "en": "to you"
+        },
+        "example": {
+          "text": "Bu operasyonel iptal için size ücretsiz değişiklik sunuyoruz, seçiminizi onaylamanız gerekiyor.",
+          "translation": {
+            "fa": "برای این لغو عملیاتی تغییر رایگان به شما پیشنهاد می‌کنیم؛ باید انتخابتان را تأیید کنید.",
+            "en": "For this operational cancellation we are offering you a free change; you need to confirm your choice."
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "ücretsiz",
+        "pronunciation": {
+          "faReading": "وْجرِتسیز",
+          "ipa": "/ydʒɾetsiz/"
+        },
+        "meaning": {
+          "fa": "رایگان",
+          "en": "free of charge"
+        },
+        "example": {
+          "text": "Bu operasyonel iptal için size ücretsiz değişiklik sunuyoruz, seçiminizi onaylamanız gerekiyor.",
+          "translation": {
+            "fa": "برای این لغو عملیاتی تغییر رایگان به شما پیشنهاد می‌کنیم؛ باید انتخابتان را تأیید کنید.",
+            "en": "For this operational cancellation we are offering you a free change; you need to confirm your choice."
+          }
+        }
+      },
+      {
+        "id": "w044",
+        "text": "sunuyoruz",
+        "pronunciation": {
+          "faReading": "ساوناویاُراوز",
+          "ipa": "/sunujoɾuz/"
+        },
+        "meaning": {
+          "fa": "ارائه می‌کنیم",
+          "en": "we offer"
+        },
+        "example": {
+          "text": "Bu operasyonel iptal için size ücretsiz değişiklik sunuyoruz, seçiminizi onaylamanız gerekiyor.",
+          "translation": {
+            "fa": "برای این لغو عملیاتی تغییر رایگان به شما پیشنهاد می‌کنیم؛ باید انتخابتان را تأیید کنید.",
+            "en": "For this operational cancellation we are offering you a free change; you need to confirm your choice."
+          }
+        }
+      },
+      {
+        "id": "w045",
+        "text": "seçiminizi",
+        "pronunciation": {
+          "faReading": "ساِچایماینایزای",
+          "ipa": "/setʃiminizi/"
+        },
+        "meaning": {
+          "fa": "انتخابتان را",
+          "en": "your choice (object)"
+        },
+        "example": {
+          "text": "Bu operasyonel iptal için size ücretsiz değişiklik sunuyoruz, seçiminizi onaylamanız gerekiyor.",
+          "translation": {
+            "fa": "برای این لغو عملیاتی تغییر رایگان به شما پیشنهاد می‌کنیم؛ باید انتخابتان را تأیید کنید.",
+            "en": "For this operational cancellation we are offering you a free change; you need to confirm your choice."
+          }
+        }
+      },
+      {
+        "id": "w046",
+        "text": "onaylamanız",
+        "pronunciation": {
+          "faReading": "اُنآیلآمآناِز",
+          "ipa": "/onajlamanɯz/"
+        },
+        "meaning": {
+          "fa": "تأییدکردن شما",
+          "en": "your confirming"
+        },
+        "example": {
+          "text": "Bu operasyonel iptal için size ücretsiz değişiklik sunuyoruz, seçiminizi onaylamanız gerekiyor.",
+          "translation": {
+            "fa": "برای این لغو عملیاتی تغییر رایگان به شما پیشنهاد می‌کنیم؛ باید انتخابتان را تأیید کنید.",
+            "en": "For this operational cancellation we are offering you a free change; you need to confirm your choice."
+          }
+        }
+      },
+      {
+        "id": "w047",
+        "text": "gerekiyor",
+        "pronunciation": {
+          "faReading": "گِرِکییُر",
+          "ipa": "/ɡeɾekijoɾ/"
+        },
+        "meaning": {
+          "fa": "لازم است",
+          "en": "is necessary"
+        },
+        "example": {
+          "text": "Bu operasyonel iptal için size ücretsiz değişiklik sunuyoruz, seçiminizi onaylamanız gerekiyor.",
+          "translation": {
+            "fa": "برای این لغو عملیاتی تغییر رایگان به شما پیشنهاد می‌کنیم؛ باید انتخابتان را تأیید کنید.",
+            "en": "For this operational cancellation we are offering you a free change; you need to confirm your choice."
+          }
+        }
+      },
+      {
+        "id": "w048",
+        "text": "geceleme",
+        "pronunciation": {
+          "faReading": "گاِجاِلاِماِ",
+          "ipa": "/ɡedʒeleme/"
+        },
+        "meaning": {
+          "fa": "اقامت شبانه",
+          "en": "overnight stay"
+        },
+        "example": {
+          "text": "Geceleme gerekirse otel desteği var mı?",
+          "translation": {
+            "fa": "اگر اقامت شبانه لازم شد کمک هتل هست؟",
+            "en": "Is there hotel assistance if an overnight stay is needed?"
+          }
+        }
+      },
+      {
+        "id": "w049",
+        "text": "gerekirse",
+        "pronunciation": {
+          "faReading": "گِرِکیرسِ",
+          "ipa": "/ɡeɾekiɾse/"
+        },
+        "meaning": {
+          "fa": "اگر لازم شود؛ دربارهٔ اقامت شبانه",
+          "en": "if needed (an overnight stay)"
+        },
+        "example": {
+          "text": "Geceleme gerekirse otel desteği var mı?",
+          "translation": {
+            "fa": "اگر اقامت شبانه لازم شد کمک هتل هست؟",
+            "en": "Is there hotel assistance if an overnight stay is needed?"
+          }
+        }
+      },
+      {
+        "id": "w050",
+        "text": "otel",
+        "pronunciation": {
+          "faReading": "اُتاِل",
+          "ipa": "/otel/"
+        },
+        "meaning": {
+          "fa": "هتل",
+          "en": "hotel"
+        },
+        "example": {
+          "text": "Geceleme gerekirse otel desteği var mı?",
+          "translation": {
+            "fa": "اگر اقامت شبانه لازم شد کمک هتل هست؟",
+            "en": "Is there hotel assistance if an overnight stay is needed?"
+          }
+        }
+      },
+      {
+        "id": "w051",
+        "text": "desteği",
+        "pronunciation": {
+          "faReading": "داِستاِای",
+          "ipa": "/destei/"
+        },
+        "meaning": {
+          "fa": "کمک؛ جزء ترکیب",
+          "en": "assistance (compound form)"
+        },
+        "example": {
+          "text": "Geceleme gerekirse otel desteği var mı?",
+          "translation": {
+            "fa": "اگر اقامت شبانه لازم شد کمک هتل هست؟",
+            "en": "Is there hotel assistance if an overnight stay is needed?"
+          }
+        }
+      },
+      {
+        "id": "w052",
+        "text": "durumda",
+        "pronunciation": {
+          "faReading": "دورومدا",
+          "ipa": "/duɾumda/"
+        },
+        "meaning": {
+          "fa": "در وضعیت؛ با bu: در این صورت",
+          "en": "in a situation; with bu: in that case"
+        },
+        "example": {
+          "text": "Bu durumda uygunluğu kontrol edeceğiz, koşullar ve varsa kupon için yazılı bilgi vereceğiz.",
+          "translation": {
+            "fa": "در این وضعیت شرایط برخورداری را بررسی می‌کنیم؛ دربارهٔ شرایط و اگر موجود بود حواله، اطلاعات کتبی می‌دهیم.",
+            "en": "We will check eligibility in this situation and give written information about terms and any voucher."
+          }
+        }
+      },
+      {
+        "id": "w053",
+        "text": "uygunluğu",
+        "pronunciation": {
+          "faReading": "اویگاونلاواو",
+          "ipa": "/ujɡunluː/"
+        },
+        "meaning": {
+          "fa": "شرایط برخورداری را",
+          "en": "eligibility (object)"
+        },
+        "example": {
+          "text": "Bu durumda uygunluğu kontrol edeceğiz, koşullar ve varsa kupon için yazılı bilgi vereceğiz.",
+          "translation": {
+            "fa": "در این وضعیت شرایط برخورداری را بررسی می‌کنیم؛ دربارهٔ شرایط و اگر موجود بود حواله، اطلاعات کتبی می‌دهیم.",
+            "en": "We will check eligibility in this situation and give written information about terms and any voucher."
+          }
+        }
+      },
+      {
+        "id": "w054",
+        "text": "edeceğiz",
+        "pronunciation": {
+          "faReading": "اِداِجاِایز",
+          "ipa": "/ededʒeiz/"
+        },
+        "meaning": {
+          "fa": "خواهیم کرد؛ با kontrol: بررسی خواهیم کرد",
+          "en": "we will do; with kontrol: we will check"
+        },
+        "example": {
+          "text": "Bu durumda uygunluğu kontrol edeceğiz, koşullar ve varsa kupon için yazılı bilgi vereceğiz.",
+          "translation": {
+            "fa": "در این وضعیت شرایط برخورداری را بررسی می‌کنیم؛ دربارهٔ شرایط و اگر موجود بود حواله، اطلاعات کتبی می‌دهیم.",
+            "en": "We will check eligibility in this situation and give written information about terms and any voucher."
+          }
+        }
+      },
+      {
+        "id": "w055",
+        "text": "koşullar",
+        "pronunciation": {
+          "faReading": "کُشوللار",
+          "ipa": "/koʃullaɾ/"
+        },
+        "meaning": {
+          "fa": "شرایط",
+          "en": "conditions"
+        },
+        "example": {
+          "text": "Bu durumda uygunluğu kontrol edeceğiz, koşullar ve varsa kupon için yazılı bilgi vereceğiz.",
+          "translation": {
+            "fa": "در این وضعیت شرایط برخورداری را بررسی می‌کنیم؛ دربارهٔ شرایط و اگر موجود بود حواله، اطلاعات کتبی می‌دهیم.",
+            "en": "We will check eligibility in this situation and give written information about terms and any voucher."
+          }
+        }
+      },
+      {
+        "id": "w056",
+        "text": "varsa",
+        "pronunciation": {
+          "faReading": "وارسا",
+          "ipa": "/vaɾsa/"
+        },
+        "meaning": {
+          "fa": "اگر وجود داشته باشد",
+          "en": "if there is"
+        },
+        "example": {
+          "text": "Bu durumda uygunluğu kontrol edeceğiz, koşullar ve varsa kupon için yazılı bilgi vereceğiz.",
+          "translation": {
+            "fa": "در این وضعیت شرایط برخورداری را بررسی می‌کنیم؛ دربارهٔ شرایط و اگر موجود بود حواله، اطلاعات کتبی می‌دهیم.",
+            "en": "We will check eligibility in this situation and give written information about terms and any voucher."
+          }
+        }
+      },
+      {
+        "id": "w057",
+        "text": "kupon",
+        "pronunciation": {
+          "faReading": "کاوپاُن",
+          "ipa": "/kupon/"
+        },
+        "meaning": {
+          "fa": "حواله؛ بن",
+          "en": "voucher"
+        },
+        "example": {
+          "text": "Bu durumda uygunluğu kontrol edeceğiz, koşullar ve varsa kupon için yazılı bilgi vereceğiz.",
+          "translation": {
+            "fa": "در این وضعیت شرایط برخورداری را بررسی می‌کنیم؛ دربارهٔ شرایط و اگر موجود بود حواله، اطلاعات کتبی می‌دهیم.",
+            "en": "We will check eligibility in this situation and give written information about terms and any voucher."
+          }
+        }
+      },
+      {
+        "id": "w058",
+        "text": "yazılı",
+        "pronunciation": {
+          "faReading": "یازاِلاِ",
+          "ipa": "/jazɯlɯ/"
+        },
+        "meaning": {
+          "fa": "نوشته‌شده",
+          "en": "written"
+        },
+        "example": {
+          "text": "Bu durumda uygunluğu kontrol edeceğiz, koşullar ve varsa kupon için yazılı bilgi vereceğiz.",
+          "translation": {
+            "fa": "در این وضعیت شرایط برخورداری را بررسی می‌کنیم؛ دربارهٔ شرایط و اگر موجود بود حواله، اطلاعات کتبی می‌دهیم.",
+            "en": "We will check eligibility in this situation and give written information about terms and any voucher."
+          }
+        }
+      },
+      {
+        "id": "w059",
+        "text": "bilgi",
+        "pronunciation": {
+          "faReading": "بیلگی",
+          "ipa": "/bilɡi/"
+        },
+        "meaning": {
+          "fa": "اطلاعات؛ خبر",
+          "en": "information; an update"
+        },
+        "example": {
+          "text": "Bu durumda uygunluğu kontrol edeceğiz, koşullar ve varsa kupon için yazılı bilgi vereceğiz.",
+          "translation": {
+            "fa": "در این وضعیت شرایط برخورداری را بررسی می‌کنیم؛ دربارهٔ شرایط و اگر موجود بود حواله، اطلاعات کتبی می‌دهیم.",
+            "en": "We will check eligibility in this situation and give written information about terms and any voucher."
+          }
+        }
+      },
+      {
+        "id": "w060",
+        "text": "vereceğiz",
+        "pronunciation": {
+          "faReading": "وِرِجِژیز",
+          "ipa": "/veɾedʒeʒiz/"
+        },
+        "meaning": {
+          "fa": "خواهیم داد",
+          "en": "we will give"
+        },
+        "example": {
+          "text": "Bu durumda uygunluğu kontrol edeceğiz, koşullar ve varsa kupon için yazılı bilgi vereceğiz.",
+          "translation": {
+            "fa": "در این وضعیت شرایط برخورداری را بررسی می‌کنیم؛ دربارهٔ شرایط و اگر موجود بود حواله، اطلاعات کتبی می‌دهیم.",
+            "en": "We will check eligibility in this situation and give written information about terms and any voucher."
+          }
+        }
+      },
+      {
+        "id": "w061",
+        "text": "anladım",
+        "pronunciation": {
+          "faReading": "انلاداِم",
+          "ipa": "/anladɯm/"
+        },
+        "meaning": {
+          "fa": "فهمیدم",
+          "en": "I understood"
+        },
+        "example": {
+          "text": "Anladım, bagajım yeni uçuşa aktarıldı mı?",
+          "translation": {
+            "fa": "فهمیدم؛ بارم به پرواز جدید منتقل شده؟",
+            "en": "I see; has my luggage been transferred to the new flight?"
+          }
+        }
+      },
+      {
+        "id": "w062",
+        "text": "bagajım",
+        "pronunciation": {
+          "faReading": "بآگآژاِم",
+          "ipa": "/baɡaʒɯm/"
+        },
+        "meaning": {
+          "fa": "بارم",
+          "en": "my luggage"
+        },
+        "example": {
+          "text": "Anladım, bagajım yeni uçuşa aktarıldı mı?",
+          "translation": {
+            "fa": "فهمیدم؛ بارم به پرواز جدید منتقل شده؟",
+            "en": "I see; has my luggage been transferred to the new flight?"
+          }
+        }
+      },
+      {
+        "id": "w063",
+        "text": "yeni",
+        "pronunciation": {
+          "faReading": "یِنی",
+          "ipa": "/jeni/"
+        },
+        "meaning": {
+          "fa": "جدید",
+          "en": "new"
+        },
+        "example": {
+          "text": "Anladım, bagajım yeni uçuşa aktarıldı mı?",
+          "translation": {
+            "fa": "فهمیدم؛ بارم به پرواز جدید منتقل شده؟",
+            "en": "I see; has my luggage been transferred to the new flight?"
+          }
+        }
+      },
+      {
+        "id": "w064",
+        "text": "uçuşa",
+        "pronunciation": {
+          "faReading": "اوچاوشآ",
+          "ipa": "/utʃuʃa/"
+        },
+        "meaning": {
+          "fa": "به پرواز",
+          "en": "for the flight"
+        },
+        "example": {
+          "text": "Anladım, bagajım yeni uçuşa aktarıldı mı?",
+          "translation": {
+            "fa": "فهمیدم؛ بارم به پرواز جدید منتقل شده؟",
+            "en": "I see; has my luggage been transferred to the new flight?"
+          }
+        }
+      },
+      {
+        "id": "w065",
+        "text": "aktarıldı",
+        "pronunciation": {
+          "faReading": "آکتآراِلداِ",
+          "ipa": "/aktaɾɯldɯ/"
+        },
+        "meaning": {
+          "fa": "منتقل شده؛ دربارهٔ بار",
+          "en": "has been transferred (of baggage)"
+        },
+        "example": {
+          "text": "Anladım, bagajım yeni uçuşa aktarıldı mı?",
+          "translation": {
+            "fa": "فهمیدم؛ بارم به پرواز جدید منتقل شده؟",
+            "en": "I see; has my luggage been transferred to the new flight?"
+          }
+        }
+      },
+      {
+        "id": "w066",
+        "text": "henüz",
+        "pronunciation": {
+          "faReading": "هِنوْز",
+          "ipa": "/henyz/"
+        },
+        "meaning": {
+          "fa": "هنوز؛ در منفی: هنوز نه",
+          "en": "yet (in a negative statement)"
+        },
+        "example": {
+          "text": "Henüz teyit edilmedi, bagaj birimiyle kontrol etmeliyiz, eski etiketinizi saklayın.",
+          "translation": {
+            "fa": "هنوز تأیید نشده؛ باید با بخش بار بررسی کنیم؛ برچسب قبلی را نگه دارید.",
+            "en": "It is not confirmed yet; we need to check with the baggage unit; keep your old tag."
+          }
+        }
+      },
+      {
+        "id": "w067",
+        "text": "teyit",
+        "pronunciation": {
+          "faReading": "تاِیایت",
+          "ipa": "/tejit/"
+        },
+        "meaning": {
+          "fa": "تأیید؛ با etmek",
+          "en": "confirmation (with etmek)"
+        },
+        "example": {
+          "text": "Henüz teyit edilmedi, bagaj birimiyle kontrol etmeliyiz, eski etiketinizi saklayın.",
+          "translation": {
+            "fa": "هنوز تأیید نشده؛ باید با بخش بار بررسی کنیم؛ برچسب قبلی را نگه دارید.",
+            "en": "It is not confirmed yet; we need to check with the baggage unit; keep your old tag."
+          }
+        }
+      },
+      {
+        "id": "w068",
+        "text": "edilmedi",
+        "pronunciation": {
+          "faReading": "اِدایلماِدای",
+          "ipa": "/edilmedi/"
+        },
+        "meaning": {
+          "fa": "نشده؛ با teyit: تأیید نشده",
+          "en": "has not been done; with teyit: not confirmed"
+        },
+        "example": {
+          "text": "Henüz teyit edilmedi, bagaj birimiyle kontrol etmeliyiz, eski etiketinizi saklayın.",
+          "translation": {
+            "fa": "هنوز تأیید نشده؛ باید با بخش بار بررسی کنیم؛ برچسب قبلی را نگه دارید.",
+            "en": "It is not confirmed yet; we need to check with the baggage unit; keep your old tag."
+          }
+        }
+      },
+      {
+        "id": "w069",
+        "text": "bagaj",
+        "pronunciation": {
+          "faReading": "بآگآژ",
+          "ipa": "/baɡaʒ/"
+        },
+        "meaning": {
+          "fa": "بار؛ چمدان سفر",
+          "en": "baggage; luggage"
+        },
+        "example": {
+          "text": "Henüz teyit edilmedi, bagaj birimiyle kontrol etmeliyiz, eski etiketinizi saklayın.",
+          "translation": {
+            "fa": "هنوز تأیید نشده؛ باید با بخش بار بررسی کنیم؛ برچسب قبلی را نگه دارید.",
+            "en": "It is not confirmed yet; we need to check with the baggage unit; keep your old tag."
+          }
+        }
+      },
+      {
+        "id": "w070",
+        "text": "birimiyle",
+        "pronunciation": {
+          "faReading": "بایرایماییلاِ",
+          "ipa": "/biɾimijle/"
+        },
+        "meaning": {
+          "fa": "با بخش آن",
+          "en": "with the unit"
+        },
+        "example": {
+          "text": "Henüz teyit edilmedi, bagaj birimiyle kontrol etmeliyiz, eski etiketinizi saklayın.",
+          "translation": {
+            "fa": "هنوز تأیید نشده؛ باید با بخش بار بررسی کنیم؛ برچسب قبلی را نگه دارید.",
+            "en": "It is not confirmed yet; we need to check with the baggage unit; keep your old tag."
+          }
+        }
+      },
+      {
+        "id": "w071",
+        "text": "etmeliyiz",
+        "pronunciation": {
+          "faReading": "اِتماِلاییایز",
+          "ipa": "/etmelijiz/"
+        },
+        "meaning": {
+          "fa": "باید بکنیم؛ با kontrol: باید بررسی کنیم",
+          "en": "we must do; with kontrol: must check"
+        },
+        "example": {
+          "text": "Henüz teyit edilmedi, bagaj birimiyle kontrol etmeliyiz, eski etiketinizi saklayın.",
+          "translation": {
+            "fa": "هنوز تأیید نشده؛ باید با بخش بار بررسی کنیم؛ برچسب قبلی را نگه دارید.",
+            "en": "It is not confirmed yet; we need to check with the baggage unit; keep your old tag."
+          }
+        }
+      },
+      {
+        "id": "w072",
+        "text": "eski",
+        "pronunciation": {
+          "faReading": "اِسکی",
+          "ipa": "/eski/"
+        },
+        "meaning": {
+          "fa": "قبلی؛ دربارهٔ برچسب بار",
+          "en": "old; previous (of the baggage tag)"
+        },
+        "example": {
+          "text": "Henüz teyit edilmedi, bagaj birimiyle kontrol etmeliyiz, eski etiketinizi saklayın.",
+          "translation": {
+            "fa": "هنوز تأیید نشده؛ باید با بخش بار بررسی کنیم؛ برچسب قبلی را نگه دارید.",
+            "en": "It is not confirmed yet; we need to check with the baggage unit; keep your old tag."
+          }
+        }
+      },
+      {
+        "id": "w073",
+        "text": "etiketinizi",
+        "pronunciation": {
+          "faReading": "اِتایکاِتاینایزای",
+          "ipa": "/etiketinizi/"
+        },
+        "meaning": {
+          "fa": "برچسبتان را",
+          "en": "your tag (object)"
+        },
+        "example": {
+          "text": "Henüz teyit edilmedi, bagaj birimiyle kontrol etmeliyiz, eski etiketinizi saklayın.",
+          "translation": {
+            "fa": "هنوز تأیید نشده؛ باید با بخش بار بررسی کنیم؛ برچسب قبلی را نگه دارید.",
+            "en": "It is not confirmed yet; we need to check with the baggage unit; keep your old tag."
+          }
+        }
+      },
+      {
+        "id": "w074",
+        "text": "saklayın",
+        "pronunciation": {
+          "faReading": "ساکلایاِن",
+          "ipa": "/saklajɯn/"
+        },
+        "meaning": {
+          "fa": "نگه دارید",
+          "en": "keep (polite)"
+        },
+        "example": {
+          "text": "Henüz teyit edilmedi, bagaj birimiyle kontrol etmeliyiz, eski etiketinizi saklayın.",
+          "translation": {
+            "fa": "هنوز تأیید نشده؛ باید با بخش بار بررسی کنیم؛ برچسب قبلی را نگه دارید.",
+            "en": "It is not confirmed yet; we need to check with the baggage unit; keep your old tag."
+          }
+        }
+      },
+      {
+        "id": "w075",
+        "text": "seçeneği",
+        "pronunciation": {
+          "faReading": "ساِچاِناِای",
+          "ipa": "/setʃenei/"
+        },
+        "meaning": {
+          "fa": "گزینه را",
+          "en": "the option (object)"
+        },
+        "example": {
+          "text": "Bu seçeneği onaylıyorum, yeni biletin ve bagajın durumunu ayrı ayrı kontrol edeceğim.",
+          "translation": {
+            "fa": "این گزینه را تأیید می‌کنم؛ وضعیت بلیت جدید و بار را جداگانه بررسی می‌کنم.",
+            "en": "I confirm this option; I will check the new ticket and luggage status separately."
+          }
+        }
+      },
+      {
+        "id": "w076",
+        "text": "onaylıyorum",
+        "pronunciation": {
+          "faReading": "اُنآیلاِیاُراوم",
+          "ipa": "/onajlɯjoɾum/"
+        },
+        "meaning": {
+          "fa": "تأیید می‌کنم",
+          "en": "I confirm"
+        },
+        "example": {
+          "text": "Bu seçeneği onaylıyorum, yeni biletin ve bagajın durumunu ayrı ayrı kontrol edeceğim.",
+          "translation": {
+            "fa": "این گزینه را تأیید می‌کنم؛ وضعیت بلیت جدید و بار را جداگانه بررسی می‌کنم.",
+            "en": "I confirm this option; I will check the new ticket and luggage status separately."
+          }
+        }
+      },
+      {
+        "id": "w077",
+        "text": "biletin",
+        "pronunciation": {
+          "faReading": "بایلاِتاین",
+          "ipa": "/biletin/"
+        },
+        "meaning": {
+          "fa": "بلیتِ؛ از بلیت",
+          "en": "of the ticket"
+        },
+        "example": {
+          "text": "Bu seçeneği onaylıyorum, yeni biletin ve bagajın durumunu ayrı ayrı kontrol edeceğim.",
+          "translation": {
+            "fa": "این گزینه را تأیید می‌کنم؛ وضعیت بلیت جدید و بار را جداگانه بررسی می‌کنم.",
+            "en": "I confirm this option; I will check the new ticket and luggage status separately."
+          }
+        }
+      },
+      {
+        "id": "w078",
+        "text": "bagajın",
+        "pronunciation": {
+          "faReading": "بآگآژاِن",
+          "ipa": "/baɡaʒɯn/"
+        },
+        "meaning": {
+          "fa": "بار؛ در حالت ملکی",
+          "en": "of the luggage"
+        },
+        "example": {
+          "text": "Bu seçeneği onaylıyorum, yeni biletin ve bagajın durumunu ayrı ayrı kontrol edeceğim.",
+          "translation": {
+            "fa": "این گزینه را تأیید می‌کنم؛ وضعیت بلیت جدید و بار را جداگانه بررسی می‌کنم.",
+            "en": "I confirm this option; I will check the new ticket and luggage status separately."
+          }
+        }
+      },
+      {
+        "id": "w079",
+        "text": "durumunu",
+        "pronunciation": {
+          "faReading": "داوراوماوناو",
+          "ipa": "/duɾumunu/"
+        },
+        "meaning": {
+          "fa": "وضعیت آن را",
+          "en": "its status (object)"
+        },
+        "example": {
+          "text": "Bu seçeneği onaylıyorum, yeni biletin ve bagajın durumunu ayrı ayrı kontrol edeceğim.",
+          "translation": {
+            "fa": "این گزینه را تأیید می‌کنم؛ وضعیت بلیت جدید و بار را جداگانه بررسی می‌کنم.",
+            "en": "I confirm this option; I will check the new ticket and luggage status separately."
+          }
+        }
+      },
+      {
+        "id": "w080",
+        "text": "ayrı",
+        "pronunciation": {
+          "faReading": "ایراِ",
+          "ipa": "/ajɾɯ/"
+        },
+        "meaning": {
+          "fa": "جدا؛ با تکرار: جداگانه",
+          "en": "separately (repeated as ayrı ayrı)"
+        },
+        "example": {
+          "text": "Bu seçeneği onaylıyorum, yeni biletin ve bagajın durumunu ayrı ayrı kontrol edeceğim.",
+          "translation": {
+            "fa": "این گزینه را تأیید می‌کنم؛ وضعیت بلیت جدید و بار را جداگانه بررسی می‌کنم.",
+            "en": "I confirm this option; I will check the new ticket and luggage status separately."
+          }
+        }
+      },
+      {
+        "id": "w081",
+        "text": "edeceğim",
+        "pronunciation": {
+          "faReading": "اِدِجِژیم",
+          "ipa": "/ededʒeʒim/"
+        },
+        "meaning": {
+          "fa": "خواهم کرد؛ با kontrol: بررسی خواهم کرد",
+          "en": "I will do; with kontrol: I will check"
+        },
+        "example": {
+          "text": "Bu seçeneği onaylıyorum, yeni biletin ve bagajın durumunu ayrı ayrı kontrol edeceğim.",
+          "translation": {
+            "fa": "این گزینه را تأیید می‌کنم؛ وضعیت بلیت جدید و بار را جداگانه بررسی می‌کنم.",
+            "en": "I confirm this option; I will check the new ticket and luggage status separately."
+          }
+        }
+      },
+      {
+        "id": "w082",
+        "text": "talebinizi",
+        "pronunciation": {
+          "faReading": "تآلاِباینایزای",
+          "ipa": "/talebinizi/"
+        },
+        "meaning": {
+          "fa": "درخواستتان را",
+          "en": "your request (polite, object)"
+        },
+        "example": {
+          "text": "Talebinizi aldım, bilet düzenlenince telefonunuza göndereceğiz, şu an işlem tamamlanmadı.",
+          "translation": {
+            "fa": "درخواستتان را گرفتم؛ وقتی بلیت صادر شد به تلفنتان می‌فرستیم؛ فعلاً فرایند کامل نشده.",
+            "en": "I have received your request; we will send the ticket to your phone once issued; the process is not complete yet."
+          }
+        }
+      },
+      {
+        "id": "w083",
+        "text": "aldım",
+        "pronunciation": {
+          "faReading": "الداِم",
+          "ipa": "/aldɯm/"
+        },
+        "meaning": {
+          "fa": "دریافت کردم",
+          "en": "I received"
+        },
+        "example": {
+          "text": "Talebinizi aldım, bilet düzenlenince telefonunuza göndereceğiz, şu an işlem tamamlanmadı.",
+          "translation": {
+            "fa": "درخواستتان را گرفتم؛ وقتی بلیت صادر شد به تلفنتان می‌فرستیم؛ فعلاً فرایند کامل نشده.",
+            "en": "I have received your request; we will send the ticket to your phone once issued; the process is not complete yet."
+          }
+        }
+      },
+      {
+        "id": "w084",
+        "text": "bilet",
+        "pronunciation": {
+          "faReading": "بایلاِت",
+          "ipa": "/bilet/"
+        },
+        "meaning": {
+          "fa": "بلیت",
+          "en": "ticket"
+        },
+        "example": {
+          "text": "Talebinizi aldım, bilet düzenlenince telefonunuza göndereceğiz, şu an işlem tamamlanmadı.",
+          "translation": {
+            "fa": "درخواستتان را گرفتم؛ وقتی بلیت صادر شد به تلفنتان می‌فرستیم؛ فعلاً فرایند کامل نشده.",
+            "en": "I have received your request; we will send the ticket to your phone once issued; the process is not complete yet."
+          }
+        }
+      },
+      {
+        "id": "w085",
+        "text": "düzenlenince",
+        "pronunciation": {
+          "faReading": "دوْزاِنلاِناینجاِ",
+          "ipa": "/dyzenlenindʒe/"
+        },
+        "meaning": {
+          "fa": "وقتی صادر شود",
+          "en": "once issued"
+        },
+        "example": {
+          "text": "Talebinizi aldım, bilet düzenlenince telefonunuza göndereceğiz, şu an işlem tamamlanmadı.",
+          "translation": {
+            "fa": "درخواستتان را گرفتم؛ وقتی بلیت صادر شد به تلفنتان می‌فرستیم؛ فعلاً فرایند کامل نشده.",
+            "en": "I have received your request; we will send the ticket to your phone once issued; the process is not complete yet."
+          }
+        }
+      },
+      {
+        "id": "w086",
+        "text": "telefonunuza",
+        "pronunciation": {
+          "faReading": "تاِلاِفاُناوناوزآ",
+          "ipa": "/telefonunuza/"
+        },
+        "meaning": {
+          "fa": "به تلفنتان",
+          "en": "to your phone"
+        },
+        "example": {
+          "text": "Talebinizi aldım, bilet düzenlenince telefonunuza göndereceğiz, şu an işlem tamamlanmadı.",
+          "translation": {
+            "fa": "درخواستتان را گرفتم؛ وقتی بلیت صادر شد به تلفنتان می‌فرستیم؛ فعلاً فرایند کامل نشده.",
+            "en": "I have received your request; we will send the ticket to your phone once issued; the process is not complete yet."
+          }
+        }
+      },
+      {
+        "id": "w087",
+        "text": "göndereceğiz",
+        "pronunciation": {
+          "faReading": "گؤنداِراِجاِایز",
+          "ipa": "/ɡøndeɾedʒeiz/"
+        },
+        "meaning": {
+          "fa": "خواهیم فرستاد",
+          "en": "we will send"
+        },
+        "example": {
+          "text": "Talebinizi aldım, bilet düzenlenince telefonunuza göndereceğiz, şu an işlem tamamlanmadı.",
+          "translation": {
+            "fa": "درخواستتان را گرفتم؛ وقتی بلیت صادر شد به تلفنتان می‌فرستیم؛ فعلاً فرایند کامل نشده.",
+            "en": "I have received your request; we will send the ticket to your phone once issued; the process is not complete yet."
+          }
+        }
+      },
+      {
+        "id": "w088",
+        "text": "şu",
+        "pronunciation": {
+          "faReading": "شو",
+          "ipa": "/ʃu/"
+        },
+        "meaning": {
+          "fa": "این؛ با an: اکنون",
+          "en": "this; with an: right now"
+        },
+        "example": {
+          "text": "Talebinizi aldım, bilet düzenlenince telefonunuza göndereceğiz, şu an işlem tamamlanmadı.",
+          "translation": {
+            "fa": "درخواستتان را گرفتم؛ وقتی بلیت صادر شد به تلفنتان می‌فرستیم؛ فعلاً فرایند کامل نشده.",
+            "en": "I have received your request; we will send the ticket to your phone once issued; the process is not complete yet."
+          }
+        }
+      },
+      {
+        "id": "w089",
+        "text": "an",
+        "pronunciation": {
+          "faReading": "آن",
+          "ipa": "/an/"
+        },
+        "meaning": {
+          "fa": "لحظه؛ با şu: اکنون",
+          "en": "moment; with şu: now"
+        },
+        "example": {
+          "text": "Talebinizi aldım, bilet düzenlenince telefonunuza göndereceğiz, şu an işlem tamamlanmadı.",
+          "translation": {
+            "fa": "درخواستتان را گرفتم؛ وقتی بلیت صادر شد به تلفنتان می‌فرستیم؛ فعلاً فرایند کامل نشده.",
+            "en": "I have received your request; we will send the ticket to your phone once issued; the process is not complete yet."
+          }
+        }
+      },
+      {
+        "id": "w090",
+        "text": "işlem",
+        "pronunciation": {
+          "faReading": "یشلِم",
+          "ipa": "/iʃlem/"
+        },
+        "meaning": {
+          "fa": "فرایند؛ کار اداری",
+          "en": "process; procedure"
+        },
+        "example": {
+          "text": "Talebinizi aldım, bilet düzenlenince telefonunuza göndereceğiz, şu an işlem tamamlanmadı.",
+          "translation": {
+            "fa": "درخواستتان را گرفتم؛ وقتی بلیت صادر شد به تلفنتان می‌فرستیم؛ فعلاً فرایند کامل نشده.",
+            "en": "I have received your request; we will send the ticket to your phone once issued; the process is not complete yet."
+          }
+        }
+      },
+      {
+        "id": "w091",
+        "text": "tamamlanmadı",
+        "pronunciation": {
+          "faReading": "تآمآملآنمآداِ",
+          "ipa": "/tamamlanmadɯ/"
+        },
+        "meaning": {
+          "fa": "کامل نشده",
+          "en": "is not complete"
+        },
+        "example": {
+          "text": "Talebinizi aldım, bilet düzenlenince telefonunuza göndereceğiz, şu an işlem tamamlanmadı.",
+          "translation": {
+            "fa": "درخواستتان را گرفتم؛ وقتی بلیت صادر شد به تلفنتان می‌فرستیم؛ فعلاً فرایند کامل نشده.",
+            "en": "I have received your request; we will send the ticket to your phone once issued; the process is not complete yet."
+          }
+        }
+      },
+      {
+        "id": "w092",
+        "text": "tamam",
+        "pronunciation": {
+          "faReading": "تامام",
+          "ipa": "/tamam/"
+        },
+        "meaning": {
+          "fa": "باشد",
+          "en": "all right"
+        },
+        "example": {
+          "text": "Tamam, bekleme alanında resmî güncellemeleri takip edeceğim.",
+          "translation": {
+            "fa": "باشد؛ در محل انتظار خبرهای رسمی را دنبال می‌کنم.",
+            "en": "All right; I will follow official updates in the waiting area."
+          }
+        }
+      },
+      {
+        "id": "w093",
+        "text": "bekleme",
+        "pronunciation": {
+          "faReading": "بِکلِمِ",
+          "ipa": "/bekleme/"
+        },
+        "meaning": {
+          "fa": "انتظار",
+          "en": "waiting"
+        },
+        "example": {
+          "text": "Tamam, bekleme alanında resmî güncellemeleri takip edeceğim.",
+          "translation": {
+            "fa": "باشد؛ در محل انتظار خبرهای رسمی را دنبال می‌کنم.",
+            "en": "All right; I will follow official updates in the waiting area."
+          }
+        }
+      },
+      {
+        "id": "w094",
+        "text": "alanında",
+        "pronunciation": {
+          "faReading": "الاناِندا",
+          "ipa": "/alanɯnda/"
+        },
+        "meaning": {
+          "fa": "در محل؛ در محوطه",
+          "en": "in the area"
+        },
+        "example": {
+          "text": "Tamam, bekleme alanında resmî güncellemeleri takip edeceğim.",
+          "translation": {
+            "fa": "باشد؛ در محل انتظار خبرهای رسمی را دنبال می‌کنم.",
+            "en": "All right; I will follow official updates in the waiting area."
+          }
+        }
+      },
+      {
+        "id": "w095",
+        "text": "resmî",
+        "pronunciation": {
+          "faReading": "رِسمی",
+          "ipa": "/ɾesmiː/"
+        },
+        "meaning": {
+          "fa": "رسمی",
+          "en": "official"
+        },
+        "example": {
+          "text": "Tamam, bekleme alanında resmî güncellemeleri takip edeceğim.",
+          "translation": {
+            "fa": "باشد؛ در محل انتظار خبرهای رسمی را دنبال می‌کنم.",
+            "en": "All right; I will follow official updates in the waiting area."
+          }
+        }
+      },
+      {
+        "id": "w096",
+        "text": "güncellemeleri",
+        "pronunciation": {
+          "faReading": "گوْنجاِللاِماِلاِرای",
+          "ipa": "/ɡyndʒellemeleɾi/"
+        },
+        "meaning": {
+          "fa": "خبرهای تازه را",
+          "en": "the updates (object)"
+        },
+        "example": {
+          "text": "Tamam, bekleme alanında resmî güncellemeleri takip edeceğim.",
+          "translation": {
+            "fa": "باشد؛ در محل انتظار خبرهای رسمی را دنبال می‌کنم.",
+            "en": "All right; I will follow official updates in the waiting area."
+          }
+        }
+      },
+      {
+        "id": "w097",
+        "text": "takip",
+        "pronunciation": {
+          "faReading": "تاکیپ",
+          "ipa": "/takip/"
+        },
+        "meaning": {
+          "fa": "دنبال‌کردن؛ با etmek",
+          "en": "following; monitoring (with etmek)"
+        },
+        "example": {
+          "text": "Tamam, bekleme alanında resmî güncellemeleri takip edeceğim.",
+          "translation": {
+            "fa": "باشد؛ در محل انتظار خبرهای رسمی را دنبال می‌کنم.",
+            "en": "All right; I will follow official updates in the waiting area."
+          }
+        }
+      },
+      {
+        "id": "w098",
+        "text": "edeceğim",
+        "pronunciation": {
+          "faReading": "اِدِجِژیم",
+          "ipa": "/ededʒeʒim/"
+        },
+        "meaning": {
+          "fa": "خواهم کرد؛ با takip: دنبال خواهم کرد",
+          "en": "I will do; with takip: I will monitor"
+        },
+        "example": {
+          "text": "Tamam, bekleme alanında resmî güncellemeleri takip edeceğim.",
+          "translation": {
+            "fa": "باشد؛ در محل انتظار خبرهای رسمی را دنبال می‌کنم.",
+            "en": "All right; I will follow official updates in the waiting area."
+          }
+        }
+      },
+      {
+        "id": "w099",
+        "text": "teşekkürler",
+        "pronunciation": {
+          "faReading": "تِشِکّوْرلِر",
+          "ipa": "/teʃekkyɾleɾ/"
+        },
+        "meaning": {
+          "fa": "ممنون",
+          "en": "thanks"
+        },
+        "example": {
+          "text": "Teşekkürler, uçuş ve bagaj teyidini izleyin, diğer seçeneklerinizin koşullarını da yazılı bilgiden okuyun.",
+          "translation": {
+            "fa": "ممنون؛ تأیید پرواز و بار را دنبال کنید و شرایط گزینه‌های دیگرتان را هم در اطلاعات کتبی بخوانید.",
+            "en": "Thank you; track flight and baggage confirmation, and read the written terms of your other options too."
+          }
+        }
+      },
+      {
+        "id": "w100",
+        "text": "teyidini",
+        "pronunciation": {
+          "faReading": "تاِیایداینای",
+          "ipa": "/tejidini/"
+        },
+        "meaning": {
+          "fa": "تأیید آن را",
+          "en": "its confirmation (object)"
+        },
+        "example": {
+          "text": "Teşekkürler, uçuş ve bagaj teyidini izleyin, diğer seçeneklerinizin koşullarını da yazılı bilgiden okuyun.",
+          "translation": {
+            "fa": "ممنون؛ تأیید پرواز و بار را دنبال کنید و شرایط گزینه‌های دیگرتان را هم در اطلاعات کتبی بخوانید.",
+            "en": "Thank you; track flight and baggage confirmation, and read the written terms of your other options too."
+          }
+        }
+      },
+      {
+        "id": "w101",
+        "text": "izleyin",
+        "pronunciation": {
+          "faReading": "ایزلاِیاین",
+          "ipa": "/izlejin/"
+        },
+        "meaning": {
+          "fa": "دنبال کنید؛ پیگیری کنید",
+          "en": "monitor; track"
+        },
+        "example": {
+          "text": "Teşekkürler, uçuş ve bagaj teyidini izleyin, diğer seçeneklerinizin koşullarını da yazılı bilgiden okuyun.",
+          "translation": {
+            "fa": "ممنون؛ تأیید پرواز و بار را دنبال کنید و شرایط گزینه‌های دیگرتان را هم در اطلاعات کتبی بخوانید.",
+            "en": "Thank you; track flight and baggage confirmation, and read the written terms of your other options too."
+          }
+        }
+      },
+      {
+        "id": "w102",
+        "text": "diğer",
+        "pronunciation": {
+          "faReading": "دیژِر",
+          "ipa": "/diʒeɾ/"
+        },
+        "meaning": {
+          "fa": "دیگر",
+          "en": "other"
+        },
+        "example": {
+          "text": "Teşekkürler, uçuş ve bagaj teyidini izleyin, diğer seçeneklerinizin koşullarını da yazılı bilgiden okuyun.",
+          "translation": {
+            "fa": "ممنون؛ تأیید پرواز و بار را دنبال کنید و شرایط گزینه‌های دیگرتان را هم در اطلاعات کتبی بخوانید.",
+            "en": "Thank you; track flight and baggage confirmation, and read the written terms of your other options too."
+          }
+        }
+      },
+      {
+        "id": "w103",
+        "text": "seçeneklerinizin",
+        "pronunciation": {
+          "faReading": "ساِچاِناِکلاِراینایزاین",
+          "ipa": "/setʃenekleɾinizin/"
+        },
+        "meaning": {
+          "fa": "گزینه‌هایتان؛ در ترکیب ملکی",
+          "en": "of your options"
+        },
+        "example": {
+          "text": "Teşekkürler, uçuş ve bagaj teyidini izleyin, diğer seçeneklerinizin koşullarını da yazılı bilgiden okuyun.",
+          "translation": {
+            "fa": "ممنون؛ تأیید پرواز و بار را دنبال کنید و شرایط گزینه‌های دیگرتان را هم در اطلاعات کتبی بخوانید.",
+            "en": "Thank you; track flight and baggage confirmation, and read the written terms of your other options too."
+          }
+        }
+      },
+      {
+        "id": "w104",
+        "text": "koşullarını",
+        "pronunciation": {
+          "faReading": "کُشوللاراِناِ",
+          "ipa": "/koʃullaɾɯnɯ/"
+        },
+        "meaning": {
+          "fa": "شرایطش را",
+          "en": "its terms (object)"
+        },
+        "example": {
+          "text": "Teşekkürler, uçuş ve bagaj teyidini izleyin, diğer seçeneklerinizin koşullarını da yazılı bilgiden okuyun.",
+          "translation": {
+            "fa": "ممنون؛ تأیید پرواز و بار را دنبال کنید و شرایط گزینه‌های دیگرتان را هم در اطلاعات کتبی بخوانید.",
+            "en": "Thank you; track flight and baggage confirmation, and read the written terms of your other options too."
+          }
+        }
+      },
+      {
+        "id": "w105",
+        "text": "da",
+        "pronunciation": {
+          "faReading": "دا",
+          "ipa": "/da/"
+        },
+        "meaning": {
+          "fa": "هم؛ نیز",
+          "en": "also; too"
+        },
+        "example": {
+          "text": "Teşekkürler, uçuş ve bagaj teyidini izleyin, diğer seçeneklerinizin koşullarını da yazılı bilgiden okuyun.",
+          "translation": {
+            "fa": "ممنون؛ تأیید پرواز و بار را دنبال کنید و شرایط گزینه‌های دیگرتان را هم در اطلاعات کتبی بخوانید.",
+            "en": "Thank you; track flight and baggage confirmation, and read the written terms of your other options too."
+          }
+        }
+      },
+      {
+        "id": "w106",
+        "text": "bilgiden",
+        "pronunciation": {
+          "faReading": "بایلگایداِن",
+          "ipa": "/bilɡiden/"
+        },
+        "meaning": {
+          "fa": "از اطلاعات",
+          "en": "from the information"
+        },
+        "example": {
+          "text": "Teşekkürler, uçuş ve bagaj teyidini izleyin, diğer seçeneklerinizin koşullarını da yazılı bilgiden okuyun.",
+          "translation": {
+            "fa": "ممنون؛ تأیید پرواز و بار را دنبال کنید و شرایط گزینه‌های دیگرتان را هم در اطلاعات کتبی بخوانید.",
+            "en": "Thank you; track flight and baggage confirmation, and read the written terms of your other options too."
+          }
+        }
+      },
+      {
+        "id": "w107",
+        "text": "okuyun",
+        "pronunciation": {
+          "faReading": "اُکاویاون",
+          "ipa": "/okujun/"
+        },
+        "meaning": {
+          "fa": "بخوانید",
+          "en": "read (polite imperative)"
+        },
+        "example": {
+          "text": "Teşekkürler, uçuş ve bagaj teyidini izleyin, diğer seçeneklerinizin koşullarını da yazılı bilgiden okuyun.",
+          "translation": {
+            "fa": "ممنون؛ تأیید پرواز و بار را دنبال کنید و شرایط گزینه‌های دیگرتان را هم در اطلاعات کتبی بخوانید.",
+            "en": "Thank you; track flight and baggage confirmation, and read the written terms of your other options too."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "ساخت: پروازم لغو شده",
+          "en": "Form: My flight has been cancelled"
+        },
+        "explanation": {
+          "fa": "iptal edilmek مجهول است؛ لغو مشخص است اما پایان رزرو جایگزین هنوز نیست.",
+          "en": "iptal edilmek is passive; cancellation is established, but replacement booking is not complete."
+        },
+        "example": {
+          "text": "Uçuşum iptal edildi, yeniden rezervasyon için ne yapmalıyım?",
+          "translation": {
+            "fa": "پروازم لغو شده؛ برای رزرو مجدد چه کنم؟",
+            "en": "My flight has been cancelled; what should I do about rebooking?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: possessed noun; passive past auxiliary",
+          "en": "Pattern for this use: possessed noun; passive past auxiliary"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Uçuşum iptal edildi"
+                },
+                {
+                  "text": "possessed noun; passive past auxiliary"
+                },
+                {
+                  "fa": "پروازم لغو شده",
+                  "en": "My flight has been cancelled"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "ساخت: امشب ساعت نه چند صندلی خالی هست",
+          "en": "Form: There are a few seats at nine tonight"
+        },
+        "explanation": {
+          "fa": "dokuzda ساعت حرکت پیشنهادی است؛ رسیدن امروز به مقصد تضمین نمی‌شود.",
+          "en": "dokuzda is the proposed departure time; same-day destination arrival is not guaranteed."
+        },
+        "example": {
+          "text": "Bu gece dokuzda birkaç boş koltuk var, ama bugün varış garantisi veremem.",
+          "translation": {
+            "fa": "امشب ساعت نه چند صندلی خالی هست، اما رسیدن امروز را تضمین نمی‌کنم.",
+            "en": "There are a few seats at nine tonight, but I cannot guarantee arrival today."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: time + -DA; quantity; existence",
+          "en": "Pattern for this use: time + -DA; quantity; existence"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Bu gece dokuzda birkaç boş koltuk var"
+                },
+                {
+                  "text": "time + -DA; quantity; existence"
+                },
+                {
+                  "fa": "امشب ساعت نه چند صندلی خالی هست",
+                  "en": "There are a few seats at nine tonight"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "ساخت: باید انتخابتان را تأیید کنید",
+          "en": "Form: You need to confirm your choice"
+        },
+        "explanation": {
+          "fa": "onaylamanız ضرورت اقدام مسافر را می‌گوید؛ تغییر رایگانِ پیشنهادی خودکار یا قانون همهٔ لغوها نیست.",
+          "en": "onaylamanız requires passenger action; this offered free change is not automatic or a rule for all cancellations."
+        },
+        "example": {
+          "text": "Bu operasyonel iptal için size ücretsiz değişiklik sunuyoruz, seçiminizi onaylamanız gerekiyor.",
+          "translation": {
+            "fa": "برای این لغو عملیاتی تغییر رایگان به شما پیشنهاد می‌کنیم؛ باید انتخابتان را تأیید کنید.",
+            "en": "For this operational cancellation we are offering you a free change; you need to confirm your choice."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: possessed object; action noun + gerekiyor",
+          "en": "Pattern for this use: possessed object; action noun + gerekiyor"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "seçiminizi onaylamanız gerekiyor"
+                },
+                {
+                  "text": "possessed object; action noun + gerekiyor"
+                },
+                {
+                  "fa": "باید انتخابتان را تأیید کنید",
+                  "en": "You need to confirm your choice"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "ساخت: دربارهٔ حواله اگر موجود باشد اطلاعات کتبی می‌دهیم",
+          "en": "Form: We will give written information about any voucher"
+        },
+        "explanation": {
+          "fa": "varsa شرط است؛ بررسی شرایط برخورداری، تحویل حواله یا تضمین هتل نیست.",
+          "en": "varsa is conditional; checking eligibility is not delivery of a voucher or a hotel guarantee."
+        },
+        "example": {
+          "text": "Bu durumda uygunluğu kontrol edeceğiz, koşullar ve varsa kupon için yazılı bilgi vereceğiz.",
+          "translation": {
+            "fa": "در این وضعیت شرایط برخورداری را بررسی می‌کنیم؛ دربارهٔ شرایط و اگر موجود بود حواله، اطلاعات کتبی می‌دهیم.",
+            "en": "We will check eligibility in this situation and give written information about terms and any voucher."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: existential condition; future",
+          "en": "Pattern for this use: existential condition; future"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "varsa kupon için yazılı bilgi vereceğiz"
+                },
+                {
+                  "text": "existential condition; future"
+                },
+                {
+                  "fa": "دربارهٔ حواله اگر موجود باشد اطلاعات کتبی می‌دهیم",
+                  "en": "We will give written information about any voucher"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "ساخت: هنوز تأیید نشده",
+          "en": "Form: It is not confirmed yet"
+        },
+        "explanation": {
+          "fa": "این پاسخ دربارهٔ انتقال بار است؛ تأیید انتخاب پرواز، تأیید مستقل بار نیست.",
+          "en": "This reply concerns baggage transfer; confirming a flight choice does not independently confirm baggage."
+        },
+        "example": {
+          "text": "Henüz teyit edilmedi, bagaj birimiyle kontrol etmeliyiz, eski etiketinizi saklayın.",
+          "translation": {
+            "fa": "هنوز تأیید نشده؛ باید با بخش بار بررسی کنیم؛ برچسب قبلی را نگه دارید.",
+            "en": "It is not confirmed yet; we need to check with the baggage unit; keep your old tag."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: henüz; negative passive past",
+          "en": "Pattern for this use: henüz; negative passive past"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Henüz teyit edilmedi"
+                },
+                {
+                  "text": "henüz; negative passive past"
+                },
+                {
+                  "fa": "هنوز تأیید نشده",
+                  "en": "It is not confirmed yet"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g06",
+        "title": {
+          "fa": "ساخت: وقتی بلیت صادر شد به تلفنتان می‌فرستیم",
+          "en": "Form: We will send it to your phone once issued"
+        },
+        "explanation": {
+          "fa": "ارسال وابسته به صدور است؛ جملهٔ بعد می‌گوید فرایند هنوز تمام نشده است.",
+          "en": "Sending depends on issuance; the next clause says the process is not yet complete."
+        },
+        "example": {
+          "text": "Talebinizi aldım, bilet düzenlenince telefonunuza göndereceğiz, şu an işlem tamamlanmadı.",
+          "translation": {
+            "fa": "درخواستتان را گرفتم؛ وقتی بلیت صادر شد به تلفنتان می‌فرستیم؛ فعلاً فرایند کامل نشده.",
+            "en": "I have received your request; we will send the ticket to your phone once issued; the process is not complete yet."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: passive temporal clause; future",
+          "en": "Pattern for this use: passive temporal clause; future"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "bilet düzenlenince telefonunuza göndereceğiz"
+                },
+                {
+                  "text": "passive temporal clause; future"
+                },
+                {
+                  "fa": "وقتی بلیت صادر شد به تلفنتان می‌فرستیم",
+                  "en": "We will send it to your phone once issued"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "Uçuşum iptal edildi",
+        "pronunciation": {
+          "faReading": "اوچاوشاوم ایپتآل اِدایلدای",
+          "ipa": "/utʃuʃum iptal edildi/"
+        },
+        "meaning": {
+          "fa": "پروازم لغو شده",
+          "en": "My flight has been cancelled"
+        },
+        "context": {
+          "fa": "iptal edilmek مجهول است؛ لغو مشخص است اما پایان رزرو جایگزین هنوز نیست.",
+          "en": "iptal edilmek is passive; cancellation is established, but replacement booking is not complete."
+        },
+        "example": {
+          "text": "Uçuşum iptal edildi, yeniden rezervasyon için ne yapmalıyım?",
+          "translation": {
+            "fa": "پروازم لغو شده؛ برای رزرو مجدد چه کنم؟",
+            "en": "My flight has been cancelled; what should I do about rebooking?"
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "Bu gece dokuzda birkaç boş koltuk var",
+        "pronunciation": {
+          "faReading": "بو گاِجاِ دُکوزدا بیرکاچ بُش کُلتوک وار",
+          "ipa": "/bu ɡedʒe dokuzda biɾkatʃ boʃ koltuk vaɾ/"
+        },
+        "meaning": {
+          "fa": "امشب ساعت نه چند صندلی خالی هست",
+          "en": "There are a few seats at nine tonight"
+        },
+        "context": {
+          "fa": "dokuzda ساعت حرکت پیشنهادی است؛ رسیدن امروز به مقصد تضمین نمی‌شود.",
+          "en": "dokuzda is the proposed departure time; same-day destination arrival is not guaranteed."
+        },
+        "example": {
+          "text": "Bu gece dokuzda birkaç boş koltuk var, ama bugün varış garantisi veremem.",
+          "translation": {
+            "fa": "امشب ساعت نه چند صندلی خالی هست، اما رسیدن امروز را تضمین نمی‌کنم.",
+            "en": "There are a few seats at nine tonight, but I cannot guarantee arrival today."
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "seçiminizi onaylamanız gerekiyor",
+        "pronunciation": {
+          "faReading": "ساِچایماینایزای اُنآیلآمآناِز گِرِکییُر",
+          "ipa": "/setʃiminizi onajlamanɯz ɡeɾekijoɾ/"
+        },
+        "meaning": {
+          "fa": "باید انتخابتان را تأیید کنید",
+          "en": "You need to confirm your choice"
+        },
+        "context": {
+          "fa": "onaylamanız ضرورت اقدام مسافر را می‌گوید؛ تغییر رایگانِ پیشنهادی خودکار یا قانون همهٔ لغوها نیست.",
+          "en": "onaylamanız requires passenger action; this offered free change is not automatic or a rule for all cancellations."
+        },
+        "example": {
+          "text": "Bu operasyonel iptal için size ücretsiz değişiklik sunuyoruz, seçiminizi onaylamanız gerekiyor.",
+          "translation": {
+            "fa": "برای این لغو عملیاتی تغییر رایگان به شما پیشنهاد می‌کنیم؛ باید انتخابتان را تأیید کنید.",
+            "en": "For this operational cancellation we are offering you a free change; you need to confirm your choice."
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "varsa kupon için yazılı bilgi vereceğiz",
+        "pronunciation": {
+          "faReading": "وارسا کاوپاُن یچین یازاِلاِ بیلگی وِرِجِژیز",
+          "ipa": "/vaɾsa kupon itʃin jazɯlɯ bilɡi veɾedʒeʒiz/"
+        },
+        "meaning": {
+          "fa": "دربارهٔ حواله اگر موجود باشد اطلاعات کتبی می‌دهیم",
+          "en": "We will give written information about any voucher"
+        },
+        "context": {
+          "fa": "varsa شرط است؛ بررسی شرایط برخورداری، تحویل حواله یا تضمین هتل نیست.",
+          "en": "varsa is conditional; checking eligibility is not delivery of a voucher or a hotel guarantee."
+        },
+        "example": {
+          "text": "Bu durumda uygunluğu kontrol edeceğiz, koşullar ve varsa kupon için yazılı bilgi vereceğiz.",
+          "translation": {
+            "fa": "در این وضعیت شرایط برخورداری را بررسی می‌کنیم؛ دربارهٔ شرایط و اگر موجود بود حواله، اطلاعات کتبی می‌دهیم.",
+            "en": "We will check eligibility in this situation and give written information about terms and any voucher."
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "Henüz teyit edilmedi",
+        "pronunciation": {
+          "faReading": "هِنوْز تاِیایت اِدایلماِدای",
+          "ipa": "/henyz tejit edilmedi/"
+        },
+        "meaning": {
+          "fa": "هنوز تأیید نشده",
+          "en": "It is not confirmed yet"
+        },
+        "context": {
+          "fa": "این پاسخ دربارهٔ انتقال بار است؛ تأیید انتخاب پرواز، تأیید مستقل بار نیست.",
+          "en": "This reply concerns baggage transfer; confirming a flight choice does not independently confirm baggage."
+        },
+        "example": {
+          "text": "Henüz teyit edilmedi, bagaj birimiyle kontrol etmeliyiz, eski etiketinizi saklayın.",
+          "translation": {
+            "fa": "هنوز تأیید نشده؛ باید با بخش بار بررسی کنیم؛ برچسب قبلی را نگه دارید.",
+            "en": "It is not confirmed yet; we need to check with the baggage unit; keep your old tag."
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "bilet düzenlenince telefonunuza göndereceğiz",
+        "pronunciation": {
+          "faReading": "بایلاِت دوْزاِنلاِناینجاِ تاِلاِفاُناوناوزآ گؤنداِراِجاِایز",
+          "ipa": "/bilet dyzenlenindʒe telefonunuza ɡøndeɾedʒeiz/"
+        },
+        "meaning": {
+          "fa": "وقتی بلیت صادر شد به تلفنتان می‌فرستیم",
+          "en": "We will send it to your phone once issued"
+        },
+        "context": {
+          "fa": "ارسال وابسته به صدور است؛ جملهٔ بعد می‌گوید فرایند هنوز تمام نشده است.",
+          "en": "Sending depends on issuance; the next clause says the process is not yet complete."
+        },
+        "example": {
+          "text": "Talebinizi aldım, bilet düzenlenince telefonunuza göndereceğiz, şu an işlem tamamlanmadı.",
+          "translation": {
+            "fa": "درخواستتان را گرفتم؛ وقتی بلیت صادر شد به تلفنتان می‌فرستیم؛ فعلاً فرایند کامل نشده.",
+            "en": "I have received your request; we will send the ticket to your phone once issued; the process is not complete yet."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "وضعیت جایگزین الهام در پایان چیست؟",
+          "en": "What is Elham's replacement status at the end?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "بلیت و بار رسیده و پرواز تمام شده",
+              "en": "Ticket and luggage received and flight completed"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "گزینهٔ نه شب را تأیید کرده، اما فرایند و صدور هنوز کامل نیست",
+              "en": "She confirmed the nine p.m. option, but processing and issuance are incomplete"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "هیچ گزینه‌ای پیدا نشده",
+              "en": "No option found"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "تأیید انتخاب از صدور و انتقال بار جداست.",
+          "en": "Confirming a choice is separate from issuance and baggage transfer."
+        },
+        "evidenceTurnIds": [
+          "t01",
+          "t04",
+          "t06",
+          "t11",
+          "t12"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "نه شب چه چیزی را تضمین نمی‌کند؟",
+          "en": "What does nine p.m. not guarantee?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "وجود چند صندلی در پیشنهاد فعلی",
+              "en": "A few seats in the current offer"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "اینکه گزینه برای امشب مطرح است",
+              "en": "That the option is for tonight"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "رسیدن به مقصد در همان روز",
+              "en": "Arrival at the destination that same day"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "ساعت حرکت با تاریخ رسیدن یکی نیست و تضمین امروز صریحاً رد شده.",
+          "en": "Departure time is not arrival date, and same-day arrival is explicitly not guaranteed."
+        },
+        "evidenceTurnIds": [
+          "t03",
+          "t04"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "تغییر رایگان چه شرط و دامنه‌ای دارد؟",
+          "en": "What are the free change's condition and scope?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "پیشنهاد همین لغو عملیاتی؛ نیاز به تأیید انتخاب",
+              "en": "Offer for this operational cancellation; choice confirmation required"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "خودکار برای هر لغو در همهٔ جهان",
+              "en": "Automatic for every cancellation worldwide"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "فقط با خرید اجباری بلیت تازه",
+              "en": "Only with mandatory purchase of a new ticket"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "این پیشنهاد محدود است و onaylamanız اقدام مسافر را لازم می‌کند.",
+          "en": "This offer is scoped and onaylamanız requires passenger action."
+        },
+        "evidenceTurnIds": [
+          "t05",
+          "t06"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "هتل و حواله چه وضعی دارند؟",
+          "en": "What is the hotel and voucher status?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "حواله قبلاً تحویل شده",
+              "en": "Voucher already delivered"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "شرایط برخورداری بررسی می‌شود؛ حواله یا هتل تضمین نشده",
+              "en": "Eligibility to be checked; voucher or hotel not guaranteed"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "همه باید بدون بررسی پول بدهند",
+              "en": "Everyone must pay without checking"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "varsa و کنترل شرایط، وعدهٔ قطعی اتاق نیستند.",
+          "en": "varsa and eligibility checks are not a definite room promise."
+        },
+        "evidenceTurnIds": [
+          "t07",
+          "t08"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "انتقال بار تأیید شده؟",
+          "en": "Is baggage transfer confirmed?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "بله؛ نیازی به بررسی ندارد",
+              "en": "Yes; no check needed"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "بار قطعاً گم شده",
+              "en": "Bag definitely lost"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "نه؛ باید با بخش بار بررسی و برچسب قبلی نگه داشته شود",
+              "en": "No; check with baggage unit and keep old tag"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "Henüz teyit edilmedi وضعیت نامطمئن را روشن می‌کند.",
+          "en": "Henüz teyit edilmedi makes the unconfirmed status explicit."
+        },
+        "evidenceTurnIds": [
+          "t09",
+          "t10",
+          "t11"
+        ]
+      },
+      {
+        "id": "q06",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "ارسال تلفنی بلیت چه زمانی است؟",
+          "en": "When will the ticket be sent to the phone?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "پس از صدور؛ دریافت درخواست به معنی دریافت بلیت نیست",
+              "en": "After issuance; receiving a request is not receiving a ticket"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "قبلاً به تلفن رسیده",
+              "en": "It has already reached the phone"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "پیش از تأیید و بدون صدور",
+              "en": "Before confirmation without issuance"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "düzenlenince زمان ارسال را وابسته به صدور می‌کند.",
+          "en": "düzenlenince makes delivery depend on issuance."
+        },
+        "evidenceTurnIds": [
+          "t11",
+          "t12",
+          "t13",
+          "t14"
+        ]
+      }
+    ]
+  }
+}

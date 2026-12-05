@@ -1,0 +1,2365 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "tr-t10-s01",
+  "categoryId": "travel-and-airport",
+  "targetLanguage": "tr",
+  "locale": "tr-TR",
+  "level": "A1",
+  "title": {
+    "fa": "پاسپورت، لطفاً",
+    "en": "Passport, Please"
+  },
+  "objective": {
+    "fa": "مدارک و مقصد دروازه را بفهم و اجازهٔ عبور را از سوارشدن جدا کن.",
+    "en": "Understand documents and gate directions; distinguish permission to proceed from boarding."
+  },
+  "speakers": [
+    {
+      "id": "officer",
+      "name": "Officer",
+      "gender": "man"
+    },
+    {
+      "id": "traveler",
+      "name": "Traveler",
+      "gender": "woman"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "officer",
+      "text": "Günaydın, pasaportunuzu gösterebilir misiniz, lütfen?",
+      "translation": {
+        "fa": "صبح بخیر؛ لطفاً گذرنامه‌تان را نشان می‌دهید؟",
+        "en": "Good morning; could you show your passport, please?"
+      },
+      "tokens": [
+        {
+          "surface": "Günaydın,",
+          "gloss": {
+            "fa": "صبح بخیر",
+            "en": "good morning"
+          }
+        },
+        {
+          "surface": "pasaportunuzu",
+          "gloss": {
+            "fa": "گذرنامه‌تان را",
+            "en": "your passport (object)"
+          }
+        },
+        {
+          "surface": "gösterebilir",
+          "gloss": {
+            "fa": "می‌تواند نشان بدهد؛ با misiniz: نشان می‌دهید؟",
+            "en": "can show; with misiniz: could you show?"
+          }
+        },
+        {
+          "surface": "misiniz,",
+          "gloss": {
+            "fa": "آیا شما ...؟؛ جزء پرسشی مؤدبانه",
+            "en": "polite or plural question ending"
+          }
+        },
+        {
+          "surface": "lütfen?",
+          "gloss": {
+            "fa": "لطفاً",
+            "en": "please"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "traveler",
+      "text": "Tabii, pasaportum ve biniş kartım burada.",
+      "translation": {
+        "fa": "البته؛ گذرنامه و کارت پروازم اینجاست.",
+        "en": "Of course; my passport and boarding pass are here."
+      },
+      "tokens": [
+        {
+          "surface": "Tabii,",
+          "gloss": {
+            "fa": "البته",
+            "en": "of course"
+          }
+        },
+        {
+          "surface": "pasaportum",
+          "gloss": {
+            "fa": "گذرنامه‌ام",
+            "en": "my passport"
+          }
+        },
+        {
+          "surface": "ve",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "biniş",
+          "gloss": {
+            "fa": "سوارشدن؛ پذیرش سوارشدن",
+            "en": "boarding"
+          }
+        },
+        {
+          "surface": "kartım",
+          "gloss": {
+            "fa": "کارتم",
+            "en": "my card"
+          }
+        },
+        {
+          "surface": "burada.",
+          "gloss": {
+            "fa": "اینجا",
+            "en": "here"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "officer",
+      "text": "Teşekkürler, belgelerinizi kontrol edeyim, lütfen bekleyin.",
+      "translation": {
+        "fa": "ممنون؛ مدارکتان را بررسی کنم؛ لطفاً منتظر بمانید.",
+        "en": "Thank you; let me check your documents; please wait."
+      },
+      "tokens": [
+        {
+          "surface": "Teşekkürler,",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        },
+        {
+          "surface": "belgelerinizi",
+          "gloss": {
+            "fa": "مدارکتان را",
+            "en": "your documents (object)"
+          }
+        },
+        {
+          "surface": "kontrol",
+          "gloss": {
+            "fa": "بررسی؛ همراه etmek",
+            "en": "checking (with etmek)"
+          }
+        },
+        {
+          "surface": "edeyim,",
+          "gloss": {
+            "fa": "بکنم؛ با kontrol: بررسی کنم",
+            "en": "let me do; with kontrol: let me check"
+          }
+        },
+        {
+          "surface": "lütfen",
+          "gloss": {
+            "fa": "لطفاً",
+            "en": "please"
+          }
+        },
+        {
+          "surface": "bekleyin.",
+          "gloss": {
+            "fa": "منتظر بمانید",
+            "en": "wait (polite imperative)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "traveler",
+      "text": "Başka bir belge gerekiyor mu, uçuşum bir saat sonra.",
+      "translation": {
+        "fa": "مدرک دیگری لازم است؛ پروازم یک ساعت دیگر است.",
+        "en": "Do you need another document? My flight is in an hour."
+      },
+      "tokens": [
+        {
+          "surface": "Başka",
+          "gloss": {
+            "fa": "دیگر",
+            "en": "other; else"
+          }
+        },
+        {
+          "surface": "bir",
+          "gloss": {
+            "fa": "یک",
+            "en": "a; one"
+          }
+        },
+        {
+          "surface": "belge",
+          "gloss": {
+            "fa": "مدرک",
+            "en": "document"
+          }
+        },
+        {
+          "surface": "gerekiyor",
+          "gloss": {
+            "fa": "لازم است",
+            "en": "is necessary"
+          }
+        },
+        {
+          "surface": "mu,",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        },
+        {
+          "surface": "uçuşum",
+          "gloss": {
+            "fa": "پروازم",
+            "en": "my flight"
+          }
+        },
+        {
+          "surface": "bir",
+          "gloss": {
+            "fa": "یک",
+            "en": "a; one"
+          }
+        },
+        {
+          "surface": "saat",
+          "gloss": {
+            "fa": "ساعت؛ واحد مدت",
+            "en": "hour (duration)"
+          }
+        },
+        {
+          "surface": "sonra.",
+          "gloss": {
+            "fa": "پس از؛ سپس",
+            "en": "after; then"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "officer",
+      "text": "Bu kontrol tamam, belgeleriniz uygun, kapıya doğru ilerleyebilirsiniz.",
+      "translation": {
+        "fa": "این بررسی تمام است؛ مدارکتان مناسب است؛ می‌توانید به سمت دروازه بروید.",
+        "en": "This check is complete; your documents are in order; you may proceed toward the gate."
+      },
+      "tokens": [
+        {
+          "surface": "Bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "kontrol",
+          "gloss": {
+            "fa": "بررسی مدارک",
+            "en": "document check"
+          }
+        },
+        {
+          "surface": "tamam,",
+          "gloss": {
+            "fa": "تمام؛ تکمیل‌شده",
+            "en": "complete"
+          }
+        },
+        {
+          "surface": "belgeleriniz",
+          "gloss": {
+            "fa": "مدارکتان",
+            "en": "your documents"
+          }
+        },
+        {
+          "surface": "uygun,",
+          "gloss": {
+            "fa": "مناسب",
+            "en": "suitable"
+          }
+        },
+        {
+          "surface": "kapıya",
+          "gloss": {
+            "fa": "به دروازه",
+            "en": "to the gate"
+          }
+        },
+        {
+          "surface": "doğru",
+          "gloss": {
+            "fa": "به طرف؛ به سوی",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "ilerleyebilirsiniz.",
+          "gloss": {
+            "fa": "می‌توانید پیش بروید",
+            "en": "you may proceed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "traveler",
+      "text": "Teşekkürler, hangi kapıya gitmeliyim?",
+      "translation": {
+        "fa": "ممنون؛ باید به کدام دروازه بروم؟",
+        "en": "Thank you; which gate should I go to?"
+      },
+      "tokens": [
+        {
+          "surface": "Teşekkürler,",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        },
+        {
+          "surface": "hangi",
+          "gloss": {
+            "fa": "کدام",
+            "en": "which"
+          }
+        },
+        {
+          "surface": "kapıya",
+          "gloss": {
+            "fa": "به دروازه",
+            "en": "to the gate"
+          }
+        },
+        {
+          "surface": "gitmeliyim?",
+          "gloss": {
+            "fa": "باید بروم",
+            "en": "I should go"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "officer",
+      "text": "On dört numaralı kapıya, ikinci katta, yön tabelalarını takip edin.",
+      "translation": {
+        "fa": "به دروازهٔ شمارهٔ چهارده در طبقهٔ دوم؛ تابلوهای مسیر را دنبال کنید.",
+        "en": "Gate fourteen, on the second floor; follow the direction signs."
+      },
+      "tokens": [
+        {
+          "surface": "On",
+          "gloss": {
+            "fa": "ده",
+            "en": "ten"
+          }
+        },
+        {
+          "surface": "dört",
+          "gloss": {
+            "fa": "چهار",
+            "en": "four"
+          }
+        },
+        {
+          "surface": "numaralı",
+          "gloss": {
+            "fa": "به شمارهٔ؛ شماره‌دار",
+            "en": "numbered"
+          }
+        },
+        {
+          "surface": "kapıya,",
+          "gloss": {
+            "fa": "به دروازه",
+            "en": "to the gate"
+          }
+        },
+        {
+          "surface": "ikinci",
+          "gloss": {
+            "fa": "دوم",
+            "en": "second"
+          }
+        },
+        {
+          "surface": "katta,",
+          "gloss": {
+            "fa": "در طبقه",
+            "en": "on the floor"
+          }
+        },
+        {
+          "surface": "yön",
+          "gloss": {
+            "fa": "جهت",
+            "en": "direction"
+          }
+        },
+        {
+          "surface": "tabelalarını",
+          "gloss": {
+            "fa": "تابلوهای آن را",
+            "en": "its signs (object)"
+          }
+        },
+        {
+          "surface": "takip",
+          "gloss": {
+            "fa": "دنبال‌کردن؛ با etmek",
+            "en": "following; monitoring (with etmek)"
+          }
+        },
+        {
+          "surface": "edin.",
+          "gloss": {
+            "fa": "بکنید؛ با takip: دنبال کنید",
+            "en": "do; with takip: follow"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "traveler",
+      "text": "Anladım, yardımınız için teşekkürler, hoşça kalın.",
+      "translation": {
+        "fa": "فهمیدم؛ ممنون از کمکتان؛ خداحافظ.",
+        "en": "I understand; thank you for your help; goodbye."
+      },
+      "tokens": [
+        {
+          "surface": "Anladım,",
+          "gloss": {
+            "fa": "فهمیدم",
+            "en": "I understood"
+          }
+        },
+        {
+          "surface": "yardımınız",
+          "gloss": {
+            "fa": "کمک شما",
+            "en": "your help"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "teşekkürler,",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        },
+        {
+          "surface": "hoşça",
+          "gloss": {
+            "fa": "خوش؛ با kalın: خدانگهدار",
+            "en": "well; with kalın: goodbye"
+          }
+        },
+        {
+          "surface": "kalın.",
+          "gloss": {
+            "fa": "بمانید؛ با hoşça: خداحافظ",
+            "en": "stay; with hoşça: goodbye"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "officer",
+      "text": "Rica ederim, iyi uçuşlar, kapıdaki güncel bilgileri de kontrol edin.",
+      "translation": {
+        "fa": "خواهش می‌کنم؛ پرواز خوبی داشته باشید؛ اطلاعات به‌روز دروازه را هم بررسی کنید.",
+        "en": "You are welcome; have a good flight; check the current information at the gate too."
+      },
+      "tokens": [
+        {
+          "surface": "Rica",
+          "gloss": {
+            "fa": "خواهش؛ در پاسخ تشکر",
+            "en": "request (in you're welcome)"
+          }
+        },
+        {
+          "surface": "ederim,",
+          "gloss": {
+            "fa": "می‌کنم؛ در تشکر یا پاسخ آن",
+            "en": "I do (in thanking or responding)"
+          }
+        },
+        {
+          "surface": "iyi",
+          "gloss": {
+            "fa": "خوب",
+            "en": "good"
+          }
+        },
+        {
+          "surface": "uçuşlar,",
+          "gloss": {
+            "fa": "پروازها؛ در آرزوی پرواز خوب",
+            "en": "flights (in a good-flight wish)"
+          }
+        },
+        {
+          "surface": "kapıdaki",
+          "gloss": {
+            "fa": "در دروازه؛ وصفی",
+            "en": "at the gate (modifier)"
+          }
+        },
+        {
+          "surface": "güncel",
+          "gloss": {
+            "fa": "به‌روز",
+            "en": "current; up-to-date"
+          }
+        },
+        {
+          "surface": "bilgileri",
+          "gloss": {
+            "fa": "اطلاعات را",
+            "en": "the information (object)"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "kontrol",
+          "gloss": {
+            "fa": "بررسی؛ همراه etmek",
+            "en": "checking (with etmek)"
+          }
+        },
+        {
+          "surface": "edin.",
+          "gloss": {
+            "fa": "بکنید؛ با kontrol: بررسی کنید",
+            "en": "do; with kontrol: check"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "günaydın",
+        "pronunciation": {
+          "faReading": "گوْن‌آیدین",
+          "ipa": "/ɡynajdɯn/"
+        },
+        "meaning": {
+          "fa": "صبح بخیر",
+          "en": "good morning"
+        },
+        "example": {
+          "text": "Günaydın, pasaportunuzu gösterebilir misiniz, lütfen?",
+          "translation": {
+            "fa": "صبح بخیر؛ لطفاً گذرنامه‌تان را نشان می‌دهید؟",
+            "en": "Good morning; could you show your passport, please?"
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "pasaportunuzu",
+        "pronunciation": {
+          "faReading": "پآسآپاُرتاوناوزاو",
+          "ipa": "/pasapoɾtunuzu/"
+        },
+        "meaning": {
+          "fa": "گذرنامه‌تان را",
+          "en": "your passport (object)"
+        },
+        "example": {
+          "text": "Günaydın, pasaportunuzu gösterebilir misiniz, lütfen?",
+          "translation": {
+            "fa": "صبح بخیر؛ لطفاً گذرنامه‌تان را نشان می‌دهید؟",
+            "en": "Good morning; could you show your passport, please?"
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "gösterebilir",
+        "pronunciation": {
+          "faReading": "گؤستاِراِبایلایر",
+          "ipa": "/ɡøsteɾebiliɾ/"
+        },
+        "meaning": {
+          "fa": "می‌تواند نشان بدهد؛ با misiniz: نشان می‌دهید؟",
+          "en": "can show; with misiniz: could you show?"
+        },
+        "example": {
+          "text": "Günaydın, pasaportunuzu gösterebilir misiniz, lütfen?",
+          "translation": {
+            "fa": "صبح بخیر؛ لطفاً گذرنامه‌تان را نشان می‌دهید؟",
+            "en": "Good morning; could you show your passport, please?"
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "misiniz",
+        "pronunciation": {
+          "faReading": "میسینیز",
+          "ipa": "/misiniz/"
+        },
+        "meaning": {
+          "fa": "آیا شما ...؟؛ جزء پرسشی مؤدبانه",
+          "en": "polite or plural question ending"
+        },
+        "example": {
+          "text": "Günaydın, pasaportunuzu gösterebilir misiniz, lütfen?",
+          "translation": {
+            "fa": "صبح بخیر؛ لطفاً گذرنامه‌تان را نشان می‌دهید؟",
+            "en": "Good morning; could you show your passport, please?"
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "lütfen",
+        "pronunciation": {
+          "faReading": "لوْتفِن",
+          "ipa": "/lytfen/"
+        },
+        "meaning": {
+          "fa": "لطفاً",
+          "en": "please"
+        },
+        "example": {
+          "text": "Günaydın, pasaportunuzu gösterebilir misiniz, lütfen?",
+          "translation": {
+            "fa": "صبح بخیر؛ لطفاً گذرنامه‌تان را نشان می‌دهید؟",
+            "en": "Good morning; could you show your passport, please?"
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "tabii",
+        "pronunciation": {
+          "faReading": "تابیی",
+          "ipa": "/tabii/"
+        },
+        "meaning": {
+          "fa": "البته",
+          "en": "of course"
+        },
+        "example": {
+          "text": "Tabii, pasaportum ve biniş kartım burada.",
+          "translation": {
+            "fa": "البته؛ گذرنامه و کارت پروازم اینجاست.",
+            "en": "Of course; my passport and boarding pass are here."
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "pasaportum",
+        "pronunciation": {
+          "faReading": "پآسآپاُرتاوم",
+          "ipa": "/pasapoɾtum/"
+        },
+        "meaning": {
+          "fa": "گذرنامه‌ام",
+          "en": "my passport"
+        },
+        "example": {
+          "text": "Tabii, pasaportum ve biniş kartım burada.",
+          "translation": {
+            "fa": "البته؛ گذرنامه و کارت پروازم اینجاست.",
+            "en": "Of course; my passport and boarding pass are here."
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "ve",
+        "pronunciation": {
+          "faReading": "وِ",
+          "ipa": "/ve/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "and"
+        },
+        "example": {
+          "text": "Tabii, pasaportum ve biniş kartım burada.",
+          "translation": {
+            "fa": "البته؛ گذرنامه و کارت پروازم اینجاست.",
+            "en": "Of course; my passport and boarding pass are here."
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "biniş",
+        "pronunciation": {
+          "faReading": "باینایش",
+          "ipa": "/biniʃ/"
+        },
+        "meaning": {
+          "fa": "سوارشدن؛ پذیرش سوارشدن",
+          "en": "boarding"
+        },
+        "example": {
+          "text": "Tabii, pasaportum ve biniş kartım burada.",
+          "translation": {
+            "fa": "البته؛ گذرنامه و کارت پروازم اینجاست.",
+            "en": "Of course; my passport and boarding pass are here."
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "kartım",
+        "pronunciation": {
+          "faReading": "کآرتاِم",
+          "ipa": "/kaɾtɯm/"
+        },
+        "meaning": {
+          "fa": "کارتم",
+          "en": "my card"
+        },
+        "example": {
+          "text": "Tabii, pasaportum ve biniş kartım burada.",
+          "translation": {
+            "fa": "البته؛ گذرنامه و کارت پروازم اینجاست.",
+            "en": "Of course; my passport and boarding pass are here."
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "burada",
+        "pronunciation": {
+          "faReading": "بورادا",
+          "ipa": "/buɾada/"
+        },
+        "meaning": {
+          "fa": "اینجا",
+          "en": "here"
+        },
+        "example": {
+          "text": "Tabii, pasaportum ve biniş kartım burada.",
+          "translation": {
+            "fa": "البته؛ گذرنامه و کارت پروازم اینجاست.",
+            "en": "Of course; my passport and boarding pass are here."
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "teşekkürler",
+        "pronunciation": {
+          "faReading": "تِشِکّوْرلِر",
+          "ipa": "/teʃekkyɾleɾ/"
+        },
+        "meaning": {
+          "fa": "ممنون",
+          "en": "thanks"
+        },
+        "example": {
+          "text": "Teşekkürler, belgelerinizi kontrol edeyim, lütfen bekleyin.",
+          "translation": {
+            "fa": "ممنون؛ مدارکتان را بررسی کنم؛ لطفاً منتظر بمانید.",
+            "en": "Thank you; let me check your documents; please wait."
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "belgelerinizi",
+        "pronunciation": {
+          "faReading": "بِلگِلِرینیزی",
+          "ipa": "/belɡeleɾinizi/"
+        },
+        "meaning": {
+          "fa": "مدارکتان را",
+          "en": "your documents (object)"
+        },
+        "example": {
+          "text": "Teşekkürler, belgelerinizi kontrol edeyim, lütfen bekleyin.",
+          "translation": {
+            "fa": "ممنون؛ مدارکتان را بررسی کنم؛ لطفاً منتظر بمانید.",
+            "en": "Thank you; let me check your documents; please wait."
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "kontrol",
+        "pronunciation": {
+          "faReading": "کُنترُل",
+          "ipa": "/kontɾol/"
+        },
+        "meaning": {
+          "fa": "بررسی؛ همراه etmek",
+          "en": "checking (with etmek)"
+        },
+        "example": {
+          "text": "Teşekkürler, belgelerinizi kontrol edeyim, lütfen bekleyin.",
+          "translation": {
+            "fa": "ممنون؛ مدارکتان را بررسی کنم؛ لطفاً منتظر بمانید.",
+            "en": "Thank you; let me check your documents; please wait."
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "edeyim",
+        "pronunciation": {
+          "faReading": "اِدِییم",
+          "ipa": "/edejim/"
+        },
+        "meaning": {
+          "fa": "بکنم؛ با kontrol: بررسی کنم",
+          "en": "let me do; with kontrol: let me check"
+        },
+        "example": {
+          "text": "Teşekkürler, belgelerinizi kontrol edeyim, lütfen bekleyin.",
+          "translation": {
+            "fa": "ممنون؛ مدارکتان را بررسی کنم؛ لطفاً منتظر بمانید.",
+            "en": "Thank you; let me check your documents; please wait."
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "bekleyin",
+        "pronunciation": {
+          "faReading": "باِکلاِیاین",
+          "ipa": "/beklejin/"
+        },
+        "meaning": {
+          "fa": "منتظر بمانید",
+          "en": "wait (polite imperative)"
+        },
+        "example": {
+          "text": "Teşekkürler, belgelerinizi kontrol edeyim, lütfen bekleyin.",
+          "translation": {
+            "fa": "ممنون؛ مدارکتان را بررسی کنم؛ لطفاً منتظر بمانید.",
+            "en": "Thank you; let me check your documents; please wait."
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "başka",
+        "pronunciation": {
+          "faReading": "باشکا",
+          "ipa": "/baʃka/"
+        },
+        "meaning": {
+          "fa": "دیگر",
+          "en": "other; else"
+        },
+        "example": {
+          "text": "Başka bir belge gerekiyor mu, uçuşum bir saat sonra.",
+          "translation": {
+            "fa": "مدرک دیگری لازم است؛ پروازم یک ساعت دیگر است.",
+            "en": "Do you need another document? My flight is in an hour."
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "bir",
+        "pronunciation": {
+          "faReading": "بیر",
+          "ipa": "/biɾ/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "a; one"
+        },
+        "example": {
+          "text": "Başka bir belge gerekiyor mu, uçuşum bir saat sonra.",
+          "translation": {
+            "fa": "مدرک دیگری لازم است؛ پروازم یک ساعت دیگر است.",
+            "en": "Do you need another document? My flight is in an hour."
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "belge",
+        "pronunciation": {
+          "faReading": "باِلگاِ",
+          "ipa": "/belɡe/"
+        },
+        "meaning": {
+          "fa": "مدرک",
+          "en": "document"
+        },
+        "example": {
+          "text": "Başka bir belge gerekiyor mu, uçuşum bir saat sonra.",
+          "translation": {
+            "fa": "مدرک دیگری لازم است؛ پروازم یک ساعت دیگر است.",
+            "en": "Do you need another document? My flight is in an hour."
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "gerekiyor",
+        "pronunciation": {
+          "faReading": "گِرِکییُر",
+          "ipa": "/ɡeɾekijoɾ/"
+        },
+        "meaning": {
+          "fa": "لازم است",
+          "en": "is necessary"
+        },
+        "example": {
+          "text": "Başka bir belge gerekiyor mu, uçuşum bir saat sonra.",
+          "translation": {
+            "fa": "مدرک دیگری لازم است؛ پروازم یک ساعت دیگر است.",
+            "en": "Do you need another document? My flight is in an hour."
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "mu",
+        "pronunciation": {
+          "faReading": "مو",
+          "ipa": "/mu/"
+        },
+        "meaning": {
+          "fa": "آیا؛ جزء پرسشی",
+          "en": "question particle"
+        },
+        "example": {
+          "text": "Başka bir belge gerekiyor mu, uçuşum bir saat sonra.",
+          "translation": {
+            "fa": "مدرک دیگری لازم است؛ پروازم یک ساعت دیگر است.",
+            "en": "Do you need another document? My flight is in an hour."
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "uçuşum",
+        "pronunciation": {
+          "faReading": "اوچاوشاوم",
+          "ipa": "/utʃuʃum/"
+        },
+        "meaning": {
+          "fa": "پروازم",
+          "en": "my flight"
+        },
+        "example": {
+          "text": "Başka bir belge gerekiyor mu, uçuşum bir saat sonra.",
+          "translation": {
+            "fa": "مدرک دیگری لازم است؛ پروازم یک ساعت دیگر است.",
+            "en": "Do you need another document? My flight is in an hour."
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "saat",
+        "pronunciation": {
+          "faReading": "ساآت",
+          "ipa": "/saːt/"
+        },
+        "meaning": {
+          "fa": "ساعت؛ واحد مدت",
+          "en": "hour (duration)"
+        },
+        "example": {
+          "text": "Başka bir belge gerekiyor mu, uçuşum bir saat sonra.",
+          "translation": {
+            "fa": "مدرک دیگری لازم است؛ پروازم یک ساعت دیگر است.",
+            "en": "Do you need another document? My flight is in an hour."
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "sonra",
+        "pronunciation": {
+          "faReading": "سُنرا",
+          "ipa": "/sonɾa/"
+        },
+        "meaning": {
+          "fa": "پس از؛ سپس",
+          "en": "after; then"
+        },
+        "example": {
+          "text": "Başka bir belge gerekiyor mu, uçuşum bir saat sonra.",
+          "translation": {
+            "fa": "مدرک دیگری لازم است؛ پروازم یک ساعت دیگر است.",
+            "en": "Do you need another document? My flight is in an hour."
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "bu",
+        "pronunciation": {
+          "faReading": "بو",
+          "ipa": "/bu/"
+        },
+        "meaning": {
+          "fa": "این",
+          "en": "this"
+        },
+        "example": {
+          "text": "Bu kontrol tamam, belgeleriniz uygun, kapıya doğru ilerleyebilirsiniz.",
+          "translation": {
+            "fa": "این بررسی تمام است؛ مدارکتان مناسب است؛ می‌توانید به سمت دروازه بروید.",
+            "en": "This check is complete; your documents are in order; you may proceed toward the gate."
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "kontrol",
+        "pronunciation": {
+          "faReading": "کُنترُل",
+          "ipa": "/kontɾol/"
+        },
+        "meaning": {
+          "fa": "بررسی مدارک",
+          "en": "document check"
+        },
+        "example": {
+          "text": "Bu kontrol tamam, belgeleriniz uygun, kapıya doğru ilerleyebilirsiniz.",
+          "translation": {
+            "fa": "این بررسی تمام است؛ مدارکتان مناسب است؛ می‌توانید به سمت دروازه بروید.",
+            "en": "This check is complete; your documents are in order; you may proceed toward the gate."
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "tamam",
+        "pronunciation": {
+          "faReading": "تامام",
+          "ipa": "/tamam/"
+        },
+        "meaning": {
+          "fa": "تمام؛ تکمیل‌شده",
+          "en": "complete"
+        },
+        "example": {
+          "text": "Bu kontrol tamam, belgeleriniz uygun, kapıya doğru ilerleyebilirsiniz.",
+          "translation": {
+            "fa": "این بررسی تمام است؛ مدارکتان مناسب است؛ می‌توانید به سمت دروازه بروید.",
+            "en": "This check is complete; your documents are in order; you may proceed toward the gate."
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "belgeleriniz",
+        "pronunciation": {
+          "faReading": "باِلگاِلاِراینایز",
+          "ipa": "/belɡeleɾiniz/"
+        },
+        "meaning": {
+          "fa": "مدارکتان",
+          "en": "your documents"
+        },
+        "example": {
+          "text": "Bu kontrol tamam, belgeleriniz uygun, kapıya doğru ilerleyebilirsiniz.",
+          "translation": {
+            "fa": "این بررسی تمام است؛ مدارکتان مناسب است؛ می‌توانید به سمت دروازه بروید.",
+            "en": "This check is complete; your documents are in order; you may proceed toward the gate."
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "uygun",
+        "pronunciation": {
+          "faReading": "ویگون",
+          "ipa": "/ujɡun/"
+        },
+        "meaning": {
+          "fa": "مناسب",
+          "en": "suitable"
+        },
+        "example": {
+          "text": "Bu kontrol tamam, belgeleriniz uygun, kapıya doğru ilerleyebilirsiniz.",
+          "translation": {
+            "fa": "این بررسی تمام است؛ مدارکتان مناسب است؛ می‌توانید به سمت دروازه بروید.",
+            "en": "This check is complete; your documents are in order; you may proceed toward the gate."
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "kapıya",
+        "pronunciation": {
+          "faReading": "کاپاِیا",
+          "ipa": "/kapɯja/"
+        },
+        "meaning": {
+          "fa": "به دروازه",
+          "en": "to the gate"
+        },
+        "example": {
+          "text": "Bu kontrol tamam, belgeleriniz uygun, kapıya doğru ilerleyebilirsiniz.",
+          "translation": {
+            "fa": "این بررسی تمام است؛ مدارکتان مناسب است؛ می‌توانید به سمت دروازه بروید.",
+            "en": "This check is complete; your documents are in order; you may proceed toward the gate."
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "doğru",
+        "pronunciation": {
+          "faReading": "دُ:رو",
+          "ipa": "/doːɾu/"
+        },
+        "meaning": {
+          "fa": "به طرف؛ به سوی",
+          "en": "toward"
+        },
+        "example": {
+          "text": "Bu kontrol tamam, belgeleriniz uygun, kapıya doğru ilerleyebilirsiniz.",
+          "translation": {
+            "fa": "این بررسی تمام است؛ مدارکتان مناسب است؛ می‌توانید به سمت دروازه بروید.",
+            "en": "This check is complete; your documents are in order; you may proceed toward the gate."
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "ilerleyebilirsiniz",
+        "pronunciation": {
+          "faReading": "ایلاِرلاِیاِبایلایرساینایز",
+          "ipa": "/ileɾlejebiliɾsiniz/"
+        },
+        "meaning": {
+          "fa": "می‌توانید پیش بروید",
+          "en": "you may proceed"
+        },
+        "example": {
+          "text": "Bu kontrol tamam, belgeleriniz uygun, kapıya doğru ilerleyebilirsiniz.",
+          "translation": {
+            "fa": "این بررسی تمام است؛ مدارکتان مناسب است؛ می‌توانید به سمت دروازه بروید.",
+            "en": "This check is complete; your documents are in order; you may proceed toward the gate."
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "hangi",
+        "pronunciation": {
+          "faReading": "هانگی",
+          "ipa": "/hanɡi/"
+        },
+        "meaning": {
+          "fa": "کدام",
+          "en": "which"
+        },
+        "example": {
+          "text": "Teşekkürler, hangi kapıya gitmeliyim?",
+          "translation": {
+            "fa": "ممنون؛ باید به کدام دروازه بروم؟",
+            "en": "Thank you; which gate should I go to?"
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "gitmeliyim",
+        "pronunciation": {
+          "faReading": "گیتمِلیییم",
+          "ipa": "/ɡitmelijim/"
+        },
+        "meaning": {
+          "fa": "باید بروم",
+          "en": "I should go"
+        },
+        "example": {
+          "text": "Teşekkürler, hangi kapıya gitmeliyim?",
+          "translation": {
+            "fa": "ممنون؛ باید به کدام دروازه بروم؟",
+            "en": "Thank you; which gate should I go to?"
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "on",
+        "pronunciation": {
+          "faReading": "اُن",
+          "ipa": "/on/"
+        },
+        "meaning": {
+          "fa": "ده",
+          "en": "ten"
+        },
+        "example": {
+          "text": "On dört numaralı kapıya, ikinci katta, yön tabelalarını takip edin.",
+          "translation": {
+            "fa": "به دروازهٔ شمارهٔ چهارده در طبقهٔ دوم؛ تابلوهای مسیر را دنبال کنید.",
+            "en": "Gate fourteen, on the second floor; follow the direction signs."
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "dört",
+        "pronunciation": {
+          "faReading": "دؤرت",
+          "ipa": "/døɾt/"
+        },
+        "meaning": {
+          "fa": "چهار",
+          "en": "four"
+        },
+        "example": {
+          "text": "On dört numaralı kapıya, ikinci katta, yön tabelalarını takip edin.",
+          "translation": {
+            "fa": "به دروازهٔ شمارهٔ چهارده در طبقهٔ دوم؛ تابلوهای مسیر را دنبال کنید.",
+            "en": "Gate fourteen, on the second floor; follow the direction signs."
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "numaralı",
+        "pronunciation": {
+          "faReading": "نومارالاِ",
+          "ipa": "/numaɾalɯ/"
+        },
+        "meaning": {
+          "fa": "به شمارهٔ؛ شماره‌دار",
+          "en": "numbered"
+        },
+        "example": {
+          "text": "On dört numaralı kapıya, ikinci katta, yön tabelalarını takip edin.",
+          "translation": {
+            "fa": "به دروازهٔ شمارهٔ چهارده در طبقهٔ دوم؛ تابلوهای مسیر را دنبال کنید.",
+            "en": "Gate fourteen, on the second floor; follow the direction signs."
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "ikinci",
+        "pronunciation": {
+          "faReading": "یکینجی",
+          "ipa": "/ikindʒi/"
+        },
+        "meaning": {
+          "fa": "دوم",
+          "en": "second"
+        },
+        "example": {
+          "text": "On dört numaralı kapıya, ikinci katta, yön tabelalarını takip edin.",
+          "translation": {
+            "fa": "به دروازهٔ شمارهٔ چهارده در طبقهٔ دوم؛ تابلوهای مسیر را دنبال کنید.",
+            "en": "Gate fourteen, on the second floor; follow the direction signs."
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "katta",
+        "pronunciation": {
+          "faReading": "کاتتا",
+          "ipa": "/katta/"
+        },
+        "meaning": {
+          "fa": "در طبقه",
+          "en": "on the floor"
+        },
+        "example": {
+          "text": "On dört numaralı kapıya, ikinci katta, yön tabelalarını takip edin.",
+          "translation": {
+            "fa": "به دروازهٔ شمارهٔ چهارده در طبقهٔ دوم؛ تابلوهای مسیر را دنبال کنید.",
+            "en": "Gate fourteen, on the second floor; follow the direction signs."
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "yön",
+        "pronunciation": {
+          "faReading": "یؤن",
+          "ipa": "/jøn/"
+        },
+        "meaning": {
+          "fa": "جهت",
+          "en": "direction"
+        },
+        "example": {
+          "text": "On dört numaralı kapıya, ikinci katta, yön tabelalarını takip edin.",
+          "translation": {
+            "fa": "به دروازهٔ شمارهٔ چهارده در طبقهٔ دوم؛ تابلوهای مسیر را دنبال کنید.",
+            "en": "Gate fourteen, on the second floor; follow the direction signs."
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "tabelalarını",
+        "pronunciation": {
+          "faReading": "تآباِلآلآراِناِ",
+          "ipa": "/tabelalaɾɯnɯ/"
+        },
+        "meaning": {
+          "fa": "تابلوهای آن را",
+          "en": "its signs (object)"
+        },
+        "example": {
+          "text": "On dört numaralı kapıya, ikinci katta, yön tabelalarını takip edin.",
+          "translation": {
+            "fa": "به دروازهٔ شمارهٔ چهارده در طبقهٔ دوم؛ تابلوهای مسیر را دنبال کنید.",
+            "en": "Gate fourteen, on the second floor; follow the direction signs."
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "takip",
+        "pronunciation": {
+          "faReading": "تاکیپ",
+          "ipa": "/takip/"
+        },
+        "meaning": {
+          "fa": "دنبال‌کردن؛ با etmek",
+          "en": "following; monitoring (with etmek)"
+        },
+        "example": {
+          "text": "On dört numaralı kapıya, ikinci katta, yön tabelalarını takip edin.",
+          "translation": {
+            "fa": "به دروازهٔ شمارهٔ چهارده در طبقهٔ دوم؛ تابلوهای مسیر را دنبال کنید.",
+            "en": "Gate fourteen, on the second floor; follow the direction signs."
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "edin",
+        "pronunciation": {
+          "faReading": "اِدین",
+          "ipa": "/edin/"
+        },
+        "meaning": {
+          "fa": "بکنید؛ با takip: دنبال کنید",
+          "en": "do; with takip: follow"
+        },
+        "example": {
+          "text": "On dört numaralı kapıya, ikinci katta, yön tabelalarını takip edin.",
+          "translation": {
+            "fa": "به دروازهٔ شمارهٔ چهارده در طبقهٔ دوم؛ تابلوهای مسیر را دنبال کنید.",
+            "en": "Gate fourteen, on the second floor; follow the direction signs."
+          }
+        }
+      },
+      {
+        "id": "w044",
+        "text": "anladım",
+        "pronunciation": {
+          "faReading": "انلاداِم",
+          "ipa": "/anladɯm/"
+        },
+        "meaning": {
+          "fa": "فهمیدم",
+          "en": "I understood"
+        },
+        "example": {
+          "text": "Anladım, yardımınız için teşekkürler, hoşça kalın.",
+          "translation": {
+            "fa": "فهمیدم؛ ممنون از کمکتان؛ خداحافظ.",
+            "en": "I understand; thank you for your help; goodbye."
+          }
+        }
+      },
+      {
+        "id": "w045",
+        "text": "yardımınız",
+        "pronunciation": {
+          "faReading": "یارداِماِناِز",
+          "ipa": "/jaɾdɯmɯnɯz/"
+        },
+        "meaning": {
+          "fa": "کمک شما",
+          "en": "your help"
+        },
+        "example": {
+          "text": "Anladım, yardımınız için teşekkürler, hoşça kalın.",
+          "translation": {
+            "fa": "فهمیدم؛ ممنون از کمکتان؛ خداحافظ.",
+            "en": "I understand; thank you for your help; goodbye."
+          }
+        }
+      },
+      {
+        "id": "w046",
+        "text": "için",
+        "pronunciation": {
+          "faReading": "یچین",
+          "ipa": "/itʃin/"
+        },
+        "meaning": {
+          "fa": "برای؛ به‌خاطر",
+          "en": "for; because of"
+        },
+        "example": {
+          "text": "Anladım, yardımınız için teşekkürler, hoşça kalın.",
+          "translation": {
+            "fa": "فهمیدم؛ ممنون از کمکتان؛ خداحافظ.",
+            "en": "I understand; thank you for your help; goodbye."
+          }
+        }
+      },
+      {
+        "id": "w047",
+        "text": "hoşça",
+        "pronunciation": {
+          "faReading": "هُشچا",
+          "ipa": "/hoʃtʃa/"
+        },
+        "meaning": {
+          "fa": "خوش؛ با kalın: خدانگهدار",
+          "en": "well; with kalın: goodbye"
+        },
+        "example": {
+          "text": "Anladım, yardımınız için teşekkürler, hoşça kalın.",
+          "translation": {
+            "fa": "فهمیدم؛ ممنون از کمکتان؛ خداحافظ.",
+            "en": "I understand; thank you for your help; goodbye."
+          }
+        }
+      },
+      {
+        "id": "w048",
+        "text": "kalın",
+        "pronunciation": {
+          "faReading": "کالاِن",
+          "ipa": "/kalɯn/"
+        },
+        "meaning": {
+          "fa": "بمانید؛ با hoşça: خداحافظ",
+          "en": "stay; with hoşça: goodbye"
+        },
+        "example": {
+          "text": "Anladım, yardımınız için teşekkürler, hoşça kalın.",
+          "translation": {
+            "fa": "فهمیدم؛ ممنون از کمکتان؛ خداحافظ.",
+            "en": "I understand; thank you for your help; goodbye."
+          }
+        }
+      },
+      {
+        "id": "w049",
+        "text": "rica",
+        "pronunciation": {
+          "faReading": "ریجا",
+          "ipa": "/ɾidʒaː/"
+        },
+        "meaning": {
+          "fa": "خواهش؛ در پاسخ تشکر",
+          "en": "request (in you're welcome)"
+        },
+        "example": {
+          "text": "Rica ederim, iyi uçuşlar, kapıdaki güncel bilgileri de kontrol edin.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ پرواز خوبی داشته باشید؛ اطلاعات به‌روز دروازه را هم بررسی کنید.",
+            "en": "You are welcome; have a good flight; check the current information at the gate too."
+          }
+        }
+      },
+      {
+        "id": "w050",
+        "text": "ederim",
+        "pronunciation": {
+          "faReading": "اِدِریم",
+          "ipa": "/edeɾim/"
+        },
+        "meaning": {
+          "fa": "می‌کنم؛ در تشکر یا پاسخ آن",
+          "en": "I do (in thanking or responding)"
+        },
+        "example": {
+          "text": "Rica ederim, iyi uçuşlar, kapıdaki güncel bilgileri de kontrol edin.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ پرواز خوبی داشته باشید؛ اطلاعات به‌روز دروازه را هم بررسی کنید.",
+            "en": "You are welcome; have a good flight; check the current information at the gate too."
+          }
+        }
+      },
+      {
+        "id": "w051",
+        "text": "iyi",
+        "pronunciation": {
+          "faReading": "ای‌یی",
+          "ipa": "/iji/"
+        },
+        "meaning": {
+          "fa": "خوب",
+          "en": "good"
+        },
+        "example": {
+          "text": "Rica ederim, iyi uçuşlar, kapıdaki güncel bilgileri de kontrol edin.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ پرواز خوبی داشته باشید؛ اطلاعات به‌روز دروازه را هم بررسی کنید.",
+            "en": "You are welcome; have a good flight; check the current information at the gate too."
+          }
+        }
+      },
+      {
+        "id": "w052",
+        "text": "uçuşlar",
+        "pronunciation": {
+          "faReading": "اوچاوشلآر",
+          "ipa": "/utʃuʃlaɾ/"
+        },
+        "meaning": {
+          "fa": "پروازها؛ در آرزوی پرواز خوب",
+          "en": "flights (in a good-flight wish)"
+        },
+        "example": {
+          "text": "Rica ederim, iyi uçuşlar, kapıdaki güncel bilgileri de kontrol edin.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ پرواز خوبی داشته باشید؛ اطلاعات به‌روز دروازه را هم بررسی کنید.",
+            "en": "You are welcome; have a good flight; check the current information at the gate too."
+          }
+        }
+      },
+      {
+        "id": "w053",
+        "text": "kapıdaki",
+        "pronunciation": {
+          "faReading": "کآپاِدآکای",
+          "ipa": "/kapɯdaki/"
+        },
+        "meaning": {
+          "fa": "در دروازه؛ وصفی",
+          "en": "at the gate (modifier)"
+        },
+        "example": {
+          "text": "Rica ederim, iyi uçuşlar, kapıdaki güncel bilgileri de kontrol edin.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ پرواز خوبی داشته باشید؛ اطلاعات به‌روز دروازه را هم بررسی کنید.",
+            "en": "You are welcome; have a good flight; check the current information at the gate too."
+          }
+        }
+      },
+      {
+        "id": "w054",
+        "text": "güncel",
+        "pronunciation": {
+          "faReading": "گوْنجاِل",
+          "ipa": "/ɡyndʒel/"
+        },
+        "meaning": {
+          "fa": "به‌روز",
+          "en": "current; up-to-date"
+        },
+        "example": {
+          "text": "Rica ederim, iyi uçuşlar, kapıdaki güncel bilgileri de kontrol edin.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ پرواز خوبی داشته باشید؛ اطلاعات به‌روز دروازه را هم بررسی کنید.",
+            "en": "You are welcome; have a good flight; check the current information at the gate too."
+          }
+        }
+      },
+      {
+        "id": "w055",
+        "text": "bilgileri",
+        "pronunciation": {
+          "faReading": "بایلگایلاِرای",
+          "ipa": "/bilɡileɾi/"
+        },
+        "meaning": {
+          "fa": "اطلاعات را",
+          "en": "the information (object)"
+        },
+        "example": {
+          "text": "Rica ederim, iyi uçuşlar, kapıdaki güncel bilgileri de kontrol edin.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ پرواز خوبی داشته باشید؛ اطلاعات به‌روز دروازه را هم بررسی کنید.",
+            "en": "You are welcome; have a good flight; check the current information at the gate too."
+          }
+        }
+      },
+      {
+        "id": "w056",
+        "text": "de",
+        "pronunciation": {
+          "faReading": "دِ",
+          "ipa": "/de/"
+        },
+        "meaning": {
+          "fa": "هم؛ نیز",
+          "en": "also; too"
+        },
+        "example": {
+          "text": "Rica ederim, iyi uçuşlar, kapıdaki güncel bilgileri de kontrol edin.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ پرواز خوبی داشته باشید؛ اطلاعات به‌روز دروازه را هم بررسی کنید.",
+            "en": "You are welcome; have a good flight; check the current information at the gate too."
+          }
+        }
+      },
+      {
+        "id": "w057",
+        "text": "edin",
+        "pronunciation": {
+          "faReading": "اِدین",
+          "ipa": "/edin/"
+        },
+        "meaning": {
+          "fa": "بکنید؛ با kontrol: بررسی کنید",
+          "en": "do; with kontrol: check"
+        },
+        "example": {
+          "text": "Rica ederim, iyi uçuşlar, kapıdaki güncel bilgileri de kontrol edin.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ پرواز خوبی داشته باشید؛ اطلاعات به‌روز دروازه را هم بررسی کنید.",
+            "en": "You are welcome; have a good flight; check the current information at the gate too."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "ساخت: گذرنامه‌تان را نشان می‌دهید؟",
+          "en": "Form: Could you show your passport?"
+        },
+        "explanation": {
+          "fa": "pasaportunuzu مالک و مفعول را نشان می‌دهد؛ توانستن با جزء پرسشی، درخواست مؤدبانه می‌سازد.",
+          "en": "pasaportunuzu marks possession and object; ability with a question particle makes a polite request."
+        },
+        "example": {
+          "text": "Günaydın, pasaportunuzu gösterebilir misiniz, lütfen?",
+          "translation": {
+            "fa": "صبح بخیر؛ لطفاً گذرنامه‌تان را نشان می‌دهید؟",
+            "en": "Good morning; could you show your passport, please?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: possessed object; -(y)Abilir misiniz",
+          "en": "Pattern for this use: possessed object; -(y)Abilir misiniz"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "pasaportunuzu gösterebilir misiniz"
+                },
+                {
+                  "text": "possessed object; -(y)Abilir misiniz"
+                },
+                {
+                  "fa": "گذرنامه‌تان را نشان می‌دهید؟",
+                  "en": "Could you show your passport?"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "ساخت: گذرنامه و کارت پروازم اینجاست",
+          "en": "Form: My passport and boarding pass are here"
+        },
+        "explanation": {
+          "fa": "پسوند -ım/-um یعنی مال من؛ biniş kartı کارت سوارشدن است، نه binek.",
+          "en": "-ım/-um means my; biniş kartı is a boarding pass, not binek."
+        },
+        "example": {
+          "text": "Tabii, pasaportum ve biniş kartım burada.",
+          "translation": {
+            "fa": "البته؛ گذرنامه و کارت پروازم اینجاست.",
+            "en": "Of course; my passport and boarding pass are here."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: possessive -Im; location predicate",
+          "en": "Pattern for this use: possessive -Im; location predicate"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "pasaportum ve biniş kartım burada"
+                },
+                {
+                  "text": "possessive -Im; location predicate"
+                },
+                {
+                  "fa": "گذرنامه و کارت پروازم اینجاست",
+                  "en": "My passport and boarding pass are here"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "ساخت: مدارکتان را بررسی کنم",
+          "en": "Form: Let me check your documents"
+        },
+        "explanation": {
+          "fa": "edeyim پیشنهاد انجام کار توسط گوینده است؛ با emir به مخاطب فرق دارد.",
+          "en": "edeyim offers an action by the speaker, unlike an instruction to the listener."
+        },
+        "example": {
+          "text": "Teşekkürler, belgelerinizi kontrol edeyim, lütfen bekleyin.",
+          "translation": {
+            "fa": "ممنون؛ مدارکتان را بررسی کنم؛ لطفاً منتظر بمانید.",
+            "en": "Thank you; let me check your documents; please wait."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: object; verb + -(y)AyIm",
+          "en": "Pattern for this use: object; verb + -(y)AyIm"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "belgelerinizi kontrol edeyim"
+                },
+                {
+                  "text": "object; verb + -(y)AyIm"
+                },
+                {
+                  "fa": "مدارکتان را بررسی کنم",
+                  "en": "Let me check your documents"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "ساخت: پروازم یک ساعت دیگر است",
+          "en": "Form: My flight is in an hour"
+        },
+        "explanation": {
+          "fa": "bir saat sonra فاصله تا پرواز است؛ bir saatte معمولاً مدت انجام یک کار را می‌گوید.",
+          "en": "bir saat sonra is time until the flight; bir saatte usually describes time taken to do something."
+        },
+        "example": {
+          "text": "Başka bir belge gerekiyor mu, uçuşum bir saat sonra.",
+          "translation": {
+            "fa": "مدرک دیگری لازم است؛ پروازم یک ساعت دیگر است.",
+            "en": "Do you need another document? My flight is in an hour."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: possessive noun; duration + sonra",
+          "en": "Pattern for this use: possessive noun; duration + sonra"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "uçuşum bir saat sonra"
+                },
+                {
+                  "text": "possessive noun; duration + sonra"
+                },
+                {
+                  "fa": "پروازم یک ساعت دیگر است",
+                  "en": "My flight is in an hour"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "ساخت: باید به کدام دروازه بروم؟",
+          "en": "Form: Which gate should I go to?"
+        },
+        "explanation": {
+          "fa": "kapıya مقصد و hangi انتخاب دروازه را می‌پرسد؛ الزام اول‌شخص در gitmeliyim است.",
+          "en": "kapıya marks destination and hangi asks which gate; gitmeliyim carries first-person necessity."
+        },
+        "example": {
+          "text": "Teşekkürler, hangi kapıya gitmeliyim?",
+          "translation": {
+            "fa": "ممنون؛ باید به کدام دروازه بروم؟",
+            "en": "Thank you; which gate should I go to?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: hangi + noun + -(y)A; -mAlIyIm",
+          "en": "Pattern for this use: hangi + noun + -(y)A; -mAlIyIm"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "hangi kapıya gitmeliyim"
+                },
+                {
+                  "text": "hangi + noun + -(y)A; -mAlIyIm"
+                },
+                {
+                  "fa": "باید به کدام دروازه بروم؟",
+                  "en": "Which gate should I go to?"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g06",
+        "title": {
+          "fa": "ساخت: به دروازهٔ شمارهٔ چهارده",
+          "en": "Form: To gate fourteen"
+        },
+        "explanation": {
+          "fa": "numaralı شماره را به اسم وصل می‌کند؛ ikinci katta محل طبقه است، نه دو طبقه حرکت‌کردن.",
+          "en": "numaralı links the number to the noun; ikinci katta locates the floor rather than describing movement by two floors."
+        },
+        "example": {
+          "text": "On dört numaralı kapıya, ikinci katta, yön tabelalarını takip edin.",
+          "translation": {
+            "fa": "به دروازهٔ شمارهٔ چهارده در طبقهٔ دوم؛ تابلوهای مسیر را دنبال کنید.",
+            "en": "Gate fourteen, on the second floor; follow the direction signs."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: number + numaralı + noun + -(y)A",
+          "en": "Pattern for this use: number + numaralı + noun + -(y)A"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "On dört numaralı kapıya"
+                },
+                {
+                  "text": "number + numaralı + noun + -(y)A"
+                },
+                {
+                  "fa": "به دروازهٔ شمارهٔ چهارده",
+                  "en": "To gate fourteen"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "pasaportunuzu gösterebilir misiniz",
+        "pronunciation": {
+          "faReading": "پآسآپاُرتاوناوزاو گؤستاِراِبایلایر میسینیز",
+          "ipa": "/pasapoɾtunuzu ɡøsteɾebiliɾ misiniz/"
+        },
+        "meaning": {
+          "fa": "گذرنامه‌تان را نشان می‌دهید؟",
+          "en": "Could you show your passport?"
+        },
+        "context": {
+          "fa": "pasaportunuzu مالک و مفعول را نشان می‌دهد؛ توانستن با جزء پرسشی، درخواست مؤدبانه می‌سازد.",
+          "en": "pasaportunuzu marks possession and object; ability with a question particle makes a polite request."
+        },
+        "example": {
+          "text": "Günaydın, pasaportunuzu gösterebilir misiniz, lütfen?",
+          "translation": {
+            "fa": "صبح بخیر؛ لطفاً گذرنامه‌تان را نشان می‌دهید؟",
+            "en": "Good morning; could you show your passport, please?"
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "pasaportum ve biniş kartım burada",
+        "pronunciation": {
+          "faReading": "پآسآپاُرتاوم وِ باینایش کآرتاِم بورادا",
+          "ipa": "/pasapoɾtum ve biniʃ kaɾtɯm buɾada/"
+        },
+        "meaning": {
+          "fa": "گذرنامه و کارت پروازم اینجاست",
+          "en": "My passport and boarding pass are here"
+        },
+        "context": {
+          "fa": "پسوند -ım/-um یعنی مال من؛ biniş kartı کارت سوارشدن است، نه binek.",
+          "en": "-ım/-um means my; biniş kartı is a boarding pass, not binek."
+        },
+        "example": {
+          "text": "Tabii, pasaportum ve biniş kartım burada.",
+          "translation": {
+            "fa": "البته؛ گذرنامه و کارت پروازم اینجاست.",
+            "en": "Of course; my passport and boarding pass are here."
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "belgelerinizi kontrol edeyim",
+        "pronunciation": {
+          "faReading": "بِلگِلِرینیزی کُنترُل اِدِییم",
+          "ipa": "/belɡeleɾinizi kontɾol edejim/"
+        },
+        "meaning": {
+          "fa": "مدارکتان را بررسی کنم",
+          "en": "Let me check your documents"
+        },
+        "context": {
+          "fa": "edeyim پیشنهاد انجام کار توسط گوینده است؛ با emir به مخاطب فرق دارد.",
+          "en": "edeyim offers an action by the speaker, unlike an instruction to the listener."
+        },
+        "example": {
+          "text": "Teşekkürler, belgelerinizi kontrol edeyim, lütfen bekleyin.",
+          "translation": {
+            "fa": "ممنون؛ مدارکتان را بررسی کنم؛ لطفاً منتظر بمانید.",
+            "en": "Thank you; let me check your documents; please wait."
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "uçuşum bir saat sonra",
+        "pronunciation": {
+          "faReading": "اوچاوشاوم بیر ساآت سُنرا",
+          "ipa": "/utʃuʃum biɾ saːt sonɾa/"
+        },
+        "meaning": {
+          "fa": "پروازم یک ساعت دیگر است",
+          "en": "My flight is in an hour"
+        },
+        "context": {
+          "fa": "bir saat sonra فاصله تا پرواز است؛ bir saatte معمولاً مدت انجام یک کار را می‌گوید.",
+          "en": "bir saat sonra is time until the flight; bir saatte usually describes time taken to do something."
+        },
+        "example": {
+          "text": "Başka bir belge gerekiyor mu, uçuşum bir saat sonra.",
+          "translation": {
+            "fa": "مدرک دیگری لازم است؛ پروازم یک ساعت دیگر است.",
+            "en": "Do you need another document? My flight is in an hour."
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "hangi kapıya gitmeliyim",
+        "pronunciation": {
+          "faReading": "هانگی کاپاِیا گیتمِلیییم",
+          "ipa": "/hanɡi kapɯja ɡitmelijim/"
+        },
+        "meaning": {
+          "fa": "باید به کدام دروازه بروم؟",
+          "en": "Which gate should I go to?"
+        },
+        "context": {
+          "fa": "kapıya مقصد و hangi انتخاب دروازه را می‌پرسد؛ الزام اول‌شخص در gitmeliyim است.",
+          "en": "kapıya marks destination and hangi asks which gate; gitmeliyim carries first-person necessity."
+        },
+        "example": {
+          "text": "Teşekkürler, hangi kapıya gitmeliyim?",
+          "translation": {
+            "fa": "ممنون؛ باید به کدام دروازه بروم؟",
+            "en": "Thank you; which gate should I go to?"
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "On dört numaralı kapıya",
+        "pronunciation": {
+          "faReading": "اُن دؤرت نومارالاِ کاپاِیا",
+          "ipa": "/on døɾt numaɾalɯ kapɯja/"
+        },
+        "meaning": {
+          "fa": "به دروازهٔ شمارهٔ چهارده",
+          "en": "To gate fourteen"
+        },
+        "context": {
+          "fa": "numaralı شماره را به اسم وصل می‌کند؛ ikinci katta محل طبقه است، نه دو طبقه حرکت‌کردن.",
+          "en": "numaralı links the number to the noun; ikinci katta locates the floor rather than describing movement by two floors."
+        },
+        "example": {
+          "text": "On dört numaralı kapıya, ikinci katta, yön tabelalarını takip edin.",
+          "translation": {
+            "fa": "به دروازهٔ شمارهٔ چهارده در طبقهٔ دوم؛ تابلوهای مسیر را دنبال کنید.",
+            "en": "Gate fourteen, on the second floor; follow the direction signs."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "در این بخش چه کاری انجام می‌شود؟",
+          "en": "What is completed in this exchange?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "صدور ویزای جدید",
+              "en": "Issuing a new visa"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "تحویل چمدان گمشده",
+              "en": "Returning lost luggage"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "بررسی مدارک؛ مسافر می‌تواند به سمت دروازه برود",
+              "en": "Document check; the traveler may proceed toward the gate"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "گذرنامه و کارت پرواز نشان داده و پایان همین بررسی اعلام می‌شود.",
+          "en": "Passport and boarding pass are shown and this check is declared complete."
+        },
+        "evidenceTurnIds": [
+          "t01",
+          "t02",
+          "t03",
+          "t05"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "مسافر چه مدارکی نشان می‌دهد و پرواز چه زمانی است؟",
+          "en": "Which documents does the traveler show, and when is the flight?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "گذرنامه و کارت پرواز؛ یک ساعت دیگر",
+              "en": "Passport and boarding pass; in one hour"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "فقط گواهینامه؛ یک ساعت پیش",
+              "en": "Only a driving licence; one hour ago"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "صورت‌حساب بانکی؛ فردا",
+              "en": "Bank statement; tomorrow"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "biniş kartı کارت پرواز و bir saat sonra یک ساعت دیگر است.",
+          "en": "biniş kartı is a boarding pass and bir saat sonra means in one hour."
+        },
+        "evidenceTurnIds": [
+          "t02",
+          "t04"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "مسیر اعلام‌شده چیست؟",
+          "en": "What destination and floor are given?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "دروازهٔ دو، طبقهٔ چهاردهم",
+              "en": "Gate two, fourteenth floor"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "دروازهٔ چهارده، طبقهٔ دوم، با دنبال‌کردن تابلوها",
+              "en": "Gate fourteen, second floor, following signs"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "دروازهٔ پنج، طبقهٔ اول",
+              "en": "Gate five, first floor"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "شمارهٔ دروازه از شمارهٔ طبقه جداست.",
+          "en": "The gate number is distinct from the floor number."
+        },
+        "evidenceTurnIds": [
+          "t06",
+          "t07"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "پس از این بررسی چه چیزی باید باز هم کنترل شود؟",
+          "en": "What should still be checked after this document check?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "قیمت رستوران محلی",
+              "en": "Local restaurant prices"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "وزن دقیق چمدان که اعلام شده",
+              "en": "The already stated exact suitcase weight"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "اطلاعات به‌روز دروازه",
+              "en": "Current gate information"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "جملهٔ آخر کنترل اطلاعات جاری را توصیه می‌کند.",
+          "en": "The last line advises checking current information."
+        },
+        "evidenceTurnIds": [
+          "t05",
+          "t09"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "کدام نتیجه گزارش نشده است؟",
+          "en": "Which outcome is not reported?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "رسیدن به دروازه یا سوارشدن به هواپیما",
+              "en": "Reaching the gate or boarding the plane"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "پایان همین بررسی مدارک",
+              "en": "Completion of this document check"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "اجازهٔ رفتن به سمت دروازه",
+              "en": "Permission to proceed toward the gate"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "اجازه و خداحافظی گزارش حضور در دروازه یا داخل هواپیما نیست.",
+          "en": "Permission and goodbye do not report presence at the gate or on board."
+        },
+        "evidenceTurnIds": [
+          "t05",
+          "t08",
+          "t09"
+        ]
+      }
+    ]
+  }
+}

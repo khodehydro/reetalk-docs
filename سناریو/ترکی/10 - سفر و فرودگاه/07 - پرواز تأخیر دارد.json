@@ -1,0 +1,3180 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "tr-t10-s07",
+  "categoryId": "travel-and-airport",
+  "targetLanguage": "tr",
+  "locale": "tr-TR",
+  "level": "B1",
+  "title": {
+    "fa": "پرواز تأخیر دارد",
+    "en": "The Flight Is Delayed"
+  },
+  "objective": {
+    "fa": "تأخیر، ساعت تخمینی و محل پذیرایی را بفهم و تغییر دروازه و اطلاعیه‌ها را دنبال کن.",
+    "en": "Understand delay, estimated time, and refreshments location; monitor gate changes and announcements."
+  },
+  "speakers": [
+    {
+      "id": "traveler",
+      "name": "Traveler",
+      "gender": "woman"
+    },
+    {
+      "id": "agent",
+      "name": "Agent",
+      "gender": "man"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "traveler",
+      "text": "Uçuşum gecikti, gecikme ne kadar olacak?",
+      "translation": {
+        "fa": "پروازم تأخیر دارد؛ تأخیر چقدر خواهد بود؟",
+        "en": "My flight is delayed; how long will the delay be?"
+      },
+      "tokens": [
+        {
+          "surface": "Uçuşum",
+          "gloss": {
+            "fa": "پروازم",
+            "en": "my flight"
+          }
+        },
+        {
+          "surface": "gecikti,",
+          "gloss": {
+            "fa": "تأخیر دارد؛ دیر شد",
+            "en": "is late; was delayed"
+          }
+        },
+        {
+          "surface": "gecikme",
+          "gloss": {
+            "fa": "تأخیر",
+            "en": "delay"
+          }
+        },
+        {
+          "surface": "ne",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "kadar",
+          "gloss": {
+            "fa": "تا؛ در ne kadar: چقدر",
+            "en": "up to; with ne: how much or how long"
+          }
+        },
+        {
+          "surface": "olacak?",
+          "gloss": {
+            "fa": "خواهد بود",
+            "en": "will be"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "agent",
+      "text": "Üzgünüm, hava koşulları nedeniyle şu an iki saatlik gecikme bildiriliyor.",
+      "translation": {
+        "fa": "متأسفم؛ به‌علت شرایط هوا فعلاً دو ساعت تأخیر اعلام شده.",
+        "en": "I am sorry; a two-hour delay due to weather is currently reported."
+      },
+      "tokens": [
+        {
+          "surface": "Üzgünüm,",
+          "gloss": {
+            "fa": "متأسفم",
+            "en": "I am sorry"
+          }
+        },
+        {
+          "surface": "hava",
+          "gloss": {
+            "fa": "هوا؛ وضعیت هوا",
+            "en": "weather"
+          }
+        },
+        {
+          "surface": "koşulları",
+          "gloss": {
+            "fa": "شرایط؛ جزء ترکیب اسمی",
+            "en": "conditions (compound form)"
+          }
+        },
+        {
+          "surface": "nedeniyle",
+          "gloss": {
+            "fa": "به‌علت",
+            "en": "because of; due to"
+          }
+        },
+        {
+          "surface": "şu",
+          "gloss": {
+            "fa": "این؛ با an: اکنون",
+            "en": "this; with an: right now"
+          }
+        },
+        {
+          "surface": "an",
+          "gloss": {
+            "fa": "لحظه؛ با şu: اکنون",
+            "en": "moment; with şu: now"
+          }
+        },
+        {
+          "surface": "iki",
+          "gloss": {
+            "fa": "دو",
+            "en": "two"
+          }
+        },
+        {
+          "surface": "saatlik",
+          "gloss": {
+            "fa": "ساعته؛ در مدت تأخیر",
+            "en": "hour-long (of a delay)"
+          }
+        },
+        {
+          "surface": "gecikme",
+          "gloss": {
+            "fa": "تأخیر",
+            "en": "delay"
+          }
+        },
+        {
+          "surface": "bildiriliyor.",
+          "gloss": {
+            "fa": "اعلام می‌شود",
+            "en": "is being reported"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "traveler",
+      "text": "Kalkış saati tekrar değişebilir mi?",
+      "translation": {
+        "fa": "ساعت حرکت ممکن است دوباره تغییر کند؟",
+        "en": "Could the departure time change again?"
+      },
+      "tokens": [
+        {
+          "surface": "Kalkış",
+          "gloss": {
+            "fa": "حرکت؛ برخاستن هواپیما",
+            "en": "departure; takeoff"
+          }
+        },
+        {
+          "surface": "saati",
+          "gloss": {
+            "fa": "ساعت؛ زمان در ترکیب",
+            "en": "time (compound form)"
+          }
+        },
+        {
+          "surface": "tekrar",
+          "gloss": {
+            "fa": "دوباره",
+            "en": "again"
+          }
+        },
+        {
+          "surface": "değişebilir",
+          "gloss": {
+            "fa": "می‌تواند متفاوت باشد",
+            "en": "may vary"
+          }
+        },
+        {
+          "surface": "mi?",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "agent",
+      "text": "Evet, yeni tahmini kalkış saati akşam sekiz, değişiklikleri duyuracağız.",
+      "translation": {
+        "fa": "بله؛ ساعت جدید تخمینی حرکت هشت شب است؛ تغییرات را اعلام می‌کنیم.",
+        "en": "Yes; the new estimated departure is eight in the evening; we will announce changes."
+      },
+      "tokens": [
+        {
+          "surface": "Evet,",
+          "gloss": {
+            "fa": "بله",
+            "en": "yes"
+          }
+        },
+        {
+          "surface": "yeni",
+          "gloss": {
+            "fa": "جدید",
+            "en": "new"
+          }
+        },
+        {
+          "surface": "tahmini",
+          "gloss": {
+            "fa": "تخمینی",
+            "en": "estimated"
+          }
+        },
+        {
+          "surface": "kalkış",
+          "gloss": {
+            "fa": "حرکت؛ برخاستن هواپیما",
+            "en": "departure; takeoff"
+          }
+        },
+        {
+          "surface": "saati",
+          "gloss": {
+            "fa": "ساعت؛ زمان در ترکیب",
+            "en": "time (compound form)"
+          }
+        },
+        {
+          "surface": "akşam",
+          "gloss": {
+            "fa": "عصر؛ در her akşam: هر شب",
+            "en": "evening"
+          }
+        },
+        {
+          "surface": "sekiz,",
+          "gloss": {
+            "fa": "هشت",
+            "en": "eight"
+          }
+        },
+        {
+          "surface": "değişiklikleri",
+          "gloss": {
+            "fa": "تغییرها را",
+            "en": "the changes (object)"
+          }
+        },
+        {
+          "surface": "duyuracağız.",
+          "gloss": {
+            "fa": "اعلام خواهیم کرد",
+            "en": "we will announce"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "traveler",
+      "text": "Bekleyen yolcular için yiyecek veya içecek var mı?",
+      "translation": {
+        "fa": "برای مسافران منتظر غذا یا نوشیدنی هست؟",
+        "en": "Is there food or drink for waiting passengers?"
+      },
+      "tokens": [
+        {
+          "surface": "Bekleyen",
+          "gloss": {
+            "fa": "منتظر؛ در انتظار",
+            "en": "waiting (modifier)"
+          }
+        },
+        {
+          "surface": "yolcular",
+          "gloss": {
+            "fa": "مسافران",
+            "en": "passengers"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "yiyecek",
+          "gloss": {
+            "fa": "خوراک؛ غذا",
+            "en": "food"
+          }
+        },
+        {
+          "surface": "veya",
+          "gloss": {
+            "fa": "یا",
+            "en": "or"
+          }
+        },
+        {
+          "surface": "içecek",
+          "gloss": {
+            "fa": "نوشیدنی",
+            "en": "drink"
+          }
+        },
+        {
+          "surface": "var",
+          "gloss": {
+            "fa": "هست؛ وجود دارد",
+            "en": "there is; have"
+          }
+        },
+        {
+          "surface": "mı?",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "agent",
+      "text": "Bu gecikme için havayolu hafif yiyecek ve içecek sağlıyor.",
+      "translation": {
+        "fa": "برای این تأخیر شرکت هواپیمایی خوراک سبک و نوشیدنی فراهم می‌کند.",
+        "en": "For this delay the airline is providing light food and drinks."
+      },
+      "tokens": [
+        {
+          "surface": "Bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "gecikme",
+          "gloss": {
+            "fa": "تأخیر",
+            "en": "delay"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "havayolu",
+          "gloss": {
+            "fa": "شرکت هواپیمایی",
+            "en": "airline"
+          }
+        },
+        {
+          "surface": "hafif",
+          "gloss": {
+            "fa": "سبک؛ دربارهٔ خوراک",
+            "en": "light (of food)"
+          }
+        },
+        {
+          "surface": "yiyecek",
+          "gloss": {
+            "fa": "خوراک؛ غذا",
+            "en": "food"
+          }
+        },
+        {
+          "surface": "ve",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "içecek",
+          "gloss": {
+            "fa": "نوشیدنی",
+            "en": "drink"
+          }
+        },
+        {
+          "surface": "sağlıyor.",
+          "gloss": {
+            "fa": "فراهم می‌کند",
+            "en": "is providing"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "traveler",
+      "text": "Nereden alabilirim, uçuş kapısı da değişti mi?",
+      "translation": {
+        "fa": "از کجا بگیرم؛ دروازهٔ پرواز هم تغییر کرده؟",
+        "en": "Where can I get them, and has the flight gate changed too?"
+      },
+      "tokens": [
+        {
+          "surface": "Nereden",
+          "gloss": {
+            "fa": "از کجا",
+            "en": "from where"
+          }
+        },
+        {
+          "surface": "alabilirim,",
+          "gloss": {
+            "fa": "می‌توانم بگیرم",
+            "en": "I can get"
+          }
+        },
+        {
+          "surface": "uçuş",
+          "gloss": {
+            "fa": "پرواز",
+            "en": "flight"
+          }
+        },
+        {
+          "surface": "kapısı",
+          "gloss": {
+            "fa": "دروازه؛ جزء ترکیب",
+            "en": "gate (compound form)"
+          }
+        },
+        {
+          "surface": "da",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "değişti",
+          "gloss": {
+            "fa": "تغییر کرد",
+            "en": "changed"
+          }
+        },
+        {
+          "surface": "mi?",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "agent",
+      "text": "İkramlar beş numaralı kapının yanındaki bekleme alanında, uçuş kapınız şu an değişmedi, ekrandan izleyin.",
+      "translation": {
+        "fa": "پذیرایی در محل انتظار کنار دروازهٔ پنج است؛ دروازهٔ پروازتان فعلاً عوض نشده؛ نمایشگر را دنبال کنید.",
+        "en": "Refreshments are in the waiting area beside gate five; your flight gate has not changed for now; watch the display."
+      },
+      "tokens": [
+        {
+          "surface": "İkramlar",
+          "gloss": {
+            "fa": "پذیرایی؛ خوراک و نوشیدنی",
+            "en": "refreshments"
+          }
+        },
+        {
+          "surface": "beş",
+          "gloss": {
+            "fa": "پنج",
+            "en": "five"
+          }
+        },
+        {
+          "surface": "numaralı",
+          "gloss": {
+            "fa": "به شمارهٔ؛ شماره‌دار",
+            "en": "numbered"
+          }
+        },
+        {
+          "surface": "kapının",
+          "gloss": {
+            "fa": "دروازهٔ؛ از دروازه",
+            "en": "of the gate"
+          }
+        },
+        {
+          "surface": "yanındaki",
+          "gloss": {
+            "fa": "کنارِ؛ که کنار است",
+            "en": "next to; alongside"
+          }
+        },
+        {
+          "surface": "bekleme",
+          "gloss": {
+            "fa": "انتظار",
+            "en": "waiting"
+          }
+        },
+        {
+          "surface": "alanında,",
+          "gloss": {
+            "fa": "در محل؛ در محوطه",
+            "en": "in the area"
+          }
+        },
+        {
+          "surface": "uçuş",
+          "gloss": {
+            "fa": "پرواز",
+            "en": "flight"
+          }
+        },
+        {
+          "surface": "kapınız",
+          "gloss": {
+            "fa": "دروازهٔ شما",
+            "en": "your gate"
+          }
+        },
+        {
+          "surface": "şu",
+          "gloss": {
+            "fa": "این؛ با an: اکنون",
+            "en": "this; with an: right now"
+          }
+        },
+        {
+          "surface": "an",
+          "gloss": {
+            "fa": "لحظه؛ با şu: اکنون",
+            "en": "moment; with şu: now"
+          }
+        },
+        {
+          "surface": "değişmedi,",
+          "gloss": {
+            "fa": "تغییر نکرد",
+            "en": "has not changed"
+          }
+        },
+        {
+          "surface": "ekrandan",
+          "gloss": {
+            "fa": "از نمایشگر",
+            "en": "on; from the display"
+          }
+        },
+        {
+          "surface": "izleyin.",
+          "gloss": {
+            "fa": "دنبال کنید؛ زیر نظر بگیرید",
+            "en": "follow; monitor (polite imperative)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "traveler",
+      "text": "Orada bekleyeceğim, duyuruları ve ekranı takip edeceğim.",
+      "translation": {
+        "fa": "آنجا منتظر می‌مانم؛ اطلاعیه‌ها و نمایشگر را دنبال می‌کنم.",
+        "en": "I will wait there and follow announcements and the display."
+      },
+      "tokens": [
+        {
+          "surface": "Orada",
+          "gloss": {
+            "fa": "آنجا",
+            "en": "there"
+          }
+        },
+        {
+          "surface": "bekleyeceğim,",
+          "gloss": {
+            "fa": "منتظر خواهم ماند",
+            "en": "I will wait"
+          }
+        },
+        {
+          "surface": "duyuruları",
+          "gloss": {
+            "fa": "اطلاعیه‌ها را",
+            "en": "the announcements (object)"
+          }
+        },
+        {
+          "surface": "ve",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "ekranı",
+          "gloss": {
+            "fa": "نمایشگر را",
+            "en": "the display (object)"
+          }
+        },
+        {
+          "surface": "takip",
+          "gloss": {
+            "fa": "دنبال‌کردن؛ با etmek",
+            "en": "following; monitoring (with etmek)"
+          }
+        },
+        {
+          "surface": "edeceğim.",
+          "gloss": {
+            "fa": "خواهم کرد؛ با takip: دنبال خواهم کرد",
+            "en": "I will do; with takip: I will monitor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "agent",
+      "text": "Yeni bilgi geldiğinde duyuru yapacağız, tahmini saat kesin kalkış garantisi değil.",
+      "translation": {
+        "fa": "وقتی خبر تازه رسید اعلام می‌کنیم؛ ساعت تخمینی تضمین حرکت قطعی نیست.",
+        "en": "We will announce new information; the estimated time is not a guaranteed departure."
+      },
+      "tokens": [
+        {
+          "surface": "Yeni",
+          "gloss": {
+            "fa": "جدید",
+            "en": "new"
+          }
+        },
+        {
+          "surface": "bilgi",
+          "gloss": {
+            "fa": "اطلاعات؛ خبر",
+            "en": "information; an update"
+          }
+        },
+        {
+          "surface": "geldiğinde",
+          "gloss": {
+            "fa": "وقتی برسد؛ دربارهٔ خبر",
+            "en": "when it arrives (of information)"
+          }
+        },
+        {
+          "surface": "duyuru",
+          "gloss": {
+            "fa": "اطلاعیه؛ با yapmak: اعلام‌کردن",
+            "en": "announcement (with yapmak)"
+          }
+        },
+        {
+          "surface": "yapacağız,",
+          "gloss": {
+            "fa": "خواهیم کرد؛ با duyuru: اعلام خواهیم کرد",
+            "en": "we will do; with duyuru: we will announce"
+          }
+        },
+        {
+          "surface": "tahmini",
+          "gloss": {
+            "fa": "تخمینی",
+            "en": "estimated"
+          }
+        },
+        {
+          "surface": "saat",
+          "gloss": {
+            "fa": "ساعت؛ زمان حرکت",
+            "en": "time of day (departure)"
+          }
+        },
+        {
+          "surface": "kesin",
+          "gloss": {
+            "fa": "قطعی",
+            "en": "final; definite"
+          }
+        },
+        {
+          "surface": "kalkış",
+          "gloss": {
+            "fa": "حرکت؛ برخاستن هواپیما",
+            "en": "departure; takeoff"
+          }
+        },
+        {
+          "surface": "garantisi",
+          "gloss": {
+            "fa": "تضمین؛ جزء ترکیب",
+            "en": "guarantee (compound form)"
+          }
+        },
+        {
+          "surface": "değil.",
+          "gloss": {
+            "fa": "نیست",
+            "en": "not"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "speakerId": "traveler",
+      "text": "Umarım hava düzelir ve yeni tahmini saatte kalkabiliriz.",
+      "translation": {
+        "fa": "امیدوارم هوا بهتر شود و بتوانیم در ساعت تخمینی جدید حرکت کنیم.",
+        "en": "I hope the weather improves and we can depart at the new estimated time."
+      },
+      "tokens": [
+        {
+          "surface": "Umarım",
+          "gloss": {
+            "fa": "امیدوارم",
+            "en": "I hope"
+          }
+        },
+        {
+          "surface": "hava",
+          "gloss": {
+            "fa": "هوا؛ وضعیت هوا",
+            "en": "weather"
+          }
+        },
+        {
+          "surface": "düzelir",
+          "gloss": {
+            "fa": "بهتر شود؛ بهتر می‌شود",
+            "en": "improves"
+          }
+        },
+        {
+          "surface": "ve",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "yeni",
+          "gloss": {
+            "fa": "جدید",
+            "en": "new"
+          }
+        },
+        {
+          "surface": "tahmini",
+          "gloss": {
+            "fa": "تخمینی",
+            "en": "estimated"
+          }
+        },
+        {
+          "surface": "saatte",
+          "gloss": {
+            "fa": "در ساعت؛ زمان حرکت",
+            "en": "at the time (departure)"
+          }
+        },
+        {
+          "surface": "kalkabiliriz.",
+          "gloss": {
+            "fa": "می‌توانیم حرکت کنیم",
+            "en": "we can depart"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "speakerId": "agent",
+      "text": "Biz de umuyoruz, şimdilik güncellemeleri takip edin, anlayışınız için teşekkürler.",
+      "translation": {
+        "fa": "ما هم امیدواریم؛ فعلاً خبرهای تازه را دنبال کنید؛ ممنون از درکتان.",
+        "en": "We hope so too; keep following updates for now; thank you for your understanding."
+      },
+      "tokens": [
+        {
+          "surface": "Biz",
+          "gloss": {
+            "fa": "ما",
+            "en": "we"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "umuyoruz,",
+          "gloss": {
+            "fa": "امیدواریم",
+            "en": "we hope"
+          }
+        },
+        {
+          "surface": "şimdilik",
+          "gloss": {
+            "fa": "فعلاً",
+            "en": "for now"
+          }
+        },
+        {
+          "surface": "güncellemeleri",
+          "gloss": {
+            "fa": "خبرهای تازه را",
+            "en": "the updates (object)"
+          }
+        },
+        {
+          "surface": "takip",
+          "gloss": {
+            "fa": "دنبال‌کردن؛ با etmek",
+            "en": "following; monitoring (with etmek)"
+          }
+        },
+        {
+          "surface": "edin,",
+          "gloss": {
+            "fa": "بکنید؛ با takip: دنبال کنید",
+            "en": "do; with takip: monitor"
+          }
+        },
+        {
+          "surface": "anlayışınız",
+          "gloss": {
+            "fa": "درک شما",
+            "en": "your understanding (polite)"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "teşekkürler.",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "uçuşum",
+        "pronunciation": {
+          "faReading": "اوچاوشاوم",
+          "ipa": "/utʃuʃum/"
+        },
+        "meaning": {
+          "fa": "پروازم",
+          "en": "my flight"
+        },
+        "example": {
+          "text": "Uçuşum gecikti, gecikme ne kadar olacak?",
+          "translation": {
+            "fa": "پروازم تأخیر دارد؛ تأخیر چقدر خواهد بود؟",
+            "en": "My flight is delayed; how long will the delay be?"
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "gecikti",
+        "pronunciation": {
+          "faReading": "گاِجایکتای",
+          "ipa": "/ɡedʒikti/"
+        },
+        "meaning": {
+          "fa": "تأخیر دارد؛ دیر شد",
+          "en": "is late; was delayed"
+        },
+        "example": {
+          "text": "Uçuşum gecikti, gecikme ne kadar olacak?",
+          "translation": {
+            "fa": "پروازم تأخیر دارد؛ تأخیر چقدر خواهد بود؟",
+            "en": "My flight is delayed; how long will the delay be?"
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "gecikme",
+        "pronunciation": {
+          "faReading": "گاِجایکماِ",
+          "ipa": "/ɡedʒikme/"
+        },
+        "meaning": {
+          "fa": "تأخیر",
+          "en": "delay"
+        },
+        "example": {
+          "text": "Uçuşum gecikti, gecikme ne kadar olacak?",
+          "translation": {
+            "fa": "پروازم تأخیر دارد؛ تأخیر چقدر خواهد بود؟",
+            "en": "My flight is delayed; how long will the delay be?"
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "ne",
+        "pronunciation": {
+          "faReading": "نِ",
+          "ipa": "/ne/"
+        },
+        "meaning": {
+          "fa": "چه",
+          "en": "what"
+        },
+        "example": {
+          "text": "Uçuşum gecikti, gecikme ne kadar olacak?",
+          "translation": {
+            "fa": "پروازم تأخیر دارد؛ تأخیر چقدر خواهد بود؟",
+            "en": "My flight is delayed; how long will the delay be?"
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "kadar",
+        "pronunciation": {
+          "faReading": "کادار",
+          "ipa": "/kadaɾ/"
+        },
+        "meaning": {
+          "fa": "تا؛ در ne kadar: چقدر",
+          "en": "up to; with ne: how much or how long"
+        },
+        "example": {
+          "text": "Uçuşum gecikti, gecikme ne kadar olacak?",
+          "translation": {
+            "fa": "پروازم تأخیر دارد؛ تأخیر چقدر خواهد بود؟",
+            "en": "My flight is delayed; how long will the delay be?"
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "olacak",
+        "pronunciation": {
+          "faReading": "اُلاجاک",
+          "ipa": "/oladʒak/"
+        },
+        "meaning": {
+          "fa": "خواهد بود",
+          "en": "will be"
+        },
+        "example": {
+          "text": "Uçuşum gecikti, gecikme ne kadar olacak?",
+          "translation": {
+            "fa": "پروازم تأخیر دارد؛ تأخیر چقدر خواهد بود؟",
+            "en": "My flight is delayed; how long will the delay be?"
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "üzgünüm",
+        "pronunciation": {
+          "faReading": "وْزگوْنوْم",
+          "ipa": "/yzɡynym/"
+        },
+        "meaning": {
+          "fa": "متأسفم",
+          "en": "I am sorry"
+        },
+        "example": {
+          "text": "Üzgünüm, hava koşulları nedeniyle şu an iki saatlik gecikme bildiriliyor.",
+          "translation": {
+            "fa": "متأسفم؛ به‌علت شرایط هوا فعلاً دو ساعت تأخیر اعلام شده.",
+            "en": "I am sorry; a two-hour delay due to weather is currently reported."
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "hava",
+        "pronunciation": {
+          "faReading": "هاوا",
+          "ipa": "/hava/"
+        },
+        "meaning": {
+          "fa": "هوا؛ وضعیت هوا",
+          "en": "weather"
+        },
+        "example": {
+          "text": "Üzgünüm, hava koşulları nedeniyle şu an iki saatlik gecikme bildiriliyor.",
+          "translation": {
+            "fa": "متأسفم؛ به‌علت شرایط هوا فعلاً دو ساعت تأخیر اعلام شده.",
+            "en": "I am sorry; a two-hour delay due to weather is currently reported."
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "koşulları",
+        "pronunciation": {
+          "faReading": "کُشوللاراِ",
+          "ipa": "/koʃullaɾɯ/"
+        },
+        "meaning": {
+          "fa": "شرایط؛ جزء ترکیب اسمی",
+          "en": "conditions (compound form)"
+        },
+        "example": {
+          "text": "Üzgünüm, hava koşulları nedeniyle şu an iki saatlik gecikme bildiriliyor.",
+          "translation": {
+            "fa": "متأسفم؛ به‌علت شرایط هوا فعلاً دو ساعت تأخیر اعلام شده.",
+            "en": "I am sorry; a two-hour delay due to weather is currently reported."
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "nedeniyle",
+        "pronunciation": {
+          "faReading": "ناِداِناییلاِ",
+          "ipa": "/nedenijle/"
+        },
+        "meaning": {
+          "fa": "به‌علت",
+          "en": "because of; due to"
+        },
+        "example": {
+          "text": "Üzgünüm, hava koşulları nedeniyle şu an iki saatlik gecikme bildiriliyor.",
+          "translation": {
+            "fa": "متأسفم؛ به‌علت شرایط هوا فعلاً دو ساعت تأخیر اعلام شده.",
+            "en": "I am sorry; a two-hour delay due to weather is currently reported."
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "şu",
+        "pronunciation": {
+          "faReading": "شو",
+          "ipa": "/ʃu/"
+        },
+        "meaning": {
+          "fa": "این؛ با an: اکنون",
+          "en": "this; with an: right now"
+        },
+        "example": {
+          "text": "Üzgünüm, hava koşulları nedeniyle şu an iki saatlik gecikme bildiriliyor.",
+          "translation": {
+            "fa": "متأسفم؛ به‌علت شرایط هوا فعلاً دو ساعت تأخیر اعلام شده.",
+            "en": "I am sorry; a two-hour delay due to weather is currently reported."
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "an",
+        "pronunciation": {
+          "faReading": "آن",
+          "ipa": "/an/"
+        },
+        "meaning": {
+          "fa": "لحظه؛ با şu: اکنون",
+          "en": "moment; with şu: now"
+        },
+        "example": {
+          "text": "Üzgünüm, hava koşulları nedeniyle şu an iki saatlik gecikme bildiriliyor.",
+          "translation": {
+            "fa": "متأسفم؛ به‌علت شرایط هوا فعلاً دو ساعت تأخیر اعلام شده.",
+            "en": "I am sorry; a two-hour delay due to weather is currently reported."
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "iki",
+        "pronunciation": {
+          "faReading": "یکی",
+          "ipa": "/iki/"
+        },
+        "meaning": {
+          "fa": "دو",
+          "en": "two"
+        },
+        "example": {
+          "text": "Üzgünüm, hava koşulları nedeniyle şu an iki saatlik gecikme bildiriliyor.",
+          "translation": {
+            "fa": "متأسفم؛ به‌علت شرایط هوا فعلاً دو ساعت تأخیر اعلام شده.",
+            "en": "I am sorry; a two-hour delay due to weather is currently reported."
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "saatlik",
+        "pronunciation": {
+          "faReading": "سآآتلایک",
+          "ipa": "/saatlik/"
+        },
+        "meaning": {
+          "fa": "ساعته؛ در مدت تأخیر",
+          "en": "hour-long (of a delay)"
+        },
+        "example": {
+          "text": "Üzgünüm, hava koşulları nedeniyle şu an iki saatlik gecikme bildiriliyor.",
+          "translation": {
+            "fa": "متأسفم؛ به‌علت شرایط هوا فعلاً دو ساعت تأخیر اعلام شده.",
+            "en": "I am sorry; a two-hour delay due to weather is currently reported."
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "bildiriliyor",
+        "pronunciation": {
+          "faReading": "بایلدایرایلاییاُر",
+          "ipa": "/bildiɾilijoɾ/"
+        },
+        "meaning": {
+          "fa": "اعلام می‌شود",
+          "en": "is being reported"
+        },
+        "example": {
+          "text": "Üzgünüm, hava koşulları nedeniyle şu an iki saatlik gecikme bildiriliyor.",
+          "translation": {
+            "fa": "متأسفم؛ به‌علت شرایط هوا فعلاً دو ساعت تأخیر اعلام شده.",
+            "en": "I am sorry; a two-hour delay due to weather is currently reported."
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "kalkış",
+        "pronunciation": {
+          "faReading": "کآلکاِش",
+          "ipa": "/kalkɯʃ/"
+        },
+        "meaning": {
+          "fa": "حرکت؛ برخاستن هواپیما",
+          "en": "departure; takeoff"
+        },
+        "example": {
+          "text": "Kalkış saati tekrar değişebilir mi?",
+          "translation": {
+            "fa": "ساعت حرکت ممکن است دوباره تغییر کند؟",
+            "en": "Could the departure time change again?"
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "saati",
+        "pronunciation": {
+          "faReading": "سآآتای",
+          "ipa": "/saati/"
+        },
+        "meaning": {
+          "fa": "ساعت؛ زمان در ترکیب",
+          "en": "time (compound form)"
+        },
+        "example": {
+          "text": "Kalkış saati tekrar değişebilir mi?",
+          "translation": {
+            "fa": "ساعت حرکت ممکن است دوباره تغییر کند؟",
+            "en": "Could the departure time change again?"
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "tekrar",
+        "pronunciation": {
+          "faReading": "تِکرار",
+          "ipa": "/tekɾaɾ/"
+        },
+        "meaning": {
+          "fa": "دوباره",
+          "en": "again"
+        },
+        "example": {
+          "text": "Kalkış saati tekrar değişebilir mi?",
+          "translation": {
+            "fa": "ساعت حرکت ممکن است دوباره تغییر کند؟",
+            "en": "Could the departure time change again?"
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "değişebilir",
+        "pronunciation": {
+          "faReading": "دِژیشِبیلیر",
+          "ipa": "/deʒiʃebiliɾ/"
+        },
+        "meaning": {
+          "fa": "می‌تواند متفاوت باشد",
+          "en": "may vary"
+        },
+        "example": {
+          "text": "Kalkış saati tekrar değişebilir mi?",
+          "translation": {
+            "fa": "ساعت حرکت ممکن است دوباره تغییر کند؟",
+            "en": "Could the departure time change again?"
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "mi",
+        "pronunciation": {
+          "faReading": "می",
+          "ipa": "/mi/"
+        },
+        "meaning": {
+          "fa": "آیا؛ جزء پرسشی",
+          "en": "question particle"
+        },
+        "example": {
+          "text": "Kalkış saati tekrar değişebilir mi?",
+          "translation": {
+            "fa": "ساعت حرکت ممکن است دوباره تغییر کند؟",
+            "en": "Could the departure time change again?"
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "evet",
+        "pronunciation": {
+          "faReading": "اِوِت",
+          "ipa": "/evet/"
+        },
+        "meaning": {
+          "fa": "بله",
+          "en": "yes"
+        },
+        "example": {
+          "text": "Evet, yeni tahmini kalkış saati akşam sekiz, değişiklikleri duyuracağız.",
+          "translation": {
+            "fa": "بله؛ ساعت جدید تخمینی حرکت هشت شب است؛ تغییرات را اعلام می‌کنیم.",
+            "en": "Yes; the new estimated departure is eight in the evening; we will announce changes."
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "yeni",
+        "pronunciation": {
+          "faReading": "یِنی",
+          "ipa": "/jeni/"
+        },
+        "meaning": {
+          "fa": "جدید",
+          "en": "new"
+        },
+        "example": {
+          "text": "Evet, yeni tahmini kalkış saati akşam sekiz, değişiklikleri duyuracağız.",
+          "translation": {
+            "fa": "بله؛ ساعت جدید تخمینی حرکت هشت شب است؛ تغییرات را اعلام می‌کنیم.",
+            "en": "Yes; the new estimated departure is eight in the evening; we will announce changes."
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "tahmini",
+        "pronunciation": {
+          "faReading": "تآهماینای",
+          "ipa": "/tahmini/"
+        },
+        "meaning": {
+          "fa": "تخمینی",
+          "en": "estimated"
+        },
+        "example": {
+          "text": "Evet, yeni tahmini kalkış saati akşam sekiz, değişiklikleri duyuracağız.",
+          "translation": {
+            "fa": "بله؛ ساعت جدید تخمینی حرکت هشت شب است؛ تغییرات را اعلام می‌کنیم.",
+            "en": "Yes; the new estimated departure is eight in the evening; we will announce changes."
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "akşam",
+        "pronunciation": {
+          "faReading": "اکشام",
+          "ipa": "/akʃam/"
+        },
+        "meaning": {
+          "fa": "عصر؛ در her akşam: هر شب",
+          "en": "evening"
+        },
+        "example": {
+          "text": "Evet, yeni tahmini kalkış saati akşam sekiz, değişiklikleri duyuracağız.",
+          "translation": {
+            "fa": "بله؛ ساعت جدید تخمینی حرکت هشت شب است؛ تغییرات را اعلام می‌کنیم.",
+            "en": "Yes; the new estimated departure is eight in the evening; we will announce changes."
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "sekiz",
+        "pronunciation": {
+          "faReading": "سِکیز",
+          "ipa": "/sekiz/"
+        },
+        "meaning": {
+          "fa": "هشت",
+          "en": "eight"
+        },
+        "example": {
+          "text": "Evet, yeni tahmini kalkış saati akşam sekiz, değişiklikleri duyuracağız.",
+          "translation": {
+            "fa": "بله؛ ساعت جدید تخمینی حرکت هشت شب است؛ تغییرات را اعلام می‌کنیم.",
+            "en": "Yes; the new estimated departure is eight in the evening; we will announce changes."
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "değişiklikleri",
+        "pronunciation": {
+          "faReading": "دِژیشیکلیکلِری",
+          "ipa": "/deʒiʃiklikleɾi/"
+        },
+        "meaning": {
+          "fa": "تغییرها را",
+          "en": "the changes (object)"
+        },
+        "example": {
+          "text": "Evet, yeni tahmini kalkış saati akşam sekiz, değişiklikleri duyuracağız.",
+          "translation": {
+            "fa": "بله؛ ساعت جدید تخمینی حرکت هشت شب است؛ تغییرات را اعلام می‌کنیم.",
+            "en": "Yes; the new estimated departure is eight in the evening; we will announce changes."
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "duyuracağız",
+        "pronunciation": {
+          "faReading": "داویاورآجآاِز",
+          "ipa": "/dujuɾadʒaɯz/"
+        },
+        "meaning": {
+          "fa": "اعلام خواهیم کرد",
+          "en": "we will announce"
+        },
+        "example": {
+          "text": "Evet, yeni tahmini kalkış saati akşam sekiz, değişiklikleri duyuracağız.",
+          "translation": {
+            "fa": "بله؛ ساعت جدید تخمینی حرکت هشت شب است؛ تغییرات را اعلام می‌کنیم.",
+            "en": "Yes; the new estimated departure is eight in the evening; we will announce changes."
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "bekleyen",
+        "pronunciation": {
+          "faReading": "باِکلاِیاِن",
+          "ipa": "/beklejen/"
+        },
+        "meaning": {
+          "fa": "منتظر؛ در انتظار",
+          "en": "waiting (modifier)"
+        },
+        "example": {
+          "text": "Bekleyen yolcular için yiyecek veya içecek var mı?",
+          "translation": {
+            "fa": "برای مسافران منتظر غذا یا نوشیدنی هست؟",
+            "en": "Is there food or drink for waiting passengers?"
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "yolcular",
+        "pronunciation": {
+          "faReading": "یاُلجاولآر",
+          "ipa": "/joldʒulaɾ/"
+        },
+        "meaning": {
+          "fa": "مسافران",
+          "en": "passengers"
+        },
+        "example": {
+          "text": "Bekleyen yolcular için yiyecek veya içecek var mı?",
+          "translation": {
+            "fa": "برای مسافران منتظر غذا یا نوشیدنی هست؟",
+            "en": "Is there food or drink for waiting passengers?"
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "için",
+        "pronunciation": {
+          "faReading": "یچین",
+          "ipa": "/itʃin/"
+        },
+        "meaning": {
+          "fa": "برای؛ به‌خاطر",
+          "en": "for; because of"
+        },
+        "example": {
+          "text": "Bekleyen yolcular için yiyecek veya içecek var mı?",
+          "translation": {
+            "fa": "برای مسافران منتظر غذا یا نوشیدنی هست؟",
+            "en": "Is there food or drink for waiting passengers?"
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "yiyecek",
+        "pronunciation": {
+          "faReading": "یییِجِک",
+          "ipa": "/jijedʒek/"
+        },
+        "meaning": {
+          "fa": "خوراک؛ غذا",
+          "en": "food"
+        },
+        "example": {
+          "text": "Bekleyen yolcular için yiyecek veya içecek var mı?",
+          "translation": {
+            "fa": "برای مسافران منتظر غذا یا نوشیدنی هست؟",
+            "en": "Is there food or drink for waiting passengers?"
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "veya",
+        "pronunciation": {
+          "faReading": "وِیا",
+          "ipa": "/veja/"
+        },
+        "meaning": {
+          "fa": "یا",
+          "en": "or"
+        },
+        "example": {
+          "text": "Bekleyen yolcular için yiyecek veya içecek var mı?",
+          "translation": {
+            "fa": "برای مسافران منتظر غذا یا نوشیدنی هست؟",
+            "en": "Is there food or drink for waiting passengers?"
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "içecek",
+        "pronunciation": {
+          "faReading": "یچِجِک",
+          "ipa": "/itʃedʒek/"
+        },
+        "meaning": {
+          "fa": "نوشیدنی",
+          "en": "drink"
+        },
+        "example": {
+          "text": "Bekleyen yolcular için yiyecek veya içecek var mı?",
+          "translation": {
+            "fa": "برای مسافران منتظر غذا یا نوشیدنی هست؟",
+            "en": "Is there food or drink for waiting passengers?"
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "var",
+        "pronunciation": {
+          "faReading": "وار",
+          "ipa": "/vaɾ/"
+        },
+        "meaning": {
+          "fa": "هست؛ وجود دارد",
+          "en": "there is; have"
+        },
+        "example": {
+          "text": "Bekleyen yolcular için yiyecek veya içecek var mı?",
+          "translation": {
+            "fa": "برای مسافران منتظر غذا یا نوشیدنی هست؟",
+            "en": "Is there food or drink for waiting passengers?"
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "mı",
+        "pronunciation": {
+          "faReading": "ماِ",
+          "ipa": "/mɯ/"
+        },
+        "meaning": {
+          "fa": "آیا؛ جزء پرسشی",
+          "en": "question particle"
+        },
+        "example": {
+          "text": "Bekleyen yolcular için yiyecek veya içecek var mı?",
+          "translation": {
+            "fa": "برای مسافران منتظر غذا یا نوشیدنی هست؟",
+            "en": "Is there food or drink for waiting passengers?"
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "bu",
+        "pronunciation": {
+          "faReading": "بو",
+          "ipa": "/bu/"
+        },
+        "meaning": {
+          "fa": "این",
+          "en": "this"
+        },
+        "example": {
+          "text": "Bu gecikme için havayolu hafif yiyecek ve içecek sağlıyor.",
+          "translation": {
+            "fa": "برای این تأخیر شرکت هواپیمایی خوراک سبک و نوشیدنی فراهم می‌کند.",
+            "en": "For this delay the airline is providing light food and drinks."
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "havayolu",
+        "pronunciation": {
+          "faReading": "هآوآیاُلاو",
+          "ipa": "/havajolu/"
+        },
+        "meaning": {
+          "fa": "شرکت هواپیمایی",
+          "en": "airline"
+        },
+        "example": {
+          "text": "Bu gecikme için havayolu hafif yiyecek ve içecek sağlıyor.",
+          "translation": {
+            "fa": "برای این تأخیر شرکت هواپیمایی خوراک سبک و نوشیدنی فراهم می‌کند.",
+            "en": "For this delay the airline is providing light food and drinks."
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "hafif",
+        "pronunciation": {
+          "faReading": "هافیف",
+          "ipa": "/hafif/"
+        },
+        "meaning": {
+          "fa": "سبک؛ دربارهٔ خوراک",
+          "en": "light (of food)"
+        },
+        "example": {
+          "text": "Bu gecikme için havayolu hafif yiyecek ve içecek sağlıyor.",
+          "translation": {
+            "fa": "برای این تأخیر شرکت هواپیمایی خوراک سبک و نوشیدنی فراهم می‌کند.",
+            "en": "For this delay the airline is providing light food and drinks."
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "ve",
+        "pronunciation": {
+          "faReading": "وِ",
+          "ipa": "/ve/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "and"
+        },
+        "example": {
+          "text": "Bu gecikme için havayolu hafif yiyecek ve içecek sağlıyor.",
+          "translation": {
+            "fa": "برای این تأخیر شرکت هواپیمایی خوراک سبک و نوشیدنی فراهم می‌کند.",
+            "en": "For this delay the airline is providing light food and drinks."
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "sağlıyor",
+        "pronunciation": {
+          "faReading": "سآلاِیاُر",
+          "ipa": "/saːlɯjoɾ/"
+        },
+        "meaning": {
+          "fa": "فراهم می‌کند",
+          "en": "is providing"
+        },
+        "example": {
+          "text": "Bu gecikme için havayolu hafif yiyecek ve içecek sağlıyor.",
+          "translation": {
+            "fa": "برای این تأخیر شرکت هواپیمایی خوراک سبک و نوشیدنی فراهم می‌کند.",
+            "en": "For this delay the airline is providing light food and drinks."
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "nereden",
+        "pronunciation": {
+          "faReading": "نِرِدِن",
+          "ipa": "/neɾeden/"
+        },
+        "meaning": {
+          "fa": "از کجا",
+          "en": "from where"
+        },
+        "example": {
+          "text": "Nereden alabilirim, uçuş kapısı da değişti mi?",
+          "translation": {
+            "fa": "از کجا بگیرم؛ دروازهٔ پرواز هم تغییر کرده؟",
+            "en": "Where can I get them, and has the flight gate changed too?"
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "alabilirim",
+        "pronunciation": {
+          "faReading": "الابیلیریم",
+          "ipa": "/alabiliɾim/"
+        },
+        "meaning": {
+          "fa": "می‌توانم بگیرم",
+          "en": "I can get"
+        },
+        "example": {
+          "text": "Nereden alabilirim, uçuş kapısı da değişti mi?",
+          "translation": {
+            "fa": "از کجا بگیرم؛ دروازهٔ پرواز هم تغییر کرده؟",
+            "en": "Where can I get them, and has the flight gate changed too?"
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "uçuş",
+        "pronunciation": {
+          "faReading": "اوچاوش",
+          "ipa": "/utʃuʃ/"
+        },
+        "meaning": {
+          "fa": "پرواز",
+          "en": "flight"
+        },
+        "example": {
+          "text": "Nereden alabilirim, uçuş kapısı da değişti mi?",
+          "translation": {
+            "fa": "از کجا بگیرم؛ دروازهٔ پرواز هم تغییر کرده؟",
+            "en": "Where can I get them, and has the flight gate changed too?"
+          }
+        }
+      },
+      {
+        "id": "w044",
+        "text": "kapısı",
+        "pronunciation": {
+          "faReading": "کآپاِساِ",
+          "ipa": "/kapɯsɯ/"
+        },
+        "meaning": {
+          "fa": "دروازه؛ جزء ترکیب",
+          "en": "gate (compound form)"
+        },
+        "example": {
+          "text": "Nereden alabilirim, uçuş kapısı da değişti mi?",
+          "translation": {
+            "fa": "از کجا بگیرم؛ دروازهٔ پرواز هم تغییر کرده؟",
+            "en": "Where can I get them, and has the flight gate changed too?"
+          }
+        }
+      },
+      {
+        "id": "w045",
+        "text": "da",
+        "pronunciation": {
+          "faReading": "دا",
+          "ipa": "/da/"
+        },
+        "meaning": {
+          "fa": "هم؛ نیز",
+          "en": "also; too"
+        },
+        "example": {
+          "text": "Nereden alabilirim, uçuş kapısı da değişti mi?",
+          "translation": {
+            "fa": "از کجا بگیرم؛ دروازهٔ پرواز هم تغییر کرده؟",
+            "en": "Where can I get them, and has the flight gate changed too?"
+          }
+        }
+      },
+      {
+        "id": "w046",
+        "text": "değişti",
+        "pronunciation": {
+          "faReading": "دِژیشتی",
+          "ipa": "/deʒiʃti/"
+        },
+        "meaning": {
+          "fa": "تغییر کرد",
+          "en": "changed"
+        },
+        "example": {
+          "text": "Nereden alabilirim, uçuş kapısı da değişti mi?",
+          "translation": {
+            "fa": "از کجا بگیرم؛ دروازهٔ پرواز هم تغییر کرده؟",
+            "en": "Where can I get them, and has the flight gate changed too?"
+          }
+        }
+      },
+      {
+        "id": "w047",
+        "text": "ikramlar",
+        "pronunciation": {
+          "faReading": "ایکرآملآر",
+          "ipa": "/ikɾamlaɾ/"
+        },
+        "meaning": {
+          "fa": "پذیرایی؛ خوراک و نوشیدنی",
+          "en": "refreshments"
+        },
+        "example": {
+          "text": "İkramlar beş numaralı kapının yanındaki bekleme alanında, uçuş kapınız şu an değişmedi, ekrandan izleyin.",
+          "translation": {
+            "fa": "پذیرایی در محل انتظار کنار دروازهٔ پنج است؛ دروازهٔ پروازتان فعلاً عوض نشده؛ نمایشگر را دنبال کنید.",
+            "en": "Refreshments are in the waiting area beside gate five; your flight gate has not changed for now; watch the display."
+          }
+        }
+      },
+      {
+        "id": "w048",
+        "text": "beş",
+        "pronunciation": {
+          "faReading": "بِش",
+          "ipa": "/beʃ/"
+        },
+        "meaning": {
+          "fa": "پنج",
+          "en": "five"
+        },
+        "example": {
+          "text": "İkramlar beş numaralı kapının yanındaki bekleme alanında, uçuş kapınız şu an değişmedi, ekrandan izleyin.",
+          "translation": {
+            "fa": "پذیرایی در محل انتظار کنار دروازهٔ پنج است؛ دروازهٔ پروازتان فعلاً عوض نشده؛ نمایشگر را دنبال کنید.",
+            "en": "Refreshments are in the waiting area beside gate five; your flight gate has not changed for now; watch the display."
+          }
+        }
+      },
+      {
+        "id": "w049",
+        "text": "numaralı",
+        "pronunciation": {
+          "faReading": "نومارالاِ",
+          "ipa": "/numaɾalɯ/"
+        },
+        "meaning": {
+          "fa": "به شمارهٔ؛ شماره‌دار",
+          "en": "numbered"
+        },
+        "example": {
+          "text": "İkramlar beş numaralı kapının yanındaki bekleme alanında, uçuş kapınız şu an değişmedi, ekrandan izleyin.",
+          "translation": {
+            "fa": "پذیرایی در محل انتظار کنار دروازهٔ پنج است؛ دروازهٔ پروازتان فعلاً عوض نشده؛ نمایشگر را دنبال کنید.",
+            "en": "Refreshments are in the waiting area beside gate five; your flight gate has not changed for now; watch the display."
+          }
+        }
+      },
+      {
+        "id": "w050",
+        "text": "kapının",
+        "pronunciation": {
+          "faReading": "کآپاِناِن",
+          "ipa": "/kapɯnɯn/"
+        },
+        "meaning": {
+          "fa": "دروازهٔ؛ از دروازه",
+          "en": "of the gate"
+        },
+        "example": {
+          "text": "İkramlar beş numaralı kapının yanındaki bekleme alanında, uçuş kapınız şu an değişmedi, ekrandan izleyin.",
+          "translation": {
+            "fa": "پذیرایی در محل انتظار کنار دروازهٔ پنج است؛ دروازهٔ پروازتان فعلاً عوض نشده؛ نمایشگر را دنبال کنید.",
+            "en": "Refreshments are in the waiting area beside gate five; your flight gate has not changed for now; watch the display."
+          }
+        }
+      },
+      {
+        "id": "w051",
+        "text": "yanındaki",
+        "pronunciation": {
+          "faReading": "یاناِنداکی",
+          "ipa": "/janɯndaki/"
+        },
+        "meaning": {
+          "fa": "کنارِ؛ که کنار است",
+          "en": "next to; alongside"
+        },
+        "example": {
+          "text": "İkramlar beş numaralı kapının yanındaki bekleme alanında, uçuş kapınız şu an değişmedi, ekrandan izleyin.",
+          "translation": {
+            "fa": "پذیرایی در محل انتظار کنار دروازهٔ پنج است؛ دروازهٔ پروازتان فعلاً عوض نشده؛ نمایشگر را دنبال کنید.",
+            "en": "Refreshments are in the waiting area beside gate five; your flight gate has not changed for now; watch the display."
+          }
+        }
+      },
+      {
+        "id": "w052",
+        "text": "bekleme",
+        "pronunciation": {
+          "faReading": "بِکلِمِ",
+          "ipa": "/bekleme/"
+        },
+        "meaning": {
+          "fa": "انتظار",
+          "en": "waiting"
+        },
+        "example": {
+          "text": "İkramlar beş numaralı kapının yanındaki bekleme alanında, uçuş kapınız şu an değişmedi, ekrandan izleyin.",
+          "translation": {
+            "fa": "پذیرایی در محل انتظار کنار دروازهٔ پنج است؛ دروازهٔ پروازتان فعلاً عوض نشده؛ نمایشگر را دنبال کنید.",
+            "en": "Refreshments are in the waiting area beside gate five; your flight gate has not changed for now; watch the display."
+          }
+        }
+      },
+      {
+        "id": "w053",
+        "text": "alanında",
+        "pronunciation": {
+          "faReading": "الاناِندا",
+          "ipa": "/alanɯnda/"
+        },
+        "meaning": {
+          "fa": "در محل؛ در محوطه",
+          "en": "in the area"
+        },
+        "example": {
+          "text": "İkramlar beş numaralı kapının yanındaki bekleme alanında, uçuş kapınız şu an değişmedi, ekrandan izleyin.",
+          "translation": {
+            "fa": "پذیرایی در محل انتظار کنار دروازهٔ پنج است؛ دروازهٔ پروازتان فعلاً عوض نشده؛ نمایشگر را دنبال کنید.",
+            "en": "Refreshments are in the waiting area beside gate five; your flight gate has not changed for now; watch the display."
+          }
+        }
+      },
+      {
+        "id": "w054",
+        "text": "kapınız",
+        "pronunciation": {
+          "faReading": "کآپاِناِز",
+          "ipa": "/kapɯnɯz/"
+        },
+        "meaning": {
+          "fa": "دروازهٔ شما",
+          "en": "your gate"
+        },
+        "example": {
+          "text": "İkramlar beş numaralı kapının yanındaki bekleme alanında, uçuş kapınız şu an değişmedi, ekrandan izleyin.",
+          "translation": {
+            "fa": "پذیرایی در محل انتظار کنار دروازهٔ پنج است؛ دروازهٔ پروازتان فعلاً عوض نشده؛ نمایشگر را دنبال کنید.",
+            "en": "Refreshments are in the waiting area beside gate five; your flight gate has not changed for now; watch the display."
+          }
+        }
+      },
+      {
+        "id": "w055",
+        "text": "değişmedi",
+        "pronunciation": {
+          "faReading": "دِژیشمِدی",
+          "ipa": "/deʒiʃmedi/"
+        },
+        "meaning": {
+          "fa": "تغییر نکرد",
+          "en": "has not changed"
+        },
+        "example": {
+          "text": "İkramlar beş numaralı kapının yanındaki bekleme alanında, uçuş kapınız şu an değişmedi, ekrandan izleyin.",
+          "translation": {
+            "fa": "پذیرایی در محل انتظار کنار دروازهٔ پنج است؛ دروازهٔ پروازتان فعلاً عوض نشده؛ نمایشگر را دنبال کنید.",
+            "en": "Refreshments are in the waiting area beside gate five; your flight gate has not changed for now; watch the display."
+          }
+        }
+      },
+      {
+        "id": "w056",
+        "text": "ekrandan",
+        "pronunciation": {
+          "faReading": "اِکرآندآن",
+          "ipa": "/ekɾandan/"
+        },
+        "meaning": {
+          "fa": "از نمایشگر",
+          "en": "on; from the display"
+        },
+        "example": {
+          "text": "İkramlar beş numaralı kapının yanındaki bekleme alanında, uçuş kapınız şu an değişmedi, ekrandan izleyin.",
+          "translation": {
+            "fa": "پذیرایی در محل انتظار کنار دروازهٔ پنج است؛ دروازهٔ پروازتان فعلاً عوض نشده؛ نمایشگر را دنبال کنید.",
+            "en": "Refreshments are in the waiting area beside gate five; your flight gate has not changed for now; watch the display."
+          }
+        }
+      },
+      {
+        "id": "w057",
+        "text": "izleyin",
+        "pronunciation": {
+          "faReading": "ایزلاِیاین",
+          "ipa": "/izlejin/"
+        },
+        "meaning": {
+          "fa": "دنبال کنید؛ زیر نظر بگیرید",
+          "en": "follow; monitor (polite imperative)"
+        },
+        "example": {
+          "text": "İkramlar beş numaralı kapının yanındaki bekleme alanında, uçuş kapınız şu an değişmedi, ekrandan izleyin.",
+          "translation": {
+            "fa": "پذیرایی در محل انتظار کنار دروازهٔ پنج است؛ دروازهٔ پروازتان فعلاً عوض نشده؛ نمایشگر را دنبال کنید.",
+            "en": "Refreshments are in the waiting area beside gate five; your flight gate has not changed for now; watch the display."
+          }
+        }
+      },
+      {
+        "id": "w058",
+        "text": "orada",
+        "pronunciation": {
+          "faReading": "اُرادا",
+          "ipa": "/oɾada/"
+        },
+        "meaning": {
+          "fa": "آنجا",
+          "en": "there"
+        },
+        "example": {
+          "text": "Orada bekleyeceğim, duyuruları ve ekranı takip edeceğim.",
+          "translation": {
+            "fa": "آنجا منتظر می‌مانم؛ اطلاعیه‌ها و نمایشگر را دنبال می‌کنم.",
+            "en": "I will wait there and follow announcements and the display."
+          }
+        }
+      },
+      {
+        "id": "w059",
+        "text": "bekleyeceğim",
+        "pronunciation": {
+          "faReading": "بِکلِیِجِژیم",
+          "ipa": "/beklejedʒeʒim/"
+        },
+        "meaning": {
+          "fa": "منتظر خواهم ماند",
+          "en": "I will wait"
+        },
+        "example": {
+          "text": "Orada bekleyeceğim, duyuruları ve ekranı takip edeceğim.",
+          "translation": {
+            "fa": "آنجا منتظر می‌مانم؛ اطلاعیه‌ها و نمایشگر را دنبال می‌کنم.",
+            "en": "I will wait there and follow announcements and the display."
+          }
+        }
+      },
+      {
+        "id": "w060",
+        "text": "duyuruları",
+        "pronunciation": {
+          "faReading": "داویاوراولآراِ",
+          "ipa": "/dujuɾulaɾɯ/"
+        },
+        "meaning": {
+          "fa": "اطلاعیه‌ها را",
+          "en": "the announcements (object)"
+        },
+        "example": {
+          "text": "Orada bekleyeceğim, duyuruları ve ekranı takip edeceğim.",
+          "translation": {
+            "fa": "آنجا منتظر می‌مانم؛ اطلاعیه‌ها و نمایشگر را دنبال می‌کنم.",
+            "en": "I will wait there and follow announcements and the display."
+          }
+        }
+      },
+      {
+        "id": "w061",
+        "text": "ekranı",
+        "pronunciation": {
+          "faReading": "اِکرآناِ",
+          "ipa": "/ekɾanɯ/"
+        },
+        "meaning": {
+          "fa": "نمایشگر را",
+          "en": "the display (object)"
+        },
+        "example": {
+          "text": "Orada bekleyeceğim, duyuruları ve ekranı takip edeceğim.",
+          "translation": {
+            "fa": "آنجا منتظر می‌مانم؛ اطلاعیه‌ها و نمایشگر را دنبال می‌کنم.",
+            "en": "I will wait there and follow announcements and the display."
+          }
+        }
+      },
+      {
+        "id": "w062",
+        "text": "takip",
+        "pronunciation": {
+          "faReading": "تاکیپ",
+          "ipa": "/takip/"
+        },
+        "meaning": {
+          "fa": "دنبال‌کردن؛ با etmek",
+          "en": "following; monitoring (with etmek)"
+        },
+        "example": {
+          "text": "Orada bekleyeceğim, duyuruları ve ekranı takip edeceğim.",
+          "translation": {
+            "fa": "آنجا منتظر می‌مانم؛ اطلاعیه‌ها و نمایشگر را دنبال می‌کنم.",
+            "en": "I will wait there and follow announcements and the display."
+          }
+        }
+      },
+      {
+        "id": "w063",
+        "text": "edeceğim",
+        "pronunciation": {
+          "faReading": "اِدِجِژیم",
+          "ipa": "/ededʒeʒim/"
+        },
+        "meaning": {
+          "fa": "خواهم کرد؛ با takip: دنبال خواهم کرد",
+          "en": "I will do; with takip: I will monitor"
+        },
+        "example": {
+          "text": "Orada bekleyeceğim, duyuruları ve ekranı takip edeceğim.",
+          "translation": {
+            "fa": "آنجا منتظر می‌مانم؛ اطلاعیه‌ها و نمایشگر را دنبال می‌کنم.",
+            "en": "I will wait there and follow announcements and the display."
+          }
+        }
+      },
+      {
+        "id": "w064",
+        "text": "bilgi",
+        "pronunciation": {
+          "faReading": "بیلگی",
+          "ipa": "/bilɡi/"
+        },
+        "meaning": {
+          "fa": "اطلاعات؛ خبر",
+          "en": "information; an update"
+        },
+        "example": {
+          "text": "Yeni bilgi geldiğinde duyuru yapacağız, tahmini saat kesin kalkış garantisi değil.",
+          "translation": {
+            "fa": "وقتی خبر تازه رسید اعلام می‌کنیم؛ ساعت تخمینی تضمین حرکت قطعی نیست.",
+            "en": "We will announce new information; the estimated time is not a guaranteed departure."
+          }
+        }
+      },
+      {
+        "id": "w065",
+        "text": "geldiğinde",
+        "pronunciation": {
+          "faReading": "گِلدی:ندِ",
+          "ipa": "/ɡeldiːnde/"
+        },
+        "meaning": {
+          "fa": "وقتی برسد؛ دربارهٔ خبر",
+          "en": "when it arrives (of information)"
+        },
+        "example": {
+          "text": "Yeni bilgi geldiğinde duyuru yapacağız, tahmini saat kesin kalkış garantisi değil.",
+          "translation": {
+            "fa": "وقتی خبر تازه رسید اعلام می‌کنیم؛ ساعت تخمینی تضمین حرکت قطعی نیست.",
+            "en": "We will announce new information; the estimated time is not a guaranteed departure."
+          }
+        }
+      },
+      {
+        "id": "w066",
+        "text": "duyuru",
+        "pronunciation": {
+          "faReading": "داویاوراو",
+          "ipa": "/dujuɾu/"
+        },
+        "meaning": {
+          "fa": "اطلاعیه؛ با yapmak: اعلام‌کردن",
+          "en": "announcement (with yapmak)"
+        },
+        "example": {
+          "text": "Yeni bilgi geldiğinde duyuru yapacağız, tahmini saat kesin kalkış garantisi değil.",
+          "translation": {
+            "fa": "وقتی خبر تازه رسید اعلام می‌کنیم؛ ساعت تخمینی تضمین حرکت قطعی نیست.",
+            "en": "We will announce new information; the estimated time is not a guaranteed departure."
+          }
+        }
+      },
+      {
+        "id": "w067",
+        "text": "yapacağız",
+        "pronunciation": {
+          "faReading": "یآپآجآاِز",
+          "ipa": "/japadʒaɯz/"
+        },
+        "meaning": {
+          "fa": "خواهیم کرد؛ با duyuru: اعلام خواهیم کرد",
+          "en": "we will do; with duyuru: we will announce"
+        },
+        "example": {
+          "text": "Yeni bilgi geldiğinde duyuru yapacağız, tahmini saat kesin kalkış garantisi değil.",
+          "translation": {
+            "fa": "وقتی خبر تازه رسید اعلام می‌کنیم؛ ساعت تخمینی تضمین حرکت قطعی نیست.",
+            "en": "We will announce new information; the estimated time is not a guaranteed departure."
+          }
+        }
+      },
+      {
+        "id": "w068",
+        "text": "saat",
+        "pronunciation": {
+          "faReading": "ساآت",
+          "ipa": "/saːt/"
+        },
+        "meaning": {
+          "fa": "ساعت؛ زمان حرکت",
+          "en": "time of day (departure)"
+        },
+        "example": {
+          "text": "Yeni bilgi geldiğinde duyuru yapacağız, tahmini saat kesin kalkış garantisi değil.",
+          "translation": {
+            "fa": "وقتی خبر تازه رسید اعلام می‌کنیم؛ ساعت تخمینی تضمین حرکت قطعی نیست.",
+            "en": "We will announce new information; the estimated time is not a guaranteed departure."
+          }
+        }
+      },
+      {
+        "id": "w069",
+        "text": "kesin",
+        "pronunciation": {
+          "faReading": "کِسین",
+          "ipa": "/kesin/"
+        },
+        "meaning": {
+          "fa": "قطعی",
+          "en": "final; definite"
+        },
+        "example": {
+          "text": "Yeni bilgi geldiğinde duyuru yapacağız, tahmini saat kesin kalkış garantisi değil.",
+          "translation": {
+            "fa": "وقتی خبر تازه رسید اعلام می‌کنیم؛ ساعت تخمینی تضمین حرکت قطعی نیست.",
+            "en": "We will announce new information; the estimated time is not a guaranteed departure."
+          }
+        }
+      },
+      {
+        "id": "w070",
+        "text": "garantisi",
+        "pronunciation": {
+          "faReading": "گآرآنتایسای",
+          "ipa": "/ɡaɾantisi/"
+        },
+        "meaning": {
+          "fa": "تضمین؛ جزء ترکیب",
+          "en": "guarantee (compound form)"
+        },
+        "example": {
+          "text": "Yeni bilgi geldiğinde duyuru yapacağız, tahmini saat kesin kalkış garantisi değil.",
+          "translation": {
+            "fa": "وقتی خبر تازه رسید اعلام می‌کنیم؛ ساعت تخمینی تضمین حرکت قطعی نیست.",
+            "en": "We will announce new information; the estimated time is not a guaranteed departure."
+          }
+        }
+      },
+      {
+        "id": "w071",
+        "text": "değil",
+        "pronunciation": {
+          "faReading": "دِییل",
+          "ipa": "/dejil/"
+        },
+        "meaning": {
+          "fa": "نیست",
+          "en": "not"
+        },
+        "example": {
+          "text": "Yeni bilgi geldiğinde duyuru yapacağız, tahmini saat kesin kalkış garantisi değil.",
+          "translation": {
+            "fa": "وقتی خبر تازه رسید اعلام می‌کنیم؛ ساعت تخمینی تضمین حرکت قطعی نیست.",
+            "en": "We will announce new information; the estimated time is not a guaranteed departure."
+          }
+        }
+      },
+      {
+        "id": "w072",
+        "text": "umarım",
+        "pronunciation": {
+          "faReading": "وماراِم",
+          "ipa": "/umaɾɯm/"
+        },
+        "meaning": {
+          "fa": "امیدوارم",
+          "en": "I hope"
+        },
+        "example": {
+          "text": "Umarım hava düzelir ve yeni tahmini saatte kalkabiliriz.",
+          "translation": {
+            "fa": "امیدوارم هوا بهتر شود و بتوانیم در ساعت تخمینی جدید حرکت کنیم.",
+            "en": "I hope the weather improves and we can depart at the new estimated time."
+          }
+        }
+      },
+      {
+        "id": "w073",
+        "text": "düzelir",
+        "pronunciation": {
+          "faReading": "دوْزاِلایر",
+          "ipa": "/dyzeliɾ/"
+        },
+        "meaning": {
+          "fa": "بهتر شود؛ بهتر می‌شود",
+          "en": "improves"
+        },
+        "example": {
+          "text": "Umarım hava düzelir ve yeni tahmini saatte kalkabiliriz.",
+          "translation": {
+            "fa": "امیدوارم هوا بهتر شود و بتوانیم در ساعت تخمینی جدید حرکت کنیم.",
+            "en": "I hope the weather improves and we can depart at the new estimated time."
+          }
+        }
+      },
+      {
+        "id": "w074",
+        "text": "saatte",
+        "pronunciation": {
+          "faReading": "ساآت‌تِ",
+          "ipa": "/saːtte/"
+        },
+        "meaning": {
+          "fa": "در ساعت؛ زمان حرکت",
+          "en": "at the time (departure)"
+        },
+        "example": {
+          "text": "Umarım hava düzelir ve yeni tahmini saatte kalkabiliriz.",
+          "translation": {
+            "fa": "امیدوارم هوا بهتر شود و بتوانیم در ساعت تخمینی جدید حرکت کنیم.",
+            "en": "I hope the weather improves and we can depart at the new estimated time."
+          }
+        }
+      },
+      {
+        "id": "w075",
+        "text": "kalkabiliriz",
+        "pronunciation": {
+          "faReading": "کآلکآبایلایرایز",
+          "ipa": "/kalkabiliɾiz/"
+        },
+        "meaning": {
+          "fa": "می‌توانیم حرکت کنیم",
+          "en": "we can depart"
+        },
+        "example": {
+          "text": "Umarım hava düzelir ve yeni tahmini saatte kalkabiliriz.",
+          "translation": {
+            "fa": "امیدوارم هوا بهتر شود و بتوانیم در ساعت تخمینی جدید حرکت کنیم.",
+            "en": "I hope the weather improves and we can depart at the new estimated time."
+          }
+        }
+      },
+      {
+        "id": "w076",
+        "text": "biz",
+        "pronunciation": {
+          "faReading": "بیز",
+          "ipa": "/biz/"
+        },
+        "meaning": {
+          "fa": "ما",
+          "en": "we"
+        },
+        "example": {
+          "text": "Biz de umuyoruz, şimdilik güncellemeleri takip edin, anlayışınız için teşekkürler.",
+          "translation": {
+            "fa": "ما هم امیدواریم؛ فعلاً خبرهای تازه را دنبال کنید؛ ممنون از درکتان.",
+            "en": "We hope so too; keep following updates for now; thank you for your understanding."
+          }
+        }
+      },
+      {
+        "id": "w077",
+        "text": "de",
+        "pronunciation": {
+          "faReading": "دِ",
+          "ipa": "/de/"
+        },
+        "meaning": {
+          "fa": "هم؛ نیز",
+          "en": "also; too"
+        },
+        "example": {
+          "text": "Biz de umuyoruz, şimdilik güncellemeleri takip edin, anlayışınız için teşekkürler.",
+          "translation": {
+            "fa": "ما هم امیدواریم؛ فعلاً خبرهای تازه را دنبال کنید؛ ممنون از درکتان.",
+            "en": "We hope so too; keep following updates for now; thank you for your understanding."
+          }
+        }
+      },
+      {
+        "id": "w078",
+        "text": "umuyoruz",
+        "pronunciation": {
+          "faReading": "اوماویاُراوز",
+          "ipa": "/umujoɾuz/"
+        },
+        "meaning": {
+          "fa": "امیدواریم",
+          "en": "we hope"
+        },
+        "example": {
+          "text": "Biz de umuyoruz, şimdilik güncellemeleri takip edin, anlayışınız için teşekkürler.",
+          "translation": {
+            "fa": "ما هم امیدواریم؛ فعلاً خبرهای تازه را دنبال کنید؛ ممنون از درکتان.",
+            "en": "We hope so too; keep following updates for now; thank you for your understanding."
+          }
+        }
+      },
+      {
+        "id": "w079",
+        "text": "şimdilik",
+        "pronunciation": {
+          "faReading": "شایمدایلایک",
+          "ipa": "/ʃimdilik/"
+        },
+        "meaning": {
+          "fa": "فعلاً",
+          "en": "for now"
+        },
+        "example": {
+          "text": "Biz de umuyoruz, şimdilik güncellemeleri takip edin, anlayışınız için teşekkürler.",
+          "translation": {
+            "fa": "ما هم امیدواریم؛ فعلاً خبرهای تازه را دنبال کنید؛ ممنون از درکتان.",
+            "en": "We hope so too; keep following updates for now; thank you for your understanding."
+          }
+        }
+      },
+      {
+        "id": "w080",
+        "text": "güncellemeleri",
+        "pronunciation": {
+          "faReading": "گوْنجاِللاِماِلاِرای",
+          "ipa": "/ɡyndʒellemeleɾi/"
+        },
+        "meaning": {
+          "fa": "خبرهای تازه را",
+          "en": "the updates (object)"
+        },
+        "example": {
+          "text": "Biz de umuyoruz, şimdilik güncellemeleri takip edin, anlayışınız için teşekkürler.",
+          "translation": {
+            "fa": "ما هم امیدواریم؛ فعلاً خبرهای تازه را دنبال کنید؛ ممنون از درکتان.",
+            "en": "We hope so too; keep following updates for now; thank you for your understanding."
+          }
+        }
+      },
+      {
+        "id": "w081",
+        "text": "edin",
+        "pronunciation": {
+          "faReading": "اِدین",
+          "ipa": "/edin/"
+        },
+        "meaning": {
+          "fa": "بکنید؛ با takip: دنبال کنید",
+          "en": "do; with takip: monitor"
+        },
+        "example": {
+          "text": "Biz de umuyoruz, şimdilik güncellemeleri takip edin, anlayışınız için teşekkürler.",
+          "translation": {
+            "fa": "ما هم امیدواریم؛ فعلاً خبرهای تازه را دنبال کنید؛ ممنون از درکتان.",
+            "en": "We hope so too; keep following updates for now; thank you for your understanding."
+          }
+        }
+      },
+      {
+        "id": "w082",
+        "text": "anlayışınız",
+        "pronunciation": {
+          "faReading": "آنلآیاِشاِناِز",
+          "ipa": "/anlajɯʃɯnɯz/"
+        },
+        "meaning": {
+          "fa": "درک شما",
+          "en": "your understanding (polite)"
+        },
+        "example": {
+          "text": "Biz de umuyoruz, şimdilik güncellemeleri takip edin, anlayışınız için teşekkürler.",
+          "translation": {
+            "fa": "ما هم امیدواریم؛ فعلاً خبرهای تازه را دنبال کنید؛ ممنون از درکتان.",
+            "en": "We hope so too; keep following updates for now; thank you for your understanding."
+          }
+        }
+      },
+      {
+        "id": "w083",
+        "text": "teşekkürler",
+        "pronunciation": {
+          "faReading": "تِشِکّوْرلِر",
+          "ipa": "/teʃekkyɾleɾ/"
+        },
+        "meaning": {
+          "fa": "ممنون",
+          "en": "thanks"
+        },
+        "example": {
+          "text": "Biz de umuyoruz, şimdilik güncellemeleri takip edin, anlayışınız için teşekkürler.",
+          "translation": {
+            "fa": "ما هم امیدواریم؛ فعلاً خبرهای تازه را دنبال کنید؛ ممنون از درکتان.",
+            "en": "We hope so too; keep following updates for now; thank you for your understanding."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "ساخت: به‌علت شرایط هوا",
+          "en": "Form: Because of weather conditions"
+        },
+        "explanation": {
+          "fa": "nedeniyle علت گزارش‌شده را بیان می‌کند؛ iki saatlik مدت تأخیر اعلامی است.",
+          "en": "nedeniyle gives the reported cause; iki saatlik is the reported delay duration."
+        },
+        "example": {
+          "text": "Üzgünüm, hava koşulları nedeniyle şu an iki saatlik gecikme bildiriliyor.",
+          "translation": {
+            "fa": "متأسفم؛ به‌علت شرایط هوا فعلاً دو ساعت تأخیر اعلام شده.",
+            "en": "I am sorry; a two-hour delay due to weather is currently reported."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: compound noun + nedeniyle",
+          "en": "Pattern for this use: compound noun + nedeniyle"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "hava koşulları nedeniyle"
+                },
+                {
+                  "text": "compound noun + nedeniyle"
+                },
+                {
+                  "fa": "به‌علت شرایط هوا",
+                  "en": "Because of weather conditions"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "ساخت: ساعت جدید تخمینی حرکت هشت شب است",
+          "en": "Form: The new estimated departure time is eight in the evening"
+        },
+        "explanation": {
+          "fa": "tahmini یعنی تخمینی؛ ساعت جدید تضمین قطعی حرکت نیست و ممکن است تغییر کند.",
+          "en": "tahmini means estimated; the new time is not guaranteed and may change."
+        },
+        "example": {
+          "text": "Evet, yeni tahmini kalkış saati akşam sekiz, değişiklikleri duyuracağız.",
+          "translation": {
+            "fa": "بله؛ ساعت جدید تخمینی حرکت هشت شب است؛ تغییرات را اعلام می‌کنیم.",
+            "en": "Yes; the new estimated departure is eight in the evening; we will announce changes."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: compound noun; nominal predicate",
+          "en": "Pattern for this use: compound noun; nominal predicate"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "yeni tahmini kalkış saati akşam sekiz"
+                },
+                {
+                  "text": "compound noun; nominal predicate"
+                },
+                {
+                  "fa": "ساعت جدید تخمینی حرکت هشت شب است",
+                  "en": "The new estimated departure time is eight in the evening"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "ساخت: شرکت هواپیمایی برای این تأخیر",
+          "en": "Form: The airline for this delay"
+        },
+        "explanation": {
+          "fa": "için دامنهٔ خدمت را به همین وضعیت محدود می‌کند؛ حق خدمات همهٔ سفرها از آن نتیجه نمی‌شود.",
+          "en": "için scopes the service to this situation; it does not establish entitlements on all trips."
+        },
+        "example": {
+          "text": "Bu gecikme için havayolu hafif yiyecek ve içecek sağlıyor.",
+          "translation": {
+            "fa": "برای این تأخیر شرکت هواپیمایی خوراک سبک و نوشیدنی فراهم می‌کند.",
+            "en": "For this delay the airline is providing light food and drinks."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: scope + için; airline subject",
+          "en": "Pattern for this use: scope + için; airline subject"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Bu gecikme için havayolu"
+                },
+                {
+                  "text": "scope + için; airline subject"
+                },
+                {
+                  "fa": "شرکت هواپیمایی برای این تأخیر",
+                  "en": "The airline for this delay"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "ساخت: در محل انتظار کنار دروازهٔ پنج",
+          "en": "Form: In the waiting area beside gate five"
+        },
+        "explanation": {
+          "fa": "این محل پذیرایی است؛ شمارهٔ دروازهٔ پرواز مسافر مشخص نشده و فقط فعلاً بدون تغییر است.",
+          "en": "This locates refreshments; the traveler's flight-gate number is not stated, only unchanged for now."
+        },
+        "example": {
+          "text": "İkramlar beş numaralı kapının yanındaki bekleme alanında, uçuş kapınız şu an değişmedi, ekrandan izleyin.",
+          "translation": {
+            "fa": "پذیرایی در محل انتظار کنار دروازهٔ پنج است؛ دروازهٔ پروازتان فعلاً عوض نشده؛ نمایشگر را دنبال کنید.",
+            "en": "Refreshments are in the waiting area beside gate five; your flight gate has not changed for now; watch the display."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: genitive; locative + -ki; compound locative",
+          "en": "Pattern for this use: genitive; locative + -ki; compound locative"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "beş numaralı kapının yanındaki bekleme alanında"
+                },
+                {
+                  "text": "genitive; locative + -ki; compound locative"
+                },
+                {
+                  "fa": "در محل انتظار کنار دروازهٔ پنج",
+                  "en": "In the waiting area beside gate five"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "ساخت: وقتی خبر تازه رسید اعلام می‌کنیم",
+          "en": "Form: We will announce when new information arrives"
+        },
+        "explanation": {
+          "fa": "geldiğinde زمان اطلاع‌رسانی را وابسته به دریافت خبر می‌کند؛ تضمین پایان تأخیر نیست.",
+          "en": "geldiğinde makes announcement timing depend on new information; it does not guarantee the end of the delay."
+        },
+        "example": {
+          "text": "Yeni bilgi geldiğinde duyuru yapacağız, tahmini saat kesin kalkış garantisi değil.",
+          "translation": {
+            "fa": "وقتی خبر تازه رسید اعلام می‌کنیم؛ ساعت تخمینی تضمین حرکت قطعی نیست.",
+            "en": "We will announce new information; the estimated time is not a guaranteed departure."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: verb + -DIğIndA; future",
+          "en": "Pattern for this use: verb + -DIğIndA; future"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Yeni bilgi geldiğinde duyuru yapacağız"
+                },
+                {
+                  "text": "verb + -DIğIndA; future"
+                },
+                {
+                  "fa": "وقتی خبر تازه رسید اعلام می‌کنیم",
+                  "en": "We will announce when new information arrives"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g06",
+        "title": {
+          "fa": "ساخت: امیدوارم هوا بهتر شود",
+          "en": "Form: I hope the weather improves"
+        },
+        "explanation": {
+          "fa": "umarım امید است، نه پیش‌بینی قطعی هوا؛ پرواز هنوز انجام نشده است.",
+          "en": "umarım expresses hope, not a definite weather forecast; the flight has not yet departed."
+        },
+        "example": {
+          "text": "Umarım hava düzelir ve yeni tahmini saatte kalkabiliriz.",
+          "translation": {
+            "fa": "امیدوارم هوا بهتر شود و بتوانیم در ساعت تخمینی جدید حرکت کنیم.",
+            "en": "I hope the weather improves and we can depart at the new estimated time."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: umarım + aorist",
+          "en": "Pattern for this use: umarım + aorist"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Umarım hava düzelir"
+                },
+                {
+                  "text": "umarım + aorist"
+                },
+                {
+                  "fa": "امیدوارم هوا بهتر شود",
+                  "en": "I hope the weather improves"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "hava koşulları nedeniyle",
+        "pronunciation": {
+          "faReading": "هاوا کُشوللاراِ ناِداِناییلاِ",
+          "ipa": "/hava koʃullaɾɯ nedenijle/"
+        },
+        "meaning": {
+          "fa": "به‌علت شرایط هوا",
+          "en": "Because of weather conditions"
+        },
+        "context": {
+          "fa": "nedeniyle علت گزارش‌شده را بیان می‌کند؛ iki saatlik مدت تأخیر اعلامی است.",
+          "en": "nedeniyle gives the reported cause; iki saatlik is the reported delay duration."
+        },
+        "example": {
+          "text": "Üzgünüm, hava koşulları nedeniyle şu an iki saatlik gecikme bildiriliyor.",
+          "translation": {
+            "fa": "متأسفم؛ به‌علت شرایط هوا فعلاً دو ساعت تأخیر اعلام شده.",
+            "en": "I am sorry; a two-hour delay due to weather is currently reported."
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "yeni tahmini kalkış saati akşam sekiz",
+        "pronunciation": {
+          "faReading": "یِنی تآهماینای کآلکاِش سآآتای اکشام سِکیز",
+          "ipa": "/jeni tahmini kalkɯʃ saati akʃam sekiz/"
+        },
+        "meaning": {
+          "fa": "ساعت جدید تخمینی حرکت هشت شب است",
+          "en": "The new estimated departure time is eight in the evening"
+        },
+        "context": {
+          "fa": "tahmini یعنی تخمینی؛ ساعت جدید تضمین قطعی حرکت نیست و ممکن است تغییر کند.",
+          "en": "tahmini means estimated; the new time is not guaranteed and may change."
+        },
+        "example": {
+          "text": "Evet, yeni tahmini kalkış saati akşam sekiz, değişiklikleri duyuracağız.",
+          "translation": {
+            "fa": "بله؛ ساعت جدید تخمینی حرکت هشت شب است؛ تغییرات را اعلام می‌کنیم.",
+            "en": "Yes; the new estimated departure is eight in the evening; we will announce changes."
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "Bu gecikme için havayolu",
+        "pronunciation": {
+          "faReading": "بو گاِجایکماِ یچین هآوآیاُلاو",
+          "ipa": "/bu ɡedʒikme itʃin havajolu/"
+        },
+        "meaning": {
+          "fa": "شرکت هواپیمایی برای این تأخیر",
+          "en": "The airline for this delay"
+        },
+        "context": {
+          "fa": "için دامنهٔ خدمت را به همین وضعیت محدود می‌کند؛ حق خدمات همهٔ سفرها از آن نتیجه نمی‌شود.",
+          "en": "için scopes the service to this situation; it does not establish entitlements on all trips."
+        },
+        "example": {
+          "text": "Bu gecikme için havayolu hafif yiyecek ve içecek sağlıyor.",
+          "translation": {
+            "fa": "برای این تأخیر شرکت هواپیمایی خوراک سبک و نوشیدنی فراهم می‌کند.",
+            "en": "For this delay the airline is providing light food and drinks."
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "beş numaralı kapının yanındaki bekleme alanında",
+        "pronunciation": {
+          "faReading": "بِش نومارالاِ کآپاِناِن یاناِنداکی بِکلِمِ الاناِندا",
+          "ipa": "/beʃ numaɾalɯ kapɯnɯn janɯndaki bekleme alanɯnda/"
+        },
+        "meaning": {
+          "fa": "در محل انتظار کنار دروازهٔ پنج",
+          "en": "In the waiting area beside gate five"
+        },
+        "context": {
+          "fa": "این محل پذیرایی است؛ شمارهٔ دروازهٔ پرواز مسافر مشخص نشده و فقط فعلاً بدون تغییر است.",
+          "en": "This locates refreshments; the traveler's flight-gate number is not stated, only unchanged for now."
+        },
+        "example": {
+          "text": "İkramlar beş numaralı kapının yanındaki bekleme alanında, uçuş kapınız şu an değişmedi, ekrandan izleyin.",
+          "translation": {
+            "fa": "پذیرایی در محل انتظار کنار دروازهٔ پنج است؛ دروازهٔ پروازتان فعلاً عوض نشده؛ نمایشگر را دنبال کنید.",
+            "en": "Refreshments are in the waiting area beside gate five; your flight gate has not changed for now; watch the display."
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "Yeni bilgi geldiğinde duyuru yapacağız",
+        "pronunciation": {
+          "faReading": "یِنی بیلگی گِلدی:ندِ داویاوراو یآپآجآاِز",
+          "ipa": "/jeni bilɡi ɡeldiːnde dujuɾu japadʒaɯz/"
+        },
+        "meaning": {
+          "fa": "وقتی خبر تازه رسید اعلام می‌کنیم",
+          "en": "We will announce when new information arrives"
+        },
+        "context": {
+          "fa": "geldiğinde زمان اطلاع‌رسانی را وابسته به دریافت خبر می‌کند؛ تضمین پایان تأخیر نیست.",
+          "en": "geldiğinde makes announcement timing depend on new information; it does not guarantee the end of the delay."
+        },
+        "example": {
+          "text": "Yeni bilgi geldiğinde duyuru yapacağız, tahmini saat kesin kalkış garantisi değil.",
+          "translation": {
+            "fa": "وقتی خبر تازه رسید اعلام می‌کنیم؛ ساعت تخمینی تضمین حرکت قطعی نیست.",
+            "en": "We will announce new information; the estimated time is not a guaranteed departure."
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "Umarım hava düzelir",
+        "pronunciation": {
+          "faReading": "وماراِم هاوا دوْزاِلایر",
+          "ipa": "/umaɾɯm hava dyzeliɾ/"
+        },
+        "meaning": {
+          "fa": "امیدوارم هوا بهتر شود",
+          "en": "I hope the weather improves"
+        },
+        "context": {
+          "fa": "umarım امید است، نه پیش‌بینی قطعی هوا؛ پرواز هنوز انجام نشده است.",
+          "en": "umarım expresses hope, not a definite weather forecast; the flight has not yet departed."
+        },
+        "example": {
+          "text": "Umarım hava düzelir ve yeni tahmini saatte kalkabiliriz.",
+          "translation": {
+            "fa": "امیدوارم هوا بهتر شود و بتوانیم در ساعت تخمینی جدید حرکت کنیم.",
+            "en": "I hope the weather improves and we can depart at the new estimated time."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "وضعیت پرواز در پایان چیست؟",
+          "en": "What is the flight status at the end?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "قطعاً ساعت هشت حرکت کرده",
+              "en": "Definitely departed at eight"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "لغو شده و مسافر هتل رفته",
+              "en": "Cancelled and traveler at hotel"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "با تأخیر هوایی؛ ساعت تخمینی هشت شب، بدون گزارش حرکت",
+              "en": "Weather-delayed; estimated eight in the evening, no departure reported"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "امید به بهبود و ساعت تخمینی، گزارش پرواز انجام‌شده نیست.",
+          "en": "Hope of improvement and an estimate do not report a completed departure."
+        },
+        "evidenceTurnIds": [
+          "t01",
+          "t02",
+          "t04",
+          "t10",
+          "t11",
+          "t12"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "تأخیر و ساعت جدید چطور بیان می‌شوند؟",
+          "en": "How are the delay and new time expressed?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "فعلاً دو ساعت به‌علت هوا؛ هشت شب تخمینی و قابل تغییر",
+              "en": "Currently two hours due to weather; estimated eight p.m., subject to change"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "دو ساعت به‌علت ترافیک مسافر؛ هشت صبح قطعی",
+              "en": "Two hours due to traveler traffic; definite eight a.m."
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "نیم ساعت بدون علت",
+              "en": "Half an hour without a cause"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "گزارش فعلی با تضمین زمان نهایی فرق دارد.",
+          "en": "The current report differs from a guaranteed final time."
+        },
+        "evidenceTurnIds": [
+          "t02",
+          "t03",
+          "t04"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "پذیرایی کجاست و شامل چیست؟",
+          "en": "Where are refreshments and what is provided?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "هتل رایگان برای همهٔ مسافران جهان",
+              "en": "Free hotel for every traveler worldwide"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "خوراک سبک و نوشیدنی کنار دروازهٔ پنج برای همین تأخیر",
+              "en": "Light food and drinks beside gate five for this delay"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "فقط در هواپیما پس از حرکت",
+              "en": "Only on board after departure"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "پذیرایی همین وضعیت و محل انتظار مشخص شده‌اند.",
+          "en": "The service is scoped to this delay and the waiting area is located."
+        },
+        "evidenceTurnIds": [
+          "t05",
+          "t06",
+          "t07",
+          "t08"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "دربارهٔ دروازهٔ خود مسافر چه می‌دانیم؟",
+          "en": "What do we know about the traveler's own flight gate?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "قطعاً دروازهٔ پنج است",
+              "en": "Definitely gate five"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "برای همیشه دروازهٔ هشت است",
+              "en": "Gate eight forever"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "فعلاً عوض نشده؛ شماره‌اش گفته نشده",
+              "en": "Unchanged for now; its number is not stated"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "پنج محل پذیرایی است؛ آن را نباید شمارهٔ قطعی پرواز دانست.",
+          "en": "Five locates refreshments and must not be assumed to be the flight gate."
+        },
+        "evidenceTurnIds": [
+          "t07",
+          "t08",
+          "t09"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "مسافر چه چیزی را دنبال می‌کند؟",
+          "en": "What will the traveler monitor?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "اطلاعیه‌ها و نمایشگر؛ بهبود هوا فقط امید است",
+              "en": "Announcements and display; weather improvement is only hoped for"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "فقط ساعت قدیمی بدون خبرها",
+              "en": "Only the old time without updates"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "پیام قطعی پایان همهٔ تأخیرها",
+              "en": "A guarantee ending all delays"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "برنامهٔ پیگیری صریح است و umarım امید را بیان می‌کند.",
+          "en": "The monitoring plan is explicit and umarım expresses hope."
+        },
+        "evidenceTurnIds": [
+          "t08",
+          "t09",
+          "t10",
+          "t11",
+          "t12"
+        ]
+      }
+    ]
+  }
+}

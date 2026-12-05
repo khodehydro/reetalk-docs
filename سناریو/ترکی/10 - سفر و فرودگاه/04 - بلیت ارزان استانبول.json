@@ -1,0 +1,3436 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "tr-t10-s04",
+  "categoryId": "travel-and-airport",
+  "targetLanguage": "tr",
+  "locale": "tr-TR",
+  "level": "A2",
+  "title": {
+    "fa": "بلیت ارزان استانبول",
+    "en": "A Cheap Ticket to Istanbul"
+  },
+  "objective": {
+    "fa": "ساعت شب، مدت پرواز، قیمت و بار را مقایسه و انتخاب را از پرداخت و صدور جدا کن.",
+    "en": "Compare evening departure, duration, price, and baggage; distinguish choice, payment, and issuance."
+  },
+  "speakers": [
+    {
+      "id": "reza",
+      "name": "Reza",
+      "gender": "man"
+    },
+    {
+      "id": "agent",
+      "name": "Agent",
+      "gender": "woman"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "reza",
+      "text": "İstanbul'a ucuz bir uçak bileti arıyorum, öneriniz var mı?",
+      "translation": {
+        "fa": "دنبال بلیت ارزان هواپیما به استانبولم؛ پیشنهادی دارید؟",
+        "en": "I am looking for a cheap flight to Istanbul; do you have a suggestion?"
+      },
+      "tokens": [
+        {
+          "surface": "İstanbul'a",
+          "gloss": {
+            "fa": "به استانبول",
+            "en": "to Istanbul"
+          }
+        },
+        {
+          "surface": "ucuz",
+          "gloss": {
+            "fa": "ارزان",
+            "en": "cheap; inexpensive"
+          }
+        },
+        {
+          "surface": "bir",
+          "gloss": {
+            "fa": "یک",
+            "en": "a; one"
+          }
+        },
+        {
+          "surface": "uçak",
+          "gloss": {
+            "fa": "هواپیما",
+            "en": "aircraft"
+          }
+        },
+        {
+          "surface": "bileti",
+          "gloss": {
+            "fa": "بلیت؛ جزء ترکیب بلیت هواپیما",
+            "en": "ticket (compound form with uçak)"
+          }
+        },
+        {
+          "surface": "arıyorum,",
+          "gloss": {
+            "fa": "دنبال می‌گردم؛ جست‌وجو می‌کنم",
+            "en": "I am looking for"
+          }
+        },
+        {
+          "surface": "öneriniz",
+          "gloss": {
+            "fa": "پیشنهاد شما",
+            "en": "your suggestion"
+          }
+        },
+        {
+          "surface": "var",
+          "gloss": {
+            "fa": "هست؛ وجود دارد",
+            "en": "there is; have"
+          }
+        },
+        {
+          "surface": "mı?",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "agent",
+      "text": "Tarihleriniz esnekse farklı günleri karşılaştırabiliriz, fiyatlar değişebilir.",
+      "translation": {
+        "fa": "اگر تاریخ‌هایتان انعطاف‌پذیر است می‌توانیم روزهای مختلف را مقایسه کنیم؛ قیمت‌ها ممکن است تغییر کنند.",
+        "en": "If your dates are flexible, we can compare different days; prices can vary."
+      },
+      "tokens": [
+        {
+          "surface": "Tarihleriniz",
+          "gloss": {
+            "fa": "تاریخ‌های شما",
+            "en": "your dates"
+          }
+        },
+        {
+          "surface": "esnekse",
+          "gloss": {
+            "fa": "اگر منعطف است",
+            "en": "if flexible"
+          }
+        },
+        {
+          "surface": "farklı",
+          "gloss": {
+            "fa": "متفاوت",
+            "en": "different"
+          }
+        },
+        {
+          "surface": "günleri",
+          "gloss": {
+            "fa": "روزها را",
+            "en": "the days (object)"
+          }
+        },
+        {
+          "surface": "karşılaştırabiliriz,",
+          "gloss": {
+            "fa": "می‌توانیم مقایسه کنیم",
+            "en": "we can compare"
+          }
+        },
+        {
+          "surface": "fiyatlar",
+          "gloss": {
+            "fa": "قیمت‌ها",
+            "en": "prices"
+          }
+        },
+        {
+          "surface": "değişebilir.",
+          "gloss": {
+            "fa": "می‌تواند متفاوت باشد",
+            "en": "may vary"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "reza",
+      "text": "Salı günü seyahat edebilirim, o gün için uygun bir seçenek var mı?",
+      "translation": {
+        "fa": "سه‌شنبه می‌توانم سفر کنم؛ برای آن روز گزینهٔ مناسبی هست؟",
+        "en": "I can travel on Tuesday; is there a suitable option that day?"
+      },
+      "tokens": [
+        {
+          "surface": "Salı",
+          "gloss": {
+            "fa": "سه‌شنبه",
+            "en": "Tuesday"
+          }
+        },
+        {
+          "surface": "günü",
+          "gloss": {
+            "fa": "روزِ؛ در روز اسباب‌کشی",
+            "en": "day of"
+          }
+        },
+        {
+          "surface": "seyahat",
+          "gloss": {
+            "fa": "سفر",
+            "en": "travel"
+          }
+        },
+        {
+          "surface": "edebilirim,",
+          "gloss": {
+            "fa": "می‌توانم بکنم؛ با seyahat: می‌توانم سفر کنم",
+            "en": "I can do; with seyahat: I can travel"
+          }
+        },
+        {
+          "surface": "o",
+          "gloss": {
+            "fa": "آن؛ در o zaman: پس",
+            "en": "that; with zaman: then"
+          }
+        },
+        {
+          "surface": "gün",
+          "gloss": {
+            "fa": "روز",
+            "en": "day"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "uygun",
+          "gloss": {
+            "fa": "مناسب",
+            "en": "suitable"
+          }
+        },
+        {
+          "surface": "bir",
+          "gloss": {
+            "fa": "یک",
+            "en": "a; one"
+          }
+        },
+        {
+          "surface": "seçenek",
+          "gloss": {
+            "fa": "گزینه",
+            "en": "option"
+          }
+        },
+        {
+          "surface": "var",
+          "gloss": {
+            "fa": "هست؛ وجود دارد",
+            "en": "there is; have"
+          }
+        },
+        {
+          "surface": "mı?",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "agent",
+      "text": "Salı akşamı bir uçuş var, şu an baktığımız hafta sonu seçeneğinden daha ucuz.",
+      "translation": {
+        "fa": "سه‌شنبه‌شب پروازی هست؛ فعلاً از گزینهٔ آخر هفته‌ای که می‌بینیم ارزان‌تر است.",
+        "en": "There is a Tuesday-evening flight; it is currently cheaper than the weekend option we are viewing."
+      },
+      "tokens": [
+        {
+          "surface": "Salı",
+          "gloss": {
+            "fa": "سه‌شنبه",
+            "en": "Tuesday"
+          }
+        },
+        {
+          "surface": "akşamı",
+          "gloss": {
+            "fa": "عصرِ؛ در جمعه‌عصر",
+            "en": "evening of"
+          }
+        },
+        {
+          "surface": "bir",
+          "gloss": {
+            "fa": "یک",
+            "en": "a; one"
+          }
+        },
+        {
+          "surface": "uçuş",
+          "gloss": {
+            "fa": "پرواز",
+            "en": "flight"
+          }
+        },
+        {
+          "surface": "var,",
+          "gloss": {
+            "fa": "هست؛ وجود دارد",
+            "en": "there is; have"
+          }
+        },
+        {
+          "surface": "şu",
+          "gloss": {
+            "fa": "این؛ با an: اکنون",
+            "en": "this; with an: right now"
+          }
+        },
+        {
+          "surface": "an",
+          "gloss": {
+            "fa": "لحظه؛ با şu: اکنون",
+            "en": "moment; with şu: now"
+          }
+        },
+        {
+          "surface": "baktığımız",
+          "gloss": {
+            "fa": "که می‌بینیم؛ بررسی می‌کنیم",
+            "en": "that we are looking at"
+          }
+        },
+        {
+          "surface": "hafta",
+          "gloss": {
+            "fa": "هفته",
+            "en": "week"
+          }
+        },
+        {
+          "surface": "sonu",
+          "gloss": {
+            "fa": "پایان؛ در آخر هفته",
+            "en": "end (in weekend)"
+          }
+        },
+        {
+          "surface": "seçeneğinden",
+          "gloss": {
+            "fa": "از گزینه؛ در مقایسه",
+            "en": "than the option"
+          }
+        },
+        {
+          "surface": "daha",
+          "gloss": {
+            "fa": "بیشتر؛ نشان مقایسه",
+            "en": "more; comparative marker"
+          }
+        },
+        {
+          "surface": "ucuz.",
+          "gloss": {
+            "fa": "ارزان",
+            "en": "cheap; inexpensive"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "reza",
+      "text": "Saat kaçta kalkıyor, uçuş ne kadar sürüyor?",
+      "translation": {
+        "fa": "ساعت چند حرکت می‌کند؛ پرواز چقدر طول می‌کشد؟",
+        "en": "What time does it depart, and how long is the flight?"
+      },
+      "tokens": [
+        {
+          "surface": "Saat",
+          "gloss": {
+            "fa": "ساعت؛ زمان حرکت",
+            "en": "time of day (departure)"
+          }
+        },
+        {
+          "surface": "kaçta",
+          "gloss": {
+            "fa": "ساعت چند",
+            "en": "at what time"
+          }
+        },
+        {
+          "surface": "kalkıyor,",
+          "gloss": {
+            "fa": "حرکت می‌کند",
+            "en": "departs"
+          }
+        },
+        {
+          "surface": "uçuş",
+          "gloss": {
+            "fa": "پرواز",
+            "en": "flight"
+          }
+        },
+        {
+          "surface": "ne",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "kadar",
+          "gloss": {
+            "fa": "تا؛ در ne kadar: چقدر",
+            "en": "up to; with ne: how much or how long"
+          }
+        },
+        {
+          "surface": "sürüyor?",
+          "gloss": {
+            "fa": "طول می‌کشد",
+            "en": "takes (a duration)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "agent",
+      "text": "Akşam sekizde kalkıyor, yaklaşık iki buçuk saat sürüyor.",
+      "translation": {
+        "fa": "هشت شب حرکت می‌کند؛ حدود دو ساعت و نیم طول می‌کشد.",
+        "en": "It departs at eight in the evening and takes about two and a half hours."
+      },
+      "tokens": [
+        {
+          "surface": "Akşam",
+          "gloss": {
+            "fa": "عصر؛ در her akşam: هر شب",
+            "en": "evening"
+          }
+        },
+        {
+          "surface": "sekizde",
+          "gloss": {
+            "fa": "ساعت هشت",
+            "en": "at eight"
+          }
+        },
+        {
+          "surface": "kalkıyor,",
+          "gloss": {
+            "fa": "حرکت می‌کند",
+            "en": "departs"
+          }
+        },
+        {
+          "surface": "yaklaşık",
+          "gloss": {
+            "fa": "حدود",
+            "en": "approximately"
+          }
+        },
+        {
+          "surface": "iki",
+          "gloss": {
+            "fa": "دو",
+            "en": "two"
+          }
+        },
+        {
+          "surface": "buçuk",
+          "gloss": {
+            "fa": "نیم؛ با عدد: و نیم",
+            "en": "half (after a number)"
+          }
+        },
+        {
+          "surface": "saat",
+          "gloss": {
+            "fa": "ساعت؛ واحد مدت",
+            "en": "hour (duration)"
+          }
+        },
+        {
+          "surface": "sürüyor.",
+          "gloss": {
+            "fa": "طول می‌کشد",
+            "en": "takes (a duration)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "reza",
+      "text": "Bu saat uygun, bagaj dahil toplam fiyat ne kadar?",
+      "translation": {
+        "fa": "این ساعت مناسب است؛ قیمت کل با بار چقدر است؟",
+        "en": "That time works; what is the total price including baggage?"
+      },
+      "tokens": [
+        {
+          "surface": "Bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "saat",
+          "gloss": {
+            "fa": "ساعت؛ زمان حرکت",
+            "en": "time of day (departure)"
+          }
+        },
+        {
+          "surface": "uygun,",
+          "gloss": {
+            "fa": "مناسب",
+            "en": "suitable"
+          }
+        },
+        {
+          "surface": "bagaj",
+          "gloss": {
+            "fa": "بار؛ چمدان سفر",
+            "en": "baggage; luggage"
+          }
+        },
+        {
+          "surface": "dahil",
+          "gloss": {
+            "fa": "شامل؛ دربرگرفته",
+            "en": "included"
+          }
+        },
+        {
+          "surface": "toplam",
+          "gloss": {
+            "fa": "کل؛ مجموع",
+            "en": "total"
+          }
+        },
+        {
+          "surface": "fiyat",
+          "gloss": {
+            "fa": "قیمت",
+            "en": "price"
+          }
+        },
+        {
+          "surface": "ne",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "kadar?",
+          "gloss": {
+            "fa": "تا؛ در ne kadar: چقدر",
+            "en": "up to; with ne: how much or how long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "agent",
+      "text": "Bu teklif toplam otuz avro, yirmi kilogram kayıtlı bagaj dahil, ayrıntıları onaydan önce kontrol edelim.",
+      "translation": {
+        "fa": "این پیشنهاد در مجموع سی یوروست و بیست کیلو بار تحویلی دارد؛ جزئیات را پیش از تأیید بررسی کنیم.",
+        "en": "This offer totals thirty euros, including twenty kilograms of checked baggage; let us check the details before confirmation."
+      },
+      "tokens": [
+        {
+          "surface": "Bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "teklif",
+          "gloss": {
+            "fa": "پیشنهاد",
+            "en": "offer"
+          }
+        },
+        {
+          "surface": "toplam",
+          "gloss": {
+            "fa": "کل؛ مجموع",
+            "en": "total"
+          }
+        },
+        {
+          "surface": "otuz",
+          "gloss": {
+            "fa": "سی",
+            "en": "thirty"
+          }
+        },
+        {
+          "surface": "avro,",
+          "gloss": {
+            "fa": "یورو",
+            "en": "euros"
+          }
+        },
+        {
+          "surface": "yirmi",
+          "gloss": {
+            "fa": "بیست",
+            "en": "twenty"
+          }
+        },
+        {
+          "surface": "kilogram",
+          "gloss": {
+            "fa": "کیلوگرم",
+            "en": "kilograms"
+          }
+        },
+        {
+          "surface": "kayıtlı",
+          "gloss": {
+            "fa": "تحویلی؛ دربارهٔ بار هواپیما",
+            "en": "checked (of baggage)"
+          }
+        },
+        {
+          "surface": "bagaj",
+          "gloss": {
+            "fa": "بار؛ چمدان سفر",
+            "en": "baggage; luggage"
+          }
+        },
+        {
+          "surface": "dahil,",
+          "gloss": {
+            "fa": "شامل؛ دربرگرفته",
+            "en": "included"
+          }
+        },
+        {
+          "surface": "ayrıntıları",
+          "gloss": {
+            "fa": "جزئیات را",
+            "en": "the details (object)"
+          }
+        },
+        {
+          "surface": "onaydan",
+          "gloss": {
+            "fa": "پیش از تأیید؛ با önce",
+            "en": "before confirmation (with önce)"
+          }
+        },
+        {
+          "surface": "önce",
+          "gloss": {
+            "fa": "پیش از؛ اول",
+            "en": "before; first"
+          }
+        },
+        {
+          "surface": "kontrol",
+          "gloss": {
+            "fa": "بررسی؛ همراه etmek",
+            "en": "checking (with etmek)"
+          }
+        },
+        {
+          "surface": "edelim.",
+          "gloss": {
+            "fa": "بکنیم؛ با kontrol: بررسی کنیم",
+            "en": "let us do; with kontrol: let us check"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "reza",
+      "text": "Bu seçeneği istiyorum, rezervasyon işlemini başlatalım.",
+      "translation": {
+        "fa": "این گزینه را می‌خواهم؛ فرایند رزرو را شروع کنیم.",
+        "en": "I would like this option; let us start the booking process."
+      },
+      "tokens": [
+        {
+          "surface": "Bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "seçeneği",
+          "gloss": {
+            "fa": "گزینه را",
+            "en": "the option (object)"
+          }
+        },
+        {
+          "surface": "istiyorum,",
+          "gloss": {
+            "fa": "می‌خواهم",
+            "en": "I want"
+          }
+        },
+        {
+          "surface": "rezervasyon",
+          "gloss": {
+            "fa": "رزرو",
+            "en": "reservation"
+          }
+        },
+        {
+          "surface": "işlemini",
+          "gloss": {
+            "fa": "فرایند آن را",
+            "en": "its process (object)"
+          }
+        },
+        {
+          "surface": "başlatalım.",
+          "gloss": {
+            "fa": "شروع کنیم",
+            "en": "let us start"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "agent",
+      "text": "Peki, yolcu bilgilerinizi alayım, ödeme ve bilet düzenleme adımlarını da açıklayayım.",
+      "translation": {
+        "fa": "بسیار خوب؛ اطلاعات مسافرتان را بگیرم و مراحل پرداخت و صدور بلیت را هم توضیح بدهم.",
+        "en": "All right; let me take your passenger details and explain payment and ticket issuance too."
+      },
+      "tokens": [
+        {
+          "surface": "Peki,",
+          "gloss": {
+            "fa": "بسیار خوب",
+            "en": "all right"
+          }
+        },
+        {
+          "surface": "yolcu",
+          "gloss": {
+            "fa": "مسافر",
+            "en": "passenger"
+          }
+        },
+        {
+          "surface": "bilgilerinizi",
+          "gloss": {
+            "fa": "اطلاعاتتان را",
+            "en": "your information (object)"
+          }
+        },
+        {
+          "surface": "alayım,",
+          "gloss": {
+            "fa": "بگیرم؛ اطلاعات را دریافت کنم",
+            "en": "let me take (your details)"
+          }
+        },
+        {
+          "surface": "ödeme",
+          "gloss": {
+            "fa": "پرداخت",
+            "en": "payment"
+          }
+        },
+        {
+          "surface": "ve",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "bilet",
+          "gloss": {
+            "fa": "بلیت",
+            "en": "ticket"
+          }
+        },
+        {
+          "surface": "düzenleme",
+          "gloss": {
+            "fa": "صدور؛ تنظیم",
+            "en": "issuance; issuing"
+          }
+        },
+        {
+          "surface": "adımlarını",
+          "gloss": {
+            "fa": "مراحل آن را",
+            "en": "its steps (object)"
+          }
+        },
+        {
+          "surface": "da",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "açıklayayım.",
+          "gloss": {
+            "fa": "توضیح بدهم",
+            "en": "let me explain"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "speakerId": "reza",
+      "text": "Bilgilerimi resmî formda dolduracağım, bilet düzenlenince e-postama gönderir misiniz?",
+      "translation": {
+        "fa": "اطلاعاتم را در فرم رسمی پر می‌کنم؛ وقتی بلیت صادر شد به ایمیلم می‌فرستید؟",
+        "en": "I will fill in my details on the official form; could you email the ticket once it is issued?"
+      },
+      "tokens": [
+        {
+          "surface": "Bilgilerimi",
+          "gloss": {
+            "fa": "اطلاعاتم را",
+            "en": "my details (object)"
+          }
+        },
+        {
+          "surface": "resmî",
+          "gloss": {
+            "fa": "رسمی",
+            "en": "official"
+          }
+        },
+        {
+          "surface": "formda",
+          "gloss": {
+            "fa": "در فرم",
+            "en": "on the form"
+          }
+        },
+        {
+          "surface": "dolduracağım,",
+          "gloss": {
+            "fa": "پر خواهم کرد",
+            "en": "I will fill in"
+          }
+        },
+        {
+          "surface": "bilet",
+          "gloss": {
+            "fa": "بلیت",
+            "en": "ticket"
+          }
+        },
+        {
+          "surface": "düzenlenince",
+          "gloss": {
+            "fa": "وقتی صادر شود",
+            "en": "once issued"
+          }
+        },
+        {
+          "surface": "e-postama",
+          "gloss": {
+            "fa": "به ایمیلم",
+            "en": "to my email"
+          }
+        },
+        {
+          "surface": "gönderir",
+          "gloss": {
+            "fa": "می‌فرستد؛ با misiniz: می‌فرستید؟",
+            "en": "sends; with misiniz: could you send?"
+          }
+        },
+        {
+          "surface": "misiniz?",
+          "gloss": {
+            "fa": "آیا شما ...؟؛ جزء پرسشی مؤدبانه",
+            "en": "polite or plural question ending"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "speakerId": "agent",
+      "text": "Evet, henüz ödeme ve bilet düzenleme tamamlanmadı, onay bilgilerini kontrol edeceğiz.",
+      "translation": {
+        "fa": "بله؛ پرداخت و صدور بلیت هنوز تمام نشده؛ اطلاعات تأیید را بررسی می‌کنیم.",
+        "en": "Yes; payment and ticket issuance are not complete yet; we will check the confirmation details."
+      },
+      "tokens": [
+        {
+          "surface": "Evet,",
+          "gloss": {
+            "fa": "بله",
+            "en": "yes"
+          }
+        },
+        {
+          "surface": "henüz",
+          "gloss": {
+            "fa": "هنوز؛ در منفی: هنوز نه",
+            "en": "yet (in a negative statement)"
+          }
+        },
+        {
+          "surface": "ödeme",
+          "gloss": {
+            "fa": "پرداخت",
+            "en": "payment"
+          }
+        },
+        {
+          "surface": "ve",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "bilet",
+          "gloss": {
+            "fa": "بلیت",
+            "en": "ticket"
+          }
+        },
+        {
+          "surface": "düzenleme",
+          "gloss": {
+            "fa": "صدور؛ تنظیم",
+            "en": "issuance; issuing"
+          }
+        },
+        {
+          "surface": "tamamlanmadı,",
+          "gloss": {
+            "fa": "کامل نشده",
+            "en": "is not complete"
+          }
+        },
+        {
+          "surface": "onay",
+          "gloss": {
+            "fa": "تأیید",
+            "en": "approval; confirmation"
+          }
+        },
+        {
+          "surface": "bilgilerini",
+          "gloss": {
+            "fa": "اطلاعات آن را",
+            "en": "its details (object)"
+          }
+        },
+        {
+          "surface": "kontrol",
+          "gloss": {
+            "fa": "بررسی؛ همراه etmek",
+            "en": "checking (with etmek)"
+          }
+        },
+        {
+          "surface": "edeceğiz.",
+          "gloss": {
+            "fa": "خواهیم کرد؛ با kontrol: بررسی خواهیم کرد",
+            "en": "we will do; with kontrol: we will check"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "istanbul'a",
+        "pronunciation": {
+          "faReading": "ایستآنباولآ",
+          "ipa": "/istanbula/"
+        },
+        "meaning": {
+          "fa": "به استانبول",
+          "en": "to Istanbul"
+        },
+        "example": {
+          "text": "İstanbul'a ucuz bir uçak bileti arıyorum, öneriniz var mı?",
+          "translation": {
+            "fa": "دنبال بلیت ارزان هواپیما به استانبولم؛ پیشنهادی دارید؟",
+            "en": "I am looking for a cheap flight to Istanbul; do you have a suggestion?"
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "ucuz",
+        "pronunciation": {
+          "faReading": "اوجاوز",
+          "ipa": "/udʒuz/"
+        },
+        "meaning": {
+          "fa": "ارزان",
+          "en": "cheap; inexpensive"
+        },
+        "example": {
+          "text": "İstanbul'a ucuz bir uçak bileti arıyorum, öneriniz var mı?",
+          "translation": {
+            "fa": "دنبال بلیت ارزان هواپیما به استانبولم؛ پیشنهادی دارید؟",
+            "en": "I am looking for a cheap flight to Istanbul; do you have a suggestion?"
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "bir",
+        "pronunciation": {
+          "faReading": "بیر",
+          "ipa": "/biɾ/"
+        },
+        "meaning": {
+          "fa": "یک",
+          "en": "a; one"
+        },
+        "example": {
+          "text": "İstanbul'a ucuz bir uçak bileti arıyorum, öneriniz var mı?",
+          "translation": {
+            "fa": "دنبال بلیت ارزان هواپیما به استانبولم؛ پیشنهادی دارید؟",
+            "en": "I am looking for a cheap flight to Istanbul; do you have a suggestion?"
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "uçak",
+        "pronunciation": {
+          "faReading": "اوچآک",
+          "ipa": "/utʃak/"
+        },
+        "meaning": {
+          "fa": "هواپیما",
+          "en": "aircraft"
+        },
+        "example": {
+          "text": "İstanbul'a ucuz bir uçak bileti arıyorum, öneriniz var mı?",
+          "translation": {
+            "fa": "دنبال بلیت ارزان هواپیما به استانبولم؛ پیشنهادی دارید؟",
+            "en": "I am looking for a cheap flight to Istanbul; do you have a suggestion?"
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "bileti",
+        "pronunciation": {
+          "faReading": "بایلاِتای",
+          "ipa": "/bileti/"
+        },
+        "meaning": {
+          "fa": "بلیت؛ جزء ترکیب بلیت هواپیما",
+          "en": "ticket (compound form with uçak)"
+        },
+        "example": {
+          "text": "İstanbul'a ucuz bir uçak bileti arıyorum, öneriniz var mı?",
+          "translation": {
+            "fa": "دنبال بلیت ارزان هواپیما به استانبولم؛ پیشنهادی دارید؟",
+            "en": "I am looking for a cheap flight to Istanbul; do you have a suggestion?"
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "arıyorum",
+        "pronunciation": {
+          "faReading": "اراِیُروم",
+          "ipa": "/aɾɯjoɾum/"
+        },
+        "meaning": {
+          "fa": "دنبال می‌گردم؛ جست‌وجو می‌کنم",
+          "en": "I am looking for"
+        },
+        "example": {
+          "text": "İstanbul'a ucuz bir uçak bileti arıyorum, öneriniz var mı?",
+          "translation": {
+            "fa": "دنبال بلیت ارزان هواپیما به استانبولم؛ پیشنهادی دارید؟",
+            "en": "I am looking for a cheap flight to Istanbul; do you have a suggestion?"
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "öneriniz",
+        "pronunciation": {
+          "faReading": "ؤنِرینیز",
+          "ipa": "/øneɾiniz/"
+        },
+        "meaning": {
+          "fa": "پیشنهاد شما",
+          "en": "your suggestion"
+        },
+        "example": {
+          "text": "İstanbul'a ucuz bir uçak bileti arıyorum, öneriniz var mı?",
+          "translation": {
+            "fa": "دنبال بلیت ارزان هواپیما به استانبولم؛ پیشنهادی دارید؟",
+            "en": "I am looking for a cheap flight to Istanbul; do you have a suggestion?"
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "var",
+        "pronunciation": {
+          "faReading": "وار",
+          "ipa": "/vaɾ/"
+        },
+        "meaning": {
+          "fa": "هست؛ وجود دارد",
+          "en": "there is; have"
+        },
+        "example": {
+          "text": "İstanbul'a ucuz bir uçak bileti arıyorum, öneriniz var mı?",
+          "translation": {
+            "fa": "دنبال بلیت ارزان هواپیما به استانبولم؛ پیشنهادی دارید؟",
+            "en": "I am looking for a cheap flight to Istanbul; do you have a suggestion?"
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "mı",
+        "pronunciation": {
+          "faReading": "ماِ",
+          "ipa": "/mɯ/"
+        },
+        "meaning": {
+          "fa": "آیا؛ جزء پرسشی",
+          "en": "question particle"
+        },
+        "example": {
+          "text": "İstanbul'a ucuz bir uçak bileti arıyorum, öneriniz var mı?",
+          "translation": {
+            "fa": "دنبال بلیت ارزان هواپیما به استانبولم؛ پیشنهادی دارید؟",
+            "en": "I am looking for a cheap flight to Istanbul; do you have a suggestion?"
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "tarihleriniz",
+        "pronunciation": {
+          "faReading": "تآرایهلاِراینایز",
+          "ipa": "/taɾihleɾiniz/"
+        },
+        "meaning": {
+          "fa": "تاریخ‌های شما",
+          "en": "your dates"
+        },
+        "example": {
+          "text": "Tarihleriniz esnekse farklı günleri karşılaştırabiliriz, fiyatlar değişebilir.",
+          "translation": {
+            "fa": "اگر تاریخ‌هایتان انعطاف‌پذیر است می‌توانیم روزهای مختلف را مقایسه کنیم؛ قیمت‌ها ممکن است تغییر کنند.",
+            "en": "If your dates are flexible, we can compare different days; prices can vary."
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "esnekse",
+        "pronunciation": {
+          "faReading": "اِسناِکساِ",
+          "ipa": "/esnekse/"
+        },
+        "meaning": {
+          "fa": "اگر منعطف است",
+          "en": "if flexible"
+        },
+        "example": {
+          "text": "Tarihleriniz esnekse farklı günleri karşılaştırabiliriz, fiyatlar değişebilir.",
+          "translation": {
+            "fa": "اگر تاریخ‌هایتان انعطاف‌پذیر است می‌توانیم روزهای مختلف را مقایسه کنیم؛ قیمت‌ها ممکن است تغییر کنند.",
+            "en": "If your dates are flexible, we can compare different days; prices can vary."
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "farklı",
+        "pronunciation": {
+          "faReading": "فارکلاِ",
+          "ipa": "/faɾklɯ/"
+        },
+        "meaning": {
+          "fa": "متفاوت",
+          "en": "different"
+        },
+        "example": {
+          "text": "Tarihleriniz esnekse farklı günleri karşılaştırabiliriz, fiyatlar değişebilir.",
+          "translation": {
+            "fa": "اگر تاریخ‌هایتان انعطاف‌پذیر است می‌توانیم روزهای مختلف را مقایسه کنیم؛ قیمت‌ها ممکن است تغییر کنند.",
+            "en": "If your dates are flexible, we can compare different days; prices can vary."
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "günleri",
+        "pronunciation": {
+          "faReading": "گوْنلاِرای",
+          "ipa": "/ɡynleɾi/"
+        },
+        "meaning": {
+          "fa": "روزها را",
+          "en": "the days (object)"
+        },
+        "example": {
+          "text": "Tarihleriniz esnekse farklı günleri karşılaştırabiliriz, fiyatlar değişebilir.",
+          "translation": {
+            "fa": "اگر تاریخ‌هایتان انعطاف‌پذیر است می‌توانیم روزهای مختلف را مقایسه کنیم؛ قیمت‌ها ممکن است تغییر کنند.",
+            "en": "If your dates are flexible, we can compare different days; prices can vary."
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "karşılaştırabiliriz",
+        "pronunciation": {
+          "faReading": "کآرشاِلآشتاِرآبایلایرایز",
+          "ipa": "/kaɾʃɯlaʃtɯɾabiliɾiz/"
+        },
+        "meaning": {
+          "fa": "می‌توانیم مقایسه کنیم",
+          "en": "we can compare"
+        },
+        "example": {
+          "text": "Tarihleriniz esnekse farklı günleri karşılaştırabiliriz, fiyatlar değişebilir.",
+          "translation": {
+            "fa": "اگر تاریخ‌هایتان انعطاف‌پذیر است می‌توانیم روزهای مختلف را مقایسه کنیم؛ قیمت‌ها ممکن است تغییر کنند.",
+            "en": "If your dates are flexible, we can compare different days; prices can vary."
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "fiyatlar",
+        "pronunciation": {
+          "faReading": "فییاتلار",
+          "ipa": "/fijatlaɾ/"
+        },
+        "meaning": {
+          "fa": "قیمت‌ها",
+          "en": "prices"
+        },
+        "example": {
+          "text": "Tarihleriniz esnekse farklı günleri karşılaştırabiliriz, fiyatlar değişebilir.",
+          "translation": {
+            "fa": "اگر تاریخ‌هایتان انعطاف‌پذیر است می‌توانیم روزهای مختلف را مقایسه کنیم؛ قیمت‌ها ممکن است تغییر کنند.",
+            "en": "If your dates are flexible, we can compare different days; prices can vary."
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "değişebilir",
+        "pronunciation": {
+          "faReading": "دِژیشِبیلیر",
+          "ipa": "/deʒiʃebiliɾ/"
+        },
+        "meaning": {
+          "fa": "می‌تواند متفاوت باشد",
+          "en": "may vary"
+        },
+        "example": {
+          "text": "Tarihleriniz esnekse farklı günleri karşılaştırabiliriz, fiyatlar değişebilir.",
+          "translation": {
+            "fa": "اگر تاریخ‌هایتان انعطاف‌پذیر است می‌توانیم روزهای مختلف را مقایسه کنیم؛ قیمت‌ها ممکن است تغییر کنند.",
+            "en": "If your dates are flexible, we can compare different days; prices can vary."
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "salı",
+        "pronunciation": {
+          "faReading": "سالاِ",
+          "ipa": "/salɯ/"
+        },
+        "meaning": {
+          "fa": "سه‌شنبه",
+          "en": "Tuesday"
+        },
+        "example": {
+          "text": "Salı günü seyahat edebilirim, o gün için uygun bir seçenek var mı?",
+          "translation": {
+            "fa": "سه‌شنبه می‌توانم سفر کنم؛ برای آن روز گزینهٔ مناسبی هست؟",
+            "en": "I can travel on Tuesday; is there a suitable option that day?"
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "günü",
+        "pronunciation": {
+          "faReading": "گوْنوْ",
+          "ipa": "/ɡyny/"
+        },
+        "meaning": {
+          "fa": "روزِ؛ در روز اسباب‌کشی",
+          "en": "day of"
+        },
+        "example": {
+          "text": "Salı günü seyahat edebilirim, o gün için uygun bir seçenek var mı?",
+          "translation": {
+            "fa": "سه‌شنبه می‌توانم سفر کنم؛ برای آن روز گزینهٔ مناسبی هست؟",
+            "en": "I can travel on Tuesday; is there a suitable option that day?"
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "seyahat",
+        "pronunciation": {
+          "faReading": "ساِیآهآت",
+          "ipa": "/sejahat/"
+        },
+        "meaning": {
+          "fa": "سفر",
+          "en": "travel"
+        },
+        "example": {
+          "text": "Salı günü seyahat edebilirim, o gün için uygun bir seçenek var mı?",
+          "translation": {
+            "fa": "سه‌شنبه می‌توانم سفر کنم؛ برای آن روز گزینهٔ مناسبی هست؟",
+            "en": "I can travel on Tuesday; is there a suitable option that day?"
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "edebilirim",
+        "pronunciation": {
+          "faReading": "اِدِبیلیریم",
+          "ipa": "/edebiliɾim/"
+        },
+        "meaning": {
+          "fa": "می‌توانم بکنم؛ با seyahat: می‌توانم سفر کنم",
+          "en": "I can do; with seyahat: I can travel"
+        },
+        "example": {
+          "text": "Salı günü seyahat edebilirim, o gün için uygun bir seçenek var mı?",
+          "translation": {
+            "fa": "سه‌شنبه می‌توانم سفر کنم؛ برای آن روز گزینهٔ مناسبی هست؟",
+            "en": "I can travel on Tuesday; is there a suitable option that day?"
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "o",
+        "pronunciation": {
+          "faReading": "اُ",
+          "ipa": "/o/"
+        },
+        "meaning": {
+          "fa": "آن؛ در o zaman: پس",
+          "en": "that; with zaman: then"
+        },
+        "example": {
+          "text": "Salı günü seyahat edebilirim, o gün için uygun bir seçenek var mı?",
+          "translation": {
+            "fa": "سه‌شنبه می‌توانم سفر کنم؛ برای آن روز گزینهٔ مناسبی هست؟",
+            "en": "I can travel on Tuesday; is there a suitable option that day?"
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "gün",
+        "pronunciation": {
+          "faReading": "گوْن",
+          "ipa": "/ɡyn/"
+        },
+        "meaning": {
+          "fa": "روز",
+          "en": "day"
+        },
+        "example": {
+          "text": "Salı günü seyahat edebilirim, o gün için uygun bir seçenek var mı?",
+          "translation": {
+            "fa": "سه‌شنبه می‌توانم سفر کنم؛ برای آن روز گزینهٔ مناسبی هست؟",
+            "en": "I can travel on Tuesday; is there a suitable option that day?"
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "için",
+        "pronunciation": {
+          "faReading": "یچین",
+          "ipa": "/itʃin/"
+        },
+        "meaning": {
+          "fa": "برای؛ به‌خاطر",
+          "en": "for; because of"
+        },
+        "example": {
+          "text": "Salı günü seyahat edebilirim, o gün için uygun bir seçenek var mı?",
+          "translation": {
+            "fa": "سه‌شنبه می‌توانم سفر کنم؛ برای آن روز گزینهٔ مناسبی هست؟",
+            "en": "I can travel on Tuesday; is there a suitable option that day?"
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "uygun",
+        "pronunciation": {
+          "faReading": "ویگون",
+          "ipa": "/ujɡun/"
+        },
+        "meaning": {
+          "fa": "مناسب",
+          "en": "suitable"
+        },
+        "example": {
+          "text": "Salı günü seyahat edebilirim, o gün için uygun bir seçenek var mı?",
+          "translation": {
+            "fa": "سه‌شنبه می‌توانم سفر کنم؛ برای آن روز گزینهٔ مناسبی هست؟",
+            "en": "I can travel on Tuesday; is there a suitable option that day?"
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "seçenek",
+        "pronunciation": {
+          "faReading": "سِچِنِک",
+          "ipa": "/setʃenek/"
+        },
+        "meaning": {
+          "fa": "گزینه",
+          "en": "option"
+        },
+        "example": {
+          "text": "Salı günü seyahat edebilirim, o gün için uygun bir seçenek var mı?",
+          "translation": {
+            "fa": "سه‌شنبه می‌توانم سفر کنم؛ برای آن روز گزینهٔ مناسبی هست؟",
+            "en": "I can travel on Tuesday; is there a suitable option that day?"
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "akşamı",
+        "pronunciation": {
+          "faReading": "اکشاماِ",
+          "ipa": "/akʃamɯ/"
+        },
+        "meaning": {
+          "fa": "عصرِ؛ در جمعه‌عصر",
+          "en": "evening of"
+        },
+        "example": {
+          "text": "Salı akşamı bir uçuş var, şu an baktığımız hafta sonu seçeneğinden daha ucuz.",
+          "translation": {
+            "fa": "سه‌شنبه‌شب پروازی هست؛ فعلاً از گزینهٔ آخر هفته‌ای که می‌بینیم ارزان‌تر است.",
+            "en": "There is a Tuesday-evening flight; it is currently cheaper than the weekend option we are viewing."
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "uçuş",
+        "pronunciation": {
+          "faReading": "اوچاوش",
+          "ipa": "/utʃuʃ/"
+        },
+        "meaning": {
+          "fa": "پرواز",
+          "en": "flight"
+        },
+        "example": {
+          "text": "Salı akşamı bir uçuş var, şu an baktığımız hafta sonu seçeneğinden daha ucuz.",
+          "translation": {
+            "fa": "سه‌شنبه‌شب پروازی هست؛ فعلاً از گزینهٔ آخر هفته‌ای که می‌بینیم ارزان‌تر است.",
+            "en": "There is a Tuesday-evening flight; it is currently cheaper than the weekend option we are viewing."
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "şu",
+        "pronunciation": {
+          "faReading": "شو",
+          "ipa": "/ʃu/"
+        },
+        "meaning": {
+          "fa": "این؛ با an: اکنون",
+          "en": "this; with an: right now"
+        },
+        "example": {
+          "text": "Salı akşamı bir uçuş var, şu an baktığımız hafta sonu seçeneğinden daha ucuz.",
+          "translation": {
+            "fa": "سه‌شنبه‌شب پروازی هست؛ فعلاً از گزینهٔ آخر هفته‌ای که می‌بینیم ارزان‌تر است.",
+            "en": "There is a Tuesday-evening flight; it is currently cheaper than the weekend option we are viewing."
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "an",
+        "pronunciation": {
+          "faReading": "آن",
+          "ipa": "/an/"
+        },
+        "meaning": {
+          "fa": "لحظه؛ با şu: اکنون",
+          "en": "moment; with şu: now"
+        },
+        "example": {
+          "text": "Salı akşamı bir uçuş var, şu an baktığımız hafta sonu seçeneğinden daha ucuz.",
+          "translation": {
+            "fa": "سه‌شنبه‌شب پروازی هست؛ فعلاً از گزینهٔ آخر هفته‌ای که می‌بینیم ارزان‌تر است.",
+            "en": "There is a Tuesday-evening flight; it is currently cheaper than the weekend option we are viewing."
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "baktığımız",
+        "pronunciation": {
+          "faReading": "بآکتاِاِماِز",
+          "ipa": "/baktɯːmɯz/"
+        },
+        "meaning": {
+          "fa": "که می‌بینیم؛ بررسی می‌کنیم",
+          "en": "that we are looking at"
+        },
+        "example": {
+          "text": "Salı akşamı bir uçuş var, şu an baktığımız hafta sonu seçeneğinden daha ucuz.",
+          "translation": {
+            "fa": "سه‌شنبه‌شب پروازی هست؛ فعلاً از گزینهٔ آخر هفته‌ای که می‌بینیم ارزان‌تر است.",
+            "en": "There is a Tuesday-evening flight; it is currently cheaper than the weekend option we are viewing."
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "hafta",
+        "pronunciation": {
+          "faReading": "هافتا",
+          "ipa": "/hafta/"
+        },
+        "meaning": {
+          "fa": "هفته",
+          "en": "week"
+        },
+        "example": {
+          "text": "Salı akşamı bir uçuş var, şu an baktığımız hafta sonu seçeneğinden daha ucuz.",
+          "translation": {
+            "fa": "سه‌شنبه‌شب پروازی هست؛ فعلاً از گزینهٔ آخر هفته‌ای که می‌بینیم ارزان‌تر است.",
+            "en": "There is a Tuesday-evening flight; it is currently cheaper than the weekend option we are viewing."
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "sonu",
+        "pronunciation": {
+          "faReading": "سُنو",
+          "ipa": "/sonu/"
+        },
+        "meaning": {
+          "fa": "پایان؛ در آخر هفته",
+          "en": "end (in weekend)"
+        },
+        "example": {
+          "text": "Salı akşamı bir uçuş var, şu an baktığımız hafta sonu seçeneğinden daha ucuz.",
+          "translation": {
+            "fa": "سه‌شنبه‌شب پروازی هست؛ فعلاً از گزینهٔ آخر هفته‌ای که می‌بینیم ارزان‌تر است.",
+            "en": "There is a Tuesday-evening flight; it is currently cheaper than the weekend option we are viewing."
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "seçeneğinden",
+        "pronunciation": {
+          "faReading": "ساِچاِناِاینداِن",
+          "ipa": "/setʃeneinden/"
+        },
+        "meaning": {
+          "fa": "از گزینه؛ در مقایسه",
+          "en": "than the option"
+        },
+        "example": {
+          "text": "Salı akşamı bir uçuş var, şu an baktığımız hafta sonu seçeneğinden daha ucuz.",
+          "translation": {
+            "fa": "سه‌شنبه‌شب پروازی هست؛ فعلاً از گزینهٔ آخر هفته‌ای که می‌بینیم ارزان‌تر است.",
+            "en": "There is a Tuesday-evening flight; it is currently cheaper than the weekend option we are viewing."
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "daha",
+        "pronunciation": {
+          "faReading": "داها",
+          "ipa": "/daha/"
+        },
+        "meaning": {
+          "fa": "بیشتر؛ نشان مقایسه",
+          "en": "more; comparative marker"
+        },
+        "example": {
+          "text": "Salı akşamı bir uçuş var, şu an baktığımız hafta sonu seçeneğinden daha ucuz.",
+          "translation": {
+            "fa": "سه‌شنبه‌شب پروازی هست؛ فعلاً از گزینهٔ آخر هفته‌ای که می‌بینیم ارزان‌تر است.",
+            "en": "There is a Tuesday-evening flight; it is currently cheaper than the weekend option we are viewing."
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "saat",
+        "pronunciation": {
+          "faReading": "ساآت",
+          "ipa": "/saːt/"
+        },
+        "meaning": {
+          "fa": "ساعت؛ زمان حرکت",
+          "en": "time of day (departure)"
+        },
+        "example": {
+          "text": "Saat kaçta kalkıyor, uçuş ne kadar sürüyor?",
+          "translation": {
+            "fa": "ساعت چند حرکت می‌کند؛ پرواز چقدر طول می‌کشد؟",
+            "en": "What time does it depart, and how long is the flight?"
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "kaçta",
+        "pronunciation": {
+          "faReading": "کآچتآ",
+          "ipa": "/katʃta/"
+        },
+        "meaning": {
+          "fa": "ساعت چند",
+          "en": "at what time"
+        },
+        "example": {
+          "text": "Saat kaçta kalkıyor, uçuş ne kadar sürüyor?",
+          "translation": {
+            "fa": "ساعت چند حرکت می‌کند؛ پرواز چقدر طول می‌کشد؟",
+            "en": "What time does it depart, and how long is the flight?"
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "kalkıyor",
+        "pronunciation": {
+          "faReading": "کآلکاِیاُر",
+          "ipa": "/kalkɯjoɾ/"
+        },
+        "meaning": {
+          "fa": "حرکت می‌کند",
+          "en": "departs"
+        },
+        "example": {
+          "text": "Saat kaçta kalkıyor, uçuş ne kadar sürüyor?",
+          "translation": {
+            "fa": "ساعت چند حرکت می‌کند؛ پرواز چقدر طول می‌کشد؟",
+            "en": "What time does it depart, and how long is the flight?"
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "ne",
+        "pronunciation": {
+          "faReading": "نِ",
+          "ipa": "/ne/"
+        },
+        "meaning": {
+          "fa": "چه",
+          "en": "what"
+        },
+        "example": {
+          "text": "Saat kaçta kalkıyor, uçuş ne kadar sürüyor?",
+          "translation": {
+            "fa": "ساعت چند حرکت می‌کند؛ پرواز چقدر طول می‌کشد؟",
+            "en": "What time does it depart, and how long is the flight?"
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "kadar",
+        "pronunciation": {
+          "faReading": "کادار",
+          "ipa": "/kadaɾ/"
+        },
+        "meaning": {
+          "fa": "تا؛ در ne kadar: چقدر",
+          "en": "up to; with ne: how much or how long"
+        },
+        "example": {
+          "text": "Saat kaçta kalkıyor, uçuş ne kadar sürüyor?",
+          "translation": {
+            "fa": "ساعت چند حرکت می‌کند؛ پرواز چقدر طول می‌کشد؟",
+            "en": "What time does it depart, and how long is the flight?"
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "sürüyor",
+        "pronunciation": {
+          "faReading": "سوْروْیُر",
+          "ipa": "/syɾyjoɾ/"
+        },
+        "meaning": {
+          "fa": "طول می‌کشد",
+          "en": "takes (a duration)"
+        },
+        "example": {
+          "text": "Saat kaçta kalkıyor, uçuş ne kadar sürüyor?",
+          "translation": {
+            "fa": "ساعت چند حرکت می‌کند؛ پرواز چقدر طول می‌کشد؟",
+            "en": "What time does it depart, and how long is the flight?"
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "akşam",
+        "pronunciation": {
+          "faReading": "اکشام",
+          "ipa": "/akʃam/"
+        },
+        "meaning": {
+          "fa": "عصر؛ در her akşam: هر شب",
+          "en": "evening"
+        },
+        "example": {
+          "text": "Akşam sekizde kalkıyor, yaklaşık iki buçuk saat sürüyor.",
+          "translation": {
+            "fa": "هشت شب حرکت می‌کند؛ حدود دو ساعت و نیم طول می‌کشد.",
+            "en": "It departs at eight in the evening and takes about two and a half hours."
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "sekizde",
+        "pronunciation": {
+          "faReading": "ساِکایزداِ",
+          "ipa": "/sekizde/"
+        },
+        "meaning": {
+          "fa": "ساعت هشت",
+          "en": "at eight"
+        },
+        "example": {
+          "text": "Akşam sekizde kalkıyor, yaklaşık iki buçuk saat sürüyor.",
+          "translation": {
+            "fa": "هشت شب حرکت می‌کند؛ حدود دو ساعت و نیم طول می‌کشد.",
+            "en": "It departs at eight in the evening and takes about two and a half hours."
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "yaklaşık",
+        "pronunciation": {
+          "faReading": "یاکلاشاِک",
+          "ipa": "/jaklaʃɯk/"
+        },
+        "meaning": {
+          "fa": "حدود",
+          "en": "approximately"
+        },
+        "example": {
+          "text": "Akşam sekizde kalkıyor, yaklaşık iki buçuk saat sürüyor.",
+          "translation": {
+            "fa": "هشت شب حرکت می‌کند؛ حدود دو ساعت و نیم طول می‌کشد.",
+            "en": "It departs at eight in the evening and takes about two and a half hours."
+          }
+        }
+      },
+      {
+        "id": "w044",
+        "text": "iki",
+        "pronunciation": {
+          "faReading": "یکی",
+          "ipa": "/iki/"
+        },
+        "meaning": {
+          "fa": "دو",
+          "en": "two"
+        },
+        "example": {
+          "text": "Akşam sekizde kalkıyor, yaklaşık iki buçuk saat sürüyor.",
+          "translation": {
+            "fa": "هشت شب حرکت می‌کند؛ حدود دو ساعت و نیم طول می‌کشد.",
+            "en": "It departs at eight in the evening and takes about two and a half hours."
+          }
+        }
+      },
+      {
+        "id": "w045",
+        "text": "buçuk",
+        "pronunciation": {
+          "faReading": "بوچوک",
+          "ipa": "/butʃuk/"
+        },
+        "meaning": {
+          "fa": "نیم؛ با عدد: و نیم",
+          "en": "half (after a number)"
+        },
+        "example": {
+          "text": "Akşam sekizde kalkıyor, yaklaşık iki buçuk saat sürüyor.",
+          "translation": {
+            "fa": "هشت شب حرکت می‌کند؛ حدود دو ساعت و نیم طول می‌کشد.",
+            "en": "It departs at eight in the evening and takes about two and a half hours."
+          }
+        }
+      },
+      {
+        "id": "w046",
+        "text": "saat",
+        "pronunciation": {
+          "faReading": "ساآت",
+          "ipa": "/saːt/"
+        },
+        "meaning": {
+          "fa": "ساعت؛ واحد مدت",
+          "en": "hour (duration)"
+        },
+        "example": {
+          "text": "Akşam sekizde kalkıyor, yaklaşık iki buçuk saat sürüyor.",
+          "translation": {
+            "fa": "هشت شب حرکت می‌کند؛ حدود دو ساعت و نیم طول می‌کشد.",
+            "en": "It departs at eight in the evening and takes about two and a half hours."
+          }
+        }
+      },
+      {
+        "id": "w047",
+        "text": "bu",
+        "pronunciation": {
+          "faReading": "بو",
+          "ipa": "/bu/"
+        },
+        "meaning": {
+          "fa": "این",
+          "en": "this"
+        },
+        "example": {
+          "text": "Bu saat uygun, bagaj dahil toplam fiyat ne kadar?",
+          "translation": {
+            "fa": "این ساعت مناسب است؛ قیمت کل با بار چقدر است؟",
+            "en": "That time works; what is the total price including baggage?"
+          }
+        }
+      },
+      {
+        "id": "w048",
+        "text": "bagaj",
+        "pronunciation": {
+          "faReading": "بآگآژ",
+          "ipa": "/baɡaʒ/"
+        },
+        "meaning": {
+          "fa": "بار؛ چمدان سفر",
+          "en": "baggage; luggage"
+        },
+        "example": {
+          "text": "Bu saat uygun, bagaj dahil toplam fiyat ne kadar?",
+          "translation": {
+            "fa": "این ساعت مناسب است؛ قیمت کل با بار چقدر است؟",
+            "en": "That time works; what is the total price including baggage?"
+          }
+        }
+      },
+      {
+        "id": "w049",
+        "text": "dahil",
+        "pronunciation": {
+          "faReading": "داآهیل",
+          "ipa": "/daːhil/"
+        },
+        "meaning": {
+          "fa": "شامل؛ دربرگرفته",
+          "en": "included"
+        },
+        "example": {
+          "text": "Bu saat uygun, bagaj dahil toplam fiyat ne kadar?",
+          "translation": {
+            "fa": "این ساعت مناسب است؛ قیمت کل با بار چقدر است؟",
+            "en": "That time works; what is the total price including baggage?"
+          }
+        }
+      },
+      {
+        "id": "w050",
+        "text": "toplam",
+        "pronunciation": {
+          "faReading": "تُپلام",
+          "ipa": "/toplam/"
+        },
+        "meaning": {
+          "fa": "کل؛ مجموع",
+          "en": "total"
+        },
+        "example": {
+          "text": "Bu saat uygun, bagaj dahil toplam fiyat ne kadar?",
+          "translation": {
+            "fa": "این ساعت مناسب است؛ قیمت کل با بار چقدر است؟",
+            "en": "That time works; what is the total price including baggage?"
+          }
+        }
+      },
+      {
+        "id": "w051",
+        "text": "fiyat",
+        "pronunciation": {
+          "faReading": "فییات",
+          "ipa": "/fijat/"
+        },
+        "meaning": {
+          "fa": "قیمت",
+          "en": "price"
+        },
+        "example": {
+          "text": "Bu saat uygun, bagaj dahil toplam fiyat ne kadar?",
+          "translation": {
+            "fa": "این ساعت مناسب است؛ قیمت کل با بار چقدر است؟",
+            "en": "That time works; what is the total price including baggage?"
+          }
+        }
+      },
+      {
+        "id": "w052",
+        "text": "teklif",
+        "pronunciation": {
+          "faReading": "تاِکلایف",
+          "ipa": "/teklif/"
+        },
+        "meaning": {
+          "fa": "پیشنهاد",
+          "en": "offer"
+        },
+        "example": {
+          "text": "Bu teklif toplam otuz avro, yirmi kilogram kayıtlı bagaj dahil, ayrıntıları onaydan önce kontrol edelim.",
+          "translation": {
+            "fa": "این پیشنهاد در مجموع سی یوروست و بیست کیلو بار تحویلی دارد؛ جزئیات را پیش از تأیید بررسی کنیم.",
+            "en": "This offer totals thirty euros, including twenty kilograms of checked baggage; let us check the details before confirmation."
+          }
+        }
+      },
+      {
+        "id": "w053",
+        "text": "otuz",
+        "pronunciation": {
+          "faReading": "اُتاوز",
+          "ipa": "/otuz/"
+        },
+        "meaning": {
+          "fa": "سی",
+          "en": "thirty"
+        },
+        "example": {
+          "text": "Bu teklif toplam otuz avro, yirmi kilogram kayıtlı bagaj dahil, ayrıntıları onaydan önce kontrol edelim.",
+          "translation": {
+            "fa": "این پیشنهاد در مجموع سی یوروست و بیست کیلو بار تحویلی دارد؛ جزئیات را پیش از تأیید بررسی کنیم.",
+            "en": "This offer totals thirty euros, including twenty kilograms of checked baggage; let us check the details before confirmation."
+          }
+        }
+      },
+      {
+        "id": "w054",
+        "text": "avro",
+        "pronunciation": {
+          "faReading": "اَورُ",
+          "ipa": "/avɾo/"
+        },
+        "meaning": {
+          "fa": "یورو",
+          "en": "euros"
+        },
+        "example": {
+          "text": "Bu teklif toplam otuz avro, yirmi kilogram kayıtlı bagaj dahil, ayrıntıları onaydan önce kontrol edelim.",
+          "translation": {
+            "fa": "این پیشنهاد در مجموع سی یوروست و بیست کیلو بار تحویلی دارد؛ جزئیات را پیش از تأیید بررسی کنیم.",
+            "en": "This offer totals thirty euros, including twenty kilograms of checked baggage; let us check the details before confirmation."
+          }
+        }
+      },
+      {
+        "id": "w055",
+        "text": "yirmi",
+        "pronunciation": {
+          "faReading": "ییرمی",
+          "ipa": "/jiɾmi/"
+        },
+        "meaning": {
+          "fa": "بیست",
+          "en": "twenty"
+        },
+        "example": {
+          "text": "Bu teklif toplam otuz avro, yirmi kilogram kayıtlı bagaj dahil, ayrıntıları onaydan önce kontrol edelim.",
+          "translation": {
+            "fa": "این پیشنهاد در مجموع سی یوروست و بیست کیلو بار تحویلی دارد؛ جزئیات را پیش از تأیید بررسی کنیم.",
+            "en": "This offer totals thirty euros, including twenty kilograms of checked baggage; let us check the details before confirmation."
+          }
+        }
+      },
+      {
+        "id": "w056",
+        "text": "kilogram",
+        "pronunciation": {
+          "faReading": "کایلاُگرآم",
+          "ipa": "/kiloɡɾam/"
+        },
+        "meaning": {
+          "fa": "کیلوگرم",
+          "en": "kilograms"
+        },
+        "example": {
+          "text": "Bu teklif toplam otuz avro, yirmi kilogram kayıtlı bagaj dahil, ayrıntıları onaydan önce kontrol edelim.",
+          "translation": {
+            "fa": "این پیشنهاد در مجموع سی یوروست و بیست کیلو بار تحویلی دارد؛ جزئیات را پیش از تأیید بررسی کنیم.",
+            "en": "This offer totals thirty euros, including twenty kilograms of checked baggage; let us check the details before confirmation."
+          }
+        }
+      },
+      {
+        "id": "w057",
+        "text": "kayıtlı",
+        "pronunciation": {
+          "faReading": "کآیاِتلاِ",
+          "ipa": "/kajɯtlɯ/"
+        },
+        "meaning": {
+          "fa": "تحویلی؛ دربارهٔ بار هواپیما",
+          "en": "checked (of baggage)"
+        },
+        "example": {
+          "text": "Bu teklif toplam otuz avro, yirmi kilogram kayıtlı bagaj dahil, ayrıntıları onaydan önce kontrol edelim.",
+          "translation": {
+            "fa": "این پیشنهاد در مجموع سی یوروست و بیست کیلو بار تحویلی دارد؛ جزئیات را پیش از تأیید بررسی کنیم.",
+            "en": "This offer totals thirty euros, including twenty kilograms of checked baggage; let us check the details before confirmation."
+          }
+        }
+      },
+      {
+        "id": "w058",
+        "text": "ayrıntıları",
+        "pronunciation": {
+          "faReading": "ایراِنتاِلاراِ",
+          "ipa": "/ajɾɯntɯlaɾɯ/"
+        },
+        "meaning": {
+          "fa": "جزئیات را",
+          "en": "the details (object)"
+        },
+        "example": {
+          "text": "Bu teklif toplam otuz avro, yirmi kilogram kayıtlı bagaj dahil, ayrıntıları onaydan önce kontrol edelim.",
+          "translation": {
+            "fa": "این پیشنهاد در مجموع سی یوروست و بیست کیلو بار تحویلی دارد؛ جزئیات را پیش از تأیید بررسی کنیم.",
+            "en": "This offer totals thirty euros, including twenty kilograms of checked baggage; let us check the details before confirmation."
+          }
+        }
+      },
+      {
+        "id": "w059",
+        "text": "onaydan",
+        "pronunciation": {
+          "faReading": "اُنآیدآن",
+          "ipa": "/onajdan/"
+        },
+        "meaning": {
+          "fa": "پیش از تأیید؛ با önce",
+          "en": "before confirmation (with önce)"
+        },
+        "example": {
+          "text": "Bu teklif toplam otuz avro, yirmi kilogram kayıtlı bagaj dahil, ayrıntıları onaydan önce kontrol edelim.",
+          "translation": {
+            "fa": "این پیشنهاد در مجموع سی یوروست و بیست کیلو بار تحویلی دارد؛ جزئیات را پیش از تأیید بررسی کنیم.",
+            "en": "This offer totals thirty euros, including twenty kilograms of checked baggage; let us check the details before confirmation."
+          }
+        }
+      },
+      {
+        "id": "w060",
+        "text": "önce",
+        "pronunciation": {
+          "faReading": "ؤنجِ",
+          "ipa": "/øndʒe/"
+        },
+        "meaning": {
+          "fa": "پیش از؛ اول",
+          "en": "before; first"
+        },
+        "example": {
+          "text": "Bu teklif toplam otuz avro, yirmi kilogram kayıtlı bagaj dahil, ayrıntıları onaydan önce kontrol edelim.",
+          "translation": {
+            "fa": "این پیشنهاد در مجموع سی یوروست و بیست کیلو بار تحویلی دارد؛ جزئیات را پیش از تأیید بررسی کنیم.",
+            "en": "This offer totals thirty euros, including twenty kilograms of checked baggage; let us check the details before confirmation."
+          }
+        }
+      },
+      {
+        "id": "w061",
+        "text": "kontrol",
+        "pronunciation": {
+          "faReading": "کُنترُل",
+          "ipa": "/kontɾol/"
+        },
+        "meaning": {
+          "fa": "بررسی؛ همراه etmek",
+          "en": "checking (with etmek)"
+        },
+        "example": {
+          "text": "Bu teklif toplam otuz avro, yirmi kilogram kayıtlı bagaj dahil, ayrıntıları onaydan önce kontrol edelim.",
+          "translation": {
+            "fa": "این پیشنهاد در مجموع سی یوروست و بیست کیلو بار تحویلی دارد؛ جزئیات را پیش از تأیید بررسی کنیم.",
+            "en": "This offer totals thirty euros, including twenty kilograms of checked baggage; let us check the details before confirmation."
+          }
+        }
+      },
+      {
+        "id": "w062",
+        "text": "edelim",
+        "pronunciation": {
+          "faReading": "اِدِلیم",
+          "ipa": "/edelim/"
+        },
+        "meaning": {
+          "fa": "بکنیم؛ با kontrol: بررسی کنیم",
+          "en": "let us do; with kontrol: let us check"
+        },
+        "example": {
+          "text": "Bu teklif toplam otuz avro, yirmi kilogram kayıtlı bagaj dahil, ayrıntıları onaydan önce kontrol edelim.",
+          "translation": {
+            "fa": "این پیشنهاد در مجموع سی یوروست و بیست کیلو بار تحویلی دارد؛ جزئیات را پیش از تأیید بررسی کنیم.",
+            "en": "This offer totals thirty euros, including twenty kilograms of checked baggage; let us check the details before confirmation."
+          }
+        }
+      },
+      {
+        "id": "w063",
+        "text": "seçeneği",
+        "pronunciation": {
+          "faReading": "ساِچاِناِای",
+          "ipa": "/setʃenei/"
+        },
+        "meaning": {
+          "fa": "گزینه را",
+          "en": "the option (object)"
+        },
+        "example": {
+          "text": "Bu seçeneği istiyorum, rezervasyon işlemini başlatalım.",
+          "translation": {
+            "fa": "این گزینه را می‌خواهم؛ فرایند رزرو را شروع کنیم.",
+            "en": "I would like this option; let us start the booking process."
+          }
+        }
+      },
+      {
+        "id": "w064",
+        "text": "istiyorum",
+        "pronunciation": {
+          "faReading": "یستییُروم",
+          "ipa": "/istijoɾum/"
+        },
+        "meaning": {
+          "fa": "می‌خواهم",
+          "en": "I want"
+        },
+        "example": {
+          "text": "Bu seçeneği istiyorum, rezervasyon işlemini başlatalım.",
+          "translation": {
+            "fa": "این گزینه را می‌خواهم؛ فرایند رزرو را شروع کنیم.",
+            "en": "I would like this option; let us start the booking process."
+          }
+        }
+      },
+      {
+        "id": "w065",
+        "text": "rezervasyon",
+        "pronunciation": {
+          "faReading": "رِزِرواسیُن",
+          "ipa": "/ɾezeɾvasjon/"
+        },
+        "meaning": {
+          "fa": "رزرو",
+          "en": "reservation"
+        },
+        "example": {
+          "text": "Bu seçeneği istiyorum, rezervasyon işlemini başlatalım.",
+          "translation": {
+            "fa": "این گزینه را می‌خواهم؛ فرایند رزرو را شروع کنیم.",
+            "en": "I would like this option; let us start the booking process."
+          }
+        }
+      },
+      {
+        "id": "w066",
+        "text": "işlemini",
+        "pronunciation": {
+          "faReading": "ایشلاِماینای",
+          "ipa": "/iʃlemini/"
+        },
+        "meaning": {
+          "fa": "فرایند آن را",
+          "en": "its process (object)"
+        },
+        "example": {
+          "text": "Bu seçeneği istiyorum, rezervasyon işlemini başlatalım.",
+          "translation": {
+            "fa": "این گزینه را می‌خواهم؛ فرایند رزرو را شروع کنیم.",
+            "en": "I would like this option; let us start the booking process."
+          }
+        }
+      },
+      {
+        "id": "w067",
+        "text": "başlatalım",
+        "pronunciation": {
+          "faReading": "بآشلآتآلاِم",
+          "ipa": "/baʃlatalɯm/"
+        },
+        "meaning": {
+          "fa": "شروع کنیم",
+          "en": "let us start"
+        },
+        "example": {
+          "text": "Bu seçeneği istiyorum, rezervasyon işlemini başlatalım.",
+          "translation": {
+            "fa": "این گزینه را می‌خواهم؛ فرایند رزرو را شروع کنیم.",
+            "en": "I would like this option; let us start the booking process."
+          }
+        }
+      },
+      {
+        "id": "w068",
+        "text": "peki",
+        "pronunciation": {
+          "faReading": "پِکی",
+          "ipa": "/peki/"
+        },
+        "meaning": {
+          "fa": "بسیار خوب",
+          "en": "all right"
+        },
+        "example": {
+          "text": "Peki, yolcu bilgilerinizi alayım, ödeme ve bilet düzenleme adımlarını da açıklayayım.",
+          "translation": {
+            "fa": "بسیار خوب؛ اطلاعات مسافرتان را بگیرم و مراحل پرداخت و صدور بلیت را هم توضیح بدهم.",
+            "en": "All right; let me take your passenger details and explain payment and ticket issuance too."
+          }
+        }
+      },
+      {
+        "id": "w069",
+        "text": "yolcu",
+        "pronunciation": {
+          "faReading": "یاُلجاو",
+          "ipa": "/joldʒu/"
+        },
+        "meaning": {
+          "fa": "مسافر",
+          "en": "passenger"
+        },
+        "example": {
+          "text": "Peki, yolcu bilgilerinizi alayım, ödeme ve bilet düzenleme adımlarını da açıklayayım.",
+          "translation": {
+            "fa": "بسیار خوب؛ اطلاعات مسافرتان را بگیرم و مراحل پرداخت و صدور بلیت را هم توضیح بدهم.",
+            "en": "All right; let me take your passenger details and explain payment and ticket issuance too."
+          }
+        }
+      },
+      {
+        "id": "w070",
+        "text": "bilgilerinizi",
+        "pronunciation": {
+          "faReading": "بایلگایلاِراینایزای",
+          "ipa": "/bilɡileɾinizi/"
+        },
+        "meaning": {
+          "fa": "اطلاعاتتان را",
+          "en": "your information (object)"
+        },
+        "example": {
+          "text": "Peki, yolcu bilgilerinizi alayım, ödeme ve bilet düzenleme adımlarını da açıklayayım.",
+          "translation": {
+            "fa": "بسیار خوب؛ اطلاعات مسافرتان را بگیرم و مراحل پرداخت و صدور بلیت را هم توضیح بدهم.",
+            "en": "All right; let me take your passenger details and explain payment and ticket issuance too."
+          }
+        }
+      },
+      {
+        "id": "w071",
+        "text": "alayım",
+        "pronunciation": {
+          "faReading": "الایاِم",
+          "ipa": "/alajɯm/"
+        },
+        "meaning": {
+          "fa": "بگیرم؛ اطلاعات را دریافت کنم",
+          "en": "let me take (your details)"
+        },
+        "example": {
+          "text": "Peki, yolcu bilgilerinizi alayım, ödeme ve bilet düzenleme adımlarını da açıklayayım.",
+          "translation": {
+            "fa": "بسیار خوب؛ اطلاعات مسافرتان را بگیرم و مراحل پرداخت و صدور بلیت را هم توضیح بدهم.",
+            "en": "All right; let me take your passenger details and explain payment and ticket issuance too."
+          }
+        }
+      },
+      {
+        "id": "w072",
+        "text": "ödeme",
+        "pronunciation": {
+          "faReading": "ؤدِمِ",
+          "ipa": "/ødeme/"
+        },
+        "meaning": {
+          "fa": "پرداخت",
+          "en": "payment"
+        },
+        "example": {
+          "text": "Peki, yolcu bilgilerinizi alayım, ödeme ve bilet düzenleme adımlarını da açıklayayım.",
+          "translation": {
+            "fa": "بسیار خوب؛ اطلاعات مسافرتان را بگیرم و مراحل پرداخت و صدور بلیت را هم توضیح بدهم.",
+            "en": "All right; let me take your passenger details and explain payment and ticket issuance too."
+          }
+        }
+      },
+      {
+        "id": "w073",
+        "text": "ve",
+        "pronunciation": {
+          "faReading": "وِ",
+          "ipa": "/ve/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "and"
+        },
+        "example": {
+          "text": "Peki, yolcu bilgilerinizi alayım, ödeme ve bilet düzenleme adımlarını da açıklayayım.",
+          "translation": {
+            "fa": "بسیار خوب؛ اطلاعات مسافرتان را بگیرم و مراحل پرداخت و صدور بلیت را هم توضیح بدهم.",
+            "en": "All right; let me take your passenger details and explain payment and ticket issuance too."
+          }
+        }
+      },
+      {
+        "id": "w074",
+        "text": "bilet",
+        "pronunciation": {
+          "faReading": "بایلاِت",
+          "ipa": "/bilet/"
+        },
+        "meaning": {
+          "fa": "بلیت",
+          "en": "ticket"
+        },
+        "example": {
+          "text": "Peki, yolcu bilgilerinizi alayım, ödeme ve bilet düzenleme adımlarını da açıklayayım.",
+          "translation": {
+            "fa": "بسیار خوب؛ اطلاعات مسافرتان را بگیرم و مراحل پرداخت و صدور بلیت را هم توضیح بدهم.",
+            "en": "All right; let me take your passenger details and explain payment and ticket issuance too."
+          }
+        }
+      },
+      {
+        "id": "w075",
+        "text": "düzenleme",
+        "pronunciation": {
+          "faReading": "دوْزاِنلاِماِ",
+          "ipa": "/dyzenleme/"
+        },
+        "meaning": {
+          "fa": "صدور؛ تنظیم",
+          "en": "issuance; issuing"
+        },
+        "example": {
+          "text": "Peki, yolcu bilgilerinizi alayım, ödeme ve bilet düzenleme adımlarını da açıklayayım.",
+          "translation": {
+            "fa": "بسیار خوب؛ اطلاعات مسافرتان را بگیرم و مراحل پرداخت و صدور بلیت را هم توضیح بدهم.",
+            "en": "All right; let me take your passenger details and explain payment and ticket issuance too."
+          }
+        }
+      },
+      {
+        "id": "w076",
+        "text": "adımlarını",
+        "pronunciation": {
+          "faReading": "آداِملآراِناِ",
+          "ipa": "/adɯmlaɾɯnɯ/"
+        },
+        "meaning": {
+          "fa": "مراحل آن را",
+          "en": "its steps (object)"
+        },
+        "example": {
+          "text": "Peki, yolcu bilgilerinizi alayım, ödeme ve bilet düzenleme adımlarını da açıklayayım.",
+          "translation": {
+            "fa": "بسیار خوب؛ اطلاعات مسافرتان را بگیرم و مراحل پرداخت و صدور بلیت را هم توضیح بدهم.",
+            "en": "All right; let me take your passenger details and explain payment and ticket issuance too."
+          }
+        }
+      },
+      {
+        "id": "w077",
+        "text": "da",
+        "pronunciation": {
+          "faReading": "دا",
+          "ipa": "/da/"
+        },
+        "meaning": {
+          "fa": "هم؛ نیز",
+          "en": "also; too"
+        },
+        "example": {
+          "text": "Peki, yolcu bilgilerinizi alayım, ödeme ve bilet düzenleme adımlarını da açıklayayım.",
+          "translation": {
+            "fa": "بسیار خوب؛ اطلاعات مسافرتان را بگیرم و مراحل پرداخت و صدور بلیت را هم توضیح بدهم.",
+            "en": "All right; let me take your passenger details and explain payment and ticket issuance too."
+          }
+        }
+      },
+      {
+        "id": "w078",
+        "text": "açıklayayım",
+        "pronunciation": {
+          "faReading": "آچاِکلآیآیاِم",
+          "ipa": "/atʃɯklajajɯm/"
+        },
+        "meaning": {
+          "fa": "توضیح بدهم",
+          "en": "let me explain"
+        },
+        "example": {
+          "text": "Peki, yolcu bilgilerinizi alayım, ödeme ve bilet düzenleme adımlarını da açıklayayım.",
+          "translation": {
+            "fa": "بسیار خوب؛ اطلاعات مسافرتان را بگیرم و مراحل پرداخت و صدور بلیت را هم توضیح بدهم.",
+            "en": "All right; let me take your passenger details and explain payment and ticket issuance too."
+          }
+        }
+      },
+      {
+        "id": "w079",
+        "text": "bilgilerimi",
+        "pronunciation": {
+          "faReading": "بایلگایلاِرایمای",
+          "ipa": "/bilɡileɾimi/"
+        },
+        "meaning": {
+          "fa": "اطلاعاتم را",
+          "en": "my details (object)"
+        },
+        "example": {
+          "text": "Bilgilerimi resmî formda dolduracağım, bilet düzenlenince e-postama gönderir misiniz?",
+          "translation": {
+            "fa": "اطلاعاتم را در فرم رسمی پر می‌کنم؛ وقتی بلیت صادر شد به ایمیلم می‌فرستید؟",
+            "en": "I will fill in my details on the official form; could you email the ticket once it is issued?"
+          }
+        }
+      },
+      {
+        "id": "w080",
+        "text": "resmî",
+        "pronunciation": {
+          "faReading": "رِسمی",
+          "ipa": "/ɾesmiː/"
+        },
+        "meaning": {
+          "fa": "رسمی",
+          "en": "official"
+        },
+        "example": {
+          "text": "Bilgilerimi resmî formda dolduracağım, bilet düzenlenince e-postama gönderir misiniz?",
+          "translation": {
+            "fa": "اطلاعاتم را در فرم رسمی پر می‌کنم؛ وقتی بلیت صادر شد به ایمیلم می‌فرستید؟",
+            "en": "I will fill in my details on the official form; could you email the ticket once it is issued?"
+          }
+        }
+      },
+      {
+        "id": "w081",
+        "text": "formda",
+        "pronunciation": {
+          "faReading": "فاُرمدآ",
+          "ipa": "/foɾmda/"
+        },
+        "meaning": {
+          "fa": "در فرم",
+          "en": "on the form"
+        },
+        "example": {
+          "text": "Bilgilerimi resmî formda dolduracağım, bilet düzenlenince e-postama gönderir misiniz?",
+          "translation": {
+            "fa": "اطلاعاتم را در فرم رسمی پر می‌کنم؛ وقتی بلیت صادر شد به ایمیلم می‌فرستید؟",
+            "en": "I will fill in my details on the official form; could you email the ticket once it is issued?"
+          }
+        }
+      },
+      {
+        "id": "w082",
+        "text": "dolduracağım",
+        "pronunciation": {
+          "faReading": "داُلداورآجآاِم",
+          "ipa": "/dolduɾadʒaɯm/"
+        },
+        "meaning": {
+          "fa": "پر خواهم کرد",
+          "en": "I will fill in"
+        },
+        "example": {
+          "text": "Bilgilerimi resmî formda dolduracağım, bilet düzenlenince e-postama gönderir misiniz?",
+          "translation": {
+            "fa": "اطلاعاتم را در فرم رسمی پر می‌کنم؛ وقتی بلیت صادر شد به ایمیلم می‌فرستید؟",
+            "en": "I will fill in my details on the official form; could you email the ticket once it is issued?"
+          }
+        }
+      },
+      {
+        "id": "w083",
+        "text": "düzenlenince",
+        "pronunciation": {
+          "faReading": "دوْزاِنلاِناینجاِ",
+          "ipa": "/dyzenlenindʒe/"
+        },
+        "meaning": {
+          "fa": "وقتی صادر شود",
+          "en": "once issued"
+        },
+        "example": {
+          "text": "Bilgilerimi resmî formda dolduracağım, bilet düzenlenince e-postama gönderir misiniz?",
+          "translation": {
+            "fa": "اطلاعاتم را در فرم رسمی پر می‌کنم؛ وقتی بلیت صادر شد به ایمیلم می‌فرستید؟",
+            "en": "I will fill in my details on the official form; could you email the ticket once it is issued?"
+          }
+        }
+      },
+      {
+        "id": "w084",
+        "text": "e-postama",
+        "pronunciation": {
+          "faReading": "اِ-پاُستآمآ",
+          "ipa": "/e-postama/"
+        },
+        "meaning": {
+          "fa": "به ایمیلم",
+          "en": "to my email"
+        },
+        "example": {
+          "text": "Bilgilerimi resmî formda dolduracağım, bilet düzenlenince e-postama gönderir misiniz?",
+          "translation": {
+            "fa": "اطلاعاتم را در فرم رسمی پر می‌کنم؛ وقتی بلیت صادر شد به ایمیلم می‌فرستید؟",
+            "en": "I will fill in my details on the official form; could you email the ticket once it is issued?"
+          }
+        }
+      },
+      {
+        "id": "w085",
+        "text": "gönderir",
+        "pronunciation": {
+          "faReading": "گؤنداِرایر",
+          "ipa": "/ɡøndeɾiɾ/"
+        },
+        "meaning": {
+          "fa": "می‌فرستد؛ با misiniz: می‌فرستید؟",
+          "en": "sends; with misiniz: could you send?"
+        },
+        "example": {
+          "text": "Bilgilerimi resmî formda dolduracağım, bilet düzenlenince e-postama gönderir misiniz?",
+          "translation": {
+            "fa": "اطلاعاتم را در فرم رسمی پر می‌کنم؛ وقتی بلیت صادر شد به ایمیلم می‌فرستید؟",
+            "en": "I will fill in my details on the official form; could you email the ticket once it is issued?"
+          }
+        }
+      },
+      {
+        "id": "w086",
+        "text": "misiniz",
+        "pronunciation": {
+          "faReading": "میسینیز",
+          "ipa": "/misiniz/"
+        },
+        "meaning": {
+          "fa": "آیا شما ...؟؛ جزء پرسشی مؤدبانه",
+          "en": "polite or plural question ending"
+        },
+        "example": {
+          "text": "Bilgilerimi resmî formda dolduracağım, bilet düzenlenince e-postama gönderir misiniz?",
+          "translation": {
+            "fa": "اطلاعاتم را در فرم رسمی پر می‌کنم؛ وقتی بلیت صادر شد به ایمیلم می‌فرستید؟",
+            "en": "I will fill in my details on the official form; could you email the ticket once it is issued?"
+          }
+        }
+      },
+      {
+        "id": "w087",
+        "text": "evet",
+        "pronunciation": {
+          "faReading": "اِوِت",
+          "ipa": "/evet/"
+        },
+        "meaning": {
+          "fa": "بله",
+          "en": "yes"
+        },
+        "example": {
+          "text": "Evet, henüz ödeme ve bilet düzenleme tamamlanmadı, onay bilgilerini kontrol edeceğiz.",
+          "translation": {
+            "fa": "بله؛ پرداخت و صدور بلیت هنوز تمام نشده؛ اطلاعات تأیید را بررسی می‌کنیم.",
+            "en": "Yes; payment and ticket issuance are not complete yet; we will check the confirmation details."
+          }
+        }
+      },
+      {
+        "id": "w088",
+        "text": "henüz",
+        "pronunciation": {
+          "faReading": "هِنوْز",
+          "ipa": "/henyz/"
+        },
+        "meaning": {
+          "fa": "هنوز؛ در منفی: هنوز نه",
+          "en": "yet (in a negative statement)"
+        },
+        "example": {
+          "text": "Evet, henüz ödeme ve bilet düzenleme tamamlanmadı, onay bilgilerini kontrol edeceğiz.",
+          "translation": {
+            "fa": "بله؛ پرداخت و صدور بلیت هنوز تمام نشده؛ اطلاعات تأیید را بررسی می‌کنیم.",
+            "en": "Yes; payment and ticket issuance are not complete yet; we will check the confirmation details."
+          }
+        }
+      },
+      {
+        "id": "w089",
+        "text": "tamamlanmadı",
+        "pronunciation": {
+          "faReading": "تآمآملآنمآداِ",
+          "ipa": "/tamamlanmadɯ/"
+        },
+        "meaning": {
+          "fa": "کامل نشده",
+          "en": "is not complete"
+        },
+        "example": {
+          "text": "Evet, henüz ödeme ve bilet düzenleme tamamlanmadı, onay bilgilerini kontrol edeceğiz.",
+          "translation": {
+            "fa": "بله؛ پرداخت و صدور بلیت هنوز تمام نشده؛ اطلاعات تأیید را بررسی می‌کنیم.",
+            "en": "Yes; payment and ticket issuance are not complete yet; we will check the confirmation details."
+          }
+        }
+      },
+      {
+        "id": "w090",
+        "text": "onay",
+        "pronunciation": {
+          "faReading": "اُنآی",
+          "ipa": "/onaj/"
+        },
+        "meaning": {
+          "fa": "تأیید",
+          "en": "approval; confirmation"
+        },
+        "example": {
+          "text": "Evet, henüz ödeme ve bilet düzenleme tamamlanmadı, onay bilgilerini kontrol edeceğiz.",
+          "translation": {
+            "fa": "بله؛ پرداخت و صدور بلیت هنوز تمام نشده؛ اطلاعات تأیید را بررسی می‌کنیم.",
+            "en": "Yes; payment and ticket issuance are not complete yet; we will check the confirmation details."
+          }
+        }
+      },
+      {
+        "id": "w091",
+        "text": "bilgilerini",
+        "pronunciation": {
+          "faReading": "بایلگایلاِراینای",
+          "ipa": "/bilɡileɾini/"
+        },
+        "meaning": {
+          "fa": "اطلاعات آن را",
+          "en": "its details (object)"
+        },
+        "example": {
+          "text": "Evet, henüz ödeme ve bilet düzenleme tamamlanmadı, onay bilgilerini kontrol edeceğiz.",
+          "translation": {
+            "fa": "بله؛ پرداخت و صدور بلیت هنوز تمام نشده؛ اطلاعات تأیید را بررسی می‌کنیم.",
+            "en": "Yes; payment and ticket issuance are not complete yet; we will check the confirmation details."
+          }
+        }
+      },
+      {
+        "id": "w092",
+        "text": "edeceğiz",
+        "pronunciation": {
+          "faReading": "اِداِجاِایز",
+          "ipa": "/ededʒeiz/"
+        },
+        "meaning": {
+          "fa": "خواهیم کرد؛ با kontrol: بررسی خواهیم کرد",
+          "en": "we will do; with kontrol: we will check"
+        },
+        "example": {
+          "text": "Evet, henüz ödeme ve bilet düzenleme tamamlanmadı, onay bilgilerini kontrol edeceğiz.",
+          "translation": {
+            "fa": "بله؛ پرداخت و صدور بلیت هنوز تمام نشده؛ اطلاعات تأیید را بررسی می‌کنیم.",
+            "en": "Yes; payment and ticket issuance are not complete yet; we will check the confirmation details."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "ساخت: اگر تاریخ‌هایتان منعطف است",
+          "en": "Form: If your dates are flexible"
+        },
+        "explanation": {
+          "fa": "esnekse شرط است؛ امکان مقایسه وعدهٔ ارزان‌بودن همیشگی روز خاصی نیست.",
+          "en": "esnekse is conditional; comparison does not promise a particular day is always cheaper."
+        },
+        "example": {
+          "text": "Tarihleriniz esnekse farklı günleri karşılaştırabiliriz, fiyatlar değişebilir.",
+          "translation": {
+            "fa": "اگر تاریخ‌هایتان انعطاف‌پذیر است می‌توانیم روزهای مختلف را مقایسه کنیم؛ قیمت‌ها ممکن است تغییر کنند.",
+            "en": "If your dates are flexible, we can compare different days; prices can vary."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: possessed plural; nominal condition -sA",
+          "en": "Pattern for this use: possessed plural; nominal condition -sA"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Tarihleriniz esnekse"
+                },
+                {
+                  "text": "possessed plural; nominal condition -sA"
+                },
+                {
+                  "fa": "اگر تاریخ‌هایتان منعطف است",
+                  "en": "If your dates are flexible"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "ساخت: از گزینهٔ آخر هفته ارزان‌تر",
+          "en": "Form: Cheaper than the weekend option"
+        },
+        "explanation": {
+          "fa": "مبدأ مقایسه با -den آمده؛ şu an و baktığımız آن را به گزینه‌های فعلی محدود می‌کنند.",
+          "en": "-den marks the comparison baseline; şu an and baktığımız limit it to current options."
+        },
+        "example": {
+          "text": "Salı akşamı bir uçuş var, şu an baktığımız hafta sonu seçeneğinden daha ucuz.",
+          "translation": {
+            "fa": "سه‌شنبه‌شب پروازی هست؛ فعلاً از گزینهٔ آخر هفته‌ای که می‌بینیم ارزان‌تر است.",
+            "en": "There is a Tuesday-evening flight; it is currently cheaper than the weekend option we are viewing."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: noun + -DAn; daha + adjective",
+          "en": "Pattern for this use: noun + -DAn; daha + adjective"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "hafta sonu seçeneğinden daha ucuz"
+                },
+                {
+                  "text": "noun + -DAn; daha + adjective"
+                },
+                {
+                  "fa": "از گزینهٔ آخر هفته ارزان‌تر",
+                  "en": "Cheaper than the weekend option"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "ساخت: هشت شب حرکت می‌کند",
+          "en": "Form: It departs at eight in the evening"
+        },
+        "explanation": {
+          "fa": "akşam زمان را از صبح جدا می‌کند؛ پرواز سه‌شنبه‌شب و هشت شب سازگارند.",
+          "en": "akşam distinguishes evening from morning; Tuesday evening and eight in the evening agree."
+        },
+        "example": {
+          "text": "Akşam sekizde kalkıyor, yaklaşık iki buçuk saat sürüyor.",
+          "translation": {
+            "fa": "هشت شب حرکت می‌کند؛ حدود دو ساعت و نیم طول می‌کشد.",
+            "en": "It departs at eight in the evening and takes about two and a half hours."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: time + -DA; scheduled progressive",
+          "en": "Pattern for this use: time + -DA; scheduled progressive"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Akşam sekizde kalkıyor"
+                },
+                {
+                  "text": "time + -DA; scheduled progressive"
+                },
+                {
+                  "fa": "هشت شب حرکت می‌کند",
+                  "en": "It departs at eight in the evening"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "ساخت: بیست کیلو بار تحویلی شامل است",
+          "en": "Form: Twenty kilograms of checked baggage included"
+        },
+        "explanation": {
+          "fa": "kayıtlı bagaj بار تحویلی است؛ این سهمیه و سی یورو به همین پیشنهاد مربوط‌اند.",
+          "en": "kayıtlı bagaj is checked baggage; this allowance and thirty euros belong to this offer."
+        },
+        "example": {
+          "text": "Bu teklif toplam otuz avro, yirmi kilogram kayıtlı bagaj dahil, ayrıntıları onaydan önce kontrol edelim.",
+          "translation": {
+            "fa": "این پیشنهاد در مجموع سی یوروست و بیست کیلو بار تحویلی دارد؛ جزئیات را پیش از تأیید بررسی کنیم.",
+            "en": "This offer totals thirty euros, including twenty kilograms of checked baggage; let us check the details before confirmation."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: quantity + noun; dahil",
+          "en": "Pattern for this use: quantity + noun; dahil"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "yirmi kilogram kayıtlı bagaj dahil"
+                },
+                {
+                  "text": "quantity + noun; dahil"
+                },
+                {
+                  "fa": "بیست کیلو بار تحویلی شامل است",
+                  "en": "Twenty kilograms of checked baggage included"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "ساخت: وقتی بلیت صادر شد به ایمیلم می‌فرستید؟",
+          "en": "Form: Could you email the ticket once issued?"
+        },
+        "explanation": {
+          "fa": "düzenlenince شرط زمانیِ صدور است؛ درخواست ارسال با صدور انجام‌شده یکی نیست.",
+          "en": "düzenlenince sets the time after issuance; asking for delivery is not completed issuance."
+        },
+        "example": {
+          "text": "Bilgilerimi resmî formda dolduracağım, bilet düzenlenince e-postama gönderir misiniz?",
+          "translation": {
+            "fa": "اطلاعاتم را در فرم رسمی پر می‌کنم؛ وقتی بلیت صادر شد به ایمیلم می‌فرستید؟",
+            "en": "I will fill in my details on the official form; could you email the ticket once it is issued?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: passive + -(y)IncA; polite request",
+          "en": "Pattern for this use: passive + -(y)IncA; polite request"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "bilet düzenlenince e-postama gönderir misiniz"
+                },
+                {
+                  "text": "passive + -(y)IncA; polite request"
+                },
+                {
+                  "fa": "وقتی بلیت صادر شد به ایمیلم می‌فرستید؟",
+                  "en": "Could you email the ticket once issued?"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g06",
+        "title": {
+          "fa": "ساخت: پرداخت و صدور بلیت هنوز تمام نشده",
+          "en": "Form: Payment and ticket issuance are not complete yet"
+        },
+        "explanation": {
+          "fa": "tamamlanmadı منفی مجهول است؛ شروع رزرو، پرداخت و بلیت صادرشده سه وضعیت جدا هستند.",
+          "en": "tamamlanmadı is negative passive; starting booking, payment, and an issued ticket are separate states."
+        },
+        "example": {
+          "text": "Evet, henüz ödeme ve bilet düzenleme tamamlanmadı, onay bilgilerini kontrol edeceğiz.",
+          "translation": {
+            "fa": "بله؛ پرداخت و صدور بلیت هنوز تمام نشده؛ اطلاعات تأیید را بررسی می‌کنیم.",
+            "en": "Yes; payment and ticket issuance are not complete yet; we will check the confirmation details."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: henüz + negative past passive",
+          "en": "Pattern for this use: henüz + negative past passive"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "henüz ödeme ve bilet düzenleme tamamlanmadı"
+                },
+                {
+                  "text": "henüz + negative past passive"
+                },
+                {
+                  "fa": "پرداخت و صدور بلیت هنوز تمام نشده",
+                  "en": "Payment and ticket issuance are not complete yet"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "Tarihleriniz esnekse",
+        "pronunciation": {
+          "faReading": "تآرایهلاِراینایز اِسناِکساِ",
+          "ipa": "/taɾihleɾiniz esnekse/"
+        },
+        "meaning": {
+          "fa": "اگر تاریخ‌هایتان منعطف است",
+          "en": "If your dates are flexible"
+        },
+        "context": {
+          "fa": "esnekse شرط است؛ امکان مقایسه وعدهٔ ارزان‌بودن همیشگی روز خاصی نیست.",
+          "en": "esnekse is conditional; comparison does not promise a particular day is always cheaper."
+        },
+        "example": {
+          "text": "Tarihleriniz esnekse farklı günleri karşılaştırabiliriz, fiyatlar değişebilir.",
+          "translation": {
+            "fa": "اگر تاریخ‌هایتان انعطاف‌پذیر است می‌توانیم روزهای مختلف را مقایسه کنیم؛ قیمت‌ها ممکن است تغییر کنند.",
+            "en": "If your dates are flexible, we can compare different days; prices can vary."
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "hafta sonu seçeneğinden daha ucuz",
+        "pronunciation": {
+          "faReading": "هافتا سُنو ساِچاِناِاینداِن داها اوجاوز",
+          "ipa": "/hafta sonu setʃeneinden daha udʒuz/"
+        },
+        "meaning": {
+          "fa": "از گزینهٔ آخر هفته ارزان‌تر",
+          "en": "Cheaper than the weekend option"
+        },
+        "context": {
+          "fa": "مبدأ مقایسه با -den آمده؛ şu an و baktığımız آن را به گزینه‌های فعلی محدود می‌کنند.",
+          "en": "-den marks the comparison baseline; şu an and baktığımız limit it to current options."
+        },
+        "example": {
+          "text": "Salı akşamı bir uçuş var, şu an baktığımız hafta sonu seçeneğinden daha ucuz.",
+          "translation": {
+            "fa": "سه‌شنبه‌شب پروازی هست؛ فعلاً از گزینهٔ آخر هفته‌ای که می‌بینیم ارزان‌تر است.",
+            "en": "There is a Tuesday-evening flight; it is currently cheaper than the weekend option we are viewing."
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "Akşam sekizde kalkıyor",
+        "pronunciation": {
+          "faReading": "اکشام ساِکایزداِ کآلکاِیاُر",
+          "ipa": "/akʃam sekizde kalkɯjoɾ/"
+        },
+        "meaning": {
+          "fa": "هشت شب حرکت می‌کند",
+          "en": "It departs at eight in the evening"
+        },
+        "context": {
+          "fa": "akşam زمان را از صبح جدا می‌کند؛ پرواز سه‌شنبه‌شب و هشت شب سازگارند.",
+          "en": "akşam distinguishes evening from morning; Tuesday evening and eight in the evening agree."
+        },
+        "example": {
+          "text": "Akşam sekizde kalkıyor, yaklaşık iki buçuk saat sürüyor.",
+          "translation": {
+            "fa": "هشت شب حرکت می‌کند؛ حدود دو ساعت و نیم طول می‌کشد.",
+            "en": "It departs at eight in the evening and takes about two and a half hours."
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "yirmi kilogram kayıtlı bagaj dahil",
+        "pronunciation": {
+          "faReading": "ییرمی کایلاُگرآم کآیاِتلاِ بآگآژ داآهیل",
+          "ipa": "/jiɾmi kiloɡɾam kajɯtlɯ baɡaʒ daːhil/"
+        },
+        "meaning": {
+          "fa": "بیست کیلو بار تحویلی شامل است",
+          "en": "Twenty kilograms of checked baggage included"
+        },
+        "context": {
+          "fa": "kayıtlı bagaj بار تحویلی است؛ این سهمیه و سی یورو به همین پیشنهاد مربوط‌اند.",
+          "en": "kayıtlı bagaj is checked baggage; this allowance and thirty euros belong to this offer."
+        },
+        "example": {
+          "text": "Bu teklif toplam otuz avro, yirmi kilogram kayıtlı bagaj dahil, ayrıntıları onaydan önce kontrol edelim.",
+          "translation": {
+            "fa": "این پیشنهاد در مجموع سی یوروست و بیست کیلو بار تحویلی دارد؛ جزئیات را پیش از تأیید بررسی کنیم.",
+            "en": "This offer totals thirty euros, including twenty kilograms of checked baggage; let us check the details before confirmation."
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "bilet düzenlenince e-postama gönderir misiniz",
+        "pronunciation": {
+          "faReading": "بایلاِت دوْزاِنلاِناینجاِ اِ-پاُستآمآ گؤنداِرایر میسینیز",
+          "ipa": "/bilet dyzenlenindʒe e-postama ɡøndeɾiɾ misiniz/"
+        },
+        "meaning": {
+          "fa": "وقتی بلیت صادر شد به ایمیلم می‌فرستید؟",
+          "en": "Could you email the ticket once issued?"
+        },
+        "context": {
+          "fa": "düzenlenince شرط زمانیِ صدور است؛ درخواست ارسال با صدور انجام‌شده یکی نیست.",
+          "en": "düzenlenince sets the time after issuance; asking for delivery is not completed issuance."
+        },
+        "example": {
+          "text": "Bilgilerimi resmî formda dolduracağım, bilet düzenlenince e-postama gönderir misiniz?",
+          "translation": {
+            "fa": "اطلاعاتم را در فرم رسمی پر می‌کنم؛ وقتی بلیت صادر شد به ایمیلم می‌فرستید؟",
+            "en": "I will fill in my details on the official form; could you email the ticket once it is issued?"
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "henüz ödeme ve bilet düzenleme tamamlanmadı",
+        "pronunciation": {
+          "faReading": "هِنوْز ؤدِمِ وِ بایلاِت دوْزاِنلاِماِ تآمآملآنمآداِ",
+          "ipa": "/henyz ødeme ve bilet dyzenleme tamamlanmadɯ/"
+        },
+        "meaning": {
+          "fa": "پرداخت و صدور بلیت هنوز تمام نشده",
+          "en": "Payment and ticket issuance are not complete yet"
+        },
+        "context": {
+          "fa": "tamamlanmadı منفی مجهول است؛ شروع رزرو، پرداخت و بلیت صادرشده سه وضعیت جدا هستند.",
+          "en": "tamamlanmadı is negative passive; starting booking, payment, and an issued ticket are separate states."
+        },
+        "example": {
+          "text": "Evet, henüz ödeme ve bilet düzenleme tamamlanmadı, onay bilgilerini kontrol edeceğiz.",
+          "translation": {
+            "fa": "بله؛ پرداخت و صدور بلیت هنوز تمام نشده؛ اطلاعات تأیید را بررسی می‌کنیم.",
+            "en": "Yes; payment and ticket issuance are not complete yet; we will check the confirmation details."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "وضعیت انتخاب رضا در پایان چیست؟",
+          "en": "What is the status of Reza's choice at the end?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "سفر انجام و چمدان تحویل شده",
+              "en": "Trip completed and baggage collected"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "بلیت قطار خریداری شده",
+              "en": "Train ticket purchased"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "گزینهٔ سه‌شنبه‌شب را می‌خواهد؛ پرداخت و صدور هنوز کامل نیست",
+              "en": "He wants the Tuesday-evening option; payment and issuance are incomplete"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "ترجیح و شروع رزرو با پرداخت و بلیت نهایی فرق دارد.",
+          "en": "Preference and booking initiation differ from payment and a final ticket."
+        },
+        "evidenceTurnIds": [
+          "t01",
+          "t03",
+          "t04",
+          "t09",
+          "t12"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "پرواز چه زمانی و چه مدت است؟",
+          "en": "When is the flight and how long does it take?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "سه‌شنبه ساعت هشت شب؛ حدود دو ساعت و نیم",
+              "en": "Tuesday at eight in the evening; about two and a half hours"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "سه‌شنبه ساعت هشت صبح؛ سه ساعت",
+              "en": "Tuesday at eight in the morning; three hours"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "شنبه ساعت دو؛ هشت ساعت",
+              "en": "Saturday at two; eight hours"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "akşam sekizde با سه‌شنبه‌شب سازگار است؛ مدت تخمینی است.",
+          "en": "akşam sekizde agrees with Tuesday evening; duration is approximate."
+        },
+        "evidenceTurnIds": [
+          "t04",
+          "t05",
+          "t06"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "قیمت و بار همین پیشنهاد چیست؟",
+          "en": "What are this offer's fare and allowance?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "بیست یورو با سی کیلو بار دستی",
+              "en": "Twenty euros with thirty kilograms of cabin baggage"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "در مجموع سی یورو با بیست کیلو بار تحویلی",
+              "en": "Thirty euros total with twenty kilograms of checked baggage"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "سی یورو بدون بار",
+              "en": "Thirty euros without baggage"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "عددها و نوع بار به همین پیشنهاد محدودند.",
+          "en": "The figures and baggage type are scoped to this offer."
+        },
+        "evidenceTurnIds": [
+          "t07",
+          "t08"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "مقایسهٔ قیمت چه محدودیتی دارد؟",
+          "en": "What limits the price comparison?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "سه‌شنبه در همه‌جا همیشه ارزان‌ترین است",
+              "en": "Tuesday is always cheapest everywhere"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "آخر هفته همیشه رایگان است",
+              "en": "Weekends are always free"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "همین گزینه‌های فعلی؛ سه‌شنبه همیشه ارزان‌ترین نیست",
+              "en": "These current options; Tuesday is not always cheapest"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "şu an و baktığımız محدودهٔ مقایسه را مشخص می‌کنند.",
+          "en": "şu an and baktığımız limit the comparison."
+        },
+        "evidenceTurnIds": [
+          "t02",
+          "t04"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "بلیت چه زمانی ایمیل می‌شود؟",
+          "en": "When will the ticket be emailed?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "وقتی صادر شود؛ صدور هنوز تمام نشده",
+              "en": "Once issued; issuance is not yet complete"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "قبلاً ارسال و دریافت شده",
+              "en": "It has already been sent and received"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "پیش از هر رزرو به‌طور خودکار",
+              "en": "Automatically before any booking"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "düzenlenince وابستگی به صدور را می‌گوید؛ رسید ایمیل گزارش نشده است.",
+          "en": "düzenlenince makes delivery depend on issuance; email receipt is not reported."
+        },
+        "evidenceTurnIds": [
+          "t10",
+          "t11",
+          "t12"
+        ]
+      }
+    ]
+  }
+}

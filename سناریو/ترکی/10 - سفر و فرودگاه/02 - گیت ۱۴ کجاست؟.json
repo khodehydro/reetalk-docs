@@ -1,0 +1,2797 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "tr-t10-s02",
+  "categoryId": "travel-and-airport",
+  "targetLanguage": "tr",
+  "locale": "tr-TR",
+  "level": "A1",
+  "title": {
+    "fa": "گیت ۱۴ کجاست؟",
+    "en": "Where Is Gate 14?"
+  },
+  "objective": {
+    "fa": "مسیر دروازه و زمان شروع پذیرش را بپرس و از دستور بازرسی همان محل پیروی کن.",
+    "en": "Ask for gate directions and boarding start; follow the local security instructions."
+  },
+  "speakers": [
+    {
+      "id": "traveler",
+      "name": "Traveler",
+      "gender": "man"
+    },
+    {
+      "id": "officer",
+      "name": "Officer",
+      "gender": "woman"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "traveler",
+      "text": "Afedersiniz, on dört numaralı kapı nerede, bulamıyorum.",
+      "translation": {
+        "fa": "ببخشید؛ دروازهٔ شمارهٔ چهارده کجاست؛ پیدایش نمی‌کنم.",
+        "en": "Excuse me; where is gate fourteen? I cannot find it."
+      },
+      "tokens": [
+        {
+          "surface": "Afedersiniz,",
+          "gloss": {
+            "fa": "ببخشید",
+            "en": "excuse me"
+          }
+        },
+        {
+          "surface": "on",
+          "gloss": {
+            "fa": "ده",
+            "en": "ten"
+          }
+        },
+        {
+          "surface": "dört",
+          "gloss": {
+            "fa": "چهار",
+            "en": "four"
+          }
+        },
+        {
+          "surface": "numaralı",
+          "gloss": {
+            "fa": "به شمارهٔ؛ شماره‌دار",
+            "en": "numbered"
+          }
+        },
+        {
+          "surface": "kapı",
+          "gloss": {
+            "fa": "در؛ دروازهٔ سوارشدن",
+            "en": "gate; door"
+          }
+        },
+        {
+          "surface": "nerede,",
+          "gloss": {
+            "fa": "کجا",
+            "en": "where"
+          }
+        },
+        {
+          "surface": "bulamıyorum.",
+          "gloss": {
+            "fa": "پیدا نمی‌کنم؛ نمی‌توانم پیدا کنم",
+            "en": "I cannot find"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "officer",
+      "text": "İkinci katta, kafenin yanındaki yürüyen merdiveni kullanın.",
+      "translation": {
+        "fa": "طبقهٔ دوم است؛ از پله‌برقی کنار کافه استفاده کنید.",
+        "en": "On the second floor; use the escalator beside the cafe."
+      },
+      "tokens": [
+        {
+          "surface": "İkinci",
+          "gloss": {
+            "fa": "دوم",
+            "en": "second"
+          }
+        },
+        {
+          "surface": "katta,",
+          "gloss": {
+            "fa": "در طبقه",
+            "en": "on the floor"
+          }
+        },
+        {
+          "surface": "kafenin",
+          "gloss": {
+            "fa": "کافه؛ در ترکیب ملکی",
+            "en": "of the cafe"
+          }
+        },
+        {
+          "surface": "yanındaki",
+          "gloss": {
+            "fa": "کنارِ؛ که کنار است",
+            "en": "next to; alongside"
+          }
+        },
+        {
+          "surface": "yürüyen",
+          "gloss": {
+            "fa": "متحرک؛ با merdiven: پله‌برقی",
+            "en": "moving (with merdiven: escalator)"
+          }
+        },
+        {
+          "surface": "merdiveni",
+          "gloss": {
+            "fa": "پلکان را؛ در ترکیب پله‌برقی",
+            "en": "the stairs (object; with yürüyen: escalator)"
+          }
+        },
+        {
+          "surface": "kullanın.",
+          "gloss": {
+            "fa": "استفاده کنید",
+            "en": "use (polite imperative)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "traveler",
+      "text": "Buradan uzak mı, uçağa biniş ne zaman başlıyor?",
+      "translation": {
+        "fa": "از اینجا دور است؛ سوارشدن به هواپیما کی شروع می‌شود؟",
+        "en": "Is it far from here, and when does boarding start?"
+      },
+      "tokens": [
+        {
+          "surface": "Buradan",
+          "gloss": {
+            "fa": "از اینجا",
+            "en": "from here"
+          }
+        },
+        {
+          "surface": "uzak",
+          "gloss": {
+            "fa": "دور",
+            "en": "far"
+          }
+        },
+        {
+          "surface": "mı,",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        },
+        {
+          "surface": "uçağa",
+          "gloss": {
+            "fa": "به هواپیما؛ برای سوارشدن",
+            "en": "onto the plane"
+          }
+        },
+        {
+          "surface": "biniş",
+          "gloss": {
+            "fa": "سوارشدن؛ پذیرش سوارشدن",
+            "en": "boarding"
+          }
+        },
+        {
+          "surface": "ne",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "zaman",
+          "gloss": {
+            "fa": "زمان؛ با o: پس",
+            "en": "time; with o: then"
+          }
+        },
+        {
+          "surface": "başlıyor?",
+          "gloss": {
+            "fa": "شروع می‌کند",
+            "en": "starts; is starting"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "officer",
+      "text": "Yaklaşık beş dakikalık yürüyüş, biniş kırk dakika sonra başlıyor.",
+      "translation": {
+        "fa": "حدود پنج دقیقه پیاده است؛ سوارشدن چهل دقیقهٔ دیگر شروع می‌شود.",
+        "en": "About a five-minute walk; boarding starts in forty minutes."
+      },
+      "tokens": [
+        {
+          "surface": "Yaklaşık",
+          "gloss": {
+            "fa": "حدود",
+            "en": "approximately"
+          }
+        },
+        {
+          "surface": "beş",
+          "gloss": {
+            "fa": "پنج",
+            "en": "five"
+          }
+        },
+        {
+          "surface": "dakikalık",
+          "gloss": {
+            "fa": "دقیقه‌ای",
+            "en": "minute-long"
+          }
+        },
+        {
+          "surface": "yürüyüş,",
+          "gloss": {
+            "fa": "پیاده‌روی",
+            "en": "walk"
+          }
+        },
+        {
+          "surface": "biniş",
+          "gloss": {
+            "fa": "سوارشدن؛ پذیرش سوارشدن",
+            "en": "boarding"
+          }
+        },
+        {
+          "surface": "kırk",
+          "gloss": {
+            "fa": "چهل",
+            "en": "forty"
+          }
+        },
+        {
+          "surface": "dakika",
+          "gloss": {
+            "fa": "دقیقه",
+            "en": "minute"
+          }
+        },
+        {
+          "surface": "sonra",
+          "gloss": {
+            "fa": "پس از؛ سپس",
+            "en": "after; then"
+          }
+        },
+        {
+          "surface": "başlıyor.",
+          "gloss": {
+            "fa": "شروع می‌کند",
+            "en": "starts; is starting"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "traveler",
+      "text": "Anladım, kapıya gitmeden önce güvenlik kontrolünden geçecek miyim?",
+      "translation": {
+        "fa": "فهمیدم؛ پیش از رفتن به دروازه از بازرسی امنیتی می‌گذرم؟",
+        "en": "I see; will I go through security before going to the gate?"
+      },
+      "tokens": [
+        {
+          "surface": "Anladım,",
+          "gloss": {
+            "fa": "فهمیدم",
+            "en": "I understood"
+          }
+        },
+        {
+          "surface": "kapıya",
+          "gloss": {
+            "fa": "به دروازه",
+            "en": "to the gate"
+          }
+        },
+        {
+          "surface": "gitmeden",
+          "gloss": {
+            "fa": "قبل از رفتن؛ همراه önce",
+            "en": "before going (with önce)"
+          }
+        },
+        {
+          "surface": "önce",
+          "gloss": {
+            "fa": "پیش از؛ اول",
+            "en": "before; first"
+          }
+        },
+        {
+          "surface": "güvenlik",
+          "gloss": {
+            "fa": "امنیت",
+            "en": "security"
+          }
+        },
+        {
+          "surface": "kontrolünden",
+          "gloss": {
+            "fa": "از بازرسی",
+            "en": "through the check"
+          }
+        },
+        {
+          "surface": "geçecek",
+          "gloss": {
+            "fa": "خواهد گذشت؛ با miyim: عبور خواهم کرد؟",
+            "en": "will pass; with miyim: will I go through?"
+          }
+        },
+        {
+          "surface": "miyim?",
+          "gloss": {
+            "fa": "آیا من ...؟؛ جزء پرسشی",
+            "en": "first-person question ending"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "officer",
+      "text": "Evet, bu güzergâhta kontrol kapıdan önce, biniş kartınızı hazır tutun.",
+      "translation": {
+        "fa": "بله؛ در این مسیر بازرسی پیش از دروازه است؛ کارت پرواز را آماده نگه دارید.",
+        "en": "Yes; on this route security is before the gate; keep your boarding pass ready."
+      },
+      "tokens": [
+        {
+          "surface": "Evet,",
+          "gloss": {
+            "fa": "بله",
+            "en": "yes"
+          }
+        },
+        {
+          "surface": "bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "güzergâhta",
+          "gloss": {
+            "fa": "در مسیر",
+            "en": "on the route"
+          }
+        },
+        {
+          "surface": "kontrol",
+          "gloss": {
+            "fa": "بازرسی امنیتی",
+            "en": "security check"
+          }
+        },
+        {
+          "surface": "kapıdan",
+          "gloss": {
+            "fa": "پیش از دروازه؛ با önce",
+            "en": "before the gate (with önce)"
+          }
+        },
+        {
+          "surface": "önce,",
+          "gloss": {
+            "fa": "پیش از؛ اول",
+            "en": "before; first"
+          }
+        },
+        {
+          "surface": "biniş",
+          "gloss": {
+            "fa": "سوارشدن؛ پذیرش سوارشدن",
+            "en": "boarding"
+          }
+        },
+        {
+          "surface": "kartınızı",
+          "gloss": {
+            "fa": "کارتتان را",
+            "en": "your card (object)"
+          }
+        },
+        {
+          "surface": "hazır",
+          "gloss": {
+            "fa": "آماده",
+            "en": "ready"
+          }
+        },
+        {
+          "surface": "tutun.",
+          "gloss": {
+            "fa": "نگه دارید",
+            "en": "keep (polite imperative)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "traveler",
+      "text": "Hazır, ayakkabılarımı çıkarmam gerekiyor mu?",
+      "translation": {
+        "fa": "آماده است؛ باید کفش‌هایم را دربیاورم؟",
+        "en": "It is ready; do I need to remove my shoes?"
+      },
+      "tokens": [
+        {
+          "surface": "Hazır,",
+          "gloss": {
+            "fa": "آماده",
+            "en": "ready"
+          }
+        },
+        {
+          "surface": "ayakkabılarımı",
+          "gloss": {
+            "fa": "کفش‌هایم را",
+            "en": "my shoes (object)"
+          }
+        },
+        {
+          "surface": "çıkarmam",
+          "gloss": {
+            "fa": "بیرون‌آوردن من",
+            "en": "my removing"
+          }
+        },
+        {
+          "surface": "gerekiyor",
+          "gloss": {
+            "fa": "لازم است",
+            "en": "is necessary"
+          }
+        },
+        {
+          "surface": "mu?",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "officer",
+      "text": "Bu kontrol için görevli çıkarmanızı istiyor, ayakkabılarınızı ve çantanızı tepsiye koyun.",
+      "translation": {
+        "fa": "برای این بازرسی مسئول می‌خواهد دربیاورید؛ کفش‌ها و کیفتان را در سینی بگذارید.",
+        "en": "For this check the security officer asks you to remove them; put your shoes and bag in the tray."
+      },
+      "tokens": [
+        {
+          "surface": "Bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "kontrol",
+          "gloss": {
+            "fa": "بازرسی امنیتی",
+            "en": "security check"
+          }
+        },
+        {
+          "surface": "için",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "görevli",
+          "gloss": {
+            "fa": "مسئول",
+            "en": "staff member; officer"
+          }
+        },
+        {
+          "surface": "çıkarmanızı",
+          "gloss": {
+            "fa": "بیرون‌آوردن شما را",
+            "en": "your removing (object)"
+          }
+        },
+        {
+          "surface": "istiyor,",
+          "gloss": {
+            "fa": "می‌خواهد",
+            "en": "wants"
+          }
+        },
+        {
+          "surface": "ayakkabılarınızı",
+          "gloss": {
+            "fa": "کفش‌هایتان را",
+            "en": "your shoes (object)"
+          }
+        },
+        {
+          "surface": "ve",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "çantanızı",
+          "gloss": {
+            "fa": "کیفتان را",
+            "en": "your bag (object)"
+          }
+        },
+        {
+          "surface": "tepsiye",
+          "gloss": {
+            "fa": "در سینی؛ به سینی",
+            "en": "into the tray"
+          }
+        },
+        {
+          "surface": "koyun.",
+          "gloss": {
+            "fa": "بگذارید",
+            "en": "put (polite imperative)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "traveler",
+      "text": "Tamam, görevlinin talimatlarına uyacağım, teşekkürler.",
+      "translation": {
+        "fa": "باشد؛ از دستورهای مسئول پیروی می‌کنم؛ ممنون.",
+        "en": "All right; I will follow the officer's instructions; thank you."
+      },
+      "tokens": [
+        {
+          "surface": "Tamam,",
+          "gloss": {
+            "fa": "باشد",
+            "en": "all right"
+          }
+        },
+        {
+          "surface": "görevlinin",
+          "gloss": {
+            "fa": "مسئولِ؛ از مسئول",
+            "en": "of the officer"
+          }
+        },
+        {
+          "surface": "talimatlarına",
+          "gloss": {
+            "fa": "به دستورها؛ در رعایت‌کردن",
+            "en": "the instructions (dative)"
+          }
+        },
+        {
+          "surface": "uyacağım,",
+          "gloss": {
+            "fa": "پیروی خواهم کرد",
+            "en": "I will follow; obey"
+          }
+        },
+        {
+          "surface": "teşekkürler.",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "officer",
+      "text": "Rica ederim, kontrolden sonra tabelaları takip edin, kapı ve saat değişikliklerini kontrol edin.",
+      "translation": {
+        "fa": "خواهش می‌کنم؛ پس از بازرسی تابلوها را دنبال کنید و تغییرات دروازه و ساعت را بررسی کنید.",
+        "en": "You are welcome; follow the signs after security and check for gate and time changes."
+      },
+      "tokens": [
+        {
+          "surface": "Rica",
+          "gloss": {
+            "fa": "خواهش؛ در پاسخ تشکر",
+            "en": "request (in you're welcome)"
+          }
+        },
+        {
+          "surface": "ederim,",
+          "gloss": {
+            "fa": "می‌کنم؛ در تشکر یا پاسخ آن",
+            "en": "I do (in thanking or responding)"
+          }
+        },
+        {
+          "surface": "kontrolden",
+          "gloss": {
+            "fa": "از بازرسی؛ پس از بازرسی با sonra",
+            "en": "from the check (with sonra: after security)"
+          }
+        },
+        {
+          "surface": "sonra",
+          "gloss": {
+            "fa": "پس از؛ سپس",
+            "en": "after; then"
+          }
+        },
+        {
+          "surface": "tabelaları",
+          "gloss": {
+            "fa": "تابلوها را",
+            "en": "the signs (object)"
+          }
+        },
+        {
+          "surface": "takip",
+          "gloss": {
+            "fa": "دنبال‌کردن؛ با etmek",
+            "en": "following; monitoring (with etmek)"
+          }
+        },
+        {
+          "surface": "edin,",
+          "gloss": {
+            "fa": "بکنید؛ با takip و kontrol: دنبال و بررسی کنید",
+            "en": "do; with takip: follow; with kontrol: check"
+          }
+        },
+        {
+          "surface": "kapı",
+          "gloss": {
+            "fa": "در؛ دروازهٔ سوارشدن",
+            "en": "gate; door"
+          }
+        },
+        {
+          "surface": "ve",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "saat",
+          "gloss": {
+            "fa": "ساعت؛ زمان روز",
+            "en": "time of day"
+          }
+        },
+        {
+          "surface": "değişikliklerini",
+          "gloss": {
+            "fa": "تغییرات را",
+            "en": "the changes (object)"
+          }
+        },
+        {
+          "surface": "kontrol",
+          "gloss": {
+            "fa": "بررسی؛ همراه etmek",
+            "en": "checking (with etmek)"
+          }
+        },
+        {
+          "surface": "edin.",
+          "gloss": {
+            "fa": "بکنید؛ با takip و kontrol: دنبال و بررسی کنید",
+            "en": "do; with takip: follow; with kontrol: check"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "afedersiniz",
+        "pronunciation": {
+          "faReading": "افِدِرسینیز",
+          "ipa": "/afedeɾsiniz/"
+        },
+        "meaning": {
+          "fa": "ببخشید",
+          "en": "excuse me"
+        },
+        "example": {
+          "text": "Afedersiniz, on dört numaralı kapı nerede, bulamıyorum.",
+          "translation": {
+            "fa": "ببخشید؛ دروازهٔ شمارهٔ چهارده کجاست؛ پیدایش نمی‌کنم.",
+            "en": "Excuse me; where is gate fourteen? I cannot find it."
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "on",
+        "pronunciation": {
+          "faReading": "اُن",
+          "ipa": "/on/"
+        },
+        "meaning": {
+          "fa": "ده",
+          "en": "ten"
+        },
+        "example": {
+          "text": "Afedersiniz, on dört numaralı kapı nerede, bulamıyorum.",
+          "translation": {
+            "fa": "ببخشید؛ دروازهٔ شمارهٔ چهارده کجاست؛ پیدایش نمی‌کنم.",
+            "en": "Excuse me; where is gate fourteen? I cannot find it."
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "dört",
+        "pronunciation": {
+          "faReading": "دؤرت",
+          "ipa": "/døɾt/"
+        },
+        "meaning": {
+          "fa": "چهار",
+          "en": "four"
+        },
+        "example": {
+          "text": "Afedersiniz, on dört numaralı kapı nerede, bulamıyorum.",
+          "translation": {
+            "fa": "ببخشید؛ دروازهٔ شمارهٔ چهارده کجاست؛ پیدایش نمی‌کنم.",
+            "en": "Excuse me; where is gate fourteen? I cannot find it."
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "numaralı",
+        "pronunciation": {
+          "faReading": "نومارالاِ",
+          "ipa": "/numaɾalɯ/"
+        },
+        "meaning": {
+          "fa": "به شمارهٔ؛ شماره‌دار",
+          "en": "numbered"
+        },
+        "example": {
+          "text": "Afedersiniz, on dört numaralı kapı nerede, bulamıyorum.",
+          "translation": {
+            "fa": "ببخشید؛ دروازهٔ شمارهٔ چهارده کجاست؛ پیدایش نمی‌کنم.",
+            "en": "Excuse me; where is gate fourteen? I cannot find it."
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "kapı",
+        "pronunciation": {
+          "faReading": "کآپاِ",
+          "ipa": "/kapɯ/"
+        },
+        "meaning": {
+          "fa": "در؛ دروازهٔ سوارشدن",
+          "en": "gate; door"
+        },
+        "example": {
+          "text": "Afedersiniz, on dört numaralı kapı nerede, bulamıyorum.",
+          "translation": {
+            "fa": "ببخشید؛ دروازهٔ شمارهٔ چهارده کجاست؛ پیدایش نمی‌کنم.",
+            "en": "Excuse me; where is gate fourteen? I cannot find it."
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "nerede",
+        "pronunciation": {
+          "faReading": "نِرِدِ",
+          "ipa": "/neɾede/"
+        },
+        "meaning": {
+          "fa": "کجا",
+          "en": "where"
+        },
+        "example": {
+          "text": "Afedersiniz, on dört numaralı kapı nerede, bulamıyorum.",
+          "translation": {
+            "fa": "ببخشید؛ دروازهٔ شمارهٔ چهارده کجاست؛ پیدایش نمی‌کنم.",
+            "en": "Excuse me; where is gate fourteen? I cannot find it."
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "bulamıyorum",
+        "pronunciation": {
+          "faReading": "بولاماِیُروم",
+          "ipa": "/bulamɯjoɾum/"
+        },
+        "meaning": {
+          "fa": "پیدا نمی‌کنم؛ نمی‌توانم پیدا کنم",
+          "en": "I cannot find"
+        },
+        "example": {
+          "text": "Afedersiniz, on dört numaralı kapı nerede, bulamıyorum.",
+          "translation": {
+            "fa": "ببخشید؛ دروازهٔ شمارهٔ چهارده کجاست؛ پیدایش نمی‌کنم.",
+            "en": "Excuse me; where is gate fourteen? I cannot find it."
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "ikinci",
+        "pronunciation": {
+          "faReading": "یکینجی",
+          "ipa": "/ikindʒi/"
+        },
+        "meaning": {
+          "fa": "دوم",
+          "en": "second"
+        },
+        "example": {
+          "text": "İkinci katta, kafenin yanındaki yürüyen merdiveni kullanın.",
+          "translation": {
+            "fa": "طبقهٔ دوم است؛ از پله‌برقی کنار کافه استفاده کنید.",
+            "en": "On the second floor; use the escalator beside the cafe."
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "katta",
+        "pronunciation": {
+          "faReading": "کاتتا",
+          "ipa": "/katta/"
+        },
+        "meaning": {
+          "fa": "در طبقه",
+          "en": "on the floor"
+        },
+        "example": {
+          "text": "İkinci katta, kafenin yanındaki yürüyen merdiveni kullanın.",
+          "translation": {
+            "fa": "طبقهٔ دوم است؛ از پله‌برقی کنار کافه استفاده کنید.",
+            "en": "On the second floor; use the escalator beside the cafe."
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "kafenin",
+        "pronunciation": {
+          "faReading": "کآفاِناین",
+          "ipa": "/kafenin/"
+        },
+        "meaning": {
+          "fa": "کافه؛ در ترکیب ملکی",
+          "en": "of the cafe"
+        },
+        "example": {
+          "text": "İkinci katta, kafenin yanındaki yürüyen merdiveni kullanın.",
+          "translation": {
+            "fa": "طبقهٔ دوم است؛ از پله‌برقی کنار کافه استفاده کنید.",
+            "en": "On the second floor; use the escalator beside the cafe."
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "yanındaki",
+        "pronunciation": {
+          "faReading": "یاناِنداکی",
+          "ipa": "/janɯndaki/"
+        },
+        "meaning": {
+          "fa": "کنارِ؛ که کنار است",
+          "en": "next to; alongside"
+        },
+        "example": {
+          "text": "İkinci katta, kafenin yanındaki yürüyen merdiveni kullanın.",
+          "translation": {
+            "fa": "طبقهٔ دوم است؛ از پله‌برقی کنار کافه استفاده کنید.",
+            "en": "On the second floor; use the escalator beside the cafe."
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "yürüyen",
+        "pronunciation": {
+          "faReading": "یوْروْیاِن",
+          "ipa": "/jyɾyjen/"
+        },
+        "meaning": {
+          "fa": "متحرک؛ با merdiven: پله‌برقی",
+          "en": "moving (with merdiven: escalator)"
+        },
+        "example": {
+          "text": "İkinci katta, kafenin yanındaki yürüyen merdiveni kullanın.",
+          "translation": {
+            "fa": "طبقهٔ دوم است؛ از پله‌برقی کنار کافه استفاده کنید.",
+            "en": "On the second floor; use the escalator beside the cafe."
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "merdiveni",
+        "pronunciation": {
+          "faReading": "ماِردایواِنای",
+          "ipa": "/meɾdiveni/"
+        },
+        "meaning": {
+          "fa": "پلکان را؛ در ترکیب پله‌برقی",
+          "en": "the stairs (object; with yürüyen: escalator)"
+        },
+        "example": {
+          "text": "İkinci katta, kafenin yanındaki yürüyen merdiveni kullanın.",
+          "translation": {
+            "fa": "طبقهٔ دوم است؛ از پله‌برقی کنار کافه استفاده کنید.",
+            "en": "On the second floor; use the escalator beside the cafe."
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "kullanın",
+        "pronunciation": {
+          "faReading": "کاوللآناِن",
+          "ipa": "/kullanɯn/"
+        },
+        "meaning": {
+          "fa": "استفاده کنید",
+          "en": "use (polite imperative)"
+        },
+        "example": {
+          "text": "İkinci katta, kafenin yanındaki yürüyen merdiveni kullanın.",
+          "translation": {
+            "fa": "طبقهٔ دوم است؛ از پله‌برقی کنار کافه استفاده کنید.",
+            "en": "On the second floor; use the escalator beside the cafe."
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "buradan",
+        "pronunciation": {
+          "faReading": "بورادان",
+          "ipa": "/buɾadan/"
+        },
+        "meaning": {
+          "fa": "از اینجا",
+          "en": "from here"
+        },
+        "example": {
+          "text": "Buradan uzak mı, uçağa biniş ne zaman başlıyor?",
+          "translation": {
+            "fa": "از اینجا دور است؛ سوارشدن به هواپیما کی شروع می‌شود؟",
+            "en": "Is it far from here, and when does boarding start?"
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "uzak",
+        "pronunciation": {
+          "faReading": "وزاک",
+          "ipa": "/uzak/"
+        },
+        "meaning": {
+          "fa": "دور",
+          "en": "far"
+        },
+        "example": {
+          "text": "Buradan uzak mı, uçağa biniş ne zaman başlıyor?",
+          "translation": {
+            "fa": "از اینجا دور است؛ سوارشدن به هواپیما کی شروع می‌شود؟",
+            "en": "Is it far from here, and when does boarding start?"
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "mı",
+        "pronunciation": {
+          "faReading": "ماِ",
+          "ipa": "/mɯ/"
+        },
+        "meaning": {
+          "fa": "آیا؛ جزء پرسشی",
+          "en": "question particle"
+        },
+        "example": {
+          "text": "Buradan uzak mı, uçağa biniş ne zaman başlıyor?",
+          "translation": {
+            "fa": "از اینجا دور است؛ سوارشدن به هواپیما کی شروع می‌شود؟",
+            "en": "Is it far from here, and when does boarding start?"
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "uçağa",
+        "pronunciation": {
+          "faReading": "اوچآآ",
+          "ipa": "/utʃaː/"
+        },
+        "meaning": {
+          "fa": "به هواپیما؛ برای سوارشدن",
+          "en": "onto the plane"
+        },
+        "example": {
+          "text": "Buradan uzak mı, uçağa biniş ne zaman başlıyor?",
+          "translation": {
+            "fa": "از اینجا دور است؛ سوارشدن به هواپیما کی شروع می‌شود؟",
+            "en": "Is it far from here, and when does boarding start?"
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "biniş",
+        "pronunciation": {
+          "faReading": "باینایش",
+          "ipa": "/biniʃ/"
+        },
+        "meaning": {
+          "fa": "سوارشدن؛ پذیرش سوارشدن",
+          "en": "boarding"
+        },
+        "example": {
+          "text": "Buradan uzak mı, uçağa biniş ne zaman başlıyor?",
+          "translation": {
+            "fa": "از اینجا دور است؛ سوارشدن به هواپیما کی شروع می‌شود؟",
+            "en": "Is it far from here, and when does boarding start?"
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "ne",
+        "pronunciation": {
+          "faReading": "نِ",
+          "ipa": "/ne/"
+        },
+        "meaning": {
+          "fa": "چه",
+          "en": "what"
+        },
+        "example": {
+          "text": "Buradan uzak mı, uçağa biniş ne zaman başlıyor?",
+          "translation": {
+            "fa": "از اینجا دور است؛ سوارشدن به هواپیما کی شروع می‌شود؟",
+            "en": "Is it far from here, and when does boarding start?"
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "zaman",
+        "pronunciation": {
+          "faReading": "زامان",
+          "ipa": "/zaman/"
+        },
+        "meaning": {
+          "fa": "زمان؛ با o: پس",
+          "en": "time; with o: then"
+        },
+        "example": {
+          "text": "Buradan uzak mı, uçağa biniş ne zaman başlıyor?",
+          "translation": {
+            "fa": "از اینجا دور است؛ سوارشدن به هواپیما کی شروع می‌شود؟",
+            "en": "Is it far from here, and when does boarding start?"
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "başlıyor",
+        "pronunciation": {
+          "faReading": "باشلاِیُر",
+          "ipa": "/baʃlɯjoɾ/"
+        },
+        "meaning": {
+          "fa": "شروع می‌کند",
+          "en": "starts; is starting"
+        },
+        "example": {
+          "text": "Buradan uzak mı, uçağa biniş ne zaman başlıyor?",
+          "translation": {
+            "fa": "از اینجا دور است؛ سوارشدن به هواپیما کی شروع می‌شود؟",
+            "en": "Is it far from here, and when does boarding start?"
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "yaklaşık",
+        "pronunciation": {
+          "faReading": "یاکلاشاِک",
+          "ipa": "/jaklaʃɯk/"
+        },
+        "meaning": {
+          "fa": "حدود",
+          "en": "approximately"
+        },
+        "example": {
+          "text": "Yaklaşık beş dakikalık yürüyüş, biniş kırk dakika sonra başlıyor.",
+          "translation": {
+            "fa": "حدود پنج دقیقه پیاده است؛ سوارشدن چهل دقیقهٔ دیگر شروع می‌شود.",
+            "en": "About a five-minute walk; boarding starts in forty minutes."
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "beş",
+        "pronunciation": {
+          "faReading": "بِش",
+          "ipa": "/beʃ/"
+        },
+        "meaning": {
+          "fa": "پنج",
+          "en": "five"
+        },
+        "example": {
+          "text": "Yaklaşık beş dakikalık yürüyüş, biniş kırk dakika sonra başlıyor.",
+          "translation": {
+            "fa": "حدود پنج دقیقه پیاده است؛ سوارشدن چهل دقیقهٔ دیگر شروع می‌شود.",
+            "en": "About a five-minute walk; boarding starts in forty minutes."
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "dakikalık",
+        "pronunciation": {
+          "faReading": "دآکایکآلاِک",
+          "ipa": "/dakikalɯk/"
+        },
+        "meaning": {
+          "fa": "دقیقه‌ای",
+          "en": "minute-long"
+        },
+        "example": {
+          "text": "Yaklaşık beş dakikalık yürüyüş, biniş kırk dakika sonra başlıyor.",
+          "translation": {
+            "fa": "حدود پنج دقیقه پیاده است؛ سوارشدن چهل دقیقهٔ دیگر شروع می‌شود.",
+            "en": "About a five-minute walk; boarding starts in forty minutes."
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "yürüyüş",
+        "pronunciation": {
+          "faReading": "یوْروْیوْش",
+          "ipa": "/jyɾyjyʃ/"
+        },
+        "meaning": {
+          "fa": "پیاده‌روی",
+          "en": "walk"
+        },
+        "example": {
+          "text": "Yaklaşık beş dakikalık yürüyüş, biniş kırk dakika sonra başlıyor.",
+          "translation": {
+            "fa": "حدود پنج دقیقه پیاده است؛ سوارشدن چهل دقیقهٔ دیگر شروع می‌شود.",
+            "en": "About a five-minute walk; boarding starts in forty minutes."
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "kırk",
+        "pronunciation": {
+          "faReading": "کاِرک",
+          "ipa": "/kɯɾk/"
+        },
+        "meaning": {
+          "fa": "چهل",
+          "en": "forty"
+        },
+        "example": {
+          "text": "Yaklaşık beş dakikalık yürüyüş, biniş kırk dakika sonra başlıyor.",
+          "translation": {
+            "fa": "حدود پنج دقیقه پیاده است؛ سوارشدن چهل دقیقهٔ دیگر شروع می‌شود.",
+            "en": "About a five-minute walk; boarding starts in forty minutes."
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "dakika",
+        "pronunciation": {
+          "faReading": "داکیکا",
+          "ipa": "/dakika/"
+        },
+        "meaning": {
+          "fa": "دقیقه",
+          "en": "minute"
+        },
+        "example": {
+          "text": "Yaklaşık beş dakikalık yürüyüş, biniş kırk dakika sonra başlıyor.",
+          "translation": {
+            "fa": "حدود پنج دقیقه پیاده است؛ سوارشدن چهل دقیقهٔ دیگر شروع می‌شود.",
+            "en": "About a five-minute walk; boarding starts in forty minutes."
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "sonra",
+        "pronunciation": {
+          "faReading": "سُنرا",
+          "ipa": "/sonɾa/"
+        },
+        "meaning": {
+          "fa": "پس از؛ سپس",
+          "en": "after; then"
+        },
+        "example": {
+          "text": "Yaklaşık beş dakikalık yürüyüş, biniş kırk dakika sonra başlıyor.",
+          "translation": {
+            "fa": "حدود پنج دقیقه پیاده است؛ سوارشدن چهل دقیقهٔ دیگر شروع می‌شود.",
+            "en": "About a five-minute walk; boarding starts in forty minutes."
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "anladım",
+        "pronunciation": {
+          "faReading": "انلاداِم",
+          "ipa": "/anladɯm/"
+        },
+        "meaning": {
+          "fa": "فهمیدم",
+          "en": "I understood"
+        },
+        "example": {
+          "text": "Anladım, kapıya gitmeden önce güvenlik kontrolünden geçecek miyim?",
+          "translation": {
+            "fa": "فهمیدم؛ پیش از رفتن به دروازه از بازرسی امنیتی می‌گذرم؟",
+            "en": "I see; will I go through security before going to the gate?"
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "kapıya",
+        "pronunciation": {
+          "faReading": "کاپاِیا",
+          "ipa": "/kapɯja/"
+        },
+        "meaning": {
+          "fa": "به دروازه",
+          "en": "to the gate"
+        },
+        "example": {
+          "text": "Anladım, kapıya gitmeden önce güvenlik kontrolünden geçecek miyim?",
+          "translation": {
+            "fa": "فهمیدم؛ پیش از رفتن به دروازه از بازرسی امنیتی می‌گذرم؟",
+            "en": "I see; will I go through security before going to the gate?"
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "gitmeden",
+        "pronunciation": {
+          "faReading": "گیتمِدِن",
+          "ipa": "/ɡitmeden/"
+        },
+        "meaning": {
+          "fa": "قبل از رفتن؛ همراه önce",
+          "en": "before going (with önce)"
+        },
+        "example": {
+          "text": "Anladım, kapıya gitmeden önce güvenlik kontrolünden geçecek miyim?",
+          "translation": {
+            "fa": "فهمیدم؛ پیش از رفتن به دروازه از بازرسی امنیتی می‌گذرم؟",
+            "en": "I see; will I go through security before going to the gate?"
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "önce",
+        "pronunciation": {
+          "faReading": "ؤنجِ",
+          "ipa": "/øndʒe/"
+        },
+        "meaning": {
+          "fa": "پیش از؛ اول",
+          "en": "before; first"
+        },
+        "example": {
+          "text": "Anladım, kapıya gitmeden önce güvenlik kontrolünden geçecek miyim?",
+          "translation": {
+            "fa": "فهمیدم؛ پیش از رفتن به دروازه از بازرسی امنیتی می‌گذرم؟",
+            "en": "I see; will I go through security before going to the gate?"
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "güvenlik",
+        "pronunciation": {
+          "faReading": "گوْواِنلایک",
+          "ipa": "/ɡyvenlik/"
+        },
+        "meaning": {
+          "fa": "امنیت",
+          "en": "security"
+        },
+        "example": {
+          "text": "Anladım, kapıya gitmeden önce güvenlik kontrolünden geçecek miyim?",
+          "translation": {
+            "fa": "فهمیدم؛ پیش از رفتن به دروازه از بازرسی امنیتی می‌گذرم؟",
+            "en": "I see; will I go through security before going to the gate?"
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "kontrolünden",
+        "pronunciation": {
+          "faReading": "کاُنتراُلوْنداِن",
+          "ipa": "/kontɾolynden/"
+        },
+        "meaning": {
+          "fa": "از بازرسی",
+          "en": "through the check"
+        },
+        "example": {
+          "text": "Anladım, kapıya gitmeden önce güvenlik kontrolünden geçecek miyim?",
+          "translation": {
+            "fa": "فهمیدم؛ پیش از رفتن به دروازه از بازرسی امنیتی می‌گذرم؟",
+            "en": "I see; will I go through security before going to the gate?"
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "geçecek",
+        "pronunciation": {
+          "faReading": "گاِچاِجاِک",
+          "ipa": "/ɡetʃedʒek/"
+        },
+        "meaning": {
+          "fa": "خواهد گذشت؛ با miyim: عبور خواهم کرد؟",
+          "en": "will pass; with miyim: will I go through?"
+        },
+        "example": {
+          "text": "Anladım, kapıya gitmeden önce güvenlik kontrolünden geçecek miyim?",
+          "translation": {
+            "fa": "فهمیدم؛ پیش از رفتن به دروازه از بازرسی امنیتی می‌گذرم؟",
+            "en": "I see; will I go through security before going to the gate?"
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "miyim",
+        "pronunciation": {
+          "faReading": "میییم",
+          "ipa": "/mijim/"
+        },
+        "meaning": {
+          "fa": "آیا من ...؟؛ جزء پرسشی",
+          "en": "first-person question ending"
+        },
+        "example": {
+          "text": "Anladım, kapıya gitmeden önce güvenlik kontrolünden geçecek miyim?",
+          "translation": {
+            "fa": "فهمیدم؛ پیش از رفتن به دروازه از بازرسی امنیتی می‌گذرم؟",
+            "en": "I see; will I go through security before going to the gate?"
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "evet",
+        "pronunciation": {
+          "faReading": "اِوِت",
+          "ipa": "/evet/"
+        },
+        "meaning": {
+          "fa": "بله",
+          "en": "yes"
+        },
+        "example": {
+          "text": "Evet, bu güzergâhta kontrol kapıdan önce, biniş kartınızı hazır tutun.",
+          "translation": {
+            "fa": "بله؛ در این مسیر بازرسی پیش از دروازه است؛ کارت پرواز را آماده نگه دارید.",
+            "en": "Yes; on this route security is before the gate; keep your boarding pass ready."
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "bu",
+        "pronunciation": {
+          "faReading": "بو",
+          "ipa": "/bu/"
+        },
+        "meaning": {
+          "fa": "این",
+          "en": "this"
+        },
+        "example": {
+          "text": "Evet, bu güzergâhta kontrol kapıdan önce, biniş kartınızı hazır tutun.",
+          "translation": {
+            "fa": "بله؛ در این مسیر بازرسی پیش از دروازه است؛ کارت پرواز را آماده نگه دارید.",
+            "en": "Yes; on this route security is before the gate; keep your boarding pass ready."
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "güzergâhta",
+        "pronunciation": {
+          "faReading": "گوْزاِرگآهتآ",
+          "ipa": "/ɡyzeɾɡaːhta/"
+        },
+        "meaning": {
+          "fa": "در مسیر",
+          "en": "on the route"
+        },
+        "example": {
+          "text": "Evet, bu güzergâhta kontrol kapıdan önce, biniş kartınızı hazır tutun.",
+          "translation": {
+            "fa": "بله؛ در این مسیر بازرسی پیش از دروازه است؛ کارت پرواز را آماده نگه دارید.",
+            "en": "Yes; on this route security is before the gate; keep your boarding pass ready."
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "kontrol",
+        "pronunciation": {
+          "faReading": "کُنترُل",
+          "ipa": "/kontɾol/"
+        },
+        "meaning": {
+          "fa": "بازرسی امنیتی",
+          "en": "security check"
+        },
+        "example": {
+          "text": "Evet, bu güzergâhta kontrol kapıdan önce, biniş kartınızı hazır tutun.",
+          "translation": {
+            "fa": "بله؛ در این مسیر بازرسی پیش از دروازه است؛ کارت پرواز را آماده نگه دارید.",
+            "en": "Yes; on this route security is before the gate; keep your boarding pass ready."
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "kapıdan",
+        "pronunciation": {
+          "faReading": "کآپاِدآن",
+          "ipa": "/kapɯdan/"
+        },
+        "meaning": {
+          "fa": "پیش از دروازه؛ با önce",
+          "en": "before the gate (with önce)"
+        },
+        "example": {
+          "text": "Evet, bu güzergâhta kontrol kapıdan önce, biniş kartınızı hazır tutun.",
+          "translation": {
+            "fa": "بله؛ در این مسیر بازرسی پیش از دروازه است؛ کارت پرواز را آماده نگه دارید.",
+            "en": "Yes; on this route security is before the gate; keep your boarding pass ready."
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "kartınızı",
+        "pronunciation": {
+          "faReading": "کارتاِناِزاِ",
+          "ipa": "/kaɾtɯnɯzɯ/"
+        },
+        "meaning": {
+          "fa": "کارتتان را",
+          "en": "your card (object)"
+        },
+        "example": {
+          "text": "Evet, bu güzergâhta kontrol kapıdan önce, biniş kartınızı hazır tutun.",
+          "translation": {
+            "fa": "بله؛ در این مسیر بازرسی پیش از دروازه است؛ کارت پرواز را آماده نگه دارید.",
+            "en": "Yes; on this route security is before the gate; keep your boarding pass ready."
+          }
+        }
+      },
+      {
+        "id": "w044",
+        "text": "hazır",
+        "pronunciation": {
+          "faReading": "هازاِر",
+          "ipa": "/hazɯɾ/"
+        },
+        "meaning": {
+          "fa": "آماده",
+          "en": "ready"
+        },
+        "example": {
+          "text": "Evet, bu güzergâhta kontrol kapıdan önce, biniş kartınızı hazır tutun.",
+          "translation": {
+            "fa": "بله؛ در این مسیر بازرسی پیش از دروازه است؛ کارت پرواز را آماده نگه دارید.",
+            "en": "Yes; on this route security is before the gate; keep your boarding pass ready."
+          }
+        }
+      },
+      {
+        "id": "w045",
+        "text": "tutun",
+        "pronunciation": {
+          "faReading": "تاوتاون",
+          "ipa": "/tutun/"
+        },
+        "meaning": {
+          "fa": "نگه دارید",
+          "en": "keep (polite imperative)"
+        },
+        "example": {
+          "text": "Evet, bu güzergâhta kontrol kapıdan önce, biniş kartınızı hazır tutun.",
+          "translation": {
+            "fa": "بله؛ در این مسیر بازرسی پیش از دروازه است؛ کارت پرواز را آماده نگه دارید.",
+            "en": "Yes; on this route security is before the gate; keep your boarding pass ready."
+          }
+        }
+      },
+      {
+        "id": "w046",
+        "text": "ayakkabılarımı",
+        "pronunciation": {
+          "faReading": "آیآککآباِلآراِماِ",
+          "ipa": "/ajakkabɯlaɾɯmɯ/"
+        },
+        "meaning": {
+          "fa": "کفش‌هایم را",
+          "en": "my shoes (object)"
+        },
+        "example": {
+          "text": "Hazır, ayakkabılarımı çıkarmam gerekiyor mu?",
+          "translation": {
+            "fa": "آماده است؛ باید کفش‌هایم را دربیاورم؟",
+            "en": "It is ready; do I need to remove my shoes?"
+          }
+        }
+      },
+      {
+        "id": "w047",
+        "text": "çıkarmam",
+        "pronunciation": {
+          "faReading": "چاِکآرمآم",
+          "ipa": "/tʃɯkaɾmam/"
+        },
+        "meaning": {
+          "fa": "بیرون‌آوردن من",
+          "en": "my removing"
+        },
+        "example": {
+          "text": "Hazır, ayakkabılarımı çıkarmam gerekiyor mu?",
+          "translation": {
+            "fa": "آماده است؛ باید کفش‌هایم را دربیاورم؟",
+            "en": "It is ready; do I need to remove my shoes?"
+          }
+        }
+      },
+      {
+        "id": "w048",
+        "text": "gerekiyor",
+        "pronunciation": {
+          "faReading": "گِرِکییُر",
+          "ipa": "/ɡeɾekijoɾ/"
+        },
+        "meaning": {
+          "fa": "لازم است",
+          "en": "is necessary"
+        },
+        "example": {
+          "text": "Hazır, ayakkabılarımı çıkarmam gerekiyor mu?",
+          "translation": {
+            "fa": "آماده است؛ باید کفش‌هایم را دربیاورم؟",
+            "en": "It is ready; do I need to remove my shoes?"
+          }
+        }
+      },
+      {
+        "id": "w049",
+        "text": "mu",
+        "pronunciation": {
+          "faReading": "مو",
+          "ipa": "/mu/"
+        },
+        "meaning": {
+          "fa": "آیا؛ جزء پرسشی",
+          "en": "question particle"
+        },
+        "example": {
+          "text": "Hazır, ayakkabılarımı çıkarmam gerekiyor mu?",
+          "translation": {
+            "fa": "آماده است؛ باید کفش‌هایم را دربیاورم؟",
+            "en": "It is ready; do I need to remove my shoes?"
+          }
+        }
+      },
+      {
+        "id": "w050",
+        "text": "için",
+        "pronunciation": {
+          "faReading": "یچین",
+          "ipa": "/itʃin/"
+        },
+        "meaning": {
+          "fa": "برای؛ به‌خاطر",
+          "en": "for; because of"
+        },
+        "example": {
+          "text": "Bu kontrol için görevli çıkarmanızı istiyor, ayakkabılarınızı ve çantanızı tepsiye koyun.",
+          "translation": {
+            "fa": "برای این بازرسی مسئول می‌خواهد دربیاورید؛ کفش‌ها و کیفتان را در سینی بگذارید.",
+            "en": "For this check the security officer asks you to remove them; put your shoes and bag in the tray."
+          }
+        }
+      },
+      {
+        "id": "w051",
+        "text": "görevli",
+        "pronunciation": {
+          "faReading": "گؤراِولای",
+          "ipa": "/ɡøɾevli/"
+        },
+        "meaning": {
+          "fa": "مسئول",
+          "en": "staff member; officer"
+        },
+        "example": {
+          "text": "Bu kontrol için görevli çıkarmanızı istiyor, ayakkabılarınızı ve çantanızı tepsiye koyun.",
+          "translation": {
+            "fa": "برای این بازرسی مسئول می‌خواهد دربیاورید؛ کفش‌ها و کیفتان را در سینی بگذارید.",
+            "en": "For this check the security officer asks you to remove them; put your shoes and bag in the tray."
+          }
+        }
+      },
+      {
+        "id": "w052",
+        "text": "çıkarmanızı",
+        "pronunciation": {
+          "faReading": "چاِکآرمآناِزاِ",
+          "ipa": "/tʃɯkaɾmanɯzɯ/"
+        },
+        "meaning": {
+          "fa": "بیرون‌آوردن شما را",
+          "en": "your removing (object)"
+        },
+        "example": {
+          "text": "Bu kontrol için görevli çıkarmanızı istiyor, ayakkabılarınızı ve çantanızı tepsiye koyun.",
+          "translation": {
+            "fa": "برای این بازرسی مسئول می‌خواهد دربیاورید؛ کفش‌ها و کیفتان را در سینی بگذارید.",
+            "en": "For this check the security officer asks you to remove them; put your shoes and bag in the tray."
+          }
+        }
+      },
+      {
+        "id": "w053",
+        "text": "istiyor",
+        "pronunciation": {
+          "faReading": "یستییُر",
+          "ipa": "/istijoɾ/"
+        },
+        "meaning": {
+          "fa": "می‌خواهد",
+          "en": "wants"
+        },
+        "example": {
+          "text": "Bu kontrol için görevli çıkarmanızı istiyor, ayakkabılarınızı ve çantanızı tepsiye koyun.",
+          "translation": {
+            "fa": "برای این بازرسی مسئول می‌خواهد دربیاورید؛ کفش‌ها و کیفتان را در سینی بگذارید.",
+            "en": "For this check the security officer asks you to remove them; put your shoes and bag in the tray."
+          }
+        }
+      },
+      {
+        "id": "w054",
+        "text": "ayakkabılarınızı",
+        "pronunciation": {
+          "faReading": "آیآککآباِلآراِناِزاِ",
+          "ipa": "/ajakkabɯlaɾɯnɯzɯ/"
+        },
+        "meaning": {
+          "fa": "کفش‌هایتان را",
+          "en": "your shoes (object)"
+        },
+        "example": {
+          "text": "Bu kontrol için görevli çıkarmanızı istiyor, ayakkabılarınızı ve çantanızı tepsiye koyun.",
+          "translation": {
+            "fa": "برای این بازرسی مسئول می‌خواهد دربیاورید؛ کفش‌ها و کیفتان را در سینی بگذارید.",
+            "en": "For this check the security officer asks you to remove them; put your shoes and bag in the tray."
+          }
+        }
+      },
+      {
+        "id": "w055",
+        "text": "ve",
+        "pronunciation": {
+          "faReading": "وِ",
+          "ipa": "/ve/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "and"
+        },
+        "example": {
+          "text": "Bu kontrol için görevli çıkarmanızı istiyor, ayakkabılarınızı ve çantanızı tepsiye koyun.",
+          "translation": {
+            "fa": "برای این بازرسی مسئول می‌خواهد دربیاورید؛ کفش‌ها و کیفتان را در سینی بگذارید.",
+            "en": "For this check the security officer asks you to remove them; put your shoes and bag in the tray."
+          }
+        }
+      },
+      {
+        "id": "w056",
+        "text": "çantanızı",
+        "pronunciation": {
+          "faReading": "چآنتآناِزاِ",
+          "ipa": "/tʃantanɯzɯ/"
+        },
+        "meaning": {
+          "fa": "کیفتان را",
+          "en": "your bag (object)"
+        },
+        "example": {
+          "text": "Bu kontrol için görevli çıkarmanızı istiyor, ayakkabılarınızı ve çantanızı tepsiye koyun.",
+          "translation": {
+            "fa": "برای این بازرسی مسئول می‌خواهد دربیاورید؛ کفش‌ها و کیفتان را در سینی بگذارید.",
+            "en": "For this check the security officer asks you to remove them; put your shoes and bag in the tray."
+          }
+        }
+      },
+      {
+        "id": "w057",
+        "text": "tepsiye",
+        "pronunciation": {
+          "faReading": "تاِپساییاِ",
+          "ipa": "/tepsije/"
+        },
+        "meaning": {
+          "fa": "در سینی؛ به سینی",
+          "en": "into the tray"
+        },
+        "example": {
+          "text": "Bu kontrol için görevli çıkarmanızı istiyor, ayakkabılarınızı ve çantanızı tepsiye koyun.",
+          "translation": {
+            "fa": "برای این بازرسی مسئول می‌خواهد دربیاورید؛ کفش‌ها و کیفتان را در سینی بگذارید.",
+            "en": "For this check the security officer asks you to remove them; put your shoes and bag in the tray."
+          }
+        }
+      },
+      {
+        "id": "w058",
+        "text": "koyun",
+        "pronunciation": {
+          "faReading": "کُیون",
+          "ipa": "/kojun/"
+        },
+        "meaning": {
+          "fa": "بگذارید",
+          "en": "put (polite imperative)"
+        },
+        "example": {
+          "text": "Bu kontrol için görevli çıkarmanızı istiyor, ayakkabılarınızı ve çantanızı tepsiye koyun.",
+          "translation": {
+            "fa": "برای این بازرسی مسئول می‌خواهد دربیاورید؛ کفش‌ها و کیفتان را در سینی بگذارید.",
+            "en": "For this check the security officer asks you to remove them; put your shoes and bag in the tray."
+          }
+        }
+      },
+      {
+        "id": "w059",
+        "text": "tamam",
+        "pronunciation": {
+          "faReading": "تامام",
+          "ipa": "/tamam/"
+        },
+        "meaning": {
+          "fa": "باشد",
+          "en": "all right"
+        },
+        "example": {
+          "text": "Tamam, görevlinin talimatlarına uyacağım, teşekkürler.",
+          "translation": {
+            "fa": "باشد؛ از دستورهای مسئول پیروی می‌کنم؛ ممنون.",
+            "en": "All right; I will follow the officer's instructions; thank you."
+          }
+        }
+      },
+      {
+        "id": "w060",
+        "text": "görevlinin",
+        "pronunciation": {
+          "faReading": "گؤراِولایناین",
+          "ipa": "/ɡøɾevlinin/"
+        },
+        "meaning": {
+          "fa": "مسئولِ؛ از مسئول",
+          "en": "of the officer"
+        },
+        "example": {
+          "text": "Tamam, görevlinin talimatlarına uyacağım, teşekkürler.",
+          "translation": {
+            "fa": "باشد؛ از دستورهای مسئول پیروی می‌کنم؛ ممنون.",
+            "en": "All right; I will follow the officer's instructions; thank you."
+          }
+        }
+      },
+      {
+        "id": "w061",
+        "text": "talimatlarına",
+        "pronunciation": {
+          "faReading": "تالیماتلاراِنا",
+          "ipa": "/talimatlaɾɯna/"
+        },
+        "meaning": {
+          "fa": "به دستورها؛ در رعایت‌کردن",
+          "en": "the instructions (dative)"
+        },
+        "example": {
+          "text": "Tamam, görevlinin talimatlarına uyacağım, teşekkürler.",
+          "translation": {
+            "fa": "باشد؛ از دستورهای مسئول پیروی می‌کنم؛ ممنون.",
+            "en": "All right; I will follow the officer's instructions; thank you."
+          }
+        }
+      },
+      {
+        "id": "w062",
+        "text": "uyacağım",
+        "pronunciation": {
+          "faReading": "اویآجآاِم",
+          "ipa": "/ujadʒaɯm/"
+        },
+        "meaning": {
+          "fa": "پیروی خواهم کرد",
+          "en": "I will follow; obey"
+        },
+        "example": {
+          "text": "Tamam, görevlinin talimatlarına uyacağım, teşekkürler.",
+          "translation": {
+            "fa": "باشد؛ از دستورهای مسئول پیروی می‌کنم؛ ممنون.",
+            "en": "All right; I will follow the officer's instructions; thank you."
+          }
+        }
+      },
+      {
+        "id": "w063",
+        "text": "teşekkürler",
+        "pronunciation": {
+          "faReading": "تِشِکّوْرلِر",
+          "ipa": "/teʃekkyɾleɾ/"
+        },
+        "meaning": {
+          "fa": "ممنون",
+          "en": "thanks"
+        },
+        "example": {
+          "text": "Tamam, görevlinin talimatlarına uyacağım, teşekkürler.",
+          "translation": {
+            "fa": "باشد؛ از دستورهای مسئول پیروی می‌کنم؛ ممنون.",
+            "en": "All right; I will follow the officer's instructions; thank you."
+          }
+        }
+      },
+      {
+        "id": "w064",
+        "text": "rica",
+        "pronunciation": {
+          "faReading": "ریجا",
+          "ipa": "/ɾidʒaː/"
+        },
+        "meaning": {
+          "fa": "خواهش؛ در پاسخ تشکر",
+          "en": "request (in you're welcome)"
+        },
+        "example": {
+          "text": "Rica ederim, kontrolden sonra tabelaları takip edin, kapı ve saat değişikliklerini kontrol edin.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ پس از بازرسی تابلوها را دنبال کنید و تغییرات دروازه و ساعت را بررسی کنید.",
+            "en": "You are welcome; follow the signs after security and check for gate and time changes."
+          }
+        }
+      },
+      {
+        "id": "w065",
+        "text": "ederim",
+        "pronunciation": {
+          "faReading": "اِدِریم",
+          "ipa": "/edeɾim/"
+        },
+        "meaning": {
+          "fa": "می‌کنم؛ در تشکر یا پاسخ آن",
+          "en": "I do (in thanking or responding)"
+        },
+        "example": {
+          "text": "Rica ederim, kontrolden sonra tabelaları takip edin, kapı ve saat değişikliklerini kontrol edin.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ پس از بازرسی تابلوها را دنبال کنید و تغییرات دروازه و ساعت را بررسی کنید.",
+            "en": "You are welcome; follow the signs after security and check for gate and time changes."
+          }
+        }
+      },
+      {
+        "id": "w066",
+        "text": "kontrolden",
+        "pronunciation": {
+          "faReading": "کاُنتراُلداِن",
+          "ipa": "/kontɾolden/"
+        },
+        "meaning": {
+          "fa": "از بازرسی؛ پس از بازرسی با sonra",
+          "en": "from the check (with sonra: after security)"
+        },
+        "example": {
+          "text": "Rica ederim, kontrolden sonra tabelaları takip edin, kapı ve saat değişikliklerini kontrol edin.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ پس از بازرسی تابلوها را دنبال کنید و تغییرات دروازه و ساعت را بررسی کنید.",
+            "en": "You are welcome; follow the signs after security and check for gate and time changes."
+          }
+        }
+      },
+      {
+        "id": "w067",
+        "text": "tabelaları",
+        "pronunciation": {
+          "faReading": "تآباِلآلآراِ",
+          "ipa": "/tabelalaɾɯ/"
+        },
+        "meaning": {
+          "fa": "تابلوها را",
+          "en": "the signs (object)"
+        },
+        "example": {
+          "text": "Rica ederim, kontrolden sonra tabelaları takip edin, kapı ve saat değişikliklerini kontrol edin.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ پس از بازرسی تابلوها را دنبال کنید و تغییرات دروازه و ساعت را بررسی کنید.",
+            "en": "You are welcome; follow the signs after security and check for gate and time changes."
+          }
+        }
+      },
+      {
+        "id": "w068",
+        "text": "takip",
+        "pronunciation": {
+          "faReading": "تاکیپ",
+          "ipa": "/takip/"
+        },
+        "meaning": {
+          "fa": "دنبال‌کردن؛ با etmek",
+          "en": "following; monitoring (with etmek)"
+        },
+        "example": {
+          "text": "Rica ederim, kontrolden sonra tabelaları takip edin, kapı ve saat değişikliklerini kontrol edin.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ پس از بازرسی تابلوها را دنبال کنید و تغییرات دروازه و ساعت را بررسی کنید.",
+            "en": "You are welcome; follow the signs after security and check for gate and time changes."
+          }
+        }
+      },
+      {
+        "id": "w069",
+        "text": "edin",
+        "pronunciation": {
+          "faReading": "اِدین",
+          "ipa": "/edin/"
+        },
+        "meaning": {
+          "fa": "بکنید؛ با takip و kontrol: دنبال و بررسی کنید",
+          "en": "do; with takip: follow; with kontrol: check"
+        },
+        "example": {
+          "text": "Rica ederim, kontrolden sonra tabelaları takip edin, kapı ve saat değişikliklerini kontrol edin.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ پس از بازرسی تابلوها را دنبال کنید و تغییرات دروازه و ساعت را بررسی کنید.",
+            "en": "You are welcome; follow the signs after security and check for gate and time changes."
+          }
+        }
+      },
+      {
+        "id": "w070",
+        "text": "saat",
+        "pronunciation": {
+          "faReading": "ساآت",
+          "ipa": "/saːt/"
+        },
+        "meaning": {
+          "fa": "ساعت؛ زمان روز",
+          "en": "time of day"
+        },
+        "example": {
+          "text": "Rica ederim, kontrolden sonra tabelaları takip edin, kapı ve saat değişikliklerini kontrol edin.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ پس از بازرسی تابلوها را دنبال کنید و تغییرات دروازه و ساعت را بررسی کنید.",
+            "en": "You are welcome; follow the signs after security and check for gate and time changes."
+          }
+        }
+      },
+      {
+        "id": "w071",
+        "text": "değişikliklerini",
+        "pronunciation": {
+          "faReading": "داِایشایکلایکلاِراینای",
+          "ipa": "/deiʃiklikleɾini/"
+        },
+        "meaning": {
+          "fa": "تغییرات را",
+          "en": "the changes (object)"
+        },
+        "example": {
+          "text": "Rica ederim, kontrolden sonra tabelaları takip edin, kapı ve saat değişikliklerini kontrol edin.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ پس از بازرسی تابلوها را دنبال کنید و تغییرات دروازه و ساعت را بررسی کنید.",
+            "en": "You are welcome; follow the signs after security and check for gate and time changes."
+          }
+        }
+      },
+      {
+        "id": "w072",
+        "text": "kontrol",
+        "pronunciation": {
+          "faReading": "کُنترُل",
+          "ipa": "/kontɾol/"
+        },
+        "meaning": {
+          "fa": "بررسی؛ همراه etmek",
+          "en": "checking (with etmek)"
+        },
+        "example": {
+          "text": "Rica ederim, kontrolden sonra tabelaları takip edin, kapı ve saat değişikliklerini kontrol edin.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ پس از بازرسی تابلوها را دنبال کنید و تغییرات دروازه و ساعت را بررسی کنید.",
+            "en": "You are welcome; follow the signs after security and check for gate and time changes."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "ساخت: دروازهٔ شمارهٔ چهارده کجاست؟",
+          "en": "Form: Where is gate fourteen?"
+        },
+        "explanation": {
+          "fa": "nerede محل را می‌پرسد؛ ناتوانی در یافتن با bulamıyorum بیان شده است.",
+          "en": "nerede asks location; bulamıyorum expresses inability to find it."
+        },
+        "example": {
+          "text": "Afedersiniz, on dört numaralı kapı nerede, bulamıyorum.",
+          "translation": {
+            "fa": "ببخشید؛ دروازهٔ شمارهٔ چهارده کجاست؛ پیدایش نمی‌کنم.",
+            "en": "Excuse me; where is gate fourteen? I cannot find it."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: numbered noun; nerede",
+          "en": "Pattern for this use: numbered noun; nerede"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "on dört numaralı kapı nerede"
+                },
+                {
+                  "text": "numbered noun; nerede"
+                },
+                {
+                  "fa": "دروازهٔ شمارهٔ چهارده کجاست؟",
+                  "en": "Where is gate fourteen?"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "ساخت: از پله‌برقی کنار کافه استفاده کنید",
+          "en": "Form: Use the escalator beside the cafe"
+        },
+        "explanation": {
+          "fa": "yanındaki جای پله‌برقی را وصف می‌کند؛ yürüyen merdiven پله‌برقی است، نه آسانسور.",
+          "en": "yanındaki locates the escalator; yürüyen merdiven is an escalator, not a lift."
+        },
+        "example": {
+          "text": "İkinci katta, kafenin yanındaki yürüyen merdiveni kullanın.",
+          "translation": {
+            "fa": "طبقهٔ دوم است؛ از پله‌برقی کنار کافه استفاده کنید.",
+            "en": "On the second floor; use the escalator beside the cafe."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: genitive location + -ki; object + imperative",
+          "en": "Pattern for this use: genitive location + -ki; object + imperative"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "kafenin yanındaki yürüyen merdiveni kullanın"
+                },
+                {
+                  "text": "genitive location + -ki; object + imperative"
+                },
+                {
+                  "fa": "از پله‌برقی کنار کافه استفاده کنید",
+                  "en": "Use the escalator beside the cafe"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "ساخت: حدود پنج دقیقه پیاده‌روی",
+          "en": "Form: About a five-minute walk"
+        },
+        "explanation": {
+          "fa": "dakikalık صفت مدت می‌سازد؛ پنج دقیقه برآورد راه‌رفتن است، نه زمان بازرسی یا تضمین رسیدن.",
+          "en": "dakikalık makes a duration modifier; five minutes estimates the walk, not security time or guaranteed arrival."
+        },
+        "example": {
+          "text": "Yaklaşık beş dakikalık yürüyüş, biniş kırk dakika sonra başlıyor.",
+          "translation": {
+            "fa": "حدود پنج دقیقه پیاده است؛ سوارشدن چهل دقیقهٔ دیگر شروع می‌شود.",
+            "en": "About a five-minute walk; boarding starts in forty minutes."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: number + unit + -lIk",
+          "en": "Pattern for this use: number + unit + -lIk"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Yaklaşık beş dakikalık yürüyüş"
+                },
+                {
+                  "text": "number + unit + -lIk"
+                },
+                {
+                  "fa": "حدود پنج دقیقه پیاده‌روی",
+                  "en": "About a five-minute walk"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "ساخت: سوارشدن چهل دقیقهٔ دیگر شروع می‌شود",
+          "en": "Form: Boarding starts in forty minutes"
+        },
+        "explanation": {
+          "fa": "زمان حال استمراری برنامه را می‌گوید؛ شروع سوارشدن با زمان پرواز یا بسته‌شدن دروازه یکی نیست.",
+          "en": "The progressive states a schedule; boarding start is not takeoff or gate closing."
+        },
+        "example": {
+          "text": "Yaklaşık beş dakikalık yürüyüş, biniş kırk dakika sonra başlıyor.",
+          "translation": {
+            "fa": "حدود پنج دقیقه پیاده است؛ سوارشدن چهل دقیقهٔ دیگر شروع می‌شود.",
+            "en": "About a five-minute walk; boarding starts in forty minutes."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: duration + sonra; scheduled progressive",
+          "en": "Pattern for this use: duration + sonra; scheduled progressive"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "biniş kırk dakika sonra başlıyor"
+                },
+                {
+                  "text": "duration + sonra; scheduled progressive"
+                },
+                {
+                  "fa": "سوارشدن چهل دقیقهٔ دیگر شروع می‌شود",
+                  "en": "Boarding starts in forty minutes"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "ساخت: باید کفش‌هایم را دربیاورم؟",
+          "en": "Form: Do I need to remove my shoes?"
+        },
+        "explanation": {
+          "fa": "çıkarmam اسم عمل اول‌شخص است، نه اینجا فعل منفی؛ دستور بعدی برای همین بازرسی است، نه همهٔ فرودگاه‌ها.",
+          "en": "çıkarmam is a first-person action noun here, not a negative verb; the next instruction is for this check, not all airports."
+        },
+        "example": {
+          "text": "Hazır, ayakkabılarımı çıkarmam gerekiyor mu?",
+          "translation": {
+            "fa": "آماده است؛ باید کفش‌هایم را دربیاورم؟",
+            "en": "It is ready; do I need to remove my shoes?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: possessed action noun + gerekiyor mu",
+          "en": "Pattern for this use: possessed action noun + gerekiyor mu"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "ayakkabılarımı çıkarmam gerekiyor mu"
+                },
+                {
+                  "text": "possessed action noun + gerekiyor mu"
+                },
+                {
+                  "fa": "باید کفش‌هایم را دربیاورم؟",
+                  "en": "Do I need to remove my shoes?"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g06",
+        "title": {
+          "fa": "ساخت: از دستورهای مسئول پیروی می‌کنم",
+          "en": "Form: I will follow the officer's instructions"
+        },
+        "explanation": {
+          "fa": "uymak داتیو می‌گیرد؛ uyacağım تعهد آیندهٔ مسافر است و عبور کامل از بازرسی را گزارش نمی‌کند.",
+          "en": "uymak takes the dative; uyacağım is the traveler's future commitment, not a report of completed security."
+        },
+        "example": {
+          "text": "Tamam, görevlinin talimatlarına uyacağım, teşekkürler.",
+          "translation": {
+            "fa": "باشد؛ از دستورهای مسئول پیروی می‌کنم؛ ممنون.",
+            "en": "All right; I will follow the officer's instructions; thank you."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: genitive + dative; future",
+          "en": "Pattern for this use: genitive + dative; future"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "görevlinin talimatlarına uyacağım"
+                },
+                {
+                  "text": "genitive + dative; future"
+                },
+                {
+                  "fa": "از دستورهای مسئول پیروی می‌کنم",
+                  "en": "I will follow the officer's instructions"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "on dört numaralı kapı nerede",
+        "pronunciation": {
+          "faReading": "اُن دؤرت نومارالاِ کآپاِ نِرِدِ",
+          "ipa": "/on døɾt numaɾalɯ kapɯ neɾede/"
+        },
+        "meaning": {
+          "fa": "دروازهٔ شمارهٔ چهارده کجاست؟",
+          "en": "Where is gate fourteen?"
+        },
+        "context": {
+          "fa": "nerede محل را می‌پرسد؛ ناتوانی در یافتن با bulamıyorum بیان شده است.",
+          "en": "nerede asks location; bulamıyorum expresses inability to find it."
+        },
+        "example": {
+          "text": "Afedersiniz, on dört numaralı kapı nerede, bulamıyorum.",
+          "translation": {
+            "fa": "ببخشید؛ دروازهٔ شمارهٔ چهارده کجاست؛ پیدایش نمی‌کنم.",
+            "en": "Excuse me; where is gate fourteen? I cannot find it."
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "kafenin yanındaki yürüyen merdiveni kullanın",
+        "pronunciation": {
+          "faReading": "کآفاِناین یاناِنداکی یوْروْیاِن ماِردایواِنای کاوللآناِن",
+          "ipa": "/kafenin janɯndaki jyɾyjen meɾdiveni kullanɯn/"
+        },
+        "meaning": {
+          "fa": "از پله‌برقی کنار کافه استفاده کنید",
+          "en": "Use the escalator beside the cafe"
+        },
+        "context": {
+          "fa": "yanındaki جای پله‌برقی را وصف می‌کند؛ yürüyen merdiven پله‌برقی است، نه آسانسور.",
+          "en": "yanındaki locates the escalator; yürüyen merdiven is an escalator, not a lift."
+        },
+        "example": {
+          "text": "İkinci katta, kafenin yanındaki yürüyen merdiveni kullanın.",
+          "translation": {
+            "fa": "طبقهٔ دوم است؛ از پله‌برقی کنار کافه استفاده کنید.",
+            "en": "On the second floor; use the escalator beside the cafe."
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "Yaklaşık beş dakikalık yürüyüş",
+        "pronunciation": {
+          "faReading": "یاکلاشاِک بِش دآکایکآلاِک یوْروْیوْش",
+          "ipa": "/jaklaʃɯk beʃ dakikalɯk jyɾyjyʃ/"
+        },
+        "meaning": {
+          "fa": "حدود پنج دقیقه پیاده‌روی",
+          "en": "About a five-minute walk"
+        },
+        "context": {
+          "fa": "dakikalık صفت مدت می‌سازد؛ پنج دقیقه برآورد راه‌رفتن است، نه زمان بازرسی یا تضمین رسیدن.",
+          "en": "dakikalık makes a duration modifier; five minutes estimates the walk, not security time or guaranteed arrival."
+        },
+        "example": {
+          "text": "Yaklaşık beş dakikalık yürüyüş, biniş kırk dakika sonra başlıyor.",
+          "translation": {
+            "fa": "حدود پنج دقیقه پیاده است؛ سوارشدن چهل دقیقهٔ دیگر شروع می‌شود.",
+            "en": "About a five-minute walk; boarding starts in forty minutes."
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "biniş kırk dakika sonra başlıyor",
+        "pronunciation": {
+          "faReading": "باینایش کاِرک داکیکا سُنرا باشلاِیُر",
+          "ipa": "/biniʃ kɯɾk dakika sonɾa baʃlɯjoɾ/"
+        },
+        "meaning": {
+          "fa": "سوارشدن چهل دقیقهٔ دیگر شروع می‌شود",
+          "en": "Boarding starts in forty minutes"
+        },
+        "context": {
+          "fa": "زمان حال استمراری برنامه را می‌گوید؛ شروع سوارشدن با زمان پرواز یا بسته‌شدن دروازه یکی نیست.",
+          "en": "The progressive states a schedule; boarding start is not takeoff or gate closing."
+        },
+        "example": {
+          "text": "Yaklaşık beş dakikalık yürüyüş, biniş kırk dakika sonra başlıyor.",
+          "translation": {
+            "fa": "حدود پنج دقیقه پیاده است؛ سوارشدن چهل دقیقهٔ دیگر شروع می‌شود.",
+            "en": "About a five-minute walk; boarding starts in forty minutes."
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "ayakkabılarımı çıkarmam gerekiyor mu",
+        "pronunciation": {
+          "faReading": "آیآککآباِلآراِماِ چاِکآرمآم گِرِکییُر مو",
+          "ipa": "/ajakkabɯlaɾɯmɯ tʃɯkaɾmam ɡeɾekijoɾ mu/"
+        },
+        "meaning": {
+          "fa": "باید کفش‌هایم را دربیاورم؟",
+          "en": "Do I need to remove my shoes?"
+        },
+        "context": {
+          "fa": "çıkarmam اسم عمل اول‌شخص است، نه اینجا فعل منفی؛ دستور بعدی برای همین بازرسی است، نه همهٔ فرودگاه‌ها.",
+          "en": "çıkarmam is a first-person action noun here, not a negative verb; the next instruction is for this check, not all airports."
+        },
+        "example": {
+          "text": "Hazır, ayakkabılarımı çıkarmam gerekiyor mu?",
+          "translation": {
+            "fa": "آماده است؛ باید کفش‌هایم را دربیاورم؟",
+            "en": "It is ready; do I need to remove my shoes?"
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "görevlinin talimatlarına uyacağım",
+        "pronunciation": {
+          "faReading": "گؤراِولایناین تالیماتلاراِنا اویآجآاِم",
+          "ipa": "/ɡøɾevlinin talimatlaɾɯna ujadʒaɯm/"
+        },
+        "meaning": {
+          "fa": "از دستورهای مسئول پیروی می‌کنم",
+          "en": "I will follow the officer's instructions"
+        },
+        "context": {
+          "fa": "uymak داتیو می‌گیرد؛ uyacağım تعهد آیندهٔ مسافر است و عبور کامل از بازرسی را گزارش نمی‌کند.",
+          "en": "uymak takes the dative; uyacağım is the traveler's future commitment, not a report of completed security."
+        },
+        "example": {
+          "text": "Tamam, görevlinin talimatlarına uyacağım, teşekkürler.",
+          "translation": {
+            "fa": "باشد؛ از دستورهای مسئول پیروی می‌کنم؛ ممنون.",
+            "en": "All right; I will follow the officer's instructions; thank you."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "هدف این راهنمایی چیست؟",
+          "en": "What is the purpose of these directions?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "رسیدن به دروازهٔ چهارده از مسیر بازرسی با پیروی از دستور مسئول",
+              "en": "Reaching gate fourteen via security while following staff instructions"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "گرفتن ویزا در کافه",
+              "en": "Getting a visa in the cafe"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "یافتن چمدان تحویل‌شده",
+              "en": "Finding checked luggage"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "دروازه مقصد است و مسیر، بازرسی و دستورهای همان محل توضیح داده می‌شوند.",
+          "en": "The gate is the destination; the route, check, and local instructions are explained."
+        },
+        "evidenceTurnIds": [
+          "t01",
+          "t02",
+          "t06",
+          "t08",
+          "t10"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "کدام وسیله و محل گفته می‌شود؟",
+          "en": "Which access route and location are specified?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "آسانسور کنار بانک به طبقهٔ اول",
+              "en": "Lift beside the bank to the first floor"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "پله‌برقی کنار کافه به طبقهٔ دوم",
+              "en": "Escalator beside the cafe to the second floor"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "تاکسی تا دروازهٔ پنج",
+              "en": "Taxi to gate five"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "yürüyen merdiven پله‌برقی است، نه آسانسور.",
+          "en": "yürüyen merdiven means escalator, not lift."
+        },
+        "evidenceTurnIds": [
+          "t02"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "پنج و چهل دقیقه مربوط به چیستند؟",
+          "en": "What do five and forty minutes refer to?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "پنج تا پرواز؛ چهل زمان بازرسی",
+              "en": "Five until takeoff; forty for security"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "هر دو تضمین زمان رسیدن‌اند",
+              "en": "Both are guaranteed arrival times"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "حدود پنج دقیقه پیاده؛ چهل دقیقه تا شروع سوارشدن",
+              "en": "About five minutes walking; forty until boarding starts"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "تخمین پیاده‌روی با شروع پذیرش مسافران فرق دارد.",
+          "en": "The walking estimate differs from the start of boarding."
+        },
+        "evidenceTurnIds": [
+          "t03",
+          "t04"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "دربارهٔ کفش و کارت پرواز چه گفته می‌شود؟",
+          "en": "What is said about shoes and the boarding pass?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "کارت آماده باشد؛ در این بازرسی مسئول درآوردن کفش را می‌خواهد",
+              "en": "Keep the pass ready; for this check staff ask for shoes to be removed"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "در همهٔ فرودگاه‌ها همیشه کفش درآورید",
+              "en": "Always remove shoes at every airport"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "کارت را دور بیندازید",
+              "en": "Throw away the pass"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "دستور کفش به همین بررسی محدود است و کارت باید آماده باشد.",
+          "en": "The shoe instruction is scoped to this check and the pass should be ready."
+        },
+        "evidenceTurnIds": [
+          "t05",
+          "t06",
+          "t07",
+          "t08",
+          "t09"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "آیا عبور از بازرسی و رسیدن به دروازه تأیید شده؟",
+          "en": "Are completed security and gate arrival confirmed?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "بله؛ مسافر داخل هواپیماست",
+              "en": "Yes; the traveler is on board"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "نه؛ دستور مسیر و بررسی تغییرات داده شده است",
+              "en": "No; route instructions and change checks are given"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "بله؛ هواپیما فرود آمده",
+              "en": "Yes; the plane has landed"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "برنامه و دستور را نباید با انجام کامل مراحل یکی دانست.",
+          "en": "Plans and instructions are not completed steps."
+        },
+        "evidenceTurnIds": [
+          "t04",
+          "t09",
+          "t10"
+        ]
+      }
+    ]
+  }
+}
