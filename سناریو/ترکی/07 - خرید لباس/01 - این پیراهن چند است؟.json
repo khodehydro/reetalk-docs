@@ -1,0 +1,1972 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "tr-t07-s01",
+  "categoryId": "clothes-shopping",
+  "targetLanguage": "tr",
+  "locale": "tr-TR",
+  "level": "A1",
+  "title": {
+    "fa": "این پیراهن چند است؟",
+    "en": "How Much Is This Shirt?"
+  },
+  "objective": {
+    "fa": "قیمت، رنگ، جنس و محل دستور مراقبت را در خرید پیراهن بپرس و انتخاب رنگ را بیان کن.",
+    "en": "Ask about shirt price, colors, fabric, and care instructions, then state a color choice."
+  },
+  "speakers": [
+    {
+      "id": "seller",
+      "name": "Seller",
+      "gender": "man"
+    },
+    {
+      "id": "customer",
+      "name": "Customer",
+      "gender": "woman"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "seller",
+      "text": "İyi günler, nasıl yardımcı olabilirim?",
+      "translation": {
+        "fa": "روز بخیر؛ چطور می‌توانم کمک کنم؟",
+        "en": "Hello; how can I help?"
+      },
+      "tokens": [
+        {
+          "surface": "İyi",
+          "gloss": {
+            "fa": "خوب",
+            "en": "good"
+          }
+        },
+        {
+          "surface": "günler,",
+          "gloss": {
+            "fa": "روزها؛ در سلام روز بخیر",
+            "en": "days (in a greeting)"
+          }
+        },
+        {
+          "surface": "nasıl",
+          "gloss": {
+            "fa": "چطور",
+            "en": "how"
+          }
+        },
+        {
+          "surface": "yardımcı",
+          "gloss": {
+            "fa": "کمک‌کننده",
+            "en": "helpful"
+          }
+        },
+        {
+          "surface": "olabilirim?",
+          "gloss": {
+            "fa": "می‌توانم باشم؛ با yardımcı: می‌توانم کمک کنم",
+            "en": "I can be; with yardımcı: I can help"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "customer",
+      "text": "Bu gömleği beğendim, fiyatı ne kadar?",
+      "translation": {
+        "fa": "از این پیراهن خوشم آمد؛ قیمتش چقدر است؟",
+        "en": "I like this shirt; how much is it?"
+      },
+      "tokens": [
+        {
+          "surface": "Bu",
+          "gloss": {
+            "fa": "این",
+            "en": "this"
+          }
+        },
+        {
+          "surface": "gömleği",
+          "gloss": {
+            "fa": "پیراهن را",
+            "en": "the shirt (object)"
+          }
+        },
+        {
+          "surface": "beğendim,",
+          "gloss": {
+            "fa": "پسندیدم؛ خوشم آمد",
+            "en": "I liked"
+          }
+        },
+        {
+          "surface": "fiyatı",
+          "gloss": {
+            "fa": "قیمت آن",
+            "en": "its price"
+          }
+        },
+        {
+          "surface": "ne",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "kadar?",
+          "gloss": {
+            "fa": "تا؛ در ne kadar: چقدر",
+            "en": "up to; with ne: how much or how long"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "seller",
+      "text": "On avro, yeni koleksiyonumuzdan.",
+      "translation": {
+        "fa": "ده یورو؛ از مجموعهٔ جدید ماست.",
+        "en": "Ten euros; it is from our new collection."
+      },
+      "tokens": [
+        {
+          "surface": "On",
+          "gloss": {
+            "fa": "ده",
+            "en": "ten"
+          }
+        },
+        {
+          "surface": "avro,",
+          "gloss": {
+            "fa": "یورو",
+            "en": "euros"
+          }
+        },
+        {
+          "surface": "yeni",
+          "gloss": {
+            "fa": "جدید",
+            "en": "new"
+          }
+        },
+        {
+          "surface": "koleksiyonumuzdan.",
+          "gloss": {
+            "fa": "از مجموعهٔ ما",
+            "en": "from our collection"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "customer",
+      "text": "Güzel görünüyor, kumaşı rahat mı?",
+      "translation": {
+        "fa": "زیبا به نظر می‌رسد؛ پارچه‌اش راحت است؟",
+        "en": "It looks nice; is the fabric comfortable?"
+      },
+      "tokens": [
+        {
+          "surface": "Güzel",
+          "gloss": {
+            "fa": "خوب؛ زیبا",
+            "en": "nice; beautiful"
+          }
+        },
+        {
+          "surface": "görünüyor,",
+          "gloss": {
+            "fa": "به نظر می‌رسد",
+            "en": "looks; seems"
+          }
+        },
+        {
+          "surface": "kumaşı",
+          "gloss": {
+            "fa": "پارچه‌اش",
+            "en": "its fabric"
+          }
+        },
+        {
+          "surface": "rahat",
+          "gloss": {
+            "fa": "راحت",
+            "en": "comfortable"
+          }
+        },
+        {
+          "surface": "mı?",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "seller",
+      "text": "Evet, yumuşak pamuklu kumaş, yıkama talimatı da etiketinde.",
+      "translation": {
+        "fa": "بله؛ پارچهٔ نخی نرم است؛ دستور شست‌وشو هم روی برچسب آن است.",
+        "en": "Yes; it is soft cotton fabric, and the washing instructions are on its label."
+      },
+      "tokens": [
+        {
+          "surface": "Evet,",
+          "gloss": {
+            "fa": "بله",
+            "en": "yes"
+          }
+        },
+        {
+          "surface": "yumuşak",
+          "gloss": {
+            "fa": "نرم",
+            "en": "soft"
+          }
+        },
+        {
+          "surface": "pamuklu",
+          "gloss": {
+            "fa": "نخی؛ دارای پنبه",
+            "en": "cotton (fabric)"
+          }
+        },
+        {
+          "surface": "kumaş,",
+          "gloss": {
+            "fa": "پارچه",
+            "en": "fabric"
+          }
+        },
+        {
+          "surface": "yıkama",
+          "gloss": {
+            "fa": "شست‌وشو؛ اسم عمل",
+            "en": "washing (action noun)"
+          }
+        },
+        {
+          "surface": "talimatı",
+          "gloss": {
+            "fa": "دستور؛ جزء ترکیب شست‌وشو",
+            "en": "instruction (compound form)"
+          }
+        },
+        {
+          "surface": "da",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "etiketinde.",
+          "gloss": {
+            "fa": "روی برچسب آن",
+            "en": "on its label"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "customer",
+      "text": "Güzel, başka renkleri var mı?",
+      "translation": {
+        "fa": "خوب است؛ رنگ‌های دیگری دارد؟",
+        "en": "Good; does it come in other colors?"
+      },
+      "tokens": [
+        {
+          "surface": "Güzel,",
+          "gloss": {
+            "fa": "خوب؛ زیبا",
+            "en": "nice; beautiful"
+          }
+        },
+        {
+          "surface": "başka",
+          "gloss": {
+            "fa": "دیگر",
+            "en": "other; else"
+          }
+        },
+        {
+          "surface": "renkleri",
+          "gloss": {
+            "fa": "رنگ‌های آن",
+            "en": "its colors"
+          }
+        },
+        {
+          "surface": "var",
+          "gloss": {
+            "fa": "هست؛ وجود دارد",
+            "en": "there is; have"
+          }
+        },
+        {
+          "surface": "mı?",
+          "gloss": {
+            "fa": "آیا؛ جزء پرسشی",
+            "en": "question particle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "seller",
+      "text": "Mavi, beyaz ve açık gri var, hepsi aynı fiyat.",
+      "translation": {
+        "fa": "آبی، سفید و خاکستری روشن داریم؛ همه هم‌قیمت‌اند.",
+        "en": "We have blue, white, and light gray; they are all the same price."
+      },
+      "tokens": [
+        {
+          "surface": "Mavi,",
+          "gloss": {
+            "fa": "آبی",
+            "en": "blue"
+          }
+        },
+        {
+          "surface": "beyaz",
+          "gloss": {
+            "fa": "سفید",
+            "en": "white"
+          }
+        },
+        {
+          "surface": "ve",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "açık",
+          "gloss": {
+            "fa": "روشن؛ دربارهٔ رنگ",
+            "en": "light (of color)"
+          }
+        },
+        {
+          "surface": "gri",
+          "gloss": {
+            "fa": "خاکستری",
+            "en": "gray"
+          }
+        },
+        {
+          "surface": "var,",
+          "gloss": {
+            "fa": "هست؛ وجود دارد",
+            "en": "there is; have"
+          }
+        },
+        {
+          "surface": "hepsi",
+          "gloss": {
+            "fa": "همه‌اش",
+            "en": "all of it"
+          }
+        },
+        {
+          "surface": "aynı",
+          "gloss": {
+            "fa": "همان",
+            "en": "same"
+          }
+        },
+        {
+          "surface": "fiyat.",
+          "gloss": {
+            "fa": "قیمت",
+            "en": "price"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "customer",
+      "text": "Mavisini alacağım, buyurun on avro, teşekkürler.",
+      "translation": {
+        "fa": "آبی‌اش را می‌گیرم؛ بفرمایید ده یورو؛ ممنون.",
+        "en": "I will take the blue one; here are ten euros; thank you."
+      },
+      "tokens": [
+        {
+          "surface": "Mavisini",
+          "gloss": {
+            "fa": "آبی آن را",
+            "en": "the blue one (object)"
+          }
+        },
+        {
+          "surface": "alacağım,",
+          "gloss": {
+            "fa": "خواهم خرید؛ خواهم گرفت",
+            "en": "I will buy; I will get"
+          }
+        },
+        {
+          "surface": "buyurun",
+          "gloss": {
+            "fa": "بفرمایید",
+            "en": "here you are (polite)"
+          }
+        },
+        {
+          "surface": "on",
+          "gloss": {
+            "fa": "ده",
+            "en": "ten"
+          }
+        },
+        {
+          "surface": "avro,",
+          "gloss": {
+            "fa": "یورو",
+            "en": "euros"
+          }
+        },
+        {
+          "surface": "teşekkürler.",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "iyi",
+        "pronunciation": {
+          "faReading": "ای‌یی",
+          "ipa": "/iji/"
+        },
+        "meaning": {
+          "fa": "خوب",
+          "en": "good"
+        },
+        "example": {
+          "text": "İyi günler, nasıl yardımcı olabilirim?",
+          "translation": {
+            "fa": "روز بخیر؛ چطور می‌توانم کمک کنم؟",
+            "en": "Hello; how can I help?"
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "günler",
+        "pronunciation": {
+          "faReading": "گوْنلِر",
+          "ipa": "/ɡynleɾ/"
+        },
+        "meaning": {
+          "fa": "روزها؛ در سلام روز بخیر",
+          "en": "days (in a greeting)"
+        },
+        "example": {
+          "text": "İyi günler, nasıl yardımcı olabilirim?",
+          "translation": {
+            "fa": "روز بخیر؛ چطور می‌توانم کمک کنم؟",
+            "en": "Hello; how can I help?"
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "nasıl",
+        "pronunciation": {
+          "faReading": "ناساِل",
+          "ipa": "/nasɯl/"
+        },
+        "meaning": {
+          "fa": "چطور",
+          "en": "how"
+        },
+        "example": {
+          "text": "İyi günler, nasıl yardımcı olabilirim?",
+          "translation": {
+            "fa": "روز بخیر؛ چطور می‌توانم کمک کنم؟",
+            "en": "Hello; how can I help?"
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "yardımcı",
+        "pronunciation": {
+          "faReading": "یارداِمجاِ",
+          "ipa": "/jaɾdɯmdʒɯ/"
+        },
+        "meaning": {
+          "fa": "کمک‌کننده",
+          "en": "helpful"
+        },
+        "example": {
+          "text": "İyi günler, nasıl yardımcı olabilirim?",
+          "translation": {
+            "fa": "روز بخیر؛ چطور می‌توانم کمک کنم؟",
+            "en": "Hello; how can I help?"
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "olabilirim",
+        "pronunciation": {
+          "faReading": "اُلآبایلایرایم",
+          "ipa": "/olabiliɾim/"
+        },
+        "meaning": {
+          "fa": "می‌توانم باشم؛ با yardımcı: می‌توانم کمک کنم",
+          "en": "I can be; with yardımcı: I can help"
+        },
+        "example": {
+          "text": "İyi günler, nasıl yardımcı olabilirim?",
+          "translation": {
+            "fa": "روز بخیر؛ چطور می‌توانم کمک کنم؟",
+            "en": "Hello; how can I help?"
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "bu",
+        "pronunciation": {
+          "faReading": "بو",
+          "ipa": "/bu/"
+        },
+        "meaning": {
+          "fa": "این",
+          "en": "this"
+        },
+        "example": {
+          "text": "Bu gömleği beğendim, fiyatı ne kadar?",
+          "translation": {
+            "fa": "از این پیراهن خوشم آمد؛ قیمتش چقدر است؟",
+            "en": "I like this shirt; how much is it?"
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "gömleği",
+        "pronunciation": {
+          "faReading": "گؤملاِای",
+          "ipa": "/ɡømlei/"
+        },
+        "meaning": {
+          "fa": "پیراهن را",
+          "en": "the shirt (object)"
+        },
+        "example": {
+          "text": "Bu gömleği beğendim, fiyatı ne kadar?",
+          "translation": {
+            "fa": "از این پیراهن خوشم آمد؛ قیمتش چقدر است؟",
+            "en": "I like this shirt; how much is it?"
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "beğendim",
+        "pronunciation": {
+          "faReading": "باِاِندایم",
+          "ipa": "/beendim/"
+        },
+        "meaning": {
+          "fa": "پسندیدم؛ خوشم آمد",
+          "en": "I liked"
+        },
+        "example": {
+          "text": "Bu gömleği beğendim, fiyatı ne kadar?",
+          "translation": {
+            "fa": "از این پیراهن خوشم آمد؛ قیمتش چقدر است؟",
+            "en": "I like this shirt; how much is it?"
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "fiyatı",
+        "pronunciation": {
+          "faReading": "فییاتاِ",
+          "ipa": "/fijatɯ/"
+        },
+        "meaning": {
+          "fa": "قیمت آن",
+          "en": "its price"
+        },
+        "example": {
+          "text": "Bu gömleği beğendim, fiyatı ne kadar?",
+          "translation": {
+            "fa": "از این پیراهن خوشم آمد؛ قیمتش چقدر است؟",
+            "en": "I like this shirt; how much is it?"
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "ne",
+        "pronunciation": {
+          "faReading": "نِ",
+          "ipa": "/ne/"
+        },
+        "meaning": {
+          "fa": "چه",
+          "en": "what"
+        },
+        "example": {
+          "text": "Bu gömleği beğendim, fiyatı ne kadar?",
+          "translation": {
+            "fa": "از این پیراهن خوشم آمد؛ قیمتش چقدر است؟",
+            "en": "I like this shirt; how much is it?"
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "kadar",
+        "pronunciation": {
+          "faReading": "کادار",
+          "ipa": "/kadaɾ/"
+        },
+        "meaning": {
+          "fa": "تا؛ در ne kadar: چقدر",
+          "en": "up to; with ne: how much or how long"
+        },
+        "example": {
+          "text": "Bu gömleği beğendim, fiyatı ne kadar?",
+          "translation": {
+            "fa": "از این پیراهن خوشم آمد؛ قیمتش چقدر است؟",
+            "en": "I like this shirt; how much is it?"
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "on",
+        "pronunciation": {
+          "faReading": "اُن",
+          "ipa": "/on/"
+        },
+        "meaning": {
+          "fa": "ده",
+          "en": "ten"
+        },
+        "example": {
+          "text": "On avro, yeni koleksiyonumuzdan.",
+          "translation": {
+            "fa": "ده یورو؛ از مجموعهٔ جدید ماست.",
+            "en": "Ten euros; it is from our new collection."
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "avro",
+        "pronunciation": {
+          "faReading": "اَورُ",
+          "ipa": "/avɾo/"
+        },
+        "meaning": {
+          "fa": "یورو",
+          "en": "euros"
+        },
+        "example": {
+          "text": "On avro, yeni koleksiyonumuzdan.",
+          "translation": {
+            "fa": "ده یورو؛ از مجموعهٔ جدید ماست.",
+            "en": "Ten euros; it is from our new collection."
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "yeni",
+        "pronunciation": {
+          "faReading": "یِنی",
+          "ipa": "/jeni/"
+        },
+        "meaning": {
+          "fa": "جدید",
+          "en": "new"
+        },
+        "example": {
+          "text": "On avro, yeni koleksiyonumuzdan.",
+          "translation": {
+            "fa": "ده یورو؛ از مجموعهٔ جدید ماست.",
+            "en": "Ten euros; it is from our new collection."
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "koleksiyonumuzdan",
+        "pronunciation": {
+          "faReading": "کاُلاِکساییاُناوماوزدآن",
+          "ipa": "/koleksijonumuzdan/"
+        },
+        "meaning": {
+          "fa": "از مجموعهٔ ما",
+          "en": "from our collection"
+        },
+        "example": {
+          "text": "On avro, yeni koleksiyonumuzdan.",
+          "translation": {
+            "fa": "ده یورو؛ از مجموعهٔ جدید ماست.",
+            "en": "Ten euros; it is from our new collection."
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "güzel",
+        "pronunciation": {
+          "faReading": "گوْزِل",
+          "ipa": "/ɡyzel/"
+        },
+        "meaning": {
+          "fa": "خوب؛ زیبا",
+          "en": "nice; beautiful"
+        },
+        "example": {
+          "text": "Güzel görünüyor, kumaşı rahat mı?",
+          "translation": {
+            "fa": "زیبا به نظر می‌رسد؛ پارچه‌اش راحت است؟",
+            "en": "It looks nice; is the fabric comfortable?"
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "görünüyor",
+        "pronunciation": {
+          "faReading": "گؤروْنوْیُر",
+          "ipa": "/ɡøɾynyjoɾ/"
+        },
+        "meaning": {
+          "fa": "به نظر می‌رسد",
+          "en": "looks; seems"
+        },
+        "example": {
+          "text": "Güzel görünüyor, kumaşı rahat mı?",
+          "translation": {
+            "fa": "زیبا به نظر می‌رسد؛ پارچه‌اش راحت است؟",
+            "en": "It looks nice; is the fabric comfortable?"
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "kumaşı",
+        "pronunciation": {
+          "faReading": "کاومآشاِ",
+          "ipa": "/kumaʃɯ/"
+        },
+        "meaning": {
+          "fa": "پارچه‌اش",
+          "en": "its fabric"
+        },
+        "example": {
+          "text": "Güzel görünüyor, kumaşı rahat mı?",
+          "translation": {
+            "fa": "زیبا به نظر می‌رسد؛ پارچه‌اش راحت است؟",
+            "en": "It looks nice; is the fabric comfortable?"
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "rahat",
+        "pronunciation": {
+          "faReading": "راهات",
+          "ipa": "/ɾahat/"
+        },
+        "meaning": {
+          "fa": "راحت",
+          "en": "comfortable"
+        },
+        "example": {
+          "text": "Güzel görünüyor, kumaşı rahat mı?",
+          "translation": {
+            "fa": "زیبا به نظر می‌رسد؛ پارچه‌اش راحت است؟",
+            "en": "It looks nice; is the fabric comfortable?"
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "mı",
+        "pronunciation": {
+          "faReading": "ماِ",
+          "ipa": "/mɯ/"
+        },
+        "meaning": {
+          "fa": "آیا؛ جزء پرسشی",
+          "en": "question particle"
+        },
+        "example": {
+          "text": "Güzel görünüyor, kumaşı rahat mı?",
+          "translation": {
+            "fa": "زیبا به نظر می‌رسد؛ پارچه‌اش راحت است؟",
+            "en": "It looks nice; is the fabric comfortable?"
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "evet",
+        "pronunciation": {
+          "faReading": "اِوِت",
+          "ipa": "/evet/"
+        },
+        "meaning": {
+          "fa": "بله",
+          "en": "yes"
+        },
+        "example": {
+          "text": "Evet, yumuşak pamuklu kumaş, yıkama talimatı da etiketinde.",
+          "translation": {
+            "fa": "بله؛ پارچهٔ نخی نرم است؛ دستور شست‌وشو هم روی برچسب آن است.",
+            "en": "Yes; it is soft cotton fabric, and the washing instructions are on its label."
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "yumuşak",
+        "pronunciation": {
+          "faReading": "یاوماوشآک",
+          "ipa": "/jumuʃak/"
+        },
+        "meaning": {
+          "fa": "نرم",
+          "en": "soft"
+        },
+        "example": {
+          "text": "Evet, yumuşak pamuklu kumaş, yıkama talimatı da etiketinde.",
+          "translation": {
+            "fa": "بله؛ پارچهٔ نخی نرم است؛ دستور شست‌وشو هم روی برچسب آن است.",
+            "en": "Yes; it is soft cotton fabric, and the washing instructions are on its label."
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "pamuklu",
+        "pronunciation": {
+          "faReading": "پآماوکلاو",
+          "ipa": "/pamuklu/"
+        },
+        "meaning": {
+          "fa": "نخی؛ دارای پنبه",
+          "en": "cotton (fabric)"
+        },
+        "example": {
+          "text": "Evet, yumuşak pamuklu kumaş, yıkama talimatı da etiketinde.",
+          "translation": {
+            "fa": "بله؛ پارچهٔ نخی نرم است؛ دستور شست‌وشو هم روی برچسب آن است.",
+            "en": "Yes; it is soft cotton fabric, and the washing instructions are on its label."
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "kumaş",
+        "pronunciation": {
+          "faReading": "کوماش",
+          "ipa": "/kumaʃ/"
+        },
+        "meaning": {
+          "fa": "پارچه",
+          "en": "fabric"
+        },
+        "example": {
+          "text": "Evet, yumuşak pamuklu kumaş, yıkama talimatı da etiketinde.",
+          "translation": {
+            "fa": "بله؛ پارچهٔ نخی نرم است؛ دستور شست‌وشو هم روی برچسب آن است.",
+            "en": "Yes; it is soft cotton fabric, and the washing instructions are on its label."
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "yıkama",
+        "pronunciation": {
+          "faReading": "یاِکاما",
+          "ipa": "/jɯkama/"
+        },
+        "meaning": {
+          "fa": "شست‌وشو؛ اسم عمل",
+          "en": "washing (action noun)"
+        },
+        "example": {
+          "text": "Evet, yumuşak pamuklu kumaş, yıkama talimatı da etiketinde.",
+          "translation": {
+            "fa": "بله؛ پارچهٔ نخی نرم است؛ دستور شست‌وشو هم روی برچسب آن است.",
+            "en": "Yes; it is soft cotton fabric, and the washing instructions are on its label."
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "talimatı",
+        "pronunciation": {
+          "faReading": "تآلایمآتاِ",
+          "ipa": "/talimatɯ/"
+        },
+        "meaning": {
+          "fa": "دستور؛ جزء ترکیب شست‌وشو",
+          "en": "instruction (compound form)"
+        },
+        "example": {
+          "text": "Evet, yumuşak pamuklu kumaş, yıkama talimatı da etiketinde.",
+          "translation": {
+            "fa": "بله؛ پارچهٔ نخی نرم است؛ دستور شست‌وشو هم روی برچسب آن است.",
+            "en": "Yes; it is soft cotton fabric, and the washing instructions are on its label."
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "da",
+        "pronunciation": {
+          "faReading": "دا",
+          "ipa": "/da/"
+        },
+        "meaning": {
+          "fa": "هم؛ نیز",
+          "en": "also; too"
+        },
+        "example": {
+          "text": "Evet, yumuşak pamuklu kumaş, yıkama talimatı da etiketinde.",
+          "translation": {
+            "fa": "بله؛ پارچهٔ نخی نرم است؛ دستور شست‌وشو هم روی برچسب آن است.",
+            "en": "Yes; it is soft cotton fabric, and the washing instructions are on its label."
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "etiketinde",
+        "pronunciation": {
+          "faReading": "اِتایکاِتاینداِ",
+          "ipa": "/etiketinde/"
+        },
+        "meaning": {
+          "fa": "روی برچسب آن",
+          "en": "on its label"
+        },
+        "example": {
+          "text": "Evet, yumuşak pamuklu kumaş, yıkama talimatı da etiketinde.",
+          "translation": {
+            "fa": "بله؛ پارچهٔ نخی نرم است؛ دستور شست‌وشو هم روی برچسب آن است.",
+            "en": "Yes; it is soft cotton fabric, and the washing instructions are on its label."
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "başka",
+        "pronunciation": {
+          "faReading": "باشکا",
+          "ipa": "/baʃka/"
+        },
+        "meaning": {
+          "fa": "دیگر",
+          "en": "other; else"
+        },
+        "example": {
+          "text": "Güzel, başka renkleri var mı?",
+          "translation": {
+            "fa": "خوب است؛ رنگ‌های دیگری دارد؟",
+            "en": "Good; does it come in other colors?"
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "renkleri",
+        "pronunciation": {
+          "faReading": "راِنکلاِرای",
+          "ipa": "/ɾenkleɾi/"
+        },
+        "meaning": {
+          "fa": "رنگ‌های آن",
+          "en": "its colors"
+        },
+        "example": {
+          "text": "Güzel, başka renkleri var mı?",
+          "translation": {
+            "fa": "خوب است؛ رنگ‌های دیگری دارد؟",
+            "en": "Good; does it come in other colors?"
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "var",
+        "pronunciation": {
+          "faReading": "وار",
+          "ipa": "/vaɾ/"
+        },
+        "meaning": {
+          "fa": "هست؛ وجود دارد",
+          "en": "there is; have"
+        },
+        "example": {
+          "text": "Güzel, başka renkleri var mı?",
+          "translation": {
+            "fa": "خوب است؛ رنگ‌های دیگری دارد؟",
+            "en": "Good; does it come in other colors?"
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "mavi",
+        "pronunciation": {
+          "faReading": "مآوای",
+          "ipa": "/mavi/"
+        },
+        "meaning": {
+          "fa": "آبی",
+          "en": "blue"
+        },
+        "example": {
+          "text": "Mavi, beyaz ve açık gri var, hepsi aynı fiyat.",
+          "translation": {
+            "fa": "آبی، سفید و خاکستری روشن داریم؛ همه هم‌قیمت‌اند.",
+            "en": "We have blue, white, and light gray; they are all the same price."
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "beyaz",
+        "pronunciation": {
+          "faReading": "باِیآز",
+          "ipa": "/bejaz/"
+        },
+        "meaning": {
+          "fa": "سفید",
+          "en": "white"
+        },
+        "example": {
+          "text": "Mavi, beyaz ve açık gri var, hepsi aynı fiyat.",
+          "translation": {
+            "fa": "آبی، سفید و خاکستری روشن داریم؛ همه هم‌قیمت‌اند.",
+            "en": "We have blue, white, and light gray; they are all the same price."
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "ve",
+        "pronunciation": {
+          "faReading": "وِ",
+          "ipa": "/ve/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "and"
+        },
+        "example": {
+          "text": "Mavi, beyaz ve açık gri var, hepsi aynı fiyat.",
+          "translation": {
+            "fa": "آبی، سفید و خاکستری روشن داریم؛ همه هم‌قیمت‌اند.",
+            "en": "We have blue, white, and light gray; they are all the same price."
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "açık",
+        "pronunciation": {
+          "faReading": "آچاِک",
+          "ipa": "/atʃɯk/"
+        },
+        "meaning": {
+          "fa": "روشن؛ دربارهٔ رنگ",
+          "en": "light (of color)"
+        },
+        "example": {
+          "text": "Mavi, beyaz ve açık gri var, hepsi aynı fiyat.",
+          "translation": {
+            "fa": "آبی، سفید و خاکستری روشن داریم؛ همه هم‌قیمت‌اند.",
+            "en": "We have blue, white, and light gray; they are all the same price."
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "gri",
+        "pronunciation": {
+          "faReading": "گری",
+          "ipa": "/ɡɾi/"
+        },
+        "meaning": {
+          "fa": "خاکستری",
+          "en": "gray"
+        },
+        "example": {
+          "text": "Mavi, beyaz ve açık gri var, hepsi aynı fiyat.",
+          "translation": {
+            "fa": "آبی، سفید و خاکستری روشن داریم؛ همه هم‌قیمت‌اند.",
+            "en": "We have blue, white, and light gray; they are all the same price."
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "hepsi",
+        "pronunciation": {
+          "faReading": "هِپسی",
+          "ipa": "/hepsi/"
+        },
+        "meaning": {
+          "fa": "همه‌اش",
+          "en": "all of it"
+        },
+        "example": {
+          "text": "Mavi, beyaz ve açık gri var, hepsi aynı fiyat.",
+          "translation": {
+            "fa": "آبی، سفید و خاکستری روشن داریم؛ همه هم‌قیمت‌اند.",
+            "en": "We have blue, white, and light gray; they are all the same price."
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "aynı",
+        "pronunciation": {
+          "faReading": "ایناِ",
+          "ipa": "/ajnɯ/"
+        },
+        "meaning": {
+          "fa": "همان",
+          "en": "same"
+        },
+        "example": {
+          "text": "Mavi, beyaz ve açık gri var, hepsi aynı fiyat.",
+          "translation": {
+            "fa": "آبی، سفید و خاکستری روشن داریم؛ همه هم‌قیمت‌اند.",
+            "en": "We have blue, white, and light gray; they are all the same price."
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "fiyat",
+        "pronunciation": {
+          "faReading": "فییات",
+          "ipa": "/fijat/"
+        },
+        "meaning": {
+          "fa": "قیمت",
+          "en": "price"
+        },
+        "example": {
+          "text": "Mavi, beyaz ve açık gri var, hepsi aynı fiyat.",
+          "translation": {
+            "fa": "آبی، سفید و خاکستری روشن داریم؛ همه هم‌قیمت‌اند.",
+            "en": "We have blue, white, and light gray; they are all the same price."
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "mavisini",
+        "pronunciation": {
+          "faReading": "مآوایساینای",
+          "ipa": "/mavisini/"
+        },
+        "meaning": {
+          "fa": "آبی آن را",
+          "en": "the blue one (object)"
+        },
+        "example": {
+          "text": "Mavisini alacağım, buyurun on avro, teşekkürler.",
+          "translation": {
+            "fa": "آبی‌اش را می‌گیرم؛ بفرمایید ده یورو؛ ممنون.",
+            "en": "I will take the blue one; here are ten euros; thank you."
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "alacağım",
+        "pronunciation": {
+          "faReading": "الاجااِم",
+          "ipa": "/aladʒaɯm/"
+        },
+        "meaning": {
+          "fa": "خواهم خرید؛ خواهم گرفت",
+          "en": "I will buy; I will get"
+        },
+        "example": {
+          "text": "Mavisini alacağım, buyurun on avro, teşekkürler.",
+          "translation": {
+            "fa": "آبی‌اش را می‌گیرم؛ بفرمایید ده یورو؛ ممنون.",
+            "en": "I will take the blue one; here are ten euros; thank you."
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "buyurun",
+        "pronunciation": {
+          "faReading": "بویورون",
+          "ipa": "/bujuɾun/"
+        },
+        "meaning": {
+          "fa": "بفرمایید",
+          "en": "here you are (polite)"
+        },
+        "example": {
+          "text": "Mavisini alacağım, buyurun on avro, teşekkürler.",
+          "translation": {
+            "fa": "آبی‌اش را می‌گیرم؛ بفرمایید ده یورو؛ ممنون.",
+            "en": "I will take the blue one; here are ten euros; thank you."
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "teşekkürler",
+        "pronunciation": {
+          "faReading": "تِشِکّوْرلِر",
+          "ipa": "/teʃekkyɾleɾ/"
+        },
+        "meaning": {
+          "fa": "ممنون",
+          "en": "thanks"
+        },
+        "example": {
+          "text": "Mavisini alacağım, buyurun on avro, teşekkürler.",
+          "translation": {
+            "fa": "آبی‌اش را می‌گیرم؛ بفرمایید ده یورو؛ ممنون.",
+            "en": "I will take the blue one; here are ten euros; thank you."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "ساخت: چطور می‌توانم کمک کنم؟",
+          "en": "Form: How can I help?"
+        },
+        "explanation": {
+          "fa": "olabilirim توانستن با اول‌شخص مفرد است؛ فروشنده مؤدبانه پیشنهاد کمک می‌دهد.",
+          "en": "olabilirim combines ability with first-person singular; the seller politely offers help."
+        },
+        "example": {
+          "text": "İyi günler, nasıl yardımcı olabilirim?",
+          "translation": {
+            "fa": "روز بخیر؛ چطور می‌توانم کمک کنم؟",
+            "en": "Hello; how can I help?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: nasıl + yardımcı ol- + -(y)Abilirim",
+          "en": "Pattern for this use: nasıl + yardımcı ol- + -(y)Abilirim"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "nasıl yardımcı olabilirim"
+                },
+                {
+                  "text": "nasıl + yardımcı ol- + -(y)Abilirim"
+                },
+                {
+                  "fa": "چطور می‌توانم کمک کنم؟",
+                  "en": "How can I help?"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "ساخت: از این پیراهن خوشم آمد",
+          "en": "Form: I like this shirt"
+        },
+        "explanation": {
+          "fa": "gömleği مفعول مشخص است؛ k پیش از پسوند واکه‌ای به ğ تبدیل شده است.",
+          "en": "gömleği is a definite object; final k softens to ğ before the vowel suffix."
+        },
+        "example": {
+          "text": "Bu gömleği beğendim, fiyatı ne kadar?",
+          "translation": {
+            "fa": "از این پیراهن خوشم آمد؛ قیمتش چقدر است؟",
+            "en": "I like this shirt; how much is it?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: noun + -(y)I + beğendim",
+          "en": "Pattern for this use: noun + -(y)I + beğendim"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Bu gömleği beğendim"
+                },
+                {
+                  "text": "noun + -(y)I + beğendim"
+                },
+                {
+                  "fa": "از این پیراهن خوشم آمد",
+                  "en": "I like this shirt"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "ساخت: از مجموعهٔ جدید ما",
+          "en": "Form: from our new collection"
+        },
+        "explanation": {
+          "fa": "koleksiyonumuzdan مالکیت ما و مبدأ را ترکیب می‌کند؛ قیمت ده یورو است، نه ده لباس.",
+          "en": "koleksiyonumuzdan combines our possession and origin; the price is ten euros, not ten garments."
+        },
+        "example": {
+          "text": "On avro, yeni koleksiyonumuzdan.",
+          "translation": {
+            "fa": "ده یورو؛ از مجموعهٔ جدید ماست.",
+            "en": "Ten euros; it is from our new collection."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: noun + -(I)mIz + -DAn",
+          "en": "Pattern for this use: noun + -(I)mIz + -DAn"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "yeni koleksiyonumuzdan"
+                },
+                {
+                  "text": "noun + -(I)mIz + -DAn"
+                },
+                {
+                  "fa": "از مجموعهٔ جدید ما",
+                  "en": "from our new collection"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "ساخت: دستور شست‌وشو",
+          "en": "Form: washing instructions"
+        },
+        "explanation": {
+          "fa": "yıkama اسمِ عمل شستن است، نه امر منفی؛ talimatı جزء دوم ترکیب است و محل آن برچسب معرفی می‌شود.",
+          "en": "yıkama is the action noun washing, not a negative command; talimatı is the second part of a compound, located on the label."
+        },
+        "example": {
+          "text": "Evet, yumuşak pamuklu kumaş, yıkama talimatı da etiketinde.",
+          "translation": {
+            "fa": "بله؛ پارچهٔ نخی نرم است؛ دستور شست‌وشو هم روی برچسب آن است.",
+            "en": "Yes; it is soft cotton fabric, and the washing instructions are on its label."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: verb + -mA + noun + -(s)I",
+          "en": "Pattern for this use: verb + -mA + noun + -(s)I"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "yıkama talimatı"
+                },
+                {
+                  "text": "verb + -mA + noun + -(s)I"
+                },
+                {
+                  "fa": "دستور شست‌وشو",
+                  "en": "washing instructions"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "ساخت: رنگ‌های دیگری دارد؟",
+          "en": "Form: Does it have other colors?"
+        },
+        "explanation": {
+          "fa": "var mı دربارهٔ موجودبودن می‌پرسد؛ پاسخ سه رنگ هم‌قیمت را معرفی می‌کند.",
+          "en": "var mı asks about availability; the reply names three equally priced colors."
+        },
+        "example": {
+          "text": "Güzel, başka renkleri var mı?",
+          "translation": {
+            "fa": "خوب است؛ رنگ‌های دیگری دارد؟",
+            "en": "Good; does it come in other colors?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: başka + noun + -lArI + var mı",
+          "en": "Pattern for this use: başka + noun + -lArI + var mı"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "başka renkleri var mı"
+                },
+                {
+                  "text": "başka + noun + -lArI + var mı"
+                },
+                {
+                  "fa": "رنگ‌های دیگری دارد؟",
+                  "en": "Does it have other colors?"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g06",
+        "title": {
+          "fa": "ساخت: آبی‌اش را می‌گیرم",
+          "en": "Form: I will take the blue one"
+        },
+        "explanation": {
+          "fa": "mavisi به پیراهن آبی اشاره می‌کند؛ -ni آن را مفعول می‌کند. alacağım قصد خرید است و پول نیز عرضه می‌شود.",
+          "en": "mavisi refers to the blue shirt; -ni marks it as the object. alacağım expresses purchase intent, and payment is offered."
+        },
+        "example": {
+          "text": "Mavisini alacağım, buyurun on avro, teşekkürler.",
+          "translation": {
+            "fa": "آبی‌اش را می‌گیرم؛ بفرمایید ده یورو؛ ممنون.",
+            "en": "I will take the blue one; here are ten euros; thank you."
+          }
+        },
+        "takeaway": {
+          "fa": "الگوی این کاربرد: color + -(s)I + -nI + alacağım",
+          "en": "Pattern for this use: color + -(s)I + -nI + alacağım"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساخت در بافت مکالمه",
+              "en": "Form in dialogue context"
+            },
+            "columns": [
+              {
+                "fa": "بخش متن",
+                "en": "Dialogue fragment"
+              },
+              {
+                "fa": "ساخت",
+                "en": "Pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Mavisini alacağım"
+                },
+                {
+                  "text": "color + -(s)I + -nI + alacağım"
+                },
+                {
+                  "fa": "آبی‌اش را می‌گیرم",
+                  "en": "I will take the blue one"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "nasıl yardımcı olabilirim",
+        "pronunciation": {
+          "faReading": "ناساِل یارداِمجاِ اُلآبایلایرایم",
+          "ipa": "/nasɯl jaɾdɯmdʒɯ olabiliɾim/"
+        },
+        "meaning": {
+          "fa": "چطور می‌توانم کمک کنم؟",
+          "en": "How can I help?"
+        },
+        "context": {
+          "fa": "olabilirim توانستن با اول‌شخص مفرد است؛ فروشنده مؤدبانه پیشنهاد کمک می‌دهد.",
+          "en": "olabilirim combines ability with first-person singular; the seller politely offers help."
+        },
+        "example": {
+          "text": "İyi günler, nasıl yardımcı olabilirim?",
+          "translation": {
+            "fa": "روز بخیر؛ چطور می‌توانم کمک کنم؟",
+            "en": "Hello; how can I help?"
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "Bu gömleği beğendim",
+        "pronunciation": {
+          "faReading": "بو گؤملاِای باِاِندایم",
+          "ipa": "/bu ɡømlei beendim/"
+        },
+        "meaning": {
+          "fa": "از این پیراهن خوشم آمد",
+          "en": "I like this shirt"
+        },
+        "context": {
+          "fa": "gömleği مفعول مشخص است؛ k پیش از پسوند واکه‌ای به ğ تبدیل شده است.",
+          "en": "gömleği is a definite object; final k softens to ğ before the vowel suffix."
+        },
+        "example": {
+          "text": "Bu gömleği beğendim, fiyatı ne kadar?",
+          "translation": {
+            "fa": "از این پیراهن خوشم آمد؛ قیمتش چقدر است؟",
+            "en": "I like this shirt; how much is it?"
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "yeni koleksiyonumuzdan",
+        "pronunciation": {
+          "faReading": "یِنی کاُلاِکساییاُناوماوزدآن",
+          "ipa": "/jeni koleksijonumuzdan/"
+        },
+        "meaning": {
+          "fa": "از مجموعهٔ جدید ما",
+          "en": "from our new collection"
+        },
+        "context": {
+          "fa": "koleksiyonumuzdan مالکیت ما و مبدأ را ترکیب می‌کند؛ قیمت ده یورو است، نه ده لباس.",
+          "en": "koleksiyonumuzdan combines our possession and origin; the price is ten euros, not ten garments."
+        },
+        "example": {
+          "text": "On avro, yeni koleksiyonumuzdan.",
+          "translation": {
+            "fa": "ده یورو؛ از مجموعهٔ جدید ماست.",
+            "en": "Ten euros; it is from our new collection."
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "yıkama talimatı",
+        "pronunciation": {
+          "faReading": "یاِکاما تآلایمآتاِ",
+          "ipa": "/jɯkama talimatɯ/"
+        },
+        "meaning": {
+          "fa": "دستور شست‌وشو",
+          "en": "washing instructions"
+        },
+        "context": {
+          "fa": "yıkama اسمِ عمل شستن است، نه امر منفی؛ talimatı جزء دوم ترکیب است و محل آن برچسب معرفی می‌شود.",
+          "en": "yıkama is the action noun washing, not a negative command; talimatı is the second part of a compound, located on the label."
+        },
+        "example": {
+          "text": "Evet, yumuşak pamuklu kumaş, yıkama talimatı da etiketinde.",
+          "translation": {
+            "fa": "بله؛ پارچهٔ نخی نرم است؛ دستور شست‌وشو هم روی برچسب آن است.",
+            "en": "Yes; it is soft cotton fabric, and the washing instructions are on its label."
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "başka renkleri var mı",
+        "pronunciation": {
+          "faReading": "باشکا راِنکلاِرای وار ماِ",
+          "ipa": "/baʃka ɾenkleɾi vaɾ mɯ/"
+        },
+        "meaning": {
+          "fa": "رنگ‌های دیگری دارد؟",
+          "en": "Does it have other colors?"
+        },
+        "context": {
+          "fa": "var mı دربارهٔ موجودبودن می‌پرسد؛ پاسخ سه رنگ هم‌قیمت را معرفی می‌کند.",
+          "en": "var mı asks about availability; the reply names three equally priced colors."
+        },
+        "example": {
+          "text": "Güzel, başka renkleri var mı?",
+          "translation": {
+            "fa": "خوب است؛ رنگ‌های دیگری دارد؟",
+            "en": "Good; does it come in other colors?"
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "Mavisini alacağım",
+        "pronunciation": {
+          "faReading": "مآوایساینای الاجااِم",
+          "ipa": "/mavisini aladʒaɯm/"
+        },
+        "meaning": {
+          "fa": "آبی‌اش را می‌گیرم",
+          "en": "I will take the blue one"
+        },
+        "context": {
+          "fa": "mavisi به پیراهن آبی اشاره می‌کند؛ -ni آن را مفعول می‌کند. alacağım قصد خرید است و پول نیز عرضه می‌شود.",
+          "en": "mavisi refers to the blue shirt; -ni marks it as the object. alacağım expresses purchase intent, and payment is offered."
+        },
+        "example": {
+          "text": "Mavisini alacağım, buyurun on avro, teşekkürler.",
+          "translation": {
+            "fa": "آبی‌اش را می‌گیرم؛ بفرمایید ده یورو؛ ممنون.",
+            "en": "I will take the blue one; here are ten euros; thank you."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "مشتری کدام پیراهن را انتخاب می‌کند؟",
+          "en": "Which shirt does the customer choose?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "سفید، به قیمت هشت یورو",
+              "en": "The white one for eight euros"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "خاکستری، به قیمت دوازده یورو",
+              "en": "The gray one for twelve euros"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "آبی، به قیمت ده یورو",
+              "en": "The blue one for ten euros"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "مشتری mavisini می‌گوید و ده یورو عرضه می‌کند.",
+          "en": "The customer says mavisini and offers ten euros."
+        },
+        "evidenceTurnIds": [
+          "t02",
+          "t03",
+          "t08"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "فروشنده دربارهٔ مجموعه چه می‌گوید؟",
+          "en": "What does the seller say about the collection?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "پیراهن از مجموعهٔ جدید است",
+              "en": "The shirt is from the new collection"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "پیراهن دست‌دوم است",
+              "en": "The shirt is second-hand"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "فروشگاه مجموعه‌ای ندارد",
+              "en": "The store has no collection"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "yeni koleksiyonumuzdan یعنی از مجموعهٔ جدید ما.",
+          "en": "yeni koleksiyonumuzdan means from our new collection."
+        },
+        "evidenceTurnIds": [
+          "t03"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "جنس پارچه و محل دستور شست‌وشو چیست؟",
+          "en": "What is the fabric, and where are the washing instructions?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "پشم؛ روی رسید",
+              "en": "Wool; on the receipt"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "نخی نرم؛ روی برچسب",
+              "en": "Soft cotton; on the label"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "ابریشم؛ کنار صندوق",
+              "en": "Silk; beside the checkout"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "فروشنده pamuklu و etiketinde را می‌گوید؛ روش شستن مشخصی نقل نمی‌شود.",
+          "en": "The seller says pamuklu and etiketinde; no specific washing method is quoted."
+        },
+        "evidenceTurnIds": [
+          "t05"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "کدام رنگ‌ها موجود و از نظر قیمت چگونه‌اند؟",
+          "en": "Which colors are available, and how do their prices compare?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "سیاه و قهوه‌ای؛ سیاه گران‌تر",
+              "en": "Black and brown; black is dearer"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "فقط آبی؛ قیمت نامعلوم",
+              "en": "Only blue; price unknown"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "آبی، سفید و خاکستری روشن؛ هم‌قیمت",
+              "en": "Blue, white, and light gray; equally priced"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "سه رنگ نام برده می‌شود و hepsi aynı fiyat قیمت یکسان را می‌رساند.",
+          "en": "Three colors are named, and hepsi aynı fiyat states the same price."
+        },
+        "evidenceTurnIds": [
+          "t06",
+          "t07"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "کدام نتیجه از مکالمه پشتیبانی نمی‌شود؟",
+          "en": "Which conclusion is not supported by the dialogue?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "پیراهن با هر روش شست‌وشو بدون تغییر می‌ماند",
+              "en": "The shirt stays unchanged under any washing method"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "مشتری رنگ آبی را انتخاب می‌کند",
+              "en": "The customer chooses blue"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "دستور شست‌وشو روی برچسب است",
+              "en": "Washing instructions are on the label"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "فروشنده به برچسب ارجاع می‌دهد؛ تضمین همگانیِ شست‌وشو نمی‌دهد.",
+          "en": "The seller refers to the label, not a universal washing guarantee."
+        },
+        "evidenceTurnIds": [
+          "t05",
+          "t08"
+        ]
+      }
+    ]
+  }
+}
