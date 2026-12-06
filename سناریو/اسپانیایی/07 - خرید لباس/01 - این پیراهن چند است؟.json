@@ -1,0 +1,2312 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "es-t07-s01",
+  "categoryId": "clothes-shopping",
+  "targetLanguage": "es",
+  "locale": "es-419",
+  "level": "A1",
+  "title": {
+    "fa": "این پیراهن چند است؟",
+    "en": "How Much Is This Shirt?"
+  },
+  "objective": {
+    "fa": "قیمت و جنس و رنگ پیراهن را بپرس و انتخاب و عرضهٔ پول را بفهم.",
+    "en": "Ask a shirt’s price, material and colors and understand the choice and offer of money."
+  },
+  "speakers": [
+    {
+      "id": "seller",
+      "name": "Seller",
+      "gender": "man"
+    },
+    {
+      "id": "customer",
+      "name": "Customer",
+      "gender": "woman"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "seller",
+      "text": "Buenas tardes, ¿cómo puedo ayudarle?",
+      "translation": {
+        "fa": "عصر بخیر؛ چطور می‌توانم کمکتان کنم؟",
+        "en": "Good afternoon; how can I help you?"
+      },
+      "tokens": [
+        {
+          "surface": "Buenas",
+          "gloss": {
+            "fa": "خوب، مؤنث جمع؛ در سلام عصر",
+            "en": "good, feminine plural, in greeting"
+          }
+        },
+        {
+          "surface": "tardes,",
+          "gloss": {
+            "fa": "بعدازظهرها؛ در buenas tardes: عصر بخیر",
+            "en": "afternoons; in greeting: good afternoon"
+          }
+        },
+        {
+          "surface": "¿cómo",
+          "gloss": {
+            "fa": "چگونه",
+            "en": "how"
+          }
+        },
+        {
+          "surface": "puedo",
+          "gloss": {
+            "fa": "می‌توانم",
+            "en": "I can"
+          }
+        },
+        {
+          "surface": "ayudarle?",
+          "gloss": {
+            "fa": "کمک‌کردن به شما؛ رسمی",
+            "en": "to help you; formal"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "customer",
+      "text": "Me gusta esta camisa, ¿cuánto cuesta?",
+      "translation": {
+        "fa": "این پیراهن را دوست دارم؛ چقدر است؟",
+        "en": "I like this shirt; how much does it cost?"
+      },
+      "tokens": [
+        {
+          "surface": "Me",
+          "gloss": {
+            "fa": "من را؛ به من؛ ضمیر بازتابی اول‌شخص",
+            "en": "me; to me; first-person reflexive"
+          }
+        },
+        {
+          "surface": "gusta",
+          "gloss": {
+            "fa": "خوش می‌آید",
+            "en": "is pleasing to"
+          }
+        },
+        {
+          "surface": "esta",
+          "gloss": {
+            "fa": "این، مؤنث",
+            "en": "this, feminine"
+          }
+        },
+        {
+          "surface": "camisa,",
+          "gloss": {
+            "fa": "پیراهن",
+            "en": "shirt"
+          }
+        },
+        {
+          "surface": "¿cuánto",
+          "gloss": {
+            "fa": "چقدر",
+            "en": "how much; how long"
+          }
+        },
+        {
+          "surface": "cuesta?",
+          "gloss": {
+            "fa": "قیمت دارد",
+            "en": "costs"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "seller",
+      "text": "La camisa cuesta diez unidades, es de nuestra nueva colección.",
+      "translation": {
+        "fa": "پیراهن ده واحد است؛ از مجموعهٔ جدید ماست.",
+        "en": "The shirt costs ten units; it is from our new collection."
+      },
+      "tokens": [
+        {
+          "surface": "La",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "camisa",
+          "gloss": {
+            "fa": "پیراهن",
+            "en": "shirt"
+          }
+        },
+        {
+          "surface": "cuesta",
+          "gloss": {
+            "fa": "قیمت دارد",
+            "en": "costs"
+          }
+        },
+        {
+          "surface": "diez",
+          "gloss": {
+            "fa": "ده",
+            "en": "ten"
+          }
+        },
+        {
+          "surface": "unidades,",
+          "gloss": {
+            "fa": "واحدهای تمرینی قیمت",
+            "en": "illustrative price units"
+          }
+        },
+        {
+          "surface": "es",
+          "gloss": {
+            "fa": "است",
+            "en": "is"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "nuestra",
+          "gloss": {
+            "fa": "ما؛ ملکی مؤنث",
+            "en": "our, feminine"
+          }
+        },
+        {
+          "surface": "nueva",
+          "gloss": {
+            "fa": "جدید، مؤنث",
+            "en": "new, feminine"
+          }
+        },
+        {
+          "surface": "colección.",
+          "gloss": {
+            "fa": "مجموعه",
+            "en": "collection"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "customer",
+      "text": "Se ve bonita, ¿la tela es cómoda de llevar?",
+      "translation": {
+        "fa": "زیبا به نظر می‌رسد؛ پارچه‌اش برای پوشیدن راحت است؟",
+        "en": "It looks nice; is the fabric comfortable to wear?"
+      },
+      "tokens": [
+        {
+          "surface": "Se",
+          "gloss": {
+            "fa": "ضمیر بازتابی یا جزئی از فعل ضمیری",
+            "en": "reflexive or pronominal marker"
+          }
+        },
+        {
+          "surface": "ve",
+          "gloss": {
+            "fa": "به نظر می‌رسد؛ در se ve",
+            "en": "looks; in se ve"
+          }
+        },
+        {
+          "surface": "bonita,",
+          "gloss": {
+            "fa": "زیبا، مؤنث",
+            "en": "lovely, feminine"
+          }
+        },
+        {
+          "surface": "¿la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "tela",
+          "gloss": {
+            "fa": "پارچه",
+            "en": "fabric"
+          }
+        },
+        {
+          "surface": "es",
+          "gloss": {
+            "fa": "است",
+            "en": "is"
+          }
+        },
+        {
+          "surface": "cómoda",
+          "gloss": {
+            "fa": "راحت؛ مؤنث",
+            "en": "comfortable; feminine"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "llevar?",
+          "gloss": {
+            "fa": "پوشیدن؛ بردن",
+            "en": "to wear; to take"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "seller",
+      "text": "Es de algodón suave, puede probársela y revisar la etiqueta de cuidado.",
+      "translation": {
+        "fa": "از پنبهٔ نرم است؛ می‌توانید پرو کنید و برچسب مراقبت را ببینید.",
+        "en": "It is soft cotton; you can try it on and check the care label."
+      },
+      "tokens": [
+        {
+          "surface": "Es",
+          "gloss": {
+            "fa": "است",
+            "en": "is"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "algodón",
+          "gloss": {
+            "fa": "پنبه",
+            "en": "cotton"
+          }
+        },
+        {
+          "surface": "suave,",
+          "gloss": {
+            "fa": "نرم",
+            "en": "soft"
+          }
+        },
+        {
+          "surface": "puede",
+          "gloss": {
+            "fa": "می‌توانید؛ می‌تواند",
+            "en": "can, formal you; can"
+          }
+        },
+        {
+          "surface": "probársela",
+          "gloss": {
+            "fa": "پروکردن آن برای خودتان؛ پیراهن",
+            "en": "to try it on; formal feminine object"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "revisar",
+          "gloss": {
+            "fa": "بررسی‌کردن",
+            "en": "to check"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "etiqueta",
+          "gloss": {
+            "fa": "برچسب",
+            "en": "label"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "cuidado.",
+          "gloss": {
+            "fa": "مراقبت؛ اسم",
+            "en": "care; noun"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "customer",
+      "text": "Gracias, ¿la tienen en otros colores?",
+      "translation": {
+        "fa": "ممنون؛ رنگ‌های دیگرش را دارید؟",
+        "en": "Thank you; do you have it in other colors?"
+      },
+      "tokens": [
+        {
+          "surface": "Gracias,",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        },
+        {
+          "surface": "¿la",
+          "gloss": {
+            "fa": "آن را؛ پیراهن را",
+            "en": "it; the shirt"
+          }
+        },
+        {
+          "surface": "tienen",
+          "gloss": {
+            "fa": "دارید؛ خطاب جمع به فروشگاه",
+            "en": "you have; plural to the shop"
+          }
+        },
+        {
+          "surface": "en",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "otros",
+          "gloss": {
+            "fa": "دیگران، مذکر یا جمع مختلط",
+            "en": "others, masculine or mixed plural"
+          }
+        },
+        {
+          "surface": "colores?",
+          "gloss": {
+            "fa": "رنگ‌ها",
+            "en": "colors"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "seller",
+      "text": "Sí, en azul, blanco y gris claro, todos al mismo precio.",
+      "translation": {
+        "fa": "بله؛ آبی و سفید و خاکستری روشن، همه به همان قیمت.",
+        "en": "Yes; blue, white and light gray, all at the same price."
+      },
+      "tokens": [
+        {
+          "surface": "Sí,",
+          "gloss": {
+            "fa": "بله",
+            "en": "yes"
+          }
+        },
+        {
+          "surface": "en",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "azul,",
+          "gloss": {
+            "fa": "آبی",
+            "en": "blue"
+          }
+        },
+        {
+          "surface": "blanco",
+          "gloss": {
+            "fa": "سفید",
+            "en": "white"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "gris",
+          "gloss": {
+            "fa": "خاکستری",
+            "en": "gray"
+          }
+        },
+        {
+          "surface": "claro,",
+          "gloss": {
+            "fa": "روشن؛ خاکستری روشن",
+            "en": "light; light gray"
+          }
+        },
+        {
+          "surface": "todos",
+          "gloss": {
+            "fa": "همه",
+            "en": "everyone; all"
+          }
+        },
+        {
+          "surface": "al",
+          "gloss": {
+            "fa": "به؛ ترکیب a و el",
+            "en": "to the; a + el"
+          }
+        },
+        {
+          "surface": "mismo",
+          "gloss": {
+            "fa": "همین؛ خود",
+            "en": "same; very"
+          }
+        },
+        {
+          "surface": "precio.",
+          "gloss": {
+            "fa": "قیمت",
+            "en": "price"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "customer",
+      "text": "Tomaré la azul, aquí tiene el dinero, gracias.",
+      "translation": {
+        "fa": "آبی را می‌خواهم؛ بفرمایید پول؛ ممنون.",
+        "en": "I will take the blue one; here is the money; thank you."
+      },
+      "tokens": [
+        {
+          "surface": "Tomaré",
+          "gloss": {
+            "fa": "انتخاب خواهم کرد؛ خواهم گرفت",
+            "en": "I will take"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف جانشین camisa",
+            "en": "the one; stands for camisa"
+          }
+        },
+        {
+          "surface": "azul,",
+          "gloss": {
+            "fa": "آبی",
+            "en": "blue"
+          }
+        },
+        {
+          "surface": "aquí",
+          "gloss": {
+            "fa": "اینجا",
+            "en": "here"
+          }
+        },
+        {
+          "surface": "tiene",
+          "gloss": {
+            "fa": "دارید؛ دارد",
+            "en": "you have, formal; has"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "dinero,",
+          "gloss": {
+            "fa": "پول",
+            "en": "money"
+          }
+        },
+        {
+          "surface": "gracias.",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "buenas",
+        "pronunciation": {
+          "faReading": "بوِناس",
+          "ipa": "/bwˈenas/"
+        },
+        "meaning": {
+          "fa": "خوب، مؤنث جمع؛ در سلام عصر",
+          "en": "good, feminine plural, in greeting"
+        },
+        "example": {
+          "text": "Buenas tardes, ¿cómo puedo ayudarle?",
+          "translation": {
+            "fa": "عصر بخیر؛ چطور می‌توانم کمکتان کنم؟",
+            "en": "Good afternoon; how can I help you?"
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "tardes",
+        "pronunciation": {
+          "faReading": "تاردِس",
+          "ipa": "/tˈaɾdes/"
+        },
+        "meaning": {
+          "fa": "بعدازظهرها؛ در buenas tardes: عصر بخیر",
+          "en": "afternoons; in greeting: good afternoon"
+        },
+        "example": {
+          "text": "Buenas tardes, ¿cómo puedo ayudarle?",
+          "translation": {
+            "fa": "عصر بخیر؛ چطور می‌توانم کمکتان کنم؟",
+            "en": "Good afternoon; how can I help you?"
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "cómo",
+        "pronunciation": {
+          "faReading": "کُمُ",
+          "ipa": "/kˈomo/"
+        },
+        "meaning": {
+          "fa": "چگونه",
+          "en": "how"
+        },
+        "example": {
+          "text": "Buenas tardes, ¿cómo puedo ayudarle?",
+          "translation": {
+            "fa": "عصر بخیر؛ چطور می‌توانم کمکتان کنم؟",
+            "en": "Good afternoon; how can I help you?"
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "puedo",
+        "pronunciation": {
+          "faReading": "پوِدُ",
+          "ipa": "/pwˈedo/"
+        },
+        "meaning": {
+          "fa": "می‌توانم",
+          "en": "I can"
+        },
+        "example": {
+          "text": "Buenas tardes, ¿cómo puedo ayudarle?",
+          "translation": {
+            "fa": "عصر بخیر؛ چطور می‌توانم کمکتان کنم؟",
+            "en": "Good afternoon; how can I help you?"
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "ayudarle",
+        "pronunciation": {
+          "faReading": "اَیودارلِ",
+          "ipa": "/ˌaʝudˈaɾle/"
+        },
+        "meaning": {
+          "fa": "کمک‌کردن به شما؛ رسمی",
+          "en": "to help you; formal"
+        },
+        "example": {
+          "text": "Buenas tardes, ¿cómo puedo ayudarle?",
+          "translation": {
+            "fa": "عصر بخیر؛ چطور می‌توانم کمکتان کنم؟",
+            "en": "Good afternoon; how can I help you?"
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "me",
+        "pronunciation": {
+          "faReading": "مِ",
+          "ipa": "/mˈe/"
+        },
+        "meaning": {
+          "fa": "من را؛ به من؛ ضمیر بازتابی اول‌شخص",
+          "en": "me; to me; first-person reflexive"
+        },
+        "example": {
+          "text": "Me gusta esta camisa, ¿cuánto cuesta?",
+          "translation": {
+            "fa": "این پیراهن را دوست دارم؛ چقدر است؟",
+            "en": "I like this shirt; how much does it cost?"
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "gusta",
+        "pronunciation": {
+          "faReading": "گوستا",
+          "ipa": "/ɡˈusta/"
+        },
+        "meaning": {
+          "fa": "خوش می‌آید",
+          "en": "is pleasing to"
+        },
+        "example": {
+          "text": "Me gusta esta camisa, ¿cuánto cuesta?",
+          "translation": {
+            "fa": "این پیراهن را دوست دارم؛ چقدر است؟",
+            "en": "I like this shirt; how much does it cost?"
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "esta",
+        "pronunciation": {
+          "faReading": "اِستا",
+          "ipa": "/ˈesta/"
+        },
+        "meaning": {
+          "fa": "این، مؤنث",
+          "en": "this, feminine"
+        },
+        "example": {
+          "text": "Me gusta esta camisa, ¿cuánto cuesta?",
+          "translation": {
+            "fa": "این پیراهن را دوست دارم؛ چقدر است؟",
+            "en": "I like this shirt; how much does it cost?"
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "camisa",
+        "pronunciation": {
+          "faReading": "کامیسا",
+          "ipa": "/kamˈisa/"
+        },
+        "meaning": {
+          "fa": "پیراهن",
+          "en": "shirt"
+        },
+        "example": {
+          "text": "Me gusta esta camisa, ¿cuánto cuesta?",
+          "translation": {
+            "fa": "این پیراهن را دوست دارم؛ چقدر است؟",
+            "en": "I like this shirt; how much does it cost?"
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "cuánto",
+        "pronunciation": {
+          "faReading": "کوانتُ",
+          "ipa": "/kwˈanto/"
+        },
+        "meaning": {
+          "fa": "چقدر",
+          "en": "how much; how long"
+        },
+        "example": {
+          "text": "Me gusta esta camisa, ¿cuánto cuesta?",
+          "translation": {
+            "fa": "این پیراهن را دوست دارم؛ چقدر است؟",
+            "en": "I like this shirt; how much does it cost?"
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "cuesta",
+        "pronunciation": {
+          "faReading": "کوِستا",
+          "ipa": "/kwˈesta/"
+        },
+        "meaning": {
+          "fa": "قیمت دارد",
+          "en": "costs"
+        },
+        "example": {
+          "text": "Me gusta esta camisa, ¿cuánto cuesta?",
+          "translation": {
+            "fa": "این پیراهن را دوست دارم؛ چقدر است؟",
+            "en": "I like this shirt; how much does it cost?"
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "la",
+        "pronunciation": {
+          "faReading": "لا",
+          "ipa": "/lˈa/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مؤنث مفرد",
+          "en": "the, feminine singular"
+        },
+        "example": {
+          "text": "La camisa cuesta diez unidades, es de nuestra nueva colección.",
+          "translation": {
+            "fa": "پیراهن ده واحد است؛ از مجموعهٔ جدید ماست.",
+            "en": "The shirt costs ten units; it is from our new collection."
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "diez",
+        "pronunciation": {
+          "faReading": "دیِس",
+          "ipa": "/djˈes/"
+        },
+        "meaning": {
+          "fa": "ده",
+          "en": "ten"
+        },
+        "example": {
+          "text": "La camisa cuesta diez unidades, es de nuestra nueva colección.",
+          "translation": {
+            "fa": "پیراهن ده واحد است؛ از مجموعهٔ جدید ماست.",
+            "en": "The shirt costs ten units; it is from our new collection."
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "unidades",
+        "pronunciation": {
+          "faReading": "اونیدادِس",
+          "ipa": "/ˌunidˈades/"
+        },
+        "meaning": {
+          "fa": "واحدهای تمرینی قیمت",
+          "en": "illustrative price units"
+        },
+        "example": {
+          "text": "La camisa cuesta diez unidades, es de nuestra nueva colección.",
+          "translation": {
+            "fa": "پیراهن ده واحد است؛ از مجموعهٔ جدید ماست.",
+            "en": "The shirt costs ten units; it is from our new collection."
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "es",
+        "pronunciation": {
+          "faReading": "اِس",
+          "ipa": "/ˈes/"
+        },
+        "meaning": {
+          "fa": "است",
+          "en": "is"
+        },
+        "example": {
+          "text": "La camisa cuesta diez unidades, es de nuestra nueva colección.",
+          "translation": {
+            "fa": "پیراهن ده واحد است؛ از مجموعهٔ جدید ماست.",
+            "en": "The shirt costs ten units; it is from our new collection."
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "de",
+        "pronunciation": {
+          "faReading": "دِ",
+          "ipa": "/dˈe/"
+        },
+        "meaning": {
+          "fa": "از؛ متعلق به",
+          "en": "from; of"
+        },
+        "example": {
+          "text": "La camisa cuesta diez unidades, es de nuestra nueva colección.",
+          "translation": {
+            "fa": "پیراهن ده واحد است؛ از مجموعهٔ جدید ماست.",
+            "en": "The shirt costs ten units; it is from our new collection."
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "nuestra",
+        "pronunciation": {
+          "faReading": "نوِسترا",
+          "ipa": "/nwˈestɾa/"
+        },
+        "meaning": {
+          "fa": "ما؛ ملکی مؤنث",
+          "en": "our, feminine"
+        },
+        "example": {
+          "text": "La camisa cuesta diez unidades, es de nuestra nueva colección.",
+          "translation": {
+            "fa": "پیراهن ده واحد است؛ از مجموعهٔ جدید ماست.",
+            "en": "The shirt costs ten units; it is from our new collection."
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "nueva",
+        "pronunciation": {
+          "faReading": "نوِبا",
+          "ipa": "/nwˈeba/"
+        },
+        "meaning": {
+          "fa": "جدید، مؤنث",
+          "en": "new, feminine"
+        },
+        "example": {
+          "text": "La camisa cuesta diez unidades, es de nuestra nueva colección.",
+          "translation": {
+            "fa": "پیراهن ده واحد است؛ از مجموعهٔ جدید ماست.",
+            "en": "The shirt costs ten units; it is from our new collection."
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "colección",
+        "pronunciation": {
+          "faReading": "کُلِکسیُن",
+          "ipa": "/kˌoleksjˈon/"
+        },
+        "meaning": {
+          "fa": "مجموعه",
+          "en": "collection"
+        },
+        "example": {
+          "text": "La camisa cuesta diez unidades, es de nuestra nueva colección.",
+          "translation": {
+            "fa": "پیراهن ده واحد است؛ از مجموعهٔ جدید ماست.",
+            "en": "The shirt costs ten units; it is from our new collection."
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "se",
+        "pronunciation": {
+          "faReading": "سِ",
+          "ipa": "/sˈe/"
+        },
+        "meaning": {
+          "fa": "ضمیر بازتابی یا جزئی از فعل ضمیری",
+          "en": "reflexive or pronominal marker"
+        },
+        "example": {
+          "text": "Se ve bonita, ¿la tela es cómoda de llevar?",
+          "translation": {
+            "fa": "زیبا به نظر می‌رسد؛ پارچه‌اش برای پوشیدن راحت است؟",
+            "en": "It looks nice; is the fabric comfortable to wear?"
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "ve",
+        "pronunciation": {
+          "faReading": "بِ",
+          "ipa": "/bˈe/"
+        },
+        "meaning": {
+          "fa": "به نظر می‌رسد؛ در se ve",
+          "en": "looks; in se ve"
+        },
+        "example": {
+          "text": "Se ve bonita, ¿la tela es cómoda de llevar?",
+          "translation": {
+            "fa": "زیبا به نظر می‌رسد؛ پارچه‌اش برای پوشیدن راحت است؟",
+            "en": "It looks nice; is the fabric comfortable to wear?"
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "bonita",
+        "pronunciation": {
+          "faReading": "بُنیتا",
+          "ipa": "/bonˈita/"
+        },
+        "meaning": {
+          "fa": "زیبا، مؤنث",
+          "en": "lovely, feminine"
+        },
+        "example": {
+          "text": "Se ve bonita, ¿la tela es cómoda de llevar?",
+          "translation": {
+            "fa": "زیبا به نظر می‌رسد؛ پارچه‌اش برای پوشیدن راحت است؟",
+            "en": "It looks nice; is the fabric comfortable to wear?"
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "tela",
+        "pronunciation": {
+          "faReading": "تِلا",
+          "ipa": "/tˈela/"
+        },
+        "meaning": {
+          "fa": "پارچه",
+          "en": "fabric"
+        },
+        "example": {
+          "text": "Se ve bonita, ¿la tela es cómoda de llevar?",
+          "translation": {
+            "fa": "زیبا به نظر می‌رسد؛ پارچه‌اش برای پوشیدن راحت است؟",
+            "en": "It looks nice; is the fabric comfortable to wear?"
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "cómoda",
+        "pronunciation": {
+          "faReading": "کُمُدا",
+          "ipa": "/kˈomoda/"
+        },
+        "meaning": {
+          "fa": "راحت؛ مؤنث",
+          "en": "comfortable; feminine"
+        },
+        "example": {
+          "text": "Se ve bonita, ¿la tela es cómoda de llevar?",
+          "translation": {
+            "fa": "زیبا به نظر می‌رسد؛ پارچه‌اش برای پوشیدن راحت است؟",
+            "en": "It looks nice; is the fabric comfortable to wear?"
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "llevar",
+        "pronunciation": {
+          "faReading": "یِبار",
+          "ipa": "/ʝebˈaɾ/"
+        },
+        "meaning": {
+          "fa": "پوشیدن؛ بردن",
+          "en": "to wear; to take"
+        },
+        "example": {
+          "text": "Se ve bonita, ¿la tela es cómoda de llevar?",
+          "translation": {
+            "fa": "زیبا به نظر می‌رسد؛ پارچه‌اش برای پوشیدن راحت است؟",
+            "en": "It looks nice; is the fabric comfortable to wear?"
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "algodón",
+        "pronunciation": {
+          "faReading": "اَلگُدُن",
+          "ipa": "/ˌalɡodˈon/"
+        },
+        "meaning": {
+          "fa": "پنبه",
+          "en": "cotton"
+        },
+        "example": {
+          "text": "Es de algodón suave, puede probársela y revisar la etiqueta de cuidado.",
+          "translation": {
+            "fa": "از پنبهٔ نرم است؛ می‌توانید پرو کنید و برچسب مراقبت را ببینید.",
+            "en": "It is soft cotton; you can try it on and check the care label."
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "suave",
+        "pronunciation": {
+          "faReading": "سوابِ",
+          "ipa": "/swˈabe/"
+        },
+        "meaning": {
+          "fa": "نرم",
+          "en": "soft"
+        },
+        "example": {
+          "text": "Es de algodón suave, puede probársela y revisar la etiqueta de cuidado.",
+          "translation": {
+            "fa": "از پنبهٔ نرم است؛ می‌توانید پرو کنید و برچسب مراقبت را ببینید.",
+            "en": "It is soft cotton; you can try it on and check the care label."
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "puede",
+        "pronunciation": {
+          "faReading": "پوِدِ",
+          "ipa": "/pwˈede/"
+        },
+        "meaning": {
+          "fa": "می‌توانید؛ می‌تواند",
+          "en": "can, formal you; can"
+        },
+        "example": {
+          "text": "Es de algodón suave, puede probársela y revisar la etiqueta de cuidado.",
+          "translation": {
+            "fa": "از پنبهٔ نرم است؛ می‌توانید پرو کنید و برچسب مراقبت را ببینید.",
+            "en": "It is soft cotton; you can try it on and check the care label."
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "probársela",
+        "pronunciation": {
+          "faReading": "پرُبارسِلا",
+          "ipa": "/pɾobˈaɾsela/"
+        },
+        "meaning": {
+          "fa": "پروکردن آن برای خودتان؛ پیراهن",
+          "en": "to try it on; formal feminine object"
+        },
+        "example": {
+          "text": "Es de algodón suave, puede probársela y revisar la etiqueta de cuidado.",
+          "translation": {
+            "fa": "از پنبهٔ نرم است؛ می‌توانید پرو کنید و برچسب مراقبت را ببینید.",
+            "en": "It is soft cotton; you can try it on and check the care label."
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "y",
+        "pronunciation": {
+          "faReading": "ای",
+          "ipa": "/ˈi/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "and"
+        },
+        "example": {
+          "text": "Es de algodón suave, puede probársela y revisar la etiqueta de cuidado.",
+          "translation": {
+            "fa": "از پنبهٔ نرم است؛ می‌توانید پرو کنید و برچسب مراقبت را ببینید.",
+            "en": "It is soft cotton; you can try it on and check the care label."
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "revisar",
+        "pronunciation": {
+          "faReading": "رِبیسار",
+          "ipa": "/rˌebisˈaɾ/"
+        },
+        "meaning": {
+          "fa": "بررسی‌کردن",
+          "en": "to check"
+        },
+        "example": {
+          "text": "Es de algodón suave, puede probársela y revisar la etiqueta de cuidado.",
+          "translation": {
+            "fa": "از پنبهٔ نرم است؛ می‌توانید پرو کنید و برچسب مراقبت را ببینید.",
+            "en": "It is soft cotton; you can try it on and check the care label."
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "etiqueta",
+        "pronunciation": {
+          "faReading": "اِتیکِتا",
+          "ipa": "/ˌetikˈeta/"
+        },
+        "meaning": {
+          "fa": "برچسب",
+          "en": "label"
+        },
+        "example": {
+          "text": "Es de algodón suave, puede probársela y revisar la etiqueta de cuidado.",
+          "translation": {
+            "fa": "از پنبهٔ نرم است؛ می‌توانید پرو کنید و برچسب مراقبت را ببینید.",
+            "en": "It is soft cotton; you can try it on and check the care label."
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "cuidado",
+        "pronunciation": {
+          "faReading": "کویدادُ",
+          "ipa": "/kwidˈado/"
+        },
+        "meaning": {
+          "fa": "مراقبت؛ اسم",
+          "en": "care; noun"
+        },
+        "example": {
+          "text": "Es de algodón suave, puede probársela y revisar la etiqueta de cuidado.",
+          "translation": {
+            "fa": "از پنبهٔ نرم است؛ می‌توانید پرو کنید و برچسب مراقبت را ببینید.",
+            "en": "It is soft cotton; you can try it on and check the care label."
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "gracias",
+        "pronunciation": {
+          "faReading": "گراسیاس",
+          "ipa": "/ɡɾˈasjas/"
+        },
+        "meaning": {
+          "fa": "ممنون",
+          "en": "thanks"
+        },
+        "example": {
+          "text": "Gracias, ¿la tienen en otros colores?",
+          "translation": {
+            "fa": "ممنون؛ رنگ‌های دیگرش را دارید؟",
+            "en": "Thank you; do you have it in other colors?"
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "la",
+        "pronunciation": {
+          "faReading": "لا",
+          "ipa": "/lˈa/"
+        },
+        "meaning": {
+          "fa": "آن را؛ پیراهن را",
+          "en": "it; the shirt"
+        },
+        "example": {
+          "text": "Gracias, ¿la tienen en otros colores?",
+          "translation": {
+            "fa": "ممنون؛ رنگ‌های دیگرش را دارید؟",
+            "en": "Thank you; do you have it in other colors?"
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "tienen",
+        "pronunciation": {
+          "faReading": "تیِنِن",
+          "ipa": "/tjˈenen/"
+        },
+        "meaning": {
+          "fa": "دارید؛ خطاب جمع به فروشگاه",
+          "en": "you have; plural to the shop"
+        },
+        "example": {
+          "text": "Gracias, ¿la tienen en otros colores?",
+          "translation": {
+            "fa": "ممنون؛ رنگ‌های دیگرش را دارید؟",
+            "en": "Thank you; do you have it in other colors?"
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "en",
+        "pronunciation": {
+          "faReading": "اِن",
+          "ipa": "/ˈen/"
+        },
+        "meaning": {
+          "fa": "در",
+          "en": "in"
+        },
+        "example": {
+          "text": "Gracias, ¿la tienen en otros colores?",
+          "translation": {
+            "fa": "ممنون؛ رنگ‌های دیگرش را دارید؟",
+            "en": "Thank you; do you have it in other colors?"
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "otros",
+        "pronunciation": {
+          "faReading": "اُترُس",
+          "ipa": "/ˈotɾos/"
+        },
+        "meaning": {
+          "fa": "دیگران، مذکر یا جمع مختلط",
+          "en": "others, masculine or mixed plural"
+        },
+        "example": {
+          "text": "Gracias, ¿la tienen en otros colores?",
+          "translation": {
+            "fa": "ممنون؛ رنگ‌های دیگرش را دارید؟",
+            "en": "Thank you; do you have it in other colors?"
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "colores",
+        "pronunciation": {
+          "faReading": "کُلُرِس",
+          "ipa": "/kolˈoɾes/"
+        },
+        "meaning": {
+          "fa": "رنگ‌ها",
+          "en": "colors"
+        },
+        "example": {
+          "text": "Gracias, ¿la tienen en otros colores?",
+          "translation": {
+            "fa": "ممنون؛ رنگ‌های دیگرش را دارید؟",
+            "en": "Thank you; do you have it in other colors?"
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "sí",
+        "pronunciation": {
+          "faReading": "سی",
+          "ipa": "/sˈi/"
+        },
+        "meaning": {
+          "fa": "بله",
+          "en": "yes"
+        },
+        "example": {
+          "text": "Sí, en azul, blanco y gris claro, todos al mismo precio.",
+          "translation": {
+            "fa": "بله؛ آبی و سفید و خاکستری روشن، همه به همان قیمت.",
+            "en": "Yes; blue, white and light gray, all at the same price."
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "azul",
+        "pronunciation": {
+          "faReading": "اَسول",
+          "ipa": "/asˈul/"
+        },
+        "meaning": {
+          "fa": "آبی",
+          "en": "blue"
+        },
+        "example": {
+          "text": "Sí, en azul, blanco y gris claro, todos al mismo precio.",
+          "translation": {
+            "fa": "بله؛ آبی و سفید و خاکستری روشن، همه به همان قیمت.",
+            "en": "Yes; blue, white and light gray, all at the same price."
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "blanco",
+        "pronunciation": {
+          "faReading": "بلانکُ",
+          "ipa": "/blˈanko/"
+        },
+        "meaning": {
+          "fa": "سفید",
+          "en": "white"
+        },
+        "example": {
+          "text": "Sí, en azul, blanco y gris claro, todos al mismo precio.",
+          "translation": {
+            "fa": "بله؛ آبی و سفید و خاکستری روشن، همه به همان قیمت.",
+            "en": "Yes; blue, white and light gray, all at the same price."
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "gris",
+        "pronunciation": {
+          "faReading": "گریس",
+          "ipa": "/ɡɾˈis/"
+        },
+        "meaning": {
+          "fa": "خاکستری",
+          "en": "gray"
+        },
+        "example": {
+          "text": "Sí, en azul, blanco y gris claro, todos al mismo precio.",
+          "translation": {
+            "fa": "بله؛ آبی و سفید و خاکستری روشن، همه به همان قیمت.",
+            "en": "Yes; blue, white and light gray, all at the same price."
+          }
+        }
+      },
+      {
+        "id": "w044",
+        "text": "claro",
+        "pronunciation": {
+          "faReading": "کلارُ",
+          "ipa": "/klˈaɾo/"
+        },
+        "meaning": {
+          "fa": "روشن؛ خاکستری روشن",
+          "en": "light; light gray"
+        },
+        "example": {
+          "text": "Sí, en azul, blanco y gris claro, todos al mismo precio.",
+          "translation": {
+            "fa": "بله؛ آبی و سفید و خاکستری روشن، همه به همان قیمت.",
+            "en": "Yes; blue, white and light gray, all at the same price."
+          }
+        }
+      },
+      {
+        "id": "w045",
+        "text": "todos",
+        "pronunciation": {
+          "faReading": "تُدُس",
+          "ipa": "/tˈodos/"
+        },
+        "meaning": {
+          "fa": "همه",
+          "en": "everyone; all"
+        },
+        "example": {
+          "text": "Sí, en azul, blanco y gris claro, todos al mismo precio.",
+          "translation": {
+            "fa": "بله؛ آبی و سفید و خاکستری روشن، همه به همان قیمت.",
+            "en": "Yes; blue, white and light gray, all at the same price."
+          }
+        }
+      },
+      {
+        "id": "w046",
+        "text": "al",
+        "pronunciation": {
+          "faReading": "اَل",
+          "ipa": "/ˈal/"
+        },
+        "meaning": {
+          "fa": "به؛ ترکیب a و el",
+          "en": "to the; a + el"
+        },
+        "example": {
+          "text": "Sí, en azul, blanco y gris claro, todos al mismo precio.",
+          "translation": {
+            "fa": "بله؛ آبی و سفید و خاکستری روشن، همه به همان قیمت.",
+            "en": "Yes; blue, white and light gray, all at the same price."
+          }
+        }
+      },
+      {
+        "id": "w047",
+        "text": "mismo",
+        "pronunciation": {
+          "faReading": "میسمُ",
+          "ipa": "/mˈismo/"
+        },
+        "meaning": {
+          "fa": "همین؛ خود",
+          "en": "same; very"
+        },
+        "example": {
+          "text": "Sí, en azul, blanco y gris claro, todos al mismo precio.",
+          "translation": {
+            "fa": "بله؛ آبی و سفید و خاکستری روشن، همه به همان قیمت.",
+            "en": "Yes; blue, white and light gray, all at the same price."
+          }
+        }
+      },
+      {
+        "id": "w048",
+        "text": "precio",
+        "pronunciation": {
+          "faReading": "پرِسیُ",
+          "ipa": "/pɾˈesjo/"
+        },
+        "meaning": {
+          "fa": "قیمت",
+          "en": "price"
+        },
+        "example": {
+          "text": "Sí, en azul, blanco y gris claro, todos al mismo precio.",
+          "translation": {
+            "fa": "بله؛ آبی و سفید و خاکستری روشن، همه به همان قیمت.",
+            "en": "Yes; blue, white and light gray, all at the same price."
+          }
+        }
+      },
+      {
+        "id": "w049",
+        "text": "tomaré",
+        "pronunciation": {
+          "faReading": "تُمارِ",
+          "ipa": "/tˌomaɾˈe/"
+        },
+        "meaning": {
+          "fa": "انتخاب خواهم کرد؛ خواهم گرفت",
+          "en": "I will take"
+        },
+        "example": {
+          "text": "Tomaré la azul, aquí tiene el dinero, gracias.",
+          "translation": {
+            "fa": "آبی را می‌خواهم؛ بفرمایید پول؛ ممنون.",
+            "en": "I will take the blue one; here is the money; thank you."
+          }
+        }
+      },
+      {
+        "id": "w050",
+        "text": "la",
+        "pronunciation": {
+          "faReading": "لا",
+          "ipa": "/lˈa/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف جانشین camisa",
+          "en": "the one; stands for camisa"
+        },
+        "example": {
+          "text": "Tomaré la azul, aquí tiene el dinero, gracias.",
+          "translation": {
+            "fa": "آبی را می‌خواهم؛ بفرمایید پول؛ ممنون.",
+            "en": "I will take the blue one; here is the money; thank you."
+          }
+        }
+      },
+      {
+        "id": "w051",
+        "text": "aquí",
+        "pronunciation": {
+          "faReading": "اَکی",
+          "ipa": "/akˈi/"
+        },
+        "meaning": {
+          "fa": "اینجا",
+          "en": "here"
+        },
+        "example": {
+          "text": "Tomaré la azul, aquí tiene el dinero, gracias.",
+          "translation": {
+            "fa": "آبی را می‌خواهم؛ بفرمایید پول؛ ممنون.",
+            "en": "I will take the blue one; here is the money; thank you."
+          }
+        }
+      },
+      {
+        "id": "w052",
+        "text": "tiene",
+        "pronunciation": {
+          "faReading": "تیِنِ",
+          "ipa": "/tjˈene/"
+        },
+        "meaning": {
+          "fa": "دارید؛ دارد",
+          "en": "you have, formal; has"
+        },
+        "example": {
+          "text": "Tomaré la azul, aquí tiene el dinero, gracias.",
+          "translation": {
+            "fa": "آبی را می‌خواهم؛ بفرمایید پول؛ ممنون.",
+            "en": "I will take the blue one; here is the money; thank you."
+          }
+        }
+      },
+      {
+        "id": "w053",
+        "text": "el",
+        "pronunciation": {
+          "faReading": "اِل",
+          "ipa": "/ˈel/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مذکر مفرد",
+          "en": "the, masculine singular"
+        },
+        "example": {
+          "text": "Tomaré la azul, aquí tiene el dinero, gracias.",
+          "translation": {
+            "fa": "آبی را می‌خواهم؛ بفرمایید پول؛ ممنون.",
+            "en": "I will take the blue one; here is the money; thank you."
+          }
+        }
+      },
+      {
+        "id": "w054",
+        "text": "dinero",
+        "pronunciation": {
+          "faReading": "دینِرُ",
+          "ipa": "/dinˈeɾo/"
+        },
+        "meaning": {
+          "fa": "پول",
+          "en": "money"
+        },
+        "example": {
+          "text": "Tomaré la azul, aquí tiene el dinero, gracias.",
+          "translation": {
+            "fa": "آبی را می‌خواهم؛ بفرمایید پول؛ ممنون.",
+            "en": "I will take the blue one; here is the money; thank you."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "پیشنهاد کمک رسمی",
+          "en": "A formal offer of help"
+        },
+        "explanation": {
+          "fa": "le دریافت‌کنندهٔ کمک و خطاب usted است؛ به مصدر ayudar چسبیده است.",
+          "en": "Le is the recipient of help and addresses usted; it attaches to ayudar."
+        },
+        "example": {
+          "text": "Buenas tardes, ¿cómo puedo ayudarle?",
+          "translation": {
+            "fa": "عصر بخیر؛ چطور می‌توانم کمکتان کنم؟",
+            "en": "Good afternoon; how can I help you?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: puedo + infinitivo + le — چطور می‌توانم کمکتان کنم؟",
+          "en": "Pattern: puedo + infinitivo + le — how can I help you?"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "پیشنهاد کمک رسمی",
+              "en": "A formal offer of help"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "¿cómo puedo ayudarle?"
+                },
+                {
+                  "text": "puedo + infinitivo + le"
+                },
+                {
+                  "fa": "چطور می‌توانم کمکتان کنم؟",
+                  "en": "how can I help you?"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "پسندیدن با gustar",
+          "en": "Liking with gustar"
+        },
+        "explanation": {
+          "fa": "gusta با camisa مفرد هماهنگ است و me کسی است که می‌پسندد.",
+          "en": "Gusta agrees with singular camisa; me identifies the person who likes it."
+        },
+        "example": {
+          "text": "Me gusta esta camisa, ¿cuánto cuesta?",
+          "translation": {
+            "fa": "این پیراهن را دوست دارم؛ چقدر است؟",
+            "en": "I like this shirt; how much does it cost?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: me gusta + nombre singular — این پیراهن را دوست دارم",
+          "en": "Pattern: me gusta + nombre singular — I like this shirt"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "پسندیدن با gustar",
+              "en": "Liking with gustar"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Me gusta esta camisa"
+                },
+                {
+                  "text": "me gusta + nombre singular"
+                },
+                {
+                  "fa": "این پیراهن را دوست دارم",
+                  "en": "I like this shirt"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "قیمت یک کالا",
+          "en": "An item’s price"
+        },
+        "explanation": {
+          "fa": "cuesta فعل مفرد با camisa است؛ ده واحد تمرینی است و ارز واقعی مشخص نیست.",
+          "en": "Singular cuesta agrees with camisa; ten is an illustrative unit price with no real currency specified."
+        },
+        "example": {
+          "text": "La camisa cuesta diez unidades, es de nuestra nueva colección.",
+          "translation": {
+            "fa": "پیراهن ده واحد است؛ از مجموعهٔ جدید ماست.",
+            "en": "The shirt costs ten units; it is from our new collection."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: cuesta + precio — ده واحد است",
+          "en": "Pattern: cuesta + precio — costs ten units"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "قیمت یک کالا",
+              "en": "An item’s price"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "cuesta diez unidades"
+                },
+                {
+                  "text": "cuesta + precio"
+                },
+                {
+                  "fa": "ده واحد است",
+                  "en": "costs ten units"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "جنس پارچه",
+          "en": "Fabric material"
+        },
+        "explanation": {
+          "fa": "ser de جنس را معرفی می‌کند؛ نرم‌بودن توصیف فروشنده است و راحتی باید با پرو بررسی شود.",
+          "en": "Ser de identifies material; softness is the seller’s description and comfort needs trying on."
+        },
+        "example": {
+          "text": "Es de algodón suave, puede probársela y revisar la etiqueta de cuidado.",
+          "translation": {
+            "fa": "از پنبهٔ نرم است؛ می‌توانید پرو کنید و برچسب مراقبت را ببینید.",
+            "en": "It is soft cotton; you can try it on and check the care label."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: ser de + material — از پنبهٔ نرم است",
+          "en": "Pattern: ser de + material — It is soft cotton"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "جنس پارچه",
+              "en": "Fabric material"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Es de algodón suave"
+                },
+                {
+                  "text": "ser de + material"
+                },
+                {
+                  "fa": "از پنبهٔ نرم است",
+                  "en": "It is soft cotton"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "قیمت یکسان",
+          "en": "The same price"
+        },
+        "explanation": {
+          "fa": "al ترکیب a+el است؛ a mismo precio منبع به al mismo precio اصلاح شد. todos به رنگ‌های نام‌برده برمی‌گردد.",
+          "en": "Al contracts a+el, correcting source a mismo precio; todos refers to the named colors."
+        },
+        "example": {
+          "text": "Sí, en azul, blanco y gris claro, todos al mismo precio.",
+          "translation": {
+            "fa": "بله؛ آبی و سفید و خاکستری روشن، همه به همان قیمت.",
+            "en": "Yes; blue, white and light gray, all at the same price."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: al mismo + nombre — همه به همان قیمت",
+          "en": "Pattern: al mismo + nombre — all at the same price"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "قیمت یکسان",
+              "en": "The same price"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "todos al mismo precio"
+                },
+                {
+                  "text": "al mismo + nombre"
+                },
+                {
+                  "fa": "همه به همان قیمت",
+                  "en": "all at the same price"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g06",
+        "title": {
+          "fa": "انتخاب با حذف اسم",
+          "en": "A choice with an omitted noun"
+        },
+        "explanation": {
+          "fa": "la azul جانشین la camisa azul است؛ مشتری رنگ آبی را انتخاب و همان نوبت پول را عرضه می‌کند.",
+          "en": "La azul stands for la camisa azul; the customer selects blue and offers money in the same turn."
+        },
+        "example": {
+          "text": "Tomaré la azul, aquí tiene el dinero, gracias.",
+          "translation": {
+            "fa": "آبی را می‌خواهم؛ بفرمایید پول؛ ممنون.",
+            "en": "I will take the blue one; here is the money; thank you."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: la + adjetivo de color — آبی را می‌خواهم",
+          "en": "Pattern: la + adjetivo de color — I will take the blue one"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "انتخاب با حذف اسم",
+              "en": "A choice with an omitted noun"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Tomaré la azul"
+                },
+                {
+                  "text": "la + adjetivo de color"
+                },
+                {
+                  "fa": "آبی را می‌خواهم",
+                  "en": "I will take the blue one"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "¿cómo puedo ayudarle?",
+        "pronunciation": {
+          "faReading": "کُمُ پوِدُ اَیودارلِ",
+          "ipa": "/kˈomo pwˈedo ˌaʝudˈaɾle/"
+        },
+        "meaning": {
+          "fa": "چطور می‌توانم کمکتان کنم؟",
+          "en": "how can I help you?"
+        },
+        "context": {
+          "fa": "le دریافت‌کنندهٔ کمک و خطاب usted است؛ به مصدر ayudar چسبیده است.",
+          "en": "Le is the recipient of help and addresses usted; it attaches to ayudar."
+        },
+        "example": {
+          "text": "Buenas tardes, ¿cómo puedo ayudarle?",
+          "translation": {
+            "fa": "عصر بخیر؛ چطور می‌توانم کمکتان کنم؟",
+            "en": "Good afternoon; how can I help you?"
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "Me gusta esta camisa",
+        "pronunciation": {
+          "faReading": "مِ گوستا اِستا کامیسا",
+          "ipa": "/me ɡˈusta ˈesta kamˈisa/"
+        },
+        "meaning": {
+          "fa": "این پیراهن را دوست دارم",
+          "en": "I like this shirt"
+        },
+        "context": {
+          "fa": "gusta با camisa مفرد هماهنگ است و me کسی است که می‌پسندد.",
+          "en": "Gusta agrees with singular camisa; me identifies the person who likes it."
+        },
+        "example": {
+          "text": "Me gusta esta camisa, ¿cuánto cuesta?",
+          "translation": {
+            "fa": "این پیراهن را دوست دارم؛ چقدر است؟",
+            "en": "I like this shirt; how much does it cost?"
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "cuesta diez unidades",
+        "pronunciation": {
+          "faReading": "کوِستا دیِس اونیدادِس",
+          "ipa": "/kwˈesta djˈes ˌunidˈades/"
+        },
+        "meaning": {
+          "fa": "ده واحد است",
+          "en": "costs ten units"
+        },
+        "context": {
+          "fa": "cuesta فعل مفرد با camisa است؛ ده واحد تمرینی است و ارز واقعی مشخص نیست.",
+          "en": "Singular cuesta agrees with camisa; ten is an illustrative unit price with no real currency specified."
+        },
+        "example": {
+          "text": "La camisa cuesta diez unidades, es de nuestra nueva colección.",
+          "translation": {
+            "fa": "پیراهن ده واحد است؛ از مجموعهٔ جدید ماست.",
+            "en": "The shirt costs ten units; it is from our new collection."
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "Es de algodón suave",
+        "pronunciation": {
+          "faReading": "اِس دِ اَلگُدُن سوابِ",
+          "ipa": "/ˈes de ˌalɡodˈon swˈabe/"
+        },
+        "meaning": {
+          "fa": "از پنبهٔ نرم است",
+          "en": "It is soft cotton"
+        },
+        "context": {
+          "fa": "ser de جنس را معرفی می‌کند؛ نرم‌بودن توصیف فروشنده است و راحتی باید با پرو بررسی شود.",
+          "en": "Ser de identifies material; softness is the seller’s description and comfort needs trying on."
+        },
+        "example": {
+          "text": "Es de algodón suave, puede probársela y revisar la etiqueta de cuidado.",
+          "translation": {
+            "fa": "از پنبهٔ نرم است؛ می‌توانید پرو کنید و برچسب مراقبت را ببینید.",
+            "en": "It is soft cotton; you can try it on and check the care label."
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "todos al mismo precio",
+        "pronunciation": {
+          "faReading": "تُدُس اَل میسمُ پرِسیُ",
+          "ipa": "/tˈodos al mˈismo pɾˈesjo/"
+        },
+        "meaning": {
+          "fa": "همه به همان قیمت",
+          "en": "all at the same price"
+        },
+        "context": {
+          "fa": "al ترکیب a+el است؛ a mismo precio منبع به al mismo precio اصلاح شد. todos به رنگ‌های نام‌برده برمی‌گردد.",
+          "en": "Al contracts a+el, correcting source a mismo precio; todos refers to the named colors."
+        },
+        "example": {
+          "text": "Sí, en azul, blanco y gris claro, todos al mismo precio.",
+          "translation": {
+            "fa": "بله؛ آبی و سفید و خاکستری روشن، همه به همان قیمت.",
+            "en": "Yes; blue, white and light gray, all at the same price."
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "Tomaré la azul",
+        "pronunciation": {
+          "faReading": "تُمارِ لا اَسول",
+          "ipa": "/tˌomaɾˈe la asˈul/"
+        },
+        "meaning": {
+          "fa": "آبی را می‌خواهم",
+          "en": "I will take the blue one"
+        },
+        "context": {
+          "fa": "la azul جانشین la camisa azul است؛ مشتری رنگ آبی را انتخاب و همان نوبت پول را عرضه می‌کند.",
+          "en": "La azul stands for la camisa azul; the customer selects blue and offers money in the same turn."
+        },
+        "example": {
+          "text": "Tomaré la azul, aquí tiene el dinero, gracias.",
+          "translation": {
+            "fa": "آبی را می‌خواهم؛ بفرمایید پول؛ ممنون.",
+            "en": "I will take the blue one; here is the money; thank you."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "دربارهٔ چه خریدی صحبت می‌کنند؟",
+          "en": "What purchase are they discussing?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "پارچهٔ پس‌داده‌شده",
+              "en": "Returned fabric"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "پیراهن از مجموعهٔ جدید",
+              "en": "A shirt from the new collection"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "کفش شمارهٔ ۴۲",
+              "en": "Size 42 shoes"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "camisa و nueva colección موضوع‌اند.",
+          "en": "Camisa and nueva colección identify the topic."
+        },
+        "evidenceTurnIds": [
+          "t02",
+          "t03"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "قیمت پیراهن چقدر است؟",
+          "en": "How much is the shirt?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "ده واحد",
+              "en": "Ten units"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "هشت واحد",
+              "en": "Eight units"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "دوازده واحد",
+              "en": "Twelve units"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "diez unidades قیمت تمرینی است، نه ارز یا قیمت زنده.",
+          "en": "Diez unidades is an illustrative price, not a currency or live price."
+        },
+        "evidenceTurnIds": [
+          "t03"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "جنس چگونه توصیف می‌شود؟",
+          "en": "How is the material described?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "ابریشم",
+              "en": "Silk"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "چرم",
+              "en": "Leather"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "پنبهٔ نرم",
+              "en": "Soft cotton"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "algodón suave گفتهٔ فروشنده است.",
+          "en": "Algodón suave is the seller’s description."
+        },
+        "evidenceTurnIds": [
+          "t05"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "کدام رنگ انتخاب می‌شود؟",
+          "en": "Which color is chosen?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "خاکستری روشن",
+              "en": "Light gray"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "آبی",
+              "en": "Blue"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "سفید",
+              "en": "White"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "la azul انتخاب مشتری است؛ هر سه رنگ قیمت یکسان دارند.",
+          "en": "La azul is the choice; all three colors have the same price."
+        },
+        "evidenceTurnIds": [
+          "t07",
+          "t08"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "در پایان چه چیزی صریح است؟",
+          "en": "What is explicit at the end?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "مشتری آبی را انتخاب و پول عرضه می‌کند",
+              "en": "The customer chooses blue and offers money"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "همهٔ رنگ‌ها خریده شده",
+              "en": "All colors were bought"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "رسید و تحویل نهایی گزارش شده",
+              "en": "Receipt and final handover are reported"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "tomaré و aquí tiene el dinero انتخاب و عرضهٔ پول‌اند؛ تحویل نهایی اختراع نشده.",
+          "en": "Tomaré and aquí tiene el dinero state choice and offered payment; no final handover is invented."
+        },
+        "evidenceTurnIds": [
+          "t08"
+        ]
+      }
+    ]
+  }
+}

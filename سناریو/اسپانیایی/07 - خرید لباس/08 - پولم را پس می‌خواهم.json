@@ -1,0 +1,3564 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "es-t07-s08",
+  "categoryId": "clothes-shopping",
+  "targetLanguage": "es",
+  "locale": "es-419",
+  "level": "B1",
+  "title": {
+    "fa": "پولم را پس می‌خواهم",
+    "en": "Can I Get a Refund?"
+  },
+  "objective": {
+    "fa": "درخواست اولیهٔ بازپرداخت را به تعویض تغییر بده و تعویض تمام‌شده بدون بازگشت پول را بفهم.",
+    "en": "Change an initial refund request to an exchange and understand a completed exchange without returned money."
+  },
+  "speakers": [
+    {
+      "id": "niloufar",
+      "name": "Niloufar",
+      "gender": "woman"
+    },
+    {
+      "id": "seller",
+      "name": "Seller",
+      "gender": "man"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "niloufar",
+      "text": "Quisiera devolver este suéter y recuperar el dinero, lo compré hace unos días.",
+      "translation": {
+        "fa": "می‌خواهم این پلیور را پس بدهم و پول بگیرم؛ چند روز پیش خریدم.",
+        "en": "I would like to return this sweater for a refund; I bought it a few days ago."
+      },
+      "tokens": [
+        {
+          "surface": "Quisiera",
+          "gloss": {
+            "fa": "می‌خواهم؛ مؤدبانه",
+            "en": "I would like"
+          }
+        },
+        {
+          "surface": "devolver",
+          "gloss": {
+            "fa": "پس‌دادن",
+            "en": "to return"
+          }
+        },
+        {
+          "surface": "este",
+          "gloss": {
+            "fa": "این، مذکر",
+            "en": "this, masculine"
+          }
+        },
+        {
+          "surface": "suéter",
+          "gloss": {
+            "fa": "پلیور",
+            "en": "sweater"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "recuperar",
+          "gloss": {
+            "fa": "پس‌گرفتن",
+            "en": "to get back"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "dinero,",
+          "gloss": {
+            "fa": "پول",
+            "en": "money"
+          }
+        },
+        {
+          "surface": "lo",
+          "gloss": {
+            "fa": "آن را؛ پلیور را",
+            "en": "it; the sweater"
+          }
+        },
+        {
+          "surface": "compré",
+          "gloss": {
+            "fa": "خریدم",
+            "en": "I bought"
+          }
+        },
+        {
+          "surface": "hace",
+          "gloss": {
+            "fa": "پیش، در بیان زمان گذشته",
+            "en": "ago, in elapsed-time expression"
+          }
+        },
+        {
+          "surface": "unos",
+          "gloss": {
+            "fa": "حدود؛ با عدد مذکر",
+            "en": "about; with masculine number"
+          }
+        },
+        {
+          "surface": "días.",
+          "gloss": {
+            "fa": "روزها",
+            "en": "days"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "seller",
+      "text": "¿Tiene el ticket? ¿Está sin usar y conserva las etiquetas?",
+      "translation": {
+        "fa": "رسید دارید؟ استفاده نشده و برچسب‌ها را نگه داشته‌اید؟",
+        "en": "Do you have the receipt? Is it unused, and have you kept the tags?"
+      },
+      "tokens": [
+        {
+          "surface": "¿Tiene",
+          "gloss": {
+            "fa": "دارید؛ دارد",
+            "en": "you have, formal; has"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "ticket?",
+          "gloss": {
+            "fa": "رسید خرید",
+            "en": "receipt"
+          }
+        },
+        {
+          "surface": "¿Está",
+          "gloss": {
+            "fa": "هست؛ قرار دارد",
+            "en": "is; is located"
+          }
+        },
+        {
+          "surface": "sin",
+          "gloss": {
+            "fa": "بدون",
+            "en": "without"
+          }
+        },
+        {
+          "surface": "usar",
+          "gloss": {
+            "fa": "استفاده‌کردن",
+            "en": "to use"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "conserva",
+          "gloss": {
+            "fa": "نگه داشته‌اید؛ رسمی",
+            "en": "you retain; formal"
+          }
+        },
+        {
+          "surface": "las",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث جمع",
+            "en": "the, feminine plural"
+          }
+        },
+        {
+          "surface": "etiquetas?",
+          "gloss": {
+            "fa": "برچسب‌ها",
+            "en": "labels"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "niloufar",
+      "text": "Sí, aquí está el ticket, no lo he usado y conserva las etiquetas.",
+      "translation": {
+        "fa": "بله؛ این رسید است؛ استفاده‌اش نکرده‌ام و برچسب‌ها باقی‌اند.",
+        "en": "Yes; here is the receipt; I have not worn it and it still has its tags."
+      },
+      "tokens": [
+        {
+          "surface": "Sí,",
+          "gloss": {
+            "fa": "بله",
+            "en": "yes"
+          }
+        },
+        {
+          "surface": "aquí",
+          "gloss": {
+            "fa": "اینجا",
+            "en": "here"
+          }
+        },
+        {
+          "surface": "está",
+          "gloss": {
+            "fa": "هست؛ قرار دارد",
+            "en": "is; is located"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "ticket,",
+          "gloss": {
+            "fa": "رسید خرید",
+            "en": "receipt"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "lo",
+          "gloss": {
+            "fa": "آن را؛ پلیور را",
+            "en": "it; the sweater"
+          }
+        },
+        {
+          "surface": "he",
+          "gloss": {
+            "fa": "فعل کمکی گذشتهٔ نقلی، اول‌شخص مفرد",
+            "en": "have; first-person singular perfect auxiliary"
+          }
+        },
+        {
+          "surface": "usado",
+          "gloss": {
+            "fa": "استفاده‌کرده؛ پوشیده",
+            "en": "used; worn"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "conserva",
+          "gloss": {
+            "fa": "دارد؛ پلیور برچسب‌هایش را دارد",
+            "en": "it retains; the sweater has its tags"
+          }
+        },
+        {
+          "surface": "las",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث جمع",
+            "en": "the, feminine plural"
+          }
+        },
+        {
+          "surface": "etiquetas.",
+          "gloss": {
+            "fa": "برچسب‌ها",
+            "en": "labels"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "seller",
+      "text": "Voy a comprobar la compra y las condiciones aplicables a este artículo.",
+      "translation": {
+        "fa": "خرید و شرایط قابل‌اجرا برای این کالا را بررسی می‌کنم.",
+        "en": "I will check the purchase and the terms applicable to this item."
+      },
+      "tokens": [
+        {
+          "surface": "Voy",
+          "gloss": {
+            "fa": "می‌روم",
+            "en": "I am going"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "به؛ نشانگر مفعول شخصی",
+            "en": "to; personal-object marker"
+          }
+        },
+        {
+          "surface": "comprobar",
+          "gloss": {
+            "fa": "بررسی‌کردن",
+            "en": "to check"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "compra",
+          "gloss": {
+            "fa": "خرید",
+            "en": "shopping; purchase"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "las",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث جمع",
+            "en": "the, feminine plural"
+          }
+        },
+        {
+          "surface": "condiciones",
+          "gloss": {
+            "fa": "شرایط",
+            "en": "terms; conditions"
+          }
+        },
+        {
+          "surface": "aplicables",
+          "gloss": {
+            "fa": "قابل‌اجرا؛ مربوط",
+            "en": "applicable"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "به؛ نشانگر مفعول شخصی",
+            "en": "to; personal-object marker"
+          }
+        },
+        {
+          "surface": "este",
+          "gloss": {
+            "fa": "این، مذکر",
+            "en": "this, masculine"
+          }
+        },
+        {
+          "surface": "artículo.",
+          "gloss": {
+            "fa": "کالا",
+            "en": "item"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "niloufar",
+      "text": "He cambiado de idea, si es posible prefiero cambiarlo por otro color en vez de pedir el reembolso.",
+      "translation": {
+        "fa": "نظرم عوض شد؛ اگر ممکن باشد ترجیح می‌دهم به‌جای بازپرداخت رنگ دیگری بگیرم.",
+        "en": "I have changed my mind; if possible I prefer another color instead of a refund."
+      },
+      "tokens": [
+        {
+          "surface": "He",
+          "gloss": {
+            "fa": "فعل کمکی گذشتهٔ نقلی، اول‌شخص مفرد",
+            "en": "have; first-person singular perfect auxiliary"
+          }
+        },
+        {
+          "surface": "cambiado",
+          "gloss": {
+            "fa": "تغییرکرده؛ وجه وصفی cambiar",
+            "en": "changed; past participle"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "idea,",
+          "gloss": {
+            "fa": "فکر؛ ایده",
+            "en": "idea"
+          }
+        },
+        {
+          "surface": "si",
+          "gloss": {
+            "fa": "اگر",
+            "en": "if"
+          }
+        },
+        {
+          "surface": "es",
+          "gloss": {
+            "fa": "است",
+            "en": "is"
+          }
+        },
+        {
+          "surface": "posible",
+          "gloss": {
+            "fa": "ممکن",
+            "en": "possible"
+          }
+        },
+        {
+          "surface": "prefiero",
+          "gloss": {
+            "fa": "ترجیح می‌دهم",
+            "en": "I prefer"
+          }
+        },
+        {
+          "surface": "cambiarlo",
+          "gloss": {
+            "fa": "تعویض‌کردن آن؛ پلیور",
+            "en": "to exchange it; the sweater"
+          }
+        },
+        {
+          "surface": "por",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "otro",
+          "gloss": {
+            "fa": "دیگر، مذکر",
+            "en": "other, masculine"
+          }
+        },
+        {
+          "surface": "color",
+          "gloss": {
+            "fa": "رنگ",
+            "en": "color"
+          }
+        },
+        {
+          "surface": "en",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "vez",
+          "gloss": {
+            "fa": "بار؛ نوبت",
+            "en": "time; occasion"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "pedir",
+          "gloss": {
+            "fa": "درخواست‌کردن",
+            "en": "to ask for"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "reembolso.",
+          "gloss": {
+            "fa": "بازپرداخت",
+            "en": "refund"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "seller",
+      "text": "He comprobado que podemos hacer ese cambio en este caso, tenemos beige.",
+      "translation": {
+        "fa": "بررسی کردم که در این مورد آن تعویض ممکن است؛ بژ داریم.",
+        "en": "I checked that we can make that exchange in this case; we have beige."
+      },
+      "tokens": [
+        {
+          "surface": "He",
+          "gloss": {
+            "fa": "فعل کمکی گذشتهٔ نقلی، اول‌شخص مفرد",
+            "en": "have; first-person singular perfect auxiliary"
+          }
+        },
+        {
+          "surface": "comprobado",
+          "gloss": {
+            "fa": "بررسی‌کرده",
+            "en": "checked"
+          }
+        },
+        {
+          "surface": "que",
+          "gloss": {
+            "fa": "که؛ پیوند یا ضمیر موصولی",
+            "en": "that; conjunction or relative pronoun"
+          }
+        },
+        {
+          "surface": "podemos",
+          "gloss": {
+            "fa": "می‌توانیم",
+            "en": "we can"
+          }
+        },
+        {
+          "surface": "hacer",
+          "gloss": {
+            "fa": "انجام‌دادن",
+            "en": "to do"
+          }
+        },
+        {
+          "surface": "ese",
+          "gloss": {
+            "fa": "آن، مذکر",
+            "en": "that, masculine"
+          }
+        },
+        {
+          "surface": "cambio",
+          "gloss": {
+            "fa": "تغییر",
+            "en": "change"
+          }
+        },
+        {
+          "surface": "en",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "este",
+          "gloss": {
+            "fa": "این، مذکر",
+            "en": "this, masculine"
+          }
+        },
+        {
+          "surface": "caso,",
+          "gloss": {
+            "fa": "حالت؛ در en ese caso: در این صورت",
+            "en": "case; in en ese caso: in that case"
+          }
+        },
+        {
+          "surface": "tenemos",
+          "gloss": {
+            "fa": "داریم",
+            "en": "we have"
+          }
+        },
+        {
+          "surface": "beige.",
+          "gloss": {
+            "fa": "بژ",
+            "en": "beige"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "niloufar",
+      "text": "Me gusta el beige, ¿cuesta lo mismo?",
+      "translation": {
+        "fa": "بژ را دوست دارم؛ قیمتش همان است؟",
+        "en": "I like beige; does it cost the same?"
+      },
+      "tokens": [
+        {
+          "surface": "Me",
+          "gloss": {
+            "fa": "من را؛ به من؛ ضمیر بازتابی اول‌شخص",
+            "en": "me; to me; first-person reflexive"
+          }
+        },
+        {
+          "surface": "gusta",
+          "gloss": {
+            "fa": "خوش می‌آید",
+            "en": "is pleasing to"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "beige,",
+          "gloss": {
+            "fa": "بژ",
+            "en": "beige"
+          }
+        },
+        {
+          "surface": "¿cuesta",
+          "gloss": {
+            "fa": "قیمت دارد",
+            "en": "costs"
+          }
+        },
+        {
+          "surface": "lo",
+          "gloss": {
+            "fa": "نشانگر اسم‌سازی در lo mismo",
+            "en": "neuter nominal marker in lo mismo: the same"
+          }
+        },
+        {
+          "surface": "mismo?",
+          "gloss": {
+            "fa": "همین؛ خود",
+            "en": "same; very"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "seller",
+      "text": "Sí, para estos dos artículos el precio es el mismo, no hay diferencia que pagar ni devolver.",
+      "translation": {
+        "fa": "بله؛ برای این دو کالا قیمت یکی است؛ تفاوتی برای پرداخت یا برگرداندن نیست.",
+        "en": "Yes; these two items have the same price; there is no difference to pay or return."
+      },
+      "tokens": [
+        {
+          "surface": "Sí,",
+          "gloss": {
+            "fa": "بله",
+            "en": "yes"
+          }
+        },
+        {
+          "surface": "para",
+          "gloss": {
+            "fa": "برای",
+            "en": "for; in order to"
+          }
+        },
+        {
+          "surface": "estos",
+          "gloss": {
+            "fa": "این‌ها؛ مذکر جمع",
+            "en": "these; masculine plural"
+          }
+        },
+        {
+          "surface": "dos",
+          "gloss": {
+            "fa": "دو",
+            "en": "two"
+          }
+        },
+        {
+          "surface": "artículos",
+          "gloss": {
+            "fa": "کالاها",
+            "en": "items"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "precio",
+          "gloss": {
+            "fa": "قیمت",
+            "en": "price"
+          }
+        },
+        {
+          "surface": "es",
+          "gloss": {
+            "fa": "است",
+            "en": "is"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "mismo,",
+          "gloss": {
+            "fa": "همین؛ خود",
+            "en": "same; very"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "hay",
+          "gloss": {
+            "fa": "وجود دارد",
+            "en": "there is; there are"
+          }
+        },
+        {
+          "surface": "diferencia",
+          "gloss": {
+            "fa": "تفاوت؛ تأثیر در marcar una diferencia",
+            "en": "difference; impact in marcar una diferencia"
+          }
+        },
+        {
+          "surface": "que",
+          "gloss": {
+            "fa": "که؛ پیوند یا ضمیر موصولی",
+            "en": "that; conjunction or relative pronoun"
+          }
+        },
+        {
+          "surface": "pagar",
+          "gloss": {
+            "fa": "پرداخت‌کردن",
+            "en": "to pay"
+          }
+        },
+        {
+          "surface": "ni",
+          "gloss": {
+            "fa": "نه؛ در ni: و نه",
+            "en": "nor"
+          }
+        },
+        {
+          "surface": "devolver.",
+          "gloss": {
+            "fa": "پس‌دادن",
+            "en": "to return"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "niloufar",
+      "text": "Entonces elijo el beige, gracias por aclararlo.",
+      "translation": {
+        "fa": "پس بژ را انتخاب می‌کنم؛ ممنون که روشن کردید.",
+        "en": "Then I choose beige; thank you for clarifying."
+      },
+      "tokens": [
+        {
+          "surface": "Entonces",
+          "gloss": {
+            "fa": "پس",
+            "en": "then"
+          }
+        },
+        {
+          "surface": "elijo",
+          "gloss": {
+            "fa": "انتخاب می‌کنم",
+            "en": "I choose"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "beige,",
+          "gloss": {
+            "fa": "بژ",
+            "en": "beige"
+          }
+        },
+        {
+          "surface": "gracias",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        },
+        {
+          "surface": "por",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "aclararlo.",
+          "gloss": {
+            "fa": "روشن‌کردن آن",
+            "en": "to clarify it"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "seller",
+      "text": "El cambio está hecho, aquí tiene el suéter beige y el nuevo ticket.",
+      "translation": {
+        "fa": "تعویض انجام شد؛ بفرمایید پلیور بژ و رسید جدید.",
+        "en": "The exchange is complete; here are the beige sweater and new receipt."
+      },
+      "tokens": [
+        {
+          "surface": "El",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "cambio",
+          "gloss": {
+            "fa": "تغییر",
+            "en": "change"
+          }
+        },
+        {
+          "surface": "está",
+          "gloss": {
+            "fa": "هست؛ قرار دارد",
+            "en": "is; is located"
+          }
+        },
+        {
+          "surface": "hecho,",
+          "gloss": {
+            "fa": "کرده؛ یا در dar por hecho: قطعی فرض‌کردن",
+            "en": "done; or in dar por hecho: assumed"
+          }
+        },
+        {
+          "surface": "aquí",
+          "gloss": {
+            "fa": "اینجا",
+            "en": "here"
+          }
+        },
+        {
+          "surface": "tiene",
+          "gloss": {
+            "fa": "دارید؛ دارد",
+            "en": "you have, formal; has"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "suéter",
+          "gloss": {
+            "fa": "پلیور",
+            "en": "sweater"
+          }
+        },
+        {
+          "surface": "beige",
+          "gloss": {
+            "fa": "بژ",
+            "en": "beige"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "nuevo",
+          "gloss": {
+            "fa": "جدید، مذکر",
+            "en": "new, masculine"
+          }
+        },
+        {
+          "surface": "ticket.",
+          "gloss": {
+            "fa": "رسید خرید",
+            "en": "receipt"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "speakerId": "niloufar",
+      "text": "Gracias, me llevo el beige, no he recibido un reembolso de dinero.",
+      "translation": {
+        "fa": "ممنون؛ بژ را می‌برم؛ بازپرداخت پولی نگرفته‌ام.",
+        "en": "Thank you; I am taking the beige one; I have not received a cash refund."
+      },
+      "tokens": [
+        {
+          "surface": "Gracias,",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        },
+        {
+          "surface": "me",
+          "gloss": {
+            "fa": "من را؛ به من؛ ضمیر بازتابی اول‌شخص",
+            "en": "me; to me; first-person reflexive"
+          }
+        },
+        {
+          "surface": "llevo",
+          "gloss": {
+            "fa": "همراه دارم",
+            "en": "I carry; I have with me"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "beige,",
+          "gloss": {
+            "fa": "بژ",
+            "en": "beige"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "he",
+          "gloss": {
+            "fa": "فعل کمکی گذشتهٔ نقلی، اول‌شخص مفرد",
+            "en": "have; first-person singular perfect auxiliary"
+          }
+        },
+        {
+          "surface": "recibido",
+          "gloss": {
+            "fa": "دریافت‌کرده",
+            "en": "received; participle"
+          }
+        },
+        {
+          "surface": "un",
+          "gloss": {
+            "fa": "یک، مذکر",
+            "en": "a; one, masculine"
+          }
+        },
+        {
+          "surface": "reembolso",
+          "gloss": {
+            "fa": "بازپرداخت",
+            "en": "refund"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "dinero.",
+          "gloss": {
+            "fa": "پول",
+            "en": "money"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "speakerId": "seller",
+      "text": "De nada, guarde el ticket y consulte las condiciones para cualquier gestión futura.",
+      "translation": {
+        "fa": "خواهش می‌کنم؛ رسید را نگه دارید و برای هر اقدام آینده شرایط را بررسی کنید.",
+        "en": "You are welcome; keep the receipt and check the terms for any future request."
+      },
+      "tokens": [
+        {
+          "surface": "De",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "nada,",
+          "gloss": {
+            "fa": "هیچ؛ در de nada: خواهش می‌کنم",
+            "en": "nothing; in de nada: you are welcome"
+          }
+        },
+        {
+          "surface": "guarde",
+          "gloss": {
+            "fa": "نگه دارید؛ امر رسمی",
+            "en": "keep; formal command"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "ticket",
+          "gloss": {
+            "fa": "رسید خرید",
+            "en": "receipt"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "consulte",
+          "gloss": {
+            "fa": "مشورت کنید؛ امر رسمی",
+            "en": "consult; formal command"
+          }
+        },
+        {
+          "surface": "las",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث جمع",
+            "en": "the, feminine plural"
+          }
+        },
+        {
+          "surface": "condiciones",
+          "gloss": {
+            "fa": "شرایط",
+            "en": "terms; conditions"
+          }
+        },
+        {
+          "surface": "para",
+          "gloss": {
+            "fa": "برای",
+            "en": "for; in order to"
+          }
+        },
+        {
+          "surface": "cualquier",
+          "gloss": {
+            "fa": "هر؛ هرگونه",
+            "en": "any"
+          }
+        },
+        {
+          "surface": "gestión",
+          "gloss": {
+            "fa": "درخواست؛ اقدام",
+            "en": "request; procedure"
+          }
+        },
+        {
+          "surface": "futura.",
+          "gloss": {
+            "fa": "آینده، مؤنث",
+            "en": "future, feminine"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "quisiera",
+        "pronunciation": {
+          "faReading": "کیسیِرا",
+          "ipa": "/kisjˈeɾa/"
+        },
+        "meaning": {
+          "fa": "می‌خواهم؛ مؤدبانه",
+          "en": "I would like"
+        },
+        "example": {
+          "text": "Quisiera devolver este suéter y recuperar el dinero, lo compré hace unos días.",
+          "translation": {
+            "fa": "می‌خواهم این پلیور را پس بدهم و پول بگیرم؛ چند روز پیش خریدم.",
+            "en": "I would like to return this sweater for a refund; I bought it a few days ago."
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "devolver",
+        "pronunciation": {
+          "faReading": "دِبُلبِر",
+          "ipa": "/dˌebolbˈeɾ/"
+        },
+        "meaning": {
+          "fa": "پس‌دادن",
+          "en": "to return"
+        },
+        "example": {
+          "text": "Quisiera devolver este suéter y recuperar el dinero, lo compré hace unos días.",
+          "translation": {
+            "fa": "می‌خواهم این پلیور را پس بدهم و پول بگیرم؛ چند روز پیش خریدم.",
+            "en": "I would like to return this sweater for a refund; I bought it a few days ago."
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "este",
+        "pronunciation": {
+          "faReading": "اِستِ",
+          "ipa": "/ˈeste/"
+        },
+        "meaning": {
+          "fa": "این، مذکر",
+          "en": "this, masculine"
+        },
+        "example": {
+          "text": "Quisiera devolver este suéter y recuperar el dinero, lo compré hace unos días.",
+          "translation": {
+            "fa": "می‌خواهم این پلیور را پس بدهم و پول بگیرم؛ چند روز پیش خریدم.",
+            "en": "I would like to return this sweater for a refund; I bought it a few days ago."
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "suéter",
+        "pronunciation": {
+          "faReading": "سوِتِر",
+          "ipa": "/swˈeteɾ/"
+        },
+        "meaning": {
+          "fa": "پلیور",
+          "en": "sweater"
+        },
+        "example": {
+          "text": "Quisiera devolver este suéter y recuperar el dinero, lo compré hace unos días.",
+          "translation": {
+            "fa": "می‌خواهم این پلیور را پس بدهم و پول بگیرم؛ چند روز پیش خریدم.",
+            "en": "I would like to return this sweater for a refund; I bought it a few days ago."
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "y",
+        "pronunciation": {
+          "faReading": "ای",
+          "ipa": "/ˈi/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "and"
+        },
+        "example": {
+          "text": "Quisiera devolver este suéter y recuperar el dinero, lo compré hace unos días.",
+          "translation": {
+            "fa": "می‌خواهم این پلیور را پس بدهم و پول بگیرم؛ چند روز پیش خریدم.",
+            "en": "I would like to return this sweater for a refund; I bought it a few days ago."
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "recuperar",
+        "pronunciation": {
+          "faReading": "رِکوپِرار",
+          "ipa": "/rˌekupeɾˈaɾ/"
+        },
+        "meaning": {
+          "fa": "پس‌گرفتن",
+          "en": "to get back"
+        },
+        "example": {
+          "text": "Quisiera devolver este suéter y recuperar el dinero, lo compré hace unos días.",
+          "translation": {
+            "fa": "می‌خواهم این پلیور را پس بدهم و پول بگیرم؛ چند روز پیش خریدم.",
+            "en": "I would like to return this sweater for a refund; I bought it a few days ago."
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "el",
+        "pronunciation": {
+          "faReading": "اِل",
+          "ipa": "/ˈel/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مذکر مفرد",
+          "en": "the, masculine singular"
+        },
+        "example": {
+          "text": "Quisiera devolver este suéter y recuperar el dinero, lo compré hace unos días.",
+          "translation": {
+            "fa": "می‌خواهم این پلیور را پس بدهم و پول بگیرم؛ چند روز پیش خریدم.",
+            "en": "I would like to return this sweater for a refund; I bought it a few days ago."
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "dinero",
+        "pronunciation": {
+          "faReading": "دینِرُ",
+          "ipa": "/dinˈeɾo/"
+        },
+        "meaning": {
+          "fa": "پول",
+          "en": "money"
+        },
+        "example": {
+          "text": "Quisiera devolver este suéter y recuperar el dinero, lo compré hace unos días.",
+          "translation": {
+            "fa": "می‌خواهم این پلیور را پس بدهم و پول بگیرم؛ چند روز پیش خریدم.",
+            "en": "I would like to return this sweater for a refund; I bought it a few days ago."
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "lo",
+        "pronunciation": {
+          "faReading": "لُ",
+          "ipa": "/lˈo/"
+        },
+        "meaning": {
+          "fa": "آن را؛ پلیور را",
+          "en": "it; the sweater"
+        },
+        "example": {
+          "text": "Quisiera devolver este suéter y recuperar el dinero, lo compré hace unos días.",
+          "translation": {
+            "fa": "می‌خواهم این پلیور را پس بدهم و پول بگیرم؛ چند روز پیش خریدم.",
+            "en": "I would like to return this sweater for a refund; I bought it a few days ago."
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "compré",
+        "pronunciation": {
+          "faReading": "کُمپرِ",
+          "ipa": "/kompɾˈe/"
+        },
+        "meaning": {
+          "fa": "خریدم",
+          "en": "I bought"
+        },
+        "example": {
+          "text": "Quisiera devolver este suéter y recuperar el dinero, lo compré hace unos días.",
+          "translation": {
+            "fa": "می‌خواهم این پلیور را پس بدهم و پول بگیرم؛ چند روز پیش خریدم.",
+            "en": "I would like to return this sweater for a refund; I bought it a few days ago."
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "hace",
+        "pronunciation": {
+          "faReading": "اَسِ",
+          "ipa": "/ˈase/"
+        },
+        "meaning": {
+          "fa": "پیش، در بیان زمان گذشته",
+          "en": "ago, in elapsed-time expression"
+        },
+        "example": {
+          "text": "Quisiera devolver este suéter y recuperar el dinero, lo compré hace unos días.",
+          "translation": {
+            "fa": "می‌خواهم این پلیور را پس بدهم و پول بگیرم؛ چند روز پیش خریدم.",
+            "en": "I would like to return this sweater for a refund; I bought it a few days ago."
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "unos",
+        "pronunciation": {
+          "faReading": "اونُس",
+          "ipa": "/ˈunos/"
+        },
+        "meaning": {
+          "fa": "حدود؛ با عدد مذکر",
+          "en": "about; with masculine number"
+        },
+        "example": {
+          "text": "Quisiera devolver este suéter y recuperar el dinero, lo compré hace unos días.",
+          "translation": {
+            "fa": "می‌خواهم این پلیور را پس بدهم و پول بگیرم؛ چند روز پیش خریدم.",
+            "en": "I would like to return this sweater for a refund; I bought it a few days ago."
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "días",
+        "pronunciation": {
+          "faReading": "دیاس",
+          "ipa": "/dˈias/"
+        },
+        "meaning": {
+          "fa": "روزها",
+          "en": "days"
+        },
+        "example": {
+          "text": "Quisiera devolver este suéter y recuperar el dinero, lo compré hace unos días.",
+          "translation": {
+            "fa": "می‌خواهم این پلیور را پس بدهم و پول بگیرم؛ چند روز پیش خریدم.",
+            "en": "I would like to return this sweater for a refund; I bought it a few days ago."
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "tiene",
+        "pronunciation": {
+          "faReading": "تیِنِ",
+          "ipa": "/tjˈene/"
+        },
+        "meaning": {
+          "fa": "دارید؛ دارد",
+          "en": "you have, formal; has"
+        },
+        "example": {
+          "text": "¿Tiene el ticket? ¿Está sin usar y conserva las etiquetas?",
+          "translation": {
+            "fa": "رسید دارید؟ استفاده نشده و برچسب‌ها را نگه داشته‌اید؟",
+            "en": "Do you have the receipt? Is it unused, and have you kept the tags?"
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "ticket",
+        "pronunciation": {
+          "faReading": "تیکِت",
+          "ipa": "/tikˈet/"
+        },
+        "meaning": {
+          "fa": "رسید خرید",
+          "en": "receipt"
+        },
+        "example": {
+          "text": "¿Tiene el ticket? ¿Está sin usar y conserva las etiquetas?",
+          "translation": {
+            "fa": "رسید دارید؟ استفاده نشده و برچسب‌ها را نگه داشته‌اید؟",
+            "en": "Do you have the receipt? Is it unused, and have you kept the tags?"
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "está",
+        "pronunciation": {
+          "faReading": "اِستا",
+          "ipa": "/estˈa/"
+        },
+        "meaning": {
+          "fa": "هست؛ قرار دارد",
+          "en": "is; is located"
+        },
+        "example": {
+          "text": "¿Tiene el ticket? ¿Está sin usar y conserva las etiquetas?",
+          "translation": {
+            "fa": "رسید دارید؟ استفاده نشده و برچسب‌ها را نگه داشته‌اید؟",
+            "en": "Do you have the receipt? Is it unused, and have you kept the tags?"
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "sin",
+        "pronunciation": {
+          "faReading": "سین",
+          "ipa": "/sˈin/"
+        },
+        "meaning": {
+          "fa": "بدون",
+          "en": "without"
+        },
+        "example": {
+          "text": "¿Tiene el ticket? ¿Está sin usar y conserva las etiquetas?",
+          "translation": {
+            "fa": "رسید دارید؟ استفاده نشده و برچسب‌ها را نگه داشته‌اید؟",
+            "en": "Do you have the receipt? Is it unused, and have you kept the tags?"
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "usar",
+        "pronunciation": {
+          "faReading": "اوسار",
+          "ipa": "/usˈaɾ/"
+        },
+        "meaning": {
+          "fa": "استفاده‌کردن",
+          "en": "to use"
+        },
+        "example": {
+          "text": "¿Tiene el ticket? ¿Está sin usar y conserva las etiquetas?",
+          "translation": {
+            "fa": "رسید دارید؟ استفاده نشده و برچسب‌ها را نگه داشته‌اید؟",
+            "en": "Do you have the receipt? Is it unused, and have you kept the tags?"
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "conserva",
+        "pronunciation": {
+          "faReading": "کُنسِربا",
+          "ipa": "/konsˈeɾba/"
+        },
+        "meaning": {
+          "fa": "نگه داشته‌اید؛ رسمی",
+          "en": "you retain; formal"
+        },
+        "example": {
+          "text": "¿Tiene el ticket? ¿Está sin usar y conserva las etiquetas?",
+          "translation": {
+            "fa": "رسید دارید؟ استفاده نشده و برچسب‌ها را نگه داشته‌اید؟",
+            "en": "Do you have the receipt? Is it unused, and have you kept the tags?"
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "las",
+        "pronunciation": {
+          "faReading": "لاس",
+          "ipa": "/lˈas/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مؤنث جمع",
+          "en": "the, feminine plural"
+        },
+        "example": {
+          "text": "¿Tiene el ticket? ¿Está sin usar y conserva las etiquetas?",
+          "translation": {
+            "fa": "رسید دارید؟ استفاده نشده و برچسب‌ها را نگه داشته‌اید؟",
+            "en": "Do you have the receipt? Is it unused, and have you kept the tags?"
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "etiquetas",
+        "pronunciation": {
+          "faReading": "اِتیکِتاس",
+          "ipa": "/ˌetikˈetas/"
+        },
+        "meaning": {
+          "fa": "برچسب‌ها",
+          "en": "labels"
+        },
+        "example": {
+          "text": "¿Tiene el ticket? ¿Está sin usar y conserva las etiquetas?",
+          "translation": {
+            "fa": "رسید دارید؟ استفاده نشده و برچسب‌ها را نگه داشته‌اید؟",
+            "en": "Do you have the receipt? Is it unused, and have you kept the tags?"
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "sí",
+        "pronunciation": {
+          "faReading": "سی",
+          "ipa": "/sˈi/"
+        },
+        "meaning": {
+          "fa": "بله",
+          "en": "yes"
+        },
+        "example": {
+          "text": "Sí, aquí está el ticket, no lo he usado y conserva las etiquetas.",
+          "translation": {
+            "fa": "بله؛ این رسید است؛ استفاده‌اش نکرده‌ام و برچسب‌ها باقی‌اند.",
+            "en": "Yes; here is the receipt; I have not worn it and it still has its tags."
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "aquí",
+        "pronunciation": {
+          "faReading": "اَکی",
+          "ipa": "/akˈi/"
+        },
+        "meaning": {
+          "fa": "اینجا",
+          "en": "here"
+        },
+        "example": {
+          "text": "Sí, aquí está el ticket, no lo he usado y conserva las etiquetas.",
+          "translation": {
+            "fa": "بله؛ این رسید است؛ استفاده‌اش نکرده‌ام و برچسب‌ها باقی‌اند.",
+            "en": "Yes; here is the receipt; I have not worn it and it still has its tags."
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "no",
+        "pronunciation": {
+          "faReading": "نُ",
+          "ipa": "/nˈo/"
+        },
+        "meaning": {
+          "fa": "نه؛ منفی‌ساز",
+          "en": "no; not"
+        },
+        "example": {
+          "text": "Sí, aquí está el ticket, no lo he usado y conserva las etiquetas.",
+          "translation": {
+            "fa": "بله؛ این رسید است؛ استفاده‌اش نکرده‌ام و برچسب‌ها باقی‌اند.",
+            "en": "Yes; here is the receipt; I have not worn it and it still has its tags."
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "he",
+        "pronunciation": {
+          "faReading": "اِ",
+          "ipa": "/ˈe/"
+        },
+        "meaning": {
+          "fa": "فعل کمکی گذشتهٔ نقلی، اول‌شخص مفرد",
+          "en": "have; first-person singular perfect auxiliary"
+        },
+        "example": {
+          "text": "Sí, aquí está el ticket, no lo he usado y conserva las etiquetas.",
+          "translation": {
+            "fa": "بله؛ این رسید است؛ استفاده‌اش نکرده‌ام و برچسب‌ها باقی‌اند.",
+            "en": "Yes; here is the receipt; I have not worn it and it still has its tags."
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "usado",
+        "pronunciation": {
+          "faReading": "اوسادُ",
+          "ipa": "/usˈado/"
+        },
+        "meaning": {
+          "fa": "استفاده‌کرده؛ پوشیده",
+          "en": "used; worn"
+        },
+        "example": {
+          "text": "Sí, aquí está el ticket, no lo he usado y conserva las etiquetas.",
+          "translation": {
+            "fa": "بله؛ این رسید است؛ استفاده‌اش نکرده‌ام و برچسب‌ها باقی‌اند.",
+            "en": "Yes; here is the receipt; I have not worn it and it still has its tags."
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "conserva",
+        "pronunciation": {
+          "faReading": "کُنسِربا",
+          "ipa": "/konsˈeɾba/"
+        },
+        "meaning": {
+          "fa": "دارد؛ پلیور برچسب‌هایش را دارد",
+          "en": "it retains; the sweater has its tags"
+        },
+        "example": {
+          "text": "Sí, aquí está el ticket, no lo he usado y conserva las etiquetas.",
+          "translation": {
+            "fa": "بله؛ این رسید است؛ استفاده‌اش نکرده‌ام و برچسب‌ها باقی‌اند.",
+            "en": "Yes; here is the receipt; I have not worn it and it still has its tags."
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "voy",
+        "pronunciation": {
+          "faReading": "بُی",
+          "ipa": "/bˈoi/"
+        },
+        "meaning": {
+          "fa": "می‌روم",
+          "en": "I am going"
+        },
+        "example": {
+          "text": "Voy a comprobar la compra y las condiciones aplicables a este artículo.",
+          "translation": {
+            "fa": "خرید و شرایط قابل‌اجرا برای این کالا را بررسی می‌کنم.",
+            "en": "I will check the purchase and the terms applicable to this item."
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "a",
+        "pronunciation": {
+          "faReading": "اَ",
+          "ipa": "/ˈa/"
+        },
+        "meaning": {
+          "fa": "به؛ نشانگر مفعول شخصی",
+          "en": "to; personal-object marker"
+        },
+        "example": {
+          "text": "Voy a comprobar la compra y las condiciones aplicables a este artículo.",
+          "translation": {
+            "fa": "خرید و شرایط قابل‌اجرا برای این کالا را بررسی می‌کنم.",
+            "en": "I will check the purchase and the terms applicable to this item."
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "comprobar",
+        "pronunciation": {
+          "faReading": "کُمپرُبار",
+          "ipa": "/kˌompɾobˈaɾ/"
+        },
+        "meaning": {
+          "fa": "بررسی‌کردن",
+          "en": "to check"
+        },
+        "example": {
+          "text": "Voy a comprobar la compra y las condiciones aplicables a este artículo.",
+          "translation": {
+            "fa": "خرید و شرایط قابل‌اجرا برای این کالا را بررسی می‌کنم.",
+            "en": "I will check the purchase and the terms applicable to this item."
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "la",
+        "pronunciation": {
+          "faReading": "لا",
+          "ipa": "/lˈa/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مؤنث مفرد",
+          "en": "the, feminine singular"
+        },
+        "example": {
+          "text": "Voy a comprobar la compra y las condiciones aplicables a este artículo.",
+          "translation": {
+            "fa": "خرید و شرایط قابل‌اجرا برای این کالا را بررسی می‌کنم.",
+            "en": "I will check the purchase and the terms applicable to this item."
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "compra",
+        "pronunciation": {
+          "faReading": "کُمپرا",
+          "ipa": "/kˈompɾa/"
+        },
+        "meaning": {
+          "fa": "خرید",
+          "en": "shopping; purchase"
+        },
+        "example": {
+          "text": "Voy a comprobar la compra y las condiciones aplicables a este artículo.",
+          "translation": {
+            "fa": "خرید و شرایط قابل‌اجرا برای این کالا را بررسی می‌کنم.",
+            "en": "I will check the purchase and the terms applicable to this item."
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "condiciones",
+        "pronunciation": {
+          "faReading": "کُندیسیُنِس",
+          "ipa": "/kˌondisjˈones/"
+        },
+        "meaning": {
+          "fa": "شرایط",
+          "en": "terms; conditions"
+        },
+        "example": {
+          "text": "Voy a comprobar la compra y las condiciones aplicables a este artículo.",
+          "translation": {
+            "fa": "خرید و شرایط قابل‌اجرا برای این کالا را بررسی می‌کنم.",
+            "en": "I will check the purchase and the terms applicable to this item."
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "aplicables",
+        "pronunciation": {
+          "faReading": "اَپلیکابلِس",
+          "ipa": "/ˌaplikˈables/"
+        },
+        "meaning": {
+          "fa": "قابل‌اجرا؛ مربوط",
+          "en": "applicable"
+        },
+        "example": {
+          "text": "Voy a comprobar la compra y las condiciones aplicables a este artículo.",
+          "translation": {
+            "fa": "خرید و شرایط قابل‌اجرا برای این کالا را بررسی می‌کنم.",
+            "en": "I will check the purchase and the terms applicable to this item."
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "artículo",
+        "pronunciation": {
+          "faReading": "اَرتیکولُ",
+          "ipa": "/aɾtˈikulo/"
+        },
+        "meaning": {
+          "fa": "کالا",
+          "en": "item"
+        },
+        "example": {
+          "text": "Voy a comprobar la compra y las condiciones aplicables a este artículo.",
+          "translation": {
+            "fa": "خرید و شرایط قابل‌اجرا برای این کالا را بررسی می‌کنم.",
+            "en": "I will check the purchase and the terms applicable to this item."
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "cambiado",
+        "pronunciation": {
+          "faReading": "کامبیادُ",
+          "ipa": "/kambjˈado/"
+        },
+        "meaning": {
+          "fa": "تغییرکرده؛ وجه وصفی cambiar",
+          "en": "changed; past participle"
+        },
+        "example": {
+          "text": "He cambiado de idea, si es posible prefiero cambiarlo por otro color en vez de pedir el reembolso.",
+          "translation": {
+            "fa": "نظرم عوض شد؛ اگر ممکن باشد ترجیح می‌دهم به‌جای بازپرداخت رنگ دیگری بگیرم.",
+            "en": "I have changed my mind; if possible I prefer another color instead of a refund."
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "de",
+        "pronunciation": {
+          "faReading": "دِ",
+          "ipa": "/dˈe/"
+        },
+        "meaning": {
+          "fa": "از؛ متعلق به",
+          "en": "from; of"
+        },
+        "example": {
+          "text": "He cambiado de idea, si es posible prefiero cambiarlo por otro color en vez de pedir el reembolso.",
+          "translation": {
+            "fa": "نظرم عوض شد؛ اگر ممکن باشد ترجیح می‌دهم به‌جای بازپرداخت رنگ دیگری بگیرم.",
+            "en": "I have changed my mind; if possible I prefer another color instead of a refund."
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "idea",
+        "pronunciation": {
+          "faReading": "ایدِا",
+          "ipa": "/idˈea/"
+        },
+        "meaning": {
+          "fa": "فکر؛ ایده",
+          "en": "idea"
+        },
+        "example": {
+          "text": "He cambiado de idea, si es posible prefiero cambiarlo por otro color en vez de pedir el reembolso.",
+          "translation": {
+            "fa": "نظرم عوض شد؛ اگر ممکن باشد ترجیح می‌دهم به‌جای بازپرداخت رنگ دیگری بگیرم.",
+            "en": "I have changed my mind; if possible I prefer another color instead of a refund."
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "si",
+        "pronunciation": {
+          "faReading": "سی",
+          "ipa": "/sˈi/"
+        },
+        "meaning": {
+          "fa": "اگر",
+          "en": "if"
+        },
+        "example": {
+          "text": "He cambiado de idea, si es posible prefiero cambiarlo por otro color en vez de pedir el reembolso.",
+          "translation": {
+            "fa": "نظرم عوض شد؛ اگر ممکن باشد ترجیح می‌دهم به‌جای بازپرداخت رنگ دیگری بگیرم.",
+            "en": "I have changed my mind; if possible I prefer another color instead of a refund."
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "es",
+        "pronunciation": {
+          "faReading": "اِس",
+          "ipa": "/ˈes/"
+        },
+        "meaning": {
+          "fa": "است",
+          "en": "is"
+        },
+        "example": {
+          "text": "He cambiado de idea, si es posible prefiero cambiarlo por otro color en vez de pedir el reembolso.",
+          "translation": {
+            "fa": "نظرم عوض شد؛ اگر ممکن باشد ترجیح می‌دهم به‌جای بازپرداخت رنگ دیگری بگیرم.",
+            "en": "I have changed my mind; if possible I prefer another color instead of a refund."
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "posible",
+        "pronunciation": {
+          "faReading": "پُسیبلِ",
+          "ipa": "/posˈible/"
+        },
+        "meaning": {
+          "fa": "ممکن",
+          "en": "possible"
+        },
+        "example": {
+          "text": "He cambiado de idea, si es posible prefiero cambiarlo por otro color en vez de pedir el reembolso.",
+          "translation": {
+            "fa": "نظرم عوض شد؛ اگر ممکن باشد ترجیح می‌دهم به‌جای بازپرداخت رنگ دیگری بگیرم.",
+            "en": "I have changed my mind; if possible I prefer another color instead of a refund."
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "prefiero",
+        "pronunciation": {
+          "faReading": "پرِفیِرُ",
+          "ipa": "/pɾefjˈeɾo/"
+        },
+        "meaning": {
+          "fa": "ترجیح می‌دهم",
+          "en": "I prefer"
+        },
+        "example": {
+          "text": "He cambiado de idea, si es posible prefiero cambiarlo por otro color en vez de pedir el reembolso.",
+          "translation": {
+            "fa": "نظرم عوض شد؛ اگر ممکن باشد ترجیح می‌دهم به‌جای بازپرداخت رنگ دیگری بگیرم.",
+            "en": "I have changed my mind; if possible I prefer another color instead of a refund."
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "cambiarlo",
+        "pronunciation": {
+          "faReading": "کامبیارلُ",
+          "ipa": "/kambjˈaɾlo/"
+        },
+        "meaning": {
+          "fa": "تعویض‌کردن آن؛ پلیور",
+          "en": "to exchange it; the sweater"
+        },
+        "example": {
+          "text": "He cambiado de idea, si es posible prefiero cambiarlo por otro color en vez de pedir el reembolso.",
+          "translation": {
+            "fa": "نظرم عوض شد؛ اگر ممکن باشد ترجیح می‌دهم به‌جای بازپرداخت رنگ دیگری بگیرم.",
+            "en": "I have changed my mind; if possible I prefer another color instead of a refund."
+          }
+        }
+      },
+      {
+        "id": "w044",
+        "text": "por",
+        "pronunciation": {
+          "faReading": "پُر",
+          "ipa": "/pˈoɾ/"
+        },
+        "meaning": {
+          "fa": "برای؛ به‌خاطر",
+          "en": "for; because of"
+        },
+        "example": {
+          "text": "He cambiado de idea, si es posible prefiero cambiarlo por otro color en vez de pedir el reembolso.",
+          "translation": {
+            "fa": "نظرم عوض شد؛ اگر ممکن باشد ترجیح می‌دهم به‌جای بازپرداخت رنگ دیگری بگیرم.",
+            "en": "I have changed my mind; if possible I prefer another color instead of a refund."
+          }
+        }
+      },
+      {
+        "id": "w045",
+        "text": "otro",
+        "pronunciation": {
+          "faReading": "اُترُ",
+          "ipa": "/ˈotɾo/"
+        },
+        "meaning": {
+          "fa": "دیگر، مذکر",
+          "en": "other, masculine"
+        },
+        "example": {
+          "text": "He cambiado de idea, si es posible prefiero cambiarlo por otro color en vez de pedir el reembolso.",
+          "translation": {
+            "fa": "نظرم عوض شد؛ اگر ممکن باشد ترجیح می‌دهم به‌جای بازپرداخت رنگ دیگری بگیرم.",
+            "en": "I have changed my mind; if possible I prefer another color instead of a refund."
+          }
+        }
+      },
+      {
+        "id": "w046",
+        "text": "color",
+        "pronunciation": {
+          "faReading": "کُلُر",
+          "ipa": "/kolˈoɾ/"
+        },
+        "meaning": {
+          "fa": "رنگ",
+          "en": "color"
+        },
+        "example": {
+          "text": "He cambiado de idea, si es posible prefiero cambiarlo por otro color en vez de pedir el reembolso.",
+          "translation": {
+            "fa": "نظرم عوض شد؛ اگر ممکن باشد ترجیح می‌دهم به‌جای بازپرداخت رنگ دیگری بگیرم.",
+            "en": "I have changed my mind; if possible I prefer another color instead of a refund."
+          }
+        }
+      },
+      {
+        "id": "w047",
+        "text": "en",
+        "pronunciation": {
+          "faReading": "اِن",
+          "ipa": "/ˈen/"
+        },
+        "meaning": {
+          "fa": "در",
+          "en": "in"
+        },
+        "example": {
+          "text": "He cambiado de idea, si es posible prefiero cambiarlo por otro color en vez de pedir el reembolso.",
+          "translation": {
+            "fa": "نظرم عوض شد؛ اگر ممکن باشد ترجیح می‌دهم به‌جای بازپرداخت رنگ دیگری بگیرم.",
+            "en": "I have changed my mind; if possible I prefer another color instead of a refund."
+          }
+        }
+      },
+      {
+        "id": "w048",
+        "text": "vez",
+        "pronunciation": {
+          "faReading": "بِس",
+          "ipa": "/bˈes/"
+        },
+        "meaning": {
+          "fa": "بار؛ نوبت",
+          "en": "time; occasion"
+        },
+        "example": {
+          "text": "He cambiado de idea, si es posible prefiero cambiarlo por otro color en vez de pedir el reembolso.",
+          "translation": {
+            "fa": "نظرم عوض شد؛ اگر ممکن باشد ترجیح می‌دهم به‌جای بازپرداخت رنگ دیگری بگیرم.",
+            "en": "I have changed my mind; if possible I prefer another color instead of a refund."
+          }
+        }
+      },
+      {
+        "id": "w049",
+        "text": "pedir",
+        "pronunciation": {
+          "faReading": "پِدیر",
+          "ipa": "/pedˈiɾ/"
+        },
+        "meaning": {
+          "fa": "درخواست‌کردن",
+          "en": "to ask for"
+        },
+        "example": {
+          "text": "He cambiado de idea, si es posible prefiero cambiarlo por otro color en vez de pedir el reembolso.",
+          "translation": {
+            "fa": "نظرم عوض شد؛ اگر ممکن باشد ترجیح می‌دهم به‌جای بازپرداخت رنگ دیگری بگیرم.",
+            "en": "I have changed my mind; if possible I prefer another color instead of a refund."
+          }
+        }
+      },
+      {
+        "id": "w050",
+        "text": "reembolso",
+        "pronunciation": {
+          "faReading": "رِِمبُلسُ",
+          "ipa": "/rˌeembˈolso/"
+        },
+        "meaning": {
+          "fa": "بازپرداخت",
+          "en": "refund"
+        },
+        "example": {
+          "text": "He cambiado de idea, si es posible prefiero cambiarlo por otro color en vez de pedir el reembolso.",
+          "translation": {
+            "fa": "نظرم عوض شد؛ اگر ممکن باشد ترجیح می‌دهم به‌جای بازپرداخت رنگ دیگری بگیرم.",
+            "en": "I have changed my mind; if possible I prefer another color instead of a refund."
+          }
+        }
+      },
+      {
+        "id": "w051",
+        "text": "comprobado",
+        "pronunciation": {
+          "faReading": "کُمپرُبادُ",
+          "ipa": "/kˌompɾobˈado/"
+        },
+        "meaning": {
+          "fa": "بررسی‌کرده",
+          "en": "checked"
+        },
+        "example": {
+          "text": "He comprobado que podemos hacer ese cambio en este caso, tenemos beige.",
+          "translation": {
+            "fa": "بررسی کردم که در این مورد آن تعویض ممکن است؛ بژ داریم.",
+            "en": "I checked that we can make that exchange in this case; we have beige."
+          }
+        }
+      },
+      {
+        "id": "w052",
+        "text": "que",
+        "pronunciation": {
+          "faReading": "کِ",
+          "ipa": "/kˈe/"
+        },
+        "meaning": {
+          "fa": "که؛ پیوند یا ضمیر موصولی",
+          "en": "that; conjunction or relative pronoun"
+        },
+        "example": {
+          "text": "He comprobado que podemos hacer ese cambio en este caso, tenemos beige.",
+          "translation": {
+            "fa": "بررسی کردم که در این مورد آن تعویض ممکن است؛ بژ داریم.",
+            "en": "I checked that we can make that exchange in this case; we have beige."
+          }
+        }
+      },
+      {
+        "id": "w053",
+        "text": "podemos",
+        "pronunciation": {
+          "faReading": "پُدِمُس",
+          "ipa": "/podˈemos/"
+        },
+        "meaning": {
+          "fa": "می‌توانیم",
+          "en": "we can"
+        },
+        "example": {
+          "text": "He comprobado que podemos hacer ese cambio en este caso, tenemos beige.",
+          "translation": {
+            "fa": "بررسی کردم که در این مورد آن تعویض ممکن است؛ بژ داریم.",
+            "en": "I checked that we can make that exchange in this case; we have beige."
+          }
+        }
+      },
+      {
+        "id": "w054",
+        "text": "hacer",
+        "pronunciation": {
+          "faReading": "اَسِر",
+          "ipa": "/asˈeɾ/"
+        },
+        "meaning": {
+          "fa": "انجام‌دادن",
+          "en": "to do"
+        },
+        "example": {
+          "text": "He comprobado que podemos hacer ese cambio en este caso, tenemos beige.",
+          "translation": {
+            "fa": "بررسی کردم که در این مورد آن تعویض ممکن است؛ بژ داریم.",
+            "en": "I checked that we can make that exchange in this case; we have beige."
+          }
+        }
+      },
+      {
+        "id": "w055",
+        "text": "ese",
+        "pronunciation": {
+          "faReading": "اِسِ",
+          "ipa": "/ˈese/"
+        },
+        "meaning": {
+          "fa": "آن، مذکر",
+          "en": "that, masculine"
+        },
+        "example": {
+          "text": "He comprobado que podemos hacer ese cambio en este caso, tenemos beige.",
+          "translation": {
+            "fa": "بررسی کردم که در این مورد آن تعویض ممکن است؛ بژ داریم.",
+            "en": "I checked that we can make that exchange in this case; we have beige."
+          }
+        }
+      },
+      {
+        "id": "w056",
+        "text": "cambio",
+        "pronunciation": {
+          "faReading": "کامبیُ",
+          "ipa": "/kˈambjo/"
+        },
+        "meaning": {
+          "fa": "تغییر",
+          "en": "change"
+        },
+        "example": {
+          "text": "He comprobado que podemos hacer ese cambio en este caso, tenemos beige.",
+          "translation": {
+            "fa": "بررسی کردم که در این مورد آن تعویض ممکن است؛ بژ داریم.",
+            "en": "I checked that we can make that exchange in this case; we have beige."
+          }
+        }
+      },
+      {
+        "id": "w057",
+        "text": "caso",
+        "pronunciation": {
+          "faReading": "کاسُ",
+          "ipa": "/kˈaso/"
+        },
+        "meaning": {
+          "fa": "حالت؛ در en ese caso: در این صورت",
+          "en": "case; in en ese caso: in that case"
+        },
+        "example": {
+          "text": "He comprobado que podemos hacer ese cambio en este caso, tenemos beige.",
+          "translation": {
+            "fa": "بررسی کردم که در این مورد آن تعویض ممکن است؛ بژ داریم.",
+            "en": "I checked that we can make that exchange in this case; we have beige."
+          }
+        }
+      },
+      {
+        "id": "w058",
+        "text": "tenemos",
+        "pronunciation": {
+          "faReading": "تِنِمُس",
+          "ipa": "/tenˈemos/"
+        },
+        "meaning": {
+          "fa": "داریم",
+          "en": "we have"
+        },
+        "example": {
+          "text": "He comprobado que podemos hacer ese cambio en este caso, tenemos beige.",
+          "translation": {
+            "fa": "بررسی کردم که در این مورد آن تعویض ممکن است؛ بژ داریم.",
+            "en": "I checked that we can make that exchange in this case; we have beige."
+          }
+        }
+      },
+      {
+        "id": "w059",
+        "text": "beige",
+        "pronunciation": {
+          "faReading": "بِیخِ",
+          "ipa": "/bˈeixe/"
+        },
+        "meaning": {
+          "fa": "بژ",
+          "en": "beige"
+        },
+        "example": {
+          "text": "He comprobado que podemos hacer ese cambio en este caso, tenemos beige.",
+          "translation": {
+            "fa": "بررسی کردم که در این مورد آن تعویض ممکن است؛ بژ داریم.",
+            "en": "I checked that we can make that exchange in this case; we have beige."
+          }
+        }
+      },
+      {
+        "id": "w060",
+        "text": "me",
+        "pronunciation": {
+          "faReading": "مِ",
+          "ipa": "/mˈe/"
+        },
+        "meaning": {
+          "fa": "من را؛ به من؛ ضمیر بازتابی اول‌شخص",
+          "en": "me; to me; first-person reflexive"
+        },
+        "example": {
+          "text": "Me gusta el beige, ¿cuesta lo mismo?",
+          "translation": {
+            "fa": "بژ را دوست دارم؛ قیمتش همان است؟",
+            "en": "I like beige; does it cost the same?"
+          }
+        }
+      },
+      {
+        "id": "w061",
+        "text": "gusta",
+        "pronunciation": {
+          "faReading": "گوستا",
+          "ipa": "/ɡˈusta/"
+        },
+        "meaning": {
+          "fa": "خوش می‌آید",
+          "en": "is pleasing to"
+        },
+        "example": {
+          "text": "Me gusta el beige, ¿cuesta lo mismo?",
+          "translation": {
+            "fa": "بژ را دوست دارم؛ قیمتش همان است؟",
+            "en": "I like beige; does it cost the same?"
+          }
+        }
+      },
+      {
+        "id": "w062",
+        "text": "cuesta",
+        "pronunciation": {
+          "faReading": "کوِستا",
+          "ipa": "/kwˈesta/"
+        },
+        "meaning": {
+          "fa": "قیمت دارد",
+          "en": "costs"
+        },
+        "example": {
+          "text": "Me gusta el beige, ¿cuesta lo mismo?",
+          "translation": {
+            "fa": "بژ را دوست دارم؛ قیمتش همان است؟",
+            "en": "I like beige; does it cost the same?"
+          }
+        }
+      },
+      {
+        "id": "w063",
+        "text": "lo",
+        "pronunciation": {
+          "faReading": "لُ",
+          "ipa": "/lˈo/"
+        },
+        "meaning": {
+          "fa": "نشانگر اسم‌سازی در lo mismo",
+          "en": "neuter nominal marker in lo mismo: the same"
+        },
+        "example": {
+          "text": "Me gusta el beige, ¿cuesta lo mismo?",
+          "translation": {
+            "fa": "بژ را دوست دارم؛ قیمتش همان است؟",
+            "en": "I like beige; does it cost the same?"
+          }
+        }
+      },
+      {
+        "id": "w064",
+        "text": "mismo",
+        "pronunciation": {
+          "faReading": "میسمُ",
+          "ipa": "/mˈismo/"
+        },
+        "meaning": {
+          "fa": "همین؛ خود",
+          "en": "same; very"
+        },
+        "example": {
+          "text": "Me gusta el beige, ¿cuesta lo mismo?",
+          "translation": {
+            "fa": "بژ را دوست دارم؛ قیمتش همان است؟",
+            "en": "I like beige; does it cost the same?"
+          }
+        }
+      },
+      {
+        "id": "w065",
+        "text": "para",
+        "pronunciation": {
+          "faReading": "پارا",
+          "ipa": "/pˈaɾa/"
+        },
+        "meaning": {
+          "fa": "برای",
+          "en": "for; in order to"
+        },
+        "example": {
+          "text": "Sí, para estos dos artículos el precio es el mismo, no hay diferencia que pagar ni devolver.",
+          "translation": {
+            "fa": "بله؛ برای این دو کالا قیمت یکی است؛ تفاوتی برای پرداخت یا برگرداندن نیست.",
+            "en": "Yes; these two items have the same price; there is no difference to pay or return."
+          }
+        }
+      },
+      {
+        "id": "w066",
+        "text": "estos",
+        "pronunciation": {
+          "faReading": "اِستُس",
+          "ipa": "/ˈestos/"
+        },
+        "meaning": {
+          "fa": "این‌ها؛ مذکر جمع",
+          "en": "these; masculine plural"
+        },
+        "example": {
+          "text": "Sí, para estos dos artículos el precio es el mismo, no hay diferencia que pagar ni devolver.",
+          "translation": {
+            "fa": "بله؛ برای این دو کالا قیمت یکی است؛ تفاوتی برای پرداخت یا برگرداندن نیست.",
+            "en": "Yes; these two items have the same price; there is no difference to pay or return."
+          }
+        }
+      },
+      {
+        "id": "w067",
+        "text": "dos",
+        "pronunciation": {
+          "faReading": "دُس",
+          "ipa": "/dˈos/"
+        },
+        "meaning": {
+          "fa": "دو",
+          "en": "two"
+        },
+        "example": {
+          "text": "Sí, para estos dos artículos el precio es el mismo, no hay diferencia que pagar ni devolver.",
+          "translation": {
+            "fa": "بله؛ برای این دو کالا قیمت یکی است؛ تفاوتی برای پرداخت یا برگرداندن نیست.",
+            "en": "Yes; these two items have the same price; there is no difference to pay or return."
+          }
+        }
+      },
+      {
+        "id": "w068",
+        "text": "artículos",
+        "pronunciation": {
+          "faReading": "اَرتیکولُس",
+          "ipa": "/aɾtˈikulos/"
+        },
+        "meaning": {
+          "fa": "کالاها",
+          "en": "items"
+        },
+        "example": {
+          "text": "Sí, para estos dos artículos el precio es el mismo, no hay diferencia que pagar ni devolver.",
+          "translation": {
+            "fa": "بله؛ برای این دو کالا قیمت یکی است؛ تفاوتی برای پرداخت یا برگرداندن نیست.",
+            "en": "Yes; these two items have the same price; there is no difference to pay or return."
+          }
+        }
+      },
+      {
+        "id": "w069",
+        "text": "precio",
+        "pronunciation": {
+          "faReading": "پرِسیُ",
+          "ipa": "/pɾˈesjo/"
+        },
+        "meaning": {
+          "fa": "قیمت",
+          "en": "price"
+        },
+        "example": {
+          "text": "Sí, para estos dos artículos el precio es el mismo, no hay diferencia que pagar ni devolver.",
+          "translation": {
+            "fa": "بله؛ برای این دو کالا قیمت یکی است؛ تفاوتی برای پرداخت یا برگرداندن نیست.",
+            "en": "Yes; these two items have the same price; there is no difference to pay or return."
+          }
+        }
+      },
+      {
+        "id": "w070",
+        "text": "hay",
+        "pronunciation": {
+          "faReading": "اَی",
+          "ipa": "/ˈai/"
+        },
+        "meaning": {
+          "fa": "وجود دارد",
+          "en": "there is; there are"
+        },
+        "example": {
+          "text": "Sí, para estos dos artículos el precio es el mismo, no hay diferencia que pagar ni devolver.",
+          "translation": {
+            "fa": "بله؛ برای این دو کالا قیمت یکی است؛ تفاوتی برای پرداخت یا برگرداندن نیست.",
+            "en": "Yes; these two items have the same price; there is no difference to pay or return."
+          }
+        }
+      },
+      {
+        "id": "w071",
+        "text": "diferencia",
+        "pronunciation": {
+          "faReading": "دیفِرِنسیا",
+          "ipa": "/dˌifeɾˈensja/"
+        },
+        "meaning": {
+          "fa": "تفاوت؛ تأثیر در marcar una diferencia",
+          "en": "difference; impact in marcar una diferencia"
+        },
+        "example": {
+          "text": "Sí, para estos dos artículos el precio es el mismo, no hay diferencia que pagar ni devolver.",
+          "translation": {
+            "fa": "بله؛ برای این دو کالا قیمت یکی است؛ تفاوتی برای پرداخت یا برگرداندن نیست.",
+            "en": "Yes; these two items have the same price; there is no difference to pay or return."
+          }
+        }
+      },
+      {
+        "id": "w072",
+        "text": "pagar",
+        "pronunciation": {
+          "faReading": "پاگار",
+          "ipa": "/paɡˈaɾ/"
+        },
+        "meaning": {
+          "fa": "پرداخت‌کردن",
+          "en": "to pay"
+        },
+        "example": {
+          "text": "Sí, para estos dos artículos el precio es el mismo, no hay diferencia que pagar ni devolver.",
+          "translation": {
+            "fa": "بله؛ برای این دو کالا قیمت یکی است؛ تفاوتی برای پرداخت یا برگرداندن نیست.",
+            "en": "Yes; these two items have the same price; there is no difference to pay or return."
+          }
+        }
+      },
+      {
+        "id": "w073",
+        "text": "ni",
+        "pronunciation": {
+          "faReading": "نی",
+          "ipa": "/nˈi/"
+        },
+        "meaning": {
+          "fa": "نه؛ در ni: و نه",
+          "en": "nor"
+        },
+        "example": {
+          "text": "Sí, para estos dos artículos el precio es el mismo, no hay diferencia que pagar ni devolver.",
+          "translation": {
+            "fa": "بله؛ برای این دو کالا قیمت یکی است؛ تفاوتی برای پرداخت یا برگرداندن نیست.",
+            "en": "Yes; these two items have the same price; there is no difference to pay or return."
+          }
+        }
+      },
+      {
+        "id": "w074",
+        "text": "entonces",
+        "pronunciation": {
+          "faReading": "اِنتُنسِس",
+          "ipa": "/entˈonses/"
+        },
+        "meaning": {
+          "fa": "پس",
+          "en": "then"
+        },
+        "example": {
+          "text": "Entonces elijo el beige, gracias por aclararlo.",
+          "translation": {
+            "fa": "پس بژ را انتخاب می‌کنم؛ ممنون که روشن کردید.",
+            "en": "Then I choose beige; thank you for clarifying."
+          }
+        }
+      },
+      {
+        "id": "w075",
+        "text": "elijo",
+        "pronunciation": {
+          "faReading": "اِلیخُ",
+          "ipa": "/elˈixo/"
+        },
+        "meaning": {
+          "fa": "انتخاب می‌کنم",
+          "en": "I choose"
+        },
+        "example": {
+          "text": "Entonces elijo el beige, gracias por aclararlo.",
+          "translation": {
+            "fa": "پس بژ را انتخاب می‌کنم؛ ممنون که روشن کردید.",
+            "en": "Then I choose beige; thank you for clarifying."
+          }
+        }
+      },
+      {
+        "id": "w076",
+        "text": "gracias",
+        "pronunciation": {
+          "faReading": "گراسیاس",
+          "ipa": "/ɡɾˈasjas/"
+        },
+        "meaning": {
+          "fa": "ممنون",
+          "en": "thanks"
+        },
+        "example": {
+          "text": "Entonces elijo el beige, gracias por aclararlo.",
+          "translation": {
+            "fa": "پس بژ را انتخاب می‌کنم؛ ممنون که روشن کردید.",
+            "en": "Then I choose beige; thank you for clarifying."
+          }
+        }
+      },
+      {
+        "id": "w077",
+        "text": "aclararlo",
+        "pronunciation": {
+          "faReading": "اَکلارارلُ",
+          "ipa": "/ˌaklaɾˈaɾlo/"
+        },
+        "meaning": {
+          "fa": "روشن‌کردن آن",
+          "en": "to clarify it"
+        },
+        "example": {
+          "text": "Entonces elijo el beige, gracias por aclararlo.",
+          "translation": {
+            "fa": "پس بژ را انتخاب می‌کنم؛ ممنون که روشن کردید.",
+            "en": "Then I choose beige; thank you for clarifying."
+          }
+        }
+      },
+      {
+        "id": "w078",
+        "text": "hecho",
+        "pronunciation": {
+          "faReading": "اِچُ",
+          "ipa": "/ˈetʃo/"
+        },
+        "meaning": {
+          "fa": "کرده؛ یا در dar por hecho: قطعی فرض‌کردن",
+          "en": "done; or in dar por hecho: assumed"
+        },
+        "example": {
+          "text": "El cambio está hecho, aquí tiene el suéter beige y el nuevo ticket.",
+          "translation": {
+            "fa": "تعویض انجام شد؛ بفرمایید پلیور بژ و رسید جدید.",
+            "en": "The exchange is complete; here are the beige sweater and new receipt."
+          }
+        }
+      },
+      {
+        "id": "w079",
+        "text": "nuevo",
+        "pronunciation": {
+          "faReading": "نوِبُ",
+          "ipa": "/nwˈebo/"
+        },
+        "meaning": {
+          "fa": "جدید، مذکر",
+          "en": "new, masculine"
+        },
+        "example": {
+          "text": "El cambio está hecho, aquí tiene el suéter beige y el nuevo ticket.",
+          "translation": {
+            "fa": "تعویض انجام شد؛ بفرمایید پلیور بژ و رسید جدید.",
+            "en": "The exchange is complete; here are the beige sweater and new receipt."
+          }
+        }
+      },
+      {
+        "id": "w080",
+        "text": "llevo",
+        "pronunciation": {
+          "faReading": "یِبُ",
+          "ipa": "/ʝˈebo/"
+        },
+        "meaning": {
+          "fa": "همراه دارم",
+          "en": "I carry; I have with me"
+        },
+        "example": {
+          "text": "Gracias, me llevo el beige, no he recibido un reembolso de dinero.",
+          "translation": {
+            "fa": "ممنون؛ بژ را می‌برم؛ بازپرداخت پولی نگرفته‌ام.",
+            "en": "Thank you; I am taking the beige one; I have not received a cash refund."
+          }
+        }
+      },
+      {
+        "id": "w081",
+        "text": "recibido",
+        "pronunciation": {
+          "faReading": "رِسیبیدُ",
+          "ipa": "/rˌesibˈido/"
+        },
+        "meaning": {
+          "fa": "دریافت‌کرده",
+          "en": "received; participle"
+        },
+        "example": {
+          "text": "Gracias, me llevo el beige, no he recibido un reembolso de dinero.",
+          "translation": {
+            "fa": "ممنون؛ بژ را می‌برم؛ بازپرداخت پولی نگرفته‌ام.",
+            "en": "Thank you; I am taking the beige one; I have not received a cash refund."
+          }
+        }
+      },
+      {
+        "id": "w082",
+        "text": "un",
+        "pronunciation": {
+          "faReading": "اون",
+          "ipa": "/ˈun/"
+        },
+        "meaning": {
+          "fa": "یک، مذکر",
+          "en": "a; one, masculine"
+        },
+        "example": {
+          "text": "Gracias, me llevo el beige, no he recibido un reembolso de dinero.",
+          "translation": {
+            "fa": "ممنون؛ بژ را می‌برم؛ بازپرداخت پولی نگرفته‌ام.",
+            "en": "Thank you; I am taking the beige one; I have not received a cash refund."
+          }
+        }
+      },
+      {
+        "id": "w083",
+        "text": "nada",
+        "pronunciation": {
+          "faReading": "نادا",
+          "ipa": "/nˈada/"
+        },
+        "meaning": {
+          "fa": "هیچ؛ در de nada: خواهش می‌کنم",
+          "en": "nothing; in de nada: you are welcome"
+        },
+        "example": {
+          "text": "De nada, guarde el ticket y consulte las condiciones para cualquier gestión futura.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ رسید را نگه دارید و برای هر اقدام آینده شرایط را بررسی کنید.",
+            "en": "You are welcome; keep the receipt and check the terms for any future request."
+          }
+        }
+      },
+      {
+        "id": "w084",
+        "text": "guarde",
+        "pronunciation": {
+          "faReading": "گواردِ",
+          "ipa": "/ɡwˈaɾde/"
+        },
+        "meaning": {
+          "fa": "نگه دارید؛ امر رسمی",
+          "en": "keep; formal command"
+        },
+        "example": {
+          "text": "De nada, guarde el ticket y consulte las condiciones para cualquier gestión futura.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ رسید را نگه دارید و برای هر اقدام آینده شرایط را بررسی کنید.",
+            "en": "You are welcome; keep the receipt and check the terms for any future request."
+          }
+        }
+      },
+      {
+        "id": "w085",
+        "text": "consulte",
+        "pronunciation": {
+          "faReading": "کُنسولتِ",
+          "ipa": "/konsˈulte/"
+        },
+        "meaning": {
+          "fa": "مشورت کنید؛ امر رسمی",
+          "en": "consult; formal command"
+        },
+        "example": {
+          "text": "De nada, guarde el ticket y consulte las condiciones para cualquier gestión futura.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ رسید را نگه دارید و برای هر اقدام آینده شرایط را بررسی کنید.",
+            "en": "You are welcome; keep the receipt and check the terms for any future request."
+          }
+        }
+      },
+      {
+        "id": "w086",
+        "text": "cualquier",
+        "pronunciation": {
+          "faReading": "کوالکیِر",
+          "ipa": "/kwalkjˈeɾ/"
+        },
+        "meaning": {
+          "fa": "هر؛ هرگونه",
+          "en": "any"
+        },
+        "example": {
+          "text": "De nada, guarde el ticket y consulte las condiciones para cualquier gestión futura.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ رسید را نگه دارید و برای هر اقدام آینده شرایط را بررسی کنید.",
+            "en": "You are welcome; keep the receipt and check the terms for any future request."
+          }
+        }
+      },
+      {
+        "id": "w087",
+        "text": "gestión",
+        "pronunciation": {
+          "faReading": "خِستیُن",
+          "ipa": "/xestjˈon/"
+        },
+        "meaning": {
+          "fa": "درخواست؛ اقدام",
+          "en": "request; procedure"
+        },
+        "example": {
+          "text": "De nada, guarde el ticket y consulte las condiciones para cualquier gestión futura.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ رسید را نگه دارید و برای هر اقدام آینده شرایط را بررسی کنید.",
+            "en": "You are welcome; keep the receipt and check the terms for any future request."
+          }
+        }
+      },
+      {
+        "id": "w088",
+        "text": "futura",
+        "pronunciation": {
+          "faReading": "فوتورا",
+          "ipa": "/futˈuɾa/"
+        },
+        "meaning": {
+          "fa": "آینده، مؤنث",
+          "en": "future, feminine"
+        },
+        "example": {
+          "text": "De nada, guarde el ticket y consulte las condiciones para cualquier gestión futura.",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ رسید را نگه دارید و برای هر اقدام آینده شرایط را بررسی کنید.",
+            "en": "You are welcome; keep the receipt and check the terms for any future request."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "خواست اولیهٔ بازپرداخت",
+          "en": "An initial refund wish"
+        },
+        "explanation": {
+          "fa": "quisiera درخواست مؤدبانه است؛ در نوبت پنجم مشتری صریحاً نظرش را به تعویض تغییر می‌دهد.",
+          "en": "Quisiera is a polite request; in turn five the customer explicitly changes to an exchange."
+        },
+        "example": {
+          "text": "Quisiera devolver este suéter y recuperar el dinero, lo compré hace unos días.",
+          "translation": {
+            "fa": "می‌خواهم این پلیور را پس بدهم و پول بگیرم؛ چند روز پیش خریدم.",
+            "en": "I would like to return this sweater for a refund; I bought it a few days ago."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: quisiera + infinitivo — می‌خواهم این پلیور را پس بدهم و پول بگیرم",
+          "en": "Pattern: quisiera + infinitivo — I would like to return this sweater for a refund"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "خواست اولیهٔ بازپرداخت",
+              "en": "An initial refund wish"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Quisiera devolver este suéter y recuperar el dinero"
+                },
+                {
+                  "text": "quisiera + infinitivo"
+                },
+                {
+                  "fa": "می‌خواهم این پلیور را پس بدهم و پول بگیرم",
+                  "en": "I would like to return this sweater for a refund"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "استفاده‌نشدنِ گزارش‌شده",
+          "en": "Reported non-use"
+        },
+        "explanation": {
+          "fa": "lo پلیور و he usado گذشتهٔ نقلی اول‌شخص است؛ این اظهار مشتری است و فروشنده هنوز شرایط را بررسی می‌کند.",
+          "en": "Lo is the sweater and he usado first-person present perfect; this is the customer’s statement while terms are checked."
+        },
+        "example": {
+          "text": "Sí, aquí está el ticket, no lo he usado y conserva las etiquetas.",
+          "translation": {
+            "fa": "بله؛ این رسید است؛ استفاده‌اش نکرده‌ام و برچسب‌ها باقی‌اند.",
+            "en": "Yes; here is the receipt; I have not worn it and it still has its tags."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: no lo he + participio — استفاده‌اش نکرده‌ام",
+          "en": "Pattern: no lo he + participio — I have not worn it"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "استفاده‌نشدنِ گزارش‌شده",
+              "en": "Reported non-use"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "no lo he usado"
+                },
+                {
+                  "text": "no lo he + participio"
+                },
+                {
+                  "fa": "استفاده‌اش نکرده‌ام",
+                  "en": "I have not worn it"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "تغییر نظر صریح",
+          "en": "An explicit change of mind"
+        },
+        "explanation": {
+          "fa": "cambiar de idea یعنی تغییر نظر؛ مشتری به‌جای بازپرداخت، رنگ دیگر را ترجیح می‌دهد.",
+          "en": "Cambiar de idea means changing one’s mind; the customer prefers another color instead of money back."
+        },
+        "example": {
+          "text": "He cambiado de idea, si es posible prefiero cambiarlo por otro color en vez de pedir el reembolso.",
+          "translation": {
+            "fa": "نظرم عوض شد؛ اگر ممکن باشد ترجیح می‌دهم به‌جای بازپرداخت رنگ دیگری بگیرم.",
+            "en": "I have changed my mind; if possible I prefer another color instead of a refund."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: he cambiado de idea — نظرم عوض شد",
+          "en": "Pattern: he cambiado de idea — I have changed my mind"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "تغییر نظر صریح",
+              "en": "An explicit change of mind"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "He cambiado de idea"
+                },
+                {
+                  "text": "he cambiado de idea"
+                },
+                {
+                  "fa": "نظرم عوض شد",
+                  "en": "I have changed my mind"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "دامنهٔ پذیرش تعویض",
+          "en": "The scope of exchange acceptance"
+        },
+        "explanation": {
+          "fa": "امکان تعویض برای همین کالا و بررسی همین مورد گفته شده؛ قانون عمومی همهٔ خریدها نیست.",
+          "en": "Exchange eligibility is stated for this checked case, not a universal rule for all purchases."
+        },
+        "example": {
+          "text": "He comprobado que podemos hacer ese cambio en este caso, tenemos beige.",
+          "translation": {
+            "fa": "بررسی کردم که در این مورد آن تعویض ممکن است؛ بژ داریم.",
+            "en": "I checked that we can make that exchange in this case; we have beige."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: en este caso — در این مورد",
+          "en": "Pattern: en este caso — in this case"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "دامنهٔ پذیرش تعویض",
+              "en": "The scope of exchange acceptance"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "en este caso"
+                },
+                {
+                  "text": "en este caso"
+                },
+                {
+                  "fa": "در این مورد",
+                  "en": "in this case"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "بدون اختلاف قیمت",
+          "en": "No price difference"
+        },
+        "explanation": {
+          "fa": "دو رنگ قیمت یکسان دارند؛ نه پول اضافه می‌گیرد نه وجهی برمی‌گرداند، نه اینکه هر بازگشت رایگان است.",
+          "en": "The colors have the same price; no extra charge or money returned here, not a universal free-return rule."
+        },
+        "example": {
+          "text": "Sí, para estos dos artículos el precio es el mismo, no hay diferencia que pagar ni devolver.",
+          "translation": {
+            "fa": "بله؛ برای این دو کالا قیمت یکی است؛ تفاوتی برای پرداخت یا برگرداندن نیست.",
+            "en": "Yes; these two items have the same price; there is no difference to pay or return."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: no hay diferencia que + infinitivo — تفاوتی برای پرداخت یا برگرداندن نیست",
+          "en": "Pattern: no hay diferencia que + infinitivo — there is no difference to pay or return"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بدون اختلاف قیمت",
+              "en": "No price difference"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "no hay diferencia que pagar ni devolver"
+                },
+                {
+                  "text": "no hay diferencia que + infinitivo"
+                },
+                {
+                  "fa": "تفاوتی برای پرداخت یا برگرداندن نیست",
+                  "en": "there is no difference to pay or return"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g06",
+        "title": {
+          "fa": "تعویض انجام‌شده",
+          "en": "A completed exchange"
+        },
+        "explanation": {
+          "fa": "está hecho وضعیت انجام‌شده است؛ تحویل پلیور بژ و رسید جدید صریح آمده و بازپرداخت پولی نشده.",
+          "en": "Está hecho marks completion; beige sweater and new receipt are handed over and no cash refund occurred."
+        },
+        "example": {
+          "text": "El cambio está hecho, aquí tiene el suéter beige y el nuevo ticket.",
+          "translation": {
+            "fa": "تعویض انجام شد؛ بفرمایید پلیور بژ و رسید جدید.",
+            "en": "The exchange is complete; here are the beige sweater and new receipt."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: estar + participio — تعویض انجام شد",
+          "en": "Pattern: estar + participio — The exchange is complete"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "تعویض انجام‌شده",
+              "en": "A completed exchange"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "El cambio está hecho"
+                },
+                {
+                  "text": "estar + participio"
+                },
+                {
+                  "fa": "تعویض انجام شد",
+                  "en": "The exchange is complete"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "Quisiera devolver este suéter y recuperar el dinero",
+        "pronunciation": {
+          "faReading": "کیسیِرا دِبُلبِر اِستِ سوِتِر ای رِکوپِرار اِل دینِرُ",
+          "ipa": "/kisjˈeɾa dˌebolbˈeɾ ˈeste swˈeteɾ i rˌekupeɾˈaɾ el dinˈeɾo/"
+        },
+        "meaning": {
+          "fa": "می‌خواهم این پلیور را پس بدهم و پول بگیرم",
+          "en": "I would like to return this sweater for a refund"
+        },
+        "context": {
+          "fa": "quisiera درخواست مؤدبانه است؛ در نوبت پنجم مشتری صریحاً نظرش را به تعویض تغییر می‌دهد.",
+          "en": "Quisiera is a polite request; in turn five the customer explicitly changes to an exchange."
+        },
+        "example": {
+          "text": "Quisiera devolver este suéter y recuperar el dinero, lo compré hace unos días.",
+          "translation": {
+            "fa": "می‌خواهم این پلیور را پس بدهم و پول بگیرم؛ چند روز پیش خریدم.",
+            "en": "I would like to return this sweater for a refund; I bought it a few days ago."
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "no lo he usado",
+        "pronunciation": {
+          "faReading": "نُ لُ اِ اوسادُ",
+          "ipa": "/nˈo lo ˈe usˈado/"
+        },
+        "meaning": {
+          "fa": "استفاده‌اش نکرده‌ام",
+          "en": "I have not worn it"
+        },
+        "context": {
+          "fa": "lo پلیور و he usado گذشتهٔ نقلی اول‌شخص است؛ این اظهار مشتری است و فروشنده هنوز شرایط را بررسی می‌کند.",
+          "en": "Lo is the sweater and he usado first-person present perfect; this is the customer’s statement while terms are checked."
+        },
+        "example": {
+          "text": "Sí, aquí está el ticket, no lo he usado y conserva las etiquetas.",
+          "translation": {
+            "fa": "بله؛ این رسید است؛ استفاده‌اش نکرده‌ام و برچسب‌ها باقی‌اند.",
+            "en": "Yes; here is the receipt; I have not worn it and it still has its tags."
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "He cambiado de idea",
+        "pronunciation": {
+          "faReading": "اِ کامبیادُ دِ ایدِا",
+          "ipa": "/ˈe kambjˈado de idˈea/"
+        },
+        "meaning": {
+          "fa": "نظرم عوض شد",
+          "en": "I have changed my mind"
+        },
+        "context": {
+          "fa": "cambiar de idea یعنی تغییر نظر؛ مشتری به‌جای بازپرداخت، رنگ دیگر را ترجیح می‌دهد.",
+          "en": "Cambiar de idea means changing one’s mind; the customer prefers another color instead of money back."
+        },
+        "example": {
+          "text": "He cambiado de idea, si es posible prefiero cambiarlo por otro color en vez de pedir el reembolso.",
+          "translation": {
+            "fa": "نظرم عوض شد؛ اگر ممکن باشد ترجیح می‌دهم به‌جای بازپرداخت رنگ دیگری بگیرم.",
+            "en": "I have changed my mind; if possible I prefer another color instead of a refund."
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "en este caso",
+        "pronunciation": {
+          "faReading": "اِن اِستِ کاسُ",
+          "ipa": "/en ˈeste kˈaso/"
+        },
+        "meaning": {
+          "fa": "در این مورد",
+          "en": "in this case"
+        },
+        "context": {
+          "fa": "امکان تعویض برای همین کالا و بررسی همین مورد گفته شده؛ قانون عمومی همهٔ خریدها نیست.",
+          "en": "Exchange eligibility is stated for this checked case, not a universal rule for all purchases."
+        },
+        "example": {
+          "text": "He comprobado que podemos hacer ese cambio en este caso, tenemos beige.",
+          "translation": {
+            "fa": "بررسی کردم که در این مورد آن تعویض ممکن است؛ بژ داریم.",
+            "en": "I checked that we can make that exchange in this case; we have beige."
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "no hay diferencia que pagar ni devolver",
+        "pronunciation": {
+          "faReading": "نُ اَی دیفِرِنسیا کِ پاگار نی دِبُلبِر",
+          "ipa": "/nˈo ˈai dˌifeɾˈensja ke paɡˈaɾ nˈi dˌebolbˈeɾ/"
+        },
+        "meaning": {
+          "fa": "تفاوتی برای پرداخت یا برگرداندن نیست",
+          "en": "there is no difference to pay or return"
+        },
+        "context": {
+          "fa": "دو رنگ قیمت یکسان دارند؛ نه پول اضافه می‌گیرد نه وجهی برمی‌گرداند، نه اینکه هر بازگشت رایگان است.",
+          "en": "The colors have the same price; no extra charge or money returned here, not a universal free-return rule."
+        },
+        "example": {
+          "text": "Sí, para estos dos artículos el precio es el mismo, no hay diferencia que pagar ni devolver.",
+          "translation": {
+            "fa": "بله؛ برای این دو کالا قیمت یکی است؛ تفاوتی برای پرداخت یا برگرداندن نیست.",
+            "en": "Yes; these two items have the same price; there is no difference to pay or return."
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "El cambio está hecho",
+        "pronunciation": {
+          "faReading": "اِل کامبیُ اِستا اِچُ",
+          "ipa": "/el kˈambjo estˈa ˈetʃo/"
+        },
+        "meaning": {
+          "fa": "تعویض انجام شد",
+          "en": "The exchange is complete"
+        },
+        "context": {
+          "fa": "está hecho وضعیت انجام‌شده است؛ تحویل پلیور بژ و رسید جدید صریح آمده و بازپرداخت پولی نشده.",
+          "en": "Está hecho marks completion; beige sweater and new receipt are handed over and no cash refund occurred."
+        },
+        "example": {
+          "text": "El cambio está hecho, aquí tiene el suéter beige y el nuevo ticket.",
+          "translation": {
+            "fa": "تعویض انجام شد؛ بفرمایید پلیور بژ و رسید جدید.",
+            "en": "The exchange is complete; here are the beige sweater and new receipt."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "درخواست نیلوفر چگونه تغییر می‌کند؟",
+          "en": "How does Niloufar’s request change?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "از بازپرداخت به تعویض رنگ",
+              "en": "From refund to color exchange"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "از تعویض به خرید کفش",
+              "en": "From exchange to shoes"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "هیچ تغییری ندارد",
+              "en": "No change"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "he cambiado de idea تغییر نظر را صریح می‌کند.",
+          "en": "He cambiado de idea explicitly changes the request."
+        },
+        "evidenceTurnIds": [
+          "t01",
+          "t05"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "چه مدارک و وضعی گزارش می‌شود؟",
+          "en": "What evidence and condition are reported?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "بدون رسید و استفاده‌شده",
+              "en": "No receipt and worn"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "گزارش خرابی قطعی کارخانه",
+              "en": "Confirmed factory defect"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "رسید، برچسب و استفاده‌نشدن",
+              "en": "Receipt, tags and non-use"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "اظهار مشتری است و فروشنده شرایط همان کالا را بررسی می‌کند.",
+          "en": "This is the customer’s account and the seller checks item-specific terms."
+        },
+        "evidenceTurnIds": [
+          "t02",
+          "t03"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "کدام رنگ انتخاب می‌شود؟",
+          "en": "What color is selected?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "مشکی",
+              "en": "Black"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "بژ",
+              "en": "Beige"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "آبی",
+              "en": "Blue"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "beige رنگ موجود و پسندیده است.",
+          "en": "Beige is the available preferred color."
+        },
+        "evidenceTurnIds": [
+          "t06",
+          "t07"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "اختلاف قیمت چه می‌شود؟",
+          "en": "What happens to the price difference?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "صفر؛ نه پرداخت اضافه و نه وجه برگشتی",
+              "en": "Zero; no extra payment or money returned"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "همیشه ده واحد برمی‌گردد",
+              "en": "Always ten units returned"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "قیمت دو برابر است",
+              "en": "Price doubles"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "para estos dos artículos قیمت یکسان را به همین مورد محدود می‌کند.",
+          "en": "Para estos dos artículos limits equal pricing to this case."
+        },
+        "evidenceTurnIds": [
+          "t08"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "نتیجهٔ واقعی چیست؟",
+          "en": "What is the actual outcome?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "بازپرداخت پول کامل",
+              "en": "Full cash refund"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "فقط درخواست بدون نتیجه",
+              "en": "Only a request, no outcome"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "تعویض کامل با پلیور بژ و رسید جدید، بدون بازپرداخت پول",
+              "en": "Completed exchange with beige sweater and new receipt, no cash refund"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "está hecho و no he recibido un reembolso نتیجه را روشن می‌کنند.",
+          "en": "Está hecho and no he recibido un reembolso establish the outcome."
+        },
+        "evidenceTurnIds": [
+          "t10",
+          "t11"
+        ]
+      }
+    ]
+  }
+}
