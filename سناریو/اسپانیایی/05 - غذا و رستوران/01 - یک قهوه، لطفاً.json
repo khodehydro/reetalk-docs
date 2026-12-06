@@ -1,0 +1,2191 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "es-t05-s01",
+  "categoryId": "food-and-restaurants",
+  "targetLanguage": "es",
+  "locale": "es-419",
+  "level": "A1",
+  "title": {
+    "fa": "یک قهوه، لطفاً",
+    "en": "A Coffee, Please"
+  },
+  "objective": {
+    "fa": "قهوه و افزودنی‌ها را مؤدبانه سفارش بده و زمان رفتن را از تحویل آینده جدا کن.",
+    "en": "Order coffee and additions politely and distinguish departure time from future delivery."
+  },
+  "speakers": [
+    {
+      "id": "waiter",
+      "name": "Waiter",
+      "gender": "man"
+    },
+    {
+      "id": "customer",
+      "name": "Customer",
+      "gender": "woman"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "waiter",
+      "text": "Buenos días, ¿qué desea tomar?",
+      "translation": {
+        "fa": "صبح بخیر؛ چه میل دارید؟",
+        "en": "Good morning; what would you like to drink?"
+      },
+      "tokens": [
+        {
+          "surface": "Buenos",
+          "gloss": {
+            "fa": "خوب، مذکر جمع؛ در سلام صبح",
+            "en": "good, masculine plural, in greeting"
+          }
+        },
+        {
+          "surface": "días,",
+          "gloss": {
+            "fa": "روزها؛ در buenos días: صبح بخیر",
+            "en": "days; in buenos días: morning greeting"
+          }
+        },
+        {
+          "surface": "¿qué",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "desea",
+          "gloss": {
+            "fa": "میل دارید؛ رسمی",
+            "en": "you would like; formal"
+          }
+        },
+        {
+          "surface": "tomar?",
+          "gloss": {
+            "fa": "نوشیدن؛ گرفتن",
+            "en": "to have a drink; to take"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "customer",
+      "text": "Una taza de café, por favor, con leche y sin azúcar.",
+      "translation": {
+        "fa": "یک فنجان قهوه لطفاً، با شیر و بدون شکر.",
+        "en": "A cup of coffee, please, with milk and no sugar."
+      },
+      "tokens": [
+        {
+          "surface": "Una",
+          "gloss": {
+            "fa": "یک، مؤنث",
+            "en": "a; one, feminine"
+          }
+        },
+        {
+          "surface": "taza",
+          "gloss": {
+            "fa": "فنجان",
+            "en": "cup"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "café,",
+          "gloss": {
+            "fa": "قهوه",
+            "en": "coffee"
+          }
+        },
+        {
+          "surface": "por",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "favor,",
+          "gloss": {
+            "fa": "لطف؛ در por favor: لطفاً",
+            "en": "favor; in por favor: please"
+          }
+        },
+        {
+          "surface": "con",
+          "gloss": {
+            "fa": "با",
+            "en": "with"
+          }
+        },
+        {
+          "surface": "leche",
+          "gloss": {
+            "fa": "شیر",
+            "en": "milk"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "sin",
+          "gloss": {
+            "fa": "بدون",
+            "en": "without"
+          }
+        },
+        {
+          "surface": "azúcar.",
+          "gloss": {
+            "fa": "شکر",
+            "en": "sugar"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "waiter",
+      "text": "Claro, ¿prefiere la leche caliente o fría?",
+      "translation": {
+        "fa": "البته؛ شیر را گرم ترجیح می‌دهید یا سرد؟",
+        "en": "Of course; do you prefer the milk hot or cold?"
+      },
+      "tokens": [
+        {
+          "surface": "Claro,",
+          "gloss": {
+            "fa": "البته",
+            "en": "of course"
+          }
+        },
+        {
+          "surface": "¿prefiere",
+          "gloss": {
+            "fa": "ترجیح می‌دهید؛ رسمی",
+            "en": "you prefer; formal"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "leche",
+          "gloss": {
+            "fa": "شیر",
+            "en": "milk"
+          }
+        },
+        {
+          "surface": "caliente",
+          "gloss": {
+            "fa": "گرم",
+            "en": "hot"
+          }
+        },
+        {
+          "surface": "o",
+          "gloss": {
+            "fa": "یا",
+            "en": "or"
+          }
+        },
+        {
+          "surface": "fría?",
+          "gloss": {
+            "fa": "سرد؛ مؤنث",
+            "en": "cold; feminine"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "customer",
+      "text": "Con leche caliente, ¿y podría traer la cuenta con el café?",
+      "translation": {
+        "fa": "با شیر گرم؛ می‌شود صورت‌حساب را هم با قهوه بیاورید؟",
+        "en": "With hot milk; and could you bring the bill with the coffee?"
+      },
+      "tokens": [
+        {
+          "surface": "Con",
+          "gloss": {
+            "fa": "با",
+            "en": "with"
+          }
+        },
+        {
+          "surface": "leche",
+          "gloss": {
+            "fa": "شیر",
+            "en": "milk"
+          }
+        },
+        {
+          "surface": "caliente,",
+          "gloss": {
+            "fa": "گرم",
+            "en": "hot"
+          }
+        },
+        {
+          "surface": "¿y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "podría",
+          "gloss": {
+            "fa": "می‌توانید؛ می‌تواند، مؤدبانه",
+            "en": "could you; could, polite"
+          }
+        },
+        {
+          "surface": "traer",
+          "gloss": {
+            "fa": "آوردن",
+            "en": "to bring"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "cuenta",
+          "gloss": {
+            "fa": "صورت‌حساب",
+            "en": "bill"
+          }
+        },
+        {
+          "surface": "con",
+          "gloss": {
+            "fa": "با",
+            "en": "with"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "café?",
+          "gloss": {
+            "fa": "قهوه",
+            "en": "coffee"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "waiter",
+      "text": "Por supuesto, el café estará listo en un momento.",
+      "translation": {
+        "fa": "حتماً؛ قهوه تا لحظه‌ای دیگر آماده می‌شود.",
+        "en": "Of course; the coffee will be ready in a moment."
+      },
+      "tokens": [
+        {
+          "surface": "Por",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "supuesto,",
+          "gloss": {
+            "fa": "در por supuesto: حتماً",
+            "en": "in por supuesto: of course"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "café",
+          "gloss": {
+            "fa": "قهوه",
+            "en": "coffee"
+          }
+        },
+        {
+          "surface": "estará",
+          "gloss": {
+            "fa": "آماده خواهد بود؛ اینجا با listo/lista",
+            "en": "will be; here with listo/lista"
+          }
+        },
+        {
+          "surface": "listo",
+          "gloss": {
+            "fa": "آماده",
+            "en": "ready"
+          }
+        },
+        {
+          "surface": "en",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "un",
+          "gloss": {
+            "fa": "یک، مذکر",
+            "en": "a; one, masculine"
+          }
+        },
+        {
+          "surface": "momento.",
+          "gloss": {
+            "fa": "لحظه",
+            "en": "moment"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "customer",
+      "text": "Gracias, tengo que irme en unos diez minutos.",
+      "translation": {
+        "fa": "ممنون؛ حدود ده دقیقهٔ دیگر باید بروم.",
+        "en": "Thank you; I have to leave in about ten minutes."
+      },
+      "tokens": [
+        {
+          "surface": "Gracias,",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        },
+        {
+          "surface": "tengo",
+          "gloss": {
+            "fa": "دارم",
+            "en": "I have"
+          }
+        },
+        {
+          "surface": "que",
+          "gloss": {
+            "fa": "که؛ پیوند یا ضمیر موصولی",
+            "en": "that; conjunction or relative pronoun"
+          }
+        },
+        {
+          "surface": "irme",
+          "gloss": {
+            "fa": "رفتن خودم",
+            "en": "to leave; first-person pronominal infinitive"
+          }
+        },
+        {
+          "surface": "en",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "unos",
+          "gloss": {
+            "fa": "حدود؛ با عدد مذکر",
+            "en": "about; with masculine number"
+          }
+        },
+        {
+          "surface": "diez",
+          "gloss": {
+            "fa": "ده",
+            "en": "ten"
+          }
+        },
+        {
+          "surface": "minutos.",
+          "gloss": {
+            "fa": "دقیقه‌ها؛ دقیقه",
+            "en": "minutes"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "waiter",
+      "text": "No hay problema, traeré todo junto.",
+      "translation": {
+        "fa": "مشکلی نیست؛ همه را با هم می‌آورم.",
+        "en": "No problem; I will bring everything together."
+      },
+      "tokens": [
+        {
+          "surface": "No",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "hay",
+          "gloss": {
+            "fa": "وجود دارد",
+            "en": "there is; there are"
+          }
+        },
+        {
+          "surface": "problema,",
+          "gloss": {
+            "fa": "مشکل",
+            "en": "problem"
+          }
+        },
+        {
+          "surface": "traeré",
+          "gloss": {
+            "fa": "خواهم آورد",
+            "en": "I will bring"
+          }
+        },
+        {
+          "surface": "todo",
+          "gloss": {
+            "fa": "همه‌چیز؛ تمام",
+            "en": "everything; all"
+          }
+        },
+        {
+          "surface": "junto.",
+          "gloss": {
+            "fa": "با هم",
+            "en": "together"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "customer",
+      "text": "Es perfecto, gracias por su ayuda.",
+      "translation": {
+        "fa": "عالی است؛ از کمکتان ممنونم.",
+        "en": "That is perfect; thank you for your help."
+      },
+      "tokens": [
+        {
+          "surface": "Es",
+          "gloss": {
+            "fa": "است",
+            "en": "is"
+          }
+        },
+        {
+          "surface": "perfecto,",
+          "gloss": {
+            "fa": "عالی",
+            "en": "perfect"
+          }
+        },
+        {
+          "surface": "gracias",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        },
+        {
+          "surface": "por",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "su",
+          "gloss": {
+            "fa": "شما؛ ملکی رسمی مفرد یا جمع",
+            "en": "your; formal singular or plural"
+          }
+        },
+        {
+          "surface": "ayuda.",
+          "gloss": {
+            "fa": "کمک",
+            "en": "help"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "buenos",
+        "pronunciation": {
+          "faReading": "بوِنُس",
+          "ipa": "/bwˈenos/"
+        },
+        "meaning": {
+          "fa": "خوب، مذکر جمع؛ در سلام صبح",
+          "en": "good, masculine plural, in greeting"
+        },
+        "example": {
+          "text": "Buenos días, ¿qué desea tomar?",
+          "translation": {
+            "fa": "صبح بخیر؛ چه میل دارید؟",
+            "en": "Good morning; what would you like to drink?"
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "días",
+        "pronunciation": {
+          "faReading": "دیاس",
+          "ipa": "/dˈias/"
+        },
+        "meaning": {
+          "fa": "روزها؛ در buenos días: صبح بخیر",
+          "en": "days; in buenos días: morning greeting"
+        },
+        "example": {
+          "text": "Buenos días, ¿qué desea tomar?",
+          "translation": {
+            "fa": "صبح بخیر؛ چه میل دارید؟",
+            "en": "Good morning; what would you like to drink?"
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "qué",
+        "pronunciation": {
+          "faReading": "کِ",
+          "ipa": "/kˈe/"
+        },
+        "meaning": {
+          "fa": "چه",
+          "en": "what"
+        },
+        "example": {
+          "text": "Buenos días, ¿qué desea tomar?",
+          "translation": {
+            "fa": "صبح بخیر؛ چه میل دارید؟",
+            "en": "Good morning; what would you like to drink?"
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "desea",
+        "pronunciation": {
+          "faReading": "دِسِا",
+          "ipa": "/desˈea/"
+        },
+        "meaning": {
+          "fa": "میل دارید؛ رسمی",
+          "en": "you would like; formal"
+        },
+        "example": {
+          "text": "Buenos días, ¿qué desea tomar?",
+          "translation": {
+            "fa": "صبح بخیر؛ چه میل دارید؟",
+            "en": "Good morning; what would you like to drink?"
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "tomar",
+        "pronunciation": {
+          "faReading": "تُمار",
+          "ipa": "/tomˈaɾ/"
+        },
+        "meaning": {
+          "fa": "نوشیدن؛ گرفتن",
+          "en": "to have a drink; to take"
+        },
+        "example": {
+          "text": "Buenos días, ¿qué desea tomar?",
+          "translation": {
+            "fa": "صبح بخیر؛ چه میل دارید؟",
+            "en": "Good morning; what would you like to drink?"
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "una",
+        "pronunciation": {
+          "faReading": "اونا",
+          "ipa": "/ˈuna/"
+        },
+        "meaning": {
+          "fa": "یک، مؤنث",
+          "en": "a; one, feminine"
+        },
+        "example": {
+          "text": "Una taza de café, por favor, con leche y sin azúcar.",
+          "translation": {
+            "fa": "یک فنجان قهوه لطفاً، با شیر و بدون شکر.",
+            "en": "A cup of coffee, please, with milk and no sugar."
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "taza",
+        "pronunciation": {
+          "faReading": "تاسا",
+          "ipa": "/tˈasa/"
+        },
+        "meaning": {
+          "fa": "فنجان",
+          "en": "cup"
+        },
+        "example": {
+          "text": "Una taza de café, por favor, con leche y sin azúcar.",
+          "translation": {
+            "fa": "یک فنجان قهوه لطفاً، با شیر و بدون شکر.",
+            "en": "A cup of coffee, please, with milk and no sugar."
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "de",
+        "pronunciation": {
+          "faReading": "دِ",
+          "ipa": "/dˈe/"
+        },
+        "meaning": {
+          "fa": "از؛ متعلق به",
+          "en": "from; of"
+        },
+        "example": {
+          "text": "Una taza de café, por favor, con leche y sin azúcar.",
+          "translation": {
+            "fa": "یک فنجان قهوه لطفاً، با شیر و بدون شکر.",
+            "en": "A cup of coffee, please, with milk and no sugar."
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "café",
+        "pronunciation": {
+          "faReading": "کافِ",
+          "ipa": "/kafˈe/"
+        },
+        "meaning": {
+          "fa": "قهوه",
+          "en": "coffee"
+        },
+        "example": {
+          "text": "Una taza de café, por favor, con leche y sin azúcar.",
+          "translation": {
+            "fa": "یک فنجان قهوه لطفاً، با شیر و بدون شکر.",
+            "en": "A cup of coffee, please, with milk and no sugar."
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "por",
+        "pronunciation": {
+          "faReading": "پُر",
+          "ipa": "/pˈoɾ/"
+        },
+        "meaning": {
+          "fa": "برای؛ به‌خاطر",
+          "en": "for; because of"
+        },
+        "example": {
+          "text": "Una taza de café, por favor, con leche y sin azúcar.",
+          "translation": {
+            "fa": "یک فنجان قهوه لطفاً، با شیر و بدون شکر.",
+            "en": "A cup of coffee, please, with milk and no sugar."
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "favor",
+        "pronunciation": {
+          "faReading": "فابُر",
+          "ipa": "/fabˈoɾ/"
+        },
+        "meaning": {
+          "fa": "لطف؛ در por favor: لطفاً",
+          "en": "favor; in por favor: please"
+        },
+        "example": {
+          "text": "Una taza de café, por favor, con leche y sin azúcar.",
+          "translation": {
+            "fa": "یک فنجان قهوه لطفاً، با شیر و بدون شکر.",
+            "en": "A cup of coffee, please, with milk and no sugar."
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "con",
+        "pronunciation": {
+          "faReading": "کُن",
+          "ipa": "/kˈon/"
+        },
+        "meaning": {
+          "fa": "با",
+          "en": "with"
+        },
+        "example": {
+          "text": "Una taza de café, por favor, con leche y sin azúcar.",
+          "translation": {
+            "fa": "یک فنجان قهوه لطفاً، با شیر و بدون شکر.",
+            "en": "A cup of coffee, please, with milk and no sugar."
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "leche",
+        "pronunciation": {
+          "faReading": "لِچِ",
+          "ipa": "/lˈetʃe/"
+        },
+        "meaning": {
+          "fa": "شیر",
+          "en": "milk"
+        },
+        "example": {
+          "text": "Una taza de café, por favor, con leche y sin azúcar.",
+          "translation": {
+            "fa": "یک فنجان قهوه لطفاً، با شیر و بدون شکر.",
+            "en": "A cup of coffee, please, with milk and no sugar."
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "y",
+        "pronunciation": {
+          "faReading": "ای",
+          "ipa": "/ˈi/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "and"
+        },
+        "example": {
+          "text": "Una taza de café, por favor, con leche y sin azúcar.",
+          "translation": {
+            "fa": "یک فنجان قهوه لطفاً، با شیر و بدون شکر.",
+            "en": "A cup of coffee, please, with milk and no sugar."
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "sin",
+        "pronunciation": {
+          "faReading": "سین",
+          "ipa": "/sˈin/"
+        },
+        "meaning": {
+          "fa": "بدون",
+          "en": "without"
+        },
+        "example": {
+          "text": "Una taza de café, por favor, con leche y sin azúcar.",
+          "translation": {
+            "fa": "یک فنجان قهوه لطفاً، با شیر و بدون شکر.",
+            "en": "A cup of coffee, please, with milk and no sugar."
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "azúcar",
+        "pronunciation": {
+          "faReading": "اَسوکار",
+          "ipa": "/asˈukaɾ/"
+        },
+        "meaning": {
+          "fa": "شکر",
+          "en": "sugar"
+        },
+        "example": {
+          "text": "Una taza de café, por favor, con leche y sin azúcar.",
+          "translation": {
+            "fa": "یک فنجان قهوه لطفاً، با شیر و بدون شکر.",
+            "en": "A cup of coffee, please, with milk and no sugar."
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "claro",
+        "pronunciation": {
+          "faReading": "کلارُ",
+          "ipa": "/klˈaɾo/"
+        },
+        "meaning": {
+          "fa": "البته",
+          "en": "of course"
+        },
+        "example": {
+          "text": "Claro, ¿prefiere la leche caliente o fría?",
+          "translation": {
+            "fa": "البته؛ شیر را گرم ترجیح می‌دهید یا سرد؟",
+            "en": "Of course; do you prefer the milk hot or cold?"
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "prefiere",
+        "pronunciation": {
+          "faReading": "پرِفیِرِ",
+          "ipa": "/pɾefjˈeɾe/"
+        },
+        "meaning": {
+          "fa": "ترجیح می‌دهید؛ رسمی",
+          "en": "you prefer; formal"
+        },
+        "example": {
+          "text": "Claro, ¿prefiere la leche caliente o fría?",
+          "translation": {
+            "fa": "البته؛ شیر را گرم ترجیح می‌دهید یا سرد؟",
+            "en": "Of course; do you prefer the milk hot or cold?"
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "la",
+        "pronunciation": {
+          "faReading": "لا",
+          "ipa": "/lˈa/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مؤنث مفرد",
+          "en": "the, feminine singular"
+        },
+        "example": {
+          "text": "Claro, ¿prefiere la leche caliente o fría?",
+          "translation": {
+            "fa": "البته؛ شیر را گرم ترجیح می‌دهید یا سرد؟",
+            "en": "Of course; do you prefer the milk hot or cold?"
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "caliente",
+        "pronunciation": {
+          "faReading": "کالیِنتِ",
+          "ipa": "/kaljˈente/"
+        },
+        "meaning": {
+          "fa": "گرم",
+          "en": "hot"
+        },
+        "example": {
+          "text": "Claro, ¿prefiere la leche caliente o fría?",
+          "translation": {
+            "fa": "البته؛ شیر را گرم ترجیح می‌دهید یا سرد؟",
+            "en": "Of course; do you prefer the milk hot or cold?"
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "o",
+        "pronunciation": {
+          "faReading": "اُ",
+          "ipa": "/ˈo/"
+        },
+        "meaning": {
+          "fa": "یا",
+          "en": "or"
+        },
+        "example": {
+          "text": "Claro, ¿prefiere la leche caliente o fría?",
+          "translation": {
+            "fa": "البته؛ شیر را گرم ترجیح می‌دهید یا سرد؟",
+            "en": "Of course; do you prefer the milk hot or cold?"
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "fría",
+        "pronunciation": {
+          "faReading": "فریا",
+          "ipa": "/fɾˈia/"
+        },
+        "meaning": {
+          "fa": "سرد؛ مؤنث",
+          "en": "cold; feminine"
+        },
+        "example": {
+          "text": "Claro, ¿prefiere la leche caliente o fría?",
+          "translation": {
+            "fa": "البته؛ شیر را گرم ترجیح می‌دهید یا سرد؟",
+            "en": "Of course; do you prefer the milk hot or cold?"
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "podría",
+        "pronunciation": {
+          "faReading": "پُدریا",
+          "ipa": "/podɾˈia/"
+        },
+        "meaning": {
+          "fa": "می‌توانید؛ می‌تواند، مؤدبانه",
+          "en": "could you; could, polite"
+        },
+        "example": {
+          "text": "Con leche caliente, ¿y podría traer la cuenta con el café?",
+          "translation": {
+            "fa": "با شیر گرم؛ می‌شود صورت‌حساب را هم با قهوه بیاورید؟",
+            "en": "With hot milk; and could you bring the bill with the coffee?"
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "traer",
+        "pronunciation": {
+          "faReading": "تراِر",
+          "ipa": "/tɾaˈeɾ/"
+        },
+        "meaning": {
+          "fa": "آوردن",
+          "en": "to bring"
+        },
+        "example": {
+          "text": "Con leche caliente, ¿y podría traer la cuenta con el café?",
+          "translation": {
+            "fa": "با شیر گرم؛ می‌شود صورت‌حساب را هم با قهوه بیاورید؟",
+            "en": "With hot milk; and could you bring the bill with the coffee?"
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "cuenta",
+        "pronunciation": {
+          "faReading": "کوِنتا",
+          "ipa": "/kwˈenta/"
+        },
+        "meaning": {
+          "fa": "صورت‌حساب",
+          "en": "bill"
+        },
+        "example": {
+          "text": "Con leche caliente, ¿y podría traer la cuenta con el café?",
+          "translation": {
+            "fa": "با شیر گرم؛ می‌شود صورت‌حساب را هم با قهوه بیاورید؟",
+            "en": "With hot milk; and could you bring the bill with the coffee?"
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "el",
+        "pronunciation": {
+          "faReading": "اِل",
+          "ipa": "/ˈel/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مذکر مفرد",
+          "en": "the, masculine singular"
+        },
+        "example": {
+          "text": "Con leche caliente, ¿y podría traer la cuenta con el café?",
+          "translation": {
+            "fa": "با شیر گرم؛ می‌شود صورت‌حساب را هم با قهوه بیاورید؟",
+            "en": "With hot milk; and could you bring the bill with the coffee?"
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "supuesto",
+        "pronunciation": {
+          "faReading": "سوپوِستُ",
+          "ipa": "/supwˈesto/"
+        },
+        "meaning": {
+          "fa": "در por supuesto: حتماً",
+          "en": "in por supuesto: of course"
+        },
+        "example": {
+          "text": "Por supuesto, el café estará listo en un momento.",
+          "translation": {
+            "fa": "حتماً؛ قهوه تا لحظه‌ای دیگر آماده می‌شود.",
+            "en": "Of course; the coffee will be ready in a moment."
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "estará",
+        "pronunciation": {
+          "faReading": "اِستارا",
+          "ipa": "/ˌestaɾˈa/"
+        },
+        "meaning": {
+          "fa": "آماده خواهد بود؛ اینجا با listo/lista",
+          "en": "will be; here with listo/lista"
+        },
+        "example": {
+          "text": "Por supuesto, el café estará listo en un momento.",
+          "translation": {
+            "fa": "حتماً؛ قهوه تا لحظه‌ای دیگر آماده می‌شود.",
+            "en": "Of course; the coffee will be ready in a moment."
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "listo",
+        "pronunciation": {
+          "faReading": "لیستُ",
+          "ipa": "/lˈisto/"
+        },
+        "meaning": {
+          "fa": "آماده",
+          "en": "ready"
+        },
+        "example": {
+          "text": "Por supuesto, el café estará listo en un momento.",
+          "translation": {
+            "fa": "حتماً؛ قهوه تا لحظه‌ای دیگر آماده می‌شود.",
+            "en": "Of course; the coffee will be ready in a moment."
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "en",
+        "pronunciation": {
+          "faReading": "اِن",
+          "ipa": "/ˈen/"
+        },
+        "meaning": {
+          "fa": "در",
+          "en": "in"
+        },
+        "example": {
+          "text": "Por supuesto, el café estará listo en un momento.",
+          "translation": {
+            "fa": "حتماً؛ قهوه تا لحظه‌ای دیگر آماده می‌شود.",
+            "en": "Of course; the coffee will be ready in a moment."
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "un",
+        "pronunciation": {
+          "faReading": "اون",
+          "ipa": "/ˈun/"
+        },
+        "meaning": {
+          "fa": "یک، مذکر",
+          "en": "a; one, masculine"
+        },
+        "example": {
+          "text": "Por supuesto, el café estará listo en un momento.",
+          "translation": {
+            "fa": "حتماً؛ قهوه تا لحظه‌ای دیگر آماده می‌شود.",
+            "en": "Of course; the coffee will be ready in a moment."
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "momento",
+        "pronunciation": {
+          "faReading": "مُمِنتُ",
+          "ipa": "/momˈento/"
+        },
+        "meaning": {
+          "fa": "لحظه",
+          "en": "moment"
+        },
+        "example": {
+          "text": "Por supuesto, el café estará listo en un momento.",
+          "translation": {
+            "fa": "حتماً؛ قهوه تا لحظه‌ای دیگر آماده می‌شود.",
+            "en": "Of course; the coffee will be ready in a moment."
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "gracias",
+        "pronunciation": {
+          "faReading": "گراسیاس",
+          "ipa": "/ɡɾˈasjas/"
+        },
+        "meaning": {
+          "fa": "ممنون",
+          "en": "thanks"
+        },
+        "example": {
+          "text": "Gracias, tengo que irme en unos diez minutos.",
+          "translation": {
+            "fa": "ممنون؛ حدود ده دقیقهٔ دیگر باید بروم.",
+            "en": "Thank you; I have to leave in about ten minutes."
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "tengo",
+        "pronunciation": {
+          "faReading": "تِنگُ",
+          "ipa": "/tˈeŋɡo/"
+        },
+        "meaning": {
+          "fa": "دارم",
+          "en": "I have"
+        },
+        "example": {
+          "text": "Gracias, tengo que irme en unos diez minutos.",
+          "translation": {
+            "fa": "ممنون؛ حدود ده دقیقهٔ دیگر باید بروم.",
+            "en": "Thank you; I have to leave in about ten minutes."
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "que",
+        "pronunciation": {
+          "faReading": "کِ",
+          "ipa": "/kˈe/"
+        },
+        "meaning": {
+          "fa": "که؛ پیوند یا ضمیر موصولی",
+          "en": "that; conjunction or relative pronoun"
+        },
+        "example": {
+          "text": "Gracias, tengo que irme en unos diez minutos.",
+          "translation": {
+            "fa": "ممنون؛ حدود ده دقیقهٔ دیگر باید بروم.",
+            "en": "Thank you; I have to leave in about ten minutes."
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "irme",
+        "pronunciation": {
+          "faReading": "ایرمِ",
+          "ipa": "/ˈiɾme/"
+        },
+        "meaning": {
+          "fa": "رفتن خودم",
+          "en": "to leave; first-person pronominal infinitive"
+        },
+        "example": {
+          "text": "Gracias, tengo que irme en unos diez minutos.",
+          "translation": {
+            "fa": "ممنون؛ حدود ده دقیقهٔ دیگر باید بروم.",
+            "en": "Thank you; I have to leave in about ten minutes."
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "unos",
+        "pronunciation": {
+          "faReading": "اونُس",
+          "ipa": "/ˈunos/"
+        },
+        "meaning": {
+          "fa": "حدود؛ با عدد مذکر",
+          "en": "about; with masculine number"
+        },
+        "example": {
+          "text": "Gracias, tengo que irme en unos diez minutos.",
+          "translation": {
+            "fa": "ممنون؛ حدود ده دقیقهٔ دیگر باید بروم.",
+            "en": "Thank you; I have to leave in about ten minutes."
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "diez",
+        "pronunciation": {
+          "faReading": "دیِس",
+          "ipa": "/djˈes/"
+        },
+        "meaning": {
+          "fa": "ده",
+          "en": "ten"
+        },
+        "example": {
+          "text": "Gracias, tengo que irme en unos diez minutos.",
+          "translation": {
+            "fa": "ممنون؛ حدود ده دقیقهٔ دیگر باید بروم.",
+            "en": "Thank you; I have to leave in about ten minutes."
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "minutos",
+        "pronunciation": {
+          "faReading": "مینوتُس",
+          "ipa": "/minˈutos/"
+        },
+        "meaning": {
+          "fa": "دقیقه‌ها؛ دقیقه",
+          "en": "minutes"
+        },
+        "example": {
+          "text": "Gracias, tengo que irme en unos diez minutos.",
+          "translation": {
+            "fa": "ممنون؛ حدود ده دقیقهٔ دیگر باید بروم.",
+            "en": "Thank you; I have to leave in about ten minutes."
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "no",
+        "pronunciation": {
+          "faReading": "نُ",
+          "ipa": "/nˈo/"
+        },
+        "meaning": {
+          "fa": "نه؛ منفی‌ساز",
+          "en": "no; not"
+        },
+        "example": {
+          "text": "No hay problema, traeré todo junto.",
+          "translation": {
+            "fa": "مشکلی نیست؛ همه را با هم می‌آورم.",
+            "en": "No problem; I will bring everything together."
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "hay",
+        "pronunciation": {
+          "faReading": "اَی",
+          "ipa": "/ˈai/"
+        },
+        "meaning": {
+          "fa": "وجود دارد",
+          "en": "there is; there are"
+        },
+        "example": {
+          "text": "No hay problema, traeré todo junto.",
+          "translation": {
+            "fa": "مشکلی نیست؛ همه را با هم می‌آورم.",
+            "en": "No problem; I will bring everything together."
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "problema",
+        "pronunciation": {
+          "faReading": "پرُبلِما",
+          "ipa": "/pɾoblˈema/"
+        },
+        "meaning": {
+          "fa": "مشکل",
+          "en": "problem"
+        },
+        "example": {
+          "text": "No hay problema, traeré todo junto.",
+          "translation": {
+            "fa": "مشکلی نیست؛ همه را با هم می‌آورم.",
+            "en": "No problem; I will bring everything together."
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "traeré",
+        "pronunciation": {
+          "faReading": "تراِرِ",
+          "ipa": "/tɾˌaeɾˈe/"
+        },
+        "meaning": {
+          "fa": "خواهم آورد",
+          "en": "I will bring"
+        },
+        "example": {
+          "text": "No hay problema, traeré todo junto.",
+          "translation": {
+            "fa": "مشکلی نیست؛ همه را با هم می‌آورم.",
+            "en": "No problem; I will bring everything together."
+          }
+        }
+      },
+      {
+        "id": "w044",
+        "text": "todo",
+        "pronunciation": {
+          "faReading": "تُدُ",
+          "ipa": "/tˈodo/"
+        },
+        "meaning": {
+          "fa": "همه‌چیز؛ تمام",
+          "en": "everything; all"
+        },
+        "example": {
+          "text": "No hay problema, traeré todo junto.",
+          "translation": {
+            "fa": "مشکلی نیست؛ همه را با هم می‌آورم.",
+            "en": "No problem; I will bring everything together."
+          }
+        }
+      },
+      {
+        "id": "w045",
+        "text": "junto",
+        "pronunciation": {
+          "faReading": "خونتُ",
+          "ipa": "/xˈunto/"
+        },
+        "meaning": {
+          "fa": "با هم",
+          "en": "together"
+        },
+        "example": {
+          "text": "No hay problema, traeré todo junto.",
+          "translation": {
+            "fa": "مشکلی نیست؛ همه را با هم می‌آورم.",
+            "en": "No problem; I will bring everything together."
+          }
+        }
+      },
+      {
+        "id": "w046",
+        "text": "es",
+        "pronunciation": {
+          "faReading": "اِس",
+          "ipa": "/ˈes/"
+        },
+        "meaning": {
+          "fa": "است",
+          "en": "is"
+        },
+        "example": {
+          "text": "Es perfecto, gracias por su ayuda.",
+          "translation": {
+            "fa": "عالی است؛ از کمکتان ممنونم.",
+            "en": "That is perfect; thank you for your help."
+          }
+        }
+      },
+      {
+        "id": "w047",
+        "text": "perfecto",
+        "pronunciation": {
+          "faReading": "پِرفِکتُ",
+          "ipa": "/peɾfˈekto/"
+        },
+        "meaning": {
+          "fa": "عالی",
+          "en": "perfect"
+        },
+        "example": {
+          "text": "Es perfecto, gracias por su ayuda.",
+          "translation": {
+            "fa": "عالی است؛ از کمکتان ممنونم.",
+            "en": "That is perfect; thank you for your help."
+          }
+        }
+      },
+      {
+        "id": "w048",
+        "text": "su",
+        "pronunciation": {
+          "faReading": "سو",
+          "ipa": "/sˈu/"
+        },
+        "meaning": {
+          "fa": "شما؛ ملکی رسمی مفرد یا جمع",
+          "en": "your; formal singular or plural"
+        },
+        "example": {
+          "text": "Es perfecto, gracias por su ayuda.",
+          "translation": {
+            "fa": "عالی است؛ از کمکتان ممنونم.",
+            "en": "That is perfect; thank you for your help."
+          }
+        }
+      },
+      {
+        "id": "w049",
+        "text": "ayuda",
+        "pronunciation": {
+          "faReading": "اَیودا",
+          "ipa": "/aʝˈuda/"
+        },
+        "meaning": {
+          "fa": "کمک",
+          "en": "help"
+        },
+        "example": {
+          "text": "Es perfecto, gracias por su ayuda.",
+          "translation": {
+            "fa": "عالی است؛ از کمکتان ممنونم.",
+            "en": "That is perfect; thank you for your help."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "پرسش رسمی با desear",
+          "en": "A formal question with desear"
+        },
+        "explanation": {
+          "fa": "desea سوم‌شخص مفرد برای usted است؛ tomar در بافت سفارش نوشیدنی یعنی نوشیدن یا میل‌کردن.",
+          "en": "Desea addresses usted; tomar here means to drink or have a drink."
+        },
+        "example": {
+          "text": "Buenos días, ¿qué desea tomar?",
+          "translation": {
+            "fa": "صبح بخیر؛ چه میل دارید؟",
+            "en": "Good morning; what would you like to drink?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: ¿Qué desea + infinitivo? — چه میل دارید؟",
+          "en": "Pattern: ¿Qué desea + infinitivo? — what would you like to drink?"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "پرسش رسمی با desear",
+              "en": "A formal question with desear"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "¿qué desea tomar?"
+                },
+                {
+                  "text": "¿Qué desea + infinitivo?"
+                },
+                {
+                  "fa": "چه میل دارید؟",
+                  "en": "what would you like to drink?"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "با و بدون",
+          "en": "With and without"
+        },
+        "explanation": {
+          "fa": "con افزودنی و sin حذف شکر را بیان می‌کند؛ مقدار دقیق شیر یا شکر جایگزین تعیین نشده.",
+          "en": "Con adds milk and sin excludes sugar; milk quantity or sugar substitutes are not specified."
+        },
+        "example": {
+          "text": "Una taza de café, por favor, con leche y sin azúcar.",
+          "translation": {
+            "fa": "یک فنجان قهوه لطفاً، با شیر و بدون شکر.",
+            "en": "A cup of coffee, please, with milk and no sugar."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: con + nombre / sin + nombre — با شیر و بدون شکر",
+          "en": "Pattern: con + nombre / sin + nombre — with milk and no sugar"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "با و بدون",
+              "en": "With and without"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "con leche y sin azúcar"
+                },
+                {
+                  "text": "con + nombre / sin + nombre"
+                },
+                {
+                  "fa": "با شیر و بدون شکر",
+                  "en": "with milk and no sugar"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "تطابق مؤنث",
+          "en": "Feminine agreement"
+        },
+        "explanation": {
+          "fa": "fría با leche مؤنث هماهنگ است؛ پرسش دربارهٔ دمای شیر است، نه قهوهٔ سرد.",
+          "en": "Fría agrees with feminine leche; the question concerns milk temperature, not iced coffee."
+        },
+        "example": {
+          "text": "Claro, ¿prefiere la leche caliente o fría?",
+          "translation": {
+            "fa": "البته؛ شیر را گرم ترجیح می‌دهید یا سرد؟",
+            "en": "Of course; do you prefer the milk hot or cold?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: nombre femenino + adjetivo — شیر گرم یا سرد",
+          "en": "Pattern: nombre femenino + adjetivo — the milk hot or cold"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "تطابق مؤنث",
+              "en": "Feminine agreement"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "la leche caliente o fría"
+                },
+                {
+                  "text": "nombre femenino + adjetivo"
+                },
+                {
+                  "fa": "شیر گرم یا سرد",
+                  "en": "the milk hot or cold"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "درخواست مؤدبانه",
+          "en": "A polite request"
+        },
+        "explanation": {
+          "fa": "podría شرطی می‌تواند درخواست را مؤدبانه کند؛ مشتری صورت‌حساب را هم‌زمان با قهوه می‌خواهد.",
+          "en": "Conditional podría softens the request; the customer wants the bill with the coffee."
+        },
+        "example": {
+          "text": "Con leche caliente, ¿y podría traer la cuenta con el café?",
+          "translation": {
+            "fa": "با شیر گرم؛ می‌شود صورت‌حساب را هم با قهوه بیاورید؟",
+            "en": "With hot milk; and could you bring the bill with the coffee?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: ¿Podría + infinitivo ...? — می‌شود صورت‌حساب را هم با قهوه بیاورید؟",
+          "en": "Pattern: ¿Podría + infinitivo ...? — and could you bring the bill with the coffee?"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "درخواست مؤدبانه",
+              "en": "A polite request"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "¿y podría traer la cuenta con el café?"
+                },
+                {
+                  "text": "¿Podría + infinitivo ...?"
+                },
+                {
+                  "fa": "می‌شود صورت‌حساب را هم با قهوه بیاورید؟",
+                  "en": "and could you bring the bill with the coffee?"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "الزام و مصدر ضمیری",
+          "en": "Obligation and a pronominal infinitive"
+        },
+        "explanation": {
+          "fa": "tener que ضرورت را می‌رساند؛ me به ir چسبیده و رفتن خود مشتری را نشان می‌دهد.",
+          "en": "Tener que expresses necessity; me attaches to ir for the customer’s own departure."
+        },
+        "example": {
+          "text": "Gracias, tengo que irme en unos diez minutos.",
+          "translation": {
+            "fa": "ممنون؛ حدود ده دقیقهٔ دیگر باید بروم.",
+            "en": "Thank you; I have to leave in about ten minutes."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: tener que + infinitivo — باید بروم",
+          "en": "Pattern: tener que + infinitivo — I have to leave"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "الزام و مصدر ضمیری",
+              "en": "Obligation and a pronominal infinitive"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "tengo que irme"
+                },
+                {
+                  "text": "tener que + infinitivo"
+                },
+                {
+                  "fa": "باید بروم",
+                  "en": "I have to leave"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g06",
+        "title": {
+          "fa": "آینده و وعده",
+          "en": "Future and a promise"
+        },
+        "explanation": {
+          "fa": "traeré اول‌شخص آینده است؛ آوردن قهوه و صورت‌حساب وعده است، نه تحویل گزارش‌شده.",
+          "en": "Traeré is first-person future; bringing coffee and bill is promised, not reported delivered."
+        },
+        "example": {
+          "text": "No hay problema, traeré todo junto.",
+          "translation": {
+            "fa": "مشکلی نیست؛ همه را با هم می‌آورم.",
+            "en": "No problem; I will bring everything together."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: futuro de traer + objeto — همه را با هم می‌آورم",
+          "en": "Pattern: futuro de traer + objeto — I will bring everything together"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "آینده و وعده",
+              "en": "Future and a promise"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "traeré todo junto"
+                },
+                {
+                  "text": "futuro de traer + objeto"
+                },
+                {
+                  "fa": "همه را با هم می‌آورم",
+                  "en": "I will bring everything together"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "¿qué desea tomar?",
+        "pronunciation": {
+          "faReading": "کِ دِسِا تُمار",
+          "ipa": "/kˈe desˈea tomˈaɾ/"
+        },
+        "meaning": {
+          "fa": "چه میل دارید؟",
+          "en": "what would you like to drink?"
+        },
+        "context": {
+          "fa": "desea سوم‌شخص مفرد برای usted است؛ tomar در بافت سفارش نوشیدنی یعنی نوشیدن یا میل‌کردن.",
+          "en": "Desea addresses usted; tomar here means to drink or have a drink."
+        },
+        "example": {
+          "text": "Buenos días, ¿qué desea tomar?",
+          "translation": {
+            "fa": "صبح بخیر؛ چه میل دارید؟",
+            "en": "Good morning; what would you like to drink?"
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "con leche y sin azúcar",
+        "pronunciation": {
+          "faReading": "کُن لِچِ ای سین اَسوکار",
+          "ipa": "/kon lˈetʃe i sin asˈukaɾ/"
+        },
+        "meaning": {
+          "fa": "با شیر و بدون شکر",
+          "en": "with milk and no sugar"
+        },
+        "context": {
+          "fa": "con افزودنی و sin حذف شکر را بیان می‌کند؛ مقدار دقیق شیر یا شکر جایگزین تعیین نشده.",
+          "en": "Con adds milk and sin excludes sugar; milk quantity or sugar substitutes are not specified."
+        },
+        "example": {
+          "text": "Una taza de café, por favor, con leche y sin azúcar.",
+          "translation": {
+            "fa": "یک فنجان قهوه لطفاً، با شیر و بدون شکر.",
+            "en": "A cup of coffee, please, with milk and no sugar."
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "la leche caliente o fría",
+        "pronunciation": {
+          "faReading": "لا لِچِ کالیِنتِ اُ فریا",
+          "ipa": "/la lˈetʃe kaljˈente o fɾˈia/"
+        },
+        "meaning": {
+          "fa": "شیر گرم یا سرد",
+          "en": "the milk hot or cold"
+        },
+        "context": {
+          "fa": "fría با leche مؤنث هماهنگ است؛ پرسش دربارهٔ دمای شیر است، نه قهوهٔ سرد.",
+          "en": "Fría agrees with feminine leche; the question concerns milk temperature, not iced coffee."
+        },
+        "example": {
+          "text": "Claro, ¿prefiere la leche caliente o fría?",
+          "translation": {
+            "fa": "البته؛ شیر را گرم ترجیح می‌دهید یا سرد؟",
+            "en": "Of course; do you prefer the milk hot or cold?"
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "¿y podría traer la cuenta con el café?",
+        "pronunciation": {
+          "faReading": "ای پُدریا تراِر لا کوِنتا کُن اِل کافِ",
+          "ipa": "/i podɾˈia tɾaˈeɾ la kwˈenta kon el kafˈe/"
+        },
+        "meaning": {
+          "fa": "می‌شود صورت‌حساب را هم با قهوه بیاورید؟",
+          "en": "and could you bring the bill with the coffee?"
+        },
+        "context": {
+          "fa": "podría شرطی می‌تواند درخواست را مؤدبانه کند؛ مشتری صورت‌حساب را هم‌زمان با قهوه می‌خواهد.",
+          "en": "Conditional podría softens the request; the customer wants the bill with the coffee."
+        },
+        "example": {
+          "text": "Con leche caliente, ¿y podría traer la cuenta con el café?",
+          "translation": {
+            "fa": "با شیر گرم؛ می‌شود صورت‌حساب را هم با قهوه بیاورید؟",
+            "en": "With hot milk; and could you bring the bill with the coffee?"
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "tengo que irme",
+        "pronunciation": {
+          "faReading": "تِنگُ کِ ایرمِ",
+          "ipa": "/tˈeŋɡo ke ˈiɾme/"
+        },
+        "meaning": {
+          "fa": "باید بروم",
+          "en": "I have to leave"
+        },
+        "context": {
+          "fa": "tener que ضرورت را می‌رساند؛ me به ir چسبیده و رفتن خود مشتری را نشان می‌دهد.",
+          "en": "Tener que expresses necessity; me attaches to ir for the customer’s own departure."
+        },
+        "example": {
+          "text": "Gracias, tengo que irme en unos diez minutos.",
+          "translation": {
+            "fa": "ممنون؛ حدود ده دقیقهٔ دیگر باید بروم.",
+            "en": "Thank you; I have to leave in about ten minutes."
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "traeré todo junto",
+        "pronunciation": {
+          "faReading": "تراِرِ تُدُ خونتُ",
+          "ipa": "/tɾˌaeɾˈe tˈodo xˈunto/"
+        },
+        "meaning": {
+          "fa": "همه را با هم می‌آورم",
+          "en": "I will bring everything together"
+        },
+        "context": {
+          "fa": "traeré اول‌شخص آینده است؛ آوردن قهوه و صورت‌حساب وعده است، نه تحویل گزارش‌شده.",
+          "en": "Traeré is first-person future; bringing coffee and bill is promised, not reported delivered."
+        },
+        "example": {
+          "text": "No hay problema, traeré todo junto.",
+          "translation": {
+            "fa": "مشکلی نیست؛ همه را با هم می‌آورم.",
+            "en": "No problem; I will bring everything together."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "مشتری چه می‌خواهد؟",
+          "en": "What does the customer want?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "پیتزای بزرگ",
+              "en": "A large pizza"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "قهوه و صورت‌حساب هم‌زمان",
+              "en": "Coffee and the bill together"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "میز چهار نفره",
+              "en": "A table for four"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "درخواست قهوه در دو و صورت‌حساب همراه آن در چهار آمده.",
+          "en": "Turn two orders coffee; turn four asks for the bill with it."
+        },
+        "evidenceTurnIds": [
+          "t01",
+          "t02",
+          "t04"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "قهوه با چه افزودنی‌ای است؟",
+          "en": "What additions are requested for the coffee?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "شیر، بدون شکر",
+              "en": "Milk, no sugar"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "شکر بدون شیر",
+              "en": "Sugar, no milk"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "لیمو و پنیر",
+              "en": "Lemon and cheese"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "con leche و sin azúcar درخواست صریح‌اند.",
+          "en": "Con leche and sin azúcar are explicit."
+        },
+        "evidenceTurnIds": [
+          "t02"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "شیر چگونه باشد؟",
+          "en": "How should the milk be served?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "سرد",
+              "en": "Cold"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "بدون شیر",
+              "en": "No milk"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "گرم",
+              "en": "Hot"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "مشتری پاسخ con leche caliente می‌دهد.",
+          "en": "The customer answers con leche caliente."
+        },
+        "evidenceTurnIds": [
+          "t03",
+          "t04"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "چه زمانی باید برود؟",
+          "en": "When must the customer leave?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "فردا صبح",
+              "en": "Tomorrow morning"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "حدود ده دقیقهٔ دیگر",
+              "en": "In about ten minutes"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "پانزده ساعت دیگر",
+              "en": "In fifteen hours"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "en unos diez minutos زمان تقریبی رفتن است.",
+          "en": "En unos diez minutos is the approximate departure time."
+        },
+        "evidenceTurnIds": [
+          "t06"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "آیا قهوه تحویل داده شده؟",
+          "en": "Has the coffee been delivered?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "نه؛ آماده‌سازی و آوردن هنوز وعده‌اند",
+              "en": "No; readiness and delivery are still promised"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "بله؛ مشتری آن را نوشیده",
+              "en": "Yes; the customer drank it"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "بله؛ رسید گرفته",
+              "en": "Yes; a receipt was received"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "estará و traeré آینده‌اند، نه گزارش تحویل.",
+          "en": "Estará and traeré are future, not a delivery report."
+        },
+        "evidenceTurnIds": [
+          "t05",
+          "t07"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,2634 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "es-t05-s06",
+  "categoryId": "food-and-restaurants",
+  "targetLanguage": "es",
+  "locale": "es-419",
+  "level": "A2",
+  "title": {
+    "fa": "پیتزای بیرون‌بر",
+    "en": "Takeaway Pizza"
+  },
+  "objective": {
+    "fa": "نوع و اندازهٔ پیتزای بیرون‌بر را سفارش بده و زمان و هزینهٔ تمرینی را بفهم.",
+    "en": "Order takeaway pizza by type and size and understand estimated timing and illustrative cost."
+  },
+  "speakers": [
+    {
+      "id": "arman",
+      "name": "Arman",
+      "gender": "man"
+    },
+    {
+      "id": "server",
+      "name": "Server",
+      "gender": "woman"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "arman",
+      "text": "Quiero pedir una pizza para llevar, por favor.",
+      "translation": {
+        "fa": "می‌خواهم پیتزا برای بیرون‌بر سفارش بدهم، لطفاً.",
+        "en": "I would like to order a pizza to take away, please."
+      },
+      "tokens": [
+        {
+          "surface": "Quiero",
+          "gloss": {
+            "fa": "می‌خواهم",
+            "en": "I want"
+          }
+        },
+        {
+          "surface": "pedir",
+          "gloss": {
+            "fa": "درخواست‌کردن",
+            "en": "to ask for"
+          }
+        },
+        {
+          "surface": "una",
+          "gloss": {
+            "fa": "یک، مؤنث",
+            "en": "a; one, feminine"
+          }
+        },
+        {
+          "surface": "pizza",
+          "gloss": {
+            "fa": "پیتزا",
+            "en": "pizza"
+          }
+        },
+        {
+          "surface": "para",
+          "gloss": {
+            "fa": "برای",
+            "en": "for; in order to"
+          }
+        },
+        {
+          "surface": "llevar,",
+          "gloss": {
+            "fa": "بردن؛ در para llevar: بیرون‌بر",
+            "en": "to take; in para llevar: takeaway"
+          }
+        },
+        {
+          "surface": "por",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "favor.",
+          "gloss": {
+            "fa": "لطف؛ در por favor: لطفاً",
+            "en": "favor; in por favor: please"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "server",
+      "text": "¿Qué pizza quiere y de qué tamaño?",
+      "translation": {
+        "fa": "چه پیتزایی و در چه اندازه‌ای می‌خواهید؟",
+        "en": "What pizza would you like, and what size?"
+      },
+      "tokens": [
+        {
+          "surface": "¿Qué",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "pizza",
+          "gloss": {
+            "fa": "پیتزا",
+            "en": "pizza"
+          }
+        },
+        {
+          "surface": "quiere",
+          "gloss": {
+            "fa": "می‌خواهید، رسمی",
+            "en": "you want, formal"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "qué",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "tamaño?",
+          "gloss": {
+            "fa": "اندازه",
+            "en": "size"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "arman",
+      "text": "Una pizza de pepperoni grande, con queso extra si es posible.",
+      "translation": {
+        "fa": "یک پیتزای پپرونی بزرگ با پنیر اضافه، اگر ممکن است.",
+        "en": "A large pepperoni pizza with extra cheese, if possible."
+      },
+      "tokens": [
+        {
+          "surface": "Una",
+          "gloss": {
+            "fa": "یک، مؤنث",
+            "en": "a; one, feminine"
+          }
+        },
+        {
+          "surface": "pizza",
+          "gloss": {
+            "fa": "پیتزا",
+            "en": "pizza"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "pepperoni",
+          "gloss": {
+            "fa": "پپرونی",
+            "en": "pepperoni"
+          }
+        },
+        {
+          "surface": "grande,",
+          "gloss": {
+            "fa": "بزرگ",
+            "en": "large"
+          }
+        },
+        {
+          "surface": "con",
+          "gloss": {
+            "fa": "با",
+            "en": "with"
+          }
+        },
+        {
+          "surface": "queso",
+          "gloss": {
+            "fa": "پنیر",
+            "en": "cheese"
+          }
+        },
+        {
+          "surface": "extra",
+          "gloss": {
+            "fa": "اضافه",
+            "en": "extra"
+          }
+        },
+        {
+          "surface": "si",
+          "gloss": {
+            "fa": "اگر",
+            "en": "if"
+          }
+        },
+        {
+          "surface": "es",
+          "gloss": {
+            "fa": "است",
+            "en": "is"
+          }
+        },
+        {
+          "surface": "posible.",
+          "gloss": {
+            "fa": "ممکن",
+            "en": "possible"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "server",
+      "text": "No hay problema, ¿quiere algo más, como una bebida o una ensalada?",
+      "translation": {
+        "fa": "مشکلی نیست؛ چیز دیگری مثل نوشیدنی یا سالاد می‌خواهید؟",
+        "en": "No problem; would you like anything else, such as a drink or a salad?"
+      },
+      "tokens": [
+        {
+          "surface": "No",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "hay",
+          "gloss": {
+            "fa": "وجود دارد",
+            "en": "there is; there are"
+          }
+        },
+        {
+          "surface": "problema,",
+          "gloss": {
+            "fa": "مشکل",
+            "en": "problem"
+          }
+        },
+        {
+          "surface": "¿quiere",
+          "gloss": {
+            "fa": "می‌خواهید، رسمی",
+            "en": "you want, formal"
+          }
+        },
+        {
+          "surface": "algo",
+          "gloss": {
+            "fa": "چیزی",
+            "en": "something"
+          }
+        },
+        {
+          "surface": "más,",
+          "gloss": {
+            "fa": "بیشتر",
+            "en": "more"
+          }
+        },
+        {
+          "surface": "como",
+          "gloss": {
+            "fa": "مثل؛ برای نمونه",
+            "en": "such as"
+          }
+        },
+        {
+          "surface": "una",
+          "gloss": {
+            "fa": "یک، مؤنث",
+            "en": "a; one, feminine"
+          }
+        },
+        {
+          "surface": "bebida",
+          "gloss": {
+            "fa": "نوشیدنی",
+            "en": "drink"
+          }
+        },
+        {
+          "surface": "o",
+          "gloss": {
+            "fa": "یا",
+            "en": "or"
+          }
+        },
+        {
+          "surface": "una",
+          "gloss": {
+            "fa": "یک، مؤنث",
+            "en": "a; one, feminine"
+          }
+        },
+        {
+          "surface": "ensalada?",
+          "gloss": {
+            "fa": "سالاد",
+            "en": "salad"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "arman",
+      "text": "Una botella de agua, por favor, eso es todo.",
+      "translation": {
+        "fa": "یک بطری آب لطفاً؛ همین.",
+        "en": "A bottle of water, please; that is all."
+      },
+      "tokens": [
+        {
+          "surface": "Una",
+          "gloss": {
+            "fa": "یک، مؤنث",
+            "en": "a; one, feminine"
+          }
+        },
+        {
+          "surface": "botella",
+          "gloss": {
+            "fa": "بطری",
+            "en": "bottle"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "agua,",
+          "gloss": {
+            "fa": "آب",
+            "en": "water"
+          }
+        },
+        {
+          "surface": "por",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "favor,",
+          "gloss": {
+            "fa": "لطف؛ در por favor: لطفاً",
+            "en": "favor; in por favor: please"
+          }
+        },
+        {
+          "surface": "eso",
+          "gloss": {
+            "fa": "آن؛ این موضوع",
+            "en": "that"
+          }
+        },
+        {
+          "surface": "es",
+          "gloss": {
+            "fa": "است",
+            "en": "is"
+          }
+        },
+        {
+          "surface": "todo.",
+          "gloss": {
+            "fa": "همه‌چیز؛ تمام",
+            "en": "everything; all"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "server",
+      "text": "Entendido, la pizza tarda unos veinte minutos en prepararse.",
+      "translation": {
+        "fa": "متوجه شدم؛ آماده‌شدن پیتزا حدود بیست دقیقه طول می‌کشد.",
+        "en": "Understood; the pizza takes about twenty minutes to prepare."
+      },
+      "tokens": [
+        {
+          "surface": "Entendido,",
+          "gloss": {
+            "fa": "متوجه شدم؛ فهمیده‌شده",
+            "en": "understood"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "pizza",
+          "gloss": {
+            "fa": "پیتزا",
+            "en": "pizza"
+          }
+        },
+        {
+          "surface": "tarda",
+          "gloss": {
+            "fa": "طول می‌کشد",
+            "en": "takes; of time"
+          }
+        },
+        {
+          "surface": "unos",
+          "gloss": {
+            "fa": "حدود؛ با عدد مذکر",
+            "en": "about; with masculine number"
+          }
+        },
+        {
+          "surface": "veinte",
+          "gloss": {
+            "fa": "بیست",
+            "en": "twenty"
+          }
+        },
+        {
+          "surface": "minutos",
+          "gloss": {
+            "fa": "دقیقه‌ها؛ دقیقه",
+            "en": "minutes"
+          }
+        },
+        {
+          "surface": "en",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "prepararse.",
+          "gloss": {
+            "fa": "آماده‌شدن",
+            "en": "to be prepared"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "arman",
+      "text": "Está bien, ¿cuánto sale todo?",
+      "translation": {
+        "fa": "خوب است؛ جمع چقدر می‌شود؟",
+        "en": "All right; how much is everything?"
+      },
+      "tokens": [
+        {
+          "surface": "Está",
+          "gloss": {
+            "fa": "هست؛ قرار دارد",
+            "en": "is; is located"
+          }
+        },
+        {
+          "surface": "bien,",
+          "gloss": {
+            "fa": "خوب",
+            "en": "well"
+          }
+        },
+        {
+          "surface": "¿cuánto",
+          "gloss": {
+            "fa": "چقدر",
+            "en": "how much; how long"
+          }
+        },
+        {
+          "surface": "sale",
+          "gloss": {
+            "fa": "می‌شود؛ دربارهٔ قیمت",
+            "en": "comes to; of price"
+          }
+        },
+        {
+          "surface": "todo?",
+          "gloss": {
+            "fa": "همه‌چیز؛ تمام",
+            "en": "everything; all"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "server",
+      "text": "El total son quince unidades, y calculamos unos veinte minutos para su pedido.",
+      "translation": {
+        "fa": "جمع پانزده واحد است و برای سفارشتان حدود بیست دقیقه برآورد می‌کنیم.",
+        "en": "The total is fifteen units, and we estimate about twenty minutes for your order."
+      },
+      "tokens": [
+        {
+          "surface": "El",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "total",
+          "gloss": {
+            "fa": "کل",
+            "en": "total"
+          }
+        },
+        {
+          "surface": "son",
+          "gloss": {
+            "fa": "هستند",
+            "en": "are"
+          }
+        },
+        {
+          "surface": "quince",
+          "gloss": {
+            "fa": "پانزده",
+            "en": "fifteen"
+          }
+        },
+        {
+          "surface": "unidades,",
+          "gloss": {
+            "fa": "واحدهای تمرینی قیمت",
+            "en": "illustrative price units"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "calculamos",
+          "gloss": {
+            "fa": "برآورد می‌کنیم",
+            "en": "we estimate"
+          }
+        },
+        {
+          "surface": "unos",
+          "gloss": {
+            "fa": "حدود؛ با عدد مذکر",
+            "en": "about; with masculine number"
+          }
+        },
+        {
+          "surface": "veinte",
+          "gloss": {
+            "fa": "بیست",
+            "en": "twenty"
+          }
+        },
+        {
+          "surface": "minutos",
+          "gloss": {
+            "fa": "دقیقه‌ها؛ دقیقه",
+            "en": "minutes"
+          }
+        },
+        {
+          "surface": "para",
+          "gloss": {
+            "fa": "برای",
+            "en": "for; in order to"
+          }
+        },
+        {
+          "surface": "su",
+          "gloss": {
+            "fa": "شما؛ ملکی رسمی مفرد یا جمع",
+            "en": "your; formal singular or plural"
+          }
+        },
+        {
+          "surface": "pedido.",
+          "gloss": {
+            "fa": "سفارش؛ اسم",
+            "en": "order; noun"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "arman",
+      "text": "Gracias, volveré para recogerlo.",
+      "translation": {
+        "fa": "ممنون؛ برای گرفتنش برمی‌گردم.",
+        "en": "Thank you; I will come back to collect it."
+      },
+      "tokens": [
+        {
+          "surface": "Gracias,",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        },
+        {
+          "surface": "volveré",
+          "gloss": {
+            "fa": "برخواهم گشت",
+            "en": "I will return"
+          }
+        },
+        {
+          "surface": "para",
+          "gloss": {
+            "fa": "برای",
+            "en": "for; in order to"
+          }
+        },
+        {
+          "surface": "recogerlo.",
+          "gloss": {
+            "fa": "گرفتن آن؛ تحویل‌گرفتن سفارش",
+            "en": "to collect it; the order"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "server",
+      "text": "De nada, ¿me dice su nombre para identificar el pedido?",
+      "translation": {
+        "fa": "خواهش می‌کنم؛ نامتان را می‌گویید تا سفارش مشخص باشد؟",
+        "en": "You are welcome; could you tell me your name to identify the order?"
+      },
+      "tokens": [
+        {
+          "surface": "De",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "nada,",
+          "gloss": {
+            "fa": "هیچ؛ در de nada: خواهش می‌کنم",
+            "en": "nothing; in de nada: you are welcome"
+          }
+        },
+        {
+          "surface": "¿me",
+          "gloss": {
+            "fa": "من را؛ به من؛ ضمیر بازتابی اول‌شخص",
+            "en": "me; to me; first-person reflexive"
+          }
+        },
+        {
+          "surface": "dice",
+          "gloss": {
+            "fa": "می‌گویید؛ رسمی",
+            "en": "you tell; formal"
+          }
+        },
+        {
+          "surface": "su",
+          "gloss": {
+            "fa": "شما؛ ملکی رسمی مفرد یا جمع",
+            "en": "your; formal singular or plural"
+          }
+        },
+        {
+          "surface": "nombre",
+          "gloss": {
+            "fa": "نام",
+            "en": "name"
+          }
+        },
+        {
+          "surface": "para",
+          "gloss": {
+            "fa": "برای",
+            "en": "for; in order to"
+          }
+        },
+        {
+          "surface": "identificar",
+          "gloss": {
+            "fa": "مشخص‌کردن؛ شناسایی‌کردن",
+            "en": "to identify"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "pedido?",
+          "gloss": {
+            "fa": "سفارش؛ اسم",
+            "en": "order; noun"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "quiero",
+        "pronunciation": {
+          "faReading": "کیِرُ",
+          "ipa": "/kjˈeɾo/"
+        },
+        "meaning": {
+          "fa": "می‌خواهم",
+          "en": "I want"
+        },
+        "example": {
+          "text": "Quiero pedir una pizza para llevar, por favor.",
+          "translation": {
+            "fa": "می‌خواهم پیتزا برای بیرون‌بر سفارش بدهم، لطفاً.",
+            "en": "I would like to order a pizza to take away, please."
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "pedir",
+        "pronunciation": {
+          "faReading": "پِدیر",
+          "ipa": "/pedˈiɾ/"
+        },
+        "meaning": {
+          "fa": "درخواست‌کردن",
+          "en": "to ask for"
+        },
+        "example": {
+          "text": "Quiero pedir una pizza para llevar, por favor.",
+          "translation": {
+            "fa": "می‌خواهم پیتزا برای بیرون‌بر سفارش بدهم، لطفاً.",
+            "en": "I would like to order a pizza to take away, please."
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "una",
+        "pronunciation": {
+          "faReading": "اونا",
+          "ipa": "/ˈuna/"
+        },
+        "meaning": {
+          "fa": "یک، مؤنث",
+          "en": "a; one, feminine"
+        },
+        "example": {
+          "text": "Quiero pedir una pizza para llevar, por favor.",
+          "translation": {
+            "fa": "می‌خواهم پیتزا برای بیرون‌بر سفارش بدهم، لطفاً.",
+            "en": "I would like to order a pizza to take away, please."
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "pizza",
+        "pronunciation": {
+          "faReading": "پیتسا",
+          "ipa": "/pˈitsa/"
+        },
+        "meaning": {
+          "fa": "پیتزا",
+          "en": "pizza"
+        },
+        "example": {
+          "text": "Quiero pedir una pizza para llevar, por favor.",
+          "translation": {
+            "fa": "می‌خواهم پیتزا برای بیرون‌بر سفارش بدهم، لطفاً.",
+            "en": "I would like to order a pizza to take away, please."
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "para",
+        "pronunciation": {
+          "faReading": "پارا",
+          "ipa": "/pˈaɾa/"
+        },
+        "meaning": {
+          "fa": "برای",
+          "en": "for; in order to"
+        },
+        "example": {
+          "text": "Quiero pedir una pizza para llevar, por favor.",
+          "translation": {
+            "fa": "می‌خواهم پیتزا برای بیرون‌بر سفارش بدهم، لطفاً.",
+            "en": "I would like to order a pizza to take away, please."
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "llevar",
+        "pronunciation": {
+          "faReading": "یِبار",
+          "ipa": "/ʝebˈaɾ/"
+        },
+        "meaning": {
+          "fa": "بردن؛ در para llevar: بیرون‌بر",
+          "en": "to take; in para llevar: takeaway"
+        },
+        "example": {
+          "text": "Quiero pedir una pizza para llevar, por favor.",
+          "translation": {
+            "fa": "می‌خواهم پیتزا برای بیرون‌بر سفارش بدهم، لطفاً.",
+            "en": "I would like to order a pizza to take away, please."
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "por",
+        "pronunciation": {
+          "faReading": "پُر",
+          "ipa": "/pˈoɾ/"
+        },
+        "meaning": {
+          "fa": "برای؛ به‌خاطر",
+          "en": "for; because of"
+        },
+        "example": {
+          "text": "Quiero pedir una pizza para llevar, por favor.",
+          "translation": {
+            "fa": "می‌خواهم پیتزا برای بیرون‌بر سفارش بدهم، لطفاً.",
+            "en": "I would like to order a pizza to take away, please."
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "favor",
+        "pronunciation": {
+          "faReading": "فابُر",
+          "ipa": "/fabˈoɾ/"
+        },
+        "meaning": {
+          "fa": "لطف؛ در por favor: لطفاً",
+          "en": "favor; in por favor: please"
+        },
+        "example": {
+          "text": "Quiero pedir una pizza para llevar, por favor.",
+          "translation": {
+            "fa": "می‌خواهم پیتزا برای بیرون‌بر سفارش بدهم، لطفاً.",
+            "en": "I would like to order a pizza to take away, please."
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "qué",
+        "pronunciation": {
+          "faReading": "کِ",
+          "ipa": "/kˈe/"
+        },
+        "meaning": {
+          "fa": "چه",
+          "en": "what"
+        },
+        "example": {
+          "text": "¿Qué pizza quiere y de qué tamaño?",
+          "translation": {
+            "fa": "چه پیتزایی و در چه اندازه‌ای می‌خواهید؟",
+            "en": "What pizza would you like, and what size?"
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "quiere",
+        "pronunciation": {
+          "faReading": "کیِرِ",
+          "ipa": "/kjˈeɾe/"
+        },
+        "meaning": {
+          "fa": "می‌خواهید، رسمی",
+          "en": "you want, formal"
+        },
+        "example": {
+          "text": "¿Qué pizza quiere y de qué tamaño?",
+          "translation": {
+            "fa": "چه پیتزایی و در چه اندازه‌ای می‌خواهید؟",
+            "en": "What pizza would you like, and what size?"
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "y",
+        "pronunciation": {
+          "faReading": "ای",
+          "ipa": "/ˈi/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "and"
+        },
+        "example": {
+          "text": "¿Qué pizza quiere y de qué tamaño?",
+          "translation": {
+            "fa": "چه پیتزایی و در چه اندازه‌ای می‌خواهید؟",
+            "en": "What pizza would you like, and what size?"
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "de",
+        "pronunciation": {
+          "faReading": "دِ",
+          "ipa": "/dˈe/"
+        },
+        "meaning": {
+          "fa": "از؛ متعلق به",
+          "en": "from; of"
+        },
+        "example": {
+          "text": "¿Qué pizza quiere y de qué tamaño?",
+          "translation": {
+            "fa": "چه پیتزایی و در چه اندازه‌ای می‌خواهید؟",
+            "en": "What pizza would you like, and what size?"
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "tamaño",
+        "pronunciation": {
+          "faReading": "تامانیُ",
+          "ipa": "/tamˈaɲo/"
+        },
+        "meaning": {
+          "fa": "اندازه",
+          "en": "size"
+        },
+        "example": {
+          "text": "¿Qué pizza quiere y de qué tamaño?",
+          "translation": {
+            "fa": "چه پیتزایی و در چه اندازه‌ای می‌خواهید؟",
+            "en": "What pizza would you like, and what size?"
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "pepperoni",
+        "pronunciation": {
+          "faReading": "پِپپِرُنی",
+          "ipa": "/pˌeppeɾˈoni/"
+        },
+        "meaning": {
+          "fa": "پپرونی",
+          "en": "pepperoni"
+        },
+        "example": {
+          "text": "Una pizza de pepperoni grande, con queso extra si es posible.",
+          "translation": {
+            "fa": "یک پیتزای پپرونی بزرگ با پنیر اضافه، اگر ممکن است.",
+            "en": "A large pepperoni pizza with extra cheese, if possible."
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "grande",
+        "pronunciation": {
+          "faReading": "گراندِ",
+          "ipa": "/ɡɾˈande/"
+        },
+        "meaning": {
+          "fa": "بزرگ",
+          "en": "large"
+        },
+        "example": {
+          "text": "Una pizza de pepperoni grande, con queso extra si es posible.",
+          "translation": {
+            "fa": "یک پیتزای پپرونی بزرگ با پنیر اضافه، اگر ممکن است.",
+            "en": "A large pepperoni pizza with extra cheese, if possible."
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "con",
+        "pronunciation": {
+          "faReading": "کُن",
+          "ipa": "/kˈon/"
+        },
+        "meaning": {
+          "fa": "با",
+          "en": "with"
+        },
+        "example": {
+          "text": "Una pizza de pepperoni grande, con queso extra si es posible.",
+          "translation": {
+            "fa": "یک پیتزای پپرونی بزرگ با پنیر اضافه، اگر ممکن است.",
+            "en": "A large pepperoni pizza with extra cheese, if possible."
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "queso",
+        "pronunciation": {
+          "faReading": "کِسُ",
+          "ipa": "/kˈeso/"
+        },
+        "meaning": {
+          "fa": "پنیر",
+          "en": "cheese"
+        },
+        "example": {
+          "text": "Una pizza de pepperoni grande, con queso extra si es posible.",
+          "translation": {
+            "fa": "یک پیتزای پپرونی بزرگ با پنیر اضافه، اگر ممکن است.",
+            "en": "A large pepperoni pizza with extra cheese, if possible."
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "extra",
+        "pronunciation": {
+          "faReading": "اِکسترا",
+          "ipa": "/ˈekstɾa/"
+        },
+        "meaning": {
+          "fa": "اضافه",
+          "en": "extra"
+        },
+        "example": {
+          "text": "Una pizza de pepperoni grande, con queso extra si es posible.",
+          "translation": {
+            "fa": "یک پیتزای پپرونی بزرگ با پنیر اضافه، اگر ممکن است.",
+            "en": "A large pepperoni pizza with extra cheese, if possible."
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "si",
+        "pronunciation": {
+          "faReading": "سی",
+          "ipa": "/sˈi/"
+        },
+        "meaning": {
+          "fa": "اگر",
+          "en": "if"
+        },
+        "example": {
+          "text": "Una pizza de pepperoni grande, con queso extra si es posible.",
+          "translation": {
+            "fa": "یک پیتزای پپرونی بزرگ با پنیر اضافه، اگر ممکن است.",
+            "en": "A large pepperoni pizza with extra cheese, if possible."
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "es",
+        "pronunciation": {
+          "faReading": "اِس",
+          "ipa": "/ˈes/"
+        },
+        "meaning": {
+          "fa": "است",
+          "en": "is"
+        },
+        "example": {
+          "text": "Una pizza de pepperoni grande, con queso extra si es posible.",
+          "translation": {
+            "fa": "یک پیتزای پپرونی بزرگ با پنیر اضافه، اگر ممکن است.",
+            "en": "A large pepperoni pizza with extra cheese, if possible."
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "posible",
+        "pronunciation": {
+          "faReading": "پُسیبلِ",
+          "ipa": "/posˈible/"
+        },
+        "meaning": {
+          "fa": "ممکن",
+          "en": "possible"
+        },
+        "example": {
+          "text": "Una pizza de pepperoni grande, con queso extra si es posible.",
+          "translation": {
+            "fa": "یک پیتزای پپرونی بزرگ با پنیر اضافه، اگر ممکن است.",
+            "en": "A large pepperoni pizza with extra cheese, if possible."
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "no",
+        "pronunciation": {
+          "faReading": "نُ",
+          "ipa": "/nˈo/"
+        },
+        "meaning": {
+          "fa": "نه؛ منفی‌ساز",
+          "en": "no; not"
+        },
+        "example": {
+          "text": "No hay problema, ¿quiere algo más, como una bebida o una ensalada?",
+          "translation": {
+            "fa": "مشکلی نیست؛ چیز دیگری مثل نوشیدنی یا سالاد می‌خواهید؟",
+            "en": "No problem; would you like anything else, such as a drink or a salad?"
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "hay",
+        "pronunciation": {
+          "faReading": "اَی",
+          "ipa": "/ˈai/"
+        },
+        "meaning": {
+          "fa": "وجود دارد",
+          "en": "there is; there are"
+        },
+        "example": {
+          "text": "No hay problema, ¿quiere algo más, como una bebida o una ensalada?",
+          "translation": {
+            "fa": "مشکلی نیست؛ چیز دیگری مثل نوشیدنی یا سالاد می‌خواهید؟",
+            "en": "No problem; would you like anything else, such as a drink or a salad?"
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "problema",
+        "pronunciation": {
+          "faReading": "پرُبلِما",
+          "ipa": "/pɾoblˈema/"
+        },
+        "meaning": {
+          "fa": "مشکل",
+          "en": "problem"
+        },
+        "example": {
+          "text": "No hay problema, ¿quiere algo más, como una bebida o una ensalada?",
+          "translation": {
+            "fa": "مشکلی نیست؛ چیز دیگری مثل نوشیدنی یا سالاد می‌خواهید؟",
+            "en": "No problem; would you like anything else, such as a drink or a salad?"
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "algo",
+        "pronunciation": {
+          "faReading": "اَلگُ",
+          "ipa": "/ˈalɡo/"
+        },
+        "meaning": {
+          "fa": "چیزی",
+          "en": "something"
+        },
+        "example": {
+          "text": "No hay problema, ¿quiere algo más, como una bebida o una ensalada?",
+          "translation": {
+            "fa": "مشکلی نیست؛ چیز دیگری مثل نوشیدنی یا سالاد می‌خواهید؟",
+            "en": "No problem; would you like anything else, such as a drink or a salad?"
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "más",
+        "pronunciation": {
+          "faReading": "ماس",
+          "ipa": "/mˈas/"
+        },
+        "meaning": {
+          "fa": "بیشتر",
+          "en": "more"
+        },
+        "example": {
+          "text": "No hay problema, ¿quiere algo más, como una bebida o una ensalada?",
+          "translation": {
+            "fa": "مشکلی نیست؛ چیز دیگری مثل نوشیدنی یا سالاد می‌خواهید؟",
+            "en": "No problem; would you like anything else, such as a drink or a salad?"
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "como",
+        "pronunciation": {
+          "faReading": "کُمُ",
+          "ipa": "/kˈomo/"
+        },
+        "meaning": {
+          "fa": "مثل؛ برای نمونه",
+          "en": "such as"
+        },
+        "example": {
+          "text": "No hay problema, ¿quiere algo más, como una bebida o una ensalada?",
+          "translation": {
+            "fa": "مشکلی نیست؛ چیز دیگری مثل نوشیدنی یا سالاد می‌خواهید؟",
+            "en": "No problem; would you like anything else, such as a drink or a salad?"
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "bebida",
+        "pronunciation": {
+          "faReading": "بِبیدا",
+          "ipa": "/bebˈida/"
+        },
+        "meaning": {
+          "fa": "نوشیدنی",
+          "en": "drink"
+        },
+        "example": {
+          "text": "No hay problema, ¿quiere algo más, como una bebida o una ensalada?",
+          "translation": {
+            "fa": "مشکلی نیست؛ چیز دیگری مثل نوشیدنی یا سالاد می‌خواهید؟",
+            "en": "No problem; would you like anything else, such as a drink or a salad?"
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "o",
+        "pronunciation": {
+          "faReading": "اُ",
+          "ipa": "/ˈo/"
+        },
+        "meaning": {
+          "fa": "یا",
+          "en": "or"
+        },
+        "example": {
+          "text": "No hay problema, ¿quiere algo más, como una bebida o una ensalada?",
+          "translation": {
+            "fa": "مشکلی نیست؛ چیز دیگری مثل نوشیدنی یا سالاد می‌خواهید؟",
+            "en": "No problem; would you like anything else, such as a drink or a salad?"
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "ensalada",
+        "pronunciation": {
+          "faReading": "اِنسالادا",
+          "ipa": "/ˌensalˈada/"
+        },
+        "meaning": {
+          "fa": "سالاد",
+          "en": "salad"
+        },
+        "example": {
+          "text": "No hay problema, ¿quiere algo más, como una bebida o una ensalada?",
+          "translation": {
+            "fa": "مشکلی نیست؛ چیز دیگری مثل نوشیدنی یا سالاد می‌خواهید؟",
+            "en": "No problem; would you like anything else, such as a drink or a salad?"
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "botella",
+        "pronunciation": {
+          "faReading": "بُتِییا",
+          "ipa": "/botˈejja/"
+        },
+        "meaning": {
+          "fa": "بطری",
+          "en": "bottle"
+        },
+        "example": {
+          "text": "Una botella de agua, por favor, eso es todo.",
+          "translation": {
+            "fa": "یک بطری آب لطفاً؛ همین.",
+            "en": "A bottle of water, please; that is all."
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "agua",
+        "pronunciation": {
+          "faReading": "اَگوا",
+          "ipa": "/ˈaɡwa/"
+        },
+        "meaning": {
+          "fa": "آب",
+          "en": "water"
+        },
+        "example": {
+          "text": "Una botella de agua, por favor, eso es todo.",
+          "translation": {
+            "fa": "یک بطری آب لطفاً؛ همین.",
+            "en": "A bottle of water, please; that is all."
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "eso",
+        "pronunciation": {
+          "faReading": "اِسُ",
+          "ipa": "/ˈeso/"
+        },
+        "meaning": {
+          "fa": "آن؛ این موضوع",
+          "en": "that"
+        },
+        "example": {
+          "text": "Una botella de agua, por favor, eso es todo.",
+          "translation": {
+            "fa": "یک بطری آب لطفاً؛ همین.",
+            "en": "A bottle of water, please; that is all."
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "todo",
+        "pronunciation": {
+          "faReading": "تُدُ",
+          "ipa": "/tˈodo/"
+        },
+        "meaning": {
+          "fa": "همه‌چیز؛ تمام",
+          "en": "everything; all"
+        },
+        "example": {
+          "text": "Una botella de agua, por favor, eso es todo.",
+          "translation": {
+            "fa": "یک بطری آب لطفاً؛ همین.",
+            "en": "A bottle of water, please; that is all."
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "entendido",
+        "pronunciation": {
+          "faReading": "اِنتِندیدُ",
+          "ipa": "/ˌentendˈido/"
+        },
+        "meaning": {
+          "fa": "متوجه شدم؛ فهمیده‌شده",
+          "en": "understood"
+        },
+        "example": {
+          "text": "Entendido, la pizza tarda unos veinte minutos en prepararse.",
+          "translation": {
+            "fa": "متوجه شدم؛ آماده‌شدن پیتزا حدود بیست دقیقه طول می‌کشد.",
+            "en": "Understood; the pizza takes about twenty minutes to prepare."
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "la",
+        "pronunciation": {
+          "faReading": "لا",
+          "ipa": "/lˈa/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مؤنث مفرد",
+          "en": "the, feminine singular"
+        },
+        "example": {
+          "text": "Entendido, la pizza tarda unos veinte minutos en prepararse.",
+          "translation": {
+            "fa": "متوجه شدم؛ آماده‌شدن پیتزا حدود بیست دقیقه طول می‌کشد.",
+            "en": "Understood; the pizza takes about twenty minutes to prepare."
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "tarda",
+        "pronunciation": {
+          "faReading": "تاردا",
+          "ipa": "/tˈaɾda/"
+        },
+        "meaning": {
+          "fa": "طول می‌کشد",
+          "en": "takes; of time"
+        },
+        "example": {
+          "text": "Entendido, la pizza tarda unos veinte minutos en prepararse.",
+          "translation": {
+            "fa": "متوجه شدم؛ آماده‌شدن پیتزا حدود بیست دقیقه طول می‌کشد.",
+            "en": "Understood; the pizza takes about twenty minutes to prepare."
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "unos",
+        "pronunciation": {
+          "faReading": "اونُس",
+          "ipa": "/ˈunos/"
+        },
+        "meaning": {
+          "fa": "حدود؛ با عدد مذکر",
+          "en": "about; with masculine number"
+        },
+        "example": {
+          "text": "Entendido, la pizza tarda unos veinte minutos en prepararse.",
+          "translation": {
+            "fa": "متوجه شدم؛ آماده‌شدن پیتزا حدود بیست دقیقه طول می‌کشد.",
+            "en": "Understood; the pizza takes about twenty minutes to prepare."
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "veinte",
+        "pronunciation": {
+          "faReading": "بِینتِ",
+          "ipa": "/bˈeinte/"
+        },
+        "meaning": {
+          "fa": "بیست",
+          "en": "twenty"
+        },
+        "example": {
+          "text": "Entendido, la pizza tarda unos veinte minutos en prepararse.",
+          "translation": {
+            "fa": "متوجه شدم؛ آماده‌شدن پیتزا حدود بیست دقیقه طول می‌کشد.",
+            "en": "Understood; the pizza takes about twenty minutes to prepare."
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "minutos",
+        "pronunciation": {
+          "faReading": "مینوتُس",
+          "ipa": "/minˈutos/"
+        },
+        "meaning": {
+          "fa": "دقیقه‌ها؛ دقیقه",
+          "en": "minutes"
+        },
+        "example": {
+          "text": "Entendido, la pizza tarda unos veinte minutos en prepararse.",
+          "translation": {
+            "fa": "متوجه شدم؛ آماده‌شدن پیتزا حدود بیست دقیقه طول می‌کشد.",
+            "en": "Understood; the pizza takes about twenty minutes to prepare."
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "en",
+        "pronunciation": {
+          "faReading": "اِن",
+          "ipa": "/ˈen/"
+        },
+        "meaning": {
+          "fa": "در",
+          "en": "in"
+        },
+        "example": {
+          "text": "Entendido, la pizza tarda unos veinte minutos en prepararse.",
+          "translation": {
+            "fa": "متوجه شدم؛ آماده‌شدن پیتزا حدود بیست دقیقه طول می‌کشد.",
+            "en": "Understood; the pizza takes about twenty minutes to prepare."
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "prepararse",
+        "pronunciation": {
+          "faReading": "پرِپارارسِ",
+          "ipa": "/pɾˌepaɾˈaɾse/"
+        },
+        "meaning": {
+          "fa": "آماده‌شدن",
+          "en": "to be prepared"
+        },
+        "example": {
+          "text": "Entendido, la pizza tarda unos veinte minutos en prepararse.",
+          "translation": {
+            "fa": "متوجه شدم؛ آماده‌شدن پیتزا حدود بیست دقیقه طول می‌کشد.",
+            "en": "Understood; the pizza takes about twenty minutes to prepare."
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "está",
+        "pronunciation": {
+          "faReading": "اِستا",
+          "ipa": "/estˈa/"
+        },
+        "meaning": {
+          "fa": "هست؛ قرار دارد",
+          "en": "is; is located"
+        },
+        "example": {
+          "text": "Está bien, ¿cuánto sale todo?",
+          "translation": {
+            "fa": "خوب است؛ جمع چقدر می‌شود؟",
+            "en": "All right; how much is everything?"
+          }
+        }
+      },
+      {
+        "id": "w044",
+        "text": "bien",
+        "pronunciation": {
+          "faReading": "بیِن",
+          "ipa": "/bjˈen/"
+        },
+        "meaning": {
+          "fa": "خوب",
+          "en": "well"
+        },
+        "example": {
+          "text": "Está bien, ¿cuánto sale todo?",
+          "translation": {
+            "fa": "خوب است؛ جمع چقدر می‌شود؟",
+            "en": "All right; how much is everything?"
+          }
+        }
+      },
+      {
+        "id": "w045",
+        "text": "cuánto",
+        "pronunciation": {
+          "faReading": "کوانتُ",
+          "ipa": "/kwˈanto/"
+        },
+        "meaning": {
+          "fa": "چقدر",
+          "en": "how much; how long"
+        },
+        "example": {
+          "text": "Está bien, ¿cuánto sale todo?",
+          "translation": {
+            "fa": "خوب است؛ جمع چقدر می‌شود؟",
+            "en": "All right; how much is everything?"
+          }
+        }
+      },
+      {
+        "id": "w046",
+        "text": "sale",
+        "pronunciation": {
+          "faReading": "سالِ",
+          "ipa": "/sˈale/"
+        },
+        "meaning": {
+          "fa": "می‌شود؛ دربارهٔ قیمت",
+          "en": "comes to; of price"
+        },
+        "example": {
+          "text": "Está bien, ¿cuánto sale todo?",
+          "translation": {
+            "fa": "خوب است؛ جمع چقدر می‌شود؟",
+            "en": "All right; how much is everything?"
+          }
+        }
+      },
+      {
+        "id": "w047",
+        "text": "el",
+        "pronunciation": {
+          "faReading": "اِل",
+          "ipa": "/ˈel/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مذکر مفرد",
+          "en": "the, masculine singular"
+        },
+        "example": {
+          "text": "El total son quince unidades, y calculamos unos veinte minutos para su pedido.",
+          "translation": {
+            "fa": "جمع پانزده واحد است و برای سفارشتان حدود بیست دقیقه برآورد می‌کنیم.",
+            "en": "The total is fifteen units, and we estimate about twenty minutes for your order."
+          }
+        }
+      },
+      {
+        "id": "w048",
+        "text": "total",
+        "pronunciation": {
+          "faReading": "تُتال",
+          "ipa": "/totˈal/"
+        },
+        "meaning": {
+          "fa": "کل",
+          "en": "total"
+        },
+        "example": {
+          "text": "El total son quince unidades, y calculamos unos veinte minutos para su pedido.",
+          "translation": {
+            "fa": "جمع پانزده واحد است و برای سفارشتان حدود بیست دقیقه برآورد می‌کنیم.",
+            "en": "The total is fifteen units, and we estimate about twenty minutes for your order."
+          }
+        }
+      },
+      {
+        "id": "w049",
+        "text": "son",
+        "pronunciation": {
+          "faReading": "سُن",
+          "ipa": "/sˈon/"
+        },
+        "meaning": {
+          "fa": "هستند",
+          "en": "are"
+        },
+        "example": {
+          "text": "El total son quince unidades, y calculamos unos veinte minutos para su pedido.",
+          "translation": {
+            "fa": "جمع پانزده واحد است و برای سفارشتان حدود بیست دقیقه برآورد می‌کنیم.",
+            "en": "The total is fifteen units, and we estimate about twenty minutes for your order."
+          }
+        }
+      },
+      {
+        "id": "w050",
+        "text": "quince",
+        "pronunciation": {
+          "faReading": "کینسِ",
+          "ipa": "/kˈinse/"
+        },
+        "meaning": {
+          "fa": "پانزده",
+          "en": "fifteen"
+        },
+        "example": {
+          "text": "El total son quince unidades, y calculamos unos veinte minutos para su pedido.",
+          "translation": {
+            "fa": "جمع پانزده واحد است و برای سفارشتان حدود بیست دقیقه برآورد می‌کنیم.",
+            "en": "The total is fifteen units, and we estimate about twenty minutes for your order."
+          }
+        }
+      },
+      {
+        "id": "w051",
+        "text": "unidades",
+        "pronunciation": {
+          "faReading": "اونیدادِس",
+          "ipa": "/ˌunidˈades/"
+        },
+        "meaning": {
+          "fa": "واحدهای تمرینی قیمت",
+          "en": "illustrative price units"
+        },
+        "example": {
+          "text": "El total son quince unidades, y calculamos unos veinte minutos para su pedido.",
+          "translation": {
+            "fa": "جمع پانزده واحد است و برای سفارشتان حدود بیست دقیقه برآورد می‌کنیم.",
+            "en": "The total is fifteen units, and we estimate about twenty minutes for your order."
+          }
+        }
+      },
+      {
+        "id": "w052",
+        "text": "calculamos",
+        "pronunciation": {
+          "faReading": "کالکولامُس",
+          "ipa": "/kˌalkulˈamos/"
+        },
+        "meaning": {
+          "fa": "برآورد می‌کنیم",
+          "en": "we estimate"
+        },
+        "example": {
+          "text": "El total son quince unidades, y calculamos unos veinte minutos para su pedido.",
+          "translation": {
+            "fa": "جمع پانزده واحد است و برای سفارشتان حدود بیست دقیقه برآورد می‌کنیم.",
+            "en": "The total is fifteen units, and we estimate about twenty minutes for your order."
+          }
+        }
+      },
+      {
+        "id": "w053",
+        "text": "su",
+        "pronunciation": {
+          "faReading": "سو",
+          "ipa": "/sˈu/"
+        },
+        "meaning": {
+          "fa": "شما؛ ملکی رسمی مفرد یا جمع",
+          "en": "your; formal singular or plural"
+        },
+        "example": {
+          "text": "El total son quince unidades, y calculamos unos veinte minutos para su pedido.",
+          "translation": {
+            "fa": "جمع پانزده واحد است و برای سفارشتان حدود بیست دقیقه برآورد می‌کنیم.",
+            "en": "The total is fifteen units, and we estimate about twenty minutes for your order."
+          }
+        }
+      },
+      {
+        "id": "w054",
+        "text": "pedido",
+        "pronunciation": {
+          "faReading": "پِدیدُ",
+          "ipa": "/pedˈido/"
+        },
+        "meaning": {
+          "fa": "سفارش؛ اسم",
+          "en": "order; noun"
+        },
+        "example": {
+          "text": "El total son quince unidades, y calculamos unos veinte minutos para su pedido.",
+          "translation": {
+            "fa": "جمع پانزده واحد است و برای سفارشتان حدود بیست دقیقه برآورد می‌کنیم.",
+            "en": "The total is fifteen units, and we estimate about twenty minutes for your order."
+          }
+        }
+      },
+      {
+        "id": "w055",
+        "text": "gracias",
+        "pronunciation": {
+          "faReading": "گراسیاس",
+          "ipa": "/ɡɾˈasjas/"
+        },
+        "meaning": {
+          "fa": "ممنون",
+          "en": "thanks"
+        },
+        "example": {
+          "text": "Gracias, volveré para recogerlo.",
+          "translation": {
+            "fa": "ممنون؛ برای گرفتنش برمی‌گردم.",
+            "en": "Thank you; I will come back to collect it."
+          }
+        }
+      },
+      {
+        "id": "w056",
+        "text": "volveré",
+        "pronunciation": {
+          "faReading": "بُلبِرِ",
+          "ipa": "/bˌolbeɾˈe/"
+        },
+        "meaning": {
+          "fa": "برخواهم گشت",
+          "en": "I will return"
+        },
+        "example": {
+          "text": "Gracias, volveré para recogerlo.",
+          "translation": {
+            "fa": "ممنون؛ برای گرفتنش برمی‌گردم.",
+            "en": "Thank you; I will come back to collect it."
+          }
+        }
+      },
+      {
+        "id": "w057",
+        "text": "recogerlo",
+        "pronunciation": {
+          "faReading": "رِکُخِرلُ",
+          "ipa": "/rˌekoxˈeɾlo/"
+        },
+        "meaning": {
+          "fa": "گرفتن آن؛ تحویل‌گرفتن سفارش",
+          "en": "to collect it; the order"
+        },
+        "example": {
+          "text": "Gracias, volveré para recogerlo.",
+          "translation": {
+            "fa": "ممنون؛ برای گرفتنش برمی‌گردم.",
+            "en": "Thank you; I will come back to collect it."
+          }
+        }
+      },
+      {
+        "id": "w058",
+        "text": "nada",
+        "pronunciation": {
+          "faReading": "نادا",
+          "ipa": "/nˈada/"
+        },
+        "meaning": {
+          "fa": "هیچ؛ در de nada: خواهش می‌کنم",
+          "en": "nothing; in de nada: you are welcome"
+        },
+        "example": {
+          "text": "De nada, ¿me dice su nombre para identificar el pedido?",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ نامتان را می‌گویید تا سفارش مشخص باشد؟",
+            "en": "You are welcome; could you tell me your name to identify the order?"
+          }
+        }
+      },
+      {
+        "id": "w059",
+        "text": "me",
+        "pronunciation": {
+          "faReading": "مِ",
+          "ipa": "/mˈe/"
+        },
+        "meaning": {
+          "fa": "من را؛ به من؛ ضمیر بازتابی اول‌شخص",
+          "en": "me; to me; first-person reflexive"
+        },
+        "example": {
+          "text": "De nada, ¿me dice su nombre para identificar el pedido?",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ نامتان را می‌گویید تا سفارش مشخص باشد؟",
+            "en": "You are welcome; could you tell me your name to identify the order?"
+          }
+        }
+      },
+      {
+        "id": "w060",
+        "text": "dice",
+        "pronunciation": {
+          "faReading": "دیسِ",
+          "ipa": "/dˈise/"
+        },
+        "meaning": {
+          "fa": "می‌گویید؛ رسمی",
+          "en": "you tell; formal"
+        },
+        "example": {
+          "text": "De nada, ¿me dice su nombre para identificar el pedido?",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ نامتان را می‌گویید تا سفارش مشخص باشد؟",
+            "en": "You are welcome; could you tell me your name to identify the order?"
+          }
+        }
+      },
+      {
+        "id": "w061",
+        "text": "nombre",
+        "pronunciation": {
+          "faReading": "نُمبرِ",
+          "ipa": "/nˈombɾe/"
+        },
+        "meaning": {
+          "fa": "نام",
+          "en": "name"
+        },
+        "example": {
+          "text": "De nada, ¿me dice su nombre para identificar el pedido?",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ نامتان را می‌گویید تا سفارش مشخص باشد؟",
+            "en": "You are welcome; could you tell me your name to identify the order?"
+          }
+        }
+      },
+      {
+        "id": "w062",
+        "text": "identificar",
+        "pronunciation": {
+          "faReading": "ایدِنتیفیکار",
+          "ipa": "/ˌidentˌifikˈaɾ/"
+        },
+        "meaning": {
+          "fa": "مشخص‌کردن؛ شناسایی‌کردن",
+          "en": "to identify"
+        },
+        "example": {
+          "text": "De nada, ¿me dice su nombre para identificar el pedido?",
+          "translation": {
+            "fa": "خواهش می‌کنم؛ نامتان را می‌گویید تا سفارش مشخص باشد؟",
+            "en": "You are welcome; could you tell me your name to identify the order?"
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "بیرون‌بر",
+          "en": "Takeaway"
+        },
+        "explanation": {
+          "fa": "para llevar در سفارش یعنی غذا برای خوردن بیرون از محل است، نه رزرو میز.",
+          "en": "Para llevar in an order means food to take away, not a table booking."
+        },
+        "example": {
+          "text": "Quiero pedir una pizza para llevar, por favor.",
+          "translation": {
+            "fa": "می‌خواهم پیتزا برای بیرون‌بر سفارش بدهم، لطفاً.",
+            "en": "I would like to order a pizza to take away, please."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: comida para llevar — یک پیتزای بیرون‌بر",
+          "en": "Pattern: comida para llevar — a pizza to take away"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بیرون‌بر",
+              "en": "Takeaway"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "una pizza para llevar"
+                },
+                {
+                  "text": "comida para llevar"
+                },
+                {
+                  "fa": "یک پیتزای بیرون‌بر",
+                  "en": "a pizza to take away"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "پرسش نوع و اندازه",
+          "en": "Asking type and size"
+        },
+        "explanation": {
+          "fa": "qué pizza نوع و de qué tamaño اندازه را می‌پرسند؛ خطاب quiere رسمی است.",
+          "en": "Qué pizza asks type and de qué tamaño asks size; quiere is formal address."
+        },
+        "example": {
+          "text": "¿Qué pizza quiere y de qué tamaño?",
+          "translation": {
+            "fa": "چه پیتزایی و در چه اندازه‌ای می‌خواهید؟",
+            "en": "What pizza would you like, and what size?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: ¿de qué tamaño? — چه پیتزایی و در چه اندازه‌ای می‌خواهید؟",
+          "en": "Pattern: ¿de qué tamaño? — What pizza would you like, and what size?"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "پرسش نوع و اندازه",
+              "en": "Asking type and size"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "¿Qué pizza quiere y de qué tamaño?"
+                },
+                {
+                  "text": "¿de qué tamaño?"
+                },
+                {
+                  "fa": "چه پیتزایی و در چه اندازه‌ای می‌خواهید؟",
+                  "en": "What pizza would you like, and what size?"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "افزودنی مشروط",
+          "en": "A conditional extra"
+        },
+        "explanation": {
+          "fa": "si es posible درخواست پنیر اضافه را به امکان آن مشروط می‌کند؛ si شرطی تکیه ندارد.",
+          "en": "Si es posible makes extra cheese conditional on availability; conditional si has no accent."
+        },
+        "example": {
+          "text": "Una pizza de pepperoni grande, con queso extra si es posible.",
+          "translation": {
+            "fa": "یک پیتزای پپرونی بزرگ با پنیر اضافه، اگر ممکن است.",
+            "en": "A large pepperoni pizza with extra cheese, if possible."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: con ... si es posible — با پنیر اضافه اگر ممکن است",
+          "en": "Pattern: con ... si es posible — with extra cheese if possible"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "افزودنی مشروط",
+              "en": "A conditional extra"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "con queso extra si es posible"
+                },
+                {
+                  "text": "con ... si es posible"
+                },
+                {
+                  "fa": "با پنیر اضافه اگر ممکن است",
+                  "en": "with extra cheese if possible"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "پایان فهرست سفارش",
+          "en": "Ending an order"
+        },
+        "explanation": {
+          "fa": "eso به اقلام گفته‌شده برمی‌گردد؛ بطری آب آخرین قلم اعلامی است.",
+          "en": "Eso refers to listed items; bottled water is the last stated item."
+        },
+        "example": {
+          "text": "Una botella de agua, por favor, eso es todo.",
+          "translation": {
+            "fa": "یک بطری آب لطفاً؛ همین.",
+            "en": "A bottle of water, please; that is all."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: eso es todo — همین است",
+          "en": "Pattern: eso es todo — that is all"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "پایان فهرست سفارش",
+              "en": "Ending an order"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "eso es todo"
+                },
+                {
+                  "text": "eso es todo"
+                },
+                {
+                  "fa": "همین است",
+                  "en": "that is all"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "مدت آماده‌سازی",
+          "en": "Preparation duration"
+        },
+        "explanation": {
+          "fa": "tardar en با مصدر مدت را بیان می‌کند؛ unos تقریبی است و آماده‌شدن بالفعل را ثابت نمی‌کند.",
+          "en": "Tardar en plus infinitive expresses duration; unos is approximate and does not establish actual readiness."
+        },
+        "example": {
+          "text": "Entendido, la pizza tarda unos veinte minutos en prepararse.",
+          "translation": {
+            "fa": "متوجه شدم؛ آماده‌شدن پیتزا حدود بیست دقیقه طول می‌کشد.",
+            "en": "Understood; the pizza takes about twenty minutes to prepare."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: tardar + duración + en + infinitivo — آماده‌شدن حدود بیست دقیقه طول می‌کشد",
+          "en": "Pattern: tardar + duración + en + infinitivo — takes about twenty minutes to prepare"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "مدت آماده‌سازی",
+              "en": "Preparation duration"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "tarda unos veinte minutos en prepararse"
+                },
+                {
+                  "text": "tardar + duración + en + infinitivo"
+                },
+                {
+                  "fa": "آماده‌شدن حدود بیست دقیقه طول می‌کشد",
+                  "en": "takes about twenty minutes to prepare"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g06",
+        "title": {
+          "fa": "بازگشت برنامه‌ریزی‌شده",
+          "en": "A planned return"
+        },
+        "explanation": {
+          "fa": "volveré آینده و lo سفارش است؛ هنوز نام داده یا سفارش تحویل‌گرفته نشده.",
+          "en": "Volveré is future and lo is the order; a name or completed collection is not reported."
+        },
+        "example": {
+          "text": "Gracias, volveré para recogerlo.",
+          "translation": {
+            "fa": "ممنون؛ برای گرفتنش برمی‌گردم.",
+            "en": "Thank you; I will come back to collect it."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: volveré para + infinitivo — برای گرفتنش برمی‌گردم",
+          "en": "Pattern: volveré para + infinitivo — I will come back to collect it"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بازگشت برنامه‌ریزی‌شده",
+              "en": "A planned return"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "volveré para recogerlo"
+                },
+                {
+                  "text": "volveré para + infinitivo"
+                },
+                {
+                  "fa": "برای گرفتنش برمی‌گردم",
+                  "en": "I will come back to collect it"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "una pizza para llevar",
+        "pronunciation": {
+          "faReading": "اونا پیتسا پارا یِبار",
+          "ipa": "/ˈuna pˈitsa pˌaɾa ʝebˈaɾ/"
+        },
+        "meaning": {
+          "fa": "یک پیتزای بیرون‌بر",
+          "en": "a pizza to take away"
+        },
+        "context": {
+          "fa": "para llevar در سفارش یعنی غذا برای خوردن بیرون از محل است، نه رزرو میز.",
+          "en": "Para llevar in an order means food to take away, not a table booking."
+        },
+        "example": {
+          "text": "Quiero pedir una pizza para llevar, por favor.",
+          "translation": {
+            "fa": "می‌خواهم پیتزا برای بیرون‌بر سفارش بدهم، لطفاً.",
+            "en": "I would like to order a pizza to take away, please."
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "¿Qué pizza quiere y de qué tamaño?",
+        "pronunciation": {
+          "faReading": "کِ پیتسا کیِرِ ای دِ کِ تامانیُ",
+          "ipa": "/kˈe pˈitsa kjˈeɾe i de kˈe tamˈaɲo/"
+        },
+        "meaning": {
+          "fa": "چه پیتزایی و در چه اندازه‌ای می‌خواهید؟",
+          "en": "What pizza would you like, and what size?"
+        },
+        "context": {
+          "fa": "qué pizza نوع و de qué tamaño اندازه را می‌پرسند؛ خطاب quiere رسمی است.",
+          "en": "Qué pizza asks type and de qué tamaño asks size; quiere is formal address."
+        },
+        "example": {
+          "text": "¿Qué pizza quiere y de qué tamaño?",
+          "translation": {
+            "fa": "چه پیتزایی و در چه اندازه‌ای می‌خواهید؟",
+            "en": "What pizza would you like, and what size?"
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "con queso extra si es posible",
+        "pronunciation": {
+          "faReading": "کُن کِسُ اِکسترا سی اِس پُسیبلِ",
+          "ipa": "/kon kˈeso ˈekstɾa si ˈes posˈible/"
+        },
+        "meaning": {
+          "fa": "با پنیر اضافه اگر ممکن است",
+          "en": "with extra cheese if possible"
+        },
+        "context": {
+          "fa": "si es posible درخواست پنیر اضافه را به امکان آن مشروط می‌کند؛ si شرطی تکیه ندارد.",
+          "en": "Si es posible makes extra cheese conditional on availability; conditional si has no accent."
+        },
+        "example": {
+          "text": "Una pizza de pepperoni grande, con queso extra si es posible.",
+          "translation": {
+            "fa": "یک پیتزای پپرونی بزرگ با پنیر اضافه، اگر ممکن است.",
+            "en": "A large pepperoni pizza with extra cheese, if possible."
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "eso es todo",
+        "pronunciation": {
+          "faReading": "اِسُ اِس تُدُ",
+          "ipa": "/ˈeso ˈes tˈodo/"
+        },
+        "meaning": {
+          "fa": "همین است",
+          "en": "that is all"
+        },
+        "context": {
+          "fa": "eso به اقلام گفته‌شده برمی‌گردد؛ بطری آب آخرین قلم اعلامی است.",
+          "en": "Eso refers to listed items; bottled water is the last stated item."
+        },
+        "example": {
+          "text": "Una botella de agua, por favor, eso es todo.",
+          "translation": {
+            "fa": "یک بطری آب لطفاً؛ همین.",
+            "en": "A bottle of water, please; that is all."
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "tarda unos veinte minutos en prepararse",
+        "pronunciation": {
+          "faReading": "تاردا اونُس بِینتِ مینوتُس اِم پرِپارارسِ",
+          "ipa": "/tˈaɾda ˈunos bˈeinte minˈutos em pɾˌepaɾˈaɾse/"
+        },
+        "meaning": {
+          "fa": "آماده‌شدن حدود بیست دقیقه طول می‌کشد",
+          "en": "takes about twenty minutes to prepare"
+        },
+        "context": {
+          "fa": "tardar en با مصدر مدت را بیان می‌کند؛ unos تقریبی است و آماده‌شدن بالفعل را ثابت نمی‌کند.",
+          "en": "Tardar en plus infinitive expresses duration; unos is approximate and does not establish actual readiness."
+        },
+        "example": {
+          "text": "Entendido, la pizza tarda unos veinte minutos en prepararse.",
+          "translation": {
+            "fa": "متوجه شدم؛ آماده‌شدن پیتزا حدود بیست دقیقه طول می‌کشد.",
+            "en": "Understood; the pizza takes about twenty minutes to prepare."
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "volveré para recogerlo",
+        "pronunciation": {
+          "faReading": "بُلبِرِ پارا رِکُخِرلُ",
+          "ipa": "/bˌolbeɾˈe pˌaɾa rˌekoxˈeɾlo/"
+        },
+        "meaning": {
+          "fa": "برای گرفتنش برمی‌گردم",
+          "en": "I will come back to collect it"
+        },
+        "context": {
+          "fa": "volveré آینده و lo سفارش است؛ هنوز نام داده یا سفارش تحویل‌گرفته نشده.",
+          "en": "Volveré is future and lo is the order; a name or completed collection is not reported."
+        },
+        "example": {
+          "text": "Gracias, volveré para recogerlo.",
+          "translation": {
+            "fa": "ممنون؛ برای گرفتنش برمی‌گردم.",
+            "en": "Thank you; I will come back to collect it."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "آرمان چه نوع سفارشی می‌دهد؟",
+          "en": "What kind of order does Arman place?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "میز کنار پنجره",
+              "en": "A window table"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "شام جشن نامزدی",
+              "en": "An engagement dinner"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "پیتزای بیرون‌بر",
+              "en": "A takeaway pizza"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "para llevar نوع سفارش است.",
+          "en": "Para llevar identifies takeaway."
+        },
+        "evidenceTurnIds": [
+          "t01",
+          "t03"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "پیتزا چه نوع و اندازه‌ای است؟",
+          "en": "What pizza type and size are requested?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "متوسط گیاه‌خواری",
+              "en": "Medium vegetarian"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "پپرونی بزرگ با پنیر اضافه در صورت امکان",
+              "en": "Large pepperoni with extra cheese if possible"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "کوچک بدون پنیر",
+              "en": "Small without cheese"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "grande و queso extra si es posible درخواست‌اند.",
+          "en": "Grande and queso extra si es posible state the request."
+        },
+        "evidenceTurnIds": [
+          "t03"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "چه نوشیدنی‌ای می‌خواهد؟",
+          "en": "What drink does he want?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "بطری آب",
+              "en": "A bottle of water"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "لیوان شیر",
+              "en": "A glass of milk"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "چای با لیمو",
+              "en": "Tea with lemon"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "una botella de agua آخرین قلم است.",
+          "en": "Una botella de agua is the final item."
+        },
+        "evidenceTurnIds": [
+          "t05"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "جمع و زمان برآوردی چیست؟",
+          "en": "What are the total and estimated time?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "بیست واحد؛ پنج دقیقه",
+              "en": "Twenty units; five minutes"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "ده واحد؛ یک ساعت",
+              "en": "Ten units; one hour"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "پانزده واحد؛ حدود بیست دقیقه",
+              "en": "Fifteen units; about twenty minutes"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "واحدها تمرینی‌اند و unos زمان را تقریبی می‌کند.",
+          "en": "Units are illustrative and unos makes time approximate."
+        },
+        "evidenceTurnIds": [
+          "t06",
+          "t08"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "آیا نام و تحویل سفارش تأیید شده‌اند؟",
+          "en": "Are the name and collection confirmed?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "بله؛ نام اعلام شده",
+              "en": "Yes; the name was given"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "نه؛ نام پرسیده می‌شود و بازگشت آینده است",
+              "en": "No; the name is requested and the return is future"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "بله؛ سفارش دریافت شده",
+              "en": "Yes; the order was collected"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "volveré آینده و نوبت آخر پرسش بی‌پاسخ نام است.",
+          "en": "Volveré is future and the last turn is an unanswered name question."
+        },
+        "evidenceTurnIds": [
+          "t09",
+          "t10"
+        ]
+      }
+    ]
+  }
+}
