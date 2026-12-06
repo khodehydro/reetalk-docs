@@ -1,0 +1,2932 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "es-t06-s03",
+  "categoryId": "grocery-and-daily-shopping",
+  "targetLanguage": "es",
+  "locale": "es-419",
+  "level": "A1",
+  "title": {
+    "fa": "در صف صندوق",
+    "en": "At the Checkout"
+  },
+  "objective": {
+    "fa": "در صندوق دربارهٔ تعداد و تخفیف و پرداخت سؤال کن و رسید پس از تأیید را بفهم.",
+    "en": "Ask about item count, discount and payment at checkout and understand a receipt after confirmation."
+  },
+  "speakers": [
+    {
+      "id": "customer",
+      "name": "Customer",
+      "gender": "woman"
+    },
+    {
+      "id": "cashier",
+      "name": "Cashier",
+      "gender": "man"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "customer",
+      "text": "Buenos días, ¿puede cobrarme estos artículos, por favor?",
+      "translation": {
+        "fa": "صبح بخیر؛ می‌شود این کالاها را برایم حساب کنید؟",
+        "en": "Good morning; could you ring up these items for me, please?"
+      },
+      "tokens": [
+        {
+          "surface": "Buenos",
+          "gloss": {
+            "fa": "خوب، مذکر جمع؛ در سلام صبح",
+            "en": "good, masculine plural, in greeting"
+          }
+        },
+        {
+          "surface": "días,",
+          "gloss": {
+            "fa": "روزها؛ در buenos días: صبح بخیر",
+            "en": "days; in buenos días: morning greeting"
+          }
+        },
+        {
+          "surface": "¿puede",
+          "gloss": {
+            "fa": "می‌توانید؛ می‌تواند",
+            "en": "can, formal you; can"
+          }
+        },
+        {
+          "surface": "cobrarme",
+          "gloss": {
+            "fa": "خرید را برایم حساب‌کردن",
+            "en": "to ring up my purchase"
+          }
+        },
+        {
+          "surface": "estos",
+          "gloss": {
+            "fa": "این‌ها؛ مذکر جمع",
+            "en": "these; masculine plural"
+          }
+        },
+        {
+          "surface": "artículos,",
+          "gloss": {
+            "fa": "کالاها",
+            "en": "items"
+          }
+        },
+        {
+          "surface": "por",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "favor?",
+          "gloss": {
+            "fa": "لطف؛ در por favor: لطفاً",
+            "en": "favor; in por favor: please"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "cashier",
+      "text": "Por supuesto, póngalos aquí en el mostrador, los escanearé uno por uno.",
+      "translation": {
+        "fa": "حتماً؛ اینجا روی پیشخوان بگذارید؛ یکی‌یکی اسکنشان می‌کنم.",
+        "en": "Of course; put them here on the counter; I will scan them one by one."
+      },
+      "tokens": [
+        {
+          "surface": "Por",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "supuesto,",
+          "gloss": {
+            "fa": "در por supuesto: حتماً",
+            "en": "in por supuesto: of course"
+          }
+        },
+        {
+          "surface": "póngalos",
+          "gloss": {
+            "fa": "آنها را بگذارید؛ رسمی",
+            "en": "put them; formal command"
+          }
+        },
+        {
+          "surface": "aquí",
+          "gloss": {
+            "fa": "اینجا",
+            "en": "here"
+          }
+        },
+        {
+          "surface": "en",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "mostrador,",
+          "gloss": {
+            "fa": "پیشخوان",
+            "en": "counter"
+          }
+        },
+        {
+          "surface": "los",
+          "gloss": {
+            "fa": "آنها را؛ کالاها را",
+            "en": "them; the items"
+          }
+        },
+        {
+          "surface": "escanearé",
+          "gloss": {
+            "fa": "اسکن خواهم کرد",
+            "en": "I will scan"
+          }
+        },
+        {
+          "surface": "uno",
+          "gloss": {
+            "fa": "یک؛ یکی",
+            "en": "one"
+          }
+        },
+        {
+          "surface": "por",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "uno.",
+          "gloss": {
+            "fa": "یک؛ یکی",
+            "en": "one"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "customer",
+      "text": "Hay ocho artículos, y dos de ellos están en promoción.",
+      "translation": {
+        "fa": "هشت کالا هست و دو تا از آنها در طرح تخفیف‌اند.",
+        "en": "There are eight items, and two of them are on promotion."
+      },
+      "tokens": [
+        {
+          "surface": "Hay",
+          "gloss": {
+            "fa": "وجود دارد",
+            "en": "there is; there are"
+          }
+        },
+        {
+          "surface": "ocho",
+          "gloss": {
+            "fa": "هشت",
+            "en": "eight"
+          }
+        },
+        {
+          "surface": "artículos,",
+          "gloss": {
+            "fa": "کالاها",
+            "en": "items"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "dos",
+          "gloss": {
+            "fa": "دو",
+            "en": "two"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "ellos",
+          "gloss": {
+            "fa": "آنها، مذکر یا مختلط",
+            "en": "them, masculine or mixed"
+          }
+        },
+        {
+          "surface": "están",
+          "gloss": {
+            "fa": "هستند",
+            "en": "are"
+          }
+        },
+        {
+          "surface": "en",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "promoción.",
+          "gloss": {
+            "fa": "طرح تخفیف",
+            "en": "promotion"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "cashier",
+      "text": "Sí, veo la promoción en la pantalla, el descuento ya está aplicado.",
+      "translation": {
+        "fa": "بله؛ طرح را روی صفحه می‌بینم؛ تخفیف اعمال شده است.",
+        "en": "Yes; I see the promotion on the screen; the discount is already applied."
+      },
+      "tokens": [
+        {
+          "surface": "Sí,",
+          "gloss": {
+            "fa": "بله",
+            "en": "yes"
+          }
+        },
+        {
+          "surface": "veo",
+          "gloss": {
+            "fa": "می‌بینم؛ تماشا می‌کنم",
+            "en": "I watch; I see"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "promoción",
+          "gloss": {
+            "fa": "طرح تخفیف",
+            "en": "promotion"
+          }
+        },
+        {
+          "surface": "en",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "pantalla,",
+          "gloss": {
+            "fa": "صفحهٔ نمایش",
+            "en": "screen"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "descuento",
+          "gloss": {
+            "fa": "تخفیف",
+            "en": "discount"
+          }
+        },
+        {
+          "surface": "ya",
+          "gloss": {
+            "fa": "قبلاً؛ تاکنون",
+            "en": "already"
+          }
+        },
+        {
+          "surface": "está",
+          "gloss": {
+            "fa": "هست؛ قرار دارد",
+            "en": "is; is located"
+          }
+        },
+        {
+          "surface": "aplicado.",
+          "gloss": {
+            "fa": "اعمال‌شده؛ تخفیف",
+            "en": "applied; of a discount"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "customer",
+      "text": "Bien, ¿aceptan pago con tarjeta?",
+      "translation": {
+        "fa": "خوب؛ پرداخت با کارت قبول می‌کنید؟",
+        "en": "Good; do you accept card payment?"
+      },
+      "tokens": [
+        {
+          "surface": "Bien,",
+          "gloss": {
+            "fa": "خوب",
+            "en": "well"
+          }
+        },
+        {
+          "surface": "¿aceptan",
+          "gloss": {
+            "fa": "قبول می‌کنید؛ خطاب جمع یا مجموعه",
+            "en": "you accept; plural or establishment"
+          }
+        },
+        {
+          "surface": "pago",
+          "gloss": {
+            "fa": "پرداخت؛ اسم",
+            "en": "payment; noun"
+          }
+        },
+        {
+          "surface": "con",
+          "gloss": {
+            "fa": "با",
+            "en": "with"
+          }
+        },
+        {
+          "surface": "tarjeta?",
+          "gloss": {
+            "fa": "کارت",
+            "en": "card"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "cashier",
+      "text": "Sí, puede pagar con tarjeta o en efectivo, como prefiera.",
+      "translation": {
+        "fa": "بله؛ می‌توانید با کارت یا نقد، هرطور ترجیح می‌دهید، پرداخت کنید.",
+        "en": "Yes; you can pay by card or cash, as you prefer."
+      },
+      "tokens": [
+        {
+          "surface": "Sí,",
+          "gloss": {
+            "fa": "بله",
+            "en": "yes"
+          }
+        },
+        {
+          "surface": "puede",
+          "gloss": {
+            "fa": "می‌توانید؛ می‌تواند",
+            "en": "can, formal you; can"
+          }
+        },
+        {
+          "surface": "pagar",
+          "gloss": {
+            "fa": "پرداخت‌کردن",
+            "en": "to pay"
+          }
+        },
+        {
+          "surface": "con",
+          "gloss": {
+            "fa": "با",
+            "en": "with"
+          }
+        },
+        {
+          "surface": "tarjeta",
+          "gloss": {
+            "fa": "کارت",
+            "en": "card"
+          }
+        },
+        {
+          "surface": "o",
+          "gloss": {
+            "fa": "یا",
+            "en": "or"
+          }
+        },
+        {
+          "surface": "en",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "efectivo,",
+          "gloss": {
+            "fa": "نقد؛ در en efectivo",
+            "en": "cash; in en efectivo"
+          }
+        },
+        {
+          "surface": "como",
+          "gloss": {
+            "fa": "هرطور؛ در como prefiera",
+            "en": "as; in as you prefer"
+          }
+        },
+        {
+          "surface": "prefiera.",
+          "gloss": {
+            "fa": "ترجیح دهید؛ التزامی رسمی",
+            "en": "you prefer; formal subjunctive"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "customer",
+      "text": "Pagaré con tarjeta, ¿cuánto es el total después del descuento?",
+      "translation": {
+        "fa": "با کارت پرداخت می‌کنم؛ جمع بعد از تخفیف چقدر است؟",
+        "en": "I will pay by card; what is the total after the discount?"
+      },
+      "tokens": [
+        {
+          "surface": "Pagaré",
+          "gloss": {
+            "fa": "پرداخت خواهم کرد",
+            "en": "I will pay"
+          }
+        },
+        {
+          "surface": "con",
+          "gloss": {
+            "fa": "با",
+            "en": "with"
+          }
+        },
+        {
+          "surface": "tarjeta,",
+          "gloss": {
+            "fa": "کارت",
+            "en": "card"
+          }
+        },
+        {
+          "surface": "¿cuánto",
+          "gloss": {
+            "fa": "چقدر",
+            "en": "how much; how long"
+          }
+        },
+        {
+          "surface": "es",
+          "gloss": {
+            "fa": "است",
+            "en": "is"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "total",
+          "gloss": {
+            "fa": "کل",
+            "en": "total"
+          }
+        },
+        {
+          "surface": "después",
+          "gloss": {
+            "fa": "پس از",
+            "en": "after"
+          }
+        },
+        {
+          "surface": "del",
+          "gloss": {
+            "fa": "ازِ؛ ترکیب de و el",
+            "en": "of the; de + el"
+          }
+        },
+        {
+          "surface": "descuento?",
+          "gloss": {
+            "fa": "تخفیف",
+            "en": "discount"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "cashier",
+      "text": "El total son doce unidades, use el terminal y le daré el ticket cuando se confirme el pago.",
+      "translation": {
+        "fa": "جمع دوازده واحد است؛ از دستگاه استفاده کنید؛ وقتی پرداخت تأیید شد رسید را می‌دهم.",
+        "en": "The total is twelve units; use the terminal and I will give you the receipt when payment is confirmed."
+      },
+      "tokens": [
+        {
+          "surface": "El",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "total",
+          "gloss": {
+            "fa": "کل",
+            "en": "total"
+          }
+        },
+        {
+          "surface": "son",
+          "gloss": {
+            "fa": "هستند",
+            "en": "are"
+          }
+        },
+        {
+          "surface": "doce",
+          "gloss": {
+            "fa": "دوازده",
+            "en": "twelve"
+          }
+        },
+        {
+          "surface": "unidades,",
+          "gloss": {
+            "fa": "واحدهای تمرینی قیمت",
+            "en": "illustrative price units"
+          }
+        },
+        {
+          "surface": "use",
+          "gloss": {
+            "fa": "استفاده کنید؛ امر رسمی",
+            "en": "use; formal command"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "terminal",
+          "gloss": {
+            "fa": "دستگاه پرداخت",
+            "en": "payment terminal"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "le",
+          "gloss": {
+            "fa": "به شما؛ خطاب رسمی مفرد",
+            "en": "to you; formal singular"
+          }
+        },
+        {
+          "surface": "daré",
+          "gloss": {
+            "fa": "خواهم داد",
+            "en": "I will give"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "ticket",
+          "gloss": {
+            "fa": "رسید خرید",
+            "en": "receipt"
+          }
+        },
+        {
+          "surface": "cuando",
+          "gloss": {
+            "fa": "وقتی",
+            "en": "when"
+          }
+        },
+        {
+          "surface": "se",
+          "gloss": {
+            "fa": "نشانگر مجهول در تأیید پرداخت",
+            "en": "passive marker for payment confirmation"
+          }
+        },
+        {
+          "surface": "confirme",
+          "gloss": {
+            "fa": "تأیید کند یا کنید؛ التزامی یا امر رسمی",
+            "en": "confirms; subjunctive or formal command"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "pago.",
+          "gloss": {
+            "fa": "پرداخت؛ اسم",
+            "en": "payment; noun"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "customer",
+      "text": "El pago ya está confirmado y tengo el ticket, muchas gracias.",
+      "translation": {
+        "fa": "پرداخت تأیید شده و رسید را دارم؛ خیلی ممنون.",
+        "en": "Payment is now confirmed and I have the receipt; thank you very much."
+      },
+      "tokens": [
+        {
+          "surface": "El",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "pago",
+          "gloss": {
+            "fa": "پرداخت؛ اسم",
+            "en": "payment; noun"
+          }
+        },
+        {
+          "surface": "ya",
+          "gloss": {
+            "fa": "قبلاً؛ تاکنون",
+            "en": "already"
+          }
+        },
+        {
+          "surface": "está",
+          "gloss": {
+            "fa": "هست؛ قرار دارد",
+            "en": "is; is located"
+          }
+        },
+        {
+          "surface": "confirmado",
+          "gloss": {
+            "fa": "تأییدشده",
+            "en": "confirmed"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "tengo",
+          "gloss": {
+            "fa": "دارم",
+            "en": "I have"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "ticket,",
+          "gloss": {
+            "fa": "رسید خرید",
+            "en": "receipt"
+          }
+        },
+        {
+          "surface": "muchas",
+          "gloss": {
+            "fa": "بسیار، مؤنث جمع",
+            "en": "many, feminine"
+          }
+        },
+        {
+          "surface": "gracias.",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "cashier",
+      "text": "Gracias por comprar con nosotros, que tenga un buen día.",
+      "translation": {
+        "fa": "ممنون که از ما خرید کردید؛ روز خوبی داشته باشید.",
+        "en": "Thank you for shopping with us; have a good day."
+      },
+      "tokens": [
+        {
+          "surface": "Gracias",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        },
+        {
+          "surface": "por",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "comprar",
+          "gloss": {
+            "fa": "خریدن",
+            "en": "to buy"
+          }
+        },
+        {
+          "surface": "con",
+          "gloss": {
+            "fa": "با",
+            "en": "with"
+          }
+        },
+        {
+          "surface": "nosotros,",
+          "gloss": {
+            "fa": "ما؛ پس از حرف اضافه",
+            "en": "us; after preposition"
+          }
+        },
+        {
+          "surface": "que",
+          "gloss": {
+            "fa": "که؛ پیوند یا ضمیر موصولی",
+            "en": "that; conjunction or relative pronoun"
+          }
+        },
+        {
+          "surface": "tenga",
+          "gloss": {
+            "fa": "داشته باشید؛ رسمی التزامی",
+            "en": "you have; formal subjunctive"
+          }
+        },
+        {
+          "surface": "un",
+          "gloss": {
+            "fa": "یک، مذکر",
+            "en": "a; one, masculine"
+          }
+        },
+        {
+          "surface": "buen",
+          "gloss": {
+            "fa": "خوب، پیش از اسم مذکر",
+            "en": "good, before masculine noun"
+          }
+        },
+        {
+          "surface": "día.",
+          "gloss": {
+            "fa": "روز",
+            "en": "day"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "buenos",
+        "pronunciation": {
+          "faReading": "بوِنُس",
+          "ipa": "/bwˈenos/"
+        },
+        "meaning": {
+          "fa": "خوب، مذکر جمع؛ در سلام صبح",
+          "en": "good, masculine plural, in greeting"
+        },
+        "example": {
+          "text": "Buenos días, ¿puede cobrarme estos artículos, por favor?",
+          "translation": {
+            "fa": "صبح بخیر؛ می‌شود این کالاها را برایم حساب کنید؟",
+            "en": "Good morning; could you ring up these items for me, please?"
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "días",
+        "pronunciation": {
+          "faReading": "دیاس",
+          "ipa": "/dˈias/"
+        },
+        "meaning": {
+          "fa": "روزها؛ در buenos días: صبح بخیر",
+          "en": "days; in buenos días: morning greeting"
+        },
+        "example": {
+          "text": "Buenos días, ¿puede cobrarme estos artículos, por favor?",
+          "translation": {
+            "fa": "صبح بخیر؛ می‌شود این کالاها را برایم حساب کنید؟",
+            "en": "Good morning; could you ring up these items for me, please?"
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "puede",
+        "pronunciation": {
+          "faReading": "پوِدِ",
+          "ipa": "/pwˈede/"
+        },
+        "meaning": {
+          "fa": "می‌توانید؛ می‌تواند",
+          "en": "can, formal you; can"
+        },
+        "example": {
+          "text": "Buenos días, ¿puede cobrarme estos artículos, por favor?",
+          "translation": {
+            "fa": "صبح بخیر؛ می‌شود این کالاها را برایم حساب کنید؟",
+            "en": "Good morning; could you ring up these items for me, please?"
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "cobrarme",
+        "pronunciation": {
+          "faReading": "کُبرارمِ",
+          "ipa": "/kobɾˈaɾme/"
+        },
+        "meaning": {
+          "fa": "خرید را برایم حساب‌کردن",
+          "en": "to ring up my purchase"
+        },
+        "example": {
+          "text": "Buenos días, ¿puede cobrarme estos artículos, por favor?",
+          "translation": {
+            "fa": "صبح بخیر؛ می‌شود این کالاها را برایم حساب کنید؟",
+            "en": "Good morning; could you ring up these items for me, please?"
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "estos",
+        "pronunciation": {
+          "faReading": "اِستُس",
+          "ipa": "/ˈestos/"
+        },
+        "meaning": {
+          "fa": "این‌ها؛ مذکر جمع",
+          "en": "these; masculine plural"
+        },
+        "example": {
+          "text": "Buenos días, ¿puede cobrarme estos artículos, por favor?",
+          "translation": {
+            "fa": "صبح بخیر؛ می‌شود این کالاها را برایم حساب کنید؟",
+            "en": "Good morning; could you ring up these items for me, please?"
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "artículos",
+        "pronunciation": {
+          "faReading": "اَرتیکولُس",
+          "ipa": "/aɾtˈikulos/"
+        },
+        "meaning": {
+          "fa": "کالاها",
+          "en": "items"
+        },
+        "example": {
+          "text": "Buenos días, ¿puede cobrarme estos artículos, por favor?",
+          "translation": {
+            "fa": "صبح بخیر؛ می‌شود این کالاها را برایم حساب کنید؟",
+            "en": "Good morning; could you ring up these items for me, please?"
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "por",
+        "pronunciation": {
+          "faReading": "پُر",
+          "ipa": "/pˈoɾ/"
+        },
+        "meaning": {
+          "fa": "برای؛ به‌خاطر",
+          "en": "for; because of"
+        },
+        "example": {
+          "text": "Buenos días, ¿puede cobrarme estos artículos, por favor?",
+          "translation": {
+            "fa": "صبح بخیر؛ می‌شود این کالاها را برایم حساب کنید؟",
+            "en": "Good morning; could you ring up these items for me, please?"
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "favor",
+        "pronunciation": {
+          "faReading": "فابُر",
+          "ipa": "/fabˈoɾ/"
+        },
+        "meaning": {
+          "fa": "لطف؛ در por favor: لطفاً",
+          "en": "favor; in por favor: please"
+        },
+        "example": {
+          "text": "Buenos días, ¿puede cobrarme estos artículos, por favor?",
+          "translation": {
+            "fa": "صبح بخیر؛ می‌شود این کالاها را برایم حساب کنید؟",
+            "en": "Good morning; could you ring up these items for me, please?"
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "supuesto",
+        "pronunciation": {
+          "faReading": "سوپوِستُ",
+          "ipa": "/supwˈesto/"
+        },
+        "meaning": {
+          "fa": "در por supuesto: حتماً",
+          "en": "in por supuesto: of course"
+        },
+        "example": {
+          "text": "Por supuesto, póngalos aquí en el mostrador, los escanearé uno por uno.",
+          "translation": {
+            "fa": "حتماً؛ اینجا روی پیشخوان بگذارید؛ یکی‌یکی اسکنشان می‌کنم.",
+            "en": "Of course; put them here on the counter; I will scan them one by one."
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "póngalos",
+        "pronunciation": {
+          "faReading": "پُنگالُس",
+          "ipa": "/pˈoŋɡalos/"
+        },
+        "meaning": {
+          "fa": "آنها را بگذارید؛ رسمی",
+          "en": "put them; formal command"
+        },
+        "example": {
+          "text": "Por supuesto, póngalos aquí en el mostrador, los escanearé uno por uno.",
+          "translation": {
+            "fa": "حتماً؛ اینجا روی پیشخوان بگذارید؛ یکی‌یکی اسکنشان می‌کنم.",
+            "en": "Of course; put them here on the counter; I will scan them one by one."
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "aquí",
+        "pronunciation": {
+          "faReading": "اَکی",
+          "ipa": "/akˈi/"
+        },
+        "meaning": {
+          "fa": "اینجا",
+          "en": "here"
+        },
+        "example": {
+          "text": "Por supuesto, póngalos aquí en el mostrador, los escanearé uno por uno.",
+          "translation": {
+            "fa": "حتماً؛ اینجا روی پیشخوان بگذارید؛ یکی‌یکی اسکنشان می‌کنم.",
+            "en": "Of course; put them here on the counter; I will scan them one by one."
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "en",
+        "pronunciation": {
+          "faReading": "اِن",
+          "ipa": "/ˈen/"
+        },
+        "meaning": {
+          "fa": "در",
+          "en": "in"
+        },
+        "example": {
+          "text": "Por supuesto, póngalos aquí en el mostrador, los escanearé uno por uno.",
+          "translation": {
+            "fa": "حتماً؛ اینجا روی پیشخوان بگذارید؛ یکی‌یکی اسکنشان می‌کنم.",
+            "en": "Of course; put them here on the counter; I will scan them one by one."
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "el",
+        "pronunciation": {
+          "faReading": "اِل",
+          "ipa": "/ˈel/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مذکر مفرد",
+          "en": "the, masculine singular"
+        },
+        "example": {
+          "text": "Por supuesto, póngalos aquí en el mostrador, los escanearé uno por uno.",
+          "translation": {
+            "fa": "حتماً؛ اینجا روی پیشخوان بگذارید؛ یکی‌یکی اسکنشان می‌کنم.",
+            "en": "Of course; put them here on the counter; I will scan them one by one."
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "mostrador",
+        "pronunciation": {
+          "faReading": "مُسترادُر",
+          "ipa": "/mˌostɾadˈoɾ/"
+        },
+        "meaning": {
+          "fa": "پیشخوان",
+          "en": "counter"
+        },
+        "example": {
+          "text": "Por supuesto, póngalos aquí en el mostrador, los escanearé uno por uno.",
+          "translation": {
+            "fa": "حتماً؛ اینجا روی پیشخوان بگذارید؛ یکی‌یکی اسکنشان می‌کنم.",
+            "en": "Of course; put them here on the counter; I will scan them one by one."
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "los",
+        "pronunciation": {
+          "faReading": "لُس",
+          "ipa": "/lˈos/"
+        },
+        "meaning": {
+          "fa": "آنها را؛ کالاها را",
+          "en": "them; the items"
+        },
+        "example": {
+          "text": "Por supuesto, póngalos aquí en el mostrador, los escanearé uno por uno.",
+          "translation": {
+            "fa": "حتماً؛ اینجا روی پیشخوان بگذارید؛ یکی‌یکی اسکنشان می‌کنم.",
+            "en": "Of course; put them here on the counter; I will scan them one by one."
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "escanearé",
+        "pronunciation": {
+          "faReading": "اِسکانِارِ",
+          "ipa": "/ˌeskanˌeaɾˈe/"
+        },
+        "meaning": {
+          "fa": "اسکن خواهم کرد",
+          "en": "I will scan"
+        },
+        "example": {
+          "text": "Por supuesto, póngalos aquí en el mostrador, los escanearé uno por uno.",
+          "translation": {
+            "fa": "حتماً؛ اینجا روی پیشخوان بگذارید؛ یکی‌یکی اسکنشان می‌کنم.",
+            "en": "Of course; put them here on the counter; I will scan them one by one."
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "uno",
+        "pronunciation": {
+          "faReading": "اونُ",
+          "ipa": "/ˈuno/"
+        },
+        "meaning": {
+          "fa": "یک؛ یکی",
+          "en": "one"
+        },
+        "example": {
+          "text": "Por supuesto, póngalos aquí en el mostrador, los escanearé uno por uno.",
+          "translation": {
+            "fa": "حتماً؛ اینجا روی پیشخوان بگذارید؛ یکی‌یکی اسکنشان می‌کنم.",
+            "en": "Of course; put them here on the counter; I will scan them one by one."
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "hay",
+        "pronunciation": {
+          "faReading": "اَی",
+          "ipa": "/ˈai/"
+        },
+        "meaning": {
+          "fa": "وجود دارد",
+          "en": "there is; there are"
+        },
+        "example": {
+          "text": "Hay ocho artículos, y dos de ellos están en promoción.",
+          "translation": {
+            "fa": "هشت کالا هست و دو تا از آنها در طرح تخفیف‌اند.",
+            "en": "There are eight items, and two of them are on promotion."
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "ocho",
+        "pronunciation": {
+          "faReading": "اُچُ",
+          "ipa": "/ˈotʃo/"
+        },
+        "meaning": {
+          "fa": "هشت",
+          "en": "eight"
+        },
+        "example": {
+          "text": "Hay ocho artículos, y dos de ellos están en promoción.",
+          "translation": {
+            "fa": "هشت کالا هست و دو تا از آنها در طرح تخفیف‌اند.",
+            "en": "There are eight items, and two of them are on promotion."
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "y",
+        "pronunciation": {
+          "faReading": "ای",
+          "ipa": "/ˈi/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "and"
+        },
+        "example": {
+          "text": "Hay ocho artículos, y dos de ellos están en promoción.",
+          "translation": {
+            "fa": "هشت کالا هست و دو تا از آنها در طرح تخفیف‌اند.",
+            "en": "There are eight items, and two of them are on promotion."
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "dos",
+        "pronunciation": {
+          "faReading": "دُس",
+          "ipa": "/dˈos/"
+        },
+        "meaning": {
+          "fa": "دو",
+          "en": "two"
+        },
+        "example": {
+          "text": "Hay ocho artículos, y dos de ellos están en promoción.",
+          "translation": {
+            "fa": "هشت کالا هست و دو تا از آنها در طرح تخفیف‌اند.",
+            "en": "There are eight items, and two of them are on promotion."
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "de",
+        "pronunciation": {
+          "faReading": "دِ",
+          "ipa": "/dˈe/"
+        },
+        "meaning": {
+          "fa": "از؛ متعلق به",
+          "en": "from; of"
+        },
+        "example": {
+          "text": "Hay ocho artículos, y dos de ellos están en promoción.",
+          "translation": {
+            "fa": "هشت کالا هست و دو تا از آنها در طرح تخفیف‌اند.",
+            "en": "There are eight items, and two of them are on promotion."
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "ellos",
+        "pronunciation": {
+          "faReading": "اِییُس",
+          "ipa": "/ˈejjos/"
+        },
+        "meaning": {
+          "fa": "آنها، مذکر یا مختلط",
+          "en": "them, masculine or mixed"
+        },
+        "example": {
+          "text": "Hay ocho artículos, y dos de ellos están en promoción.",
+          "translation": {
+            "fa": "هشت کالا هست و دو تا از آنها در طرح تخفیف‌اند.",
+            "en": "There are eight items, and two of them are on promotion."
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "están",
+        "pronunciation": {
+          "faReading": "اِستان",
+          "ipa": "/estˈan/"
+        },
+        "meaning": {
+          "fa": "هستند",
+          "en": "are"
+        },
+        "example": {
+          "text": "Hay ocho artículos, y dos de ellos están en promoción.",
+          "translation": {
+            "fa": "هشت کالا هست و دو تا از آنها در طرح تخفیف‌اند.",
+            "en": "There are eight items, and two of them are on promotion."
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "promoción",
+        "pronunciation": {
+          "faReading": "پرُمُسیُن",
+          "ipa": "/pɾˌomosjˈon/"
+        },
+        "meaning": {
+          "fa": "طرح تخفیف",
+          "en": "promotion"
+        },
+        "example": {
+          "text": "Hay ocho artículos, y dos de ellos están en promoción.",
+          "translation": {
+            "fa": "هشت کالا هست و دو تا از آنها در طرح تخفیف‌اند.",
+            "en": "There are eight items, and two of them are on promotion."
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "sí",
+        "pronunciation": {
+          "faReading": "سی",
+          "ipa": "/sˈi/"
+        },
+        "meaning": {
+          "fa": "بله",
+          "en": "yes"
+        },
+        "example": {
+          "text": "Sí, veo la promoción en la pantalla, el descuento ya está aplicado.",
+          "translation": {
+            "fa": "بله؛ طرح را روی صفحه می‌بینم؛ تخفیف اعمال شده است.",
+            "en": "Yes; I see the promotion on the screen; the discount is already applied."
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "veo",
+        "pronunciation": {
+          "faReading": "بُِ",
+          "ipa": "/bˈeo/"
+        },
+        "meaning": {
+          "fa": "می‌بینم؛ تماشا می‌کنم",
+          "en": "I watch; I see"
+        },
+        "example": {
+          "text": "Sí, veo la promoción en la pantalla, el descuento ya está aplicado.",
+          "translation": {
+            "fa": "بله؛ طرح را روی صفحه می‌بینم؛ تخفیف اعمال شده است.",
+            "en": "Yes; I see the promotion on the screen; the discount is already applied."
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "la",
+        "pronunciation": {
+          "faReading": "لا",
+          "ipa": "/lˈa/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مؤنث مفرد",
+          "en": "the, feminine singular"
+        },
+        "example": {
+          "text": "Sí, veo la promoción en la pantalla, el descuento ya está aplicado.",
+          "translation": {
+            "fa": "بله؛ طرح را روی صفحه می‌بینم؛ تخفیف اعمال شده است.",
+            "en": "Yes; I see the promotion on the screen; the discount is already applied."
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "pantalla",
+        "pronunciation": {
+          "faReading": "پانتاییا",
+          "ipa": "/pantˈajja/"
+        },
+        "meaning": {
+          "fa": "صفحهٔ نمایش",
+          "en": "screen"
+        },
+        "example": {
+          "text": "Sí, veo la promoción en la pantalla, el descuento ya está aplicado.",
+          "translation": {
+            "fa": "بله؛ طرح را روی صفحه می‌بینم؛ تخفیف اعمال شده است.",
+            "en": "Yes; I see the promotion on the screen; the discount is already applied."
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "descuento",
+        "pronunciation": {
+          "faReading": "دِسکوِنتُ",
+          "ipa": "/deskwˈento/"
+        },
+        "meaning": {
+          "fa": "تخفیف",
+          "en": "discount"
+        },
+        "example": {
+          "text": "Sí, veo la promoción en la pantalla, el descuento ya está aplicado.",
+          "translation": {
+            "fa": "بله؛ طرح را روی صفحه می‌بینم؛ تخفیف اعمال شده است.",
+            "en": "Yes; I see the promotion on the screen; the discount is already applied."
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "ya",
+        "pronunciation": {
+          "faReading": "یا",
+          "ipa": "/ʝˈa/"
+        },
+        "meaning": {
+          "fa": "قبلاً؛ تاکنون",
+          "en": "already"
+        },
+        "example": {
+          "text": "Sí, veo la promoción en la pantalla, el descuento ya está aplicado.",
+          "translation": {
+            "fa": "بله؛ طرح را روی صفحه می‌بینم؛ تخفیف اعمال شده است.",
+            "en": "Yes; I see the promotion on the screen; the discount is already applied."
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "está",
+        "pronunciation": {
+          "faReading": "اِستا",
+          "ipa": "/estˈa/"
+        },
+        "meaning": {
+          "fa": "هست؛ قرار دارد",
+          "en": "is; is located"
+        },
+        "example": {
+          "text": "Sí, veo la promoción en la pantalla, el descuento ya está aplicado.",
+          "translation": {
+            "fa": "بله؛ طرح را روی صفحه می‌بینم؛ تخفیف اعمال شده است.",
+            "en": "Yes; I see the promotion on the screen; the discount is already applied."
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "aplicado",
+        "pronunciation": {
+          "faReading": "اَپلیکادُ",
+          "ipa": "/ˌaplikˈado/"
+        },
+        "meaning": {
+          "fa": "اعمال‌شده؛ تخفیف",
+          "en": "applied; of a discount"
+        },
+        "example": {
+          "text": "Sí, veo la promoción en la pantalla, el descuento ya está aplicado.",
+          "translation": {
+            "fa": "بله؛ طرح را روی صفحه می‌بینم؛ تخفیف اعمال شده است.",
+            "en": "Yes; I see the promotion on the screen; the discount is already applied."
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "bien",
+        "pronunciation": {
+          "faReading": "بیِن",
+          "ipa": "/bjˈen/"
+        },
+        "meaning": {
+          "fa": "خوب",
+          "en": "well"
+        },
+        "example": {
+          "text": "Bien, ¿aceptan pago con tarjeta?",
+          "translation": {
+            "fa": "خوب؛ پرداخت با کارت قبول می‌کنید؟",
+            "en": "Good; do you accept card payment?"
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "aceptan",
+        "pronunciation": {
+          "faReading": "اَسِپتان",
+          "ipa": "/asˈeptan/"
+        },
+        "meaning": {
+          "fa": "قبول می‌کنید؛ خطاب جمع یا مجموعه",
+          "en": "you accept; plural or establishment"
+        },
+        "example": {
+          "text": "Bien, ¿aceptan pago con tarjeta?",
+          "translation": {
+            "fa": "خوب؛ پرداخت با کارت قبول می‌کنید؟",
+            "en": "Good; do you accept card payment?"
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "pago",
+        "pronunciation": {
+          "faReading": "پاگُ",
+          "ipa": "/pˈaɡo/"
+        },
+        "meaning": {
+          "fa": "پرداخت؛ اسم",
+          "en": "payment; noun"
+        },
+        "example": {
+          "text": "Bien, ¿aceptan pago con tarjeta?",
+          "translation": {
+            "fa": "خوب؛ پرداخت با کارت قبول می‌کنید؟",
+            "en": "Good; do you accept card payment?"
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "con",
+        "pronunciation": {
+          "faReading": "کُن",
+          "ipa": "/kˈon/"
+        },
+        "meaning": {
+          "fa": "با",
+          "en": "with"
+        },
+        "example": {
+          "text": "Bien, ¿aceptan pago con tarjeta?",
+          "translation": {
+            "fa": "خوب؛ پرداخت با کارت قبول می‌کنید؟",
+            "en": "Good; do you accept card payment?"
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "tarjeta",
+        "pronunciation": {
+          "faReading": "تارخِتا",
+          "ipa": "/taɾxˈeta/"
+        },
+        "meaning": {
+          "fa": "کارت",
+          "en": "card"
+        },
+        "example": {
+          "text": "Bien, ¿aceptan pago con tarjeta?",
+          "translation": {
+            "fa": "خوب؛ پرداخت با کارت قبول می‌کنید؟",
+            "en": "Good; do you accept card payment?"
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "pagar",
+        "pronunciation": {
+          "faReading": "پاگار",
+          "ipa": "/paɡˈaɾ/"
+        },
+        "meaning": {
+          "fa": "پرداخت‌کردن",
+          "en": "to pay"
+        },
+        "example": {
+          "text": "Sí, puede pagar con tarjeta o en efectivo, como prefiera.",
+          "translation": {
+            "fa": "بله؛ می‌توانید با کارت یا نقد، هرطور ترجیح می‌دهید، پرداخت کنید.",
+            "en": "Yes; you can pay by card or cash, as you prefer."
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "o",
+        "pronunciation": {
+          "faReading": "اُ",
+          "ipa": "/ˈo/"
+        },
+        "meaning": {
+          "fa": "یا",
+          "en": "or"
+        },
+        "example": {
+          "text": "Sí, puede pagar con tarjeta o en efectivo, como prefiera.",
+          "translation": {
+            "fa": "بله؛ می‌توانید با کارت یا نقد، هرطور ترجیح می‌دهید، پرداخت کنید.",
+            "en": "Yes; you can pay by card or cash, as you prefer."
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "efectivo",
+        "pronunciation": {
+          "faReading": "اِفِکتیبُ",
+          "ipa": "/ˌefektˈibo/"
+        },
+        "meaning": {
+          "fa": "نقد؛ در en efectivo",
+          "en": "cash; in en efectivo"
+        },
+        "example": {
+          "text": "Sí, puede pagar con tarjeta o en efectivo, como prefiera.",
+          "translation": {
+            "fa": "بله؛ می‌توانید با کارت یا نقد، هرطور ترجیح می‌دهید، پرداخت کنید.",
+            "en": "Yes; you can pay by card or cash, as you prefer."
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "como",
+        "pronunciation": {
+          "faReading": "کُمُ",
+          "ipa": "/kˈomo/"
+        },
+        "meaning": {
+          "fa": "هرطور؛ در como prefiera",
+          "en": "as; in as you prefer"
+        },
+        "example": {
+          "text": "Sí, puede pagar con tarjeta o en efectivo, como prefiera.",
+          "translation": {
+            "fa": "بله؛ می‌توانید با کارت یا نقد، هرطور ترجیح می‌دهید، پرداخت کنید.",
+            "en": "Yes; you can pay by card or cash, as you prefer."
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "prefiera",
+        "pronunciation": {
+          "faReading": "پرِفیِرا",
+          "ipa": "/pɾefjˈeɾa/"
+        },
+        "meaning": {
+          "fa": "ترجیح دهید؛ التزامی رسمی",
+          "en": "you prefer; formal subjunctive"
+        },
+        "example": {
+          "text": "Sí, puede pagar con tarjeta o en efectivo, como prefiera.",
+          "translation": {
+            "fa": "بله؛ می‌توانید با کارت یا نقد، هرطور ترجیح می‌دهید، پرداخت کنید.",
+            "en": "Yes; you can pay by card or cash, as you prefer."
+          }
+        }
+      },
+      {
+        "id": "w044",
+        "text": "pagaré",
+        "pronunciation": {
+          "faReading": "پاگارِ",
+          "ipa": "/pˌaɡaɾˈe/"
+        },
+        "meaning": {
+          "fa": "پرداخت خواهم کرد",
+          "en": "I will pay"
+        },
+        "example": {
+          "text": "Pagaré con tarjeta, ¿cuánto es el total después del descuento?",
+          "translation": {
+            "fa": "با کارت پرداخت می‌کنم؛ جمع بعد از تخفیف چقدر است؟",
+            "en": "I will pay by card; what is the total after the discount?"
+          }
+        }
+      },
+      {
+        "id": "w045",
+        "text": "cuánto",
+        "pronunciation": {
+          "faReading": "کوانتُ",
+          "ipa": "/kwˈanto/"
+        },
+        "meaning": {
+          "fa": "چقدر",
+          "en": "how much; how long"
+        },
+        "example": {
+          "text": "Pagaré con tarjeta, ¿cuánto es el total después del descuento?",
+          "translation": {
+            "fa": "با کارت پرداخت می‌کنم؛ جمع بعد از تخفیف چقدر است؟",
+            "en": "I will pay by card; what is the total after the discount?"
+          }
+        }
+      },
+      {
+        "id": "w046",
+        "text": "es",
+        "pronunciation": {
+          "faReading": "اِس",
+          "ipa": "/ˈes/"
+        },
+        "meaning": {
+          "fa": "است",
+          "en": "is"
+        },
+        "example": {
+          "text": "Pagaré con tarjeta, ¿cuánto es el total después del descuento?",
+          "translation": {
+            "fa": "با کارت پرداخت می‌کنم؛ جمع بعد از تخفیف چقدر است؟",
+            "en": "I will pay by card; what is the total after the discount?"
+          }
+        }
+      },
+      {
+        "id": "w047",
+        "text": "total",
+        "pronunciation": {
+          "faReading": "تُتال",
+          "ipa": "/totˈal/"
+        },
+        "meaning": {
+          "fa": "کل",
+          "en": "total"
+        },
+        "example": {
+          "text": "Pagaré con tarjeta, ¿cuánto es el total después del descuento?",
+          "translation": {
+            "fa": "با کارت پرداخت می‌کنم؛ جمع بعد از تخفیف چقدر است؟",
+            "en": "I will pay by card; what is the total after the discount?"
+          }
+        }
+      },
+      {
+        "id": "w048",
+        "text": "después",
+        "pronunciation": {
+          "faReading": "دِسپوِس",
+          "ipa": "/despwˈes/"
+        },
+        "meaning": {
+          "fa": "پس از",
+          "en": "after"
+        },
+        "example": {
+          "text": "Pagaré con tarjeta, ¿cuánto es el total después del descuento?",
+          "translation": {
+            "fa": "با کارت پرداخت می‌کنم؛ جمع بعد از تخفیف چقدر است؟",
+            "en": "I will pay by card; what is the total after the discount?"
+          }
+        }
+      },
+      {
+        "id": "w049",
+        "text": "del",
+        "pronunciation": {
+          "faReading": "دِل",
+          "ipa": "/dˈel/"
+        },
+        "meaning": {
+          "fa": "ازِ؛ ترکیب de و el",
+          "en": "of the; de + el"
+        },
+        "example": {
+          "text": "Pagaré con tarjeta, ¿cuánto es el total después del descuento?",
+          "translation": {
+            "fa": "با کارت پرداخت می‌کنم؛ جمع بعد از تخفیف چقدر است؟",
+            "en": "I will pay by card; what is the total after the discount?"
+          }
+        }
+      },
+      {
+        "id": "w050",
+        "text": "son",
+        "pronunciation": {
+          "faReading": "سُن",
+          "ipa": "/sˈon/"
+        },
+        "meaning": {
+          "fa": "هستند",
+          "en": "are"
+        },
+        "example": {
+          "text": "El total son doce unidades, use el terminal y le daré el ticket cuando se confirme el pago.",
+          "translation": {
+            "fa": "جمع دوازده واحد است؛ از دستگاه استفاده کنید؛ وقتی پرداخت تأیید شد رسید را می‌دهم.",
+            "en": "The total is twelve units; use the terminal and I will give you the receipt when payment is confirmed."
+          }
+        }
+      },
+      {
+        "id": "w051",
+        "text": "doce",
+        "pronunciation": {
+          "faReading": "دُسِ",
+          "ipa": "/dˈose/"
+        },
+        "meaning": {
+          "fa": "دوازده",
+          "en": "twelve"
+        },
+        "example": {
+          "text": "El total son doce unidades, use el terminal y le daré el ticket cuando se confirme el pago.",
+          "translation": {
+            "fa": "جمع دوازده واحد است؛ از دستگاه استفاده کنید؛ وقتی پرداخت تأیید شد رسید را می‌دهم.",
+            "en": "The total is twelve units; use the terminal and I will give you the receipt when payment is confirmed."
+          }
+        }
+      },
+      {
+        "id": "w052",
+        "text": "unidades",
+        "pronunciation": {
+          "faReading": "اونیدادِس",
+          "ipa": "/ˌunidˈades/"
+        },
+        "meaning": {
+          "fa": "واحدهای تمرینی قیمت",
+          "en": "illustrative price units"
+        },
+        "example": {
+          "text": "El total son doce unidades, use el terminal y le daré el ticket cuando se confirme el pago.",
+          "translation": {
+            "fa": "جمع دوازده واحد است؛ از دستگاه استفاده کنید؛ وقتی پرداخت تأیید شد رسید را می‌دهم.",
+            "en": "The total is twelve units; use the terminal and I will give you the receipt when payment is confirmed."
+          }
+        }
+      },
+      {
+        "id": "w053",
+        "text": "use",
+        "pronunciation": {
+          "faReading": "اوسِ",
+          "ipa": "/ˈuse/"
+        },
+        "meaning": {
+          "fa": "استفاده کنید؛ امر رسمی",
+          "en": "use; formal command"
+        },
+        "example": {
+          "text": "El total son doce unidades, use el terminal y le daré el ticket cuando se confirme el pago.",
+          "translation": {
+            "fa": "جمع دوازده واحد است؛ از دستگاه استفاده کنید؛ وقتی پرداخت تأیید شد رسید را می‌دهم.",
+            "en": "The total is twelve units; use the terminal and I will give you the receipt when payment is confirmed."
+          }
+        }
+      },
+      {
+        "id": "w054",
+        "text": "terminal",
+        "pronunciation": {
+          "faReading": "تِرمینال",
+          "ipa": "/tˌeɾminˈal/"
+        },
+        "meaning": {
+          "fa": "دستگاه پرداخت",
+          "en": "payment terminal"
+        },
+        "example": {
+          "text": "El total son doce unidades, use el terminal y le daré el ticket cuando se confirme el pago.",
+          "translation": {
+            "fa": "جمع دوازده واحد است؛ از دستگاه استفاده کنید؛ وقتی پرداخت تأیید شد رسید را می‌دهم.",
+            "en": "The total is twelve units; use the terminal and I will give you the receipt when payment is confirmed."
+          }
+        }
+      },
+      {
+        "id": "w055",
+        "text": "le",
+        "pronunciation": {
+          "faReading": "لِ",
+          "ipa": "/lˈe/"
+        },
+        "meaning": {
+          "fa": "به شما؛ خطاب رسمی مفرد",
+          "en": "to you; formal singular"
+        },
+        "example": {
+          "text": "El total son doce unidades, use el terminal y le daré el ticket cuando se confirme el pago.",
+          "translation": {
+            "fa": "جمع دوازده واحد است؛ از دستگاه استفاده کنید؛ وقتی پرداخت تأیید شد رسید را می‌دهم.",
+            "en": "The total is twelve units; use the terminal and I will give you the receipt when payment is confirmed."
+          }
+        }
+      },
+      {
+        "id": "w056",
+        "text": "daré",
+        "pronunciation": {
+          "faReading": "دارِ",
+          "ipa": "/daɾˈe/"
+        },
+        "meaning": {
+          "fa": "خواهم داد",
+          "en": "I will give"
+        },
+        "example": {
+          "text": "El total son doce unidades, use el terminal y le daré el ticket cuando se confirme el pago.",
+          "translation": {
+            "fa": "جمع دوازده واحد است؛ از دستگاه استفاده کنید؛ وقتی پرداخت تأیید شد رسید را می‌دهم.",
+            "en": "The total is twelve units; use the terminal and I will give you the receipt when payment is confirmed."
+          }
+        }
+      },
+      {
+        "id": "w057",
+        "text": "ticket",
+        "pronunciation": {
+          "faReading": "تیکِت",
+          "ipa": "/tikˈet/"
+        },
+        "meaning": {
+          "fa": "رسید خرید",
+          "en": "receipt"
+        },
+        "example": {
+          "text": "El total son doce unidades, use el terminal y le daré el ticket cuando se confirme el pago.",
+          "translation": {
+            "fa": "جمع دوازده واحد است؛ از دستگاه استفاده کنید؛ وقتی پرداخت تأیید شد رسید را می‌دهم.",
+            "en": "The total is twelve units; use the terminal and I will give you the receipt when payment is confirmed."
+          }
+        }
+      },
+      {
+        "id": "w058",
+        "text": "cuando",
+        "pronunciation": {
+          "faReading": "کواندُ",
+          "ipa": "/kwˈando/"
+        },
+        "meaning": {
+          "fa": "وقتی",
+          "en": "when"
+        },
+        "example": {
+          "text": "El total son doce unidades, use el terminal y le daré el ticket cuando se confirme el pago.",
+          "translation": {
+            "fa": "جمع دوازده واحد است؛ از دستگاه استفاده کنید؛ وقتی پرداخت تأیید شد رسید را می‌دهم.",
+            "en": "The total is twelve units; use the terminal and I will give you the receipt when payment is confirmed."
+          }
+        }
+      },
+      {
+        "id": "w059",
+        "text": "se",
+        "pronunciation": {
+          "faReading": "سِ",
+          "ipa": "/sˈe/"
+        },
+        "meaning": {
+          "fa": "نشانگر مجهول در تأیید پرداخت",
+          "en": "passive marker for payment confirmation"
+        },
+        "example": {
+          "text": "El total son doce unidades, use el terminal y le daré el ticket cuando se confirme el pago.",
+          "translation": {
+            "fa": "جمع دوازده واحد است؛ از دستگاه استفاده کنید؛ وقتی پرداخت تأیید شد رسید را می‌دهم.",
+            "en": "The total is twelve units; use the terminal and I will give you the receipt when payment is confirmed."
+          }
+        }
+      },
+      {
+        "id": "w060",
+        "text": "confirme",
+        "pronunciation": {
+          "faReading": "کُنفیرمِ",
+          "ipa": "/konfˈiɾme/"
+        },
+        "meaning": {
+          "fa": "تأیید کند یا کنید؛ التزامی یا امر رسمی",
+          "en": "confirms; subjunctive or formal command"
+        },
+        "example": {
+          "text": "El total son doce unidades, use el terminal y le daré el ticket cuando se confirme el pago.",
+          "translation": {
+            "fa": "جمع دوازده واحد است؛ از دستگاه استفاده کنید؛ وقتی پرداخت تأیید شد رسید را می‌دهم.",
+            "en": "The total is twelve units; use the terminal and I will give you the receipt when payment is confirmed."
+          }
+        }
+      },
+      {
+        "id": "w061",
+        "text": "confirmado",
+        "pronunciation": {
+          "faReading": "کُنفیرمادُ",
+          "ipa": "/kˌonfiɾmˈado/"
+        },
+        "meaning": {
+          "fa": "تأییدشده",
+          "en": "confirmed"
+        },
+        "example": {
+          "text": "El pago ya está confirmado y tengo el ticket, muchas gracias.",
+          "translation": {
+            "fa": "پرداخت تأیید شده و رسید را دارم؛ خیلی ممنون.",
+            "en": "Payment is now confirmed and I have the receipt; thank you very much."
+          }
+        }
+      },
+      {
+        "id": "w062",
+        "text": "tengo",
+        "pronunciation": {
+          "faReading": "تِنگُ",
+          "ipa": "/tˈeŋɡo/"
+        },
+        "meaning": {
+          "fa": "دارم",
+          "en": "I have"
+        },
+        "example": {
+          "text": "El pago ya está confirmado y tengo el ticket, muchas gracias.",
+          "translation": {
+            "fa": "پرداخت تأیید شده و رسید را دارم؛ خیلی ممنون.",
+            "en": "Payment is now confirmed and I have the receipt; thank you very much."
+          }
+        }
+      },
+      {
+        "id": "w063",
+        "text": "muchas",
+        "pronunciation": {
+          "faReading": "موچاس",
+          "ipa": "/mˈutʃas/"
+        },
+        "meaning": {
+          "fa": "بسیار، مؤنث جمع",
+          "en": "many, feminine"
+        },
+        "example": {
+          "text": "El pago ya está confirmado y tengo el ticket, muchas gracias.",
+          "translation": {
+            "fa": "پرداخت تأیید شده و رسید را دارم؛ خیلی ممنون.",
+            "en": "Payment is now confirmed and I have the receipt; thank you very much."
+          }
+        }
+      },
+      {
+        "id": "w064",
+        "text": "gracias",
+        "pronunciation": {
+          "faReading": "گراسیاس",
+          "ipa": "/ɡɾˈasjas/"
+        },
+        "meaning": {
+          "fa": "ممنون",
+          "en": "thanks"
+        },
+        "example": {
+          "text": "El pago ya está confirmado y tengo el ticket, muchas gracias.",
+          "translation": {
+            "fa": "پرداخت تأیید شده و رسید را دارم؛ خیلی ممنون.",
+            "en": "Payment is now confirmed and I have the receipt; thank you very much."
+          }
+        }
+      },
+      {
+        "id": "w065",
+        "text": "comprar",
+        "pronunciation": {
+          "faReading": "کُمپرار",
+          "ipa": "/kompɾˈaɾ/"
+        },
+        "meaning": {
+          "fa": "خریدن",
+          "en": "to buy"
+        },
+        "example": {
+          "text": "Gracias por comprar con nosotros, que tenga un buen día.",
+          "translation": {
+            "fa": "ممنون که از ما خرید کردید؛ روز خوبی داشته باشید.",
+            "en": "Thank you for shopping with us; have a good day."
+          }
+        }
+      },
+      {
+        "id": "w066",
+        "text": "nosotros",
+        "pronunciation": {
+          "faReading": "نُسُترُس",
+          "ipa": "/nosˈotɾos/"
+        },
+        "meaning": {
+          "fa": "ما؛ پس از حرف اضافه",
+          "en": "us; after preposition"
+        },
+        "example": {
+          "text": "Gracias por comprar con nosotros, que tenga un buen día.",
+          "translation": {
+            "fa": "ممنون که از ما خرید کردید؛ روز خوبی داشته باشید.",
+            "en": "Thank you for shopping with us; have a good day."
+          }
+        }
+      },
+      {
+        "id": "w067",
+        "text": "que",
+        "pronunciation": {
+          "faReading": "کِ",
+          "ipa": "/kˈe/"
+        },
+        "meaning": {
+          "fa": "که؛ پیوند یا ضمیر موصولی",
+          "en": "that; conjunction or relative pronoun"
+        },
+        "example": {
+          "text": "Gracias por comprar con nosotros, que tenga un buen día.",
+          "translation": {
+            "fa": "ممنون که از ما خرید کردید؛ روز خوبی داشته باشید.",
+            "en": "Thank you for shopping with us; have a good day."
+          }
+        }
+      },
+      {
+        "id": "w068",
+        "text": "tenga",
+        "pronunciation": {
+          "faReading": "تِنگا",
+          "ipa": "/tˈeŋɡa/"
+        },
+        "meaning": {
+          "fa": "داشته باشید؛ رسمی التزامی",
+          "en": "you have; formal subjunctive"
+        },
+        "example": {
+          "text": "Gracias por comprar con nosotros, que tenga un buen día.",
+          "translation": {
+            "fa": "ممنون که از ما خرید کردید؛ روز خوبی داشته باشید.",
+            "en": "Thank you for shopping with us; have a good day."
+          }
+        }
+      },
+      {
+        "id": "w069",
+        "text": "un",
+        "pronunciation": {
+          "faReading": "اون",
+          "ipa": "/ˈun/"
+        },
+        "meaning": {
+          "fa": "یک، مذکر",
+          "en": "a; one, masculine"
+        },
+        "example": {
+          "text": "Gracias por comprar con nosotros, que tenga un buen día.",
+          "translation": {
+            "fa": "ممنون که از ما خرید کردید؛ روز خوبی داشته باشید.",
+            "en": "Thank you for shopping with us; have a good day."
+          }
+        }
+      },
+      {
+        "id": "w070",
+        "text": "buen",
+        "pronunciation": {
+          "faReading": "بوِن",
+          "ipa": "/bwˈen/"
+        },
+        "meaning": {
+          "fa": "خوب، پیش از اسم مذکر",
+          "en": "good, before masculine noun"
+        },
+        "example": {
+          "text": "Gracias por comprar con nosotros, que tenga un buen día.",
+          "translation": {
+            "fa": "ممنون که از ما خرید کردید؛ روز خوبی داشته باشید.",
+            "en": "Thank you for shopping with us; have a good day."
+          }
+        }
+      },
+      {
+        "id": "w071",
+        "text": "día",
+        "pronunciation": {
+          "faReading": "دیا",
+          "ipa": "/dˈia/"
+        },
+        "meaning": {
+          "fa": "روز",
+          "en": "day"
+        },
+        "example": {
+          "text": "Gracias por comprar con nosotros, que tenga un buen día.",
+          "translation": {
+            "fa": "ممنون که از ما خرید کردید؛ روز خوبی داشته باشید.",
+            "en": "Thank you for shopping with us; have a good day."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "حساب‌کردن خرید",
+          "en": "Ringing up a purchase"
+        },
+        "explanation": {
+          "fa": "cobrarme حساب‌کردن کالاهای مشتری است؛ عبارت نامأنوس tomar mis artículos اصلاح شده است.",
+          "en": "Cobrarme asks to ring up the customer’s items; awkward source tomar mis artículos is corrected."
+        },
+        "example": {
+          "text": "Buenos días, ¿puede cobrarme estos artículos, por favor?",
+          "translation": {
+            "fa": "صبح بخیر؛ می‌شود این کالاها را برایم حساب کنید؟",
+            "en": "Good morning; could you ring up these items for me, please?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: cobrar + me — می‌شود این کالاها را برایم حساب کنید؟",
+          "en": "Pattern: cobrar + me — could you ring up these items for me, please?"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "حساب‌کردن خرید",
+              "en": "Ringing up a purchase"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "¿puede cobrarme estos artículos, por favor?"
+                },
+                {
+                  "text": "cobrar + me"
+                },
+                {
+                  "fa": "می‌شود این کالاها را برایم حساب کنید؟",
+                  "en": "could you ring up these items for me, please?"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "امر رسمی با ضمیر",
+          "en": "A formal command with an object"
+        },
+        "explanation": {
+          "fa": "ponga امر usted با los برای artículos به póngalos تبدیل می‌شود و تکیهٔ نوشتاری می‌گیرد.",
+          "en": "Usted command ponga plus los for artículos becomes póngalos with a written accent."
+        },
+        "example": {
+          "text": "Por supuesto, póngalos aquí en el mostrador, los escanearé uno por uno.",
+          "translation": {
+            "fa": "حتماً؛ اینجا روی پیشخوان بگذارید؛ یکی‌یکی اسکنشان می‌کنم.",
+            "en": "Of course; put them here on the counter; I will scan them one by one."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: ponga + los → póngalos — اینجا روی پیشخوان بگذاریدشان",
+          "en": "Pattern: ponga + los → póngalos — put them here on the counter"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "امر رسمی با ضمیر",
+              "en": "A formal command with an object"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "póngalos aquí en el mostrador"
+                },
+                {
+                  "text": "ponga + los → póngalos"
+                },
+                {
+                  "fa": "اینجا روی پیشخوان بگذاریدشان",
+                  "en": "put them here on the counter"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "بخشی از مجموعه",
+          "en": "Part of a set"
+        },
+        "explanation": {
+          "fa": "dos de ellos دو تا از هشت کالا را مشخص می‌کند؛ تعداد کل و تعداد تخفیف‌دار یکی نیست.",
+          "en": "Dos de ellos identifies two of eight items; total and promotional item counts differ."
+        },
+        "example": {
+          "text": "Hay ocho artículos, y dos de ellos están en promoción.",
+          "translation": {
+            "fa": "هشت کالا هست و دو تا از آنها در طرح تخفیف‌اند.",
+            "en": "There are eight items, and two of them are on promotion."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: número + de ellos — دو تا از آنها در طرح تخفیف‌اند",
+          "en": "Pattern: número + de ellos — two of them are on promotion"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخشی از مجموعه",
+              "en": "Part of a set"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "dos de ellos están en promoción"
+                },
+                {
+                  "text": "número + de ellos"
+                },
+                {
+                  "fa": "دو تا از آنها در طرح تخفیف‌اند",
+                  "en": "two of them are on promotion"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "حالت پس از اعمال تخفیف",
+          "en": "A resulting discount state"
+        },
+        "explanation": {
+          "fa": "aplicado با descuento مذکر هماهنگ است؛ این حالت دربارهٔ تخفیف است، نه تأیید پرداخت.",
+          "en": "Aplicado agrees with masculine descuento; the state concerns a discount, not payment confirmation."
+        },
+        "example": {
+          "text": "Sí, veo la promoción en la pantalla, el descuento ya está aplicado.",
+          "translation": {
+            "fa": "بله؛ طرح را روی صفحه می‌بینم؛ تخفیف اعمال شده است.",
+            "en": "Yes; I see the promotion on the screen; the discount is already applied."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: ya está + participio — تخفیف اعمال شده است",
+          "en": "Pattern: ya está + participio — the discount is already applied"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "حالت پس از اعمال تخفیف",
+              "en": "A resulting discount state"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "el descuento ya está aplicado"
+                },
+                {
+                  "text": "ya está + participio"
+                },
+                {
+                  "fa": "تخفیف اعمال شده است",
+                  "en": "the discount is already applied"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "آینده با cuando",
+          "en": "Future reference with cuando"
+        },
+        "explanation": {
+          "fa": "confirme التزامی برای تأیید آینده است؛ رسید پس از تأیید داده می‌شود و نوبت بعد آن را گزارش می‌کند.",
+          "en": "Subjunctive confirme refers to future confirmation; the receipt follows confirmation and the next turn reports it."
+        },
+        "example": {
+          "text": "El total son doce unidades, use el terminal y le daré el ticket cuando se confirme el pago.",
+          "translation": {
+            "fa": "جمع دوازده واحد است؛ از دستگاه استفاده کنید؛ وقتی پرداخت تأیید شد رسید را می‌دهم.",
+            "en": "The total is twelve units; use the terminal and I will give you the receipt when payment is confirmed."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: cuando + subjuntivo — وقتی پرداخت تأیید شد",
+          "en": "Pattern: cuando + subjuntivo — when payment is confirmed"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "آینده با cuando",
+              "en": "Future reference with cuando"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "cuando se confirme el pago"
+                },
+                {
+                  "text": "cuando + subjuntivo"
+                },
+                {
+                  "fa": "وقتی پرداخت تأیید شد",
+                  "en": "when payment is confirmed"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g06",
+        "title": {
+          "fa": "داشتن رسید",
+          "en": "Having the receipt"
+        },
+        "explanation": {
+          "fa": "tengo اول‌شخص مشتری است؛ داشتن رسید همراه با تأیید صریح پرداخت آمده است.",
+          "en": "Tengo is the customer’s first-person statement; possession accompanies explicit payment confirmation."
+        },
+        "example": {
+          "text": "El pago ya está confirmado y tengo el ticket, muchas gracias.",
+          "translation": {
+            "fa": "پرداخت تأیید شده و رسید را دارم؛ خیلی ممنون.",
+            "en": "Payment is now confirmed and I have the receipt; thank you very much."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: tener + recibo/ticket — رسید را دارم",
+          "en": "Pattern: tener + recibo/ticket — I have the receipt"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "داشتن رسید",
+              "en": "Having the receipt"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "tengo el ticket"
+                },
+                {
+                  "text": "tener + recibo/ticket"
+                },
+                {
+                  "fa": "رسید را دارم",
+                  "en": "I have the receipt"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "¿puede cobrarme estos artículos, por favor?",
+        "pronunciation": {
+          "faReading": "پوِدِ کُبرارمِ اِستُس اَرتیکولُس پُر فابُر",
+          "ipa": "/pwˈede kobɾˈaɾme ˈestos aɾtˈikulos poɾ fabˈoɾ/"
+        },
+        "meaning": {
+          "fa": "می‌شود این کالاها را برایم حساب کنید؟",
+          "en": "could you ring up these items for me, please?"
+        },
+        "context": {
+          "fa": "cobrarme حساب‌کردن کالاهای مشتری است؛ عبارت نامأنوس tomar mis artículos اصلاح شده است.",
+          "en": "Cobrarme asks to ring up the customer’s items; awkward source tomar mis artículos is corrected."
+        },
+        "example": {
+          "text": "Buenos días, ¿puede cobrarme estos artículos, por favor?",
+          "translation": {
+            "fa": "صبح بخیر؛ می‌شود این کالاها را برایم حساب کنید؟",
+            "en": "Good morning; could you ring up these items for me, please?"
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "póngalos aquí en el mostrador",
+        "pronunciation": {
+          "faReading": "پُنگالُس اَکی اِن اِل مُسترادُر",
+          "ipa": "/pˈoŋɡalos akˈi en el mˌostɾadˈoɾ/"
+        },
+        "meaning": {
+          "fa": "اینجا روی پیشخوان بگذاریدشان",
+          "en": "put them here on the counter"
+        },
+        "context": {
+          "fa": "ponga امر usted با los برای artículos به póngalos تبدیل می‌شود و تکیهٔ نوشتاری می‌گیرد.",
+          "en": "Usted command ponga plus los for artículos becomes póngalos with a written accent."
+        },
+        "example": {
+          "text": "Por supuesto, póngalos aquí en el mostrador, los escanearé uno por uno.",
+          "translation": {
+            "fa": "حتماً؛ اینجا روی پیشخوان بگذارید؛ یکی‌یکی اسکنشان می‌کنم.",
+            "en": "Of course; put them here on the counter; I will scan them one by one."
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "dos de ellos están en promoción",
+        "pronunciation": {
+          "faReading": "دُس دِ اِییُس اِستان اِم پرُمُسیُن",
+          "ipa": "/dˈos de ˈejjos estˈan em pɾˌomosjˈon/"
+        },
+        "meaning": {
+          "fa": "دو تا از آنها در طرح تخفیف‌اند",
+          "en": "two of them are on promotion"
+        },
+        "context": {
+          "fa": "dos de ellos دو تا از هشت کالا را مشخص می‌کند؛ تعداد کل و تعداد تخفیف‌دار یکی نیست.",
+          "en": "Dos de ellos identifies two of eight items; total and promotional item counts differ."
+        },
+        "example": {
+          "text": "Hay ocho artículos, y dos de ellos están en promoción.",
+          "translation": {
+            "fa": "هشت کالا هست و دو تا از آنها در طرح تخفیف‌اند.",
+            "en": "There are eight items, and two of them are on promotion."
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "el descuento ya está aplicado",
+        "pronunciation": {
+          "faReading": "اِل دِسکوِنتُ یا اِستا اَپلیکادُ",
+          "ipa": "/el deskwˈento ʝˈa estˈa ˌaplikˈado/"
+        },
+        "meaning": {
+          "fa": "تخفیف اعمال شده است",
+          "en": "the discount is already applied"
+        },
+        "context": {
+          "fa": "aplicado با descuento مذکر هماهنگ است؛ این حالت دربارهٔ تخفیف است، نه تأیید پرداخت.",
+          "en": "Aplicado agrees with masculine descuento; the state concerns a discount, not payment confirmation."
+        },
+        "example": {
+          "text": "Sí, veo la promoción en la pantalla, el descuento ya está aplicado.",
+          "translation": {
+            "fa": "بله؛ طرح را روی صفحه می‌بینم؛ تخفیف اعمال شده است.",
+            "en": "Yes; I see the promotion on the screen; the discount is already applied."
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "cuando se confirme el pago",
+        "pronunciation": {
+          "faReading": "کواندُ سِ کُنفیرمِ اِل پاگُ",
+          "ipa": "/kwˌando se konfˈiɾme el pˈaɡo/"
+        },
+        "meaning": {
+          "fa": "وقتی پرداخت تأیید شد",
+          "en": "when payment is confirmed"
+        },
+        "context": {
+          "fa": "confirme التزامی برای تأیید آینده است؛ رسید پس از تأیید داده می‌شود و نوبت بعد آن را گزارش می‌کند.",
+          "en": "Subjunctive confirme refers to future confirmation; the receipt follows confirmation and the next turn reports it."
+        },
+        "example": {
+          "text": "El total son doce unidades, use el terminal y le daré el ticket cuando se confirme el pago.",
+          "translation": {
+            "fa": "جمع دوازده واحد است؛ از دستگاه استفاده کنید؛ وقتی پرداخت تأیید شد رسید را می‌دهم.",
+            "en": "The total is twelve units; use the terminal and I will give you the receipt when payment is confirmed."
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "tengo el ticket",
+        "pronunciation": {
+          "faReading": "تِنگُ اِل تیکِت",
+          "ipa": "/tˈeŋɡo el tikˈet/"
+        },
+        "meaning": {
+          "fa": "رسید را دارم",
+          "en": "I have the receipt"
+        },
+        "context": {
+          "fa": "tengo اول‌شخص مشتری است؛ داشتن رسید همراه با تأیید صریح پرداخت آمده است.",
+          "en": "Tengo is the customer’s first-person statement; possession accompanies explicit payment confirmation."
+        },
+        "example": {
+          "text": "El pago ya está confirmado y tengo el ticket, muchas gracias.",
+          "translation": {
+            "fa": "پرداخت تأیید شده و رسید را دارم؛ خیلی ممنون.",
+            "en": "Payment is now confirmed and I have the receipt; thank you very much."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "موضوع گفت‌وگو چیست؟",
+          "en": "What is the conversation about?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "آشپزی",
+              "en": "Cooking"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "اجارهٔ خانه",
+              "en": "Renting a home"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "حساب‌کردن خرید در صندوق",
+              "en": "Ringing up a purchase at checkout"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "cobrarme و escanearé بافت صندوق‌اند.",
+          "en": "Cobrarme and escanearé establish checkout."
+        },
+        "evidenceTurnIds": [
+          "t01",
+          "t02"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "تعداد کل و تخفیف‌دار چقدر است؟",
+          "en": "What are total and promotional item counts?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "ده کالا؛ هیچ تخفیف",
+              "en": "Ten items; no promotion"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "هشت کالا؛ دو تا در طرح",
+              "en": "Eight items; two on promotion"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "دو کالا؛ هشت در طرح",
+              "en": "Two items; eight on promotion"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "ocho artículos و dos de ellos دو شمارش جدا هستند.",
+          "en": "Ocho artículos and dos de ellos are distinct counts."
+        },
+        "evidenceTurnIds": [
+          "t03"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "جمع بعد از تخفیف چیست؟",
+          "en": "What is the total after discount?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "دوازده واحد",
+              "en": "Twelve units"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "بیست واحد",
+              "en": "Twenty units"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "سه واحد",
+              "en": "Three units"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "تخفیف اعمال شده و جمع دوازده واحد است؛ مقدار تخفیف اختراع نشده.",
+          "en": "The discount is applied and the total is twelve units; no discount amount is invented."
+        },
+        "evidenceTurnIds": [
+          "t04",
+          "t08"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "روش‌های ممکن و انتخاب مشتری چیست؟",
+          "en": "What methods are offered and which is chosen?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "فقط نقد؛ نقد",
+              "en": "Cash only; cash chosen"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "فقط چک؛ چک",
+              "en": "Cheque only; cheque chosen"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "کارت یا نقد؛ انتخاب کارت",
+              "en": "Card or cash; card chosen"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "con tarjeta o en efectivo و pagaré con tarjeta پاسخ‌اند.",
+          "en": "Con tarjeta o en efectivo and pagaré con tarjeta answer it."
+        },
+        "evidenceTurnIds": [
+          "t06",
+          "t07"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "پرداخت و رسید در پایان چه وضعی دارند؟",
+          "en": "What are payment and receipt status at the end?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "مشتری رسید صادر می‌کند",
+              "en": "Customer issues the receipt"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "پرداخت تأیید شده و مشتری رسید را دارد",
+              "en": "Payment confirmed and customer has receipt"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "فقط تخفیف اعمال شده؛ پرداخت نامعلوم",
+              "en": "Only discount applied; payment unknown"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "نوبت نه تأیید پرداخت و tengo el ticket را صریح می‌گوید.",
+          "en": "Turn nine explicitly confirms payment and tengo el ticket."
+        },
+        "evidenceTurnIds": [
+          "t08",
+          "t09"
+        ]
+      }
+    ]
+  }
+}
