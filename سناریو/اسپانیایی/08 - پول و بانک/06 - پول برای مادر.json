@@ -1,0 +1,4098 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "es-t08-s06",
+  "categoryId": "money-and-banking",
+  "targetLanguage": "es",
+  "locale": "es-419",
+  "level": "B1",
+  "title": {
+    "fa": "پول برای مادر",
+    "en": "Money for My Mother"
+  },
+  "objective": {
+    "fa": "شرایط و اطلاعات انتقال برای مادر را پیش از مجوزدادن بررسی و ارسال/دریافت ناتمام را تشخیص بده.",
+    "en": "Review transfer terms and recipient details for a mother before authorization and identify incomplete sending/receipt."
+  },
+  "speakers": [
+    {
+      "id": "reza",
+      "name": "Reza",
+      "gender": "man"
+    },
+    {
+      "id": "agent",
+      "name": "Agent",
+      "gender": "woman"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "reza",
+      "text": "Quiero enviar dinero a mi madre este mes, ¿qué opción puedo consultar?",
+      "translation": {
+        "fa": "این ماه می‌خواهم برای مادرم پول بفرستم؛ چه گزینه‌ای را بررسی کنم؟",
+        "en": "I want to send money to my mother this month; what option can I look at?"
+      },
+      "tokens": [
+        {
+          "surface": "Quiero",
+          "gloss": {
+            "fa": "می‌خواهم",
+            "en": "I want"
+          }
+        },
+        {
+          "surface": "enviar",
+          "gloss": {
+            "fa": "فرستادن",
+            "en": "to send"
+          }
+        },
+        {
+          "surface": "dinero",
+          "gloss": {
+            "fa": "پول",
+            "en": "money"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "به؛ نشانگر مفعول شخصی",
+            "en": "to; personal-object marker"
+          }
+        },
+        {
+          "surface": "mi",
+          "gloss": {
+            "fa": "من؛ ملکی",
+            "en": "my"
+          }
+        },
+        {
+          "surface": "madre",
+          "gloss": {
+            "fa": "مادر",
+            "en": "mother"
+          }
+        },
+        {
+          "surface": "este",
+          "gloss": {
+            "fa": "این، مذکر",
+            "en": "this, masculine"
+          }
+        },
+        {
+          "surface": "mes,",
+          "gloss": {
+            "fa": "ماه",
+            "en": "month"
+          }
+        },
+        {
+          "surface": "¿qué",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "opción",
+          "gloss": {
+            "fa": "گزینه",
+            "en": "option"
+          }
+        },
+        {
+          "surface": "puedo",
+          "gloss": {
+            "fa": "می‌توانم",
+            "en": "I can"
+          }
+        },
+        {
+          "surface": "consultar?",
+          "gloss": {
+            "fa": "مشورت‌کردن",
+            "en": "to consult"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "agent",
+      "text": "Podemos revisar una transferencia bancaria y comprobar sus condiciones antes de autorizarla.",
+      "translation": {
+        "fa": "می‌توانیم انتقال بانکی و شرایطش را پیش از مجوزدادن بررسی کنیم.",
+        "en": "We can review a bank transfer and its terms before authorization."
+      },
+      "tokens": [
+        {
+          "surface": "Podemos",
+          "gloss": {
+            "fa": "می‌توانیم",
+            "en": "we can"
+          }
+        },
+        {
+          "surface": "revisar",
+          "gloss": {
+            "fa": "بررسی‌کردن",
+            "en": "to check"
+          }
+        },
+        {
+          "surface": "una",
+          "gloss": {
+            "fa": "یک، مؤنث",
+            "en": "a; one, feminine"
+          }
+        },
+        {
+          "surface": "transferencia",
+          "gloss": {
+            "fa": "انتقال بانکی",
+            "en": "bank transfer"
+          }
+        },
+        {
+          "surface": "bancaria",
+          "gloss": {
+            "fa": "بانکی؛ مؤنث",
+            "en": "bank; banking; feminine"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "comprobar",
+          "gloss": {
+            "fa": "بررسی‌کردن",
+            "en": "to check"
+          }
+        },
+        {
+          "surface": "sus",
+          "gloss": {
+            "fa": "آن؛ شرایط انتقال",
+            "en": "its; the transfer’s terms"
+          }
+        },
+        {
+          "surface": "condiciones",
+          "gloss": {
+            "fa": "شرایط",
+            "en": "terms; conditions"
+          }
+        },
+        {
+          "surface": "antes",
+          "gloss": {
+            "fa": "پیش؛ قبلاً",
+            "en": "before"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "autorizarla.",
+          "gloss": {
+            "fa": "مجوزدادن به آن؛ انتقال",
+            "en": "to authorize it; the transfer"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "reza",
+      "text": "¿La recibirá el mismo día?",
+      "translation": {
+        "fa": "همان روز دریافت می‌کند؟",
+        "en": "Will she receive it the same day?"
+      },
+      "tokens": [
+        {
+          "surface": "¿La",
+          "gloss": {
+            "fa": "آن را؛ انتقال یا وجه را",
+            "en": "it; the transfer or money"
+          }
+        },
+        {
+          "surface": "recibirá",
+          "gloss": {
+            "fa": "دریافت خواهد کرد؛ مادر رضا",
+            "en": "she will receive; Reza’s mother"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "mismo",
+          "gloss": {
+            "fa": "همین؛ خود",
+            "en": "same; very"
+          }
+        },
+        {
+          "surface": "día?",
+          "gloss": {
+            "fa": "روز",
+            "en": "day"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "agent",
+      "text": "Depende del tipo de transferencia, la hora y los bancos; revisemos el plazo estimado, no puedo garantizarlo aún.",
+      "translation": {
+        "fa": "به نوع انتقال و ساعت و بانک‌ها بستگی دارد؛ برآورد زمان را بررسی کنیم؛ هنوز تضمین نمی‌کنم.",
+        "en": "It depends on transfer type, time and banks; let us check the estimated time; I cannot guarantee it yet."
+      },
+      "tokens": [
+        {
+          "surface": "Depende",
+          "gloss": {
+            "fa": "بستگی دارد",
+            "en": "depends"
+          }
+        },
+        {
+          "surface": "del",
+          "gloss": {
+            "fa": "ازِ؛ ترکیب de و el",
+            "en": "of the; de + el"
+          }
+        },
+        {
+          "surface": "tipo",
+          "gloss": {
+            "fa": "نوع",
+            "en": "type"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "transferencia,",
+          "gloss": {
+            "fa": "انتقال بانکی",
+            "en": "bank transfer"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "hora",
+          "gloss": {
+            "fa": "ساعت؛ زمان",
+            "en": "time; hour"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "los",
+          "gloss": {
+            "fa": "حرف تعریف مذکر جمع",
+            "en": "the; masculine plural"
+          }
+        },
+        {
+          "surface": "bancos;",
+          "gloss": {
+            "fa": "بانک‌ها",
+            "en": "banks"
+          }
+        },
+        {
+          "surface": "revisemos",
+          "gloss": {
+            "fa": "بررسی کنیم؛ امر ما",
+            "en": "let us check"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "plazo",
+          "gloss": {
+            "fa": "مدت؛ مهلت",
+            "en": "term; time frame"
+          }
+        },
+        {
+          "surface": "estimado,",
+          "gloss": {
+            "fa": "برآوردی",
+            "en": "estimated"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "puedo",
+          "gloss": {
+            "fa": "می‌توانم",
+            "en": "I can"
+          }
+        },
+        {
+          "surface": "garantizarlo",
+          "gloss": {
+            "fa": "تضمین‌کردن آن",
+            "en": "to guarantee it"
+          }
+        },
+        {
+          "surface": "aún.",
+          "gloss": {
+            "fa": "هنوز",
+            "en": "still"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "reza",
+      "text": "¿Qué comisión se aplica y cuánto recibirá ella?",
+      "translation": {
+        "fa": "چه کارمزدی دارد و او چقدر دریافت می‌کند؟",
+        "en": "What fee applies, and how much will she receive?"
+      },
+      "tokens": [
+        {
+          "surface": "¿Qué",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "comisión",
+          "gloss": {
+            "fa": "کارمزد",
+            "en": "fee"
+          }
+        },
+        {
+          "surface": "se",
+          "gloss": {
+            "fa": "نشانگر مجهول در اعمال کارمزد",
+            "en": "passive marker in fee application"
+          }
+        },
+        {
+          "surface": "aplica",
+          "gloss": {
+            "fa": "اعمال می‌شود؛ در se aplica",
+            "en": "applies; in se aplica"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "cuánto",
+          "gloss": {
+            "fa": "چقدر",
+            "en": "how much; how long"
+          }
+        },
+        {
+          "surface": "recibirá",
+          "gloss": {
+            "fa": "دریافت خواهد کرد؛ مادر رضا",
+            "en": "she will receive; Reza’s mother"
+          }
+        },
+        {
+          "surface": "ella?",
+          "gloss": {
+            "fa": "او؛ مؤنث، مادر رضا",
+            "en": "she; Reza’s mother"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "agent",
+      "text": "La pantalla debe mostrar el importe, las comisiones y el total antes de que confirme; si hay cambio de moneda, revise también el tipo.",
+      "translation": {
+        "fa": "صفحه باید پیش از تأییدتان مبلغ و کارمزدها و جمع را نشان دهد؛ اگر تبدیل ارز هست نرخ را هم بررسی کنید.",
+        "en": "The screen should show amount, fees and total before you confirm; if currency conversion is involved, check the rate too."
+      },
+      "tokens": [
+        {
+          "surface": "La",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "pantalla",
+          "gloss": {
+            "fa": "صفحهٔ نمایش",
+            "en": "screen"
+          }
+        },
+        {
+          "surface": "debe",
+          "gloss": {
+            "fa": "باید؛ الزام نمایش اطلاعات",
+            "en": "should; requirement to show information"
+          }
+        },
+        {
+          "surface": "mostrar",
+          "gloss": {
+            "fa": "نشان‌دادن",
+            "en": "to show"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "importe,",
+          "gloss": {
+            "fa": "مبلغ",
+            "en": "amount"
+          }
+        },
+        {
+          "surface": "las",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث جمع",
+            "en": "the, feminine plural"
+          }
+        },
+        {
+          "surface": "comisiones",
+          "gloss": {
+            "fa": "کارمزدها",
+            "en": "fees"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "total",
+          "gloss": {
+            "fa": "کل",
+            "en": "total"
+          }
+        },
+        {
+          "surface": "antes",
+          "gloss": {
+            "fa": "پیش؛ قبلاً",
+            "en": "before"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "que",
+          "gloss": {
+            "fa": "که؛ پیوند یا ضمیر موصولی",
+            "en": "that; conjunction or relative pronoun"
+          }
+        },
+        {
+          "surface": "confirme;",
+          "gloss": {
+            "fa": "تأیید کنید؛ امر یا التزامی رسمی",
+            "en": "confirm; formal command or subjunctive"
+          }
+        },
+        {
+          "surface": "si",
+          "gloss": {
+            "fa": "اگر؛ شرط",
+            "en": "if; conditional"
+          }
+        },
+        {
+          "surface": "hay",
+          "gloss": {
+            "fa": "وجود دارد",
+            "en": "there is; there are"
+          }
+        },
+        {
+          "surface": "cambio",
+          "gloss": {
+            "fa": "تبدیل؛ تغییر",
+            "en": "exchange; change"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "moneda,",
+          "gloss": {
+            "fa": "ارز",
+            "en": "currency"
+          }
+        },
+        {
+          "surface": "revise",
+          "gloss": {
+            "fa": "بررسی کنید؛ امر رسمی",
+            "en": "check; formal command"
+          }
+        },
+        {
+          "surface": "también",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "tipo.",
+          "gloss": {
+            "fa": "نوع",
+            "en": "type"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "reza",
+      "text": "¿Puedo hacerlo por la app oficial o necesito una sucursal?",
+      "translation": {
+        "fa": "با اپ رسمی می‌توانم انجام دهم یا شعبه لازم است؟",
+        "en": "Can I do it through the official app, or do I need a branch?"
+      },
+      "tokens": [
+        {
+          "surface": "¿Puedo",
+          "gloss": {
+            "fa": "می‌توانم",
+            "en": "I can"
+          }
+        },
+        {
+          "surface": "hacerlo",
+          "gloss": {
+            "fa": "انجام‌دادن آن",
+            "en": "to do it"
+          }
+        },
+        {
+          "surface": "por",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "app",
+          "gloss": {
+            "fa": "اپلیکیشن",
+            "en": "app"
+          }
+        },
+        {
+          "surface": "oficial",
+          "gloss": {
+            "fa": "رسمی",
+            "en": "official"
+          }
+        },
+        {
+          "surface": "o",
+          "gloss": {
+            "fa": "یا",
+            "en": "or"
+          }
+        },
+        {
+          "surface": "necesito",
+          "gloss": {
+            "fa": "نیاز دارم",
+            "en": "I need"
+          }
+        },
+        {
+          "surface": "una",
+          "gloss": {
+            "fa": "یک، مؤنث",
+            "en": "a; one, feminine"
+          }
+        },
+        {
+          "surface": "sucursal?",
+          "gloss": {
+            "fa": "شعبه",
+            "en": "branch"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "agent",
+      "text": "Compruebe si esa función está habilitada y qué límites tiene; usar la app no implica que la transferencia sea gratuita.",
+      "translation": {
+        "fa": "بررسی کنید آن قابلیت فعال است و چه محدودیتی دارد؛ استفاده از اپ به معنی انتقال رایگان نیست.",
+        "en": "Check whether that function is enabled and its limits; using the app does not mean the transfer is free."
+      },
+      "tokens": [
+        {
+          "surface": "Compruebe",
+          "gloss": {
+            "fa": "بررسی کنید؛ امر رسمی",
+            "en": "check; formal command"
+          }
+        },
+        {
+          "surface": "si",
+          "gloss": {
+            "fa": "آیا؛ پرسش غیرمستقیم",
+            "en": "whether; indirect question"
+          }
+        },
+        {
+          "surface": "esa",
+          "gloss": {
+            "fa": "آن، مؤنث",
+            "en": "that, feminine"
+          }
+        },
+        {
+          "surface": "función",
+          "gloss": {
+            "fa": "قابلیت",
+            "en": "function"
+          }
+        },
+        {
+          "surface": "está",
+          "gloss": {
+            "fa": "هست؛ قرار دارد",
+            "en": "is; is located"
+          }
+        },
+        {
+          "surface": "habilitada",
+          "gloss": {
+            "fa": "فعال؛ مؤنث",
+            "en": "enabled; feminine"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "qué",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "límites",
+          "gloss": {
+            "fa": "محدودیت‌ها",
+            "en": "limits"
+          }
+        },
+        {
+          "surface": "tiene;",
+          "gloss": {
+            "fa": "دارید؛ دارد",
+            "en": "you have, formal; has"
+          }
+        },
+        {
+          "surface": "usar",
+          "gloss": {
+            "fa": "استفاده‌کردن",
+            "en": "to use"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "app",
+          "gloss": {
+            "fa": "اپلیکیشن",
+            "en": "app"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "implica",
+          "gloss": {
+            "fa": "به معنی چیزی است؛ مستلزم است",
+            "en": "implies"
+          }
+        },
+        {
+          "surface": "que",
+          "gloss": {
+            "fa": "که؛ پیوند یا ضمیر موصولی",
+            "en": "that; conjunction or relative pronoun"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "transferencia",
+          "gloss": {
+            "fa": "انتقال بانکی",
+            "en": "bank transfer"
+          }
+        },
+        {
+          "surface": "sea",
+          "gloss": {
+            "fa": "باشد؛ التزامی ser",
+            "en": "is; subjunctive of ser"
+          }
+        },
+        {
+          "surface": "gratuita.",
+          "gloss": {
+            "fa": "رایگان؛ دربارهٔ انتقال",
+            "en": "free of charge; of the transfer"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "reza",
+      "text": "¿Qué datos de mi madre debo verificar?",
+      "translation": {
+        "fa": "چه اطلاعات مادرم را تأیید کنم؟",
+        "en": "Which of my mother’s details should I verify?"
+      },
+      "tokens": [
+        {
+          "surface": "¿Qué",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "datos",
+          "gloss": {
+            "fa": "اطلاعات",
+            "en": "details; data"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "mi",
+          "gloss": {
+            "fa": "من؛ ملکی",
+            "en": "my"
+          }
+        },
+        {
+          "surface": "madre",
+          "gloss": {
+            "fa": "مادر",
+            "en": "mother"
+          }
+        },
+        {
+          "surface": "debo",
+          "gloss": {
+            "fa": "باید؛ اول‌شخص",
+            "en": "I must"
+          }
+        },
+        {
+          "surface": "verificar?",
+          "gloss": {
+            "fa": "تأییدکردن؛ بررسی‌کردن",
+            "en": "to verify"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "agent",
+      "text": "Los datos de la cuenta destinataria que solicite el servicio; compruébelos con ella por un canal conocido y no comparta claves.",
+      "translation": {
+        "fa": "اطلاعات حساب مقصدی که سرویس می‌خواهد؛ از کانالی آشنا با او بررسی کنید و رمزها را به اشتراک نگذارید.",
+        "en": "The recipient account details required by the service; check them with her through a known channel and do not share passwords."
+      },
+      "tokens": [
+        {
+          "surface": "Los",
+          "gloss": {
+            "fa": "حرف تعریف مذکر جمع",
+            "en": "the; masculine plural"
+          }
+        },
+        {
+          "surface": "datos",
+          "gloss": {
+            "fa": "اطلاعات",
+            "en": "details; data"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "cuenta",
+          "gloss": {
+            "fa": "حساب بانکی",
+            "en": "bank account"
+          }
+        },
+        {
+          "surface": "destinataria",
+          "gloss": {
+            "fa": "دریافت‌کننده؛ صفت حساب مقصد",
+            "en": "recipient; adjective for account"
+          }
+        },
+        {
+          "surface": "que",
+          "gloss": {
+            "fa": "که؛ پیوند یا ضمیر موصولی",
+            "en": "that; conjunction or relative pronoun"
+          }
+        },
+        {
+          "surface": "solicite",
+          "gloss": {
+            "fa": "بخواهد؛ التزامی سوم‌شخص",
+            "en": "requires; third-person subjunctive"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "servicio;",
+          "gloss": {
+            "fa": "خدمات",
+            "en": "service"
+          }
+        },
+        {
+          "surface": "compruébelos",
+          "gloss": {
+            "fa": "آنها را بررسی کنید؛ امر رسمی",
+            "en": "check them; formal command"
+          }
+        },
+        {
+          "surface": "con",
+          "gloss": {
+            "fa": "با",
+            "en": "with"
+          }
+        },
+        {
+          "surface": "ella",
+          "gloss": {
+            "fa": "او؛ مادر رضا",
+            "en": "her; Reza’s mother"
+          }
+        },
+        {
+          "surface": "por",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "un",
+          "gloss": {
+            "fa": "یک، مذکر",
+            "en": "a; one, masculine"
+          }
+        },
+        {
+          "surface": "canal",
+          "gloss": {
+            "fa": "کانال",
+            "en": "channel"
+          }
+        },
+        {
+          "surface": "conocido",
+          "gloss": {
+            "fa": "آشنا",
+            "en": "known"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "comparta",
+          "gloss": {
+            "fa": "به اشتراک بگذارید؛ التزامی رسمی در نهی",
+            "en": "share; formal subjunctive in a prohibition"
+          }
+        },
+        {
+          "surface": "claves.",
+          "gloss": {
+            "fa": "رمزها",
+            "en": "passwords"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "speakerId": "reza",
+      "text": "Revisaré los datos y el total antes de autorizar; aún no he enviado el dinero.",
+      "translation": {
+        "fa": "پیش از مجوزدادن اطلاعات و جمع را بررسی می‌کنم؛ هنوز پول را نفرستاده‌ام.",
+        "en": "I will check details and total before authorizing; I have not sent the money yet."
+      },
+      "tokens": [
+        {
+          "surface": "Revisaré",
+          "gloss": {
+            "fa": "بررسی خواهم کرد",
+            "en": "I will review"
+          }
+        },
+        {
+          "surface": "los",
+          "gloss": {
+            "fa": "حرف تعریف مذکر جمع",
+            "en": "the; masculine plural"
+          }
+        },
+        {
+          "surface": "datos",
+          "gloss": {
+            "fa": "اطلاعات",
+            "en": "details; data"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "total",
+          "gloss": {
+            "fa": "کل",
+            "en": "total"
+          }
+        },
+        {
+          "surface": "antes",
+          "gloss": {
+            "fa": "پیش؛ قبلاً",
+            "en": "before"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "autorizar;",
+          "gloss": {
+            "fa": "اجازه‌دادن",
+            "en": "to authorize"
+          }
+        },
+        {
+          "surface": "aún",
+          "gloss": {
+            "fa": "هنوز",
+            "en": "still"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "he",
+          "gloss": {
+            "fa": "فعل کمکی گذشتهٔ نقلی، اول‌شخص مفرد",
+            "en": "have; first-person singular perfect auxiliary"
+          }
+        },
+        {
+          "surface": "enviado",
+          "gloss": {
+            "fa": "ارسال‌کرده",
+            "en": "sent; participle"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "dinero.",
+          "gloss": {
+            "fa": "پول",
+            "en": "money"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "speakerId": "agent",
+      "text": "De acuerdo, después podrá consultar el estado y pedirle que confirme la recepción; ahora no está confirmada.",
+      "translation": {
+        "fa": "حتماً؛ بعد می‌توانید وضعیت را ببینید و از او تأیید دریافت بخواهید؛ الان دریافت تأیید نشده.",
+        "en": "Of course; afterward you can check status and ask her to confirm receipt; it is not confirmed now."
+      },
+      "tokens": [
+        {
+          "surface": "De",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "acuerdo,",
+          "gloss": {
+            "fa": "توافق؛ در de acuerdo: موافق",
+            "en": "agreement; in de acuerdo: in agreement"
+          }
+        },
+        {
+          "surface": "después",
+          "gloss": {
+            "fa": "پس از",
+            "en": "after"
+          }
+        },
+        {
+          "surface": "podrá",
+          "gloss": {
+            "fa": "خواهید توانست؛ رسمی",
+            "en": "you will be able to; formal"
+          }
+        },
+        {
+          "surface": "consultar",
+          "gloss": {
+            "fa": "مشورت‌کردن",
+            "en": "to consult"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "estado",
+          "gloss": {
+            "fa": "وضعیت",
+            "en": "status"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "pedirle",
+          "gloss": {
+            "fa": "خواستن از او؛ مادر رضا",
+            "en": "to ask her; Reza’s mother"
+          }
+        },
+        {
+          "surface": "que",
+          "gloss": {
+            "fa": "که؛ پیوند یا ضمیر موصولی",
+            "en": "that; conjunction or relative pronoun"
+          }
+        },
+        {
+          "surface": "confirme",
+          "gloss": {
+            "fa": "تأیید کنید؛ امر یا التزامی رسمی",
+            "en": "confirm; formal command or subjunctive"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "recepción;",
+          "gloss": {
+            "fa": "دریافت",
+            "en": "receipt; reception"
+          }
+        },
+        {
+          "surface": "ahora",
+          "gloss": {
+            "fa": "اکنون",
+            "en": "now"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "está",
+          "gloss": {
+            "fa": "هست؛ قرار دارد",
+            "en": "is; is located"
+          }
+        },
+        {
+          "surface": "confirmada.",
+          "gloss": {
+            "fa": "تأییدشده؛ مؤنث",
+            "en": "confirmed; feminine"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "quiero",
+        "pronunciation": {
+          "faReading": "کیِرُ",
+          "ipa": "/kjˈeɾo/"
+        },
+        "meaning": {
+          "fa": "می‌خواهم",
+          "en": "I want"
+        },
+        "example": {
+          "text": "Quiero enviar dinero a mi madre este mes, ¿qué opción puedo consultar?",
+          "translation": {
+            "fa": "این ماه می‌خواهم برای مادرم پول بفرستم؛ چه گزینه‌ای را بررسی کنم؟",
+            "en": "I want to send money to my mother this month; what option can I look at?"
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "enviar",
+        "pronunciation": {
+          "faReading": "اِمبیار",
+          "ipa": "/embjˈaɾ/"
+        },
+        "meaning": {
+          "fa": "فرستادن",
+          "en": "to send"
+        },
+        "example": {
+          "text": "Quiero enviar dinero a mi madre este mes, ¿qué opción puedo consultar?",
+          "translation": {
+            "fa": "این ماه می‌خواهم برای مادرم پول بفرستم؛ چه گزینه‌ای را بررسی کنم؟",
+            "en": "I want to send money to my mother this month; what option can I look at?"
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "dinero",
+        "pronunciation": {
+          "faReading": "دینِرُ",
+          "ipa": "/dinˈeɾo/"
+        },
+        "meaning": {
+          "fa": "پول",
+          "en": "money"
+        },
+        "example": {
+          "text": "Quiero enviar dinero a mi madre este mes, ¿qué opción puedo consultar?",
+          "translation": {
+            "fa": "این ماه می‌خواهم برای مادرم پول بفرستم؛ چه گزینه‌ای را بررسی کنم؟",
+            "en": "I want to send money to my mother this month; what option can I look at?"
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "a",
+        "pronunciation": {
+          "faReading": "اَ",
+          "ipa": "/ˈa/"
+        },
+        "meaning": {
+          "fa": "به؛ نشانگر مفعول شخصی",
+          "en": "to; personal-object marker"
+        },
+        "example": {
+          "text": "Quiero enviar dinero a mi madre este mes, ¿qué opción puedo consultar?",
+          "translation": {
+            "fa": "این ماه می‌خواهم برای مادرم پول بفرستم؛ چه گزینه‌ای را بررسی کنم؟",
+            "en": "I want to send money to my mother this month; what option can I look at?"
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "mi",
+        "pronunciation": {
+          "faReading": "می",
+          "ipa": "/mˈi/"
+        },
+        "meaning": {
+          "fa": "من؛ ملکی",
+          "en": "my"
+        },
+        "example": {
+          "text": "Quiero enviar dinero a mi madre este mes, ¿qué opción puedo consultar?",
+          "translation": {
+            "fa": "این ماه می‌خواهم برای مادرم پول بفرستم؛ چه گزینه‌ای را بررسی کنم؟",
+            "en": "I want to send money to my mother this month; what option can I look at?"
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "madre",
+        "pronunciation": {
+          "faReading": "مادرِ",
+          "ipa": "/mˈadɾe/"
+        },
+        "meaning": {
+          "fa": "مادر",
+          "en": "mother"
+        },
+        "example": {
+          "text": "Quiero enviar dinero a mi madre este mes, ¿qué opción puedo consultar?",
+          "translation": {
+            "fa": "این ماه می‌خواهم برای مادرم پول بفرستم؛ چه گزینه‌ای را بررسی کنم؟",
+            "en": "I want to send money to my mother this month; what option can I look at?"
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "este",
+        "pronunciation": {
+          "faReading": "اِستِ",
+          "ipa": "/ˈeste/"
+        },
+        "meaning": {
+          "fa": "این، مذکر",
+          "en": "this, masculine"
+        },
+        "example": {
+          "text": "Quiero enviar dinero a mi madre este mes, ¿qué opción puedo consultar?",
+          "translation": {
+            "fa": "این ماه می‌خواهم برای مادرم پول بفرستم؛ چه گزینه‌ای را بررسی کنم؟",
+            "en": "I want to send money to my mother this month; what option can I look at?"
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "mes",
+        "pronunciation": {
+          "faReading": "مِس",
+          "ipa": "/mˈes/"
+        },
+        "meaning": {
+          "fa": "ماه",
+          "en": "month"
+        },
+        "example": {
+          "text": "Quiero enviar dinero a mi madre este mes, ¿qué opción puedo consultar?",
+          "translation": {
+            "fa": "این ماه می‌خواهم برای مادرم پول بفرستم؛ چه گزینه‌ای را بررسی کنم؟",
+            "en": "I want to send money to my mother this month; what option can I look at?"
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "qué",
+        "pronunciation": {
+          "faReading": "کِ",
+          "ipa": "/kˈe/"
+        },
+        "meaning": {
+          "fa": "چه",
+          "en": "what"
+        },
+        "example": {
+          "text": "Quiero enviar dinero a mi madre este mes, ¿qué opción puedo consultar?",
+          "translation": {
+            "fa": "این ماه می‌خواهم برای مادرم پول بفرستم؛ چه گزینه‌ای را بررسی کنم؟",
+            "en": "I want to send money to my mother this month; what option can I look at?"
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "opción",
+        "pronunciation": {
+          "faReading": "اُپسیُن",
+          "ipa": "/opsjˈon/"
+        },
+        "meaning": {
+          "fa": "گزینه",
+          "en": "option"
+        },
+        "example": {
+          "text": "Quiero enviar dinero a mi madre este mes, ¿qué opción puedo consultar?",
+          "translation": {
+            "fa": "این ماه می‌خواهم برای مادرم پول بفرستم؛ چه گزینه‌ای را بررسی کنم؟",
+            "en": "I want to send money to my mother this month; what option can I look at?"
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "puedo",
+        "pronunciation": {
+          "faReading": "پوِدُ",
+          "ipa": "/pwˈedo/"
+        },
+        "meaning": {
+          "fa": "می‌توانم",
+          "en": "I can"
+        },
+        "example": {
+          "text": "Quiero enviar dinero a mi madre este mes, ¿qué opción puedo consultar?",
+          "translation": {
+            "fa": "این ماه می‌خواهم برای مادرم پول بفرستم؛ چه گزینه‌ای را بررسی کنم؟",
+            "en": "I want to send money to my mother this month; what option can I look at?"
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "consultar",
+        "pronunciation": {
+          "faReading": "کُنسولتار",
+          "ipa": "/kˌonsultˈaɾ/"
+        },
+        "meaning": {
+          "fa": "مشورت‌کردن",
+          "en": "to consult"
+        },
+        "example": {
+          "text": "Quiero enviar dinero a mi madre este mes, ¿qué opción puedo consultar?",
+          "translation": {
+            "fa": "این ماه می‌خواهم برای مادرم پول بفرستم؛ چه گزینه‌ای را بررسی کنم؟",
+            "en": "I want to send money to my mother this month; what option can I look at?"
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "podemos",
+        "pronunciation": {
+          "faReading": "پُدِمُس",
+          "ipa": "/podˈemos/"
+        },
+        "meaning": {
+          "fa": "می‌توانیم",
+          "en": "we can"
+        },
+        "example": {
+          "text": "Podemos revisar una transferencia bancaria y comprobar sus condiciones antes de autorizarla.",
+          "translation": {
+            "fa": "می‌توانیم انتقال بانکی و شرایطش را پیش از مجوزدادن بررسی کنیم.",
+            "en": "We can review a bank transfer and its terms before authorization."
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "revisar",
+        "pronunciation": {
+          "faReading": "رِبیسار",
+          "ipa": "/rˌebisˈaɾ/"
+        },
+        "meaning": {
+          "fa": "بررسی‌کردن",
+          "en": "to check"
+        },
+        "example": {
+          "text": "Podemos revisar una transferencia bancaria y comprobar sus condiciones antes de autorizarla.",
+          "translation": {
+            "fa": "می‌توانیم انتقال بانکی و شرایطش را پیش از مجوزدادن بررسی کنیم.",
+            "en": "We can review a bank transfer and its terms before authorization."
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "una",
+        "pronunciation": {
+          "faReading": "اونا",
+          "ipa": "/ˈuna/"
+        },
+        "meaning": {
+          "fa": "یک، مؤنث",
+          "en": "a; one, feminine"
+        },
+        "example": {
+          "text": "Podemos revisar una transferencia bancaria y comprobar sus condiciones antes de autorizarla.",
+          "translation": {
+            "fa": "می‌توانیم انتقال بانکی و شرایطش را پیش از مجوزدادن بررسی کنیم.",
+            "en": "We can review a bank transfer and its terms before authorization."
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "transferencia",
+        "pronunciation": {
+          "faReading": "ترانسفِرِنسیا",
+          "ipa": "/tɾˌansfeɾˈensja/"
+        },
+        "meaning": {
+          "fa": "انتقال بانکی",
+          "en": "bank transfer"
+        },
+        "example": {
+          "text": "Podemos revisar una transferencia bancaria y comprobar sus condiciones antes de autorizarla.",
+          "translation": {
+            "fa": "می‌توانیم انتقال بانکی و شرایطش را پیش از مجوزدادن بررسی کنیم.",
+            "en": "We can review a bank transfer and its terms before authorization."
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "bancaria",
+        "pronunciation": {
+          "faReading": "بانکاریا",
+          "ipa": "/bankˈaɾja/"
+        },
+        "meaning": {
+          "fa": "بانکی؛ مؤنث",
+          "en": "bank; banking; feminine"
+        },
+        "example": {
+          "text": "Podemos revisar una transferencia bancaria y comprobar sus condiciones antes de autorizarla.",
+          "translation": {
+            "fa": "می‌توانیم انتقال بانکی و شرایطش را پیش از مجوزدادن بررسی کنیم.",
+            "en": "We can review a bank transfer and its terms before authorization."
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "y",
+        "pronunciation": {
+          "faReading": "ای",
+          "ipa": "/ˈi/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "and"
+        },
+        "example": {
+          "text": "Podemos revisar una transferencia bancaria y comprobar sus condiciones antes de autorizarla.",
+          "translation": {
+            "fa": "می‌توانیم انتقال بانکی و شرایطش را پیش از مجوزدادن بررسی کنیم.",
+            "en": "We can review a bank transfer and its terms before authorization."
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "comprobar",
+        "pronunciation": {
+          "faReading": "کُمپرُبار",
+          "ipa": "/kˌompɾobˈaɾ/"
+        },
+        "meaning": {
+          "fa": "بررسی‌کردن",
+          "en": "to check"
+        },
+        "example": {
+          "text": "Podemos revisar una transferencia bancaria y comprobar sus condiciones antes de autorizarla.",
+          "translation": {
+            "fa": "می‌توانیم انتقال بانکی و شرایطش را پیش از مجوزدادن بررسی کنیم.",
+            "en": "We can review a bank transfer and its terms before authorization."
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "sus",
+        "pronunciation": {
+          "faReading": "سوس",
+          "ipa": "/sˈus/"
+        },
+        "meaning": {
+          "fa": "آن؛ شرایط انتقال",
+          "en": "its; the transfer’s terms"
+        },
+        "example": {
+          "text": "Podemos revisar una transferencia bancaria y comprobar sus condiciones antes de autorizarla.",
+          "translation": {
+            "fa": "می‌توانیم انتقال بانکی و شرایطش را پیش از مجوزدادن بررسی کنیم.",
+            "en": "We can review a bank transfer and its terms before authorization."
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "condiciones",
+        "pronunciation": {
+          "faReading": "کُندیسیُنِس",
+          "ipa": "/kˌondisjˈones/"
+        },
+        "meaning": {
+          "fa": "شرایط",
+          "en": "terms; conditions"
+        },
+        "example": {
+          "text": "Podemos revisar una transferencia bancaria y comprobar sus condiciones antes de autorizarla.",
+          "translation": {
+            "fa": "می‌توانیم انتقال بانکی و شرایطش را پیش از مجوزدادن بررسی کنیم.",
+            "en": "We can review a bank transfer and its terms before authorization."
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "antes",
+        "pronunciation": {
+          "faReading": "اَنتِس",
+          "ipa": "/ˈantes/"
+        },
+        "meaning": {
+          "fa": "پیش؛ قبلاً",
+          "en": "before"
+        },
+        "example": {
+          "text": "Podemos revisar una transferencia bancaria y comprobar sus condiciones antes de autorizarla.",
+          "translation": {
+            "fa": "می‌توانیم انتقال بانکی و شرایطش را پیش از مجوزدادن بررسی کنیم.",
+            "en": "We can review a bank transfer and its terms before authorization."
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "de",
+        "pronunciation": {
+          "faReading": "دِ",
+          "ipa": "/dˈe/"
+        },
+        "meaning": {
+          "fa": "از؛ متعلق به",
+          "en": "from; of"
+        },
+        "example": {
+          "text": "Podemos revisar una transferencia bancaria y comprobar sus condiciones antes de autorizarla.",
+          "translation": {
+            "fa": "می‌توانیم انتقال بانکی و شرایطش را پیش از مجوزدادن بررسی کنیم.",
+            "en": "We can review a bank transfer and its terms before authorization."
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "autorizarla",
+        "pronunciation": {
+          "faReading": "اَوتُریسارلا",
+          "ipa": "/ˌautoɾisˈaɾla/"
+        },
+        "meaning": {
+          "fa": "مجوزدادن به آن؛ انتقال",
+          "en": "to authorize it; the transfer"
+        },
+        "example": {
+          "text": "Podemos revisar una transferencia bancaria y comprobar sus condiciones antes de autorizarla.",
+          "translation": {
+            "fa": "می‌توانیم انتقال بانکی و شرایطش را پیش از مجوزدادن بررسی کنیم.",
+            "en": "We can review a bank transfer and its terms before authorization."
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "la",
+        "pronunciation": {
+          "faReading": "لا",
+          "ipa": "/lˈa/"
+        },
+        "meaning": {
+          "fa": "آن را؛ انتقال یا وجه را",
+          "en": "it; the transfer or money"
+        },
+        "example": {
+          "text": "¿La recibirá el mismo día?",
+          "translation": {
+            "fa": "همان روز دریافت می‌کند؟",
+            "en": "Will she receive it the same day?"
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "recibirá",
+        "pronunciation": {
+          "faReading": "رِسیبیرا",
+          "ipa": "/rˌesibiɾˈa/"
+        },
+        "meaning": {
+          "fa": "دریافت خواهد کرد؛ مادر رضا",
+          "en": "she will receive; Reza’s mother"
+        },
+        "example": {
+          "text": "¿La recibirá el mismo día?",
+          "translation": {
+            "fa": "همان روز دریافت می‌کند؟",
+            "en": "Will she receive it the same day?"
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "el",
+        "pronunciation": {
+          "faReading": "اِل",
+          "ipa": "/ˈel/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مذکر مفرد",
+          "en": "the, masculine singular"
+        },
+        "example": {
+          "text": "¿La recibirá el mismo día?",
+          "translation": {
+            "fa": "همان روز دریافت می‌کند؟",
+            "en": "Will she receive it the same day?"
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "mismo",
+        "pronunciation": {
+          "faReading": "میسمُ",
+          "ipa": "/mˈismo/"
+        },
+        "meaning": {
+          "fa": "همین؛ خود",
+          "en": "same; very"
+        },
+        "example": {
+          "text": "¿La recibirá el mismo día?",
+          "translation": {
+            "fa": "همان روز دریافت می‌کند؟",
+            "en": "Will she receive it the same day?"
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "día",
+        "pronunciation": {
+          "faReading": "دیا",
+          "ipa": "/dˈia/"
+        },
+        "meaning": {
+          "fa": "روز",
+          "en": "day"
+        },
+        "example": {
+          "text": "¿La recibirá el mismo día?",
+          "translation": {
+            "fa": "همان روز دریافت می‌کند؟",
+            "en": "Will she receive it the same day?"
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "depende",
+        "pronunciation": {
+          "faReading": "دِپِندِ",
+          "ipa": "/depˈende/"
+        },
+        "meaning": {
+          "fa": "بستگی دارد",
+          "en": "depends"
+        },
+        "example": {
+          "text": "Depende del tipo de transferencia, la hora y los bancos; revisemos el plazo estimado, no puedo garantizarlo aún.",
+          "translation": {
+            "fa": "به نوع انتقال و ساعت و بانک‌ها بستگی دارد؛ برآورد زمان را بررسی کنیم؛ هنوز تضمین نمی‌کنم.",
+            "en": "It depends on transfer type, time and banks; let us check the estimated time; I cannot guarantee it yet."
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "del",
+        "pronunciation": {
+          "faReading": "دِل",
+          "ipa": "/dˈel/"
+        },
+        "meaning": {
+          "fa": "ازِ؛ ترکیب de و el",
+          "en": "of the; de + el"
+        },
+        "example": {
+          "text": "Depende del tipo de transferencia, la hora y los bancos; revisemos el plazo estimado, no puedo garantizarlo aún.",
+          "translation": {
+            "fa": "به نوع انتقال و ساعت و بانک‌ها بستگی دارد؛ برآورد زمان را بررسی کنیم؛ هنوز تضمین نمی‌کنم.",
+            "en": "It depends on transfer type, time and banks; let us check the estimated time; I cannot guarantee it yet."
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "tipo",
+        "pronunciation": {
+          "faReading": "تیپُ",
+          "ipa": "/tˈipo/"
+        },
+        "meaning": {
+          "fa": "نوع",
+          "en": "type"
+        },
+        "example": {
+          "text": "Depende del tipo de transferencia, la hora y los bancos; revisemos el plazo estimado, no puedo garantizarlo aún.",
+          "translation": {
+            "fa": "به نوع انتقال و ساعت و بانک‌ها بستگی دارد؛ برآورد زمان را بررسی کنیم؛ هنوز تضمین نمی‌کنم.",
+            "en": "It depends on transfer type, time and banks; let us check the estimated time; I cannot guarantee it yet."
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "la",
+        "pronunciation": {
+          "faReading": "لا",
+          "ipa": "/lˈa/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مؤنث مفرد",
+          "en": "the, feminine singular"
+        },
+        "example": {
+          "text": "Depende del tipo de transferencia, la hora y los bancos; revisemos el plazo estimado, no puedo garantizarlo aún.",
+          "translation": {
+            "fa": "به نوع انتقال و ساعت و بانک‌ها بستگی دارد؛ برآورد زمان را بررسی کنیم؛ هنوز تضمین نمی‌کنم.",
+            "en": "It depends on transfer type, time and banks; let us check the estimated time; I cannot guarantee it yet."
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "hora",
+        "pronunciation": {
+          "faReading": "اُرا",
+          "ipa": "/ˈoɾa/"
+        },
+        "meaning": {
+          "fa": "ساعت؛ زمان",
+          "en": "time; hour"
+        },
+        "example": {
+          "text": "Depende del tipo de transferencia, la hora y los bancos; revisemos el plazo estimado, no puedo garantizarlo aún.",
+          "translation": {
+            "fa": "به نوع انتقال و ساعت و بانک‌ها بستگی دارد؛ برآورد زمان را بررسی کنیم؛ هنوز تضمین نمی‌کنم.",
+            "en": "It depends on transfer type, time and banks; let us check the estimated time; I cannot guarantee it yet."
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "los",
+        "pronunciation": {
+          "faReading": "لُس",
+          "ipa": "/lˈos/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مذکر جمع",
+          "en": "the; masculine plural"
+        },
+        "example": {
+          "text": "Depende del tipo de transferencia, la hora y los bancos; revisemos el plazo estimado, no puedo garantizarlo aún.",
+          "translation": {
+            "fa": "به نوع انتقال و ساعت و بانک‌ها بستگی دارد؛ برآورد زمان را بررسی کنیم؛ هنوز تضمین نمی‌کنم.",
+            "en": "It depends on transfer type, time and banks; let us check the estimated time; I cannot guarantee it yet."
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "bancos",
+        "pronunciation": {
+          "faReading": "بانکُس",
+          "ipa": "/bˈankos/"
+        },
+        "meaning": {
+          "fa": "بانک‌ها",
+          "en": "banks"
+        },
+        "example": {
+          "text": "Depende del tipo de transferencia, la hora y los bancos; revisemos el plazo estimado, no puedo garantizarlo aún.",
+          "translation": {
+            "fa": "به نوع انتقال و ساعت و بانک‌ها بستگی دارد؛ برآورد زمان را بررسی کنیم؛ هنوز تضمین نمی‌کنم.",
+            "en": "It depends on transfer type, time and banks; let us check the estimated time; I cannot guarantee it yet."
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "revisemos",
+        "pronunciation": {
+          "faReading": "رِبیسِمُس",
+          "ipa": "/rˌebisˈemos/"
+        },
+        "meaning": {
+          "fa": "بررسی کنیم؛ امر ما",
+          "en": "let us check"
+        },
+        "example": {
+          "text": "Depende del tipo de transferencia, la hora y los bancos; revisemos el plazo estimado, no puedo garantizarlo aún.",
+          "translation": {
+            "fa": "به نوع انتقال و ساعت و بانک‌ها بستگی دارد؛ برآورد زمان را بررسی کنیم؛ هنوز تضمین نمی‌کنم.",
+            "en": "It depends on transfer type, time and banks; let us check the estimated time; I cannot guarantee it yet."
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "plazo",
+        "pronunciation": {
+          "faReading": "پلاسُ",
+          "ipa": "/plˈaso/"
+        },
+        "meaning": {
+          "fa": "مدت؛ مهلت",
+          "en": "term; time frame"
+        },
+        "example": {
+          "text": "Depende del tipo de transferencia, la hora y los bancos; revisemos el plazo estimado, no puedo garantizarlo aún.",
+          "translation": {
+            "fa": "به نوع انتقال و ساعت و بانک‌ها بستگی دارد؛ برآورد زمان را بررسی کنیم؛ هنوز تضمین نمی‌کنم.",
+            "en": "It depends on transfer type, time and banks; let us check the estimated time; I cannot guarantee it yet."
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "estimado",
+        "pronunciation": {
+          "faReading": "اِستیمادُ",
+          "ipa": "/ˌestimˈado/"
+        },
+        "meaning": {
+          "fa": "برآوردی",
+          "en": "estimated"
+        },
+        "example": {
+          "text": "Depende del tipo de transferencia, la hora y los bancos; revisemos el plazo estimado, no puedo garantizarlo aún.",
+          "translation": {
+            "fa": "به نوع انتقال و ساعت و بانک‌ها بستگی دارد؛ برآورد زمان را بررسی کنیم؛ هنوز تضمین نمی‌کنم.",
+            "en": "It depends on transfer type, time and banks; let us check the estimated time; I cannot guarantee it yet."
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "no",
+        "pronunciation": {
+          "faReading": "نُ",
+          "ipa": "/nˈo/"
+        },
+        "meaning": {
+          "fa": "نه؛ منفی‌ساز",
+          "en": "no; not"
+        },
+        "example": {
+          "text": "Depende del tipo de transferencia, la hora y los bancos; revisemos el plazo estimado, no puedo garantizarlo aún.",
+          "translation": {
+            "fa": "به نوع انتقال و ساعت و بانک‌ها بستگی دارد؛ برآورد زمان را بررسی کنیم؛ هنوز تضمین نمی‌کنم.",
+            "en": "It depends on transfer type, time and banks; let us check the estimated time; I cannot guarantee it yet."
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "garantizarlo",
+        "pronunciation": {
+          "faReading": "گارانتیسارلُ",
+          "ipa": "/ɡˌaɾantisˈaɾlo/"
+        },
+        "meaning": {
+          "fa": "تضمین‌کردن آن",
+          "en": "to guarantee it"
+        },
+        "example": {
+          "text": "Depende del tipo de transferencia, la hora y los bancos; revisemos el plazo estimado, no puedo garantizarlo aún.",
+          "translation": {
+            "fa": "به نوع انتقال و ساعت و بانک‌ها بستگی دارد؛ برآورد زمان را بررسی کنیم؛ هنوز تضمین نمی‌کنم.",
+            "en": "It depends on transfer type, time and banks; let us check the estimated time; I cannot guarantee it yet."
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "aún",
+        "pronunciation": {
+          "faReading": "اَون",
+          "ipa": "/aˈun/"
+        },
+        "meaning": {
+          "fa": "هنوز",
+          "en": "still"
+        },
+        "example": {
+          "text": "Depende del tipo de transferencia, la hora y los bancos; revisemos el plazo estimado, no puedo garantizarlo aún.",
+          "translation": {
+            "fa": "به نوع انتقال و ساعت و بانک‌ها بستگی دارد؛ برآورد زمان را بررسی کنیم؛ هنوز تضمین نمی‌کنم.",
+            "en": "It depends on transfer type, time and banks; let us check the estimated time; I cannot guarantee it yet."
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "comisión",
+        "pronunciation": {
+          "faReading": "کُمیسیُن",
+          "ipa": "/kˌomisjˈon/"
+        },
+        "meaning": {
+          "fa": "کارمزد",
+          "en": "fee"
+        },
+        "example": {
+          "text": "¿Qué comisión se aplica y cuánto recibirá ella?",
+          "translation": {
+            "fa": "چه کارمزدی دارد و او چقدر دریافت می‌کند؟",
+            "en": "What fee applies, and how much will she receive?"
+          }
+        }
+      },
+      {
+        "id": "w044",
+        "text": "se",
+        "pronunciation": {
+          "faReading": "سِ",
+          "ipa": "/sˈe/"
+        },
+        "meaning": {
+          "fa": "نشانگر مجهول در اعمال کارمزد",
+          "en": "passive marker in fee application"
+        },
+        "example": {
+          "text": "¿Qué comisión se aplica y cuánto recibirá ella?",
+          "translation": {
+            "fa": "چه کارمزدی دارد و او چقدر دریافت می‌کند؟",
+            "en": "What fee applies, and how much will she receive?"
+          }
+        }
+      },
+      {
+        "id": "w045",
+        "text": "aplica",
+        "pronunciation": {
+          "faReading": "اَپلیکا",
+          "ipa": "/aplˈika/"
+        },
+        "meaning": {
+          "fa": "اعمال می‌شود؛ در se aplica",
+          "en": "applies; in se aplica"
+        },
+        "example": {
+          "text": "¿Qué comisión se aplica y cuánto recibirá ella?",
+          "translation": {
+            "fa": "چه کارمزدی دارد و او چقدر دریافت می‌کند؟",
+            "en": "What fee applies, and how much will she receive?"
+          }
+        }
+      },
+      {
+        "id": "w046",
+        "text": "cuánto",
+        "pronunciation": {
+          "faReading": "کوانتُ",
+          "ipa": "/kwˈanto/"
+        },
+        "meaning": {
+          "fa": "چقدر",
+          "en": "how much; how long"
+        },
+        "example": {
+          "text": "¿Qué comisión se aplica y cuánto recibirá ella?",
+          "translation": {
+            "fa": "چه کارمزدی دارد و او چقدر دریافت می‌کند؟",
+            "en": "What fee applies, and how much will she receive?"
+          }
+        }
+      },
+      {
+        "id": "w047",
+        "text": "ella",
+        "pronunciation": {
+          "faReading": "اِییا",
+          "ipa": "/ˈejja/"
+        },
+        "meaning": {
+          "fa": "او؛ مؤنث، مادر رضا",
+          "en": "she; Reza’s mother"
+        },
+        "example": {
+          "text": "¿Qué comisión se aplica y cuánto recibirá ella?",
+          "translation": {
+            "fa": "چه کارمزدی دارد و او چقدر دریافت می‌کند؟",
+            "en": "What fee applies, and how much will she receive?"
+          }
+        }
+      },
+      {
+        "id": "w048",
+        "text": "pantalla",
+        "pronunciation": {
+          "faReading": "پانتاییا",
+          "ipa": "/pantˈajja/"
+        },
+        "meaning": {
+          "fa": "صفحهٔ نمایش",
+          "en": "screen"
+        },
+        "example": {
+          "text": "La pantalla debe mostrar el importe, las comisiones y el total antes de que confirme; si hay cambio de moneda, revise también el tipo.",
+          "translation": {
+            "fa": "صفحه باید پیش از تأییدتان مبلغ و کارمزدها و جمع را نشان دهد؛ اگر تبدیل ارز هست نرخ را هم بررسی کنید.",
+            "en": "The screen should show amount, fees and total before you confirm; if currency conversion is involved, check the rate too."
+          }
+        }
+      },
+      {
+        "id": "w049",
+        "text": "debe",
+        "pronunciation": {
+          "faReading": "دِبِ",
+          "ipa": "/dˈebe/"
+        },
+        "meaning": {
+          "fa": "باید؛ الزام نمایش اطلاعات",
+          "en": "should; requirement to show information"
+        },
+        "example": {
+          "text": "La pantalla debe mostrar el importe, las comisiones y el total antes de que confirme; si hay cambio de moneda, revise también el tipo.",
+          "translation": {
+            "fa": "صفحه باید پیش از تأییدتان مبلغ و کارمزدها و جمع را نشان دهد؛ اگر تبدیل ارز هست نرخ را هم بررسی کنید.",
+            "en": "The screen should show amount, fees and total before you confirm; if currency conversion is involved, check the rate too."
+          }
+        }
+      },
+      {
+        "id": "w050",
+        "text": "mostrar",
+        "pronunciation": {
+          "faReading": "مُسترار",
+          "ipa": "/mostɾˈaɾ/"
+        },
+        "meaning": {
+          "fa": "نشان‌دادن",
+          "en": "to show"
+        },
+        "example": {
+          "text": "La pantalla debe mostrar el importe, las comisiones y el total antes de que confirme; si hay cambio de moneda, revise también el tipo.",
+          "translation": {
+            "fa": "صفحه باید پیش از تأییدتان مبلغ و کارمزدها و جمع را نشان دهد؛ اگر تبدیل ارز هست نرخ را هم بررسی کنید.",
+            "en": "The screen should show amount, fees and total before you confirm; if currency conversion is involved, check the rate too."
+          }
+        }
+      },
+      {
+        "id": "w051",
+        "text": "importe",
+        "pronunciation": {
+          "faReading": "ایمپُرتِ",
+          "ipa": "/impˈoɾte/"
+        },
+        "meaning": {
+          "fa": "مبلغ",
+          "en": "amount"
+        },
+        "example": {
+          "text": "La pantalla debe mostrar el importe, las comisiones y el total antes de que confirme; si hay cambio de moneda, revise también el tipo.",
+          "translation": {
+            "fa": "صفحه باید پیش از تأییدتان مبلغ و کارمزدها و جمع را نشان دهد؛ اگر تبدیل ارز هست نرخ را هم بررسی کنید.",
+            "en": "The screen should show amount, fees and total before you confirm; if currency conversion is involved, check the rate too."
+          }
+        }
+      },
+      {
+        "id": "w052",
+        "text": "las",
+        "pronunciation": {
+          "faReading": "لاس",
+          "ipa": "/lˈas/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مؤنث جمع",
+          "en": "the, feminine plural"
+        },
+        "example": {
+          "text": "La pantalla debe mostrar el importe, las comisiones y el total antes de que confirme; si hay cambio de moneda, revise también el tipo.",
+          "translation": {
+            "fa": "صفحه باید پیش از تأییدتان مبلغ و کارمزدها و جمع را نشان دهد؛ اگر تبدیل ارز هست نرخ را هم بررسی کنید.",
+            "en": "The screen should show amount, fees and total before you confirm; if currency conversion is involved, check the rate too."
+          }
+        }
+      },
+      {
+        "id": "w053",
+        "text": "comisiones",
+        "pronunciation": {
+          "faReading": "کُمیسیُنِس",
+          "ipa": "/kˌomisjˈones/"
+        },
+        "meaning": {
+          "fa": "کارمزدها",
+          "en": "fees"
+        },
+        "example": {
+          "text": "La pantalla debe mostrar el importe, las comisiones y el total antes de que confirme; si hay cambio de moneda, revise también el tipo.",
+          "translation": {
+            "fa": "صفحه باید پیش از تأییدتان مبلغ و کارمزدها و جمع را نشان دهد؛ اگر تبدیل ارز هست نرخ را هم بررسی کنید.",
+            "en": "The screen should show amount, fees and total before you confirm; if currency conversion is involved, check the rate too."
+          }
+        }
+      },
+      {
+        "id": "w054",
+        "text": "total",
+        "pronunciation": {
+          "faReading": "تُتال",
+          "ipa": "/totˈal/"
+        },
+        "meaning": {
+          "fa": "کل",
+          "en": "total"
+        },
+        "example": {
+          "text": "La pantalla debe mostrar el importe, las comisiones y el total antes de que confirme; si hay cambio de moneda, revise también el tipo.",
+          "translation": {
+            "fa": "صفحه باید پیش از تأییدتان مبلغ و کارمزدها و جمع را نشان دهد؛ اگر تبدیل ارز هست نرخ را هم بررسی کنید.",
+            "en": "The screen should show amount, fees and total before you confirm; if currency conversion is involved, check the rate too."
+          }
+        }
+      },
+      {
+        "id": "w055",
+        "text": "que",
+        "pronunciation": {
+          "faReading": "کِ",
+          "ipa": "/kˈe/"
+        },
+        "meaning": {
+          "fa": "که؛ پیوند یا ضمیر موصولی",
+          "en": "that; conjunction or relative pronoun"
+        },
+        "example": {
+          "text": "La pantalla debe mostrar el importe, las comisiones y el total antes de que confirme; si hay cambio de moneda, revise también el tipo.",
+          "translation": {
+            "fa": "صفحه باید پیش از تأییدتان مبلغ و کارمزدها و جمع را نشان دهد؛ اگر تبدیل ارز هست نرخ را هم بررسی کنید.",
+            "en": "The screen should show amount, fees and total before you confirm; if currency conversion is involved, check the rate too."
+          }
+        }
+      },
+      {
+        "id": "w056",
+        "text": "confirme",
+        "pronunciation": {
+          "faReading": "کُنفیرمِ",
+          "ipa": "/konfˈiɾme/"
+        },
+        "meaning": {
+          "fa": "تأیید کنید؛ امر یا التزامی رسمی",
+          "en": "confirm; formal command or subjunctive"
+        },
+        "example": {
+          "text": "La pantalla debe mostrar el importe, las comisiones y el total antes de que confirme; si hay cambio de moneda, revise también el tipo.",
+          "translation": {
+            "fa": "صفحه باید پیش از تأییدتان مبلغ و کارمزدها و جمع را نشان دهد؛ اگر تبدیل ارز هست نرخ را هم بررسی کنید.",
+            "en": "The screen should show amount, fees and total before you confirm; if currency conversion is involved, check the rate too."
+          }
+        }
+      },
+      {
+        "id": "w057",
+        "text": "si",
+        "pronunciation": {
+          "faReading": "سی",
+          "ipa": "/sˈi/"
+        },
+        "meaning": {
+          "fa": "اگر؛ شرط",
+          "en": "if; conditional"
+        },
+        "example": {
+          "text": "La pantalla debe mostrar el importe, las comisiones y el total antes de que confirme; si hay cambio de moneda, revise también el tipo.",
+          "translation": {
+            "fa": "صفحه باید پیش از تأییدتان مبلغ و کارمزدها و جمع را نشان دهد؛ اگر تبدیل ارز هست نرخ را هم بررسی کنید.",
+            "en": "The screen should show amount, fees and total before you confirm; if currency conversion is involved, check the rate too."
+          }
+        }
+      },
+      {
+        "id": "w058",
+        "text": "hay",
+        "pronunciation": {
+          "faReading": "اَی",
+          "ipa": "/ˈai/"
+        },
+        "meaning": {
+          "fa": "وجود دارد",
+          "en": "there is; there are"
+        },
+        "example": {
+          "text": "La pantalla debe mostrar el importe, las comisiones y el total antes de que confirme; si hay cambio de moneda, revise también el tipo.",
+          "translation": {
+            "fa": "صفحه باید پیش از تأییدتان مبلغ و کارمزدها و جمع را نشان دهد؛ اگر تبدیل ارز هست نرخ را هم بررسی کنید.",
+            "en": "The screen should show amount, fees and total before you confirm; if currency conversion is involved, check the rate too."
+          }
+        }
+      },
+      {
+        "id": "w059",
+        "text": "cambio",
+        "pronunciation": {
+          "faReading": "کامبیُ",
+          "ipa": "/kˈambjo/"
+        },
+        "meaning": {
+          "fa": "تبدیل؛ تغییر",
+          "en": "exchange; change"
+        },
+        "example": {
+          "text": "La pantalla debe mostrar el importe, las comisiones y el total antes de que confirme; si hay cambio de moneda, revise también el tipo.",
+          "translation": {
+            "fa": "صفحه باید پیش از تأییدتان مبلغ و کارمزدها و جمع را نشان دهد؛ اگر تبدیل ارز هست نرخ را هم بررسی کنید.",
+            "en": "The screen should show amount, fees and total before you confirm; if currency conversion is involved, check the rate too."
+          }
+        }
+      },
+      {
+        "id": "w060",
+        "text": "moneda",
+        "pronunciation": {
+          "faReading": "مُنِدا",
+          "ipa": "/monˈeda/"
+        },
+        "meaning": {
+          "fa": "ارز",
+          "en": "currency"
+        },
+        "example": {
+          "text": "La pantalla debe mostrar el importe, las comisiones y el total antes de que confirme; si hay cambio de moneda, revise también el tipo.",
+          "translation": {
+            "fa": "صفحه باید پیش از تأییدتان مبلغ و کارمزدها و جمع را نشان دهد؛ اگر تبدیل ارز هست نرخ را هم بررسی کنید.",
+            "en": "The screen should show amount, fees and total before you confirm; if currency conversion is involved, check the rate too."
+          }
+        }
+      },
+      {
+        "id": "w061",
+        "text": "revise",
+        "pronunciation": {
+          "faReading": "رِبیسِ",
+          "ipa": "/rebˈise/"
+        },
+        "meaning": {
+          "fa": "بررسی کنید؛ امر رسمی",
+          "en": "check; formal command"
+        },
+        "example": {
+          "text": "La pantalla debe mostrar el importe, las comisiones y el total antes de que confirme; si hay cambio de moneda, revise también el tipo.",
+          "translation": {
+            "fa": "صفحه باید پیش از تأییدتان مبلغ و کارمزدها و جمع را نشان دهد؛ اگر تبدیل ارز هست نرخ را هم بررسی کنید.",
+            "en": "The screen should show amount, fees and total before you confirm; if currency conversion is involved, check the rate too."
+          }
+        }
+      },
+      {
+        "id": "w062",
+        "text": "también",
+        "pronunciation": {
+          "faReading": "تامبیِن",
+          "ipa": "/tambjˈen/"
+        },
+        "meaning": {
+          "fa": "هم؛ نیز",
+          "en": "also; too"
+        },
+        "example": {
+          "text": "La pantalla debe mostrar el importe, las comisiones y el total antes de que confirme; si hay cambio de moneda, revise también el tipo.",
+          "translation": {
+            "fa": "صفحه باید پیش از تأییدتان مبلغ و کارمزدها و جمع را نشان دهد؛ اگر تبدیل ارز هست نرخ را هم بررسی کنید.",
+            "en": "The screen should show amount, fees and total before you confirm; if currency conversion is involved, check the rate too."
+          }
+        }
+      },
+      {
+        "id": "w063",
+        "text": "hacerlo",
+        "pronunciation": {
+          "faReading": "اَسِرلُ",
+          "ipa": "/asˈeɾlo/"
+        },
+        "meaning": {
+          "fa": "انجام‌دادن آن",
+          "en": "to do it"
+        },
+        "example": {
+          "text": "¿Puedo hacerlo por la app oficial o necesito una sucursal?",
+          "translation": {
+            "fa": "با اپ رسمی می‌توانم انجام دهم یا شعبه لازم است؟",
+            "en": "Can I do it through the official app, or do I need a branch?"
+          }
+        }
+      },
+      {
+        "id": "w064",
+        "text": "por",
+        "pronunciation": {
+          "faReading": "پُر",
+          "ipa": "/pˈoɾ/"
+        },
+        "meaning": {
+          "fa": "برای؛ به‌خاطر",
+          "en": "for; because of"
+        },
+        "example": {
+          "text": "¿Puedo hacerlo por la app oficial o necesito una sucursal?",
+          "translation": {
+            "fa": "با اپ رسمی می‌توانم انجام دهم یا شعبه لازم است؟",
+            "en": "Can I do it through the official app, or do I need a branch?"
+          }
+        }
+      },
+      {
+        "id": "w065",
+        "text": "app",
+        "pronunciation": {
+          "faReading": "اَپپ",
+          "ipa": "/ˈapp/"
+        },
+        "meaning": {
+          "fa": "اپلیکیشن",
+          "en": "app"
+        },
+        "example": {
+          "text": "¿Puedo hacerlo por la app oficial o necesito una sucursal?",
+          "translation": {
+            "fa": "با اپ رسمی می‌توانم انجام دهم یا شعبه لازم است؟",
+            "en": "Can I do it through the official app, or do I need a branch?"
+          }
+        }
+      },
+      {
+        "id": "w066",
+        "text": "oficial",
+        "pronunciation": {
+          "faReading": "اُفیسیال",
+          "ipa": "/ˌofisjˈal/"
+        },
+        "meaning": {
+          "fa": "رسمی",
+          "en": "official"
+        },
+        "example": {
+          "text": "¿Puedo hacerlo por la app oficial o necesito una sucursal?",
+          "translation": {
+            "fa": "با اپ رسمی می‌توانم انجام دهم یا شعبه لازم است؟",
+            "en": "Can I do it through the official app, or do I need a branch?"
+          }
+        }
+      },
+      {
+        "id": "w067",
+        "text": "o",
+        "pronunciation": {
+          "faReading": "اُ",
+          "ipa": "/ˈo/"
+        },
+        "meaning": {
+          "fa": "یا",
+          "en": "or"
+        },
+        "example": {
+          "text": "¿Puedo hacerlo por la app oficial o necesito una sucursal?",
+          "translation": {
+            "fa": "با اپ رسمی می‌توانم انجام دهم یا شعبه لازم است؟",
+            "en": "Can I do it through the official app, or do I need a branch?"
+          }
+        }
+      },
+      {
+        "id": "w068",
+        "text": "necesito",
+        "pronunciation": {
+          "faReading": "نِسِسیتُ",
+          "ipa": "/nˌesesˈito/"
+        },
+        "meaning": {
+          "fa": "نیاز دارم",
+          "en": "I need"
+        },
+        "example": {
+          "text": "¿Puedo hacerlo por la app oficial o necesito una sucursal?",
+          "translation": {
+            "fa": "با اپ رسمی می‌توانم انجام دهم یا شعبه لازم است؟",
+            "en": "Can I do it through the official app, or do I need a branch?"
+          }
+        }
+      },
+      {
+        "id": "w069",
+        "text": "sucursal",
+        "pronunciation": {
+          "faReading": "سوکورسال",
+          "ipa": "/sˌukuɾsˈal/"
+        },
+        "meaning": {
+          "fa": "شعبه",
+          "en": "branch"
+        },
+        "example": {
+          "text": "¿Puedo hacerlo por la app oficial o necesito una sucursal?",
+          "translation": {
+            "fa": "با اپ رسمی می‌توانم انجام دهم یا شعبه لازم است؟",
+            "en": "Can I do it through the official app, or do I need a branch?"
+          }
+        }
+      },
+      {
+        "id": "w070",
+        "text": "compruebe",
+        "pronunciation": {
+          "faReading": "کُمپروِبِ",
+          "ipa": "/kˌompɾuˈebe/"
+        },
+        "meaning": {
+          "fa": "بررسی کنید؛ امر رسمی",
+          "en": "check; formal command"
+        },
+        "example": {
+          "text": "Compruebe si esa función está habilitada y qué límites tiene; usar la app no implica que la transferencia sea gratuita.",
+          "translation": {
+            "fa": "بررسی کنید آن قابلیت فعال است و چه محدودیتی دارد؛ استفاده از اپ به معنی انتقال رایگان نیست.",
+            "en": "Check whether that function is enabled and its limits; using the app does not mean the transfer is free."
+          }
+        }
+      },
+      {
+        "id": "w071",
+        "text": "si",
+        "pronunciation": {
+          "faReading": "سی",
+          "ipa": "/sˈi/"
+        },
+        "meaning": {
+          "fa": "آیا؛ پرسش غیرمستقیم",
+          "en": "whether; indirect question"
+        },
+        "example": {
+          "text": "Compruebe si esa función está habilitada y qué límites tiene; usar la app no implica que la transferencia sea gratuita.",
+          "translation": {
+            "fa": "بررسی کنید آن قابلیت فعال است و چه محدودیتی دارد؛ استفاده از اپ به معنی انتقال رایگان نیست.",
+            "en": "Check whether that function is enabled and its limits; using the app does not mean the transfer is free."
+          }
+        }
+      },
+      {
+        "id": "w072",
+        "text": "esa",
+        "pronunciation": {
+          "faReading": "اِسا",
+          "ipa": "/ˈesa/"
+        },
+        "meaning": {
+          "fa": "آن، مؤنث",
+          "en": "that, feminine"
+        },
+        "example": {
+          "text": "Compruebe si esa función está habilitada y qué límites tiene; usar la app no implica que la transferencia sea gratuita.",
+          "translation": {
+            "fa": "بررسی کنید آن قابلیت فعال است و چه محدودیتی دارد؛ استفاده از اپ به معنی انتقال رایگان نیست.",
+            "en": "Check whether that function is enabled and its limits; using the app does not mean the transfer is free."
+          }
+        }
+      },
+      {
+        "id": "w073",
+        "text": "función",
+        "pronunciation": {
+          "faReading": "فونسیُن",
+          "ipa": "/funsjˈon/"
+        },
+        "meaning": {
+          "fa": "قابلیت",
+          "en": "function"
+        },
+        "example": {
+          "text": "Compruebe si esa función está habilitada y qué límites tiene; usar la app no implica que la transferencia sea gratuita.",
+          "translation": {
+            "fa": "بررسی کنید آن قابلیت فعال است و چه محدودیتی دارد؛ استفاده از اپ به معنی انتقال رایگان نیست.",
+            "en": "Check whether that function is enabled and its limits; using the app does not mean the transfer is free."
+          }
+        }
+      },
+      {
+        "id": "w074",
+        "text": "está",
+        "pronunciation": {
+          "faReading": "اِستا",
+          "ipa": "/estˈa/"
+        },
+        "meaning": {
+          "fa": "هست؛ قرار دارد",
+          "en": "is; is located"
+        },
+        "example": {
+          "text": "Compruebe si esa función está habilitada y qué límites tiene; usar la app no implica que la transferencia sea gratuita.",
+          "translation": {
+            "fa": "بررسی کنید آن قابلیت فعال است و چه محدودیتی دارد؛ استفاده از اپ به معنی انتقال رایگان نیست.",
+            "en": "Check whether that function is enabled and its limits; using the app does not mean the transfer is free."
+          }
+        }
+      },
+      {
+        "id": "w075",
+        "text": "habilitada",
+        "pronunciation": {
+          "faReading": "اَبیلیتادا",
+          "ipa": "/ˌabilitˈada/"
+        },
+        "meaning": {
+          "fa": "فعال؛ مؤنث",
+          "en": "enabled; feminine"
+        },
+        "example": {
+          "text": "Compruebe si esa función está habilitada y qué límites tiene; usar la app no implica que la transferencia sea gratuita.",
+          "translation": {
+            "fa": "بررسی کنید آن قابلیت فعال است و چه محدودیتی دارد؛ استفاده از اپ به معنی انتقال رایگان نیست.",
+            "en": "Check whether that function is enabled and its limits; using the app does not mean the transfer is free."
+          }
+        }
+      },
+      {
+        "id": "w076",
+        "text": "límites",
+        "pronunciation": {
+          "faReading": "لیمیتِس",
+          "ipa": "/lˈimites/"
+        },
+        "meaning": {
+          "fa": "محدودیت‌ها",
+          "en": "limits"
+        },
+        "example": {
+          "text": "Compruebe si esa función está habilitada y qué límites tiene; usar la app no implica que la transferencia sea gratuita.",
+          "translation": {
+            "fa": "بررسی کنید آن قابلیت فعال است و چه محدودیتی دارد؛ استفاده از اپ به معنی انتقال رایگان نیست.",
+            "en": "Check whether that function is enabled and its limits; using the app does not mean the transfer is free."
+          }
+        }
+      },
+      {
+        "id": "w077",
+        "text": "tiene",
+        "pronunciation": {
+          "faReading": "تیِنِ",
+          "ipa": "/tjˈene/"
+        },
+        "meaning": {
+          "fa": "دارید؛ دارد",
+          "en": "you have, formal; has"
+        },
+        "example": {
+          "text": "Compruebe si esa función está habilitada y qué límites tiene; usar la app no implica que la transferencia sea gratuita.",
+          "translation": {
+            "fa": "بررسی کنید آن قابلیت فعال است و چه محدودیتی دارد؛ استفاده از اپ به معنی انتقال رایگان نیست.",
+            "en": "Check whether that function is enabled and its limits; using the app does not mean the transfer is free."
+          }
+        }
+      },
+      {
+        "id": "w078",
+        "text": "usar",
+        "pronunciation": {
+          "faReading": "اوسار",
+          "ipa": "/usˈaɾ/"
+        },
+        "meaning": {
+          "fa": "استفاده‌کردن",
+          "en": "to use"
+        },
+        "example": {
+          "text": "Compruebe si esa función está habilitada y qué límites tiene; usar la app no implica que la transferencia sea gratuita.",
+          "translation": {
+            "fa": "بررسی کنید آن قابلیت فعال است و چه محدودیتی دارد؛ استفاده از اپ به معنی انتقال رایگان نیست.",
+            "en": "Check whether that function is enabled and its limits; using the app does not mean the transfer is free."
+          }
+        }
+      },
+      {
+        "id": "w079",
+        "text": "implica",
+        "pronunciation": {
+          "faReading": "ایمپلیکا",
+          "ipa": "/implˈika/"
+        },
+        "meaning": {
+          "fa": "به معنی چیزی است؛ مستلزم است",
+          "en": "implies"
+        },
+        "example": {
+          "text": "Compruebe si esa función está habilitada y qué límites tiene; usar la app no implica que la transferencia sea gratuita.",
+          "translation": {
+            "fa": "بررسی کنید آن قابلیت فعال است و چه محدودیتی دارد؛ استفاده از اپ به معنی انتقال رایگان نیست.",
+            "en": "Check whether that function is enabled and its limits; using the app does not mean the transfer is free."
+          }
+        }
+      },
+      {
+        "id": "w080",
+        "text": "sea",
+        "pronunciation": {
+          "faReading": "سِا",
+          "ipa": "/sˈea/"
+        },
+        "meaning": {
+          "fa": "باشد؛ التزامی ser",
+          "en": "is; subjunctive of ser"
+        },
+        "example": {
+          "text": "Compruebe si esa función está habilitada y qué límites tiene; usar la app no implica que la transferencia sea gratuita.",
+          "translation": {
+            "fa": "بررسی کنید آن قابلیت فعال است و چه محدودیتی دارد؛ استفاده از اپ به معنی انتقال رایگان نیست.",
+            "en": "Check whether that function is enabled and its limits; using the app does not mean the transfer is free."
+          }
+        }
+      },
+      {
+        "id": "w081",
+        "text": "gratuita",
+        "pronunciation": {
+          "faReading": "گراتویتا",
+          "ipa": "/ɡɾatwˈita/"
+        },
+        "meaning": {
+          "fa": "رایگان؛ دربارهٔ انتقال",
+          "en": "free of charge; of the transfer"
+        },
+        "example": {
+          "text": "Compruebe si esa función está habilitada y qué límites tiene; usar la app no implica que la transferencia sea gratuita.",
+          "translation": {
+            "fa": "بررسی کنید آن قابلیت فعال است و چه محدودیتی دارد؛ استفاده از اپ به معنی انتقال رایگان نیست.",
+            "en": "Check whether that function is enabled and its limits; using the app does not mean the transfer is free."
+          }
+        }
+      },
+      {
+        "id": "w082",
+        "text": "datos",
+        "pronunciation": {
+          "faReading": "داتُس",
+          "ipa": "/dˈatos/"
+        },
+        "meaning": {
+          "fa": "اطلاعات",
+          "en": "details; data"
+        },
+        "example": {
+          "text": "¿Qué datos de mi madre debo verificar?",
+          "translation": {
+            "fa": "چه اطلاعات مادرم را تأیید کنم؟",
+            "en": "Which of my mother’s details should I verify?"
+          }
+        }
+      },
+      {
+        "id": "w083",
+        "text": "debo",
+        "pronunciation": {
+          "faReading": "دِبُ",
+          "ipa": "/dˈebo/"
+        },
+        "meaning": {
+          "fa": "باید؛ اول‌شخص",
+          "en": "I must"
+        },
+        "example": {
+          "text": "¿Qué datos de mi madre debo verificar?",
+          "translation": {
+            "fa": "چه اطلاعات مادرم را تأیید کنم؟",
+            "en": "Which of my mother’s details should I verify?"
+          }
+        }
+      },
+      {
+        "id": "w084",
+        "text": "verificar",
+        "pronunciation": {
+          "faReading": "بِریفیکار",
+          "ipa": "/bˌeɾifikˈaɾ/"
+        },
+        "meaning": {
+          "fa": "تأییدکردن؛ بررسی‌کردن",
+          "en": "to verify"
+        },
+        "example": {
+          "text": "¿Qué datos de mi madre debo verificar?",
+          "translation": {
+            "fa": "چه اطلاعات مادرم را تأیید کنم؟",
+            "en": "Which of my mother’s details should I verify?"
+          }
+        }
+      },
+      {
+        "id": "w085",
+        "text": "cuenta",
+        "pronunciation": {
+          "faReading": "کوِنتا",
+          "ipa": "/kwˈenta/"
+        },
+        "meaning": {
+          "fa": "حساب بانکی",
+          "en": "bank account"
+        },
+        "example": {
+          "text": "Los datos de la cuenta destinataria que solicite el servicio; compruébelos con ella por un canal conocido y no comparta claves.",
+          "translation": {
+            "fa": "اطلاعات حساب مقصدی که سرویس می‌خواهد؛ از کانالی آشنا با او بررسی کنید و رمزها را به اشتراک نگذارید.",
+            "en": "The recipient account details required by the service; check them with her through a known channel and do not share passwords."
+          }
+        }
+      },
+      {
+        "id": "w086",
+        "text": "destinataria",
+        "pronunciation": {
+          "faReading": "دِستیناتاریا",
+          "ipa": "/dˌestinatˈaɾja/"
+        },
+        "meaning": {
+          "fa": "دریافت‌کننده؛ صفت حساب مقصد",
+          "en": "recipient; adjective for account"
+        },
+        "example": {
+          "text": "Los datos de la cuenta destinataria que solicite el servicio; compruébelos con ella por un canal conocido y no comparta claves.",
+          "translation": {
+            "fa": "اطلاعات حساب مقصدی که سرویس می‌خواهد؛ از کانالی آشنا با او بررسی کنید و رمزها را به اشتراک نگذارید.",
+            "en": "The recipient account details required by the service; check them with her through a known channel and do not share passwords."
+          }
+        }
+      },
+      {
+        "id": "w087",
+        "text": "solicite",
+        "pronunciation": {
+          "faReading": "سُلیسیتِ",
+          "ipa": "/sˌolisˈite/"
+        },
+        "meaning": {
+          "fa": "بخواهد؛ التزامی سوم‌شخص",
+          "en": "requires; third-person subjunctive"
+        },
+        "example": {
+          "text": "Los datos de la cuenta destinataria que solicite el servicio; compruébelos con ella por un canal conocido y no comparta claves.",
+          "translation": {
+            "fa": "اطلاعات حساب مقصدی که سرویس می‌خواهد؛ از کانالی آشنا با او بررسی کنید و رمزها را به اشتراک نگذارید.",
+            "en": "The recipient account details required by the service; check them with her through a known channel and do not share passwords."
+          }
+        }
+      },
+      {
+        "id": "w088",
+        "text": "servicio",
+        "pronunciation": {
+          "faReading": "سِربیسیُ",
+          "ipa": "/seɾbˈisjo/"
+        },
+        "meaning": {
+          "fa": "خدمات",
+          "en": "service"
+        },
+        "example": {
+          "text": "Los datos de la cuenta destinataria que solicite el servicio; compruébelos con ella por un canal conocido y no comparta claves.",
+          "translation": {
+            "fa": "اطلاعات حساب مقصدی که سرویس می‌خواهد؛ از کانالی آشنا با او بررسی کنید و رمزها را به اشتراک نگذارید.",
+            "en": "The recipient account details required by the service; check them with her through a known channel and do not share passwords."
+          }
+        }
+      },
+      {
+        "id": "w089",
+        "text": "compruébelos",
+        "pronunciation": {
+          "faReading": "کُمپروِبِلُس",
+          "ipa": "/kˌompɾuˈebelos/"
+        },
+        "meaning": {
+          "fa": "آنها را بررسی کنید؛ امر رسمی",
+          "en": "check them; formal command"
+        },
+        "example": {
+          "text": "Los datos de la cuenta destinataria que solicite el servicio; compruébelos con ella por un canal conocido y no comparta claves.",
+          "translation": {
+            "fa": "اطلاعات حساب مقصدی که سرویس می‌خواهد؛ از کانالی آشنا با او بررسی کنید و رمزها را به اشتراک نگذارید.",
+            "en": "The recipient account details required by the service; check them with her through a known channel and do not share passwords."
+          }
+        }
+      },
+      {
+        "id": "w090",
+        "text": "con",
+        "pronunciation": {
+          "faReading": "کُن",
+          "ipa": "/kˈon/"
+        },
+        "meaning": {
+          "fa": "با",
+          "en": "with"
+        },
+        "example": {
+          "text": "Los datos de la cuenta destinataria que solicite el servicio; compruébelos con ella por un canal conocido y no comparta claves.",
+          "translation": {
+            "fa": "اطلاعات حساب مقصدی که سرویس می‌خواهد؛ از کانالی آشنا با او بررسی کنید و رمزها را به اشتراک نگذارید.",
+            "en": "The recipient account details required by the service; check them with her through a known channel and do not share passwords."
+          }
+        }
+      },
+      {
+        "id": "w091",
+        "text": "ella",
+        "pronunciation": {
+          "faReading": "اِییا",
+          "ipa": "/ˈejja/"
+        },
+        "meaning": {
+          "fa": "او؛ مادر رضا",
+          "en": "her; Reza’s mother"
+        },
+        "example": {
+          "text": "Los datos de la cuenta destinataria que solicite el servicio; compruébelos con ella por un canal conocido y no comparta claves.",
+          "translation": {
+            "fa": "اطلاعات حساب مقصدی که سرویس می‌خواهد؛ از کانالی آشنا با او بررسی کنید و رمزها را به اشتراک نگذارید.",
+            "en": "The recipient account details required by the service; check them with her through a known channel and do not share passwords."
+          }
+        }
+      },
+      {
+        "id": "w092",
+        "text": "un",
+        "pronunciation": {
+          "faReading": "اون",
+          "ipa": "/ˈun/"
+        },
+        "meaning": {
+          "fa": "یک، مذکر",
+          "en": "a; one, masculine"
+        },
+        "example": {
+          "text": "Los datos de la cuenta destinataria que solicite el servicio; compruébelos con ella por un canal conocido y no comparta claves.",
+          "translation": {
+            "fa": "اطلاعات حساب مقصدی که سرویس می‌خواهد؛ از کانالی آشنا با او بررسی کنید و رمزها را به اشتراک نگذارید.",
+            "en": "The recipient account details required by the service; check them with her through a known channel and do not share passwords."
+          }
+        }
+      },
+      {
+        "id": "w093",
+        "text": "canal",
+        "pronunciation": {
+          "faReading": "کانال",
+          "ipa": "/kanˈal/"
+        },
+        "meaning": {
+          "fa": "کانال",
+          "en": "channel"
+        },
+        "example": {
+          "text": "Los datos de la cuenta destinataria que solicite el servicio; compruébelos con ella por un canal conocido y no comparta claves.",
+          "translation": {
+            "fa": "اطلاعات حساب مقصدی که سرویس می‌خواهد؛ از کانالی آشنا با او بررسی کنید و رمزها را به اشتراک نگذارید.",
+            "en": "The recipient account details required by the service; check them with her through a known channel and do not share passwords."
+          }
+        }
+      },
+      {
+        "id": "w094",
+        "text": "conocido",
+        "pronunciation": {
+          "faReading": "کُنُسیدُ",
+          "ipa": "/kˌonosˈido/"
+        },
+        "meaning": {
+          "fa": "آشنا",
+          "en": "known"
+        },
+        "example": {
+          "text": "Los datos de la cuenta destinataria que solicite el servicio; compruébelos con ella por un canal conocido y no comparta claves.",
+          "translation": {
+            "fa": "اطلاعات حساب مقصدی که سرویس می‌خواهد؛ از کانالی آشنا با او بررسی کنید و رمزها را به اشتراک نگذارید.",
+            "en": "The recipient account details required by the service; check them with her through a known channel and do not share passwords."
+          }
+        }
+      },
+      {
+        "id": "w095",
+        "text": "comparta",
+        "pronunciation": {
+          "faReading": "کُمپارتا",
+          "ipa": "/kompˈaɾta/"
+        },
+        "meaning": {
+          "fa": "به اشتراک بگذارید؛ التزامی رسمی در نهی",
+          "en": "share; formal subjunctive in a prohibition"
+        },
+        "example": {
+          "text": "Los datos de la cuenta destinataria que solicite el servicio; compruébelos con ella por un canal conocido y no comparta claves.",
+          "translation": {
+            "fa": "اطلاعات حساب مقصدی که سرویس می‌خواهد؛ از کانالی آشنا با او بررسی کنید و رمزها را به اشتراک نگذارید.",
+            "en": "The recipient account details required by the service; check them with her through a known channel and do not share passwords."
+          }
+        }
+      },
+      {
+        "id": "w096",
+        "text": "claves",
+        "pronunciation": {
+          "faReading": "کلابِس",
+          "ipa": "/klˈabes/"
+        },
+        "meaning": {
+          "fa": "رمزها",
+          "en": "passwords"
+        },
+        "example": {
+          "text": "Los datos de la cuenta destinataria que solicite el servicio; compruébelos con ella por un canal conocido y no comparta claves.",
+          "translation": {
+            "fa": "اطلاعات حساب مقصدی که سرویس می‌خواهد؛ از کانالی آشنا با او بررسی کنید و رمزها را به اشتراک نگذارید.",
+            "en": "The recipient account details required by the service; check them with her through a known channel and do not share passwords."
+          }
+        }
+      },
+      {
+        "id": "w097",
+        "text": "revisaré",
+        "pronunciation": {
+          "faReading": "رِبیسارِ",
+          "ipa": "/rˌebisaɾˈe/"
+        },
+        "meaning": {
+          "fa": "بررسی خواهم کرد",
+          "en": "I will review"
+        },
+        "example": {
+          "text": "Revisaré los datos y el total antes de autorizar; aún no he enviado el dinero.",
+          "translation": {
+            "fa": "پیش از مجوزدادن اطلاعات و جمع را بررسی می‌کنم؛ هنوز پول را نفرستاده‌ام.",
+            "en": "I will check details and total before authorizing; I have not sent the money yet."
+          }
+        }
+      },
+      {
+        "id": "w098",
+        "text": "autorizar",
+        "pronunciation": {
+          "faReading": "اَوتُریسار",
+          "ipa": "/ˌautoɾisˈaɾ/"
+        },
+        "meaning": {
+          "fa": "اجازه‌دادن",
+          "en": "to authorize"
+        },
+        "example": {
+          "text": "Revisaré los datos y el total antes de autorizar; aún no he enviado el dinero.",
+          "translation": {
+            "fa": "پیش از مجوزدادن اطلاعات و جمع را بررسی می‌کنم؛ هنوز پول را نفرستاده‌ام.",
+            "en": "I will check details and total before authorizing; I have not sent the money yet."
+          }
+        }
+      },
+      {
+        "id": "w099",
+        "text": "he",
+        "pronunciation": {
+          "faReading": "اِ",
+          "ipa": "/ˈe/"
+        },
+        "meaning": {
+          "fa": "فعل کمکی گذشتهٔ نقلی، اول‌شخص مفرد",
+          "en": "have; first-person singular perfect auxiliary"
+        },
+        "example": {
+          "text": "Revisaré los datos y el total antes de autorizar; aún no he enviado el dinero.",
+          "translation": {
+            "fa": "پیش از مجوزدادن اطلاعات و جمع را بررسی می‌کنم؛ هنوز پول را نفرستاده‌ام.",
+            "en": "I will check details and total before authorizing; I have not sent the money yet."
+          }
+        }
+      },
+      {
+        "id": "w100",
+        "text": "enviado",
+        "pronunciation": {
+          "faReading": "اِمبیادُ",
+          "ipa": "/embjˈado/"
+        },
+        "meaning": {
+          "fa": "ارسال‌کرده",
+          "en": "sent; participle"
+        },
+        "example": {
+          "text": "Revisaré los datos y el total antes de autorizar; aún no he enviado el dinero.",
+          "translation": {
+            "fa": "پیش از مجوزدادن اطلاعات و جمع را بررسی می‌کنم؛ هنوز پول را نفرستاده‌ام.",
+            "en": "I will check details and total before authorizing; I have not sent the money yet."
+          }
+        }
+      },
+      {
+        "id": "w101",
+        "text": "acuerdo",
+        "pronunciation": {
+          "faReading": "اَکوِردُ",
+          "ipa": "/akwˈeɾdo/"
+        },
+        "meaning": {
+          "fa": "توافق؛ در de acuerdo: موافق",
+          "en": "agreement; in de acuerdo: in agreement"
+        },
+        "example": {
+          "text": "De acuerdo, después podrá consultar el estado y pedirle que confirme la recepción; ahora no está confirmada.",
+          "translation": {
+            "fa": "حتماً؛ بعد می‌توانید وضعیت را ببینید و از او تأیید دریافت بخواهید؛ الان دریافت تأیید نشده.",
+            "en": "Of course; afterward you can check status and ask her to confirm receipt; it is not confirmed now."
+          }
+        }
+      },
+      {
+        "id": "w102",
+        "text": "después",
+        "pronunciation": {
+          "faReading": "دِسپوِس",
+          "ipa": "/despwˈes/"
+        },
+        "meaning": {
+          "fa": "پس از",
+          "en": "after"
+        },
+        "example": {
+          "text": "De acuerdo, después podrá consultar el estado y pedirle que confirme la recepción; ahora no está confirmada.",
+          "translation": {
+            "fa": "حتماً؛ بعد می‌توانید وضعیت را ببینید و از او تأیید دریافت بخواهید؛ الان دریافت تأیید نشده.",
+            "en": "Of course; afterward you can check status and ask her to confirm receipt; it is not confirmed now."
+          }
+        }
+      },
+      {
+        "id": "w103",
+        "text": "podrá",
+        "pronunciation": {
+          "faReading": "پُدرا",
+          "ipa": "/podɾˈa/"
+        },
+        "meaning": {
+          "fa": "خواهید توانست؛ رسمی",
+          "en": "you will be able to; formal"
+        },
+        "example": {
+          "text": "De acuerdo, después podrá consultar el estado y pedirle que confirme la recepción; ahora no está confirmada.",
+          "translation": {
+            "fa": "حتماً؛ بعد می‌توانید وضعیت را ببینید و از او تأیید دریافت بخواهید؛ الان دریافت تأیید نشده.",
+            "en": "Of course; afterward you can check status and ask her to confirm receipt; it is not confirmed now."
+          }
+        }
+      },
+      {
+        "id": "w104",
+        "text": "estado",
+        "pronunciation": {
+          "faReading": "اِستادُ",
+          "ipa": "/estˈado/"
+        },
+        "meaning": {
+          "fa": "وضعیت",
+          "en": "status"
+        },
+        "example": {
+          "text": "De acuerdo, después podrá consultar el estado y pedirle que confirme la recepción; ahora no está confirmada.",
+          "translation": {
+            "fa": "حتماً؛ بعد می‌توانید وضعیت را ببینید و از او تأیید دریافت بخواهید؛ الان دریافت تأیید نشده.",
+            "en": "Of course; afterward you can check status and ask her to confirm receipt; it is not confirmed now."
+          }
+        }
+      },
+      {
+        "id": "w105",
+        "text": "pedirle",
+        "pronunciation": {
+          "faReading": "پِدیرلِ",
+          "ipa": "/pedˈiɾle/"
+        },
+        "meaning": {
+          "fa": "خواستن از او؛ مادر رضا",
+          "en": "to ask her; Reza’s mother"
+        },
+        "example": {
+          "text": "De acuerdo, después podrá consultar el estado y pedirle que confirme la recepción; ahora no está confirmada.",
+          "translation": {
+            "fa": "حتماً؛ بعد می‌توانید وضعیت را ببینید و از او تأیید دریافت بخواهید؛ الان دریافت تأیید نشده.",
+            "en": "Of course; afterward you can check status and ask her to confirm receipt; it is not confirmed now."
+          }
+        }
+      },
+      {
+        "id": "w106",
+        "text": "recepción",
+        "pronunciation": {
+          "faReading": "رِسِپسیُن",
+          "ipa": "/rˌesepsjˈon/"
+        },
+        "meaning": {
+          "fa": "دریافت",
+          "en": "receipt; reception"
+        },
+        "example": {
+          "text": "De acuerdo, después podrá consultar el estado y pedirle que confirme la recepción; ahora no está confirmada.",
+          "translation": {
+            "fa": "حتماً؛ بعد می‌توانید وضعیت را ببینید و از او تأیید دریافت بخواهید؛ الان دریافت تأیید نشده.",
+            "en": "Of course; afterward you can check status and ask her to confirm receipt; it is not confirmed now."
+          }
+        }
+      },
+      {
+        "id": "w107",
+        "text": "ahora",
+        "pronunciation": {
+          "faReading": "اَُرا",
+          "ipa": "/aˈoɾa/"
+        },
+        "meaning": {
+          "fa": "اکنون",
+          "en": "now"
+        },
+        "example": {
+          "text": "De acuerdo, después podrá consultar el estado y pedirle que confirme la recepción; ahora no está confirmada.",
+          "translation": {
+            "fa": "حتماً؛ بعد می‌توانید وضعیت را ببینید و از او تأیید دریافت بخواهید؛ الان دریافت تأیید نشده.",
+            "en": "Of course; afterward you can check status and ask her to confirm receipt; it is not confirmed now."
+          }
+        }
+      },
+      {
+        "id": "w108",
+        "text": "confirmada",
+        "pronunciation": {
+          "faReading": "کُنفیرمادا",
+          "ipa": "/kˌonfiɾmˈada/"
+        },
+        "meaning": {
+          "fa": "تأییدشده؛ مؤنث",
+          "en": "confirmed; feminine"
+        },
+        "example": {
+          "text": "De acuerdo, después podrá consultar el estado y pedirle que confirme la recepción; ahora no está confirmada.",
+          "translation": {
+            "fa": "حتماً؛ بعد می‌توانید وضعیت را ببینید و از او تأیید دریافت بخواهید؛ الان دریافت تأیید نشده.",
+            "en": "Of course; afterward you can check status and ask her to confirm receipt; it is not confirmed now."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "گیرندهٔ انتقال",
+          "en": "The transfer recipient"
+        },
+        "explanation": {
+          "fa": "a mi madre گیرنده است؛ قصد ارسال با انجام انتقال فرق دارد.",
+          "en": "A mi madre identifies the recipient; intention differs from a completed transfer."
+        },
+        "example": {
+          "text": "Quiero enviar dinero a mi madre este mes, ¿qué opción puedo consultar?",
+          "translation": {
+            "fa": "این ماه می‌خواهم برای مادرم پول بفرستم؛ چه گزینه‌ای را بررسی کنم؟",
+            "en": "I want to send money to my mother this month; what option can I look at?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: enviar + objeto + a + persona — برای مادرم پول فرستادن",
+          "en": "Pattern: enviar + objeto + a + persona — to send money to my mother"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "گیرندهٔ انتقال",
+              "en": "The transfer recipient"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "enviar dinero a mi madre"
+                },
+                {
+                  "text": "enviar + objeto + a + persona"
+                },
+                {
+                  "fa": "برای مادرم پول فرستادن",
+                  "en": "to send money to my mother"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "زمان تحویل نامطمئن",
+          "en": "Uncertain arrival time"
+        },
+        "explanation": {
+          "fa": "lo رسیدن همان روز است؛ نوع انتقال و ساعت و بانک‌ها مهم‌اند و موعد تضمین نشده.",
+          "en": "Lo refers to same-day arrival; type, time and banks matter and no deadline is guaranteed."
+        },
+        "example": {
+          "text": "Depende del tipo de transferencia, la hora y los bancos; revisemos el plazo estimado, no puedo garantizarlo aún.",
+          "translation": {
+            "fa": "به نوع انتقال و ساعت و بانک‌ها بستگی دارد؛ برآورد زمان را بررسی کنیم؛ هنوز تضمین نمی‌کنم.",
+            "en": "It depends on transfer type, time and banks; let us check the estimated time; I cannot guarantee it yet."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: no puedo + infinitivo + lo — هنوز نمی‌توانم تضمین کنم",
+          "en": "Pattern: no puedo + infinitivo + lo — I cannot guarantee it yet"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "زمان تحویل نامطمئن",
+              "en": "Uncertain arrival time"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "no puedo garantizarlo aún"
+                },
+                {
+                  "text": "no puedo + infinitivo + lo"
+                },
+                {
+                  "fa": "هنوز نمی‌توانم تضمین کنم",
+                  "en": "I cannot guarantee it yet"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "پیش از مجوز رسمی مشتری",
+          "en": "Before the customer confirms"
+        },
+        "explanation": {
+          "fa": "confirme التزامی خطاب usted است؛ مبلغ و کارمزد و جمع پیش از تأیید باید دیده شوند.",
+          "en": "Confirme is usted subjunctive; amount, fees and total should be seen before confirmation."
+        },
+        "example": {
+          "text": "La pantalla debe mostrar el importe, las comisiones y el total antes de que confirme; si hay cambio de moneda, revise también el tipo.",
+          "translation": {
+            "fa": "صفحه باید پیش از تأییدتان مبلغ و کارمزدها و جمع را نشان دهد؛ اگر تبدیل ارز هست نرخ را هم بررسی کنید.",
+            "en": "The screen should show amount, fees and total before you confirm; if currency conversion is involved, check the rate too."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: antes de que + subjuntivo — پیش از تأیید شما",
+          "en": "Pattern: antes de que + subjuntivo — before you confirm"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "پیش از مجوز رسمی مشتری",
+              "en": "Before the customer confirms"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "antes de que confirme"
+                },
+                {
+                  "text": "antes de que + subjuntivo"
+                },
+                {
+                  "fa": "پیش از تأیید شما",
+                  "en": "before you confirm"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "اپ در برابر کارمزد انتقال",
+          "en": "The app versus transfer fees"
+        },
+        "explanation": {
+          "fa": "sea التزامی پس از نفی implica است؛ استفاده از اپ رایگان‌بودن تراکنش را ثابت نمی‌کند.",
+          "en": "Sea is subjunctive after negated implica; using an app does not establish a free transfer."
+        },
+        "example": {
+          "text": "Compruebe si esa función está habilitada y qué límites tiene; usar la app no implica que la transferencia sea gratuita.",
+          "translation": {
+            "fa": "بررسی کنید آن قابلیت فعال است و چه محدودیتی دارد؛ استفاده از اپ به معنی انتقال رایگان نیست.",
+            "en": "Check whether that function is enabled and its limits; using the app does not mean the transfer is free."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: no implica que + subjuntivo — به معنی انتقال رایگان نیست",
+          "en": "Pattern: no implica que + subjuntivo — does not mean the transfer is free"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "اپ در برابر کارمزد انتقال",
+              "en": "The app versus transfer fees"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "no implica que la transferencia sea gratuita"
+                },
+                {
+                  "text": "no implica que + subjuntivo"
+                },
+                {
+                  "fa": "به معنی انتقال رایگان نیست",
+                  "en": "does not mean the transfer is free"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "حساب مقصد تأییدشده",
+          "en": "Checking the recipient account"
+        },
+        "explanation": {
+          "fa": "destinataria با cuenta مؤنث هماهنگ است؛ اطلاعات از کانال آشنا تأیید می‌شود و ارسال به شمارهٔ کارت همگانی فرض نشده.",
+          "en": "Destinataria agrees with cuenta; verify through a known channel and do not assume universal card-number transfers."
+        },
+        "example": {
+          "text": "Los datos de la cuenta destinataria que solicite el servicio; compruébelos con ella por un canal conocido y no comparta claves.",
+          "translation": {
+            "fa": "اطلاعات حساب مقصدی که سرویس می‌خواهد؛ از کانالی آشنا با او بررسی کنید و رمزها را به اشتراک نگذارید.",
+            "en": "The recipient account details required by the service; check them with her through a known channel and do not share passwords."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: cuenta + adjetivo femenino — حساب مقصد",
+          "en": "Pattern: cuenta + adjetivo femenino — the recipient account"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "حساب مقصد تأییدشده",
+              "en": "Checking the recipient account"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "la cuenta destinataria"
+                },
+                {
+                  "text": "cuenta + adjetivo femenino"
+                },
+                {
+                  "fa": "حساب مقصد",
+                  "en": "the recipient account"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g06",
+        "title": {
+          "fa": "ارسال ناتمام",
+          "en": "No completed transfer"
+        },
+        "explanation": {
+          "fa": "نقلی منفی اول‌شخص نبود ارسال را می‌گوید؛ دریافت مادر هم هنوز تأیید نشده.",
+          "en": "Negative first-person present perfect denies sending; the mother’s receipt is also unconfirmed."
+        },
+        "example": {
+          "text": "Revisaré los datos y el total antes de autorizar; aún no he enviado el dinero.",
+          "translation": {
+            "fa": "پیش از مجوزدادن اطلاعات و جمع را بررسی می‌کنم؛ هنوز پول را نفرستاده‌ام.",
+            "en": "I will check details and total before authorizing; I have not sent the money yet."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: aún no he + participio — هنوز پول را نفرستاده‌ام",
+          "en": "Pattern: aún no he + participio — I have not sent the money yet"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ارسال ناتمام",
+              "en": "No completed transfer"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "aún no he enviado el dinero"
+                },
+                {
+                  "text": "aún no he + participio"
+                },
+                {
+                  "fa": "هنوز پول را نفرستاده‌ام",
+                  "en": "I have not sent the money yet"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "enviar dinero a mi madre",
+        "pronunciation": {
+          "faReading": "اِمبیار دینِرُ اَ می مادرِ",
+          "ipa": "/embjˈaɾ dinˈeɾo a mi mˈadɾe/"
+        },
+        "meaning": {
+          "fa": "برای مادرم پول فرستادن",
+          "en": "to send money to my mother"
+        },
+        "context": {
+          "fa": "a mi madre گیرنده است؛ قصد ارسال با انجام انتقال فرق دارد.",
+          "en": "A mi madre identifies the recipient; intention differs from a completed transfer."
+        },
+        "example": {
+          "text": "Quiero enviar dinero a mi madre este mes, ¿qué opción puedo consultar?",
+          "translation": {
+            "fa": "این ماه می‌خواهم برای مادرم پول بفرستم؛ چه گزینه‌ای را بررسی کنم؟",
+            "en": "I want to send money to my mother this month; what option can I look at?"
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "no puedo garantizarlo aún",
+        "pronunciation": {
+          "faReading": "نُ پوِدُ گارانتیسارلُ اَون",
+          "ipa": "/nˈo pwˈedo ɡˌaɾantisˈaɾlo aˈun/"
+        },
+        "meaning": {
+          "fa": "هنوز نمی‌توانم تضمین کنم",
+          "en": "I cannot guarantee it yet"
+        },
+        "context": {
+          "fa": "lo رسیدن همان روز است؛ نوع انتقال و ساعت و بانک‌ها مهم‌اند و موعد تضمین نشده.",
+          "en": "Lo refers to same-day arrival; type, time and banks matter and no deadline is guaranteed."
+        },
+        "example": {
+          "text": "Depende del tipo de transferencia, la hora y los bancos; revisemos el plazo estimado, no puedo garantizarlo aún.",
+          "translation": {
+            "fa": "به نوع انتقال و ساعت و بانک‌ها بستگی دارد؛ برآورد زمان را بررسی کنیم؛ هنوز تضمین نمی‌کنم.",
+            "en": "It depends on transfer type, time and banks; let us check the estimated time; I cannot guarantee it yet."
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "antes de que confirme",
+        "pronunciation": {
+          "faReading": "اَنتِس دِ کِ کُنفیرمِ",
+          "ipa": "/ˈantes de ke konfˈiɾme/"
+        },
+        "meaning": {
+          "fa": "پیش از تأیید شما",
+          "en": "before you confirm"
+        },
+        "context": {
+          "fa": "confirme التزامی خطاب usted است؛ مبلغ و کارمزد و جمع پیش از تأیید باید دیده شوند.",
+          "en": "Confirme is usted subjunctive; amount, fees and total should be seen before confirmation."
+        },
+        "example": {
+          "text": "La pantalla debe mostrar el importe, las comisiones y el total antes de que confirme; si hay cambio de moneda, revise también el tipo.",
+          "translation": {
+            "fa": "صفحه باید پیش از تأییدتان مبلغ و کارمزدها و جمع را نشان دهد؛ اگر تبدیل ارز هست نرخ را هم بررسی کنید.",
+            "en": "The screen should show amount, fees and total before you confirm; if currency conversion is involved, check the rate too."
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "no implica que la transferencia sea gratuita",
+        "pronunciation": {
+          "faReading": "نُ ایمپلیکا کِ لا ترانسفِرِنسیا سِا گراتویتا",
+          "ipa": "/nˈo implˈika ke la tɾˌansfeɾˈensja sˈea ɡɾatwˈita/"
+        },
+        "meaning": {
+          "fa": "به معنی انتقال رایگان نیست",
+          "en": "does not mean the transfer is free"
+        },
+        "context": {
+          "fa": "sea التزامی پس از نفی implica است؛ استفاده از اپ رایگان‌بودن تراکنش را ثابت نمی‌کند.",
+          "en": "Sea is subjunctive after negated implica; using an app does not establish a free transfer."
+        },
+        "example": {
+          "text": "Compruebe si esa función está habilitada y qué límites tiene; usar la app no implica que la transferencia sea gratuita.",
+          "translation": {
+            "fa": "بررسی کنید آن قابلیت فعال است و چه محدودیتی دارد؛ استفاده از اپ به معنی انتقال رایگان نیست.",
+            "en": "Check whether that function is enabled and its limits; using the app does not mean the transfer is free."
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "la cuenta destinataria",
+        "pronunciation": {
+          "faReading": "لا کوِنتا دِستیناتاریا",
+          "ipa": "/la kwˈenta dˌestinatˈaɾja/"
+        },
+        "meaning": {
+          "fa": "حساب مقصد",
+          "en": "the recipient account"
+        },
+        "context": {
+          "fa": "destinataria با cuenta مؤنث هماهنگ است؛ اطلاعات از کانال آشنا تأیید می‌شود و ارسال به شمارهٔ کارت همگانی فرض نشده.",
+          "en": "Destinataria agrees with cuenta; verify through a known channel and do not assume universal card-number transfers."
+        },
+        "example": {
+          "text": "Los datos de la cuenta destinataria que solicite el servicio; compruébelos con ella por un canal conocido y no comparta claves.",
+          "translation": {
+            "fa": "اطلاعات حساب مقصدی که سرویس می‌خواهد؛ از کانالی آشنا با او بررسی کنید و رمزها را به اشتراک نگذارید.",
+            "en": "The recipient account details required by the service; check them with her through a known channel and do not share passwords."
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "aún no he enviado el dinero",
+        "pronunciation": {
+          "faReading": "اَون نُ اِ اِمبیادُ اِل دینِرُ",
+          "ipa": "/aˈun nˈo ˈe embjˈado el dinˈeɾo/"
+        },
+        "meaning": {
+          "fa": "هنوز پول را نفرستاده‌ام",
+          "en": "I have not sent the money yet"
+        },
+        "context": {
+          "fa": "نقلی منفی اول‌شخص نبود ارسال را می‌گوید؛ دریافت مادر هم هنوز تأیید نشده.",
+          "en": "Negative first-person present perfect denies sending; the mother’s receipt is also unconfirmed."
+        },
+        "example": {
+          "text": "Revisaré los datos y el total antes de autorizar; aún no he enviado el dinero.",
+          "translation": {
+            "fa": "پیش از مجوزدادن اطلاعات و جمع را بررسی می‌کنم؛ هنوز پول را نفرستاده‌ام.",
+            "en": "I will check details and total before authorizing; I have not sent the money yet."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "گیرندهٔ موردنظر کیست؟",
+          "en": "Who is the intended recipient?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "کارمند بانک",
+              "en": "The bank agent"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "فروشندهٔ خودرو",
+              "en": "The car seller"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "مادر رضا",
+              "en": "Reza’s mother"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "a mi madre گیرنده را مشخص می‌کند.",
+          "en": "A mi madre identifies the recipient."
+        },
+        "evidenceTurnIds": [
+          "t01"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "آیا دریافت همان روز تضمین شده؟",
+          "en": "Is same-day receipt guaranteed?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "قطعاً سه ماه طول دارد",
+              "en": "Certainly three months"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "نه؛ نوع و ساعت و بانک‌ها مهم‌اند",
+              "en": "No; type, time and banks matter"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "بله؛ همیشه",
+              "en": "Yes; always"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "no puedo garantizarlo aún پاسخ صریح است.",
+          "en": "No puedo garantizarlo aún answers explicitly."
+        },
+        "evidenceTurnIds": [
+          "t03",
+          "t04"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "پیش از تأیید چه باید بررسی شود؟",
+          "en": "What needs checking before confirmation?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "مبلغ و کارمزد و جمع و در صورت تبدیل نرخ؛ اپ رایگان‌بودن انتقال نیست",
+              "en": "Amount, fees, total and any exchange rate; app use does not mean free transfer"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "فقط رنگ صفحه",
+              "en": "Only screen color"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "هیچ هزینه‌ای نیست",
+              "en": "No cost exists"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "صفحه باید اطلاعات را نشان دهد و sea gratuita نفی شده.",
+          "en": "The screen should show details and sea gratuita is negated."
+        },
+        "evidenceTurnIds": [
+          "t06",
+          "t08"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "اطلاعات مقصد چگونه بررسی می‌شود؟",
+          "en": "How are recipient details checked?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "شمارهٔ کارت برای همه کافی است",
+              "en": "Card number always suffices"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "از هر لینک ناشناس",
+              "en": "Via any unknown link"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "اطلاعات حسابِ خواسته‌شده با مادر از کانال آشنا، بدون رمز مشترک",
+              "en": "Required account details with mother through a known channel, no shared passwords"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "cuenta destinataria و canal conocido دامنه و روش‌اند.",
+          "en": "Cuenta destinataria and canal conocido give scope and method."
+        },
+        "evidenceTurnIds": [
+          "t09",
+          "t10"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "ارسال و دریافت تکمیل شده؟",
+          "en": "Are sending and receipt complete?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "بله؛ رسید قطعی دارد",
+              "en": "Yes; final receipt issued"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "نه؛ هنوز ارسال نکرده و دریافت تأیید نشده",
+              "en": "No; not sent and receipt unconfirmed"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "بله؛ مادر پول را گرفته",
+              "en": "Yes; mother has the money"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "aún no he enviado و ahora no está confirmada صریح‌اند.",
+          "en": "Aún no he enviado and ahora no está confirmada are explicit."
+        },
+        "evidenceTurnIds": [
+          "t11",
+          "t12"
+        ]
+      }
+    ]
+  }
+}
