@@ -1,0 +1,3457 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "es-t09-s03",
+  "categoryId": "city-transport",
+  "targetLanguage": "es",
+  "locale": "es-419",
+  "level": "A1",
+  "title": {
+    "fa": "قطار بعدی کی است؟",
+    "en": "When Is the Next Train?"
+  },
+  "objective": {
+    "fa": "ساعت و درجه و قیمت و صندلی قطار اصفهان را بپرس و انتخاب را از صدور بلیت جدا کن.",
+    "en": "Ask Isfahan train times, class, fares and seating and distinguish selection from ticket issuance."
+  },
+  "speakers": [
+    {
+      "id": "passenger",
+      "name": "Passenger",
+      "gender": "man"
+    },
+    {
+      "id": "agent",
+      "name": "Agent",
+      "gender": "woman"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "passenger",
+      "text": "¿Cuándo sale el próximo tren a Isfahan, por favor?",
+      "translation": {
+        "fa": "قطار بعدی اصفهان کی حرکت می‌کند لطفاً؟",
+        "en": "When does the next train to Isfahan leave, please?"
+      },
+      "tokens": [
+        {
+          "surface": "¿Cuándo",
+          "gloss": {
+            "fa": "چه زمانی",
+            "en": "when"
+          }
+        },
+        {
+          "surface": "sale",
+          "gloss": {
+            "fa": "حرکت می‌کند؛ دربارهٔ قطار یا پرواز",
+            "en": "departs; of a train or flight"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "próximo",
+          "gloss": {
+            "fa": "آینده، مذکر",
+            "en": "next, masculine"
+          }
+        },
+        {
+          "surface": "tren",
+          "gloss": {
+            "fa": "قطار",
+            "en": "train"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "به؛ نشانگر مفعول شخصی",
+            "en": "to; personal-object marker"
+          }
+        },
+        {
+          "surface": "Isfahan,",
+          "gloss": {
+            "fa": "اصفهان؛ نام شهر",
+            "en": "Isfahan; city name"
+          }
+        },
+        {
+          "surface": "por",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "favor?",
+          "gloss": {
+            "fa": "لطف؛ در por favor: لطفاً",
+            "en": "favor; in por favor: please"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "agent",
+      "text": "En el horario de este ejemplo, sale a las diez y media de la mañana.",
+      "translation": {
+        "fa": "در جدول این مثال، ساعت ده‌ونیم صبح حرکت می‌کند.",
+        "en": "In this example’s timetable, it leaves at half past ten in the morning."
+      },
+      "tokens": [
+        {
+          "surface": "En",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "horario",
+          "gloss": {
+            "fa": "برنامهٔ زمانی",
+            "en": "schedule"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "este",
+          "gloss": {
+            "fa": "این، مذکر",
+            "en": "this, masculine"
+          }
+        },
+        {
+          "surface": "ejemplo,",
+          "gloss": {
+            "fa": "مثال",
+            "en": "example"
+          }
+        },
+        {
+          "surface": "sale",
+          "gloss": {
+            "fa": "حرکت می‌کند؛ دربارهٔ قطار یا پرواز",
+            "en": "departs; of a train or flight"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "به؛ نشانگر مفعول شخصی",
+            "en": "to; personal-object marker"
+          }
+        },
+        {
+          "surface": "las",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث جمع",
+            "en": "the, feminine plural"
+          }
+        },
+        {
+          "surface": "diez",
+          "gloss": {
+            "fa": "ده",
+            "en": "ten"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "media",
+          "gloss": {
+            "fa": "نیم؛ مؤنث",
+            "en": "half"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "mañana.",
+          "gloss": {
+            "fa": "صبح",
+            "en": "morning"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "passenger",
+      "text": "¿Hay otros trenes por la tarde?",
+      "translation": {
+        "fa": "بعدازظهر قطارهای دیگری هست؟",
+        "en": "Are there other trains in the afternoon?"
+      },
+      "tokens": [
+        {
+          "surface": "¿Hay",
+          "gloss": {
+            "fa": "وجود دارد",
+            "en": "there is; there are"
+          }
+        },
+        {
+          "surface": "otros",
+          "gloss": {
+            "fa": "دیگران، مذکر یا جمع مختلط",
+            "en": "others, masculine or mixed plural"
+          }
+        },
+        {
+          "surface": "trenes",
+          "gloss": {
+            "fa": "قطارها",
+            "en": "trains"
+          }
+        },
+        {
+          "surface": "por",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "tarde?",
+          "gloss": {
+            "fa": "دیر",
+            "en": "late"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "agent",
+      "text": "Sí, figuran uno a las tres y otro a las seis de la tarde; conviene comprobar el servicio antes de viajar.",
+      "translation": {
+        "fa": "بله؛ یکی ساعت سه و دیگری شش عصر درج شده؛ بهتر است پیش از سفر سرویس را بررسی کنید.",
+        "en": "Yes; one is listed at three and another at six in the afternoon; check the service before traveling."
+      },
+      "tokens": [
+        {
+          "surface": "Sí,",
+          "gloss": {
+            "fa": "بله",
+            "en": "yes"
+          }
+        },
+        {
+          "surface": "figuran",
+          "gloss": {
+            "fa": "درج شده‌اند",
+            "en": "are listed"
+          }
+        },
+        {
+          "surface": "uno",
+          "gloss": {
+            "fa": "یکی؛ جانشین tren",
+            "en": "one; stands for tren"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "به؛ نشانگر مفعول شخصی",
+            "en": "to; personal-object marker"
+          }
+        },
+        {
+          "surface": "las",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث جمع",
+            "en": "the, feminine plural"
+          }
+        },
+        {
+          "surface": "tres",
+          "gloss": {
+            "fa": "سه",
+            "en": "three"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "otro",
+          "gloss": {
+            "fa": "دیگر، مذکر",
+            "en": "other, masculine"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "به؛ نشانگر مفعول شخصی",
+            "en": "to; personal-object marker"
+          }
+        },
+        {
+          "surface": "las",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث جمع",
+            "en": "the, feminine plural"
+          }
+        },
+        {
+          "surface": "seis",
+          "gloss": {
+            "fa": "شش",
+            "en": "six"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "tarde;",
+          "gloss": {
+            "fa": "دیر",
+            "en": "late"
+          }
+        },
+        {
+          "surface": "conviene",
+          "gloss": {
+            "fa": "بهتر است؛ مناسب است",
+            "en": "it is advisable"
+          }
+        },
+        {
+          "surface": "comprobar",
+          "gloss": {
+            "fa": "بررسی‌کردن",
+            "en": "to check"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "servicio",
+          "gloss": {
+            "fa": "خدمات",
+            "en": "service"
+          }
+        },
+        {
+          "surface": "antes",
+          "gloss": {
+            "fa": "پیش؛ قبلاً",
+            "en": "before"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "viajar.",
+          "gloss": {
+            "fa": "سفرکردن",
+            "en": "to travel"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "passenger",
+      "text": "¿Cuánto dura el viaje en el tren exprés?",
+      "translation": {
+        "fa": "مسیر با قطار سریع‌السیر چقدر طول می‌کشد؟",
+        "en": "How long is the express train journey?"
+      },
+      "tokens": [
+        {
+          "surface": "¿Cuánto",
+          "gloss": {
+            "fa": "چقدر",
+            "en": "how much; how long"
+          }
+        },
+        {
+          "surface": "dura",
+          "gloss": {
+            "fa": "طول می‌کشد",
+            "en": "lasts"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "viaje",
+          "gloss": {
+            "fa": "سفر",
+            "en": "journey"
+          }
+        },
+        {
+          "surface": "en",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "tren",
+          "gloss": {
+            "fa": "قطار",
+            "en": "train"
+          }
+        },
+        {
+          "surface": "exprés?",
+          "gloss": {
+            "fa": "سریع‌السیر",
+            "en": "express"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "agent",
+      "text": "El horario indica unas cuatro horas, pero puede haber cambios o retrasos.",
+      "translation": {
+        "fa": "جدول حدود چهار ساعت می‌گوید، ولی تغییر یا تأخیر ممکن است.",
+        "en": "The timetable indicates about four hours, but changes or delays are possible."
+      },
+      "tokens": [
+        {
+          "surface": "El",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "horario",
+          "gloss": {
+            "fa": "برنامهٔ زمانی",
+            "en": "schedule"
+          }
+        },
+        {
+          "surface": "indica",
+          "gloss": {
+            "fa": "نشان می‌دهد",
+            "en": "indicates"
+          }
+        },
+        {
+          "surface": "unas",
+          "gloss": {
+            "fa": "حدود؛ با عدد مؤنث",
+            "en": "about; with a feminine number"
+          }
+        },
+        {
+          "surface": "cuatro",
+          "gloss": {
+            "fa": "چهار",
+            "en": "four"
+          }
+        },
+        {
+          "surface": "horas,",
+          "gloss": {
+            "fa": "ساعت‌ها؛ ساعت",
+            "en": "hours"
+          }
+        },
+        {
+          "surface": "pero",
+          "gloss": {
+            "fa": "اما",
+            "en": "but"
+          }
+        },
+        {
+          "surface": "puede",
+          "gloss": {
+            "fa": "می‌توانید؛ می‌تواند",
+            "en": "can, formal you; can"
+          }
+        },
+        {
+          "surface": "haber",
+          "gloss": {
+            "fa": "وجودداشتن؛ مصدر غیرشخصی",
+            "en": "to be; impersonal infinitive"
+          }
+        },
+        {
+          "surface": "cambios",
+          "gloss": {
+            "fa": "تغییرها",
+            "en": "changes"
+          }
+        },
+        {
+          "surface": "o",
+          "gloss": {
+            "fa": "یا",
+            "en": "or"
+          }
+        },
+        {
+          "surface": "retrasos.",
+          "gloss": {
+            "fa": "تأخیرها",
+            "en": "delays"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "passenger",
+      "text": "¿El billete lleva un asiento asignado?",
+      "translation": {
+        "fa": "بلیت صندلی تعیین‌شده دارد؟",
+        "en": "Does the ticket have an assigned seat?"
+      },
+      "tokens": [
+        {
+          "surface": "¿El",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "billete",
+          "gloss": {
+            "fa": "بلیت",
+            "en": "ticket"
+          }
+        },
+        {
+          "surface": "lleva",
+          "gloss": {
+            "fa": "دارد؛ دربارهٔ بلیت",
+            "en": "has; of the ticket"
+          }
+        },
+        {
+          "surface": "un",
+          "gloss": {
+            "fa": "یک، مذکر",
+            "en": "a; one, masculine"
+          }
+        },
+        {
+          "surface": "asiento",
+          "gloss": {
+            "fa": "صندلی",
+            "en": "seat"
+          }
+        },
+        {
+          "surface": "asignado?",
+          "gloss": {
+            "fa": "تعیین‌شده",
+            "en": "assigned"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "agent",
+      "text": "En este servicio sí; al comprar, podrá elegir entre los asientos disponibles.",
+      "translation": {
+        "fa": "در این سرویس بله؛ هنگام خرید می‌توانید از صندلی‌های موجود انتخاب کنید.",
+        "en": "On this service, yes; when buying, you can choose among available seats."
+      },
+      "tokens": [
+        {
+          "surface": "En",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "este",
+          "gloss": {
+            "fa": "این، مذکر",
+            "en": "this, masculine"
+          }
+        },
+        {
+          "surface": "servicio",
+          "gloss": {
+            "fa": "خدمات",
+            "en": "service"
+          }
+        },
+        {
+          "surface": "sí;",
+          "gloss": {
+            "fa": "بله",
+            "en": "yes"
+          }
+        },
+        {
+          "surface": "al",
+          "gloss": {
+            "fa": "به؛ ترکیب a و el",
+            "en": "to the; a + el"
+          }
+        },
+        {
+          "surface": "comprar,",
+          "gloss": {
+            "fa": "خریدن",
+            "en": "to buy"
+          }
+        },
+        {
+          "surface": "podrá",
+          "gloss": {
+            "fa": "خواهید توانست؛ رسمی",
+            "en": "you will be able to; formal"
+          }
+        },
+        {
+          "surface": "elegir",
+          "gloss": {
+            "fa": "انتخاب‌کردن",
+            "en": "to choose"
+          }
+        },
+        {
+          "surface": "entre",
+          "gloss": {
+            "fa": "از میان",
+            "en": "among"
+          }
+        },
+        {
+          "surface": "los",
+          "gloss": {
+            "fa": "حرف تعریف مذکر جمع",
+            "en": "the; masculine plural"
+          }
+        },
+        {
+          "surface": "asientos",
+          "gloss": {
+            "fa": "صندلی‌ها",
+            "en": "seats"
+          }
+        },
+        {
+          "surface": "disponibles.",
+          "gloss": {
+            "fa": "موجود؛ در دسترس، جمع",
+            "en": "available, plural"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "passenger",
+      "text": "¿Cuánto cuesta la segunda clase y cuánto la primera?",
+      "translation": {
+        "fa": "درجهٔ دو چقدر است و درجهٔ یک چقدر؟",
+        "en": "How much is second class, and how much is first?"
+      },
+      "tokens": [
+        {
+          "surface": "¿Cuánto",
+          "gloss": {
+            "fa": "چقدر",
+            "en": "how much; how long"
+          }
+        },
+        {
+          "surface": "cuesta",
+          "gloss": {
+            "fa": "هزینه دارد",
+            "en": "costs"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "segunda",
+          "gloss": {
+            "fa": "دوم؛ مؤنث، دربارهٔ درجه",
+            "en": "second; feminine, of class"
+          }
+        },
+        {
+          "surface": "clase",
+          "gloss": {
+            "fa": "کلاس",
+            "en": "class"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "cuánto",
+          "gloss": {
+            "fa": "چقدر",
+            "en": "how much; how long"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "primera?",
+          "gloss": {
+            "fa": "اولین، مؤنث",
+            "en": "first, feminine"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "agent",
+      "text": "En este ejemplo, segunda clase cuesta ocho unidades y primera clase doce; revisemos las condiciones del billete.",
+      "translation": {
+        "fa": "در این مثال درجهٔ دو هشت و درجهٔ یک دوازده واحد است؛ شرایط بلیت را بررسی کنیم.",
+        "en": "In this example second class costs eight units and first class twelve; let us check ticket terms."
+      },
+      "tokens": [
+        {
+          "surface": "En",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "este",
+          "gloss": {
+            "fa": "این، مذکر",
+            "en": "this, masculine"
+          }
+        },
+        {
+          "surface": "ejemplo,",
+          "gloss": {
+            "fa": "مثال",
+            "en": "example"
+          }
+        },
+        {
+          "surface": "segunda",
+          "gloss": {
+            "fa": "دوم؛ مؤنث، دربارهٔ درجه",
+            "en": "second; feminine, of class"
+          }
+        },
+        {
+          "surface": "clase",
+          "gloss": {
+            "fa": "کلاس",
+            "en": "class"
+          }
+        },
+        {
+          "surface": "cuesta",
+          "gloss": {
+            "fa": "هزینه دارد",
+            "en": "costs"
+          }
+        },
+        {
+          "surface": "ocho",
+          "gloss": {
+            "fa": "هشت",
+            "en": "eight"
+          }
+        },
+        {
+          "surface": "unidades",
+          "gloss": {
+            "fa": "واحدهای تمرینی قیمت",
+            "en": "illustrative price units"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "primera",
+          "gloss": {
+            "fa": "اولین، مؤنث",
+            "en": "first, feminine"
+          }
+        },
+        {
+          "surface": "clase",
+          "gloss": {
+            "fa": "کلاس",
+            "en": "class"
+          }
+        },
+        {
+          "surface": "doce;",
+          "gloss": {
+            "fa": "دوازده",
+            "en": "twelve"
+          }
+        },
+        {
+          "surface": "revisemos",
+          "gloss": {
+            "fa": "بررسی کنیم؛ امر ما",
+            "en": "let us check"
+          }
+        },
+        {
+          "surface": "las",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث جمع",
+            "en": "the, feminine plural"
+          }
+        },
+        {
+          "surface": "condiciones",
+          "gloss": {
+            "fa": "شرایط",
+            "en": "terms; conditions"
+          }
+        },
+        {
+          "surface": "del",
+          "gloss": {
+            "fa": "ازِ؛ ترکیب de و el",
+            "en": "of the; de + el"
+          }
+        },
+        {
+          "surface": "billete.",
+          "gloss": {
+            "fa": "بلیت",
+            "en": "ticket"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "speakerId": "passenger",
+      "text": "Quiero segunda clase para el tren de las tres, si queda una plaza.",
+      "translation": {
+        "fa": "درجهٔ دو برای قطار ساعت سه می‌خواهم، اگر جا مانده باشد.",
+        "en": "I want second class for the three o’clock train, if a seat is available."
+      },
+      "tokens": [
+        {
+          "surface": "Quiero",
+          "gloss": {
+            "fa": "می‌خواهم",
+            "en": "I want"
+          }
+        },
+        {
+          "surface": "segunda",
+          "gloss": {
+            "fa": "دوم؛ مؤنث، دربارهٔ درجه",
+            "en": "second; feminine, of class"
+          }
+        },
+        {
+          "surface": "clase",
+          "gloss": {
+            "fa": "کلاس",
+            "en": "class"
+          }
+        },
+        {
+          "surface": "para",
+          "gloss": {
+            "fa": "برای",
+            "en": "for; in order to"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "tren",
+          "gloss": {
+            "fa": "قطار",
+            "en": "train"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "las",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث جمع",
+            "en": "the, feminine plural"
+          }
+        },
+        {
+          "surface": "tres,",
+          "gloss": {
+            "fa": "سه",
+            "en": "three"
+          }
+        },
+        {
+          "surface": "si",
+          "gloss": {
+            "fa": "اگر",
+            "en": "if"
+          }
+        },
+        {
+          "surface": "queda",
+          "gloss": {
+            "fa": "باقی باشد؛ دربارهٔ جا",
+            "en": "is available; of a seat"
+          }
+        },
+        {
+          "surface": "una",
+          "gloss": {
+            "fa": "یک، مؤنث",
+            "en": "a; one, feminine"
+          }
+        },
+        {
+          "surface": "plaza.",
+          "gloss": {
+            "fa": "جا؛ صندلی موجود",
+            "en": "place; available seat"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "speakerId": "agent",
+      "text": "Comprobaré la disponibilidad antes de emitirlo; todavía no he entregado el billete.",
+      "translation": {
+        "fa": "پیش از صدورش موجودی را بررسی می‌کنم؛ هنوز بلیت را تحویل نداده‌ام.",
+        "en": "I will check availability before issuing it; I have not handed over the ticket yet."
+      },
+      "tokens": [
+        {
+          "surface": "Comprobaré",
+          "gloss": {
+            "fa": "بررسی خواهم کرد",
+            "en": "I will check"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "disponibilidad",
+          "gloss": {
+            "fa": "ظرفیت؛ دسترسی",
+            "en": "availability"
+          }
+        },
+        {
+          "surface": "antes",
+          "gloss": {
+            "fa": "پیش؛ قبلاً",
+            "en": "before"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "emitirlo;",
+          "gloss": {
+            "fa": "صادرکردن آن؛ بلیت",
+            "en": "to issue it; the ticket"
+          }
+        },
+        {
+          "surface": "todavía",
+          "gloss": {
+            "fa": "هنوز",
+            "en": "yet; still"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "he",
+          "gloss": {
+            "fa": "فعل کمکی گذشتهٔ نقلی، اول‌شخص مفرد",
+            "en": "have; first-person singular perfect auxiliary"
+          }
+        },
+        {
+          "surface": "entregado",
+          "gloss": {
+            "fa": "تحویل‌شده",
+            "en": "delivered"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "billete.",
+          "gloss": {
+            "fa": "بلیت",
+            "en": "ticket"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "cuándo",
+        "pronunciation": {
+          "faReading": "کواندُ",
+          "ipa": "/kwˈando/"
+        },
+        "meaning": {
+          "fa": "چه زمانی",
+          "en": "when"
+        },
+        "example": {
+          "text": "¿Cuándo sale el próximo tren a Isfahan, por favor?",
+          "translation": {
+            "fa": "قطار بعدی اصفهان کی حرکت می‌کند لطفاً؟",
+            "en": "When does the next train to Isfahan leave, please?"
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "sale",
+        "pronunciation": {
+          "faReading": "سالِ",
+          "ipa": "/sˈale/"
+        },
+        "meaning": {
+          "fa": "حرکت می‌کند؛ دربارهٔ قطار یا پرواز",
+          "en": "departs; of a train or flight"
+        },
+        "example": {
+          "text": "¿Cuándo sale el próximo tren a Isfahan, por favor?",
+          "translation": {
+            "fa": "قطار بعدی اصفهان کی حرکت می‌کند لطفاً؟",
+            "en": "When does the next train to Isfahan leave, please?"
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "el",
+        "pronunciation": {
+          "faReading": "اِل",
+          "ipa": "/ˈel/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مذکر مفرد",
+          "en": "the, masculine singular"
+        },
+        "example": {
+          "text": "¿Cuándo sale el próximo tren a Isfahan, por favor?",
+          "translation": {
+            "fa": "قطار بعدی اصفهان کی حرکت می‌کند لطفاً؟",
+            "en": "When does the next train to Isfahan leave, please?"
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "próximo",
+        "pronunciation": {
+          "faReading": "پرُکسیمُ",
+          "ipa": "/pɾˈoksimo/"
+        },
+        "meaning": {
+          "fa": "آینده، مذکر",
+          "en": "next, masculine"
+        },
+        "example": {
+          "text": "¿Cuándo sale el próximo tren a Isfahan, por favor?",
+          "translation": {
+            "fa": "قطار بعدی اصفهان کی حرکت می‌کند لطفاً؟",
+            "en": "When does the next train to Isfahan leave, please?"
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "tren",
+        "pronunciation": {
+          "faReading": "ترِن",
+          "ipa": "/tɾˈen/"
+        },
+        "meaning": {
+          "fa": "قطار",
+          "en": "train"
+        },
+        "example": {
+          "text": "¿Cuándo sale el próximo tren a Isfahan, por favor?",
+          "translation": {
+            "fa": "قطار بعدی اصفهان کی حرکت می‌کند لطفاً؟",
+            "en": "When does the next train to Isfahan leave, please?"
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "a",
+        "pronunciation": {
+          "faReading": "اَ",
+          "ipa": "/ˈa/"
+        },
+        "meaning": {
+          "fa": "به؛ نشانگر مفعول شخصی",
+          "en": "to; personal-object marker"
+        },
+        "example": {
+          "text": "¿Cuándo sale el próximo tren a Isfahan, por favor?",
+          "translation": {
+            "fa": "قطار بعدی اصفهان کی حرکت می‌کند لطفاً؟",
+            "en": "When does the next train to Isfahan leave, please?"
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "isfahan",
+        "pronunciation": {
+          "faReading": "ایسفاان",
+          "ipa": "/isfˈaan/"
+        },
+        "meaning": {
+          "fa": "اصفهان؛ نام شهر",
+          "en": "Isfahan; city name"
+        },
+        "example": {
+          "text": "¿Cuándo sale el próximo tren a Isfahan, por favor?",
+          "translation": {
+            "fa": "قطار بعدی اصفهان کی حرکت می‌کند لطفاً؟",
+            "en": "When does the next train to Isfahan leave, please?"
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "por",
+        "pronunciation": {
+          "faReading": "پُر",
+          "ipa": "/pˈoɾ/"
+        },
+        "meaning": {
+          "fa": "برای؛ به‌خاطر",
+          "en": "for; because of"
+        },
+        "example": {
+          "text": "¿Cuándo sale el próximo tren a Isfahan, por favor?",
+          "translation": {
+            "fa": "قطار بعدی اصفهان کی حرکت می‌کند لطفاً؟",
+            "en": "When does the next train to Isfahan leave, please?"
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "favor",
+        "pronunciation": {
+          "faReading": "فابُر",
+          "ipa": "/fabˈoɾ/"
+        },
+        "meaning": {
+          "fa": "لطف؛ در por favor: لطفاً",
+          "en": "favor; in por favor: please"
+        },
+        "example": {
+          "text": "¿Cuándo sale el próximo tren a Isfahan, por favor?",
+          "translation": {
+            "fa": "قطار بعدی اصفهان کی حرکت می‌کند لطفاً؟",
+            "en": "When does the next train to Isfahan leave, please?"
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "en",
+        "pronunciation": {
+          "faReading": "اِن",
+          "ipa": "/ˈen/"
+        },
+        "meaning": {
+          "fa": "در",
+          "en": "in"
+        },
+        "example": {
+          "text": "En el horario de este ejemplo, sale a las diez y media de la mañana.",
+          "translation": {
+            "fa": "در جدول این مثال، ساعت ده‌ونیم صبح حرکت می‌کند.",
+            "en": "In this example’s timetable, it leaves at half past ten in the morning."
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "horario",
+        "pronunciation": {
+          "faReading": "اُراریُ",
+          "ipa": "/oɾˈaɾjo/"
+        },
+        "meaning": {
+          "fa": "برنامهٔ زمانی",
+          "en": "schedule"
+        },
+        "example": {
+          "text": "En el horario de este ejemplo, sale a las diez y media de la mañana.",
+          "translation": {
+            "fa": "در جدول این مثال، ساعت ده‌ونیم صبح حرکت می‌کند.",
+            "en": "In this example’s timetable, it leaves at half past ten in the morning."
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "de",
+        "pronunciation": {
+          "faReading": "دِ",
+          "ipa": "/dˈe/"
+        },
+        "meaning": {
+          "fa": "از؛ متعلق به",
+          "en": "from; of"
+        },
+        "example": {
+          "text": "En el horario de este ejemplo, sale a las diez y media de la mañana.",
+          "translation": {
+            "fa": "در جدول این مثال، ساعت ده‌ونیم صبح حرکت می‌کند.",
+            "en": "In this example’s timetable, it leaves at half past ten in the morning."
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "este",
+        "pronunciation": {
+          "faReading": "اِستِ",
+          "ipa": "/ˈeste/"
+        },
+        "meaning": {
+          "fa": "این، مذکر",
+          "en": "this, masculine"
+        },
+        "example": {
+          "text": "En el horario de este ejemplo, sale a las diez y media de la mañana.",
+          "translation": {
+            "fa": "در جدول این مثال، ساعت ده‌ونیم صبح حرکت می‌کند.",
+            "en": "In this example’s timetable, it leaves at half past ten in the morning."
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "ejemplo",
+        "pronunciation": {
+          "faReading": "اِخِمپلُ",
+          "ipa": "/exˈemplo/"
+        },
+        "meaning": {
+          "fa": "مثال",
+          "en": "example"
+        },
+        "example": {
+          "text": "En el horario de este ejemplo, sale a las diez y media de la mañana.",
+          "translation": {
+            "fa": "در جدول این مثال، ساعت ده‌ونیم صبح حرکت می‌کند.",
+            "en": "In this example’s timetable, it leaves at half past ten in the morning."
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "las",
+        "pronunciation": {
+          "faReading": "لاس",
+          "ipa": "/lˈas/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مؤنث جمع",
+          "en": "the, feminine plural"
+        },
+        "example": {
+          "text": "En el horario de este ejemplo, sale a las diez y media de la mañana.",
+          "translation": {
+            "fa": "در جدول این مثال، ساعت ده‌ونیم صبح حرکت می‌کند.",
+            "en": "In this example’s timetable, it leaves at half past ten in the morning."
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "diez",
+        "pronunciation": {
+          "faReading": "دیِس",
+          "ipa": "/djˈes/"
+        },
+        "meaning": {
+          "fa": "ده",
+          "en": "ten"
+        },
+        "example": {
+          "text": "En el horario de este ejemplo, sale a las diez y media de la mañana.",
+          "translation": {
+            "fa": "در جدول این مثال، ساعت ده‌ونیم صبح حرکت می‌کند.",
+            "en": "In this example’s timetable, it leaves at half past ten in the morning."
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "y",
+        "pronunciation": {
+          "faReading": "ای",
+          "ipa": "/ˈi/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "and"
+        },
+        "example": {
+          "text": "En el horario de este ejemplo, sale a las diez y media de la mañana.",
+          "translation": {
+            "fa": "در جدول این مثال، ساعت ده‌ونیم صبح حرکت می‌کند.",
+            "en": "In this example’s timetable, it leaves at half past ten in the morning."
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "media",
+        "pronunciation": {
+          "faReading": "مِدیا",
+          "ipa": "/mˈedja/"
+        },
+        "meaning": {
+          "fa": "نیم؛ مؤنث",
+          "en": "half"
+        },
+        "example": {
+          "text": "En el horario de este ejemplo, sale a las diez y media de la mañana.",
+          "translation": {
+            "fa": "در جدول این مثال، ساعت ده‌ونیم صبح حرکت می‌کند.",
+            "en": "In this example’s timetable, it leaves at half past ten in the morning."
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "la",
+        "pronunciation": {
+          "faReading": "لا",
+          "ipa": "/lˈa/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مؤنث مفرد",
+          "en": "the, feminine singular"
+        },
+        "example": {
+          "text": "En el horario de este ejemplo, sale a las diez y media de la mañana.",
+          "translation": {
+            "fa": "در جدول این مثال، ساعت ده‌ونیم صبح حرکت می‌کند.",
+            "en": "In this example’s timetable, it leaves at half past ten in the morning."
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "mañana",
+        "pronunciation": {
+          "faReading": "مانیانا",
+          "ipa": "/maɲˈana/"
+        },
+        "meaning": {
+          "fa": "صبح",
+          "en": "morning"
+        },
+        "example": {
+          "text": "En el horario de este ejemplo, sale a las diez y media de la mañana.",
+          "translation": {
+            "fa": "در جدول این مثال، ساعت ده‌ونیم صبح حرکت می‌کند.",
+            "en": "In this example’s timetable, it leaves at half past ten in the morning."
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "hay",
+        "pronunciation": {
+          "faReading": "اَی",
+          "ipa": "/ˈai/"
+        },
+        "meaning": {
+          "fa": "وجود دارد",
+          "en": "there is; there are"
+        },
+        "example": {
+          "text": "¿Hay otros trenes por la tarde?",
+          "translation": {
+            "fa": "بعدازظهر قطارهای دیگری هست؟",
+            "en": "Are there other trains in the afternoon?"
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "otros",
+        "pronunciation": {
+          "faReading": "اُترُس",
+          "ipa": "/ˈotɾos/"
+        },
+        "meaning": {
+          "fa": "دیگران، مذکر یا جمع مختلط",
+          "en": "others, masculine or mixed plural"
+        },
+        "example": {
+          "text": "¿Hay otros trenes por la tarde?",
+          "translation": {
+            "fa": "بعدازظهر قطارهای دیگری هست؟",
+            "en": "Are there other trains in the afternoon?"
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "trenes",
+        "pronunciation": {
+          "faReading": "ترِنِس",
+          "ipa": "/tɾˈenes/"
+        },
+        "meaning": {
+          "fa": "قطارها",
+          "en": "trains"
+        },
+        "example": {
+          "text": "¿Hay otros trenes por la tarde?",
+          "translation": {
+            "fa": "بعدازظهر قطارهای دیگری هست؟",
+            "en": "Are there other trains in the afternoon?"
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "tarde",
+        "pronunciation": {
+          "faReading": "تاردِ",
+          "ipa": "/tˈaɾde/"
+        },
+        "meaning": {
+          "fa": "دیر",
+          "en": "late"
+        },
+        "example": {
+          "text": "¿Hay otros trenes por la tarde?",
+          "translation": {
+            "fa": "بعدازظهر قطارهای دیگری هست؟",
+            "en": "Are there other trains in the afternoon?"
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "sí",
+        "pronunciation": {
+          "faReading": "سی",
+          "ipa": "/sˈi/"
+        },
+        "meaning": {
+          "fa": "بله",
+          "en": "yes"
+        },
+        "example": {
+          "text": "Sí, figuran uno a las tres y otro a las seis de la tarde; conviene comprobar el servicio antes de viajar.",
+          "translation": {
+            "fa": "بله؛ یکی ساعت سه و دیگری شش عصر درج شده؛ بهتر است پیش از سفر سرویس را بررسی کنید.",
+            "en": "Yes; one is listed at three and another at six in the afternoon; check the service before traveling."
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "figuran",
+        "pronunciation": {
+          "faReading": "فیگوران",
+          "ipa": "/fiɡˈuɾan/"
+        },
+        "meaning": {
+          "fa": "درج شده‌اند",
+          "en": "are listed"
+        },
+        "example": {
+          "text": "Sí, figuran uno a las tres y otro a las seis de la tarde; conviene comprobar el servicio antes de viajar.",
+          "translation": {
+            "fa": "بله؛ یکی ساعت سه و دیگری شش عصر درج شده؛ بهتر است پیش از سفر سرویس را بررسی کنید.",
+            "en": "Yes; one is listed at three and another at six in the afternoon; check the service before traveling."
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "uno",
+        "pronunciation": {
+          "faReading": "اونُ",
+          "ipa": "/ˈuno/"
+        },
+        "meaning": {
+          "fa": "یکی؛ جانشین tren",
+          "en": "one; stands for tren"
+        },
+        "example": {
+          "text": "Sí, figuran uno a las tres y otro a las seis de la tarde; conviene comprobar el servicio antes de viajar.",
+          "translation": {
+            "fa": "بله؛ یکی ساعت سه و دیگری شش عصر درج شده؛ بهتر است پیش از سفر سرویس را بررسی کنید.",
+            "en": "Yes; one is listed at three and another at six in the afternoon; check the service before traveling."
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "tres",
+        "pronunciation": {
+          "faReading": "ترِس",
+          "ipa": "/tɾˈes/"
+        },
+        "meaning": {
+          "fa": "سه",
+          "en": "three"
+        },
+        "example": {
+          "text": "Sí, figuran uno a las tres y otro a las seis de la tarde; conviene comprobar el servicio antes de viajar.",
+          "translation": {
+            "fa": "بله؛ یکی ساعت سه و دیگری شش عصر درج شده؛ بهتر است پیش از سفر سرویس را بررسی کنید.",
+            "en": "Yes; one is listed at three and another at six in the afternoon; check the service before traveling."
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "otro",
+        "pronunciation": {
+          "faReading": "اُترُ",
+          "ipa": "/ˈotɾo/"
+        },
+        "meaning": {
+          "fa": "دیگر، مذکر",
+          "en": "other, masculine"
+        },
+        "example": {
+          "text": "Sí, figuran uno a las tres y otro a las seis de la tarde; conviene comprobar el servicio antes de viajar.",
+          "translation": {
+            "fa": "بله؛ یکی ساعت سه و دیگری شش عصر درج شده؛ بهتر است پیش از سفر سرویس را بررسی کنید.",
+            "en": "Yes; one is listed at three and another at six in the afternoon; check the service before traveling."
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "seis",
+        "pronunciation": {
+          "faReading": "سِیس",
+          "ipa": "/sˈeis/"
+        },
+        "meaning": {
+          "fa": "شش",
+          "en": "six"
+        },
+        "example": {
+          "text": "Sí, figuran uno a las tres y otro a las seis de la tarde; conviene comprobar el servicio antes de viajar.",
+          "translation": {
+            "fa": "بله؛ یکی ساعت سه و دیگری شش عصر درج شده؛ بهتر است پیش از سفر سرویس را بررسی کنید.",
+            "en": "Yes; one is listed at three and another at six in the afternoon; check the service before traveling."
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "conviene",
+        "pronunciation": {
+          "faReading": "کُمبیِنِ",
+          "ipa": "/kombjˈene/"
+        },
+        "meaning": {
+          "fa": "بهتر است؛ مناسب است",
+          "en": "it is advisable"
+        },
+        "example": {
+          "text": "Sí, figuran uno a las tres y otro a las seis de la tarde; conviene comprobar el servicio antes de viajar.",
+          "translation": {
+            "fa": "بله؛ یکی ساعت سه و دیگری شش عصر درج شده؛ بهتر است پیش از سفر سرویس را بررسی کنید.",
+            "en": "Yes; one is listed at three and another at six in the afternoon; check the service before traveling."
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "comprobar",
+        "pronunciation": {
+          "faReading": "کُمپرُبار",
+          "ipa": "/kˌompɾobˈaɾ/"
+        },
+        "meaning": {
+          "fa": "بررسی‌کردن",
+          "en": "to check"
+        },
+        "example": {
+          "text": "Sí, figuran uno a las tres y otro a las seis de la tarde; conviene comprobar el servicio antes de viajar.",
+          "translation": {
+            "fa": "بله؛ یکی ساعت سه و دیگری شش عصر درج شده؛ بهتر است پیش از سفر سرویس را بررسی کنید.",
+            "en": "Yes; one is listed at three and another at six in the afternoon; check the service before traveling."
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "servicio",
+        "pronunciation": {
+          "faReading": "سِربیسیُ",
+          "ipa": "/seɾbˈisjo/"
+        },
+        "meaning": {
+          "fa": "خدمات",
+          "en": "service"
+        },
+        "example": {
+          "text": "Sí, figuran uno a las tres y otro a las seis de la tarde; conviene comprobar el servicio antes de viajar.",
+          "translation": {
+            "fa": "بله؛ یکی ساعت سه و دیگری شش عصر درج شده؛ بهتر است پیش از سفر سرویس را بررسی کنید.",
+            "en": "Yes; one is listed at three and another at six in the afternoon; check the service before traveling."
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "antes",
+        "pronunciation": {
+          "faReading": "اَنتِس",
+          "ipa": "/ˈantes/"
+        },
+        "meaning": {
+          "fa": "پیش؛ قبلاً",
+          "en": "before"
+        },
+        "example": {
+          "text": "Sí, figuran uno a las tres y otro a las seis de la tarde; conviene comprobar el servicio antes de viajar.",
+          "translation": {
+            "fa": "بله؛ یکی ساعت سه و دیگری شش عصر درج شده؛ بهتر است پیش از سفر سرویس را بررسی کنید.",
+            "en": "Yes; one is listed at three and another at six in the afternoon; check the service before traveling."
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "viajar",
+        "pronunciation": {
+          "faReading": "بیاخار",
+          "ipa": "/bjaxˈaɾ/"
+        },
+        "meaning": {
+          "fa": "سفرکردن",
+          "en": "to travel"
+        },
+        "example": {
+          "text": "Sí, figuran uno a las tres y otro a las seis de la tarde; conviene comprobar el servicio antes de viajar.",
+          "translation": {
+            "fa": "بله؛ یکی ساعت سه و دیگری شش عصر درج شده؛ بهتر است پیش از سفر سرویس را بررسی کنید.",
+            "en": "Yes; one is listed at three and another at six in the afternoon; check the service before traveling."
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "cuánto",
+        "pronunciation": {
+          "faReading": "کوانتُ",
+          "ipa": "/kwˈanto/"
+        },
+        "meaning": {
+          "fa": "چقدر",
+          "en": "how much; how long"
+        },
+        "example": {
+          "text": "¿Cuánto dura el viaje en el tren exprés?",
+          "translation": {
+            "fa": "مسیر با قطار سریع‌السیر چقدر طول می‌کشد؟",
+            "en": "How long is the express train journey?"
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "dura",
+        "pronunciation": {
+          "faReading": "دورا",
+          "ipa": "/dˈuɾa/"
+        },
+        "meaning": {
+          "fa": "طول می‌کشد",
+          "en": "lasts"
+        },
+        "example": {
+          "text": "¿Cuánto dura el viaje en el tren exprés?",
+          "translation": {
+            "fa": "مسیر با قطار سریع‌السیر چقدر طول می‌کشد؟",
+            "en": "How long is the express train journey?"
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "viaje",
+        "pronunciation": {
+          "faReading": "بیاخِ",
+          "ipa": "/bjˈaxe/"
+        },
+        "meaning": {
+          "fa": "سفر",
+          "en": "journey"
+        },
+        "example": {
+          "text": "¿Cuánto dura el viaje en el tren exprés?",
+          "translation": {
+            "fa": "مسیر با قطار سریع‌السیر چقدر طول می‌کشد؟",
+            "en": "How long is the express train journey?"
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "exprés",
+        "pronunciation": {
+          "faReading": "اِکسپرِس",
+          "ipa": "/ekspɾˈes/"
+        },
+        "meaning": {
+          "fa": "سریع‌السیر",
+          "en": "express"
+        },
+        "example": {
+          "text": "¿Cuánto dura el viaje en el tren exprés?",
+          "translation": {
+            "fa": "مسیر با قطار سریع‌السیر چقدر طول می‌کشد؟",
+            "en": "How long is the express train journey?"
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "indica",
+        "pronunciation": {
+          "faReading": "ایندیکا",
+          "ipa": "/indˈika/"
+        },
+        "meaning": {
+          "fa": "نشان می‌دهد",
+          "en": "indicates"
+        },
+        "example": {
+          "text": "El horario indica unas cuatro horas, pero puede haber cambios o retrasos.",
+          "translation": {
+            "fa": "جدول حدود چهار ساعت می‌گوید، ولی تغییر یا تأخیر ممکن است.",
+            "en": "The timetable indicates about four hours, but changes or delays are possible."
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "unas",
+        "pronunciation": {
+          "faReading": "اوناس",
+          "ipa": "/ˈunas/"
+        },
+        "meaning": {
+          "fa": "حدود؛ با عدد مؤنث",
+          "en": "about; with a feminine number"
+        },
+        "example": {
+          "text": "El horario indica unas cuatro horas, pero puede haber cambios o retrasos.",
+          "translation": {
+            "fa": "جدول حدود چهار ساعت می‌گوید، ولی تغییر یا تأخیر ممکن است.",
+            "en": "The timetable indicates about four hours, but changes or delays are possible."
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "cuatro",
+        "pronunciation": {
+          "faReading": "کواترُ",
+          "ipa": "/kwˈatɾo/"
+        },
+        "meaning": {
+          "fa": "چهار",
+          "en": "four"
+        },
+        "example": {
+          "text": "El horario indica unas cuatro horas, pero puede haber cambios o retrasos.",
+          "translation": {
+            "fa": "جدول حدود چهار ساعت می‌گوید، ولی تغییر یا تأخیر ممکن است.",
+            "en": "The timetable indicates about four hours, but changes or delays are possible."
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "horas",
+        "pronunciation": {
+          "faReading": "اُراس",
+          "ipa": "/ˈoɾas/"
+        },
+        "meaning": {
+          "fa": "ساعت‌ها؛ ساعت",
+          "en": "hours"
+        },
+        "example": {
+          "text": "El horario indica unas cuatro horas, pero puede haber cambios o retrasos.",
+          "translation": {
+            "fa": "جدول حدود چهار ساعت می‌گوید، ولی تغییر یا تأخیر ممکن است.",
+            "en": "The timetable indicates about four hours, but changes or delays are possible."
+          }
+        }
+      },
+      {
+        "id": "w044",
+        "text": "pero",
+        "pronunciation": {
+          "faReading": "پِرُ",
+          "ipa": "/pˈeɾo/"
+        },
+        "meaning": {
+          "fa": "اما",
+          "en": "but"
+        },
+        "example": {
+          "text": "El horario indica unas cuatro horas, pero puede haber cambios o retrasos.",
+          "translation": {
+            "fa": "جدول حدود چهار ساعت می‌گوید، ولی تغییر یا تأخیر ممکن است.",
+            "en": "The timetable indicates about four hours, but changes or delays are possible."
+          }
+        }
+      },
+      {
+        "id": "w045",
+        "text": "puede",
+        "pronunciation": {
+          "faReading": "پوِدِ",
+          "ipa": "/pwˈede/"
+        },
+        "meaning": {
+          "fa": "می‌توانید؛ می‌تواند",
+          "en": "can, formal you; can"
+        },
+        "example": {
+          "text": "El horario indica unas cuatro horas, pero puede haber cambios o retrasos.",
+          "translation": {
+            "fa": "جدول حدود چهار ساعت می‌گوید، ولی تغییر یا تأخیر ممکن است.",
+            "en": "The timetable indicates about four hours, but changes or delays are possible."
+          }
+        }
+      },
+      {
+        "id": "w046",
+        "text": "haber",
+        "pronunciation": {
+          "faReading": "اَبِر",
+          "ipa": "/abˈeɾ/"
+        },
+        "meaning": {
+          "fa": "وجودداشتن؛ مصدر غیرشخصی",
+          "en": "to be; impersonal infinitive"
+        },
+        "example": {
+          "text": "El horario indica unas cuatro horas, pero puede haber cambios o retrasos.",
+          "translation": {
+            "fa": "جدول حدود چهار ساعت می‌گوید، ولی تغییر یا تأخیر ممکن است.",
+            "en": "The timetable indicates about four hours, but changes or delays are possible."
+          }
+        }
+      },
+      {
+        "id": "w047",
+        "text": "cambios",
+        "pronunciation": {
+          "faReading": "کامبیُس",
+          "ipa": "/kˈambjos/"
+        },
+        "meaning": {
+          "fa": "تغییرها",
+          "en": "changes"
+        },
+        "example": {
+          "text": "El horario indica unas cuatro horas, pero puede haber cambios o retrasos.",
+          "translation": {
+            "fa": "جدول حدود چهار ساعت می‌گوید، ولی تغییر یا تأخیر ممکن است.",
+            "en": "The timetable indicates about four hours, but changes or delays are possible."
+          }
+        }
+      },
+      {
+        "id": "w048",
+        "text": "o",
+        "pronunciation": {
+          "faReading": "اُ",
+          "ipa": "/ˈo/"
+        },
+        "meaning": {
+          "fa": "یا",
+          "en": "or"
+        },
+        "example": {
+          "text": "El horario indica unas cuatro horas, pero puede haber cambios o retrasos.",
+          "translation": {
+            "fa": "جدول حدود چهار ساعت می‌گوید، ولی تغییر یا تأخیر ممکن است.",
+            "en": "The timetable indicates about four hours, but changes or delays are possible."
+          }
+        }
+      },
+      {
+        "id": "w049",
+        "text": "retrasos",
+        "pronunciation": {
+          "faReading": "رِتراسُس",
+          "ipa": "/retɾˈasos/"
+        },
+        "meaning": {
+          "fa": "تأخیرها",
+          "en": "delays"
+        },
+        "example": {
+          "text": "El horario indica unas cuatro horas, pero puede haber cambios o retrasos.",
+          "translation": {
+            "fa": "جدول حدود چهار ساعت می‌گوید، ولی تغییر یا تأخیر ممکن است.",
+            "en": "The timetable indicates about four hours, but changes or delays are possible."
+          }
+        }
+      },
+      {
+        "id": "w050",
+        "text": "billete",
+        "pronunciation": {
+          "faReading": "بیییِتِ",
+          "ipa": "/bijjˈete/"
+        },
+        "meaning": {
+          "fa": "بلیت",
+          "en": "ticket"
+        },
+        "example": {
+          "text": "¿El billete lleva un asiento asignado?",
+          "translation": {
+            "fa": "بلیت صندلی تعیین‌شده دارد؟",
+            "en": "Does the ticket have an assigned seat?"
+          }
+        }
+      },
+      {
+        "id": "w051",
+        "text": "lleva",
+        "pronunciation": {
+          "faReading": "یِبا",
+          "ipa": "/ʝˈeba/"
+        },
+        "meaning": {
+          "fa": "دارد؛ دربارهٔ بلیت",
+          "en": "has; of the ticket"
+        },
+        "example": {
+          "text": "¿El billete lleva un asiento asignado?",
+          "translation": {
+            "fa": "بلیت صندلی تعیین‌شده دارد؟",
+            "en": "Does the ticket have an assigned seat?"
+          }
+        }
+      },
+      {
+        "id": "w052",
+        "text": "un",
+        "pronunciation": {
+          "faReading": "اون",
+          "ipa": "/ˈun/"
+        },
+        "meaning": {
+          "fa": "یک، مذکر",
+          "en": "a; one, masculine"
+        },
+        "example": {
+          "text": "¿El billete lleva un asiento asignado?",
+          "translation": {
+            "fa": "بلیت صندلی تعیین‌شده دارد؟",
+            "en": "Does the ticket have an assigned seat?"
+          }
+        }
+      },
+      {
+        "id": "w053",
+        "text": "asiento",
+        "pronunciation": {
+          "faReading": "اَسیِنتُ",
+          "ipa": "/asjˈento/"
+        },
+        "meaning": {
+          "fa": "صندلی",
+          "en": "seat"
+        },
+        "example": {
+          "text": "¿El billete lleva un asiento asignado?",
+          "translation": {
+            "fa": "بلیت صندلی تعیین‌شده دارد؟",
+            "en": "Does the ticket have an assigned seat?"
+          }
+        }
+      },
+      {
+        "id": "w054",
+        "text": "asignado",
+        "pronunciation": {
+          "faReading": "اَسیگنادُ",
+          "ipa": "/ˌasiɡnˈado/"
+        },
+        "meaning": {
+          "fa": "تعیین‌شده",
+          "en": "assigned"
+        },
+        "example": {
+          "text": "¿El billete lleva un asiento asignado?",
+          "translation": {
+            "fa": "بلیت صندلی تعیین‌شده دارد؟",
+            "en": "Does the ticket have an assigned seat?"
+          }
+        }
+      },
+      {
+        "id": "w055",
+        "text": "al",
+        "pronunciation": {
+          "faReading": "اَل",
+          "ipa": "/ˈal/"
+        },
+        "meaning": {
+          "fa": "به؛ ترکیب a و el",
+          "en": "to the; a + el"
+        },
+        "example": {
+          "text": "En este servicio sí; al comprar, podrá elegir entre los asientos disponibles.",
+          "translation": {
+            "fa": "در این سرویس بله؛ هنگام خرید می‌توانید از صندلی‌های موجود انتخاب کنید.",
+            "en": "On this service, yes; when buying, you can choose among available seats."
+          }
+        }
+      },
+      {
+        "id": "w056",
+        "text": "comprar",
+        "pronunciation": {
+          "faReading": "کُمپرار",
+          "ipa": "/kompɾˈaɾ/"
+        },
+        "meaning": {
+          "fa": "خریدن",
+          "en": "to buy"
+        },
+        "example": {
+          "text": "En este servicio sí; al comprar, podrá elegir entre los asientos disponibles.",
+          "translation": {
+            "fa": "در این سرویس بله؛ هنگام خرید می‌توانید از صندلی‌های موجود انتخاب کنید.",
+            "en": "On this service, yes; when buying, you can choose among available seats."
+          }
+        }
+      },
+      {
+        "id": "w057",
+        "text": "podrá",
+        "pronunciation": {
+          "faReading": "پُدرا",
+          "ipa": "/podɾˈa/"
+        },
+        "meaning": {
+          "fa": "خواهید توانست؛ رسمی",
+          "en": "you will be able to; formal"
+        },
+        "example": {
+          "text": "En este servicio sí; al comprar, podrá elegir entre los asientos disponibles.",
+          "translation": {
+            "fa": "در این سرویس بله؛ هنگام خرید می‌توانید از صندلی‌های موجود انتخاب کنید.",
+            "en": "On this service, yes; when buying, you can choose among available seats."
+          }
+        }
+      },
+      {
+        "id": "w058",
+        "text": "elegir",
+        "pronunciation": {
+          "faReading": "اِلِخیر",
+          "ipa": "/ˌelexˈiɾ/"
+        },
+        "meaning": {
+          "fa": "انتخاب‌کردن",
+          "en": "to choose"
+        },
+        "example": {
+          "text": "En este servicio sí; al comprar, podrá elegir entre los asientos disponibles.",
+          "translation": {
+            "fa": "در این سرویس بله؛ هنگام خرید می‌توانید از صندلی‌های موجود انتخاب کنید.",
+            "en": "On this service, yes; when buying, you can choose among available seats."
+          }
+        }
+      },
+      {
+        "id": "w059",
+        "text": "entre",
+        "pronunciation": {
+          "faReading": "اِنترِ",
+          "ipa": "/ˈentɾe/"
+        },
+        "meaning": {
+          "fa": "از میان",
+          "en": "among"
+        },
+        "example": {
+          "text": "En este servicio sí; al comprar, podrá elegir entre los asientos disponibles.",
+          "translation": {
+            "fa": "در این سرویس بله؛ هنگام خرید می‌توانید از صندلی‌های موجود انتخاب کنید.",
+            "en": "On this service, yes; when buying, you can choose among available seats."
+          }
+        }
+      },
+      {
+        "id": "w060",
+        "text": "los",
+        "pronunciation": {
+          "faReading": "لُس",
+          "ipa": "/lˈos/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مذکر جمع",
+          "en": "the; masculine plural"
+        },
+        "example": {
+          "text": "En este servicio sí; al comprar, podrá elegir entre los asientos disponibles.",
+          "translation": {
+            "fa": "در این سرویس بله؛ هنگام خرید می‌توانید از صندلی‌های موجود انتخاب کنید.",
+            "en": "On this service, yes; when buying, you can choose among available seats."
+          }
+        }
+      },
+      {
+        "id": "w061",
+        "text": "asientos",
+        "pronunciation": {
+          "faReading": "اَسیِنتُس",
+          "ipa": "/asjˈentos/"
+        },
+        "meaning": {
+          "fa": "صندلی‌ها",
+          "en": "seats"
+        },
+        "example": {
+          "text": "En este servicio sí; al comprar, podrá elegir entre los asientos disponibles.",
+          "translation": {
+            "fa": "در این سرویس بله؛ هنگام خرید می‌توانید از صندلی‌های موجود انتخاب کنید.",
+            "en": "On this service, yes; when buying, you can choose among available seats."
+          }
+        }
+      },
+      {
+        "id": "w062",
+        "text": "disponibles",
+        "pronunciation": {
+          "faReading": "دیسپُنیبلِس",
+          "ipa": "/dˌisponˈibles/"
+        },
+        "meaning": {
+          "fa": "موجود؛ در دسترس، جمع",
+          "en": "available, plural"
+        },
+        "example": {
+          "text": "En este servicio sí; al comprar, podrá elegir entre los asientos disponibles.",
+          "translation": {
+            "fa": "در این سرویس بله؛ هنگام خرید می‌توانید از صندلی‌های موجود انتخاب کنید.",
+            "en": "On this service, yes; when buying, you can choose among available seats."
+          }
+        }
+      },
+      {
+        "id": "w063",
+        "text": "cuesta",
+        "pronunciation": {
+          "faReading": "کوِستا",
+          "ipa": "/kwˈesta/"
+        },
+        "meaning": {
+          "fa": "هزینه دارد",
+          "en": "costs"
+        },
+        "example": {
+          "text": "¿Cuánto cuesta la segunda clase y cuánto la primera?",
+          "translation": {
+            "fa": "درجهٔ دو چقدر است و درجهٔ یک چقدر؟",
+            "en": "How much is second class, and how much is first?"
+          }
+        }
+      },
+      {
+        "id": "w064",
+        "text": "segunda",
+        "pronunciation": {
+          "faReading": "سِگوندا",
+          "ipa": "/seɡˈunda/"
+        },
+        "meaning": {
+          "fa": "دوم؛ مؤنث، دربارهٔ درجه",
+          "en": "second; feminine, of class"
+        },
+        "example": {
+          "text": "¿Cuánto cuesta la segunda clase y cuánto la primera?",
+          "translation": {
+            "fa": "درجهٔ دو چقدر است و درجهٔ یک چقدر؟",
+            "en": "How much is second class, and how much is first?"
+          }
+        }
+      },
+      {
+        "id": "w065",
+        "text": "clase",
+        "pronunciation": {
+          "faReading": "کلاسِ",
+          "ipa": "/klˈase/"
+        },
+        "meaning": {
+          "fa": "کلاس",
+          "en": "class"
+        },
+        "example": {
+          "text": "¿Cuánto cuesta la segunda clase y cuánto la primera?",
+          "translation": {
+            "fa": "درجهٔ دو چقدر است و درجهٔ یک چقدر؟",
+            "en": "How much is second class, and how much is first?"
+          }
+        }
+      },
+      {
+        "id": "w066",
+        "text": "primera",
+        "pronunciation": {
+          "faReading": "پریمِرا",
+          "ipa": "/pɾimˈeɾa/"
+        },
+        "meaning": {
+          "fa": "اولین، مؤنث",
+          "en": "first, feminine"
+        },
+        "example": {
+          "text": "¿Cuánto cuesta la segunda clase y cuánto la primera?",
+          "translation": {
+            "fa": "درجهٔ دو چقدر است و درجهٔ یک چقدر؟",
+            "en": "How much is second class, and how much is first?"
+          }
+        }
+      },
+      {
+        "id": "w067",
+        "text": "ocho",
+        "pronunciation": {
+          "faReading": "اُچُ",
+          "ipa": "/ˈotʃo/"
+        },
+        "meaning": {
+          "fa": "هشت",
+          "en": "eight"
+        },
+        "example": {
+          "text": "En este ejemplo, segunda clase cuesta ocho unidades y primera clase doce; revisemos las condiciones del billete.",
+          "translation": {
+            "fa": "در این مثال درجهٔ دو هشت و درجهٔ یک دوازده واحد است؛ شرایط بلیت را بررسی کنیم.",
+            "en": "In this example second class costs eight units and first class twelve; let us check ticket terms."
+          }
+        }
+      },
+      {
+        "id": "w068",
+        "text": "unidades",
+        "pronunciation": {
+          "faReading": "اونیدادِس",
+          "ipa": "/ˌunidˈades/"
+        },
+        "meaning": {
+          "fa": "واحدهای تمرینی قیمت",
+          "en": "illustrative price units"
+        },
+        "example": {
+          "text": "En este ejemplo, segunda clase cuesta ocho unidades y primera clase doce; revisemos las condiciones del billete.",
+          "translation": {
+            "fa": "در این مثال درجهٔ دو هشت و درجهٔ یک دوازده واحد است؛ شرایط بلیت را بررسی کنیم.",
+            "en": "In this example second class costs eight units and first class twelve; let us check ticket terms."
+          }
+        }
+      },
+      {
+        "id": "w069",
+        "text": "doce",
+        "pronunciation": {
+          "faReading": "دُسِ",
+          "ipa": "/dˈose/"
+        },
+        "meaning": {
+          "fa": "دوازده",
+          "en": "twelve"
+        },
+        "example": {
+          "text": "En este ejemplo, segunda clase cuesta ocho unidades y primera clase doce; revisemos las condiciones del billete.",
+          "translation": {
+            "fa": "در این مثال درجهٔ دو هشت و درجهٔ یک دوازده واحد است؛ شرایط بلیت را بررسی کنیم.",
+            "en": "In this example second class costs eight units and first class twelve; let us check ticket terms."
+          }
+        }
+      },
+      {
+        "id": "w070",
+        "text": "revisemos",
+        "pronunciation": {
+          "faReading": "رِبیسِمُس",
+          "ipa": "/rˌebisˈemos/"
+        },
+        "meaning": {
+          "fa": "بررسی کنیم؛ امر ما",
+          "en": "let us check"
+        },
+        "example": {
+          "text": "En este ejemplo, segunda clase cuesta ocho unidades y primera clase doce; revisemos las condiciones del billete.",
+          "translation": {
+            "fa": "در این مثال درجهٔ دو هشت و درجهٔ یک دوازده واحد است؛ شرایط بلیت را بررسی کنیم.",
+            "en": "In this example second class costs eight units and first class twelve; let us check ticket terms."
+          }
+        }
+      },
+      {
+        "id": "w071",
+        "text": "condiciones",
+        "pronunciation": {
+          "faReading": "کُندیسیُنِس",
+          "ipa": "/kˌondisjˈones/"
+        },
+        "meaning": {
+          "fa": "شرایط",
+          "en": "terms; conditions"
+        },
+        "example": {
+          "text": "En este ejemplo, segunda clase cuesta ocho unidades y primera clase doce; revisemos las condiciones del billete.",
+          "translation": {
+            "fa": "در این مثال درجهٔ دو هشت و درجهٔ یک دوازده واحد است؛ شرایط بلیت را بررسی کنیم.",
+            "en": "In this example second class costs eight units and first class twelve; let us check ticket terms."
+          }
+        }
+      },
+      {
+        "id": "w072",
+        "text": "del",
+        "pronunciation": {
+          "faReading": "دِل",
+          "ipa": "/dˈel/"
+        },
+        "meaning": {
+          "fa": "ازِ؛ ترکیب de و el",
+          "en": "of the; de + el"
+        },
+        "example": {
+          "text": "En este ejemplo, segunda clase cuesta ocho unidades y primera clase doce; revisemos las condiciones del billete.",
+          "translation": {
+            "fa": "در این مثال درجهٔ دو هشت و درجهٔ یک دوازده واحد است؛ شرایط بلیت را بررسی کنیم.",
+            "en": "In this example second class costs eight units and first class twelve; let us check ticket terms."
+          }
+        }
+      },
+      {
+        "id": "w073",
+        "text": "quiero",
+        "pronunciation": {
+          "faReading": "کیِرُ",
+          "ipa": "/kjˈeɾo/"
+        },
+        "meaning": {
+          "fa": "می‌خواهم",
+          "en": "I want"
+        },
+        "example": {
+          "text": "Quiero segunda clase para el tren de las tres, si queda una plaza.",
+          "translation": {
+            "fa": "درجهٔ دو برای قطار ساعت سه می‌خواهم، اگر جا مانده باشد.",
+            "en": "I want second class for the three o’clock train, if a seat is available."
+          }
+        }
+      },
+      {
+        "id": "w074",
+        "text": "para",
+        "pronunciation": {
+          "faReading": "پارا",
+          "ipa": "/pˈaɾa/"
+        },
+        "meaning": {
+          "fa": "برای",
+          "en": "for; in order to"
+        },
+        "example": {
+          "text": "Quiero segunda clase para el tren de las tres, si queda una plaza.",
+          "translation": {
+            "fa": "درجهٔ دو برای قطار ساعت سه می‌خواهم، اگر جا مانده باشد.",
+            "en": "I want second class for the three o’clock train, if a seat is available."
+          }
+        }
+      },
+      {
+        "id": "w075",
+        "text": "si",
+        "pronunciation": {
+          "faReading": "سی",
+          "ipa": "/sˈi/"
+        },
+        "meaning": {
+          "fa": "اگر",
+          "en": "if"
+        },
+        "example": {
+          "text": "Quiero segunda clase para el tren de las tres, si queda una plaza.",
+          "translation": {
+            "fa": "درجهٔ دو برای قطار ساعت سه می‌خواهم، اگر جا مانده باشد.",
+            "en": "I want second class for the three o’clock train, if a seat is available."
+          }
+        }
+      },
+      {
+        "id": "w076",
+        "text": "queda",
+        "pronunciation": {
+          "faReading": "کِدا",
+          "ipa": "/kˈeda/"
+        },
+        "meaning": {
+          "fa": "باقی باشد؛ دربارهٔ جا",
+          "en": "is available; of a seat"
+        },
+        "example": {
+          "text": "Quiero segunda clase para el tren de las tres, si queda una plaza.",
+          "translation": {
+            "fa": "درجهٔ دو برای قطار ساعت سه می‌خواهم، اگر جا مانده باشد.",
+            "en": "I want second class for the three o’clock train, if a seat is available."
+          }
+        }
+      },
+      {
+        "id": "w077",
+        "text": "una",
+        "pronunciation": {
+          "faReading": "اونا",
+          "ipa": "/ˈuna/"
+        },
+        "meaning": {
+          "fa": "یک، مؤنث",
+          "en": "a; one, feminine"
+        },
+        "example": {
+          "text": "Quiero segunda clase para el tren de las tres, si queda una plaza.",
+          "translation": {
+            "fa": "درجهٔ دو برای قطار ساعت سه می‌خواهم، اگر جا مانده باشد.",
+            "en": "I want second class for the three o’clock train, if a seat is available."
+          }
+        }
+      },
+      {
+        "id": "w078",
+        "text": "plaza",
+        "pronunciation": {
+          "faReading": "پلاسا",
+          "ipa": "/plˈasa/"
+        },
+        "meaning": {
+          "fa": "جا؛ صندلی موجود",
+          "en": "place; available seat"
+        },
+        "example": {
+          "text": "Quiero segunda clase para el tren de las tres, si queda una plaza.",
+          "translation": {
+            "fa": "درجهٔ دو برای قطار ساعت سه می‌خواهم، اگر جا مانده باشد.",
+            "en": "I want second class for the three o’clock train, if a seat is available."
+          }
+        }
+      },
+      {
+        "id": "w079",
+        "text": "comprobaré",
+        "pronunciation": {
+          "faReading": "کُمپرُبارِ",
+          "ipa": "/kˌompɾobaɾˈe/"
+        },
+        "meaning": {
+          "fa": "بررسی خواهم کرد",
+          "en": "I will check"
+        },
+        "example": {
+          "text": "Comprobaré la disponibilidad antes de emitirlo; todavía no he entregado el billete.",
+          "translation": {
+            "fa": "پیش از صدورش موجودی را بررسی می‌کنم؛ هنوز بلیت را تحویل نداده‌ام.",
+            "en": "I will check availability before issuing it; I have not handed over the ticket yet."
+          }
+        }
+      },
+      {
+        "id": "w080",
+        "text": "disponibilidad",
+        "pronunciation": {
+          "faReading": "دیسپُنیبیلیداد",
+          "ipa": "/dˌisponˌibilidˈad/"
+        },
+        "meaning": {
+          "fa": "ظرفیت؛ دسترسی",
+          "en": "availability"
+        },
+        "example": {
+          "text": "Comprobaré la disponibilidad antes de emitirlo; todavía no he entregado el billete.",
+          "translation": {
+            "fa": "پیش از صدورش موجودی را بررسی می‌کنم؛ هنوز بلیت را تحویل نداده‌ام.",
+            "en": "I will check availability before issuing it; I have not handed over the ticket yet."
+          }
+        }
+      },
+      {
+        "id": "w081",
+        "text": "emitirlo",
+        "pronunciation": {
+          "faReading": "اِمیتیرلُ",
+          "ipa": "/ˌemitˈiɾlo/"
+        },
+        "meaning": {
+          "fa": "صادرکردن آن؛ بلیت",
+          "en": "to issue it; the ticket"
+        },
+        "example": {
+          "text": "Comprobaré la disponibilidad antes de emitirlo; todavía no he entregado el billete.",
+          "translation": {
+            "fa": "پیش از صدورش موجودی را بررسی می‌کنم؛ هنوز بلیت را تحویل نداده‌ام.",
+            "en": "I will check availability before issuing it; I have not handed over the ticket yet."
+          }
+        }
+      },
+      {
+        "id": "w082",
+        "text": "todavía",
+        "pronunciation": {
+          "faReading": "تُدابیا",
+          "ipa": "/tˌodabˈia/"
+        },
+        "meaning": {
+          "fa": "هنوز",
+          "en": "yet; still"
+        },
+        "example": {
+          "text": "Comprobaré la disponibilidad antes de emitirlo; todavía no he entregado el billete.",
+          "translation": {
+            "fa": "پیش از صدورش موجودی را بررسی می‌کنم؛ هنوز بلیت را تحویل نداده‌ام.",
+            "en": "I will check availability before issuing it; I have not handed over the ticket yet."
+          }
+        }
+      },
+      {
+        "id": "w083",
+        "text": "no",
+        "pronunciation": {
+          "faReading": "نُ",
+          "ipa": "/nˈo/"
+        },
+        "meaning": {
+          "fa": "نه؛ منفی‌ساز",
+          "en": "no; not"
+        },
+        "example": {
+          "text": "Comprobaré la disponibilidad antes de emitirlo; todavía no he entregado el billete.",
+          "translation": {
+            "fa": "پیش از صدورش موجودی را بررسی می‌کنم؛ هنوز بلیت را تحویل نداده‌ام.",
+            "en": "I will check availability before issuing it; I have not handed over the ticket yet."
+          }
+        }
+      },
+      {
+        "id": "w084",
+        "text": "he",
+        "pronunciation": {
+          "faReading": "اِ",
+          "ipa": "/ˈe/"
+        },
+        "meaning": {
+          "fa": "فعل کمکی گذشتهٔ نقلی، اول‌شخص مفرد",
+          "en": "have; first-person singular perfect auxiliary"
+        },
+        "example": {
+          "text": "Comprobaré la disponibilidad antes de emitirlo; todavía no he entregado el billete.",
+          "translation": {
+            "fa": "پیش از صدورش موجودی را بررسی می‌کنم؛ هنوز بلیت را تحویل نداده‌ام.",
+            "en": "I will check availability before issuing it; I have not handed over the ticket yet."
+          }
+        }
+      },
+      {
+        "id": "w085",
+        "text": "entregado",
+        "pronunciation": {
+          "faReading": "اِنترِگادُ",
+          "ipa": "/ˌentɾeɡˈado/"
+        },
+        "meaning": {
+          "fa": "تحویل‌شده",
+          "en": "delivered"
+        },
+        "example": {
+          "text": "Comprobaré la disponibilidad antes de emitirlo; todavía no he entregado el billete.",
+          "translation": {
+            "fa": "پیش از صدورش موجودی را بررسی می‌کنم؛ هنوز بلیت را تحویل نداده‌ام.",
+            "en": "I will check availability before issuing it; I have not handed over the ticket yet."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "زمان ساعت",
+          "en": "Clock time"
+        },
+        "explanation": {
+          "fa": "a las با ساعت جمع می‌آید؛ ده‌ونیم صبح در جدول مثالی است نه برنامهٔ زنده.",
+          "en": "A las introduces plural clock hours; half past ten is in an example timetable, not live service data."
+        },
+        "example": {
+          "text": "En el horario de este ejemplo, sale a las diez y media de la mañana.",
+          "translation": {
+            "fa": "در جدول این مثال، ساعت ده‌ونیم صبح حرکت می‌کند.",
+            "en": "In this example’s timetable, it leaves at half past ten in the morning."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: a las + hora — ساعت ده‌ونیم صبح",
+          "en": "Pattern: a las + hora — at half past ten in the morning"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "زمان ساعت",
+              "en": "Clock time"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "a las diez y media de la mañana"
+                },
+                {
+                  "text": "a las + hora"
+                },
+                {
+                  "fa": "ساعت ده‌ونیم صبح",
+                  "en": "at half past ten in the morning"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "دو حرکت عصر",
+          "en": "Two afternoon departures"
+        },
+        "explanation": {
+          "fa": "سه و شش عصر یعنی ۱۵ و ۱۸؛ سرویس واقعی باید بررسی شود.",
+          "en": "Three and six in the afternoon mean 15:00 and 18:00; actual service needs checking."
+        },
+        "example": {
+          "text": "Sí, figuran uno a las tres y otro a las seis de la tarde; conviene comprobar el servicio antes de viajar.",
+          "translation": {
+            "fa": "بله؛ یکی ساعت سه و دیگری شش عصر درج شده؛ بهتر است پیش از سفر سرویس را بررسی کنید.",
+            "en": "Yes; one is listed at three and another at six in the afternoon; check the service before traveling."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: a las + número + de la tarde — یکی سه و دیگری شش عصر",
+          "en": "Pattern: a las + número + de la tarde — one at three and another at six in the afternoon"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "دو حرکت عصر",
+              "en": "Two afternoon departures"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "a las tres y otro a las seis de la tarde"
+                },
+                {
+                  "text": "a las + número + de la tarde"
+                },
+                {
+                  "fa": "یکی سه و دیگری شش عصر",
+                  "en": "one at three and another at six in the afternoon"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "مدت تقریبی",
+          "en": "An approximate duration"
+        },
+        "explanation": {
+          "fa": "unas با horas مؤنث جمع هماهنگ است؛ چهار ساعت جدول تضمین نبود تأخیر نیست.",
+          "en": "Unas agrees with feminine plural horas; four timetable hours do not guarantee no delays."
+        },
+        "example": {
+          "text": "El horario indica unas cuatro horas, pero puede haber cambios o retrasos.",
+          "translation": {
+            "fa": "جدول حدود چهار ساعت می‌گوید، ولی تغییر یا تأخیر ممکن است.",
+            "en": "The timetable indicates about four hours, but changes or delays are possible."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: unas + número + horas — حدود چهار ساعت",
+          "en": "Pattern: unas + número + horas — about four hours"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "مدت تقریبی",
+              "en": "An approximate duration"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "unas cuatro horas"
+                },
+                {
+                  "text": "unas + número + horas"
+                },
+                {
+                  "fa": "حدود چهار ساعت",
+                  "en": "about four hours"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "انتخاب محدود به موجودی",
+          "en": "Availability-limited choice"
+        },
+        "explanation": {
+          "fa": "entre یعنی از میان؛ صندلی تعیین‌شدهٔ این سرویس به معنی انتخاب هر صندلی نیست.",
+          "en": "Entre means among; an assigned seat on this service does not mean any seat is available."
+        },
+        "example": {
+          "text": "En este servicio sí; al comprar, podrá elegir entre los asientos disponibles.",
+          "translation": {
+            "fa": "در این سرویس بله؛ هنگام خرید می‌توانید از صندلی‌های موجود انتخاب کنید.",
+            "en": "On this service, yes; when buying, you can choose among available seats."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: elegir entre + plural — از صندلی‌های موجود",
+          "en": "Pattern: elegir entre + plural — among available seats"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "انتخاب محدود به موجودی",
+              "en": "Availability-limited choice"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "entre los asientos disponibles"
+                },
+                {
+                  "text": "elegir entre + plural"
+                },
+                {
+                  "fa": "از صندلی‌های موجود",
+                  "en": "among available seats"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "مقایسهٔ قیمت درجه‌ها",
+          "en": "Comparing class prices"
+        },
+        "explanation": {
+          "fa": "درجهٔ دو هشت و یک دوازده واحد تمرینی است؛ قیمت روز یا همهٔ قطارها نیست.",
+          "en": "Second class is eight and first twelve illustrative units, not live or universal fares."
+        },
+        "example": {
+          "text": "En este ejemplo, segunda clase cuesta ocho unidades y primera clase doce; revisemos las condiciones del billete.",
+          "translation": {
+            "fa": "در این مثال درجهٔ دو هشت و درجهٔ یک دوازده واحد است؛ شرایط بلیت را بررسی کنیم.",
+            "en": "In this example second class costs eight units and first class twelve; let us check ticket terms."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: clase + cuesta + precio — درجهٔ دو هشت واحد است",
+          "en": "Pattern: clase + cuesta + precio — second class costs eight units"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "مقایسهٔ قیمت درجه‌ها",
+              "en": "Comparing class prices"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "segunda clase cuesta ocho unidades"
+                },
+                {
+                  "text": "clase + cuesta + precio"
+                },
+                {
+                  "fa": "درجهٔ دو هشت واحد است",
+                  "en": "second class costs eight units"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g06",
+        "title": {
+          "fa": "صدور هنوز آینده است",
+          "en": "Issuance remains future"
+        },
+        "explanation": {
+          "fa": "lo بلیت است؛ انتخاب ساعت سه به تحویل تبدیل نشده و موجودی باید بررسی شود.",
+          "en": "Lo is the ticket; choosing three o’clock is not handover and availability needs checking."
+        },
+        "example": {
+          "text": "Comprobaré la disponibilidad antes de emitirlo; todavía no he entregado el billete.",
+          "translation": {
+            "fa": "پیش از صدورش موجودی را بررسی می‌کنم؛ هنوز بلیت را تحویل نداده‌ام.",
+            "en": "I will check availability before issuing it; I have not handed over the ticket yet."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: antes de + infinitivo + lo — پیش از صدورش",
+          "en": "Pattern: antes de + infinitivo + lo — before issuing it"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "صدور هنوز آینده است",
+              "en": "Issuance remains future"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "antes de emitirlo"
+                },
+                {
+                  "text": "antes de + infinitivo + lo"
+                },
+                {
+                  "fa": "پیش از صدورش",
+                  "en": "before issuing it"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "a las diez y media de la mañana",
+        "pronunciation": {
+          "faReading": "اَ لاس دیِس ای مِدیا دِ لا مانیانا",
+          "ipa": "/a las djˈes i mˈedja de la maɲˈana/"
+        },
+        "meaning": {
+          "fa": "ساعت ده‌ونیم صبح",
+          "en": "at half past ten in the morning"
+        },
+        "context": {
+          "fa": "a las با ساعت جمع می‌آید؛ ده‌ونیم صبح در جدول مثالی است نه برنامهٔ زنده.",
+          "en": "A las introduces plural clock hours; half past ten is in an example timetable, not live service data."
+        },
+        "example": {
+          "text": "En el horario de este ejemplo, sale a las diez y media de la mañana.",
+          "translation": {
+            "fa": "در جدول این مثال، ساعت ده‌ونیم صبح حرکت می‌کند.",
+            "en": "In this example’s timetable, it leaves at half past ten in the morning."
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "a las tres y otro a las seis de la tarde",
+        "pronunciation": {
+          "faReading": "اَ لاس ترِس ای اُترُ اَ لاس سِیس دِ لا تاردِ",
+          "ipa": "/a las tɾˈes i ˈotɾo a las sˈeis de la tˈaɾde/"
+        },
+        "meaning": {
+          "fa": "یکی سه و دیگری شش عصر",
+          "en": "one at three and another at six in the afternoon"
+        },
+        "context": {
+          "fa": "سه و شش عصر یعنی ۱۵ و ۱۸؛ سرویس واقعی باید بررسی شود.",
+          "en": "Three and six in the afternoon mean 15:00 and 18:00; actual service needs checking."
+        },
+        "example": {
+          "text": "Sí, figuran uno a las tres y otro a las seis de la tarde; conviene comprobar el servicio antes de viajar.",
+          "translation": {
+            "fa": "بله؛ یکی ساعت سه و دیگری شش عصر درج شده؛ بهتر است پیش از سفر سرویس را بررسی کنید.",
+            "en": "Yes; one is listed at three and another at six in the afternoon; check the service before traveling."
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "unas cuatro horas",
+        "pronunciation": {
+          "faReading": "اوناس کواترُ اُراس",
+          "ipa": "/ˈunas kwˈatɾo ˈoɾas/"
+        },
+        "meaning": {
+          "fa": "حدود چهار ساعت",
+          "en": "about four hours"
+        },
+        "context": {
+          "fa": "unas با horas مؤنث جمع هماهنگ است؛ چهار ساعت جدول تضمین نبود تأخیر نیست.",
+          "en": "Unas agrees with feminine plural horas; four timetable hours do not guarantee no delays."
+        },
+        "example": {
+          "text": "El horario indica unas cuatro horas, pero puede haber cambios o retrasos.",
+          "translation": {
+            "fa": "جدول حدود چهار ساعت می‌گوید، ولی تغییر یا تأخیر ممکن است.",
+            "en": "The timetable indicates about four hours, but changes or delays are possible."
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "entre los asientos disponibles",
+        "pronunciation": {
+          "faReading": "اِنترِ لُس اَسیِنتُس دیسپُنیبلِس",
+          "ipa": "/ˌentɾe los asjˈentos dˌisponˈibles/"
+        },
+        "meaning": {
+          "fa": "از صندلی‌های موجود",
+          "en": "among available seats"
+        },
+        "context": {
+          "fa": "entre یعنی از میان؛ صندلی تعیین‌شدهٔ این سرویس به معنی انتخاب هر صندلی نیست.",
+          "en": "Entre means among; an assigned seat on this service does not mean any seat is available."
+        },
+        "example": {
+          "text": "En este servicio sí; al comprar, podrá elegir entre los asientos disponibles.",
+          "translation": {
+            "fa": "در این سرویس بله؛ هنگام خرید می‌توانید از صندلی‌های موجود انتخاب کنید.",
+            "en": "On this service, yes; when buying, you can choose among available seats."
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "segunda clase cuesta ocho unidades",
+        "pronunciation": {
+          "faReading": "سِگوندا کلاسِ کوِستا اُچُ اونیدادِس",
+          "ipa": "/seɡˈunda klˈase kwˈesta ˈotʃo ˌunidˈades/"
+        },
+        "meaning": {
+          "fa": "درجهٔ دو هشت واحد است",
+          "en": "second class costs eight units"
+        },
+        "context": {
+          "fa": "درجهٔ دو هشت و یک دوازده واحد تمرینی است؛ قیمت روز یا همهٔ قطارها نیست.",
+          "en": "Second class is eight and first twelve illustrative units, not live or universal fares."
+        },
+        "example": {
+          "text": "En este ejemplo, segunda clase cuesta ocho unidades y primera clase doce; revisemos las condiciones del billete.",
+          "translation": {
+            "fa": "در این مثال درجهٔ دو هشت و درجهٔ یک دوازده واحد است؛ شرایط بلیت را بررسی کنیم.",
+            "en": "In this example second class costs eight units and first class twelve; let us check ticket terms."
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "antes de emitirlo",
+        "pronunciation": {
+          "faReading": "اَنتِس دِ اِمیتیرلُ",
+          "ipa": "/ˈantes de ˌemitˈiɾlo/"
+        },
+        "meaning": {
+          "fa": "پیش از صدورش",
+          "en": "before issuing it"
+        },
+        "context": {
+          "fa": "lo بلیت است؛ انتخاب ساعت سه به تحویل تبدیل نشده و موجودی باید بررسی شود.",
+          "en": "Lo is the ticket; choosing three o’clock is not handover and availability needs checking."
+        },
+        "example": {
+          "text": "Comprobaré la disponibilidad antes de emitirlo; todavía no he entregado el billete.",
+          "translation": {
+            "fa": "پیش از صدورش موجودی را بررسی می‌کنم؛ هنوز بلیت را تحویل نداده‌ام.",
+            "en": "I will check availability before issuing it; I have not handed over the ticket yet."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "دربارهٔ قطار کدام مقصد می‌پرسد؟",
+          "en": "Which train destination does he ask about?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "شیراز",
+              "en": "Shiraz"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "مرکز شهر",
+              "en": "The city center"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "اصفهان",
+              "en": "Isfahan"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "a Isfahan مقصد است.",
+          "en": "A Isfahan is the destination."
+        },
+        "evidenceTurnIds": [
+          "t01"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "حرکت‌های جدول مثالی کدام‌اند؟",
+          "en": "Which departures are in the example timetable?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "۱۰:۳۰ شب و ۳ صبح",
+              "en": "10:30 p.m. and 3 a.m."
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "۱۰:۳۰ صبح، ۱۵:۰۰ و ۱۸:۰۰",
+              "en": "10:30 a.m., 15:00 and 18:00"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "فقط نیمه‌شب",
+              "en": "Only midnight"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "mañana و tarde صبح و عصر را روشن می‌کنند؛ برنامهٔ زنده نیست.",
+          "en": "Mañana and tarde distinguish morning and afternoon; not a live timetable."
+        },
+        "evidenceTurnIds": [
+          "t02",
+          "t04"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "مدت و صندلی چگونه‌اند؟",
+          "en": "What about duration and seating?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "حدود چهار ساعت؛ صندلی تعیین‌شده با انتخاب از موجودی",
+              "en": "About four hours; assigned seat chosen from availability"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "چهار دقیقه و هر صندلی آزاد",
+              "en": "Four minutes and any seat"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "بدون احتمال تأخیر",
+              "en": "No chance of delay"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "unas cuatro horas و entre los asientos disponibles محدودیت‌اند.",
+          "en": "Unas cuatro horas and entre los asientos disponibles qualify the details."
+        },
+        "evidenceTurnIds": [
+          "t06",
+          "t08"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "قیمت‌ها و انتخاب چیست؟",
+          "en": "What are the prices and choice?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "درجهٔ یک هشت و انتخاب شش",
+              "en": "First eight and choice six"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "خرید قطعی درجهٔ یک",
+              "en": "Certain first-class purchase"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "درجهٔ دو هشت، یک دوازده؛ درجهٔ دو ساعت سه اگر جا باشد",
+              "en": "Second eight, first twelve; second at three if available"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "هشت و دوازده واحد تمرینی‌اند؛ si queda una plaza شرط انتخاب است.",
+          "en": "Eight and twelve are illustrative units; si queda una plaza conditions the choice."
+        },
+        "evidenceTurnIds": [
+          "t10",
+          "t11"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "آیا بلیت تحویل شده؟",
+          "en": "Has the ticket been handed over?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "بله؛ رسید نهایی دارد",
+              "en": "Yes; final receipt issued"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "نه؛ موجودی پیش از صدور بررسی می‌شود",
+              "en": "No; availability is checked before issuance"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "بله؛ مسافر سوار شده",
+              "en": "Yes; passenger boarded"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "todavía no he entregado el billete صریح است.",
+          "en": "Todavía no he entregado el billete is explicit."
+        },
+        "evidenceTurnIds": [
+          "t12"
+        ]
+      }
+    ]
+  }
+}

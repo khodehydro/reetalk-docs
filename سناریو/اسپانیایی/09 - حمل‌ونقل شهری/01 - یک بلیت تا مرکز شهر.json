@@ -1,0 +1,2946 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "es-t09-s01",
+  "categoryId": "city-transport",
+  "targetLanguage": "es",
+  "locale": "es-419",
+  "level": "A1",
+  "title": {
+    "fa": "یک بلیت تا مرکز شهر",
+    "en": "One Ticket to the City Center"
+  },
+  "objective": {
+    "fa": "بلیت تا مرکز بخواه و قیمت تمرینی و برآورد مسیر و رسیدن واقعی را از موعد جلسه جدا کن.",
+    "en": "Request a ticket to the center and distinguish illustrative fare, estimated duration and actual arrival from meeting punctuality."
+  },
+  "speakers": [
+    {
+      "id": "passenger",
+      "name": "Passenger",
+      "gender": "woman"
+    },
+    {
+      "id": "driver",
+      "name": "Driver",
+      "gender": "man"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "passenger",
+      "text": "Un billete al centro de la ciudad, por favor.",
+      "translation": {
+        "fa": "یک بلیت تا مرکز شهر لطفاً.",
+        "en": "One ticket to the city center, please."
+      },
+      "tokens": [
+        {
+          "surface": "Un",
+          "gloss": {
+            "fa": "یک، مذکر",
+            "en": "a; one, masculine"
+          }
+        },
+        {
+          "surface": "billete",
+          "gloss": {
+            "fa": "بلیت",
+            "en": "ticket"
+          }
+        },
+        {
+          "surface": "al",
+          "gloss": {
+            "fa": "به؛ ترکیب a و el",
+            "en": "to the; a + el"
+          }
+        },
+        {
+          "surface": "centro",
+          "gloss": {
+            "fa": "مرکز",
+            "en": "center"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "ciudad,",
+          "gloss": {
+            "fa": "شهر",
+            "en": "city"
+          }
+        },
+        {
+          "surface": "por",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "favor.",
+          "gloss": {
+            "fa": "لطف؛ در por favor: لطفاً",
+            "en": "favor; in por favor: please"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "driver",
+      "text": "Cuesta una unidad en este ejemplo, puede subir cuando sea seguro.",
+      "translation": {
+        "fa": "در این مثال یک واحد است؛ وقتی امن بود می‌توانید سوار شوید.",
+        "en": "It costs one unit in this example; you can board when it is safe."
+      },
+      "tokens": [
+        {
+          "surface": "Cuesta",
+          "gloss": {
+            "fa": "هزینه دارد",
+            "en": "costs"
+          }
+        },
+        {
+          "surface": "una",
+          "gloss": {
+            "fa": "یک، مؤنث",
+            "en": "a; one, feminine"
+          }
+        },
+        {
+          "surface": "unidad",
+          "gloss": {
+            "fa": "واحد تمرینی قیمت",
+            "en": "illustrative price unit"
+          }
+        },
+        {
+          "surface": "en",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "este",
+          "gloss": {
+            "fa": "این، مذکر",
+            "en": "this, masculine"
+          }
+        },
+        {
+          "surface": "ejemplo,",
+          "gloss": {
+            "fa": "مثال",
+            "en": "example"
+          }
+        },
+        {
+          "surface": "puede",
+          "gloss": {
+            "fa": "می‌توانید؛ می‌تواند",
+            "en": "can, formal you; can"
+          }
+        },
+        {
+          "surface": "subir",
+          "gloss": {
+            "fa": "سوارشدن",
+            "en": "to board"
+          }
+        },
+        {
+          "surface": "cuando",
+          "gloss": {
+            "fa": "وقتی",
+            "en": "when"
+          }
+        },
+        {
+          "surface": "sea",
+          "gloss": {
+            "fa": "باشد؛ التزامی ser",
+            "en": "is; subjunctive of ser"
+          }
+        },
+        {
+          "surface": "seguro.",
+          "gloss": {
+            "fa": "ایمن",
+            "en": "safe"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "passenger",
+      "text": "Gracias, ¿cuánto suele durar el viaje?",
+      "translation": {
+        "fa": "ممنون؛ مسیر معمولاً چقدر طول می‌کشد؟",
+        "en": "Thank you; how long does the trip usually take?"
+      },
+      "tokens": [
+        {
+          "surface": "Gracias,",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        },
+        {
+          "surface": "¿cuánto",
+          "gloss": {
+            "fa": "چقدر",
+            "en": "how much; how long"
+          }
+        },
+        {
+          "surface": "suele",
+          "gloss": {
+            "fa": "معمولاً است یا انجام می‌دهد",
+            "en": "usually is or does"
+          }
+        },
+        {
+          "surface": "durar",
+          "gloss": {
+            "fa": "طول‌کشیدن",
+            "en": "to last"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "viaje?",
+          "gloss": {
+            "fa": "سفر",
+            "en": "journey"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "driver",
+      "text": "Unos veinte minutos, según el tráfico; es una estimación.",
+      "translation": {
+        "fa": "حدود بیست دقیقه، بسته به ترافیک؛ برآورد است.",
+        "en": "About twenty minutes, depending on traffic; it is an estimate."
+      },
+      "tokens": [
+        {
+          "surface": "Unos",
+          "gloss": {
+            "fa": "حدود؛ با عدد مذکر",
+            "en": "about; with masculine number"
+          }
+        },
+        {
+          "surface": "veinte",
+          "gloss": {
+            "fa": "بیست",
+            "en": "twenty"
+          }
+        },
+        {
+          "surface": "minutos,",
+          "gloss": {
+            "fa": "دقیقه‌ها؛ دقیقه",
+            "en": "minutes"
+          }
+        },
+        {
+          "surface": "según",
+          "gloss": {
+            "fa": "مطابق با",
+            "en": "according to"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "tráfico;",
+          "gloss": {
+            "fa": "ترافیک",
+            "en": "traffic"
+          }
+        },
+        {
+          "surface": "es",
+          "gloss": {
+            "fa": "است",
+            "en": "is"
+          }
+        },
+        {
+          "surface": "una",
+          "gloss": {
+            "fa": "یک، مؤنث",
+            "en": "a; one, feminine"
+          }
+        },
+        {
+          "surface": "estimación.",
+          "gloss": {
+            "fa": "برآورد",
+            "en": "estimate"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "passenger",
+      "text": "¿Esta ruta va directamente al centro?",
+      "translation": {
+        "fa": "این مسیر مستقیم به مرکز می‌رود؟",
+        "en": "Does this route go directly to the center?"
+      },
+      "tokens": [
+        {
+          "surface": "¿Esta",
+          "gloss": {
+            "fa": "این، مؤنث",
+            "en": "this, feminine"
+          }
+        },
+        {
+          "surface": "ruta",
+          "gloss": {
+            "fa": "مسیر",
+            "en": "route"
+          }
+        },
+        {
+          "surface": "va",
+          "gloss": {
+            "fa": "می‌رود",
+            "en": "goes"
+          }
+        },
+        {
+          "surface": "directamente",
+          "gloss": {
+            "fa": "مستقیم",
+            "en": "directly"
+          }
+        },
+        {
+          "surface": "al",
+          "gloss": {
+            "fa": "به؛ ترکیب a و el",
+            "en": "to the; a + el"
+          }
+        },
+        {
+          "surface": "centro?",
+          "gloss": {
+            "fa": "مرکز",
+            "en": "center"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "driver",
+      "text": "Sí, va al centro, pero no puedo asegurar que sea la más rápida hoy.",
+      "translation": {
+        "fa": "بله؛ به مرکز می‌رود، ولی تضمین نمی‌کنم امروز سریع‌ترین باشد.",
+        "en": "Yes; it goes to the center, but I cannot guarantee it is the fastest today."
+      },
+      "tokens": [
+        {
+          "surface": "Sí,",
+          "gloss": {
+            "fa": "بله",
+            "en": "yes"
+          }
+        },
+        {
+          "surface": "va",
+          "gloss": {
+            "fa": "می‌رود",
+            "en": "goes"
+          }
+        },
+        {
+          "surface": "al",
+          "gloss": {
+            "fa": "به؛ ترکیب a و el",
+            "en": "to the; a + el"
+          }
+        },
+        {
+          "surface": "centro,",
+          "gloss": {
+            "fa": "مرکز",
+            "en": "center"
+          }
+        },
+        {
+          "surface": "pero",
+          "gloss": {
+            "fa": "اما",
+            "en": "but"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "puedo",
+          "gloss": {
+            "fa": "می‌توانم",
+            "en": "I can"
+          }
+        },
+        {
+          "surface": "asegurar",
+          "gloss": {
+            "fa": "تضمین‌کردن",
+            "en": "to assure; to guarantee"
+          }
+        },
+        {
+          "surface": "que",
+          "gloss": {
+            "fa": "که؛ پیوند یا ضمیر موصولی",
+            "en": "that; conjunction or relative pronoun"
+          }
+        },
+        {
+          "surface": "sea",
+          "gloss": {
+            "fa": "باشد؛ التزامی ser",
+            "en": "is; subjunctive of ser"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "más",
+          "gloss": {
+            "fa": "بیشتر",
+            "en": "more"
+          }
+        },
+        {
+          "surface": "rápida",
+          "gloss": {
+            "fa": "سریع؛ مؤنث",
+            "en": "fast; feminine"
+          }
+        },
+        {
+          "surface": "hoy.",
+          "gloss": {
+            "fa": "امروز",
+            "en": "today"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "passenger",
+      "text": "Tengo una reunión en media hora, me preocupa llegar tarde.",
+      "translation": {
+        "fa": "نیم ساعت دیگر جلسه دارم؛ نگران دیررسیدن هستم.",
+        "en": "I have a meeting in half an hour; I am worried about being late."
+      },
+      "tokens": [
+        {
+          "surface": "Tengo",
+          "gloss": {
+            "fa": "دارم",
+            "en": "I have"
+          }
+        },
+        {
+          "surface": "una",
+          "gloss": {
+            "fa": "یک، مؤنث",
+            "en": "a; one, feminine"
+          }
+        },
+        {
+          "surface": "reunión",
+          "gloss": {
+            "fa": "جلسه",
+            "en": "meeting"
+          }
+        },
+        {
+          "surface": "en",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "media",
+          "gloss": {
+            "fa": "نیم؛ مؤنث",
+            "en": "half"
+          }
+        },
+        {
+          "surface": "hora,",
+          "gloss": {
+            "fa": "ساعت؛ زمان",
+            "en": "time; hour"
+          }
+        },
+        {
+          "surface": "me",
+          "gloss": {
+            "fa": "من را؛ به من؛ ضمیر بازتابی اول‌شخص",
+            "en": "me; to me; first-person reflexive"
+          }
+        },
+        {
+          "surface": "preocupa",
+          "gloss": {
+            "fa": "نگران می‌کند",
+            "en": "worries"
+          }
+        },
+        {
+          "surface": "llegar",
+          "gloss": {
+            "fa": "رسیدن",
+            "en": "to arrive"
+          }
+        },
+        {
+          "surface": "tarde.",
+          "gloss": {
+            "fa": "دیر",
+            "en": "late"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "driver",
+      "text": "Entiendo, ahora el tráfico parece ligero, aunque la hora de llegada puede cambiar.",
+      "translation": {
+        "fa": "می‌فهمم؛ الان ترافیک سبک به نظر می‌رسد، هرچند زمان رسیدن ممکن است تغییر کند.",
+        "en": "I understand; traffic looks light now, though arrival time can change."
+      },
+      "tokens": [
+        {
+          "surface": "Entiendo,",
+          "gloss": {
+            "fa": "می‌فهمم",
+            "en": "I understand"
+          }
+        },
+        {
+          "surface": "ahora",
+          "gloss": {
+            "fa": "اکنون",
+            "en": "now"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "tráfico",
+          "gloss": {
+            "fa": "ترافیک",
+            "en": "traffic"
+          }
+        },
+        {
+          "surface": "parece",
+          "gloss": {
+            "fa": "به نظر می‌رسد",
+            "en": "seems"
+          }
+        },
+        {
+          "surface": "ligero,",
+          "gloss": {
+            "fa": "سبک؛ دربارهٔ ترافیک",
+            "en": "light; of traffic"
+          }
+        },
+        {
+          "surface": "aunque",
+          "gloss": {
+            "fa": "اگرچه",
+            "en": "although"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "hora",
+          "gloss": {
+            "fa": "ساعت؛ زمان",
+            "en": "time; hour"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "llegada",
+          "gloss": {
+            "fa": "رسیدن",
+            "en": "arrival"
+          }
+        },
+        {
+          "surface": "puede",
+          "gloss": {
+            "fa": "می‌توانید؛ می‌تواند",
+            "en": "can, formal you; can"
+          }
+        },
+        {
+          "surface": "cambiar.",
+          "gloss": {
+            "fa": "تغییردادن",
+            "en": "to change"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "passenger",
+      "text": "Gracias, aquí tiene el dinero del billete.",
+      "translation": {
+        "fa": "ممنون؛ بفرمایید پول بلیت.",
+        "en": "Thank you; here is the ticket money."
+      },
+      "tokens": [
+        {
+          "surface": "Gracias,",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        },
+        {
+          "surface": "aquí",
+          "gloss": {
+            "fa": "اینجا",
+            "en": "here"
+          }
+        },
+        {
+          "surface": "tiene",
+          "gloss": {
+            "fa": "دارید؛ دارد",
+            "en": "you have, formal; has"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "dinero",
+          "gloss": {
+            "fa": "پول",
+            "en": "money"
+          }
+        },
+        {
+          "surface": "del",
+          "gloss": {
+            "fa": "ازِ؛ ترکیب de و el",
+            "en": "of the; de + el"
+          }
+        },
+        {
+          "surface": "billete.",
+          "gloss": {
+            "fa": "بلیت",
+            "en": "ticket"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "driver",
+      "text": "Gracias, ya hemos llegado al centro; baje cuando el vehículo esté detenido y sea seguro.",
+      "translation": {
+        "fa": "ممنون؛ اکنون به مرکز رسیده‌ایم؛ وقتی وسیله ایستاد و امن بود پیاده شوید.",
+        "en": "Thank you; we have now reached the center; get off when the vehicle is stopped and it is safe."
+      },
+      "tokens": [
+        {
+          "surface": "Gracias,",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        },
+        {
+          "surface": "ya",
+          "gloss": {
+            "fa": "قبلاً؛ تاکنون",
+            "en": "already"
+          }
+        },
+        {
+          "surface": "hemos",
+          "gloss": {
+            "fa": "فعل کمکی گذشتهٔ نقلی، اول‌شخص جمع",
+            "en": "have; first-person plural perfect auxiliary"
+          }
+        },
+        {
+          "surface": "llegado",
+          "gloss": {
+            "fa": "رسیده",
+            "en": "arrived; participle"
+          }
+        },
+        {
+          "surface": "al",
+          "gloss": {
+            "fa": "به؛ ترکیب a و el",
+            "en": "to the; a + el"
+          }
+        },
+        {
+          "surface": "centro;",
+          "gloss": {
+            "fa": "مرکز",
+            "en": "center"
+          }
+        },
+        {
+          "surface": "baje",
+          "gloss": {
+            "fa": "پیاده شوید؛ امر رسمی",
+            "en": "get off; formal command"
+          }
+        },
+        {
+          "surface": "cuando",
+          "gloss": {
+            "fa": "وقتی",
+            "en": "when"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "vehículo",
+          "gloss": {
+            "fa": "وسیلهٔ نقلیه",
+            "en": "vehicle"
+          }
+        },
+        {
+          "surface": "esté",
+          "gloss": {
+            "fa": "باشد؛ التزامی estar",
+            "en": "is; subjunctive estar"
+          }
+        },
+        {
+          "surface": "detenido",
+          "gloss": {
+            "fa": "متوقف؛ مذکر",
+            "en": "stopped; masculine"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "sea",
+          "gloss": {
+            "fa": "باشد؛ التزامی سوم‌شخص",
+            "en": "it is; third-person subjunctive"
+          }
+        },
+        {
+          "surface": "seguro.",
+          "gloss": {
+            "fa": "ایمن",
+            "en": "safe"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "un",
+        "pronunciation": {
+          "faReading": "اون",
+          "ipa": "/ˈun/"
+        },
+        "meaning": {
+          "fa": "یک، مذکر",
+          "en": "a; one, masculine"
+        },
+        "example": {
+          "text": "Un billete al centro de la ciudad, por favor.",
+          "translation": {
+            "fa": "یک بلیت تا مرکز شهر لطفاً.",
+            "en": "One ticket to the city center, please."
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "billete",
+        "pronunciation": {
+          "faReading": "بیییِتِ",
+          "ipa": "/bijjˈete/"
+        },
+        "meaning": {
+          "fa": "بلیت",
+          "en": "ticket"
+        },
+        "example": {
+          "text": "Un billete al centro de la ciudad, por favor.",
+          "translation": {
+            "fa": "یک بلیت تا مرکز شهر لطفاً.",
+            "en": "One ticket to the city center, please."
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "al",
+        "pronunciation": {
+          "faReading": "اَل",
+          "ipa": "/ˈal/"
+        },
+        "meaning": {
+          "fa": "به؛ ترکیب a و el",
+          "en": "to the; a + el"
+        },
+        "example": {
+          "text": "Un billete al centro de la ciudad, por favor.",
+          "translation": {
+            "fa": "یک بلیت تا مرکز شهر لطفاً.",
+            "en": "One ticket to the city center, please."
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "centro",
+        "pronunciation": {
+          "faReading": "سِنترُ",
+          "ipa": "/sˈentɾo/"
+        },
+        "meaning": {
+          "fa": "مرکز",
+          "en": "center"
+        },
+        "example": {
+          "text": "Un billete al centro de la ciudad, por favor.",
+          "translation": {
+            "fa": "یک بلیت تا مرکز شهر لطفاً.",
+            "en": "One ticket to the city center, please."
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "de",
+        "pronunciation": {
+          "faReading": "دِ",
+          "ipa": "/dˈe/"
+        },
+        "meaning": {
+          "fa": "از؛ متعلق به",
+          "en": "from; of"
+        },
+        "example": {
+          "text": "Un billete al centro de la ciudad, por favor.",
+          "translation": {
+            "fa": "یک بلیت تا مرکز شهر لطفاً.",
+            "en": "One ticket to the city center, please."
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "la",
+        "pronunciation": {
+          "faReading": "لا",
+          "ipa": "/lˈa/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مؤنث مفرد",
+          "en": "the, feminine singular"
+        },
+        "example": {
+          "text": "Un billete al centro de la ciudad, por favor.",
+          "translation": {
+            "fa": "یک بلیت تا مرکز شهر لطفاً.",
+            "en": "One ticket to the city center, please."
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "ciudad",
+        "pronunciation": {
+          "faReading": "سیوداد",
+          "ipa": "/sjudˈad/"
+        },
+        "meaning": {
+          "fa": "شهر",
+          "en": "city"
+        },
+        "example": {
+          "text": "Un billete al centro de la ciudad, por favor.",
+          "translation": {
+            "fa": "یک بلیت تا مرکز شهر لطفاً.",
+            "en": "One ticket to the city center, please."
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "por",
+        "pronunciation": {
+          "faReading": "پُر",
+          "ipa": "/pˈoɾ/"
+        },
+        "meaning": {
+          "fa": "برای؛ به‌خاطر",
+          "en": "for; because of"
+        },
+        "example": {
+          "text": "Un billete al centro de la ciudad, por favor.",
+          "translation": {
+            "fa": "یک بلیت تا مرکز شهر لطفاً.",
+            "en": "One ticket to the city center, please."
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "favor",
+        "pronunciation": {
+          "faReading": "فابُر",
+          "ipa": "/fabˈoɾ/"
+        },
+        "meaning": {
+          "fa": "لطف؛ در por favor: لطفاً",
+          "en": "favor; in por favor: please"
+        },
+        "example": {
+          "text": "Un billete al centro de la ciudad, por favor.",
+          "translation": {
+            "fa": "یک بلیت تا مرکز شهر لطفاً.",
+            "en": "One ticket to the city center, please."
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "cuesta",
+        "pronunciation": {
+          "faReading": "کوِستا",
+          "ipa": "/kwˈesta/"
+        },
+        "meaning": {
+          "fa": "هزینه دارد",
+          "en": "costs"
+        },
+        "example": {
+          "text": "Cuesta una unidad en este ejemplo, puede subir cuando sea seguro.",
+          "translation": {
+            "fa": "در این مثال یک واحد است؛ وقتی امن بود می‌توانید سوار شوید.",
+            "en": "It costs one unit in this example; you can board when it is safe."
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "una",
+        "pronunciation": {
+          "faReading": "اونا",
+          "ipa": "/ˈuna/"
+        },
+        "meaning": {
+          "fa": "یک، مؤنث",
+          "en": "a; one, feminine"
+        },
+        "example": {
+          "text": "Cuesta una unidad en este ejemplo, puede subir cuando sea seguro.",
+          "translation": {
+            "fa": "در این مثال یک واحد است؛ وقتی امن بود می‌توانید سوار شوید.",
+            "en": "It costs one unit in this example; you can board when it is safe."
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "unidad",
+        "pronunciation": {
+          "faReading": "اونیداد",
+          "ipa": "/ˌunidˈad/"
+        },
+        "meaning": {
+          "fa": "واحد تمرینی قیمت",
+          "en": "illustrative price unit"
+        },
+        "example": {
+          "text": "Cuesta una unidad en este ejemplo, puede subir cuando sea seguro.",
+          "translation": {
+            "fa": "در این مثال یک واحد است؛ وقتی امن بود می‌توانید سوار شوید.",
+            "en": "It costs one unit in this example; you can board when it is safe."
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "en",
+        "pronunciation": {
+          "faReading": "اِن",
+          "ipa": "/ˈen/"
+        },
+        "meaning": {
+          "fa": "در",
+          "en": "in"
+        },
+        "example": {
+          "text": "Cuesta una unidad en este ejemplo, puede subir cuando sea seguro.",
+          "translation": {
+            "fa": "در این مثال یک واحد است؛ وقتی امن بود می‌توانید سوار شوید.",
+            "en": "It costs one unit in this example; you can board when it is safe."
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "este",
+        "pronunciation": {
+          "faReading": "اِستِ",
+          "ipa": "/ˈeste/"
+        },
+        "meaning": {
+          "fa": "این، مذکر",
+          "en": "this, masculine"
+        },
+        "example": {
+          "text": "Cuesta una unidad en este ejemplo, puede subir cuando sea seguro.",
+          "translation": {
+            "fa": "در این مثال یک واحد است؛ وقتی امن بود می‌توانید سوار شوید.",
+            "en": "It costs one unit in this example; you can board when it is safe."
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "ejemplo",
+        "pronunciation": {
+          "faReading": "اِخِمپلُ",
+          "ipa": "/exˈemplo/"
+        },
+        "meaning": {
+          "fa": "مثال",
+          "en": "example"
+        },
+        "example": {
+          "text": "Cuesta una unidad en este ejemplo, puede subir cuando sea seguro.",
+          "translation": {
+            "fa": "در این مثال یک واحد است؛ وقتی امن بود می‌توانید سوار شوید.",
+            "en": "It costs one unit in this example; you can board when it is safe."
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "puede",
+        "pronunciation": {
+          "faReading": "پوِدِ",
+          "ipa": "/pwˈede/"
+        },
+        "meaning": {
+          "fa": "می‌توانید؛ می‌تواند",
+          "en": "can, formal you; can"
+        },
+        "example": {
+          "text": "Cuesta una unidad en este ejemplo, puede subir cuando sea seguro.",
+          "translation": {
+            "fa": "در این مثال یک واحد است؛ وقتی امن بود می‌توانید سوار شوید.",
+            "en": "It costs one unit in this example; you can board when it is safe."
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "subir",
+        "pronunciation": {
+          "faReading": "سوبیر",
+          "ipa": "/subˈiɾ/"
+        },
+        "meaning": {
+          "fa": "سوارشدن",
+          "en": "to board"
+        },
+        "example": {
+          "text": "Cuesta una unidad en este ejemplo, puede subir cuando sea seguro.",
+          "translation": {
+            "fa": "در این مثال یک واحد است؛ وقتی امن بود می‌توانید سوار شوید.",
+            "en": "It costs one unit in this example; you can board when it is safe."
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "cuando",
+        "pronunciation": {
+          "faReading": "کواندُ",
+          "ipa": "/kwˈando/"
+        },
+        "meaning": {
+          "fa": "وقتی",
+          "en": "when"
+        },
+        "example": {
+          "text": "Cuesta una unidad en este ejemplo, puede subir cuando sea seguro.",
+          "translation": {
+            "fa": "در این مثال یک واحد است؛ وقتی امن بود می‌توانید سوار شوید.",
+            "en": "It costs one unit in this example; you can board when it is safe."
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "sea",
+        "pronunciation": {
+          "faReading": "سِا",
+          "ipa": "/sˈea/"
+        },
+        "meaning": {
+          "fa": "باشد؛ التزامی ser",
+          "en": "is; subjunctive of ser"
+        },
+        "example": {
+          "text": "Cuesta una unidad en este ejemplo, puede subir cuando sea seguro.",
+          "translation": {
+            "fa": "در این مثال یک واحد است؛ وقتی امن بود می‌توانید سوار شوید.",
+            "en": "It costs one unit in this example; you can board when it is safe."
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "seguro",
+        "pronunciation": {
+          "faReading": "سِگورُ",
+          "ipa": "/seɡˈuɾo/"
+        },
+        "meaning": {
+          "fa": "ایمن",
+          "en": "safe"
+        },
+        "example": {
+          "text": "Cuesta una unidad en este ejemplo, puede subir cuando sea seguro.",
+          "translation": {
+            "fa": "در این مثال یک واحد است؛ وقتی امن بود می‌توانید سوار شوید.",
+            "en": "It costs one unit in this example; you can board when it is safe."
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "gracias",
+        "pronunciation": {
+          "faReading": "گراسیاس",
+          "ipa": "/ɡɾˈasjas/"
+        },
+        "meaning": {
+          "fa": "ممنون",
+          "en": "thanks"
+        },
+        "example": {
+          "text": "Gracias, ¿cuánto suele durar el viaje?",
+          "translation": {
+            "fa": "ممنون؛ مسیر معمولاً چقدر طول می‌کشد؟",
+            "en": "Thank you; how long does the trip usually take?"
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "cuánto",
+        "pronunciation": {
+          "faReading": "کوانتُ",
+          "ipa": "/kwˈanto/"
+        },
+        "meaning": {
+          "fa": "چقدر",
+          "en": "how much; how long"
+        },
+        "example": {
+          "text": "Gracias, ¿cuánto suele durar el viaje?",
+          "translation": {
+            "fa": "ممنون؛ مسیر معمولاً چقدر طول می‌کشد؟",
+            "en": "Thank you; how long does the trip usually take?"
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "suele",
+        "pronunciation": {
+          "faReading": "سوِلِ",
+          "ipa": "/swˈele/"
+        },
+        "meaning": {
+          "fa": "معمولاً است یا انجام می‌دهد",
+          "en": "usually is or does"
+        },
+        "example": {
+          "text": "Gracias, ¿cuánto suele durar el viaje?",
+          "translation": {
+            "fa": "ممنون؛ مسیر معمولاً چقدر طول می‌کشد؟",
+            "en": "Thank you; how long does the trip usually take?"
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "durar",
+        "pronunciation": {
+          "faReading": "دورار",
+          "ipa": "/duɾˈaɾ/"
+        },
+        "meaning": {
+          "fa": "طول‌کشیدن",
+          "en": "to last"
+        },
+        "example": {
+          "text": "Gracias, ¿cuánto suele durar el viaje?",
+          "translation": {
+            "fa": "ممنون؛ مسیر معمولاً چقدر طول می‌کشد؟",
+            "en": "Thank you; how long does the trip usually take?"
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "el",
+        "pronunciation": {
+          "faReading": "اِل",
+          "ipa": "/ˈel/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مذکر مفرد",
+          "en": "the, masculine singular"
+        },
+        "example": {
+          "text": "Gracias, ¿cuánto suele durar el viaje?",
+          "translation": {
+            "fa": "ممنون؛ مسیر معمولاً چقدر طول می‌کشد؟",
+            "en": "Thank you; how long does the trip usually take?"
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "viaje",
+        "pronunciation": {
+          "faReading": "بیاخِ",
+          "ipa": "/bjˈaxe/"
+        },
+        "meaning": {
+          "fa": "سفر",
+          "en": "journey"
+        },
+        "example": {
+          "text": "Gracias, ¿cuánto suele durar el viaje?",
+          "translation": {
+            "fa": "ممنون؛ مسیر معمولاً چقدر طول می‌کشد؟",
+            "en": "Thank you; how long does the trip usually take?"
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "unos",
+        "pronunciation": {
+          "faReading": "اونُس",
+          "ipa": "/ˈunos/"
+        },
+        "meaning": {
+          "fa": "حدود؛ با عدد مذکر",
+          "en": "about; with masculine number"
+        },
+        "example": {
+          "text": "Unos veinte minutos, según el tráfico; es una estimación.",
+          "translation": {
+            "fa": "حدود بیست دقیقه، بسته به ترافیک؛ برآورد است.",
+            "en": "About twenty minutes, depending on traffic; it is an estimate."
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "veinte",
+        "pronunciation": {
+          "faReading": "بِینتِ",
+          "ipa": "/bˈeinte/"
+        },
+        "meaning": {
+          "fa": "بیست",
+          "en": "twenty"
+        },
+        "example": {
+          "text": "Unos veinte minutos, según el tráfico; es una estimación.",
+          "translation": {
+            "fa": "حدود بیست دقیقه، بسته به ترافیک؛ برآورد است.",
+            "en": "About twenty minutes, depending on traffic; it is an estimate."
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "minutos",
+        "pronunciation": {
+          "faReading": "مینوتُس",
+          "ipa": "/minˈutos/"
+        },
+        "meaning": {
+          "fa": "دقیقه‌ها؛ دقیقه",
+          "en": "minutes"
+        },
+        "example": {
+          "text": "Unos veinte minutos, según el tráfico; es una estimación.",
+          "translation": {
+            "fa": "حدود بیست دقیقه، بسته به ترافیک؛ برآورد است.",
+            "en": "About twenty minutes, depending on traffic; it is an estimate."
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "según",
+        "pronunciation": {
+          "faReading": "سِگون",
+          "ipa": "/seɡˈun/"
+        },
+        "meaning": {
+          "fa": "مطابق با",
+          "en": "according to"
+        },
+        "example": {
+          "text": "Unos veinte minutos, según el tráfico; es una estimación.",
+          "translation": {
+            "fa": "حدود بیست دقیقه، بسته به ترافیک؛ برآورد است.",
+            "en": "About twenty minutes, depending on traffic; it is an estimate."
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "tráfico",
+        "pronunciation": {
+          "faReading": "ترافیکُ",
+          "ipa": "/tɾˈafiko/"
+        },
+        "meaning": {
+          "fa": "ترافیک",
+          "en": "traffic"
+        },
+        "example": {
+          "text": "Unos veinte minutos, según el tráfico; es una estimación.",
+          "translation": {
+            "fa": "حدود بیست دقیقه، بسته به ترافیک؛ برآورد است.",
+            "en": "About twenty minutes, depending on traffic; it is an estimate."
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "es",
+        "pronunciation": {
+          "faReading": "اِس",
+          "ipa": "/ˈes/"
+        },
+        "meaning": {
+          "fa": "است",
+          "en": "is"
+        },
+        "example": {
+          "text": "Unos veinte minutos, según el tráfico; es una estimación.",
+          "translation": {
+            "fa": "حدود بیست دقیقه، بسته به ترافیک؛ برآورد است.",
+            "en": "About twenty minutes, depending on traffic; it is an estimate."
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "estimación",
+        "pronunciation": {
+          "faReading": "اِستیماسیُن",
+          "ipa": "/ˌestimasjˈon/"
+        },
+        "meaning": {
+          "fa": "برآورد",
+          "en": "estimate"
+        },
+        "example": {
+          "text": "Unos veinte minutos, según el tráfico; es una estimación.",
+          "translation": {
+            "fa": "حدود بیست دقیقه، بسته به ترافیک؛ برآورد است.",
+            "en": "About twenty minutes, depending on traffic; it is an estimate."
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "esta",
+        "pronunciation": {
+          "faReading": "اِستا",
+          "ipa": "/ˈesta/"
+        },
+        "meaning": {
+          "fa": "این، مؤنث",
+          "en": "this, feminine"
+        },
+        "example": {
+          "text": "¿Esta ruta va directamente al centro?",
+          "translation": {
+            "fa": "این مسیر مستقیم به مرکز می‌رود؟",
+            "en": "Does this route go directly to the center?"
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "ruta",
+        "pronunciation": {
+          "faReading": "روتا",
+          "ipa": "/rˈuta/"
+        },
+        "meaning": {
+          "fa": "مسیر",
+          "en": "route"
+        },
+        "example": {
+          "text": "¿Esta ruta va directamente al centro?",
+          "translation": {
+            "fa": "این مسیر مستقیم به مرکز می‌رود؟",
+            "en": "Does this route go directly to the center?"
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "va",
+        "pronunciation": {
+          "faReading": "با",
+          "ipa": "/bˈa/"
+        },
+        "meaning": {
+          "fa": "می‌رود",
+          "en": "goes"
+        },
+        "example": {
+          "text": "¿Esta ruta va directamente al centro?",
+          "translation": {
+            "fa": "این مسیر مستقیم به مرکز می‌رود؟",
+            "en": "Does this route go directly to the center?"
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "directamente",
+        "pronunciation": {
+          "faReading": "دیرِکتامِنتِ",
+          "ipa": "/diɾˈektamˈente/"
+        },
+        "meaning": {
+          "fa": "مستقیم",
+          "en": "directly"
+        },
+        "example": {
+          "text": "¿Esta ruta va directamente al centro?",
+          "translation": {
+            "fa": "این مسیر مستقیم به مرکز می‌رود؟",
+            "en": "Does this route go directly to the center?"
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "sí",
+        "pronunciation": {
+          "faReading": "سی",
+          "ipa": "/sˈi/"
+        },
+        "meaning": {
+          "fa": "بله",
+          "en": "yes"
+        },
+        "example": {
+          "text": "Sí, va al centro, pero no puedo asegurar que sea la más rápida hoy.",
+          "translation": {
+            "fa": "بله؛ به مرکز می‌رود، ولی تضمین نمی‌کنم امروز سریع‌ترین باشد.",
+            "en": "Yes; it goes to the center, but I cannot guarantee it is the fastest today."
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "pero",
+        "pronunciation": {
+          "faReading": "پِرُ",
+          "ipa": "/pˈeɾo/"
+        },
+        "meaning": {
+          "fa": "اما",
+          "en": "but"
+        },
+        "example": {
+          "text": "Sí, va al centro, pero no puedo asegurar que sea la más rápida hoy.",
+          "translation": {
+            "fa": "بله؛ به مرکز می‌رود، ولی تضمین نمی‌کنم امروز سریع‌ترین باشد.",
+            "en": "Yes; it goes to the center, but I cannot guarantee it is the fastest today."
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "no",
+        "pronunciation": {
+          "faReading": "نُ",
+          "ipa": "/nˈo/"
+        },
+        "meaning": {
+          "fa": "نه؛ منفی‌ساز",
+          "en": "no; not"
+        },
+        "example": {
+          "text": "Sí, va al centro, pero no puedo asegurar que sea la más rápida hoy.",
+          "translation": {
+            "fa": "بله؛ به مرکز می‌رود، ولی تضمین نمی‌کنم امروز سریع‌ترین باشد.",
+            "en": "Yes; it goes to the center, but I cannot guarantee it is the fastest today."
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "puedo",
+        "pronunciation": {
+          "faReading": "پوِدُ",
+          "ipa": "/pwˈedo/"
+        },
+        "meaning": {
+          "fa": "می‌توانم",
+          "en": "I can"
+        },
+        "example": {
+          "text": "Sí, va al centro, pero no puedo asegurar que sea la más rápida hoy.",
+          "translation": {
+            "fa": "بله؛ به مرکز می‌رود، ولی تضمین نمی‌کنم امروز سریع‌ترین باشد.",
+            "en": "Yes; it goes to the center, but I cannot guarantee it is the fastest today."
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "asegurar",
+        "pronunciation": {
+          "faReading": "اَسِگورار",
+          "ipa": "/ˌaseɡuɾˈaɾ/"
+        },
+        "meaning": {
+          "fa": "تضمین‌کردن",
+          "en": "to assure; to guarantee"
+        },
+        "example": {
+          "text": "Sí, va al centro, pero no puedo asegurar que sea la más rápida hoy.",
+          "translation": {
+            "fa": "بله؛ به مرکز می‌رود، ولی تضمین نمی‌کنم امروز سریع‌ترین باشد.",
+            "en": "Yes; it goes to the center, but I cannot guarantee it is the fastest today."
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "que",
+        "pronunciation": {
+          "faReading": "کِ",
+          "ipa": "/kˈe/"
+        },
+        "meaning": {
+          "fa": "که؛ پیوند یا ضمیر موصولی",
+          "en": "that; conjunction or relative pronoun"
+        },
+        "example": {
+          "text": "Sí, va al centro, pero no puedo asegurar que sea la más rápida hoy.",
+          "translation": {
+            "fa": "بله؛ به مرکز می‌رود، ولی تضمین نمی‌کنم امروز سریع‌ترین باشد.",
+            "en": "Yes; it goes to the center, but I cannot guarantee it is the fastest today."
+          }
+        }
+      },
+      {
+        "id": "w044",
+        "text": "más",
+        "pronunciation": {
+          "faReading": "ماس",
+          "ipa": "/mˈas/"
+        },
+        "meaning": {
+          "fa": "بیشتر",
+          "en": "more"
+        },
+        "example": {
+          "text": "Sí, va al centro, pero no puedo asegurar que sea la más rápida hoy.",
+          "translation": {
+            "fa": "بله؛ به مرکز می‌رود، ولی تضمین نمی‌کنم امروز سریع‌ترین باشد.",
+            "en": "Yes; it goes to the center, but I cannot guarantee it is the fastest today."
+          }
+        }
+      },
+      {
+        "id": "w045",
+        "text": "rápida",
+        "pronunciation": {
+          "faReading": "راپیدا",
+          "ipa": "/rˈapida/"
+        },
+        "meaning": {
+          "fa": "سریع؛ مؤنث",
+          "en": "fast; feminine"
+        },
+        "example": {
+          "text": "Sí, va al centro, pero no puedo asegurar que sea la más rápida hoy.",
+          "translation": {
+            "fa": "بله؛ به مرکز می‌رود، ولی تضمین نمی‌کنم امروز سریع‌ترین باشد.",
+            "en": "Yes; it goes to the center, but I cannot guarantee it is the fastest today."
+          }
+        }
+      },
+      {
+        "id": "w046",
+        "text": "hoy",
+        "pronunciation": {
+          "faReading": "اُی",
+          "ipa": "/ˈoi/"
+        },
+        "meaning": {
+          "fa": "امروز",
+          "en": "today"
+        },
+        "example": {
+          "text": "Sí, va al centro, pero no puedo asegurar que sea la más rápida hoy.",
+          "translation": {
+            "fa": "بله؛ به مرکز می‌رود، ولی تضمین نمی‌کنم امروز سریع‌ترین باشد.",
+            "en": "Yes; it goes to the center, but I cannot guarantee it is the fastest today."
+          }
+        }
+      },
+      {
+        "id": "w047",
+        "text": "tengo",
+        "pronunciation": {
+          "faReading": "تِنگُ",
+          "ipa": "/tˈeŋɡo/"
+        },
+        "meaning": {
+          "fa": "دارم",
+          "en": "I have"
+        },
+        "example": {
+          "text": "Tengo una reunión en media hora, me preocupa llegar tarde.",
+          "translation": {
+            "fa": "نیم ساعت دیگر جلسه دارم؛ نگران دیررسیدن هستم.",
+            "en": "I have a meeting in half an hour; I am worried about being late."
+          }
+        }
+      },
+      {
+        "id": "w048",
+        "text": "reunión",
+        "pronunciation": {
+          "faReading": "رِونیُن",
+          "ipa": "/reunjˈon/"
+        },
+        "meaning": {
+          "fa": "جلسه",
+          "en": "meeting"
+        },
+        "example": {
+          "text": "Tengo una reunión en media hora, me preocupa llegar tarde.",
+          "translation": {
+            "fa": "نیم ساعت دیگر جلسه دارم؛ نگران دیررسیدن هستم.",
+            "en": "I have a meeting in half an hour; I am worried about being late."
+          }
+        }
+      },
+      {
+        "id": "w049",
+        "text": "media",
+        "pronunciation": {
+          "faReading": "مِدیا",
+          "ipa": "/mˈedja/"
+        },
+        "meaning": {
+          "fa": "نیم؛ مؤنث",
+          "en": "half"
+        },
+        "example": {
+          "text": "Tengo una reunión en media hora, me preocupa llegar tarde.",
+          "translation": {
+            "fa": "نیم ساعت دیگر جلسه دارم؛ نگران دیررسیدن هستم.",
+            "en": "I have a meeting in half an hour; I am worried about being late."
+          }
+        }
+      },
+      {
+        "id": "w050",
+        "text": "hora",
+        "pronunciation": {
+          "faReading": "اُرا",
+          "ipa": "/ˈoɾa/"
+        },
+        "meaning": {
+          "fa": "ساعت؛ زمان",
+          "en": "time; hour"
+        },
+        "example": {
+          "text": "Tengo una reunión en media hora, me preocupa llegar tarde.",
+          "translation": {
+            "fa": "نیم ساعت دیگر جلسه دارم؛ نگران دیررسیدن هستم.",
+            "en": "I have a meeting in half an hour; I am worried about being late."
+          }
+        }
+      },
+      {
+        "id": "w051",
+        "text": "me",
+        "pronunciation": {
+          "faReading": "مِ",
+          "ipa": "/mˈe/"
+        },
+        "meaning": {
+          "fa": "من را؛ به من؛ ضمیر بازتابی اول‌شخص",
+          "en": "me; to me; first-person reflexive"
+        },
+        "example": {
+          "text": "Tengo una reunión en media hora, me preocupa llegar tarde.",
+          "translation": {
+            "fa": "نیم ساعت دیگر جلسه دارم؛ نگران دیررسیدن هستم.",
+            "en": "I have a meeting in half an hour; I am worried about being late."
+          }
+        }
+      },
+      {
+        "id": "w052",
+        "text": "preocupa",
+        "pronunciation": {
+          "faReading": "پرُِکوپا",
+          "ipa": "/pɾˌeokˈupa/"
+        },
+        "meaning": {
+          "fa": "نگران می‌کند",
+          "en": "worries"
+        },
+        "example": {
+          "text": "Tengo una reunión en media hora, me preocupa llegar tarde.",
+          "translation": {
+            "fa": "نیم ساعت دیگر جلسه دارم؛ نگران دیررسیدن هستم.",
+            "en": "I have a meeting in half an hour; I am worried about being late."
+          }
+        }
+      },
+      {
+        "id": "w053",
+        "text": "llegar",
+        "pronunciation": {
+          "faReading": "یِگار",
+          "ipa": "/ʝeɡˈaɾ/"
+        },
+        "meaning": {
+          "fa": "رسیدن",
+          "en": "to arrive"
+        },
+        "example": {
+          "text": "Tengo una reunión en media hora, me preocupa llegar tarde.",
+          "translation": {
+            "fa": "نیم ساعت دیگر جلسه دارم؛ نگران دیررسیدن هستم.",
+            "en": "I have a meeting in half an hour; I am worried about being late."
+          }
+        }
+      },
+      {
+        "id": "w054",
+        "text": "tarde",
+        "pronunciation": {
+          "faReading": "تاردِ",
+          "ipa": "/tˈaɾde/"
+        },
+        "meaning": {
+          "fa": "دیر",
+          "en": "late"
+        },
+        "example": {
+          "text": "Tengo una reunión en media hora, me preocupa llegar tarde.",
+          "translation": {
+            "fa": "نیم ساعت دیگر جلسه دارم؛ نگران دیررسیدن هستم.",
+            "en": "I have a meeting in half an hour; I am worried about being late."
+          }
+        }
+      },
+      {
+        "id": "w055",
+        "text": "entiendo",
+        "pronunciation": {
+          "faReading": "اِنتیِندُ",
+          "ipa": "/entjˈendo/"
+        },
+        "meaning": {
+          "fa": "می‌فهمم",
+          "en": "I understand"
+        },
+        "example": {
+          "text": "Entiendo, ahora el tráfico parece ligero, aunque la hora de llegada puede cambiar.",
+          "translation": {
+            "fa": "می‌فهمم؛ الان ترافیک سبک به نظر می‌رسد، هرچند زمان رسیدن ممکن است تغییر کند.",
+            "en": "I understand; traffic looks light now, though arrival time can change."
+          }
+        }
+      },
+      {
+        "id": "w056",
+        "text": "ahora",
+        "pronunciation": {
+          "faReading": "اَُرا",
+          "ipa": "/aˈoɾa/"
+        },
+        "meaning": {
+          "fa": "اکنون",
+          "en": "now"
+        },
+        "example": {
+          "text": "Entiendo, ahora el tráfico parece ligero, aunque la hora de llegada puede cambiar.",
+          "translation": {
+            "fa": "می‌فهمم؛ الان ترافیک سبک به نظر می‌رسد، هرچند زمان رسیدن ممکن است تغییر کند.",
+            "en": "I understand; traffic looks light now, though arrival time can change."
+          }
+        }
+      },
+      {
+        "id": "w057",
+        "text": "parece",
+        "pronunciation": {
+          "faReading": "پارِسِ",
+          "ipa": "/paɾˈese/"
+        },
+        "meaning": {
+          "fa": "به نظر می‌رسد",
+          "en": "seems"
+        },
+        "example": {
+          "text": "Entiendo, ahora el tráfico parece ligero, aunque la hora de llegada puede cambiar.",
+          "translation": {
+            "fa": "می‌فهمم؛ الان ترافیک سبک به نظر می‌رسد، هرچند زمان رسیدن ممکن است تغییر کند.",
+            "en": "I understand; traffic looks light now, though arrival time can change."
+          }
+        }
+      },
+      {
+        "id": "w058",
+        "text": "ligero",
+        "pronunciation": {
+          "faReading": "لیخِرُ",
+          "ipa": "/lixˈeɾo/"
+        },
+        "meaning": {
+          "fa": "سبک؛ دربارهٔ ترافیک",
+          "en": "light; of traffic"
+        },
+        "example": {
+          "text": "Entiendo, ahora el tráfico parece ligero, aunque la hora de llegada puede cambiar.",
+          "translation": {
+            "fa": "می‌فهمم؛ الان ترافیک سبک به نظر می‌رسد، هرچند زمان رسیدن ممکن است تغییر کند.",
+            "en": "I understand; traffic looks light now, though arrival time can change."
+          }
+        }
+      },
+      {
+        "id": "w059",
+        "text": "aunque",
+        "pronunciation": {
+          "faReading": "اَونکِ",
+          "ipa": "/ˈaunke/"
+        },
+        "meaning": {
+          "fa": "اگرچه",
+          "en": "although"
+        },
+        "example": {
+          "text": "Entiendo, ahora el tráfico parece ligero, aunque la hora de llegada puede cambiar.",
+          "translation": {
+            "fa": "می‌فهمم؛ الان ترافیک سبک به نظر می‌رسد، هرچند زمان رسیدن ممکن است تغییر کند.",
+            "en": "I understand; traffic looks light now, though arrival time can change."
+          }
+        }
+      },
+      {
+        "id": "w060",
+        "text": "llegada",
+        "pronunciation": {
+          "faReading": "یِگادا",
+          "ipa": "/ʝeɡˈada/"
+        },
+        "meaning": {
+          "fa": "رسیدن",
+          "en": "arrival"
+        },
+        "example": {
+          "text": "Entiendo, ahora el tráfico parece ligero, aunque la hora de llegada puede cambiar.",
+          "translation": {
+            "fa": "می‌فهمم؛ الان ترافیک سبک به نظر می‌رسد، هرچند زمان رسیدن ممکن است تغییر کند.",
+            "en": "I understand; traffic looks light now, though arrival time can change."
+          }
+        }
+      },
+      {
+        "id": "w061",
+        "text": "cambiar",
+        "pronunciation": {
+          "faReading": "کامبیار",
+          "ipa": "/kambjˈaɾ/"
+        },
+        "meaning": {
+          "fa": "تغییردادن",
+          "en": "to change"
+        },
+        "example": {
+          "text": "Entiendo, ahora el tráfico parece ligero, aunque la hora de llegada puede cambiar.",
+          "translation": {
+            "fa": "می‌فهمم؛ الان ترافیک سبک به نظر می‌رسد، هرچند زمان رسیدن ممکن است تغییر کند.",
+            "en": "I understand; traffic looks light now, though arrival time can change."
+          }
+        }
+      },
+      {
+        "id": "w062",
+        "text": "aquí",
+        "pronunciation": {
+          "faReading": "اَکی",
+          "ipa": "/akˈi/"
+        },
+        "meaning": {
+          "fa": "اینجا",
+          "en": "here"
+        },
+        "example": {
+          "text": "Gracias, aquí tiene el dinero del billete.",
+          "translation": {
+            "fa": "ممنون؛ بفرمایید پول بلیت.",
+            "en": "Thank you; here is the ticket money."
+          }
+        }
+      },
+      {
+        "id": "w063",
+        "text": "tiene",
+        "pronunciation": {
+          "faReading": "تیِنِ",
+          "ipa": "/tjˈene/"
+        },
+        "meaning": {
+          "fa": "دارید؛ دارد",
+          "en": "you have, formal; has"
+        },
+        "example": {
+          "text": "Gracias, aquí tiene el dinero del billete.",
+          "translation": {
+            "fa": "ممنون؛ بفرمایید پول بلیت.",
+            "en": "Thank you; here is the ticket money."
+          }
+        }
+      },
+      {
+        "id": "w064",
+        "text": "dinero",
+        "pronunciation": {
+          "faReading": "دینِرُ",
+          "ipa": "/dinˈeɾo/"
+        },
+        "meaning": {
+          "fa": "پول",
+          "en": "money"
+        },
+        "example": {
+          "text": "Gracias, aquí tiene el dinero del billete.",
+          "translation": {
+            "fa": "ممنون؛ بفرمایید پول بلیت.",
+            "en": "Thank you; here is the ticket money."
+          }
+        }
+      },
+      {
+        "id": "w065",
+        "text": "del",
+        "pronunciation": {
+          "faReading": "دِل",
+          "ipa": "/dˈel/"
+        },
+        "meaning": {
+          "fa": "ازِ؛ ترکیب de و el",
+          "en": "of the; de + el"
+        },
+        "example": {
+          "text": "Gracias, aquí tiene el dinero del billete.",
+          "translation": {
+            "fa": "ممنون؛ بفرمایید پول بلیت.",
+            "en": "Thank you; here is the ticket money."
+          }
+        }
+      },
+      {
+        "id": "w066",
+        "text": "ya",
+        "pronunciation": {
+          "faReading": "یا",
+          "ipa": "/ʝˈa/"
+        },
+        "meaning": {
+          "fa": "قبلاً؛ تاکنون",
+          "en": "already"
+        },
+        "example": {
+          "text": "Gracias, ya hemos llegado al centro; baje cuando el vehículo esté detenido y sea seguro.",
+          "translation": {
+            "fa": "ممنون؛ اکنون به مرکز رسیده‌ایم؛ وقتی وسیله ایستاد و امن بود پیاده شوید.",
+            "en": "Thank you; we have now reached the center; get off when the vehicle is stopped and it is safe."
+          }
+        }
+      },
+      {
+        "id": "w067",
+        "text": "hemos",
+        "pronunciation": {
+          "faReading": "اِمُس",
+          "ipa": "/ˈemos/"
+        },
+        "meaning": {
+          "fa": "فعل کمکی گذشتهٔ نقلی، اول‌شخص جمع",
+          "en": "have; first-person plural perfect auxiliary"
+        },
+        "example": {
+          "text": "Gracias, ya hemos llegado al centro; baje cuando el vehículo esté detenido y sea seguro.",
+          "translation": {
+            "fa": "ممنون؛ اکنون به مرکز رسیده‌ایم؛ وقتی وسیله ایستاد و امن بود پیاده شوید.",
+            "en": "Thank you; we have now reached the center; get off when the vehicle is stopped and it is safe."
+          }
+        }
+      },
+      {
+        "id": "w068",
+        "text": "llegado",
+        "pronunciation": {
+          "faReading": "یِگادُ",
+          "ipa": "/ʝeɡˈado/"
+        },
+        "meaning": {
+          "fa": "رسیده",
+          "en": "arrived; participle"
+        },
+        "example": {
+          "text": "Gracias, ya hemos llegado al centro; baje cuando el vehículo esté detenido y sea seguro.",
+          "translation": {
+            "fa": "ممنون؛ اکنون به مرکز رسیده‌ایم؛ وقتی وسیله ایستاد و امن بود پیاده شوید.",
+            "en": "Thank you; we have now reached the center; get off when the vehicle is stopped and it is safe."
+          }
+        }
+      },
+      {
+        "id": "w069",
+        "text": "baje",
+        "pronunciation": {
+          "faReading": "باخِ",
+          "ipa": "/bˈaxe/"
+        },
+        "meaning": {
+          "fa": "پیاده شوید؛ امر رسمی",
+          "en": "get off; formal command"
+        },
+        "example": {
+          "text": "Gracias, ya hemos llegado al centro; baje cuando el vehículo esté detenido y sea seguro.",
+          "translation": {
+            "fa": "ممنون؛ اکنون به مرکز رسیده‌ایم؛ وقتی وسیله ایستاد و امن بود پیاده شوید.",
+            "en": "Thank you; we have now reached the center; get off when the vehicle is stopped and it is safe."
+          }
+        }
+      },
+      {
+        "id": "w070",
+        "text": "vehículo",
+        "pronunciation": {
+          "faReading": "بِیکولُ",
+          "ipa": "/beˈikulo/"
+        },
+        "meaning": {
+          "fa": "وسیلهٔ نقلیه",
+          "en": "vehicle"
+        },
+        "example": {
+          "text": "Gracias, ya hemos llegado al centro; baje cuando el vehículo esté detenido y sea seguro.",
+          "translation": {
+            "fa": "ممنون؛ اکنون به مرکز رسیده‌ایم؛ وقتی وسیله ایستاد و امن بود پیاده شوید.",
+            "en": "Thank you; we have now reached the center; get off when the vehicle is stopped and it is safe."
+          }
+        }
+      },
+      {
+        "id": "w071",
+        "text": "esté",
+        "pronunciation": {
+          "faReading": "اِستِ",
+          "ipa": "/estˈe/"
+        },
+        "meaning": {
+          "fa": "باشد؛ التزامی estar",
+          "en": "is; subjunctive estar"
+        },
+        "example": {
+          "text": "Gracias, ya hemos llegado al centro; baje cuando el vehículo esté detenido y sea seguro.",
+          "translation": {
+            "fa": "ممنون؛ اکنون به مرکز رسیده‌ایم؛ وقتی وسیله ایستاد و امن بود پیاده شوید.",
+            "en": "Thank you; we have now reached the center; get off when the vehicle is stopped and it is safe."
+          }
+        }
+      },
+      {
+        "id": "w072",
+        "text": "detenido",
+        "pronunciation": {
+          "faReading": "دِتِنیدُ",
+          "ipa": "/dˌetenˈido/"
+        },
+        "meaning": {
+          "fa": "متوقف؛ مذکر",
+          "en": "stopped; masculine"
+        },
+        "example": {
+          "text": "Gracias, ya hemos llegado al centro; baje cuando el vehículo esté detenido y sea seguro.",
+          "translation": {
+            "fa": "ممنون؛ اکنون به مرکز رسیده‌ایم؛ وقتی وسیله ایستاد و امن بود پیاده شوید.",
+            "en": "Thank you; we have now reached the center; get off when the vehicle is stopped and it is safe."
+          }
+        }
+      },
+      {
+        "id": "w073",
+        "text": "y",
+        "pronunciation": {
+          "faReading": "ای",
+          "ipa": "/ˈi/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "and"
+        },
+        "example": {
+          "text": "Gracias, ya hemos llegado al centro; baje cuando el vehículo esté detenido y sea seguro.",
+          "translation": {
+            "fa": "ممنون؛ اکنون به مرکز رسیده‌ایم؛ وقتی وسیله ایستاد و امن بود پیاده شوید.",
+            "en": "Thank you; we have now reached the center; get off when the vehicle is stopped and it is safe."
+          }
+        }
+      },
+      {
+        "id": "w074",
+        "text": "sea",
+        "pronunciation": {
+          "faReading": "سِا",
+          "ipa": "/sˈea/"
+        },
+        "meaning": {
+          "fa": "باشد؛ التزامی سوم‌شخص",
+          "en": "it is; third-person subjunctive"
+        },
+        "example": {
+          "text": "Gracias, ya hemos llegado al centro; baje cuando el vehículo esté detenido y sea seguro.",
+          "translation": {
+            "fa": "ممنون؛ اکنون به مرکز رسیده‌ایم؛ وقتی وسیله ایستاد و امن بود پیاده شوید.",
+            "en": "Thank you; we have now reached the center; get off when the vehicle is stopped and it is safe."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "درخواست بلیت",
+          "en": "Requesting a ticket"
+        },
+        "explanation": {
+          "fa": "al ترکیب a+el و مقصد مرکز شهر است؛ نوع وسیله بیش از متن تعیین نشده.",
+          "en": "Al contracts a+el and names the destination; no extra vehicle type is asserted."
+        },
+        "example": {
+          "text": "Un billete al centro de la ciudad, por favor.",
+          "translation": {
+            "fa": "یک بلیت تا مرکز شهر لطفاً.",
+            "en": "One ticket to the city center, please."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: un billete a + destino — یک بلیت تا مرکز شهر",
+          "en": "Pattern: un billete a + destino — one ticket to the city center"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "درخواست بلیت",
+              "en": "Requesting a ticket"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Un billete al centro de la ciudad"
+                },
+                {
+                  "text": "un billete a + destino"
+                },
+                {
+                  "fa": "یک بلیت تا مرکز شهر",
+                  "en": "one ticket to the city center"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "قیمت مفرد",
+          "en": "A singular price"
+        },
+        "explanation": {
+          "fa": "cuesta با قیمت یک بلیت مفرد می‌آید؛ son una منبع اصلاح شده و واحد تمرینی است.",
+          "en": "Cuesta gives one ticket’s price, correcting source son una; the unit is illustrative."
+        },
+        "example": {
+          "text": "Cuesta una unidad en este ejemplo, puede subir cuando sea seguro.",
+          "translation": {
+            "fa": "در این مثال یک واحد است؛ وقتی امن بود می‌توانید سوار شوید.",
+            "en": "It costs one unit in this example; you can board when it is safe."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: cuesta + cantidad — یک واحد است",
+          "en": "Pattern: cuesta + cantidad — it costs one unit"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "قیمت مفرد",
+              "en": "A singular price"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Cuesta una unidad"
+                },
+                {
+                  "text": "cuesta + cantidad"
+                },
+                {
+                  "fa": "یک واحد است",
+                  "en": "it costs one unit"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "تطابق مقدار تقریبی",
+          "en": "Approximate quantity agreement"
+        },
+        "explanation": {
+          "fa": "unos با minutos مذکر جمع است، نه unas؛ بیست دقیقه برآورد وابسته به ترافیک است.",
+          "en": "Unos agrees with masculine plural minutos, not unas; twenty minutes is a traffic-dependent estimate."
+        },
+        "example": {
+          "text": "Unos veinte minutos, según el tráfico; es una estimación.",
+          "translation": {
+            "fa": "حدود بیست دقیقه، بسته به ترافیک؛ برآورد است.",
+            "en": "About twenty minutes, depending on traffic; it is an estimate."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: unos + número + minutos — حدود بیست دقیقه",
+          "en": "Pattern: unos + número + minutos — about twenty minutes"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "تطابق مقدار تقریبی",
+              "en": "Approximate quantity agreement"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Unos veinte minutos"
+                },
+                {
+                  "text": "unos + número + minutos"
+                },
+                {
+                  "fa": "حدود بیست دقیقه",
+                  "en": "about twenty minutes"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "نبود تضمین سریع‌ترین مسیر",
+          "en": "No fastest-route guarantee"
+        },
+        "explanation": {
+          "fa": "sea التزامی پس از نفی اطمینان است؛ رفتن به مرکز، سریع‌ترین‌بودن را ثابت نمی‌کند.",
+          "en": "Sea is subjunctive after denied certainty; going downtown does not establish fastest travel."
+        },
+        "example": {
+          "text": "Sí, va al centro, pero no puedo asegurar que sea la más rápida hoy.",
+          "translation": {
+            "fa": "بله؛ به مرکز می‌رود، ولی تضمین نمی‌کنم امروز سریع‌ترین باشد.",
+            "en": "Yes; it goes to the center, but I cannot guarantee it is the fastest today."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: no puedo asegurar que + subjuntivo — تضمین نمی‌کنم سریع‌ترین باشد",
+          "en": "Pattern: no puedo asegurar que + subjuntivo — I cannot guarantee it is the fastest"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "نبود تضمین سریع‌ترین مسیر",
+              "en": "No fastest-route guarantee"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "no puedo asegurar que sea la más rápida"
+                },
+                {
+                  "text": "no puedo asegurar que + subjuntivo"
+                },
+                {
+                  "fa": "تضمین نمی‌کنم سریع‌ترین باشد",
+                  "en": "I cannot guarantee it is the fastest"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "فاصلهٔ زمانی تا جلسه",
+          "en": "Time until the meeting"
+        },
+        "explanation": {
+          "fa": "en media hora یعنی نیم ساعت دیگر، نه مدت سفر؛ رسیدن به جلسه هنوز قطعی نیست.",
+          "en": "En media hora means in half an hour, not the journey duration; meeting attendance is not confirmed."
+        },
+        "example": {
+          "text": "Tengo una reunión en media hora, me preocupa llegar tarde.",
+          "translation": {
+            "fa": "نیم ساعت دیگر جلسه دارم؛ نگران دیررسیدن هستم.",
+            "en": "I have a meeting in half an hour; I am worried about being late."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: en + duración — نیم ساعت دیگر",
+          "en": "Pattern: en + duración — in half an hour"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "فاصلهٔ زمانی تا جلسه",
+              "en": "Time until the meeting"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "en media hora"
+                },
+                {
+                  "text": "en + duración"
+                },
+                {
+                  "fa": "نیم ساعت دیگر",
+                  "en": "in half an hour"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g06",
+        "title": {
+          "fa": "رسیدن واقعی در برابر به‌موقع‌بودن",
+          "en": "Arrival versus punctuality"
+        },
+        "explanation": {
+          "fa": "نقلی رسیدن به مرکز را صریح می‌کند؛ زمان واقعی و رسیدن به جلسه گزارش نشده.",
+          "en": "Present perfect explicitly confirms city-center arrival; actual elapsed time and meeting punctuality are not reported."
+        },
+        "example": {
+          "text": "Gracias, ya hemos llegado al centro; baje cuando el vehículo esté detenido y sea seguro.",
+          "translation": {
+            "fa": "ممنون؛ اکنون به مرکز رسیده‌ایم؛ وقتی وسیله ایستاد و امن بود پیاده شوید.",
+            "en": "Thank you; we have now reached the center; get off when the vehicle is stopped and it is safe."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: ya hemos + participio — اکنون به مرکز رسیده‌ایم",
+          "en": "Pattern: ya hemos + participio — we have now reached the center"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "رسیدن واقعی در برابر به‌موقع‌بودن",
+              "en": "Arrival versus punctuality"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "ya hemos llegado al centro"
+                },
+                {
+                  "text": "ya hemos + participio"
+                },
+                {
+                  "fa": "اکنون به مرکز رسیده‌ایم",
+                  "en": "we have now reached the center"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "Un billete al centro de la ciudad",
+        "pronunciation": {
+          "faReading": "اوم بیییِتِ اَل سِنترُ دِ لا سیوداد",
+          "ipa": "/ˈum bijjˈete al sˈentɾo de la sjudˈad/"
+        },
+        "meaning": {
+          "fa": "یک بلیت تا مرکز شهر",
+          "en": "one ticket to the city center"
+        },
+        "context": {
+          "fa": "al ترکیب a+el و مقصد مرکز شهر است؛ نوع وسیله بیش از متن تعیین نشده.",
+          "en": "Al contracts a+el and names the destination; no extra vehicle type is asserted."
+        },
+        "example": {
+          "text": "Un billete al centro de la ciudad, por favor.",
+          "translation": {
+            "fa": "یک بلیت تا مرکز شهر لطفاً.",
+            "en": "One ticket to the city center, please."
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "Cuesta una unidad",
+        "pronunciation": {
+          "faReading": "کوِستا اونا اونیداد",
+          "ipa": "/kwˈesta ˈuna ˌunidˈad/"
+        },
+        "meaning": {
+          "fa": "یک واحد است",
+          "en": "it costs one unit"
+        },
+        "context": {
+          "fa": "cuesta با قیمت یک بلیت مفرد می‌آید؛ son una منبع اصلاح شده و واحد تمرینی است.",
+          "en": "Cuesta gives one ticket’s price, correcting source son una; the unit is illustrative."
+        },
+        "example": {
+          "text": "Cuesta una unidad en este ejemplo, puede subir cuando sea seguro.",
+          "translation": {
+            "fa": "در این مثال یک واحد است؛ وقتی امن بود می‌توانید سوار شوید.",
+            "en": "It costs one unit in this example; you can board when it is safe."
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "Unos veinte minutos",
+        "pronunciation": {
+          "faReading": "اونُس بِینتِ مینوتُس",
+          "ipa": "/ˈunos bˈeinte minˈutos/"
+        },
+        "meaning": {
+          "fa": "حدود بیست دقیقه",
+          "en": "about twenty minutes"
+        },
+        "context": {
+          "fa": "unos با minutos مذکر جمع است، نه unas؛ بیست دقیقه برآورد وابسته به ترافیک است.",
+          "en": "Unos agrees with masculine plural minutos, not unas; twenty minutes is a traffic-dependent estimate."
+        },
+        "example": {
+          "text": "Unos veinte minutos, según el tráfico; es una estimación.",
+          "translation": {
+            "fa": "حدود بیست دقیقه، بسته به ترافیک؛ برآورد است.",
+            "en": "About twenty minutes, depending on traffic; it is an estimate."
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "no puedo asegurar que sea la más rápida",
+        "pronunciation": {
+          "faReading": "نُ پوِدُ اَسِگورار کِ سِا لا ماس راپیدا",
+          "ipa": "/nˈo pwˈedo ˌaseɡuɾˈaɾ ke sˈea la mˈas rˈapida/"
+        },
+        "meaning": {
+          "fa": "تضمین نمی‌کنم سریع‌ترین باشد",
+          "en": "I cannot guarantee it is the fastest"
+        },
+        "context": {
+          "fa": "sea التزامی پس از نفی اطمینان است؛ رفتن به مرکز، سریع‌ترین‌بودن را ثابت نمی‌کند.",
+          "en": "Sea is subjunctive after denied certainty; going downtown does not establish fastest travel."
+        },
+        "example": {
+          "text": "Sí, va al centro, pero no puedo asegurar que sea la más rápida hoy.",
+          "translation": {
+            "fa": "بله؛ به مرکز می‌رود، ولی تضمین نمی‌کنم امروز سریع‌ترین باشد.",
+            "en": "Yes; it goes to the center, but I cannot guarantee it is the fastest today."
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "en media hora",
+        "pronunciation": {
+          "faReading": "اِن مِدیا اُرا",
+          "ipa": "/en mˈedja ˈoɾa/"
+        },
+        "meaning": {
+          "fa": "نیم ساعت دیگر",
+          "en": "in half an hour"
+        },
+        "context": {
+          "fa": "en media hora یعنی نیم ساعت دیگر، نه مدت سفر؛ رسیدن به جلسه هنوز قطعی نیست.",
+          "en": "En media hora means in half an hour, not the journey duration; meeting attendance is not confirmed."
+        },
+        "example": {
+          "text": "Tengo una reunión en media hora, me preocupa llegar tarde.",
+          "translation": {
+            "fa": "نیم ساعت دیگر جلسه دارم؛ نگران دیررسیدن هستم.",
+            "en": "I have a meeting in half an hour; I am worried about being late."
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "ya hemos llegado al centro",
+        "pronunciation": {
+          "faReading": "یا اِمُس یِگادُ اَل سِنترُ",
+          "ipa": "/ʝˈa ˈemos ʝeɡˈado al sˈentɾo/"
+        },
+        "meaning": {
+          "fa": "اکنون به مرکز رسیده‌ایم",
+          "en": "we have now reached the center"
+        },
+        "context": {
+          "fa": "نقلی رسیدن به مرکز را صریح می‌کند؛ زمان واقعی و رسیدن به جلسه گزارش نشده.",
+          "en": "Present perfect explicitly confirms city-center arrival; actual elapsed time and meeting punctuality are not reported."
+        },
+        "example": {
+          "text": "Gracias, ya hemos llegado al centro; baje cuando el vehículo esté detenido y sea seguro.",
+          "translation": {
+            "fa": "ممنون؛ اکنون به مرکز رسیده‌ایم؛ وقتی وسیله ایستاد و امن بود پیاده شوید.",
+            "en": "Thank you; we have now reached the center; get off when the vehicle is stopped and it is safe."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "مقصد مسافر چیست؟",
+          "en": "What is the passenger’s destination?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "دانشگاه",
+              "en": "The university"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "مرکز شهر",
+              "en": "The city center"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "فرودگاه",
+              "en": "The airport"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "al centro de la ciudad مقصد است.",
+          "en": "Al centro de la ciudad names the destination."
+        },
+        "evidenceTurnIds": [
+          "t01"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "قیمت و زمان برآوردی مثال چیست؟",
+          "en": "What are the example price and estimated duration?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "یک واحد و حدود بیست دقیقه",
+              "en": "One unit and about twenty minutes"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "بیست واحد و یک دقیقه",
+              "en": "Twenty units and one minute"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "قیمت واقعی امروز صد واحد",
+              "en": "Today’s live fare is one hundred units"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "cuesta una unidad و unos veinte minutos داده‌های تمرینی‌اند.",
+          "en": "Cuesta una unidad and unos veinte minutos are illustrative details."
+        },
+        "evidenceTurnIds": [
+          "t02",
+          "t04"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "آیا سریع‌ترین مسیر و رسیدن به جلسه تضمین است؟",
+          "en": "Are the fastest route and meeting punctuality guaranteed?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "بله؛ همه‌جا این مسیر سریع‌ترین است",
+              "en": "Yes; this route is fastest everywhere"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "جلسه تمام شده",
+              "en": "The meeting is over"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "نه؛ جلسه نیم ساعت دیگر و ترافیک متغیر است",
+              "en": "No; the meeting is in half an hour and traffic can change"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "no puedo asegurar و puede cambiar رد تضمین‌اند.",
+          "en": "No puedo asegurar and puede cambiar reject certainty."
+        },
+        "evidenceTurnIds": [
+          "t06",
+          "t07",
+          "t08"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "چه چیزی در نوبت نهم ارائه می‌شود؟",
+          "en": "What is offered in turn nine?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "کیف گمشده",
+              "en": "A lost bag"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "پول بلیت",
+              "en": "The ticket money"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "گذرنامه",
+              "en": "A passport"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "aquí tiene el dinero del billete صریح است.",
+          "en": "Aquí tiene el dinero del billete is explicit."
+        },
+        "evidenceTurnIds": [
+          "t09"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "پایان چه چیزی را تأیید می‌کند؟",
+          "en": "What does the ending confirm?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "رسیدن به مرکز، نه زمان واقعی یا به‌موقع‌بودن جلسه",
+              "en": "Arrival at the center, not elapsed time or meeting punctuality"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "حضور در جلسه",
+              "en": "Attendance at the meeting"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "هنوز حرکت نکرده‌اند",
+              "en": "They have not left yet"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "hemos llegado رسیدن را می‌گوید؛ دادهٔ رسیدن به جلسه نداریم.",
+          "en": "Hemos llegado confirms arrival; meeting attendance is not given."
+        },
+        "evidenceTurnIds": [
+          "t10"
+        ]
+      }
+    ]
+  }
+}

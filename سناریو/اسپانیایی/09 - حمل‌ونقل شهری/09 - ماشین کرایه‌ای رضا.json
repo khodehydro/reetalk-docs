@@ -1,0 +1,4244 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "es-t09-s09",
+  "categoryId": "city-transport",
+  "targetLanguage": "es",
+  "locale": "es-419",
+  "level": "B1",
+  "title": {
+    "fa": "ماشین کرایه‌ای رضا",
+    "en": "Reza’s Rental Car"
+  },
+  "objective": {
+    "fa": "گردش با خودروی اجاره‌ای رضا را با بررسی قرارداد و هزینه و زمان و رانندهٔ مجاز برنامه‌ریزی کن.",
+    "en": "Plan an outing in Reza’s rental car while checking contract, costs, timing and authorized drivers."
+  },
+  "speakers": [
+    {
+      "id": "reza",
+      "name": "Reza",
+      "gender": "man"
+    },
+    {
+      "id": "sara",
+      "name": "Sara",
+      "gender": "woman"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "reza",
+      "text": "He alquilado un coche para el fin de semana, ¿te apetece planear una salida?",
+      "translation": {
+        "fa": "برای آخر هفته خودرو اجاره کرده‌ام؛ دوست داری گردشی برنامه‌ریزی کنیم؟",
+        "en": "I have rented a car for the weekend; would you like to plan an outing?"
+      },
+      "tokens": [
+        {
+          "surface": "He",
+          "gloss": {
+            "fa": "فعل کمکی گذشتهٔ نقلی، اول‌شخص مفرد",
+            "en": "have; first-person singular perfect auxiliary"
+          }
+        },
+        {
+          "surface": "alquilado",
+          "gloss": {
+            "fa": "اجاره‌کرده",
+            "en": "rented"
+          }
+        },
+        {
+          "surface": "un",
+          "gloss": {
+            "fa": "یک، مذکر",
+            "en": "a; one, masculine"
+          }
+        },
+        {
+          "surface": "coche",
+          "gloss": {
+            "fa": "ماشین",
+            "en": "car"
+          }
+        },
+        {
+          "surface": "para",
+          "gloss": {
+            "fa": "برای",
+            "en": "for; in order to"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "fin",
+          "gloss": {
+            "fa": "پایان؛ در fin de semana: آخر هفته",
+            "en": "end; in fin de semana: weekend"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "semana,",
+          "gloss": {
+            "fa": "هفته",
+            "en": "week"
+          }
+        },
+        {
+          "surface": "¿te",
+          "gloss": {
+            "fa": "تو را؛ به تو",
+            "en": "you; to you"
+          }
+        },
+        {
+          "surface": "apetece",
+          "gloss": {
+            "fa": "میل داری؛ در te apetece",
+            "en": "would you like; in te apetece"
+          }
+        },
+        {
+          "surface": "planear",
+          "gloss": {
+            "fa": "برنامه‌ریزی‌کردن",
+            "en": "to plan"
+          }
+        },
+        {
+          "surface": "una",
+          "gloss": {
+            "fa": "یک، مؤنث",
+            "en": "a; one, feminine"
+          }
+        },
+        {
+          "surface": "salida?",
+          "gloss": {
+            "fa": "گردش؛ خروج",
+            "en": "outing; departure"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "sara",
+      "text": "Sí, ¿adónde piensas ir y qué condiciones tiene el alquiler?",
+      "translation": {
+        "fa": "بله؛ کجا در نظر داری و اجاره چه شرایطی دارد؟",
+        "en": "Yes; where are you thinking of going, and what are the rental terms?"
+      },
+      "tokens": [
+        {
+          "surface": "Sí,",
+          "gloss": {
+            "fa": "بله",
+            "en": "yes"
+          }
+        },
+        {
+          "surface": "¿adónde",
+          "gloss": {
+            "fa": "به کجا",
+            "en": "where to"
+          }
+        },
+        {
+          "surface": "piensas",
+          "gloss": {
+            "fa": "در نظر داری؛ فکر می‌کنی",
+            "en": "you think; plan"
+          }
+        },
+        {
+          "surface": "ir",
+          "gloss": {
+            "fa": "رفتن",
+            "en": "to go"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "qué",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "condiciones",
+          "gloss": {
+            "fa": "شرایط",
+            "en": "terms; conditions"
+          }
+        },
+        {
+          "surface": "tiene",
+          "gloss": {
+            "fa": "دارید؛ دارد",
+            "en": "you have, formal; has"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "alquiler?",
+          "gloss": {
+            "fa": "اجارهٔ خودرو",
+            "en": "car rental"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "reza",
+      "text": "Me gustaría ir a una zona montañosa, pero primero revisaré el tiempo y el estado de las carreteras.",
+      "translation": {
+        "fa": "دوست دارم به منطقهٔ کوهستانی برویم، ولی اول هوا و وضعیت جاده‌ها را بررسی می‌کنم.",
+        "en": "I would like to go to a mountain area, but will check weather and road conditions first."
+      },
+      "tokens": [
+        {
+          "surface": "Me",
+          "gloss": {
+            "fa": "من را؛ به من؛ ضمیر بازتابی اول‌شخص",
+            "en": "me; to me; first-person reflexive"
+          }
+        },
+        {
+          "surface": "gustaría",
+          "gloss": {
+            "fa": "خوش می‌آمد؛ در me gustaría: دوست دارم",
+            "en": "would be pleasing; in me gustaría: I would like"
+          }
+        },
+        {
+          "surface": "ir",
+          "gloss": {
+            "fa": "رفتن",
+            "en": "to go"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "به؛ نشانگر مفعول شخصی",
+            "en": "to; personal-object marker"
+          }
+        },
+        {
+          "surface": "una",
+          "gloss": {
+            "fa": "یک، مؤنث",
+            "en": "a; one, feminine"
+          }
+        },
+        {
+          "surface": "zona",
+          "gloss": {
+            "fa": "منطقه",
+            "en": "area"
+          }
+        },
+        {
+          "surface": "montañosa,",
+          "gloss": {
+            "fa": "کوهستانی؛ مؤنث",
+            "en": "mountainous; feminine"
+          }
+        },
+        {
+          "surface": "pero",
+          "gloss": {
+            "fa": "اما",
+            "en": "but"
+          }
+        },
+        {
+          "surface": "primero",
+          "gloss": {
+            "fa": "اول؛ نخست",
+            "en": "first"
+          }
+        },
+        {
+          "surface": "revisaré",
+          "gloss": {
+            "fa": "بررسی خواهم کرد",
+            "en": "I will review"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "tiempo",
+          "gloss": {
+            "fa": "هوا",
+            "en": "weather"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "estado",
+          "gloss": {
+            "fa": "وضعیت",
+            "en": "status"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "las",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث جمع",
+            "en": "the, feminine plural"
+          }
+        },
+        {
+          "surface": "carreteras.",
+          "gloss": {
+            "fa": "جاده‌ها",
+            "en": "roads"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "sara",
+      "text": "¿Cuánto podría durar el trayecto?",
+      "translation": {
+        "fa": "مسیر ممکن است چقدر طول بکشد؟",
+        "en": "How long might the journey take?"
+      },
+      "tokens": [
+        {
+          "surface": "¿Cuánto",
+          "gloss": {
+            "fa": "چقدر",
+            "en": "how much; how long"
+          }
+        },
+        {
+          "surface": "podría",
+          "gloss": {
+            "fa": "می‌توانید؛ می‌تواند، مؤدبانه",
+            "en": "could you; could, polite"
+          }
+        },
+        {
+          "surface": "durar",
+          "gloss": {
+            "fa": "طول‌کشیدن",
+            "en": "to last"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "trayecto?",
+          "gloss": {
+            "fa": "مسیر؛ سفر",
+            "en": "journey"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "reza",
+      "text": "Calculo una hora y media, según la ruta y las condiciones; no es una hora de llegada garantizada.",
+      "translation": {
+        "fa": "یک ساعت و نیم برآورد می‌کنم، بسته به مسیر و شرایط؛ زمان رسیدن تضمینی نیست.",
+        "en": "I estimate an hour and a half depending on route and conditions; it is not a guaranteed arrival time."
+      },
+      "tokens": [
+        {
+          "surface": "Calculo",
+          "gloss": {
+            "fa": "برآورد می‌کنم",
+            "en": "I estimate"
+          }
+        },
+        {
+          "surface": "una",
+          "gloss": {
+            "fa": "یک، مؤنث",
+            "en": "a; one, feminine"
+          }
+        },
+        {
+          "surface": "hora",
+          "gloss": {
+            "fa": "ساعت؛ زمان",
+            "en": "time; hour"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "media,",
+          "gloss": {
+            "fa": "نیم؛ مؤنث",
+            "en": "half"
+          }
+        },
+        {
+          "surface": "según",
+          "gloss": {
+            "fa": "مطابق با",
+            "en": "according to"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "ruta",
+          "gloss": {
+            "fa": "مسیر",
+            "en": "route"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "las",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث جمع",
+            "en": "the, feminine plural"
+          }
+        },
+        {
+          "surface": "condiciones;",
+          "gloss": {
+            "fa": "شرایط",
+            "en": "terms; conditions"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "es",
+          "gloss": {
+            "fa": "است",
+            "en": "is"
+          }
+        },
+        {
+          "surface": "una",
+          "gloss": {
+            "fa": "یک، مؤنث",
+            "en": "a; one, feminine"
+          }
+        },
+        {
+          "surface": "hora",
+          "gloss": {
+            "fa": "ساعت؛ زمان",
+            "en": "time; hour"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "llegada",
+          "gloss": {
+            "fa": "رسیدن",
+            "en": "arrival"
+          }
+        },
+        {
+          "surface": "garantizada.",
+          "gloss": {
+            "fa": "تضمین‌شده؛ مؤنث",
+            "en": "guaranteed; feminine"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "sara",
+      "text": "¿Qué debo llevar y qué costes quedan por revisar?",
+      "translation": {
+        "fa": "چه بیاورم و چه هزینه‌هایی مانده بررسی شود؟",
+        "en": "What should I bring, and what costs still need checking?"
+      },
+      "tokens": [
+        {
+          "surface": "¿Qué",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "debo",
+          "gloss": {
+            "fa": "باید؛ اول‌شخص",
+            "en": "I must"
+          }
+        },
+        {
+          "surface": "llevar",
+          "gloss": {
+            "fa": "همراه‌آوردن",
+            "en": "to bring"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "qué",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "costes",
+          "gloss": {
+            "fa": "هزینه‌ها",
+            "en": "costs"
+          }
+        },
+        {
+          "surface": "quedan",
+          "gloss": {
+            "fa": "باقی هستند",
+            "en": "remain"
+          }
+        },
+        {
+          "surface": "por",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "revisar?",
+          "gloss": {
+            "fa": "بررسی‌کردن",
+            "en": "to check"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "reza",
+      "text": "Ven tú y trae agua; revisaremos combustible, peajes, cobertura, franquicia y cualquier límite del contrato, sin suponer que todo está incluido.",
+      "translation": {
+        "fa": "خودت بیا و آب بیاور؛ سوخت و عوارض و پوشش و فرانشیز و محدودیت قرارداد را بررسی می‌کنیم، بدون فرض شامل‌بودن همه‌چیز.",
+        "en": "Come along and bring water; we will check fuel, tolls, coverage, excess and contract limits without assuming everything is included."
+      },
+      "tokens": [
+        {
+          "surface": "Ven",
+          "gloss": {
+            "fa": "بیا؛ امر صمیمی",
+            "en": "come; informal command"
+          }
+        },
+        {
+          "surface": "tú",
+          "gloss": {
+            "fa": "تو؛ ضمیر فاعلی",
+            "en": "you, subject"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "trae",
+          "gloss": {
+            "fa": "بیاور؛ امر صمیمی",
+            "en": "bring; informal command"
+          }
+        },
+        {
+          "surface": "agua;",
+          "gloss": {
+            "fa": "آب",
+            "en": "water"
+          }
+        },
+        {
+          "surface": "revisaremos",
+          "gloss": {
+            "fa": "بررسی خواهیم کرد",
+            "en": "we will review"
+          }
+        },
+        {
+          "surface": "combustible,",
+          "gloss": {
+            "fa": "سوخت",
+            "en": "fuel"
+          }
+        },
+        {
+          "surface": "peajes,",
+          "gloss": {
+            "fa": "عوارض جاده",
+            "en": "tolls"
+          }
+        },
+        {
+          "surface": "cobertura,",
+          "gloss": {
+            "fa": "پوشش بیمه",
+            "en": "coverage"
+          }
+        },
+        {
+          "surface": "franquicia",
+          "gloss": {
+            "fa": "فرانشیز؛ سهم خسارت طبق قرارداد",
+            "en": "excess; deductible under the contract"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "cualquier",
+          "gloss": {
+            "fa": "هر؛ هرگونه",
+            "en": "any"
+          }
+        },
+        {
+          "surface": "límite",
+          "gloss": {
+            "fa": "سقف؛ محدودیت",
+            "en": "limit"
+          }
+        },
+        {
+          "surface": "del",
+          "gloss": {
+            "fa": "ازِ؛ ترکیب de و el",
+            "en": "of the; de + el"
+          }
+        },
+        {
+          "surface": "contrato,",
+          "gloss": {
+            "fa": "قرارداد",
+            "en": "contract"
+          }
+        },
+        {
+          "surface": "sin",
+          "gloss": {
+            "fa": "بدون",
+            "en": "without"
+          }
+        },
+        {
+          "surface": "suponer",
+          "gloss": {
+            "fa": "فرض‌کردن",
+            "en": "to assume"
+          }
+        },
+        {
+          "surface": "que",
+          "gloss": {
+            "fa": "که؛ پیوند یا ضمیر موصولی",
+            "en": "that; conjunction or relative pronoun"
+          }
+        },
+        {
+          "surface": "todo",
+          "gloss": {
+            "fa": "همه‌چیز؛ تمام",
+            "en": "everything; all"
+          }
+        },
+        {
+          "surface": "está",
+          "gloss": {
+            "fa": "هست؛ قرار دارد",
+            "en": "is; is located"
+          }
+        },
+        {
+          "surface": "incluido.",
+          "gloss": {
+            "fa": "شامل؛ حساب‌شده",
+            "en": "included"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "sara",
+      "text": "¿Cuándo hay que devolverlo y quién puede conducir?",
+      "translation": {
+        "fa": "کی باید پس بدهیم و چه کسی اجازهٔ رانندگی دارد؟",
+        "en": "When must it be returned, and who may drive?"
+      },
+      "tokens": [
+        {
+          "surface": "¿Cuándo",
+          "gloss": {
+            "fa": "چه زمانی",
+            "en": "when"
+          }
+        },
+        {
+          "surface": "hay",
+          "gloss": {
+            "fa": "وجود دارد",
+            "en": "there is; there are"
+          }
+        },
+        {
+          "surface": "que",
+          "gloss": {
+            "fa": "که؛ پیوند یا ضمیر موصولی",
+            "en": "that; conjunction or relative pronoun"
+          }
+        },
+        {
+          "surface": "devolverlo",
+          "gloss": {
+            "fa": "بازگرداندن آن؛ خودروی اجاره‌ای",
+            "en": "to return it; the rental car"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "quién",
+          "gloss": {
+            "fa": "چه کسی",
+            "en": "who"
+          }
+        },
+        {
+          "surface": "puede",
+          "gloss": {
+            "fa": "می‌توانید؛ می‌تواند",
+            "en": "can, formal you; can"
+          }
+        },
+        {
+          "surface": "conducir?",
+          "gloss": {
+            "fa": "رانندگی‌کردن",
+            "en": "to drive"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "reza",
+      "text": "La devolución prevista es el domingo por la noche; confirmaré la hora, el lugar y los conductores autorizados en el contrato.",
+      "translation": {
+        "fa": "بازگشت موردنظر یکشنبه شب است؛ ساعت و محل و رانندگان مجاز را در قرارداد تأیید می‌کنم.",
+        "en": "The planned return is Sunday night; I will confirm time, place and authorized drivers in the contract."
+      },
+      "tokens": [
+        {
+          "surface": "La",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "devolución",
+          "gloss": {
+            "fa": "بازگرداندن؛ دربارهٔ خودروی اجاره‌ای",
+            "en": "return; of the rental car"
+          }
+        },
+        {
+          "surface": "prevista",
+          "gloss": {
+            "fa": "برنامه‌ریزی‌شده؛ مؤنث",
+            "en": "planned; feminine"
+          }
+        },
+        {
+          "surface": "es",
+          "gloss": {
+            "fa": "است",
+            "en": "is"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "domingo",
+          "gloss": {
+            "fa": "یکشنبه",
+            "en": "Sunday"
+          }
+        },
+        {
+          "surface": "por",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "noche;",
+          "gloss": {
+            "fa": "شب",
+            "en": "night"
+          }
+        },
+        {
+          "surface": "confirmaré",
+          "gloss": {
+            "fa": "تأیید خواهم کرد",
+            "en": "I will confirm"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "hora,",
+          "gloss": {
+            "fa": "ساعت؛ زمان",
+            "en": "time; hour"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "lugar",
+          "gloss": {
+            "fa": "جا؛ محل",
+            "en": "place"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "los",
+          "gloss": {
+            "fa": "حرف تعریف مذکر جمع",
+            "en": "the; masculine plural"
+          }
+        },
+        {
+          "surface": "conductores",
+          "gloss": {
+            "fa": "رانندگان",
+            "en": "drivers"
+          }
+        },
+        {
+          "surface": "autorizados",
+          "gloss": {
+            "fa": "مجاز؛ مذکر جمع",
+            "en": "authorized; masculine plural"
+          }
+        },
+        {
+          "surface": "en",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "contrato.",
+          "gloss": {
+            "fa": "قرارداد",
+            "en": "contract"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "sara",
+      "text": "Podemos quedar en tu casa a las ocho de la mañana, si antes confirmamos que el plan es viable.",
+      "translation": {
+        "fa": "اگر پیش‌تر عملی‌بودن برنامه را تأیید کنیم، می‌توانیم ساعت هشت صبح خانه‌ات قرار بگذاریم.",
+        "en": "We can meet at your home at eight in the morning if we first confirm the plan is viable."
+      },
+      "tokens": [
+        {
+          "surface": "Podemos",
+          "gloss": {
+            "fa": "می‌توانیم",
+            "en": "we can"
+          }
+        },
+        {
+          "surface": "quedar",
+          "gloss": {
+            "fa": "قرارگذاشتن؛ ملاقات‌کردن",
+            "en": "to arrange to meet"
+          }
+        },
+        {
+          "surface": "en",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "tu",
+          "gloss": {
+            "fa": "تو؛ ملکی",
+            "en": "your, informal"
+          }
+        },
+        {
+          "surface": "casa",
+          "gloss": {
+            "fa": "خانه",
+            "en": "home"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "به؛ نشانگر مفعول شخصی",
+            "en": "to; personal-object marker"
+          }
+        },
+        {
+          "surface": "las",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث جمع",
+            "en": "the, feminine plural"
+          }
+        },
+        {
+          "surface": "ocho",
+          "gloss": {
+            "fa": "هشت",
+            "en": "eight"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "mañana,",
+          "gloss": {
+            "fa": "صبح",
+            "en": "morning"
+          }
+        },
+        {
+          "surface": "si",
+          "gloss": {
+            "fa": "اگر",
+            "en": "if"
+          }
+        },
+        {
+          "surface": "antes",
+          "gloss": {
+            "fa": "پیش؛ قبلاً",
+            "en": "before"
+          }
+        },
+        {
+          "surface": "confirmamos",
+          "gloss": {
+            "fa": "تأیید می‌کنیم",
+            "en": "we confirm"
+          }
+        },
+        {
+          "surface": "que",
+          "gloss": {
+            "fa": "که؛ پیوند یا ضمیر موصولی",
+            "en": "that; conjunction or relative pronoun"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "plan",
+          "gloss": {
+            "fa": "برنامه",
+            "en": "plan"
+          }
+        },
+        {
+          "surface": "es",
+          "gloss": {
+            "fa": "است",
+            "en": "is"
+          }
+        },
+        {
+          "surface": "viable.",
+          "gloss": {
+            "fa": "عملی؛ امکان‌پذیر",
+            "en": "viable"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "speakerId": "reza",
+      "text": "De acuerdo, prepararé la ruta y revisaré el contrato antes de salir, sin usar el teléfono mientras conduzca.",
+      "translation": {
+        "fa": "حتماً؛ پیش از حرکت مسیر و قرارداد را آماده و بررسی می‌کنم، بدون استفاده از تلفن هنگام رانندگی.",
+        "en": "Of course; I will prepare the route and review the contract before leaving, without using the phone while driving."
+      },
+      "tokens": [
+        {
+          "surface": "De",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "acuerdo,",
+          "gloss": {
+            "fa": "توافق؛ در de acuerdo: موافق",
+            "en": "agreement; in de acuerdo: in agreement"
+          }
+        },
+        {
+          "surface": "prepararé",
+          "gloss": {
+            "fa": "آماده خواهم کرد",
+            "en": "I will prepare"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "ruta",
+          "gloss": {
+            "fa": "مسیر",
+            "en": "route"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "revisaré",
+          "gloss": {
+            "fa": "بررسی خواهم کرد",
+            "en": "I will review"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "contrato",
+          "gloss": {
+            "fa": "قرارداد",
+            "en": "contract"
+          }
+        },
+        {
+          "surface": "antes",
+          "gloss": {
+            "fa": "پیش؛ قبلاً",
+            "en": "before"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "salir,",
+          "gloss": {
+            "fa": "بیرون‌رفتن",
+            "en": "to go out"
+          }
+        },
+        {
+          "surface": "sin",
+          "gloss": {
+            "fa": "بدون",
+            "en": "without"
+          }
+        },
+        {
+          "surface": "usar",
+          "gloss": {
+            "fa": "استفاده‌کردن",
+            "en": "to use"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "teléfono",
+          "gloss": {
+            "fa": "تلفن",
+            "en": "phone"
+          }
+        },
+        {
+          "surface": "mientras",
+          "gloss": {
+            "fa": "هنگامی که",
+            "en": "while"
+          }
+        },
+        {
+          "surface": "conduzca.",
+          "gloss": {
+            "fa": "رانندگی کنم؛ التزامی اول‌شخص",
+            "en": "I drive; first-person subjunctive"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "speakerId": "sara",
+      "text": "Gracias, el alquiler está hecho, pero la salida y la devolución aún no han ocurrido.",
+      "translation": {
+        "fa": "ممنون؛ اجاره انجام شده، ولی گردش و بازگرداندن هنوز اتفاق نیفتاده‌اند.",
+        "en": "Thank you; the rental is arranged, but the outing and return have not happened yet."
+      },
+      "tokens": [
+        {
+          "surface": "Gracias,",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "alquiler",
+          "gloss": {
+            "fa": "اجارهٔ خودرو",
+            "en": "car rental"
+          }
+        },
+        {
+          "surface": "está",
+          "gloss": {
+            "fa": "هست؛ قرار دارد",
+            "en": "is; is located"
+          }
+        },
+        {
+          "surface": "hecho,",
+          "gloss": {
+            "fa": "کرده؛ یا در dar por hecho: قطعی فرض‌کردن",
+            "en": "done; or in dar por hecho: assumed"
+          }
+        },
+        {
+          "surface": "pero",
+          "gloss": {
+            "fa": "اما",
+            "en": "but"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "salida",
+          "gloss": {
+            "fa": "گردش؛ خروج",
+            "en": "outing; departure"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "devolución",
+          "gloss": {
+            "fa": "بازگرداندن؛ دربارهٔ خودروی اجاره‌ای",
+            "en": "return; of the rental car"
+          }
+        },
+        {
+          "surface": "aún",
+          "gloss": {
+            "fa": "هنوز",
+            "en": "still"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "han",
+          "gloss": {
+            "fa": "فعل کمکی گذشتهٔ نقلی سوم‌شخص جمع",
+            "en": "have; third-person plural perfect auxiliary"
+          }
+        },
+        {
+          "surface": "ocurrido.",
+          "gloss": {
+            "fa": "رخ‌داده",
+            "en": "happened"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "he",
+        "pronunciation": {
+          "faReading": "اِ",
+          "ipa": "/ˈe/"
+        },
+        "meaning": {
+          "fa": "فعل کمکی گذشتهٔ نقلی، اول‌شخص مفرد",
+          "en": "have; first-person singular perfect auxiliary"
+        },
+        "example": {
+          "text": "He alquilado un coche para el fin de semana, ¿te apetece planear una salida?",
+          "translation": {
+            "fa": "برای آخر هفته خودرو اجاره کرده‌ام؛ دوست داری گردشی برنامه‌ریزی کنیم؟",
+            "en": "I have rented a car for the weekend; would you like to plan an outing?"
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "alquilado",
+        "pronunciation": {
+          "faReading": "اَلکیلادُ",
+          "ipa": "/ˌalkilˈado/"
+        },
+        "meaning": {
+          "fa": "اجاره‌کرده",
+          "en": "rented"
+        },
+        "example": {
+          "text": "He alquilado un coche para el fin de semana, ¿te apetece planear una salida?",
+          "translation": {
+            "fa": "برای آخر هفته خودرو اجاره کرده‌ام؛ دوست داری گردشی برنامه‌ریزی کنیم؟",
+            "en": "I have rented a car for the weekend; would you like to plan an outing?"
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "un",
+        "pronunciation": {
+          "faReading": "اون",
+          "ipa": "/ˈun/"
+        },
+        "meaning": {
+          "fa": "یک، مذکر",
+          "en": "a; one, masculine"
+        },
+        "example": {
+          "text": "He alquilado un coche para el fin de semana, ¿te apetece planear una salida?",
+          "translation": {
+            "fa": "برای آخر هفته خودرو اجاره کرده‌ام؛ دوست داری گردشی برنامه‌ریزی کنیم؟",
+            "en": "I have rented a car for the weekend; would you like to plan an outing?"
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "coche",
+        "pronunciation": {
+          "faReading": "کُچِ",
+          "ipa": "/kˈotʃe/"
+        },
+        "meaning": {
+          "fa": "ماشین",
+          "en": "car"
+        },
+        "example": {
+          "text": "He alquilado un coche para el fin de semana, ¿te apetece planear una salida?",
+          "translation": {
+            "fa": "برای آخر هفته خودرو اجاره کرده‌ام؛ دوست داری گردشی برنامه‌ریزی کنیم؟",
+            "en": "I have rented a car for the weekend; would you like to plan an outing?"
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "para",
+        "pronunciation": {
+          "faReading": "پارا",
+          "ipa": "/pˈaɾa/"
+        },
+        "meaning": {
+          "fa": "برای",
+          "en": "for; in order to"
+        },
+        "example": {
+          "text": "He alquilado un coche para el fin de semana, ¿te apetece planear una salida?",
+          "translation": {
+            "fa": "برای آخر هفته خودرو اجاره کرده‌ام؛ دوست داری گردشی برنامه‌ریزی کنیم؟",
+            "en": "I have rented a car for the weekend; would you like to plan an outing?"
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "el",
+        "pronunciation": {
+          "faReading": "اِل",
+          "ipa": "/ˈel/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مذکر مفرد",
+          "en": "the, masculine singular"
+        },
+        "example": {
+          "text": "He alquilado un coche para el fin de semana, ¿te apetece planear una salida?",
+          "translation": {
+            "fa": "برای آخر هفته خودرو اجاره کرده‌ام؛ دوست داری گردشی برنامه‌ریزی کنیم؟",
+            "en": "I have rented a car for the weekend; would you like to plan an outing?"
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "fin",
+        "pronunciation": {
+          "faReading": "فین",
+          "ipa": "/fˈin/"
+        },
+        "meaning": {
+          "fa": "پایان؛ در fin de semana: آخر هفته",
+          "en": "end; in fin de semana: weekend"
+        },
+        "example": {
+          "text": "He alquilado un coche para el fin de semana, ¿te apetece planear una salida?",
+          "translation": {
+            "fa": "برای آخر هفته خودرو اجاره کرده‌ام؛ دوست داری گردشی برنامه‌ریزی کنیم؟",
+            "en": "I have rented a car for the weekend; would you like to plan an outing?"
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "de",
+        "pronunciation": {
+          "faReading": "دِ",
+          "ipa": "/dˈe/"
+        },
+        "meaning": {
+          "fa": "از؛ متعلق به",
+          "en": "from; of"
+        },
+        "example": {
+          "text": "He alquilado un coche para el fin de semana, ¿te apetece planear una salida?",
+          "translation": {
+            "fa": "برای آخر هفته خودرو اجاره کرده‌ام؛ دوست داری گردشی برنامه‌ریزی کنیم؟",
+            "en": "I have rented a car for the weekend; would you like to plan an outing?"
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "semana",
+        "pronunciation": {
+          "faReading": "سِمانا",
+          "ipa": "/semˈana/"
+        },
+        "meaning": {
+          "fa": "هفته",
+          "en": "week"
+        },
+        "example": {
+          "text": "He alquilado un coche para el fin de semana, ¿te apetece planear una salida?",
+          "translation": {
+            "fa": "برای آخر هفته خودرو اجاره کرده‌ام؛ دوست داری گردشی برنامه‌ریزی کنیم؟",
+            "en": "I have rented a car for the weekend; would you like to plan an outing?"
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "te",
+        "pronunciation": {
+          "faReading": "تِ",
+          "ipa": "/tˈe/"
+        },
+        "meaning": {
+          "fa": "تو را؛ به تو",
+          "en": "you; to you"
+        },
+        "example": {
+          "text": "He alquilado un coche para el fin de semana, ¿te apetece planear una salida?",
+          "translation": {
+            "fa": "برای آخر هفته خودرو اجاره کرده‌ام؛ دوست داری گردشی برنامه‌ریزی کنیم؟",
+            "en": "I have rented a car for the weekend; would you like to plan an outing?"
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "apetece",
+        "pronunciation": {
+          "faReading": "اَپِتِسِ",
+          "ipa": "/ˌapetˈese/"
+        },
+        "meaning": {
+          "fa": "میل داری؛ در te apetece",
+          "en": "would you like; in te apetece"
+        },
+        "example": {
+          "text": "He alquilado un coche para el fin de semana, ¿te apetece planear una salida?",
+          "translation": {
+            "fa": "برای آخر هفته خودرو اجاره کرده‌ام؛ دوست داری گردشی برنامه‌ریزی کنیم؟",
+            "en": "I have rented a car for the weekend; would you like to plan an outing?"
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "planear",
+        "pronunciation": {
+          "faReading": "پلانِار",
+          "ipa": "/plˌaneˈaɾ/"
+        },
+        "meaning": {
+          "fa": "برنامه‌ریزی‌کردن",
+          "en": "to plan"
+        },
+        "example": {
+          "text": "He alquilado un coche para el fin de semana, ¿te apetece planear una salida?",
+          "translation": {
+            "fa": "برای آخر هفته خودرو اجاره کرده‌ام؛ دوست داری گردشی برنامه‌ریزی کنیم؟",
+            "en": "I have rented a car for the weekend; would you like to plan an outing?"
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "una",
+        "pronunciation": {
+          "faReading": "اونا",
+          "ipa": "/ˈuna/"
+        },
+        "meaning": {
+          "fa": "یک، مؤنث",
+          "en": "a; one, feminine"
+        },
+        "example": {
+          "text": "He alquilado un coche para el fin de semana, ¿te apetece planear una salida?",
+          "translation": {
+            "fa": "برای آخر هفته خودرو اجاره کرده‌ام؛ دوست داری گردشی برنامه‌ریزی کنیم؟",
+            "en": "I have rented a car for the weekend; would you like to plan an outing?"
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "salida",
+        "pronunciation": {
+          "faReading": "سالیدا",
+          "ipa": "/salˈida/"
+        },
+        "meaning": {
+          "fa": "گردش؛ خروج",
+          "en": "outing; departure"
+        },
+        "example": {
+          "text": "He alquilado un coche para el fin de semana, ¿te apetece planear una salida?",
+          "translation": {
+            "fa": "برای آخر هفته خودرو اجاره کرده‌ام؛ دوست داری گردشی برنامه‌ریزی کنیم؟",
+            "en": "I have rented a car for the weekend; would you like to plan an outing?"
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "sí",
+        "pronunciation": {
+          "faReading": "سی",
+          "ipa": "/sˈi/"
+        },
+        "meaning": {
+          "fa": "بله",
+          "en": "yes"
+        },
+        "example": {
+          "text": "Sí, ¿adónde piensas ir y qué condiciones tiene el alquiler?",
+          "translation": {
+            "fa": "بله؛ کجا در نظر داری و اجاره چه شرایطی دارد؟",
+            "en": "Yes; where are you thinking of going, and what are the rental terms?"
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "adónde",
+        "pronunciation": {
+          "faReading": "اَدُندِ",
+          "ipa": "/adˈonde/"
+        },
+        "meaning": {
+          "fa": "به کجا",
+          "en": "where to"
+        },
+        "example": {
+          "text": "Sí, ¿adónde piensas ir y qué condiciones tiene el alquiler?",
+          "translation": {
+            "fa": "بله؛ کجا در نظر داری و اجاره چه شرایطی دارد؟",
+            "en": "Yes; where are you thinking of going, and what are the rental terms?"
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "piensas",
+        "pronunciation": {
+          "faReading": "پیِنساس",
+          "ipa": "/pjˈensas/"
+        },
+        "meaning": {
+          "fa": "در نظر داری؛ فکر می‌کنی",
+          "en": "you think; plan"
+        },
+        "example": {
+          "text": "Sí, ¿adónde piensas ir y qué condiciones tiene el alquiler?",
+          "translation": {
+            "fa": "بله؛ کجا در نظر داری و اجاره چه شرایطی دارد؟",
+            "en": "Yes; where are you thinking of going, and what are the rental terms?"
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "ir",
+        "pronunciation": {
+          "faReading": "ایر",
+          "ipa": "/ˈiɾ/"
+        },
+        "meaning": {
+          "fa": "رفتن",
+          "en": "to go"
+        },
+        "example": {
+          "text": "Sí, ¿adónde piensas ir y qué condiciones tiene el alquiler?",
+          "translation": {
+            "fa": "بله؛ کجا در نظر داری و اجاره چه شرایطی دارد؟",
+            "en": "Yes; where are you thinking of going, and what are the rental terms?"
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "y",
+        "pronunciation": {
+          "faReading": "ای",
+          "ipa": "/ˈi/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "and"
+        },
+        "example": {
+          "text": "Sí, ¿adónde piensas ir y qué condiciones tiene el alquiler?",
+          "translation": {
+            "fa": "بله؛ کجا در نظر داری و اجاره چه شرایطی دارد؟",
+            "en": "Yes; where are you thinking of going, and what are the rental terms?"
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "qué",
+        "pronunciation": {
+          "faReading": "کِ",
+          "ipa": "/kˈe/"
+        },
+        "meaning": {
+          "fa": "چه",
+          "en": "what"
+        },
+        "example": {
+          "text": "Sí, ¿adónde piensas ir y qué condiciones tiene el alquiler?",
+          "translation": {
+            "fa": "بله؛ کجا در نظر داری و اجاره چه شرایطی دارد؟",
+            "en": "Yes; where are you thinking of going, and what are the rental terms?"
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "condiciones",
+        "pronunciation": {
+          "faReading": "کُندیسیُنِس",
+          "ipa": "/kˌondisjˈones/"
+        },
+        "meaning": {
+          "fa": "شرایط",
+          "en": "terms; conditions"
+        },
+        "example": {
+          "text": "Sí, ¿adónde piensas ir y qué condiciones tiene el alquiler?",
+          "translation": {
+            "fa": "بله؛ کجا در نظر داری و اجاره چه شرایطی دارد؟",
+            "en": "Yes; where are you thinking of going, and what are the rental terms?"
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "tiene",
+        "pronunciation": {
+          "faReading": "تیِنِ",
+          "ipa": "/tjˈene/"
+        },
+        "meaning": {
+          "fa": "دارید؛ دارد",
+          "en": "you have, formal; has"
+        },
+        "example": {
+          "text": "Sí, ¿adónde piensas ir y qué condiciones tiene el alquiler?",
+          "translation": {
+            "fa": "بله؛ کجا در نظر داری و اجاره چه شرایطی دارد؟",
+            "en": "Yes; where are you thinking of going, and what are the rental terms?"
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "alquiler",
+        "pronunciation": {
+          "faReading": "اَلکیلِر",
+          "ipa": "/ˌalkilˈeɾ/"
+        },
+        "meaning": {
+          "fa": "اجارهٔ خودرو",
+          "en": "car rental"
+        },
+        "example": {
+          "text": "Sí, ¿adónde piensas ir y qué condiciones tiene el alquiler?",
+          "translation": {
+            "fa": "بله؛ کجا در نظر داری و اجاره چه شرایطی دارد؟",
+            "en": "Yes; where are you thinking of going, and what are the rental terms?"
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "me",
+        "pronunciation": {
+          "faReading": "مِ",
+          "ipa": "/mˈe/"
+        },
+        "meaning": {
+          "fa": "من را؛ به من؛ ضمیر بازتابی اول‌شخص",
+          "en": "me; to me; first-person reflexive"
+        },
+        "example": {
+          "text": "Me gustaría ir a una zona montañosa, pero primero revisaré el tiempo y el estado de las carreteras.",
+          "translation": {
+            "fa": "دوست دارم به منطقهٔ کوهستانی برویم، ولی اول هوا و وضعیت جاده‌ها را بررسی می‌کنم.",
+            "en": "I would like to go to a mountain area, but will check weather and road conditions first."
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "gustaría",
+        "pronunciation": {
+          "faReading": "گوستاریا",
+          "ipa": "/ɡˌustaɾˈia/"
+        },
+        "meaning": {
+          "fa": "خوش می‌آمد؛ در me gustaría: دوست دارم",
+          "en": "would be pleasing; in me gustaría: I would like"
+        },
+        "example": {
+          "text": "Me gustaría ir a una zona montañosa, pero primero revisaré el tiempo y el estado de las carreteras.",
+          "translation": {
+            "fa": "دوست دارم به منطقهٔ کوهستانی برویم، ولی اول هوا و وضعیت جاده‌ها را بررسی می‌کنم.",
+            "en": "I would like to go to a mountain area, but will check weather and road conditions first."
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "a",
+        "pronunciation": {
+          "faReading": "اَ",
+          "ipa": "/ˈa/"
+        },
+        "meaning": {
+          "fa": "به؛ نشانگر مفعول شخصی",
+          "en": "to; personal-object marker"
+        },
+        "example": {
+          "text": "Me gustaría ir a una zona montañosa, pero primero revisaré el tiempo y el estado de las carreteras.",
+          "translation": {
+            "fa": "دوست دارم به منطقهٔ کوهستانی برویم، ولی اول هوا و وضعیت جاده‌ها را بررسی می‌کنم.",
+            "en": "I would like to go to a mountain area, but will check weather and road conditions first."
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "zona",
+        "pronunciation": {
+          "faReading": "سُنا",
+          "ipa": "/sˈona/"
+        },
+        "meaning": {
+          "fa": "منطقه",
+          "en": "area"
+        },
+        "example": {
+          "text": "Me gustaría ir a una zona montañosa, pero primero revisaré el tiempo y el estado de las carreteras.",
+          "translation": {
+            "fa": "دوست دارم به منطقهٔ کوهستانی برویم، ولی اول هوا و وضعیت جاده‌ها را بررسی می‌کنم.",
+            "en": "I would like to go to a mountain area, but will check weather and road conditions first."
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "montañosa",
+        "pronunciation": {
+          "faReading": "مُنتانیُسا",
+          "ipa": "/mˌontaɲˈosa/"
+        },
+        "meaning": {
+          "fa": "کوهستانی؛ مؤنث",
+          "en": "mountainous; feminine"
+        },
+        "example": {
+          "text": "Me gustaría ir a una zona montañosa, pero primero revisaré el tiempo y el estado de las carreteras.",
+          "translation": {
+            "fa": "دوست دارم به منطقهٔ کوهستانی برویم، ولی اول هوا و وضعیت جاده‌ها را بررسی می‌کنم.",
+            "en": "I would like to go to a mountain area, but will check weather and road conditions first."
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "pero",
+        "pronunciation": {
+          "faReading": "پِرُ",
+          "ipa": "/pˈeɾo/"
+        },
+        "meaning": {
+          "fa": "اما",
+          "en": "but"
+        },
+        "example": {
+          "text": "Me gustaría ir a una zona montañosa, pero primero revisaré el tiempo y el estado de las carreteras.",
+          "translation": {
+            "fa": "دوست دارم به منطقهٔ کوهستانی برویم، ولی اول هوا و وضعیت جاده‌ها را بررسی می‌کنم.",
+            "en": "I would like to go to a mountain area, but will check weather and road conditions first."
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "primero",
+        "pronunciation": {
+          "faReading": "پریمِرُ",
+          "ipa": "/pɾimˈeɾo/"
+        },
+        "meaning": {
+          "fa": "اول؛ نخست",
+          "en": "first"
+        },
+        "example": {
+          "text": "Me gustaría ir a una zona montañosa, pero primero revisaré el tiempo y el estado de las carreteras.",
+          "translation": {
+            "fa": "دوست دارم به منطقهٔ کوهستانی برویم، ولی اول هوا و وضعیت جاده‌ها را بررسی می‌کنم.",
+            "en": "I would like to go to a mountain area, but will check weather and road conditions first."
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "revisaré",
+        "pronunciation": {
+          "faReading": "رِبیسارِ",
+          "ipa": "/rˌebisaɾˈe/"
+        },
+        "meaning": {
+          "fa": "بررسی خواهم کرد",
+          "en": "I will review"
+        },
+        "example": {
+          "text": "Me gustaría ir a una zona montañosa, pero primero revisaré el tiempo y el estado de las carreteras.",
+          "translation": {
+            "fa": "دوست دارم به منطقهٔ کوهستانی برویم، ولی اول هوا و وضعیت جاده‌ها را بررسی می‌کنم.",
+            "en": "I would like to go to a mountain area, but will check weather and road conditions first."
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "tiempo",
+        "pronunciation": {
+          "faReading": "تیِمپُ",
+          "ipa": "/tjˈempo/"
+        },
+        "meaning": {
+          "fa": "هوا",
+          "en": "weather"
+        },
+        "example": {
+          "text": "Me gustaría ir a una zona montañosa, pero primero revisaré el tiempo y el estado de las carreteras.",
+          "translation": {
+            "fa": "دوست دارم به منطقهٔ کوهستانی برویم، ولی اول هوا و وضعیت جاده‌ها را بررسی می‌کنم.",
+            "en": "I would like to go to a mountain area, but will check weather and road conditions first."
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "estado",
+        "pronunciation": {
+          "faReading": "اِستادُ",
+          "ipa": "/estˈado/"
+        },
+        "meaning": {
+          "fa": "وضعیت",
+          "en": "status"
+        },
+        "example": {
+          "text": "Me gustaría ir a una zona montañosa, pero primero revisaré el tiempo y el estado de las carreteras.",
+          "translation": {
+            "fa": "دوست دارم به منطقهٔ کوهستانی برویم، ولی اول هوا و وضعیت جاده‌ها را بررسی می‌کنم.",
+            "en": "I would like to go to a mountain area, but will check weather and road conditions first."
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "las",
+        "pronunciation": {
+          "faReading": "لاس",
+          "ipa": "/lˈas/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مؤنث جمع",
+          "en": "the, feminine plural"
+        },
+        "example": {
+          "text": "Me gustaría ir a una zona montañosa, pero primero revisaré el tiempo y el estado de las carreteras.",
+          "translation": {
+            "fa": "دوست دارم به منطقهٔ کوهستانی برویم، ولی اول هوا و وضعیت جاده‌ها را بررسی می‌کنم.",
+            "en": "I would like to go to a mountain area, but will check weather and road conditions first."
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "carreteras",
+        "pronunciation": {
+          "faReading": "کارِتِراس",
+          "ipa": "/kˌaretˈeɾas/"
+        },
+        "meaning": {
+          "fa": "جاده‌ها",
+          "en": "roads"
+        },
+        "example": {
+          "text": "Me gustaría ir a una zona montañosa, pero primero revisaré el tiempo y el estado de las carreteras.",
+          "translation": {
+            "fa": "دوست دارم به منطقهٔ کوهستانی برویم، ولی اول هوا و وضعیت جاده‌ها را بررسی می‌کنم.",
+            "en": "I would like to go to a mountain area, but will check weather and road conditions first."
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "cuánto",
+        "pronunciation": {
+          "faReading": "کوانتُ",
+          "ipa": "/kwˈanto/"
+        },
+        "meaning": {
+          "fa": "چقدر",
+          "en": "how much; how long"
+        },
+        "example": {
+          "text": "¿Cuánto podría durar el trayecto?",
+          "translation": {
+            "fa": "مسیر ممکن است چقدر طول بکشد؟",
+            "en": "How long might the journey take?"
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "podría",
+        "pronunciation": {
+          "faReading": "پُدریا",
+          "ipa": "/podɾˈia/"
+        },
+        "meaning": {
+          "fa": "می‌توانید؛ می‌تواند، مؤدبانه",
+          "en": "could you; could, polite"
+        },
+        "example": {
+          "text": "¿Cuánto podría durar el trayecto?",
+          "translation": {
+            "fa": "مسیر ممکن است چقدر طول بکشد؟",
+            "en": "How long might the journey take?"
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "durar",
+        "pronunciation": {
+          "faReading": "دورار",
+          "ipa": "/duɾˈaɾ/"
+        },
+        "meaning": {
+          "fa": "طول‌کشیدن",
+          "en": "to last"
+        },
+        "example": {
+          "text": "¿Cuánto podría durar el trayecto?",
+          "translation": {
+            "fa": "مسیر ممکن است چقدر طول بکشد؟",
+            "en": "How long might the journey take?"
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "trayecto",
+        "pronunciation": {
+          "faReading": "ترایِکتُ",
+          "ipa": "/tɾaʝˈekto/"
+        },
+        "meaning": {
+          "fa": "مسیر؛ سفر",
+          "en": "journey"
+        },
+        "example": {
+          "text": "¿Cuánto podría durar el trayecto?",
+          "translation": {
+            "fa": "مسیر ممکن است چقدر طول بکشد؟",
+            "en": "How long might the journey take?"
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "calculo",
+        "pronunciation": {
+          "faReading": "کالکولُ",
+          "ipa": "/kalkˈulo/"
+        },
+        "meaning": {
+          "fa": "برآورد می‌کنم",
+          "en": "I estimate"
+        },
+        "example": {
+          "text": "Calculo una hora y media, según la ruta y las condiciones; no es una hora de llegada garantizada.",
+          "translation": {
+            "fa": "یک ساعت و نیم برآورد می‌کنم، بسته به مسیر و شرایط؛ زمان رسیدن تضمینی نیست.",
+            "en": "I estimate an hour and a half depending on route and conditions; it is not a guaranteed arrival time."
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "hora",
+        "pronunciation": {
+          "faReading": "اُرا",
+          "ipa": "/ˈoɾa/"
+        },
+        "meaning": {
+          "fa": "ساعت؛ زمان",
+          "en": "time; hour"
+        },
+        "example": {
+          "text": "Calculo una hora y media, según la ruta y las condiciones; no es una hora de llegada garantizada.",
+          "translation": {
+            "fa": "یک ساعت و نیم برآورد می‌کنم، بسته به مسیر و شرایط؛ زمان رسیدن تضمینی نیست.",
+            "en": "I estimate an hour and a half depending on route and conditions; it is not a guaranteed arrival time."
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "media",
+        "pronunciation": {
+          "faReading": "مِدیا",
+          "ipa": "/mˈedja/"
+        },
+        "meaning": {
+          "fa": "نیم؛ مؤنث",
+          "en": "half"
+        },
+        "example": {
+          "text": "Calculo una hora y media, según la ruta y las condiciones; no es una hora de llegada garantizada.",
+          "translation": {
+            "fa": "یک ساعت و نیم برآورد می‌کنم، بسته به مسیر و شرایط؛ زمان رسیدن تضمینی نیست.",
+            "en": "I estimate an hour and a half depending on route and conditions; it is not a guaranteed arrival time."
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "según",
+        "pronunciation": {
+          "faReading": "سِگون",
+          "ipa": "/seɡˈun/"
+        },
+        "meaning": {
+          "fa": "مطابق با",
+          "en": "according to"
+        },
+        "example": {
+          "text": "Calculo una hora y media, según la ruta y las condiciones; no es una hora de llegada garantizada.",
+          "translation": {
+            "fa": "یک ساعت و نیم برآورد می‌کنم، بسته به مسیر و شرایط؛ زمان رسیدن تضمینی نیست.",
+            "en": "I estimate an hour and a half depending on route and conditions; it is not a guaranteed arrival time."
+          }
+        }
+      },
+      {
+        "id": "w044",
+        "text": "la",
+        "pronunciation": {
+          "faReading": "لا",
+          "ipa": "/lˈa/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مؤنث مفرد",
+          "en": "the, feminine singular"
+        },
+        "example": {
+          "text": "Calculo una hora y media, según la ruta y las condiciones; no es una hora de llegada garantizada.",
+          "translation": {
+            "fa": "یک ساعت و نیم برآورد می‌کنم، بسته به مسیر و شرایط؛ زمان رسیدن تضمینی نیست.",
+            "en": "I estimate an hour and a half depending on route and conditions; it is not a guaranteed arrival time."
+          }
+        }
+      },
+      {
+        "id": "w045",
+        "text": "ruta",
+        "pronunciation": {
+          "faReading": "روتا",
+          "ipa": "/rˈuta/"
+        },
+        "meaning": {
+          "fa": "مسیر",
+          "en": "route"
+        },
+        "example": {
+          "text": "Calculo una hora y media, según la ruta y las condiciones; no es una hora de llegada garantizada.",
+          "translation": {
+            "fa": "یک ساعت و نیم برآورد می‌کنم، بسته به مسیر و شرایط؛ زمان رسیدن تضمینی نیست.",
+            "en": "I estimate an hour and a half depending on route and conditions; it is not a guaranteed arrival time."
+          }
+        }
+      },
+      {
+        "id": "w046",
+        "text": "no",
+        "pronunciation": {
+          "faReading": "نُ",
+          "ipa": "/nˈo/"
+        },
+        "meaning": {
+          "fa": "نه؛ منفی‌ساز",
+          "en": "no; not"
+        },
+        "example": {
+          "text": "Calculo una hora y media, según la ruta y las condiciones; no es una hora de llegada garantizada.",
+          "translation": {
+            "fa": "یک ساعت و نیم برآورد می‌کنم، بسته به مسیر و شرایط؛ زمان رسیدن تضمینی نیست.",
+            "en": "I estimate an hour and a half depending on route and conditions; it is not a guaranteed arrival time."
+          }
+        }
+      },
+      {
+        "id": "w047",
+        "text": "es",
+        "pronunciation": {
+          "faReading": "اِس",
+          "ipa": "/ˈes/"
+        },
+        "meaning": {
+          "fa": "است",
+          "en": "is"
+        },
+        "example": {
+          "text": "Calculo una hora y media, según la ruta y las condiciones; no es una hora de llegada garantizada.",
+          "translation": {
+            "fa": "یک ساعت و نیم برآورد می‌کنم، بسته به مسیر و شرایط؛ زمان رسیدن تضمینی نیست.",
+            "en": "I estimate an hour and a half depending on route and conditions; it is not a guaranteed arrival time."
+          }
+        }
+      },
+      {
+        "id": "w048",
+        "text": "llegada",
+        "pronunciation": {
+          "faReading": "یِگادا",
+          "ipa": "/ʝeɡˈada/"
+        },
+        "meaning": {
+          "fa": "رسیدن",
+          "en": "arrival"
+        },
+        "example": {
+          "text": "Calculo una hora y media, según la ruta y las condiciones; no es una hora de llegada garantizada.",
+          "translation": {
+            "fa": "یک ساعت و نیم برآورد می‌کنم، بسته به مسیر و شرایط؛ زمان رسیدن تضمینی نیست.",
+            "en": "I estimate an hour and a half depending on route and conditions; it is not a guaranteed arrival time."
+          }
+        }
+      },
+      {
+        "id": "w049",
+        "text": "garantizada",
+        "pronunciation": {
+          "faReading": "گارانتیسادا",
+          "ipa": "/ɡˌaɾantisˈada/"
+        },
+        "meaning": {
+          "fa": "تضمین‌شده؛ مؤنث",
+          "en": "guaranteed; feminine"
+        },
+        "example": {
+          "text": "Calculo una hora y media, según la ruta y las condiciones; no es una hora de llegada garantizada.",
+          "translation": {
+            "fa": "یک ساعت و نیم برآورد می‌کنم، بسته به مسیر و شرایط؛ زمان رسیدن تضمینی نیست.",
+            "en": "I estimate an hour and a half depending on route and conditions; it is not a guaranteed arrival time."
+          }
+        }
+      },
+      {
+        "id": "w050",
+        "text": "debo",
+        "pronunciation": {
+          "faReading": "دِبُ",
+          "ipa": "/dˈebo/"
+        },
+        "meaning": {
+          "fa": "باید؛ اول‌شخص",
+          "en": "I must"
+        },
+        "example": {
+          "text": "¿Qué debo llevar y qué costes quedan por revisar?",
+          "translation": {
+            "fa": "چه بیاورم و چه هزینه‌هایی مانده بررسی شود؟",
+            "en": "What should I bring, and what costs still need checking?"
+          }
+        }
+      },
+      {
+        "id": "w051",
+        "text": "llevar",
+        "pronunciation": {
+          "faReading": "یِبار",
+          "ipa": "/ʝebˈaɾ/"
+        },
+        "meaning": {
+          "fa": "همراه‌آوردن",
+          "en": "to bring"
+        },
+        "example": {
+          "text": "¿Qué debo llevar y qué costes quedan por revisar?",
+          "translation": {
+            "fa": "چه بیاورم و چه هزینه‌هایی مانده بررسی شود؟",
+            "en": "What should I bring, and what costs still need checking?"
+          }
+        }
+      },
+      {
+        "id": "w052",
+        "text": "costes",
+        "pronunciation": {
+          "faReading": "کُستِس",
+          "ipa": "/kˈostes/"
+        },
+        "meaning": {
+          "fa": "هزینه‌ها",
+          "en": "costs"
+        },
+        "example": {
+          "text": "¿Qué debo llevar y qué costes quedan por revisar?",
+          "translation": {
+            "fa": "چه بیاورم و چه هزینه‌هایی مانده بررسی شود؟",
+            "en": "What should I bring, and what costs still need checking?"
+          }
+        }
+      },
+      {
+        "id": "w053",
+        "text": "quedan",
+        "pronunciation": {
+          "faReading": "کِدان",
+          "ipa": "/kˈedan/"
+        },
+        "meaning": {
+          "fa": "باقی هستند",
+          "en": "remain"
+        },
+        "example": {
+          "text": "¿Qué debo llevar y qué costes quedan por revisar?",
+          "translation": {
+            "fa": "چه بیاورم و چه هزینه‌هایی مانده بررسی شود؟",
+            "en": "What should I bring, and what costs still need checking?"
+          }
+        }
+      },
+      {
+        "id": "w054",
+        "text": "por",
+        "pronunciation": {
+          "faReading": "پُر",
+          "ipa": "/pˈoɾ/"
+        },
+        "meaning": {
+          "fa": "برای؛ به‌خاطر",
+          "en": "for; because of"
+        },
+        "example": {
+          "text": "¿Qué debo llevar y qué costes quedan por revisar?",
+          "translation": {
+            "fa": "چه بیاورم و چه هزینه‌هایی مانده بررسی شود؟",
+            "en": "What should I bring, and what costs still need checking?"
+          }
+        }
+      },
+      {
+        "id": "w055",
+        "text": "revisar",
+        "pronunciation": {
+          "faReading": "رِبیسار",
+          "ipa": "/rˌebisˈaɾ/"
+        },
+        "meaning": {
+          "fa": "بررسی‌کردن",
+          "en": "to check"
+        },
+        "example": {
+          "text": "¿Qué debo llevar y qué costes quedan por revisar?",
+          "translation": {
+            "fa": "چه بیاورم و چه هزینه‌هایی مانده بررسی شود؟",
+            "en": "What should I bring, and what costs still need checking?"
+          }
+        }
+      },
+      {
+        "id": "w056",
+        "text": "ven",
+        "pronunciation": {
+          "faReading": "بِن",
+          "ipa": "/bˈen/"
+        },
+        "meaning": {
+          "fa": "بیا؛ امر صمیمی",
+          "en": "come; informal command"
+        },
+        "example": {
+          "text": "Ven tú y trae agua; revisaremos combustible, peajes, cobertura, franquicia y cualquier límite del contrato, sin suponer que todo está incluido.",
+          "translation": {
+            "fa": "خودت بیا و آب بیاور؛ سوخت و عوارض و پوشش و فرانشیز و محدودیت قرارداد را بررسی می‌کنیم، بدون فرض شامل‌بودن همه‌چیز.",
+            "en": "Come along and bring water; we will check fuel, tolls, coverage, excess and contract limits without assuming everything is included."
+          }
+        }
+      },
+      {
+        "id": "w057",
+        "text": "tú",
+        "pronunciation": {
+          "faReading": "تو",
+          "ipa": "/tˈu/"
+        },
+        "meaning": {
+          "fa": "تو؛ ضمیر فاعلی",
+          "en": "you, subject"
+        },
+        "example": {
+          "text": "Ven tú y trae agua; revisaremos combustible, peajes, cobertura, franquicia y cualquier límite del contrato, sin suponer que todo está incluido.",
+          "translation": {
+            "fa": "خودت بیا و آب بیاور؛ سوخت و عوارض و پوشش و فرانشیز و محدودیت قرارداد را بررسی می‌کنیم، بدون فرض شامل‌بودن همه‌چیز.",
+            "en": "Come along and bring water; we will check fuel, tolls, coverage, excess and contract limits without assuming everything is included."
+          }
+        }
+      },
+      {
+        "id": "w058",
+        "text": "trae",
+        "pronunciation": {
+          "faReading": "تراِ",
+          "ipa": "/tɾˈae/"
+        },
+        "meaning": {
+          "fa": "بیاور؛ امر صمیمی",
+          "en": "bring; informal command"
+        },
+        "example": {
+          "text": "Ven tú y trae agua; revisaremos combustible, peajes, cobertura, franquicia y cualquier límite del contrato, sin suponer que todo está incluido.",
+          "translation": {
+            "fa": "خودت بیا و آب بیاور؛ سوخت و عوارض و پوشش و فرانشیز و محدودیت قرارداد را بررسی می‌کنیم، بدون فرض شامل‌بودن همه‌چیز.",
+            "en": "Come along and bring water; we will check fuel, tolls, coverage, excess and contract limits without assuming everything is included."
+          }
+        }
+      },
+      {
+        "id": "w059",
+        "text": "agua",
+        "pronunciation": {
+          "faReading": "اَگوا",
+          "ipa": "/ˈaɡwa/"
+        },
+        "meaning": {
+          "fa": "آب",
+          "en": "water"
+        },
+        "example": {
+          "text": "Ven tú y trae agua; revisaremos combustible, peajes, cobertura, franquicia y cualquier límite del contrato, sin suponer que todo está incluido.",
+          "translation": {
+            "fa": "خودت بیا و آب بیاور؛ سوخت و عوارض و پوشش و فرانشیز و محدودیت قرارداد را بررسی می‌کنیم، بدون فرض شامل‌بودن همه‌چیز.",
+            "en": "Come along and bring water; we will check fuel, tolls, coverage, excess and contract limits without assuming everything is included."
+          }
+        }
+      },
+      {
+        "id": "w060",
+        "text": "revisaremos",
+        "pronunciation": {
+          "faReading": "رِبیسارِمُس",
+          "ipa": "/rˌebisaɾˈemos/"
+        },
+        "meaning": {
+          "fa": "بررسی خواهیم کرد",
+          "en": "we will review"
+        },
+        "example": {
+          "text": "Ven tú y trae agua; revisaremos combustible, peajes, cobertura, franquicia y cualquier límite del contrato, sin suponer que todo está incluido.",
+          "translation": {
+            "fa": "خودت بیا و آب بیاور؛ سوخت و عوارض و پوشش و فرانشیز و محدودیت قرارداد را بررسی می‌کنیم، بدون فرض شامل‌بودن همه‌چیز.",
+            "en": "Come along and bring water; we will check fuel, tolls, coverage, excess and contract limits without assuming everything is included."
+          }
+        }
+      },
+      {
+        "id": "w061",
+        "text": "combustible",
+        "pronunciation": {
+          "faReading": "کُمبوستیبلِ",
+          "ipa": "/kˌombustˈible/"
+        },
+        "meaning": {
+          "fa": "سوخت",
+          "en": "fuel"
+        },
+        "example": {
+          "text": "Ven tú y trae agua; revisaremos combustible, peajes, cobertura, franquicia y cualquier límite del contrato, sin suponer que todo está incluido.",
+          "translation": {
+            "fa": "خودت بیا و آب بیاور؛ سوخت و عوارض و پوشش و فرانشیز و محدودیت قرارداد را بررسی می‌کنیم، بدون فرض شامل‌بودن همه‌چیز.",
+            "en": "Come along and bring water; we will check fuel, tolls, coverage, excess and contract limits without assuming everything is included."
+          }
+        }
+      },
+      {
+        "id": "w062",
+        "text": "peajes",
+        "pronunciation": {
+          "faReading": "پِاخِس",
+          "ipa": "/peˈaxes/"
+        },
+        "meaning": {
+          "fa": "عوارض جاده",
+          "en": "tolls"
+        },
+        "example": {
+          "text": "Ven tú y trae agua; revisaremos combustible, peajes, cobertura, franquicia y cualquier límite del contrato, sin suponer que todo está incluido.",
+          "translation": {
+            "fa": "خودت بیا و آب بیاور؛ سوخت و عوارض و پوشش و فرانشیز و محدودیت قرارداد را بررسی می‌کنیم، بدون فرض شامل‌بودن همه‌چیز.",
+            "en": "Come along and bring water; we will check fuel, tolls, coverage, excess and contract limits without assuming everything is included."
+          }
+        }
+      },
+      {
+        "id": "w063",
+        "text": "cobertura",
+        "pronunciation": {
+          "faReading": "کُبِرتورا",
+          "ipa": "/kˌobeɾtˈuɾa/"
+        },
+        "meaning": {
+          "fa": "پوشش بیمه",
+          "en": "coverage"
+        },
+        "example": {
+          "text": "Ven tú y trae agua; revisaremos combustible, peajes, cobertura, franquicia y cualquier límite del contrato, sin suponer que todo está incluido.",
+          "translation": {
+            "fa": "خودت بیا و آب بیاور؛ سوخت و عوارض و پوشش و فرانشیز و محدودیت قرارداد را بررسی می‌کنیم، بدون فرض شامل‌بودن همه‌چیز.",
+            "en": "Come along and bring water; we will check fuel, tolls, coverage, excess and contract limits without assuming everything is included."
+          }
+        }
+      },
+      {
+        "id": "w064",
+        "text": "franquicia",
+        "pronunciation": {
+          "faReading": "فرانکیسیا",
+          "ipa": "/fɾankˈisja/"
+        },
+        "meaning": {
+          "fa": "فرانشیز؛ سهم خسارت طبق قرارداد",
+          "en": "excess; deductible under the contract"
+        },
+        "example": {
+          "text": "Ven tú y trae agua; revisaremos combustible, peajes, cobertura, franquicia y cualquier límite del contrato, sin suponer que todo está incluido.",
+          "translation": {
+            "fa": "خودت بیا و آب بیاور؛ سوخت و عوارض و پوشش و فرانشیز و محدودیت قرارداد را بررسی می‌کنیم، بدون فرض شامل‌بودن همه‌چیز.",
+            "en": "Come along and bring water; we will check fuel, tolls, coverage, excess and contract limits without assuming everything is included."
+          }
+        }
+      },
+      {
+        "id": "w065",
+        "text": "cualquier",
+        "pronunciation": {
+          "faReading": "کوالکیِر",
+          "ipa": "/kwalkjˈeɾ/"
+        },
+        "meaning": {
+          "fa": "هر؛ هرگونه",
+          "en": "any"
+        },
+        "example": {
+          "text": "Ven tú y trae agua; revisaremos combustible, peajes, cobertura, franquicia y cualquier límite del contrato, sin suponer que todo está incluido.",
+          "translation": {
+            "fa": "خودت بیا و آب بیاور؛ سوخت و عوارض و پوشش و فرانشیز و محدودیت قرارداد را بررسی می‌کنیم، بدون فرض شامل‌بودن همه‌چیز.",
+            "en": "Come along and bring water; we will check fuel, tolls, coverage, excess and contract limits without assuming everything is included."
+          }
+        }
+      },
+      {
+        "id": "w066",
+        "text": "límite",
+        "pronunciation": {
+          "faReading": "لیمیتِ",
+          "ipa": "/lˈimite/"
+        },
+        "meaning": {
+          "fa": "سقف؛ محدودیت",
+          "en": "limit"
+        },
+        "example": {
+          "text": "Ven tú y trae agua; revisaremos combustible, peajes, cobertura, franquicia y cualquier límite del contrato, sin suponer que todo está incluido.",
+          "translation": {
+            "fa": "خودت بیا و آب بیاور؛ سوخت و عوارض و پوشش و فرانشیز و محدودیت قرارداد را بررسی می‌کنیم، بدون فرض شامل‌بودن همه‌چیز.",
+            "en": "Come along and bring water; we will check fuel, tolls, coverage, excess and contract limits without assuming everything is included."
+          }
+        }
+      },
+      {
+        "id": "w067",
+        "text": "del",
+        "pronunciation": {
+          "faReading": "دِل",
+          "ipa": "/dˈel/"
+        },
+        "meaning": {
+          "fa": "ازِ؛ ترکیب de و el",
+          "en": "of the; de + el"
+        },
+        "example": {
+          "text": "Ven tú y trae agua; revisaremos combustible, peajes, cobertura, franquicia y cualquier límite del contrato, sin suponer que todo está incluido.",
+          "translation": {
+            "fa": "خودت بیا و آب بیاور؛ سوخت و عوارض و پوشش و فرانشیز و محدودیت قرارداد را بررسی می‌کنیم، بدون فرض شامل‌بودن همه‌چیز.",
+            "en": "Come along and bring water; we will check fuel, tolls, coverage, excess and contract limits without assuming everything is included."
+          }
+        }
+      },
+      {
+        "id": "w068",
+        "text": "contrato",
+        "pronunciation": {
+          "faReading": "کُنتراتُ",
+          "ipa": "/kontɾˈato/"
+        },
+        "meaning": {
+          "fa": "قرارداد",
+          "en": "contract"
+        },
+        "example": {
+          "text": "Ven tú y trae agua; revisaremos combustible, peajes, cobertura, franquicia y cualquier límite del contrato, sin suponer que todo está incluido.",
+          "translation": {
+            "fa": "خودت بیا و آب بیاور؛ سوخت و عوارض و پوشش و فرانشیز و محدودیت قرارداد را بررسی می‌کنیم، بدون فرض شامل‌بودن همه‌چیز.",
+            "en": "Come along and bring water; we will check fuel, tolls, coverage, excess and contract limits without assuming everything is included."
+          }
+        }
+      },
+      {
+        "id": "w069",
+        "text": "sin",
+        "pronunciation": {
+          "faReading": "سین",
+          "ipa": "/sˈin/"
+        },
+        "meaning": {
+          "fa": "بدون",
+          "en": "without"
+        },
+        "example": {
+          "text": "Ven tú y trae agua; revisaremos combustible, peajes, cobertura, franquicia y cualquier límite del contrato, sin suponer que todo está incluido.",
+          "translation": {
+            "fa": "خودت بیا و آب بیاور؛ سوخت و عوارض و پوشش و فرانشیز و محدودیت قرارداد را بررسی می‌کنیم، بدون فرض شامل‌بودن همه‌چیز.",
+            "en": "Come along and bring water; we will check fuel, tolls, coverage, excess and contract limits without assuming everything is included."
+          }
+        }
+      },
+      {
+        "id": "w070",
+        "text": "suponer",
+        "pronunciation": {
+          "faReading": "سوپُنِر",
+          "ipa": "/sˌuponˈeɾ/"
+        },
+        "meaning": {
+          "fa": "فرض‌کردن",
+          "en": "to assume"
+        },
+        "example": {
+          "text": "Ven tú y trae agua; revisaremos combustible, peajes, cobertura, franquicia y cualquier límite del contrato, sin suponer que todo está incluido.",
+          "translation": {
+            "fa": "خودت بیا و آب بیاور؛ سوخت و عوارض و پوشش و فرانشیز و محدودیت قرارداد را بررسی می‌کنیم، بدون فرض شامل‌بودن همه‌چیز.",
+            "en": "Come along and bring water; we will check fuel, tolls, coverage, excess and contract limits without assuming everything is included."
+          }
+        }
+      },
+      {
+        "id": "w071",
+        "text": "que",
+        "pronunciation": {
+          "faReading": "کِ",
+          "ipa": "/kˈe/"
+        },
+        "meaning": {
+          "fa": "که؛ پیوند یا ضمیر موصولی",
+          "en": "that; conjunction or relative pronoun"
+        },
+        "example": {
+          "text": "Ven tú y trae agua; revisaremos combustible, peajes, cobertura, franquicia y cualquier límite del contrato, sin suponer que todo está incluido.",
+          "translation": {
+            "fa": "خودت بیا و آب بیاور؛ سوخت و عوارض و پوشش و فرانشیز و محدودیت قرارداد را بررسی می‌کنیم، بدون فرض شامل‌بودن همه‌چیز.",
+            "en": "Come along and bring water; we will check fuel, tolls, coverage, excess and contract limits without assuming everything is included."
+          }
+        }
+      },
+      {
+        "id": "w072",
+        "text": "todo",
+        "pronunciation": {
+          "faReading": "تُدُ",
+          "ipa": "/tˈodo/"
+        },
+        "meaning": {
+          "fa": "همه‌چیز؛ تمام",
+          "en": "everything; all"
+        },
+        "example": {
+          "text": "Ven tú y trae agua; revisaremos combustible, peajes, cobertura, franquicia y cualquier límite del contrato, sin suponer que todo está incluido.",
+          "translation": {
+            "fa": "خودت بیا و آب بیاور؛ سوخت و عوارض و پوشش و فرانشیز و محدودیت قرارداد را بررسی می‌کنیم، بدون فرض شامل‌بودن همه‌چیز.",
+            "en": "Come along and bring water; we will check fuel, tolls, coverage, excess and contract limits without assuming everything is included."
+          }
+        }
+      },
+      {
+        "id": "w073",
+        "text": "está",
+        "pronunciation": {
+          "faReading": "اِستا",
+          "ipa": "/estˈa/"
+        },
+        "meaning": {
+          "fa": "هست؛ قرار دارد",
+          "en": "is; is located"
+        },
+        "example": {
+          "text": "Ven tú y trae agua; revisaremos combustible, peajes, cobertura, franquicia y cualquier límite del contrato, sin suponer que todo está incluido.",
+          "translation": {
+            "fa": "خودت بیا و آب بیاور؛ سوخت و عوارض و پوشش و فرانشیز و محدودیت قرارداد را بررسی می‌کنیم، بدون فرض شامل‌بودن همه‌چیز.",
+            "en": "Come along and bring water; we will check fuel, tolls, coverage, excess and contract limits without assuming everything is included."
+          }
+        }
+      },
+      {
+        "id": "w074",
+        "text": "incluido",
+        "pronunciation": {
+          "faReading": "اینکلویدُ",
+          "ipa": "/ˌinkluˈido/"
+        },
+        "meaning": {
+          "fa": "شامل؛ حساب‌شده",
+          "en": "included"
+        },
+        "example": {
+          "text": "Ven tú y trae agua; revisaremos combustible, peajes, cobertura, franquicia y cualquier límite del contrato, sin suponer que todo está incluido.",
+          "translation": {
+            "fa": "خودت بیا و آب بیاور؛ سوخت و عوارض و پوشش و فرانشیز و محدودیت قرارداد را بررسی می‌کنیم، بدون فرض شامل‌بودن همه‌چیز.",
+            "en": "Come along and bring water; we will check fuel, tolls, coverage, excess and contract limits without assuming everything is included."
+          }
+        }
+      },
+      {
+        "id": "w075",
+        "text": "cuándo",
+        "pronunciation": {
+          "faReading": "کواندُ",
+          "ipa": "/kwˈando/"
+        },
+        "meaning": {
+          "fa": "چه زمانی",
+          "en": "when"
+        },
+        "example": {
+          "text": "¿Cuándo hay que devolverlo y quién puede conducir?",
+          "translation": {
+            "fa": "کی باید پس بدهیم و چه کسی اجازهٔ رانندگی دارد؟",
+            "en": "When must it be returned, and who may drive?"
+          }
+        }
+      },
+      {
+        "id": "w076",
+        "text": "hay",
+        "pronunciation": {
+          "faReading": "اَی",
+          "ipa": "/ˈai/"
+        },
+        "meaning": {
+          "fa": "وجود دارد",
+          "en": "there is; there are"
+        },
+        "example": {
+          "text": "¿Cuándo hay que devolverlo y quién puede conducir?",
+          "translation": {
+            "fa": "کی باید پس بدهیم و چه کسی اجازهٔ رانندگی دارد؟",
+            "en": "When must it be returned, and who may drive?"
+          }
+        }
+      },
+      {
+        "id": "w077",
+        "text": "devolverlo",
+        "pronunciation": {
+          "faReading": "دِبُلبِرلُ",
+          "ipa": "/dˌebolbˈeɾlo/"
+        },
+        "meaning": {
+          "fa": "بازگرداندن آن؛ خودروی اجاره‌ای",
+          "en": "to return it; the rental car"
+        },
+        "example": {
+          "text": "¿Cuándo hay que devolverlo y quién puede conducir?",
+          "translation": {
+            "fa": "کی باید پس بدهیم و چه کسی اجازهٔ رانندگی دارد؟",
+            "en": "When must it be returned, and who may drive?"
+          }
+        }
+      },
+      {
+        "id": "w078",
+        "text": "quién",
+        "pronunciation": {
+          "faReading": "کیِن",
+          "ipa": "/kjˈen/"
+        },
+        "meaning": {
+          "fa": "چه کسی",
+          "en": "who"
+        },
+        "example": {
+          "text": "¿Cuándo hay que devolverlo y quién puede conducir?",
+          "translation": {
+            "fa": "کی باید پس بدهیم و چه کسی اجازهٔ رانندگی دارد؟",
+            "en": "When must it be returned, and who may drive?"
+          }
+        }
+      },
+      {
+        "id": "w079",
+        "text": "puede",
+        "pronunciation": {
+          "faReading": "پوِدِ",
+          "ipa": "/pwˈede/"
+        },
+        "meaning": {
+          "fa": "می‌توانید؛ می‌تواند",
+          "en": "can, formal you; can"
+        },
+        "example": {
+          "text": "¿Cuándo hay que devolverlo y quién puede conducir?",
+          "translation": {
+            "fa": "کی باید پس بدهیم و چه کسی اجازهٔ رانندگی دارد؟",
+            "en": "When must it be returned, and who may drive?"
+          }
+        }
+      },
+      {
+        "id": "w080",
+        "text": "conducir",
+        "pronunciation": {
+          "faReading": "کُندوسیر",
+          "ipa": "/kˌondusˈiɾ/"
+        },
+        "meaning": {
+          "fa": "رانندگی‌کردن",
+          "en": "to drive"
+        },
+        "example": {
+          "text": "¿Cuándo hay que devolverlo y quién puede conducir?",
+          "translation": {
+            "fa": "کی باید پس بدهیم و چه کسی اجازهٔ رانندگی دارد؟",
+            "en": "When must it be returned, and who may drive?"
+          }
+        }
+      },
+      {
+        "id": "w081",
+        "text": "devolución",
+        "pronunciation": {
+          "faReading": "دِبُلوسیُن",
+          "ipa": "/dˌebolusjˈon/"
+        },
+        "meaning": {
+          "fa": "بازگرداندن؛ دربارهٔ خودروی اجاره‌ای",
+          "en": "return; of the rental car"
+        },
+        "example": {
+          "text": "La devolución prevista es el domingo por la noche; confirmaré la hora, el lugar y los conductores autorizados en el contrato.",
+          "translation": {
+            "fa": "بازگشت موردنظر یکشنبه شب است؛ ساعت و محل و رانندگان مجاز را در قرارداد تأیید می‌کنم.",
+            "en": "The planned return is Sunday night; I will confirm time, place and authorized drivers in the contract."
+          }
+        }
+      },
+      {
+        "id": "w082",
+        "text": "prevista",
+        "pronunciation": {
+          "faReading": "پرِبیستا",
+          "ipa": "/pɾebˈista/"
+        },
+        "meaning": {
+          "fa": "برنامه‌ریزی‌شده؛ مؤنث",
+          "en": "planned; feminine"
+        },
+        "example": {
+          "text": "La devolución prevista es el domingo por la noche; confirmaré la hora, el lugar y los conductores autorizados en el contrato.",
+          "translation": {
+            "fa": "بازگشت موردنظر یکشنبه شب است؛ ساعت و محل و رانندگان مجاز را در قرارداد تأیید می‌کنم.",
+            "en": "The planned return is Sunday night; I will confirm time, place and authorized drivers in the contract."
+          }
+        }
+      },
+      {
+        "id": "w083",
+        "text": "domingo",
+        "pronunciation": {
+          "faReading": "دُمینگُ",
+          "ipa": "/domˈiŋɡo/"
+        },
+        "meaning": {
+          "fa": "یکشنبه",
+          "en": "Sunday"
+        },
+        "example": {
+          "text": "La devolución prevista es el domingo por la noche; confirmaré la hora, el lugar y los conductores autorizados en el contrato.",
+          "translation": {
+            "fa": "بازگشت موردنظر یکشنبه شب است؛ ساعت و محل و رانندگان مجاز را در قرارداد تأیید می‌کنم.",
+            "en": "The planned return is Sunday night; I will confirm time, place and authorized drivers in the contract."
+          }
+        }
+      },
+      {
+        "id": "w084",
+        "text": "noche",
+        "pronunciation": {
+          "faReading": "نُچِ",
+          "ipa": "/nˈotʃe/"
+        },
+        "meaning": {
+          "fa": "شب",
+          "en": "night"
+        },
+        "example": {
+          "text": "La devolución prevista es el domingo por la noche; confirmaré la hora, el lugar y los conductores autorizados en el contrato.",
+          "translation": {
+            "fa": "بازگشت موردنظر یکشنبه شب است؛ ساعت و محل و رانندگان مجاز را در قرارداد تأیید می‌کنم.",
+            "en": "The planned return is Sunday night; I will confirm time, place and authorized drivers in the contract."
+          }
+        }
+      },
+      {
+        "id": "w085",
+        "text": "confirmaré",
+        "pronunciation": {
+          "faReading": "کُنفیرمارِ",
+          "ipa": "/kˌonfiɾmaɾˈe/"
+        },
+        "meaning": {
+          "fa": "تأیید خواهم کرد",
+          "en": "I will confirm"
+        },
+        "example": {
+          "text": "La devolución prevista es el domingo por la noche; confirmaré la hora, el lugar y los conductores autorizados en el contrato.",
+          "translation": {
+            "fa": "بازگشت موردنظر یکشنبه شب است؛ ساعت و محل و رانندگان مجاز را در قرارداد تأیید می‌کنم.",
+            "en": "The planned return is Sunday night; I will confirm time, place and authorized drivers in the contract."
+          }
+        }
+      },
+      {
+        "id": "w086",
+        "text": "lugar",
+        "pronunciation": {
+          "faReading": "لوگار",
+          "ipa": "/luɡˈaɾ/"
+        },
+        "meaning": {
+          "fa": "جا؛ محل",
+          "en": "place"
+        },
+        "example": {
+          "text": "La devolución prevista es el domingo por la noche; confirmaré la hora, el lugar y los conductores autorizados en el contrato.",
+          "translation": {
+            "fa": "بازگشت موردنظر یکشنبه شب است؛ ساعت و محل و رانندگان مجاز را در قرارداد تأیید می‌کنم.",
+            "en": "The planned return is Sunday night; I will confirm time, place and authorized drivers in the contract."
+          }
+        }
+      },
+      {
+        "id": "w087",
+        "text": "los",
+        "pronunciation": {
+          "faReading": "لُس",
+          "ipa": "/lˈos/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مذکر جمع",
+          "en": "the; masculine plural"
+        },
+        "example": {
+          "text": "La devolución prevista es el domingo por la noche; confirmaré la hora, el lugar y los conductores autorizados en el contrato.",
+          "translation": {
+            "fa": "بازگشت موردنظر یکشنبه شب است؛ ساعت و محل و رانندگان مجاز را در قرارداد تأیید می‌کنم.",
+            "en": "The planned return is Sunday night; I will confirm time, place and authorized drivers in the contract."
+          }
+        }
+      },
+      {
+        "id": "w088",
+        "text": "conductores",
+        "pronunciation": {
+          "faReading": "کُندوکتُرِس",
+          "ipa": "/kˌonduktˈoɾes/"
+        },
+        "meaning": {
+          "fa": "رانندگان",
+          "en": "drivers"
+        },
+        "example": {
+          "text": "La devolución prevista es el domingo por la noche; confirmaré la hora, el lugar y los conductores autorizados en el contrato.",
+          "translation": {
+            "fa": "بازگشت موردنظر یکشنبه شب است؛ ساعت و محل و رانندگان مجاز را در قرارداد تأیید می‌کنم.",
+            "en": "The planned return is Sunday night; I will confirm time, place and authorized drivers in the contract."
+          }
+        }
+      },
+      {
+        "id": "w089",
+        "text": "autorizados",
+        "pronunciation": {
+          "faReading": "اَوتُریسادُس",
+          "ipa": "/ˌautoɾisˈados/"
+        },
+        "meaning": {
+          "fa": "مجاز؛ مذکر جمع",
+          "en": "authorized; masculine plural"
+        },
+        "example": {
+          "text": "La devolución prevista es el domingo por la noche; confirmaré la hora, el lugar y los conductores autorizados en el contrato.",
+          "translation": {
+            "fa": "بازگشت موردنظر یکشنبه شب است؛ ساعت و محل و رانندگان مجاز را در قرارداد تأیید می‌کنم.",
+            "en": "The planned return is Sunday night; I will confirm time, place and authorized drivers in the contract."
+          }
+        }
+      },
+      {
+        "id": "w090",
+        "text": "en",
+        "pronunciation": {
+          "faReading": "اِن",
+          "ipa": "/ˈen/"
+        },
+        "meaning": {
+          "fa": "در",
+          "en": "in"
+        },
+        "example": {
+          "text": "La devolución prevista es el domingo por la noche; confirmaré la hora, el lugar y los conductores autorizados en el contrato.",
+          "translation": {
+            "fa": "بازگشت موردنظر یکشنبه شب است؛ ساعت و محل و رانندگان مجاز را در قرارداد تأیید می‌کنم.",
+            "en": "The planned return is Sunday night; I will confirm time, place and authorized drivers in the contract."
+          }
+        }
+      },
+      {
+        "id": "w091",
+        "text": "podemos",
+        "pronunciation": {
+          "faReading": "پُدِمُس",
+          "ipa": "/podˈemos/"
+        },
+        "meaning": {
+          "fa": "می‌توانیم",
+          "en": "we can"
+        },
+        "example": {
+          "text": "Podemos quedar en tu casa a las ocho de la mañana, si antes confirmamos que el plan es viable.",
+          "translation": {
+            "fa": "اگر پیش‌تر عملی‌بودن برنامه را تأیید کنیم، می‌توانیم ساعت هشت صبح خانه‌ات قرار بگذاریم.",
+            "en": "We can meet at your home at eight in the morning if we first confirm the plan is viable."
+          }
+        }
+      },
+      {
+        "id": "w092",
+        "text": "quedar",
+        "pronunciation": {
+          "faReading": "کِدار",
+          "ipa": "/kedˈaɾ/"
+        },
+        "meaning": {
+          "fa": "قرارگذاشتن؛ ملاقات‌کردن",
+          "en": "to arrange to meet"
+        },
+        "example": {
+          "text": "Podemos quedar en tu casa a las ocho de la mañana, si antes confirmamos que el plan es viable.",
+          "translation": {
+            "fa": "اگر پیش‌تر عملی‌بودن برنامه را تأیید کنیم، می‌توانیم ساعت هشت صبح خانه‌ات قرار بگذاریم.",
+            "en": "We can meet at your home at eight in the morning if we first confirm the plan is viable."
+          }
+        }
+      },
+      {
+        "id": "w093",
+        "text": "tu",
+        "pronunciation": {
+          "faReading": "تو",
+          "ipa": "/tˈu/"
+        },
+        "meaning": {
+          "fa": "تو؛ ملکی",
+          "en": "your, informal"
+        },
+        "example": {
+          "text": "Podemos quedar en tu casa a las ocho de la mañana, si antes confirmamos que el plan es viable.",
+          "translation": {
+            "fa": "اگر پیش‌تر عملی‌بودن برنامه را تأیید کنیم، می‌توانیم ساعت هشت صبح خانه‌ات قرار بگذاریم.",
+            "en": "We can meet at your home at eight in the morning if we first confirm the plan is viable."
+          }
+        }
+      },
+      {
+        "id": "w094",
+        "text": "casa",
+        "pronunciation": {
+          "faReading": "کاسا",
+          "ipa": "/kˈasa/"
+        },
+        "meaning": {
+          "fa": "خانه",
+          "en": "home"
+        },
+        "example": {
+          "text": "Podemos quedar en tu casa a las ocho de la mañana, si antes confirmamos que el plan es viable.",
+          "translation": {
+            "fa": "اگر پیش‌تر عملی‌بودن برنامه را تأیید کنیم، می‌توانیم ساعت هشت صبح خانه‌ات قرار بگذاریم.",
+            "en": "We can meet at your home at eight in the morning if we first confirm the plan is viable."
+          }
+        }
+      },
+      {
+        "id": "w095",
+        "text": "ocho",
+        "pronunciation": {
+          "faReading": "اُچُ",
+          "ipa": "/ˈotʃo/"
+        },
+        "meaning": {
+          "fa": "هشت",
+          "en": "eight"
+        },
+        "example": {
+          "text": "Podemos quedar en tu casa a las ocho de la mañana, si antes confirmamos que el plan es viable.",
+          "translation": {
+            "fa": "اگر پیش‌تر عملی‌بودن برنامه را تأیید کنیم، می‌توانیم ساعت هشت صبح خانه‌ات قرار بگذاریم.",
+            "en": "We can meet at your home at eight in the morning if we first confirm the plan is viable."
+          }
+        }
+      },
+      {
+        "id": "w096",
+        "text": "mañana",
+        "pronunciation": {
+          "faReading": "مانیانا",
+          "ipa": "/maɲˈana/"
+        },
+        "meaning": {
+          "fa": "صبح",
+          "en": "morning"
+        },
+        "example": {
+          "text": "Podemos quedar en tu casa a las ocho de la mañana, si antes confirmamos que el plan es viable.",
+          "translation": {
+            "fa": "اگر پیش‌تر عملی‌بودن برنامه را تأیید کنیم، می‌توانیم ساعت هشت صبح خانه‌ات قرار بگذاریم.",
+            "en": "We can meet at your home at eight in the morning if we first confirm the plan is viable."
+          }
+        }
+      },
+      {
+        "id": "w097",
+        "text": "si",
+        "pronunciation": {
+          "faReading": "سی",
+          "ipa": "/sˈi/"
+        },
+        "meaning": {
+          "fa": "اگر",
+          "en": "if"
+        },
+        "example": {
+          "text": "Podemos quedar en tu casa a las ocho de la mañana, si antes confirmamos que el plan es viable.",
+          "translation": {
+            "fa": "اگر پیش‌تر عملی‌بودن برنامه را تأیید کنیم، می‌توانیم ساعت هشت صبح خانه‌ات قرار بگذاریم.",
+            "en": "We can meet at your home at eight in the morning if we first confirm the plan is viable."
+          }
+        }
+      },
+      {
+        "id": "w098",
+        "text": "antes",
+        "pronunciation": {
+          "faReading": "اَنتِس",
+          "ipa": "/ˈantes/"
+        },
+        "meaning": {
+          "fa": "پیش؛ قبلاً",
+          "en": "before"
+        },
+        "example": {
+          "text": "Podemos quedar en tu casa a las ocho de la mañana, si antes confirmamos que el plan es viable.",
+          "translation": {
+            "fa": "اگر پیش‌تر عملی‌بودن برنامه را تأیید کنیم، می‌توانیم ساعت هشت صبح خانه‌ات قرار بگذاریم.",
+            "en": "We can meet at your home at eight in the morning if we first confirm the plan is viable."
+          }
+        }
+      },
+      {
+        "id": "w099",
+        "text": "confirmamos",
+        "pronunciation": {
+          "faReading": "کُنفیرمامُس",
+          "ipa": "/kˌonfiɾmˈamos/"
+        },
+        "meaning": {
+          "fa": "تأیید می‌کنیم",
+          "en": "we confirm"
+        },
+        "example": {
+          "text": "Podemos quedar en tu casa a las ocho de la mañana, si antes confirmamos que el plan es viable.",
+          "translation": {
+            "fa": "اگر پیش‌تر عملی‌بودن برنامه را تأیید کنیم، می‌توانیم ساعت هشت صبح خانه‌ات قرار بگذاریم.",
+            "en": "We can meet at your home at eight in the morning if we first confirm the plan is viable."
+          }
+        }
+      },
+      {
+        "id": "w100",
+        "text": "plan",
+        "pronunciation": {
+          "faReading": "پلان",
+          "ipa": "/plˈan/"
+        },
+        "meaning": {
+          "fa": "برنامه",
+          "en": "plan"
+        },
+        "example": {
+          "text": "Podemos quedar en tu casa a las ocho de la mañana, si antes confirmamos que el plan es viable.",
+          "translation": {
+            "fa": "اگر پیش‌تر عملی‌بودن برنامه را تأیید کنیم، می‌توانیم ساعت هشت صبح خانه‌ات قرار بگذاریم.",
+            "en": "We can meet at your home at eight in the morning if we first confirm the plan is viable."
+          }
+        }
+      },
+      {
+        "id": "w101",
+        "text": "viable",
+        "pronunciation": {
+          "faReading": "بیابلِ",
+          "ipa": "/bjˈable/"
+        },
+        "meaning": {
+          "fa": "عملی؛ امکان‌پذیر",
+          "en": "viable"
+        },
+        "example": {
+          "text": "Podemos quedar en tu casa a las ocho de la mañana, si antes confirmamos que el plan es viable.",
+          "translation": {
+            "fa": "اگر پیش‌تر عملی‌بودن برنامه را تأیید کنیم، می‌توانیم ساعت هشت صبح خانه‌ات قرار بگذاریم.",
+            "en": "We can meet at your home at eight in the morning if we first confirm the plan is viable."
+          }
+        }
+      },
+      {
+        "id": "w102",
+        "text": "acuerdo",
+        "pronunciation": {
+          "faReading": "اَکوِردُ",
+          "ipa": "/akwˈeɾdo/"
+        },
+        "meaning": {
+          "fa": "توافق؛ در de acuerdo: موافق",
+          "en": "agreement; in de acuerdo: in agreement"
+        },
+        "example": {
+          "text": "De acuerdo, prepararé la ruta y revisaré el contrato antes de salir, sin usar el teléfono mientras conduzca.",
+          "translation": {
+            "fa": "حتماً؛ پیش از حرکت مسیر و قرارداد را آماده و بررسی می‌کنم، بدون استفاده از تلفن هنگام رانندگی.",
+            "en": "Of course; I will prepare the route and review the contract before leaving, without using the phone while driving."
+          }
+        }
+      },
+      {
+        "id": "w103",
+        "text": "prepararé",
+        "pronunciation": {
+          "faReading": "پرِپارارِ",
+          "ipa": "/pɾˌepaɾaɾˈe/"
+        },
+        "meaning": {
+          "fa": "آماده خواهم کرد",
+          "en": "I will prepare"
+        },
+        "example": {
+          "text": "De acuerdo, prepararé la ruta y revisaré el contrato antes de salir, sin usar el teléfono mientras conduzca.",
+          "translation": {
+            "fa": "حتماً؛ پیش از حرکت مسیر و قرارداد را آماده و بررسی می‌کنم، بدون استفاده از تلفن هنگام رانندگی.",
+            "en": "Of course; I will prepare the route and review the contract before leaving, without using the phone while driving."
+          }
+        }
+      },
+      {
+        "id": "w104",
+        "text": "salir",
+        "pronunciation": {
+          "faReading": "سالیر",
+          "ipa": "/salˈiɾ/"
+        },
+        "meaning": {
+          "fa": "بیرون‌رفتن",
+          "en": "to go out"
+        },
+        "example": {
+          "text": "De acuerdo, prepararé la ruta y revisaré el contrato antes de salir, sin usar el teléfono mientras conduzca.",
+          "translation": {
+            "fa": "حتماً؛ پیش از حرکت مسیر و قرارداد را آماده و بررسی می‌کنم، بدون استفاده از تلفن هنگام رانندگی.",
+            "en": "Of course; I will prepare the route and review the contract before leaving, without using the phone while driving."
+          }
+        }
+      },
+      {
+        "id": "w105",
+        "text": "usar",
+        "pronunciation": {
+          "faReading": "اوسار",
+          "ipa": "/usˈaɾ/"
+        },
+        "meaning": {
+          "fa": "استفاده‌کردن",
+          "en": "to use"
+        },
+        "example": {
+          "text": "De acuerdo, prepararé la ruta y revisaré el contrato antes de salir, sin usar el teléfono mientras conduzca.",
+          "translation": {
+            "fa": "حتماً؛ پیش از حرکت مسیر و قرارداد را آماده و بررسی می‌کنم، بدون استفاده از تلفن هنگام رانندگی.",
+            "en": "Of course; I will prepare the route and review the contract before leaving, without using the phone while driving."
+          }
+        }
+      },
+      {
+        "id": "w106",
+        "text": "teléfono",
+        "pronunciation": {
+          "faReading": "تِلِفُنُ",
+          "ipa": "/telˈefono/"
+        },
+        "meaning": {
+          "fa": "تلفن",
+          "en": "phone"
+        },
+        "example": {
+          "text": "De acuerdo, prepararé la ruta y revisaré el contrato antes de salir, sin usar el teléfono mientras conduzca.",
+          "translation": {
+            "fa": "حتماً؛ پیش از حرکت مسیر و قرارداد را آماده و بررسی می‌کنم، بدون استفاده از تلفن هنگام رانندگی.",
+            "en": "Of course; I will prepare the route and review the contract before leaving, without using the phone while driving."
+          }
+        }
+      },
+      {
+        "id": "w107",
+        "text": "mientras",
+        "pronunciation": {
+          "faReading": "میِنتراس",
+          "ipa": "/mjˈentɾas/"
+        },
+        "meaning": {
+          "fa": "هنگامی که",
+          "en": "while"
+        },
+        "example": {
+          "text": "De acuerdo, prepararé la ruta y revisaré el contrato antes de salir, sin usar el teléfono mientras conduzca.",
+          "translation": {
+            "fa": "حتماً؛ پیش از حرکت مسیر و قرارداد را آماده و بررسی می‌کنم، بدون استفاده از تلفن هنگام رانندگی.",
+            "en": "Of course; I will prepare the route and review the contract before leaving, without using the phone while driving."
+          }
+        }
+      },
+      {
+        "id": "w108",
+        "text": "conduzca",
+        "pronunciation": {
+          "faReading": "کُندوسکا",
+          "ipa": "/kondˈuska/"
+        },
+        "meaning": {
+          "fa": "رانندگی کنم؛ التزامی اول‌شخص",
+          "en": "I drive; first-person subjunctive"
+        },
+        "example": {
+          "text": "De acuerdo, prepararé la ruta y revisaré el contrato antes de salir, sin usar el teléfono mientras conduzca.",
+          "translation": {
+            "fa": "حتماً؛ پیش از حرکت مسیر و قرارداد را آماده و بررسی می‌کنم، بدون استفاده از تلفن هنگام رانندگی.",
+            "en": "Of course; I will prepare the route and review the contract before leaving, without using the phone while driving."
+          }
+        }
+      },
+      {
+        "id": "w109",
+        "text": "gracias",
+        "pronunciation": {
+          "faReading": "گراسیاس",
+          "ipa": "/ɡɾˈasjas/"
+        },
+        "meaning": {
+          "fa": "ممنون",
+          "en": "thanks"
+        },
+        "example": {
+          "text": "Gracias, el alquiler está hecho, pero la salida y la devolución aún no han ocurrido.",
+          "translation": {
+            "fa": "ممنون؛ اجاره انجام شده، ولی گردش و بازگرداندن هنوز اتفاق نیفتاده‌اند.",
+            "en": "Thank you; the rental is arranged, but the outing and return have not happened yet."
+          }
+        }
+      },
+      {
+        "id": "w110",
+        "text": "hecho",
+        "pronunciation": {
+          "faReading": "اِچُ",
+          "ipa": "/ˈetʃo/"
+        },
+        "meaning": {
+          "fa": "کرده؛ یا در dar por hecho: قطعی فرض‌کردن",
+          "en": "done; or in dar por hecho: assumed"
+        },
+        "example": {
+          "text": "Gracias, el alquiler está hecho, pero la salida y la devolución aún no han ocurrido.",
+          "translation": {
+            "fa": "ممنون؛ اجاره انجام شده، ولی گردش و بازگرداندن هنوز اتفاق نیفتاده‌اند.",
+            "en": "Thank you; the rental is arranged, but the outing and return have not happened yet."
+          }
+        }
+      },
+      {
+        "id": "w111",
+        "text": "aún",
+        "pronunciation": {
+          "faReading": "اَون",
+          "ipa": "/aˈun/"
+        },
+        "meaning": {
+          "fa": "هنوز",
+          "en": "still"
+        },
+        "example": {
+          "text": "Gracias, el alquiler está hecho, pero la salida y la devolución aún no han ocurrido.",
+          "translation": {
+            "fa": "ممنون؛ اجاره انجام شده، ولی گردش و بازگرداندن هنوز اتفاق نیفتاده‌اند.",
+            "en": "Thank you; the rental is arranged, but the outing and return have not happened yet."
+          }
+        }
+      },
+      {
+        "id": "w112",
+        "text": "han",
+        "pronunciation": {
+          "faReading": "اَن",
+          "ipa": "/ˈan/"
+        },
+        "meaning": {
+          "fa": "فعل کمکی گذشتهٔ نقلی سوم‌شخص جمع",
+          "en": "have; third-person plural perfect auxiliary"
+        },
+        "example": {
+          "text": "Gracias, el alquiler está hecho, pero la salida y la devolución aún no han ocurrido.",
+          "translation": {
+            "fa": "ممنون؛ اجاره انجام شده، ولی گردش و بازگرداندن هنوز اتفاق نیفتاده‌اند.",
+            "en": "Thank you; the rental is arranged, but the outing and return have not happened yet."
+          }
+        }
+      },
+      {
+        "id": "w113",
+        "text": "ocurrido",
+        "pronunciation": {
+          "faReading": "اُکوریدُ",
+          "ipa": "/ˌokurˈido/"
+        },
+        "meaning": {
+          "fa": "رخ‌داده",
+          "en": "happened"
+        },
+        "example": {
+          "text": "Gracias, el alquiler está hecho, pero la salida y la devolución aún no han ocurrido.",
+          "translation": {
+            "fa": "ممنون؛ اجاره انجام شده، ولی گردش و بازگرداندن هنوز اتفاق نیفتاده‌اند.",
+            "en": "Thank you; the rental is arranged, but the outing and return have not happened yet."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "اجارهٔ انجام‌شده",
+          "en": "An arranged rental"
+        },
+        "explanation": {
+          "fa": "he alquilado نقلی اول‌شخص است؛ عنوان با رضا گوینده و اکسل هماهنگ شده، نه آرش.",
+          "en": "He alquilado is first-person present perfect; the title matches Reza and workbook, not Arash."
+        },
+        "example": {
+          "text": "He alquilado un coche para el fin de semana, ¿te apetece planear una salida?",
+          "translation": {
+            "fa": "برای آخر هفته خودرو اجاره کرده‌ام؛ دوست داری گردشی برنامه‌ریزی کنیم؟",
+            "en": "I have rented a car for the weekend; would you like to plan an outing?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: he + participio — خودرو اجاره کرده‌ام",
+          "en": "Pattern: he + participio — I have rented a car"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "اجارهٔ انجام‌شده",
+              "en": "An arranged rental"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "He alquilado un coche"
+                },
+                {
+                  "text": "he + participio"
+                },
+                {
+                  "fa": "خودرو اجاره کرده‌ام",
+                  "en": "I have rented a car"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "بررسی پیش از سفر کوهستان",
+          "en": "Checking before a mountain trip"
+        },
+        "explanation": {
+          "fa": "tiempo اینجا هواست؛ مقصد پیشنهاد است و هوا یا آسایش مسیر تضمین نشده.",
+          "en": "Tiempo here means weather; the destination is proposed and weather or route comfort is not guaranteed."
+        },
+        "example": {
+          "text": "Me gustaría ir a una zona montañosa, pero primero revisaré el tiempo y el estado de las carreteras.",
+          "translation": {
+            "fa": "دوست دارم به منطقهٔ کوهستانی برویم، ولی اول هوا و وضعیت جاده‌ها را بررسی می‌کنم.",
+            "en": "I would like to go to a mountain area, but will check weather and road conditions first."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: primero + futuro — اول هوا را بررسی می‌کنم",
+          "en": "Pattern: primero + futuro — I will check weather first"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بررسی پیش از سفر کوهستان",
+              "en": "Checking before a mountain trip"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "primero revisaré el tiempo"
+                },
+                {
+                  "text": "primero + futuro"
+                },
+                {
+                  "fa": "اول هوا را بررسی می‌کنم",
+                  "en": "I will check weather first"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "مدت برآوردی",
+          "en": "An estimated duration"
+        },
+        "explanation": {
+          "fa": "یک ساعت و نیم تخمین است؛ با ساعت ملاقات یا موعد برگشت فرق دارد.",
+          "en": "An hour and a half is an estimate, distinct from meeting time or return deadline."
+        },
+        "example": {
+          "text": "Calculo una hora y media, según la ruta y las condiciones; no es una hora de llegada garantizada.",
+          "translation": {
+            "fa": "یک ساعت و نیم برآورد می‌کنم، بسته به مسیر و شرایط؛ زمان رسیدن تضمینی نیست.",
+            "en": "I estimate an hour and a half depending on route and conditions; it is not a guaranteed arrival time."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: una hora y media — یک ساعت و نیم",
+          "en": "Pattern: una hora y media — an hour and a half"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "مدت برآوردی",
+              "en": "An estimated duration"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "una hora y media"
+                },
+                {
+                  "text": "una hora y media"
+                },
+                {
+                  "fa": "یک ساعت و نیم",
+                  "en": "an hour and a half"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "امر صمیمی طبیعی",
+          "en": "Natural informal commands"
+        },
+        "explanation": {
+          "fa": "ven و trae امر tú هستند؛ solo trae tú نادرست به دعوت طبیعی اصلاح شده و هزینه‌ها باید بررسی شوند.",
+          "en": "Ven and trae are tú commands, correcting source solo trae tú; costs still need checking."
+        },
+        "example": {
+          "text": "Ven tú y trae agua; revisaremos combustible, peajes, cobertura, franquicia y cualquier límite del contrato, sin suponer que todo está incluido.",
+          "translation": {
+            "fa": "خودت بیا و آب بیاور؛ سوخت و عوارض و پوشش و فرانشیز و محدودیت قرارداد را بررسی می‌کنیم، بدون فرض شامل‌بودن همه‌چیز.",
+            "en": "Come along and bring water; we will check fuel, tolls, coverage, excess and contract limits without assuming everything is included."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: ven + trae — خودت بیا و آب بیاور",
+          "en": "Pattern: ven + trae — come along and bring water"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "امر صمیمی طبیعی",
+              "en": "Natural informal commands"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Ven tú y trae agua"
+                },
+                {
+                  "text": "ven + trae"
+                },
+                {
+                  "fa": "خودت بیا و آب بیاور",
+                  "en": "come along and bring water"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "رانندهٔ مجاز قرارداد",
+          "en": "Contract-authorized drivers"
+        },
+        "explanation": {
+          "fa": "برگشت یکشنبه شب برنامه است؛ ساعت و محل و رانندهٔ مجاز و پوشش/فرانشیز بررسی می‌شوند.",
+          "en": "Sunday-night return is planned; time, place, authorized drivers and coverage/excess need checking."
+        },
+        "example": {
+          "text": "La devolución prevista es el domingo por la noche; confirmaré la hora, el lugar y los conductores autorizados en el contrato.",
+          "translation": {
+            "fa": "بازگشت موردنظر یکشنبه شب است؛ ساعت و محل و رانندگان مجاز را در قرارداد تأیید می‌کنم.",
+            "en": "The planned return is Sunday night; I will confirm time, place and authorized drivers in the contract."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: nombre + participio plural — رانندگان مجاز",
+          "en": "Pattern: nombre + participio plural — authorized drivers"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "رانندهٔ مجاز قرارداد",
+              "en": "Contract-authorized drivers"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "los conductores autorizados"
+                },
+                {
+                  "text": "nombre + participio plural"
+                },
+                {
+                  "fa": "رانندگان مجاز",
+                  "en": "authorized drivers"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g06",
+        "title": {
+          "fa": "اجاره در برابر سفر و بازگشت",
+          "en": "Rental versus outing and return"
+        },
+        "explanation": {
+          "fa": "اجاره گزارش شده ولی ملاقات هشت صبح و گردش و برگشت هنوز آینده‌اند.",
+          "en": "Rental is reported, but the eight-in-the-morning meeting, outing and return remain future."
+        },
+        "example": {
+          "text": "Gracias, el alquiler está hecho, pero la salida y la devolución aún no han ocurrido.",
+          "translation": {
+            "fa": "ممنون؛ اجاره انجام شده، ولی گردش و بازگرداندن هنوز اتفاق نیفتاده‌اند.",
+            "en": "Thank you; the rental is arranged, but the outing and return have not happened yet."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: aún no han + participio — گردش و بازگشت هنوز رخ نداده‌اند",
+          "en": "Pattern: aún no han + participio — the outing and return have not happened yet"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "اجاره در برابر سفر و بازگشت",
+              "en": "Rental versus outing and return"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "la salida y la devolución aún no han ocurrido"
+                },
+                {
+                  "text": "aún no han + participio"
+                },
+                {
+                  "fa": "گردش و بازگشت هنوز رخ نداده‌اند",
+                  "en": "the outing and return have not happened yet"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "He alquilado un coche",
+        "pronunciation": {
+          "faReading": "اِ اَلکیلادُ اون کُچِ",
+          "ipa": "/ˈe ˌalkilˈado ˈun kˈotʃe/"
+        },
+        "meaning": {
+          "fa": "خودرو اجاره کرده‌ام",
+          "en": "I have rented a car"
+        },
+        "context": {
+          "fa": "he alquilado نقلی اول‌شخص است؛ عنوان با رضا گوینده و اکسل هماهنگ شده، نه آرش.",
+          "en": "He alquilado is first-person present perfect; the title matches Reza and workbook, not Arash."
+        },
+        "example": {
+          "text": "He alquilado un coche para el fin de semana, ¿te apetece planear una salida?",
+          "translation": {
+            "fa": "برای آخر هفته خودرو اجاره کرده‌ام؛ دوست داری گردشی برنامه‌ریزی کنیم؟",
+            "en": "I have rented a car for the weekend; would you like to plan an outing?"
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "primero revisaré el tiempo",
+        "pronunciation": {
+          "faReading": "پریمِرُ رِبیسارِ اِل تیِمپُ",
+          "ipa": "/pɾimˈeɾo rˌebisaɾˈe el tjˈempo/"
+        },
+        "meaning": {
+          "fa": "اول هوا را بررسی می‌کنم",
+          "en": "I will check weather first"
+        },
+        "context": {
+          "fa": "tiempo اینجا هواست؛ مقصد پیشنهاد است و هوا یا آسایش مسیر تضمین نشده.",
+          "en": "Tiempo here means weather; the destination is proposed and weather or route comfort is not guaranteed."
+        },
+        "example": {
+          "text": "Me gustaría ir a una zona montañosa, pero primero revisaré el tiempo y el estado de las carreteras.",
+          "translation": {
+            "fa": "دوست دارم به منطقهٔ کوهستانی برویم، ولی اول هوا و وضعیت جاده‌ها را بررسی می‌کنم.",
+            "en": "I would like to go to a mountain area, but will check weather and road conditions first."
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "una hora y media",
+        "pronunciation": {
+          "faReading": "اونا اُرا ای مِدیا",
+          "ipa": "/ˈuna ˈoɾa i mˈedja/"
+        },
+        "meaning": {
+          "fa": "یک ساعت و نیم",
+          "en": "an hour and a half"
+        },
+        "context": {
+          "fa": "یک ساعت و نیم تخمین است؛ با ساعت ملاقات یا موعد برگشت فرق دارد.",
+          "en": "An hour and a half is an estimate, distinct from meeting time or return deadline."
+        },
+        "example": {
+          "text": "Calculo una hora y media, según la ruta y las condiciones; no es una hora de llegada garantizada.",
+          "translation": {
+            "fa": "یک ساعت و نیم برآورد می‌کنم، بسته به مسیر و شرایط؛ زمان رسیدن تضمینی نیست.",
+            "en": "I estimate an hour and a half depending on route and conditions; it is not a guaranteed arrival time."
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "Ven tú y trae agua",
+        "pronunciation": {
+          "faReading": "بِن تو ای تراِ اَگوا",
+          "ipa": "/bˈen tˈu i tɾˈae ˈaɡwa/"
+        },
+        "meaning": {
+          "fa": "خودت بیا و آب بیاور",
+          "en": "come along and bring water"
+        },
+        "context": {
+          "fa": "ven و trae امر tú هستند؛ solo trae tú نادرست به دعوت طبیعی اصلاح شده و هزینه‌ها باید بررسی شوند.",
+          "en": "Ven and trae are tú commands, correcting source solo trae tú; costs still need checking."
+        },
+        "example": {
+          "text": "Ven tú y trae agua; revisaremos combustible, peajes, cobertura, franquicia y cualquier límite del contrato, sin suponer que todo está incluido.",
+          "translation": {
+            "fa": "خودت بیا و آب بیاور؛ سوخت و عوارض و پوشش و فرانشیز و محدودیت قرارداد را بررسی می‌کنیم، بدون فرض شامل‌بودن همه‌چیز.",
+            "en": "Come along and bring water; we will check fuel, tolls, coverage, excess and contract limits without assuming everything is included."
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "los conductores autorizados",
+        "pronunciation": {
+          "faReading": "لُس کُندوکتُرِس اَوتُریسادُس",
+          "ipa": "/los kˌonduktˈoɾes ˌautoɾisˈados/"
+        },
+        "meaning": {
+          "fa": "رانندگان مجاز",
+          "en": "authorized drivers"
+        },
+        "context": {
+          "fa": "برگشت یکشنبه شب برنامه است؛ ساعت و محل و رانندهٔ مجاز و پوشش/فرانشیز بررسی می‌شوند.",
+          "en": "Sunday-night return is planned; time, place, authorized drivers and coverage/excess need checking."
+        },
+        "example": {
+          "text": "La devolución prevista es el domingo por la noche; confirmaré la hora, el lugar y los conductores autorizados en el contrato.",
+          "translation": {
+            "fa": "بازگشت موردنظر یکشنبه شب است؛ ساعت و محل و رانندگان مجاز را در قرارداد تأیید می‌کنم.",
+            "en": "The planned return is Sunday night; I will confirm time, place and authorized drivers in the contract."
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "la salida y la devolución aún no han ocurrido",
+        "pronunciation": {
+          "faReading": "لا سالیدا ای لا دِبُلوسیُن اَون نُ اَن اُکوریدُ",
+          "ipa": "/la salˈida i la dˌebolusjˈon aˈun nˈo ˈan ˌokurˈido/"
+        },
+        "meaning": {
+          "fa": "گردش و بازگشت هنوز رخ نداده‌اند",
+          "en": "the outing and return have not happened yet"
+        },
+        "context": {
+          "fa": "اجاره گزارش شده ولی ملاقات هشت صبح و گردش و برگشت هنوز آینده‌اند.",
+          "en": "Rental is reported, but the eight-in-the-morning meeting, outing and return remain future."
+        },
+        "example": {
+          "text": "Gracias, el alquiler está hecho, pero la salida y la devolución aún no han ocurrido.",
+          "translation": {
+            "fa": "ممنون؛ اجاره انجام شده، ولی گردش و بازگرداندن هنوز اتفاق نیفتاده‌اند.",
+            "en": "Thank you; the rental is arranged, but the outing and return have not happened yet."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "چه کسی خودرو اجاره کرده و چه می‌خواهند؟",
+          "en": "Who rented a car and what do they want?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "آرش؛ برگشت انجام‌شده",
+              "en": "Arash; a completed return"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "سارا؛ خرید خودرو",
+              "en": "Sara; car purchase"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "رضا؛ برنامه‌ریزی گردش آخر هفته",
+              "en": "Reza; planning a weekend outing"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "گوینده Reza و he alquilado اجاره را مشخص می‌کند.",
+          "en": "Speaker Reza and he alquilado establish the rental."
+        },
+        "evidenceTurnIds": [
+          "t01",
+          "t02"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "مقصد و مدت چه وضعی دارند؟",
+          "en": "What are the destination and duration status?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "سفر انجام‌شدهٔ چهار ساعت",
+              "en": "Completed four-hour trip"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "پیشنهاد منطقهٔ کوهستانی و برآورد یک ساعت و نیم پس از بررسی شرایط",
+              "en": "Proposed mountain area and estimated hour and a half subject to conditions"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "هوای تضمینی و مسیر قطعی",
+              "en": "Guaranteed weather and certain route"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "me gustaría و calculo پیشنهاد و برآوردند.",
+          "en": "Me gustaría and calculo mark proposal and estimate."
+        },
+        "evidenceTurnIds": [
+          "t03",
+          "t05"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "چه موارد قرارداد باید بررسی شوند؟",
+          "en": "Which rental terms need checking?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "سوخت، عوارض، پوشش/فرانشیز، محدودیت و رانندگان مجاز و برگشت",
+              "en": "Fuel, tolls, coverage/excess, limits, authorized drivers and return"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "همه‌چیز حتماً شامل است",
+              "en": "Everything certainly included"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "فقط رنگ خودرو",
+              "en": "Only car color"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "sin suponer que todo está incluido رد فرض پوشش کامل است.",
+          "en": "Sin suponer que todo está incluido rejects full-inclusion assumptions."
+        },
+        "evidenceTurnIds": [
+          "t07",
+          "t08",
+          "t09"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "برنامهٔ ملاقات و بازگشت چیست؟",
+          "en": "What are the meeting and return plans?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "هشت شب فرودگاه و جمعه برگشته",
+              "en": "Eight p.m. airport and already returned Friday"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "برگشت تضمینی بدون قرارداد",
+              "en": "Guaranteed return without contract"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "هشت صبح خانهٔ رضا مشروط به عملی‌بودن؛ یکشنبه شب با جزئیات قابل‌تأیید",
+              "en": "Eight a.m. at Reza’s if viable; Sunday night with details to confirm"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "si antes confirmamos و confirmaré برنامه را مشروط می‌کنند.",
+          "en": "Si antes confirmamos and confirmaré qualify the plan."
+        },
+        "evidenceTurnIds": [
+          "t09",
+          "t10"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "چه انجام شده و چه نشده؟",
+          "en": "What has and has not happened?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "هنوز اجاره هم نشده",
+              "en": "Not even rented yet"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "اجاره انجام شده؛ گردش و بازگشت هنوز نه",
+              "en": "Rental arranged; outing and return not yet"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "همهٔ سفر تمام است",
+              "en": "Whole trip complete"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "alquiler está hecho و aún no han ocurrido مرزها را روشن می‌کنند.",
+          "en": "Alquiler está hecho and aún no han ocurrido separate stages."
+        },
+        "evidenceTurnIds": [
+          "t11",
+          "t12"
+        ]
+      }
+    ]
+  }
+}

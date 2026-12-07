@@ -1,0 +1,4348 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "es-t09-s10",
+  "categoryId": "city-transport",
+  "targetLanguage": "es",
+  "locale": "es-419",
+  "level": "B1",
+  "title": {
+    "fa": "بلیتت کجاست؟",
+    "en": "Where Is Your Ticket?"
+  },
+  "objective": {
+    "fa": "بلیت گمشده را با بررسی رزرو دوباره چاپ کن و تحویل چاپ را از سوارشدن قطار جدا کن.",
+    "en": "Arrange reprinting a missing ticket through booking checks and distinguish reprint handover from train boarding."
+  },
+  "speakers": [
+    {
+      "id": "hossein",
+      "name": "Hossein",
+      "gender": "man"
+    },
+    {
+      "id": "agent",
+      "name": "Agent",
+      "gender": "woman"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "hossein",
+      "text": "No encuentro mi billete y el tren está a punto de salir, ¿puede ayudarme?",
+      "translation": {
+        "fa": "بلیتم را پیدا نمی‌کنم و قطار در آستانهٔ حرکت است؛ کمک می‌کنید؟",
+        "en": "I cannot find my ticket and the train is about to leave; can you help?"
+      },
+      "tokens": [
+        {
+          "surface": "No",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "encuentro",
+          "gloss": {
+            "fa": "پیدا می‌کنم",
+            "en": "I find"
+          }
+        },
+        {
+          "surface": "mi",
+          "gloss": {
+            "fa": "من؛ ملکی",
+            "en": "my"
+          }
+        },
+        {
+          "surface": "billete",
+          "gloss": {
+            "fa": "بلیت",
+            "en": "ticket"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "tren",
+          "gloss": {
+            "fa": "قطار",
+            "en": "train"
+          }
+        },
+        {
+          "surface": "está",
+          "gloss": {
+            "fa": "هست؛ قرار دارد",
+            "en": "is; is located"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "به؛ نشانگر مفعول شخصی",
+            "en": "to; personal-object marker"
+          }
+        },
+        {
+          "surface": "punto",
+          "gloss": {
+            "fa": "نقطه؛ محل",
+            "en": "point; spot"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "salir,",
+          "gloss": {
+            "fa": "حرکت‌کردن؛ قطار",
+            "en": "to depart; of the train"
+          }
+        },
+        {
+          "surface": "¿puede",
+          "gloss": {
+            "fa": "می‌توانید؛ می‌تواند",
+            "en": "can, formal you; can"
+          }
+        },
+        {
+          "surface": "ayudarme?",
+          "gloss": {
+            "fa": "کمک‌کردن به من",
+            "en": "to help me"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "agent",
+      "text": "Podemos comprobar la reserva; muestre su documento de identidad y la referencia si la tiene, sin dar claves.",
+      "translation": {
+        "fa": "می‌توانیم رزرو را بررسی کنیم؛ مدرک هویت و اگر دارید کد مرجع را نشان دهید، بدون دادن رمز.",
+        "en": "We can check the booking; show your identity document and reference if you have it, without sharing passwords."
+      },
+      "tokens": [
+        {
+          "surface": "Podemos",
+          "gloss": {
+            "fa": "می‌توانیم",
+            "en": "we can"
+          }
+        },
+        {
+          "surface": "comprobar",
+          "gloss": {
+            "fa": "بررسی‌کردن",
+            "en": "to check"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the; feminine singular"
+          }
+        },
+        {
+          "surface": "reserva;",
+          "gloss": {
+            "fa": "رزرو؛ اسم",
+            "en": "booking; noun"
+          }
+        },
+        {
+          "surface": "muestre",
+          "gloss": {
+            "fa": "نشان دهید؛ امر رسمی",
+            "en": "show; formal command"
+          }
+        },
+        {
+          "surface": "su",
+          "gloss": {
+            "fa": "شما؛ ملکی رسمی",
+            "en": "your; formal"
+          }
+        },
+        {
+          "surface": "documento",
+          "gloss": {
+            "fa": "مدرک",
+            "en": "document"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "identidad",
+          "gloss": {
+            "fa": "هویت",
+            "en": "identity"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the; feminine singular"
+          }
+        },
+        {
+          "surface": "referencia",
+          "gloss": {
+            "fa": "کد مرجع",
+            "en": "reference"
+          }
+        },
+        {
+          "surface": "si",
+          "gloss": {
+            "fa": "اگر؛ شرط",
+            "en": "if; conditional"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "آن را؛ کد مرجع را",
+            "en": "it; the booking reference"
+          }
+        },
+        {
+          "surface": "tiene,",
+          "gloss": {
+            "fa": "دارید؛ دارد",
+            "en": "you have, formal; has"
+          }
+        },
+        {
+          "surface": "sin",
+          "gloss": {
+            "fa": "بدون",
+            "en": "without"
+          }
+        },
+        {
+          "surface": "dar",
+          "gloss": {
+            "fa": "دادن",
+            "en": "to give"
+          }
+        },
+        {
+          "surface": "claves.",
+          "gloss": {
+            "fa": "رمزها",
+            "en": "passwords"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "hossein",
+      "text": "Aquí tiene mi pasaporte y la referencia, ¿hay algún cargo por reimprimirlo?",
+      "translation": {
+        "fa": "بفرمایید گذرنامه و کد مرجع؛ چاپ دوباره هزینه‌ای دارد؟",
+        "en": "Here are my passport and reference; is there a fee to reprint it?"
+      },
+      "tokens": [
+        {
+          "surface": "Aquí",
+          "gloss": {
+            "fa": "اینجا",
+            "en": "here"
+          }
+        },
+        {
+          "surface": "tiene",
+          "gloss": {
+            "fa": "دارید؛ دارد",
+            "en": "you have, formal; has"
+          }
+        },
+        {
+          "surface": "mi",
+          "gloss": {
+            "fa": "من؛ ملکی",
+            "en": "my"
+          }
+        },
+        {
+          "surface": "pasaporte",
+          "gloss": {
+            "fa": "گذرنامه",
+            "en": "passport"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "referencia,",
+          "gloss": {
+            "fa": "کد مرجع",
+            "en": "reference"
+          }
+        },
+        {
+          "surface": "¿hay",
+          "gloss": {
+            "fa": "وجود دارد",
+            "en": "there is; there are"
+          }
+        },
+        {
+          "surface": "algún",
+          "gloss": {
+            "fa": "یک؛ نوعی",
+            "en": "some; any"
+          }
+        },
+        {
+          "surface": "cargo",
+          "gloss": {
+            "fa": "هزینه",
+            "en": "charge"
+          }
+        },
+        {
+          "surface": "por",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "reimprimirlo?",
+          "gloss": {
+            "fa": "چاپ دوبارهٔ آن؛ بلیت",
+            "en": "to reprint it; the ticket"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "agent",
+      "text": "He localizado esta reserva y admite reimpresión sin cargo en este caso; no es una regla de todos los billetes.",
+      "translation": {
+        "fa": "این رزرو را پیدا کرده‌ام و در این مورد چاپ دوباره بی‌هزینه مجاز است؛ قاعدهٔ همهٔ بلیت‌ها نیست.",
+        "en": "I have located this booking and it allows a free reprint in this case; that is not a rule for every ticket."
+      },
+      "tokens": [
+        {
+          "surface": "He",
+          "gloss": {
+            "fa": "فعل کمکی گذشتهٔ نقلی، اول‌شخص مفرد",
+            "en": "have; first-person singular perfect auxiliary"
+          }
+        },
+        {
+          "surface": "localizado",
+          "gloss": {
+            "fa": "پیداکرده",
+            "en": "located"
+          }
+        },
+        {
+          "surface": "esta",
+          "gloss": {
+            "fa": "این، مؤنث",
+            "en": "this, feminine"
+          }
+        },
+        {
+          "surface": "reserva",
+          "gloss": {
+            "fa": "رزرو بلیت",
+            "en": "ticket booking"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "admite",
+          "gloss": {
+            "fa": "می‌پذیرد؛ اجازه می‌دهد",
+            "en": "accepts; allows"
+          }
+        },
+        {
+          "surface": "reimpresión",
+          "gloss": {
+            "fa": "چاپ دوباره",
+            "en": "reprint"
+          }
+        },
+        {
+          "surface": "sin",
+          "gloss": {
+            "fa": "بدون",
+            "en": "without"
+          }
+        },
+        {
+          "surface": "cargo",
+          "gloss": {
+            "fa": "هزینه",
+            "en": "charge"
+          }
+        },
+        {
+          "surface": "en",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "este",
+          "gloss": {
+            "fa": "این، مذکر",
+            "en": "this, masculine"
+          }
+        },
+        {
+          "surface": "caso;",
+          "gloss": {
+            "fa": "حالت؛ در en ese caso: در این صورت",
+            "en": "case; in en ese caso: in that case"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "es",
+          "gloss": {
+            "fa": "است",
+            "en": "is"
+          }
+        },
+        {
+          "surface": "una",
+          "gloss": {
+            "fa": "یک، مؤنث",
+            "en": "a; one, feminine"
+          }
+        },
+        {
+          "surface": "regla",
+          "gloss": {
+            "fa": "قانون",
+            "en": "rule"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "todos",
+          "gloss": {
+            "fa": "همه",
+            "en": "everyone; all"
+          }
+        },
+        {
+          "surface": "los",
+          "gloss": {
+            "fa": "حرف تعریف مذکر جمع",
+            "en": "the; masculine plural"
+          }
+        },
+        {
+          "surface": "billetes.",
+          "gloss": {
+            "fa": "بلیت‌ها",
+            "en": "tickets"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "hossein",
+      "text": "¿Cuánto puede tardar la reimpresión?",
+      "translation": {
+        "fa": "چاپ دوباره ممکن است چقدر طول بکشد؟",
+        "en": "How long might the reprint take?"
+      },
+      "tokens": [
+        {
+          "surface": "¿Cuánto",
+          "gloss": {
+            "fa": "چقدر",
+            "en": "how much; how long"
+          }
+        },
+        {
+          "surface": "puede",
+          "gloss": {
+            "fa": "می‌توانید؛ می‌تواند",
+            "en": "can, formal you; can"
+          }
+        },
+        {
+          "surface": "tardar",
+          "gloss": {
+            "fa": "طول‌کشیدن",
+            "en": "to take time"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "reimpresión?",
+          "gloss": {
+            "fa": "چاپ دوباره",
+            "en": "reprint"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "agent",
+      "text": "Estimo un minuto, espere aquí mientras la preparo; no puedo garantizar que llegue al tren.",
+      "translation": {
+        "fa": "یک دقیقه برآورد می‌کنم؛ اینجا هنگام آماده‌کردن منتظر بمانید؛ رسیدن به قطار را تضمین نمی‌کنم.",
+        "en": "I estimate a minute; wait here while I prepare it; I cannot guarantee you will catch the train."
+      },
+      "tokens": [
+        {
+          "surface": "Estimo",
+          "gloss": {
+            "fa": "برآورد می‌کنم",
+            "en": "I estimate"
+          }
+        },
+        {
+          "surface": "un",
+          "gloss": {
+            "fa": "یک، مذکر",
+            "en": "a; one, masculine"
+          }
+        },
+        {
+          "surface": "minuto,",
+          "gloss": {
+            "fa": "دقیقه",
+            "en": "minute"
+          }
+        },
+        {
+          "surface": "espere",
+          "gloss": {
+            "fa": "منتظر بمانید؛ امر رسمی",
+            "en": "wait; formal command"
+          }
+        },
+        {
+          "surface": "aquí",
+          "gloss": {
+            "fa": "اینجا",
+            "en": "here"
+          }
+        },
+        {
+          "surface": "mientras",
+          "gloss": {
+            "fa": "درحالی‌که؛ هم‌زمانی گذشته",
+            "en": "while; simultaneous past actions"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "آن را؛ چاپ دوباره را",
+            "en": "it; the reprint"
+          }
+        },
+        {
+          "surface": "preparo;",
+          "gloss": {
+            "fa": "آماده می‌کنم",
+            "en": "I prepare"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "puedo",
+          "gloss": {
+            "fa": "می‌توانم",
+            "en": "I can"
+          }
+        },
+        {
+          "surface": "garantizar",
+          "gloss": {
+            "fa": "تضمین‌کردن",
+            "en": "to guarantee"
+          }
+        },
+        {
+          "surface": "que",
+          "gloss": {
+            "fa": "که؛ پیوند یا ضمیر موصولی",
+            "en": "that; conjunction or relative pronoun"
+          }
+        },
+        {
+          "surface": "llegue",
+          "gloss": {
+            "fa": "برسید؛ التزامی رسمی",
+            "en": "you arrive; formal subjunctive"
+          }
+        },
+        {
+          "surface": "al",
+          "gloss": {
+            "fa": "به؛ ترکیب a و el",
+            "en": "to the; a + el"
+          }
+        },
+        {
+          "surface": "tren.",
+          "gloss": {
+            "fa": "قطار",
+            "en": "train"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "hossein",
+      "text": "Según el horario sale en cinco minutos, comprobaré el acceso sin correr riesgos.",
+      "translation": {
+        "fa": "طبق جدول پنج دقیقه دیگر حرکت می‌کند؛ دسترسی را بدون خطرکردن بررسی می‌کنم.",
+        "en": "According to the timetable it leaves in five minutes; I will check access without taking risks."
+      },
+      "tokens": [
+        {
+          "surface": "Según",
+          "gloss": {
+            "fa": "مطابق با",
+            "en": "according to"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "horario",
+          "gloss": {
+            "fa": "برنامهٔ زمانی",
+            "en": "schedule"
+          }
+        },
+        {
+          "surface": "sale",
+          "gloss": {
+            "fa": "حرکت می‌کند؛ دربارهٔ قطار یا پرواز",
+            "en": "departs; of a train or flight"
+          }
+        },
+        {
+          "surface": "en",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "cinco",
+          "gloss": {
+            "fa": "پنج",
+            "en": "five"
+          }
+        },
+        {
+          "surface": "minutos,",
+          "gloss": {
+            "fa": "دقیقه‌ها؛ دقیقه",
+            "en": "minutes"
+          }
+        },
+        {
+          "surface": "comprobaré",
+          "gloss": {
+            "fa": "بررسی خواهم کرد",
+            "en": "I will check"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "acceso",
+          "gloss": {
+            "fa": "ورود؛ دسترسی",
+            "en": "access; entry"
+          }
+        },
+        {
+          "surface": "sin",
+          "gloss": {
+            "fa": "بدون",
+            "en": "without"
+          }
+        },
+        {
+          "surface": "correr",
+          "gloss": {
+            "fa": "دویدن",
+            "en": "to run"
+          }
+        },
+        {
+          "surface": "riesgos.",
+          "gloss": {
+            "fa": "ریسک‌ها",
+            "en": "risks"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "agent",
+      "text": "La reimpresión está lista, aquí tiene el billete; la puerta indicada está a su izquierda, confirme también el panel.",
+      "translation": {
+        "fa": "چاپ دوباره آماده است؛ بفرمایید بلیت؛ درِ درج‌شده سمت چپ شماست، تابلو را هم بررسی کنید.",
+        "en": "The reprint is ready; here is the ticket; the indicated gate is on your left; check the board too."
+      },
+      "tokens": [
+        {
+          "surface": "La",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "reimpresión",
+          "gloss": {
+            "fa": "چاپ دوباره",
+            "en": "reprint"
+          }
+        },
+        {
+          "surface": "está",
+          "gloss": {
+            "fa": "هست؛ قرار دارد",
+            "en": "is; is located"
+          }
+        },
+        {
+          "surface": "lista,",
+          "gloss": {
+            "fa": "آماده؛ مؤنث",
+            "en": "ready; feminine"
+          }
+        },
+        {
+          "surface": "aquí",
+          "gloss": {
+            "fa": "اینجا",
+            "en": "here"
+          }
+        },
+        {
+          "surface": "tiene",
+          "gloss": {
+            "fa": "دارید؛ دارد",
+            "en": "you have, formal; has"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "billete;",
+          "gloss": {
+            "fa": "بلیت",
+            "en": "ticket"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "puerta",
+          "gloss": {
+            "fa": "دروازهٔ دسترسی قطار",
+            "en": "train access gate"
+          }
+        },
+        {
+          "surface": "indicada",
+          "gloss": {
+            "fa": "درج‌شده؛ مؤنث",
+            "en": "stated; feminine"
+          }
+        },
+        {
+          "surface": "está",
+          "gloss": {
+            "fa": "هست؛ قرار دارد",
+            "en": "is; is located"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "به؛ نشانگر مفعول شخصی",
+            "en": "to; personal-object marker"
+          }
+        },
+        {
+          "surface": "su",
+          "gloss": {
+            "fa": "شما؛ ملکی رسمی",
+            "en": "your; formal"
+          }
+        },
+        {
+          "surface": "izquierda,",
+          "gloss": {
+            "fa": "سمت چپ",
+            "en": "left"
+          }
+        },
+        {
+          "surface": "confirme",
+          "gloss": {
+            "fa": "تأیید کند یا کنید؛ التزامی یا امر رسمی",
+            "en": "confirms; subjunctive or formal command"
+          }
+        },
+        {
+          "surface": "también",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "panel.",
+          "gloss": {
+            "fa": "تابلوی اطلاعات",
+            "en": "information board"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "hossein",
+      "text": "Gracias, ya tengo el billete, pero todavía no he embarcado.",
+      "translation": {
+        "fa": "ممنون؛ الان بلیت دارم، ولی هنوز سوار نشده‌ام.",
+        "en": "Thank you; I now have the ticket, but have not boarded yet."
+      },
+      "tokens": [
+        {
+          "surface": "Gracias,",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        },
+        {
+          "surface": "ya",
+          "gloss": {
+            "fa": "قبلاً؛ تاکنون",
+            "en": "already"
+          }
+        },
+        {
+          "surface": "tengo",
+          "gloss": {
+            "fa": "دارم",
+            "en": "I have"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "billete,",
+          "gloss": {
+            "fa": "بلیت",
+            "en": "ticket"
+          }
+        },
+        {
+          "surface": "pero",
+          "gloss": {
+            "fa": "اما",
+            "en": "but"
+          }
+        },
+        {
+          "surface": "todavía",
+          "gloss": {
+            "fa": "هنوز",
+            "en": "yet; still"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "he",
+          "gloss": {
+            "fa": "فعل کمکی گذشتهٔ نقلی، اول‌شخص مفرد",
+            "en": "have; first-person singular perfect auxiliary"
+          }
+        },
+        {
+          "surface": "embarcado.",
+          "gloss": {
+            "fa": "سوارشده",
+            "en": "boarded"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "agent",
+      "text": "Si su servicio admite billete digital, puede consultar cómo guardarlo y mostrarlo; no todos aceptan cualquier captura.",
+      "translation": {
+        "fa": "اگر سرویس شما بلیت دیجیتال می‌پذیرد، روش نگهداری و نمایش را بررسی کنید؛ همه هر اسکرین‌شاتی را نمی‌پذیرند.",
+        "en": "If your service accepts digital tickets, check how to store and show one; not every service accepts any screenshot."
+      },
+      "tokens": [
+        {
+          "surface": "Si",
+          "gloss": {
+            "fa": "اگر",
+            "en": "if"
+          }
+        },
+        {
+          "surface": "su",
+          "gloss": {
+            "fa": "شما؛ ملکی رسمی",
+            "en": "your; formal"
+          }
+        },
+        {
+          "surface": "servicio",
+          "gloss": {
+            "fa": "خدمات",
+            "en": "service"
+          }
+        },
+        {
+          "surface": "admite",
+          "gloss": {
+            "fa": "می‌پذیرد؛ اجازه می‌دهد",
+            "en": "accepts; allows"
+          }
+        },
+        {
+          "surface": "billete",
+          "gloss": {
+            "fa": "بلیت",
+            "en": "ticket"
+          }
+        },
+        {
+          "surface": "digital,",
+          "gloss": {
+            "fa": "دیجیتال",
+            "en": "digital"
+          }
+        },
+        {
+          "surface": "puede",
+          "gloss": {
+            "fa": "می‌توانید؛ می‌تواند",
+            "en": "can, formal you; can"
+          }
+        },
+        {
+          "surface": "consultar",
+          "gloss": {
+            "fa": "مشورت‌کردن",
+            "en": "to consult"
+          }
+        },
+        {
+          "surface": "cómo",
+          "gloss": {
+            "fa": "چگونه",
+            "en": "how"
+          }
+        },
+        {
+          "surface": "guardarlo",
+          "gloss": {
+            "fa": "نگه‌داشتن آن؛ بلیت",
+            "en": "to store it; the ticket"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "mostrarlo;",
+          "gloss": {
+            "fa": "نشان‌دادن آن؛ بلیت",
+            "en": "to show it; the ticket"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "todos",
+          "gloss": {
+            "fa": "همه",
+            "en": "everyone; all"
+          }
+        },
+        {
+          "surface": "aceptan",
+          "gloss": {
+            "fa": "می‌پذیرند؛ دربارهٔ سرویس‌ها",
+            "en": "accept; of services"
+          }
+        },
+        {
+          "surface": "cualquier",
+          "gloss": {
+            "fa": "هر؛ هرگونه",
+            "en": "any"
+          }
+        },
+        {
+          "surface": "captura.",
+          "gloss": {
+            "fa": "اسکرین‌شات؛ تصویر صفحه",
+            "en": "screenshot"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "speakerId": "hossein",
+      "text": "Lo revisaré para próximos viajes, sin suponer que una foto sustituye siempre al billete.",
+      "translation": {
+        "fa": "برای سفرهای بعد بررسی می‌کنم، بدون فرض اینکه عکس همیشه جای بلیت است.",
+        "en": "I will check for future journeys without assuming a photo always replaces a ticket."
+      },
+      "tokens": [
+        {
+          "surface": "Lo",
+          "gloss": {
+            "fa": "آن را؛ شرایط بلیت دیجیتال",
+            "en": "it; digital-ticket terms"
+          }
+        },
+        {
+          "surface": "revisaré",
+          "gloss": {
+            "fa": "بررسی خواهم کرد",
+            "en": "I will review"
+          }
+        },
+        {
+          "surface": "para",
+          "gloss": {
+            "fa": "برای",
+            "en": "for; in order to"
+          }
+        },
+        {
+          "surface": "próximos",
+          "gloss": {
+            "fa": "بعدی؛ مذکر جمع",
+            "en": "future; next; masculine plural"
+          }
+        },
+        {
+          "surface": "viajes,",
+          "gloss": {
+            "fa": "سفرها",
+            "en": "journeys"
+          }
+        },
+        {
+          "surface": "sin",
+          "gloss": {
+            "fa": "بدون",
+            "en": "without"
+          }
+        },
+        {
+          "surface": "suponer",
+          "gloss": {
+            "fa": "فرض‌کردن",
+            "en": "to assume"
+          }
+        },
+        {
+          "surface": "que",
+          "gloss": {
+            "fa": "که؛ پیوند یا ضمیر موصولی",
+            "en": "that; conjunction or relative pronoun"
+          }
+        },
+        {
+          "surface": "una",
+          "gloss": {
+            "fa": "یک، مؤنث",
+            "en": "a; one, feminine"
+          }
+        },
+        {
+          "surface": "foto",
+          "gloss": {
+            "fa": "عکس",
+            "en": "photo"
+          }
+        },
+        {
+          "surface": "sustituye",
+          "gloss": {
+            "fa": "جایگزین می‌شود",
+            "en": "replaces"
+          }
+        },
+        {
+          "surface": "siempre",
+          "gloss": {
+            "fa": "همیشه",
+            "en": "always"
+          }
+        },
+        {
+          "surface": "al",
+          "gloss": {
+            "fa": "به؛ ترکیب a و el",
+            "en": "to the; a + el"
+          }
+        },
+        {
+          "surface": "billete.",
+          "gloss": {
+            "fa": "بلیت",
+            "en": "ticket"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "speakerId": "agent",
+      "text": "Buen viaje, siga las indicaciones del personal; la reimpresión está entregada, pero no puedo confirmar que haya llegado al tren.",
+      "translation": {
+        "fa": "سفر خوبی داشته باشید؛ دستور کارکنان را دنبال کنید؛ چاپ دوباره تحویل شده، نه اینکه رسیدن به قطار تأیید شده باشد.",
+        "en": "Have a good journey; follow staff instructions; the reprint is handed over, but catching the train is not confirmed."
+      },
+      "tokens": [
+        {
+          "surface": "Buen",
+          "gloss": {
+            "fa": "خوب، پیش از اسم مذکر",
+            "en": "good, before masculine noun"
+          }
+        },
+        {
+          "surface": "viaje,",
+          "gloss": {
+            "fa": "سفر",
+            "en": "journey"
+          }
+        },
+        {
+          "surface": "siga",
+          "gloss": {
+            "fa": "رعایت کنید؛ امر رسمی seguir",
+            "en": "follow; formal command"
+          }
+        },
+        {
+          "surface": "las",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث جمع",
+            "en": "the, feminine plural"
+          }
+        },
+        {
+          "surface": "indicaciones",
+          "gloss": {
+            "fa": "دستورها",
+            "en": "instructions"
+          }
+        },
+        {
+          "surface": "del",
+          "gloss": {
+            "fa": "ازِ؛ ترکیب de و el",
+            "en": "of the; de + el"
+          }
+        },
+        {
+          "surface": "personal;",
+          "gloss": {
+            "fa": "کارکنان",
+            "en": "staff"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "reimpresión",
+          "gloss": {
+            "fa": "چاپ دوباره",
+            "en": "reprint"
+          }
+        },
+        {
+          "surface": "está",
+          "gloss": {
+            "fa": "هست؛ قرار دارد",
+            "en": "is; is located"
+          }
+        },
+        {
+          "surface": "entregada,",
+          "gloss": {
+            "fa": "تحویل‌شده؛ مؤنث",
+            "en": "handed over; feminine"
+          }
+        },
+        {
+          "surface": "pero",
+          "gloss": {
+            "fa": "اما",
+            "en": "but"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "puedo",
+          "gloss": {
+            "fa": "می‌توانم",
+            "en": "I can"
+          }
+        },
+        {
+          "surface": "confirmar",
+          "gloss": {
+            "fa": "تأییدکردن",
+            "en": "to confirm"
+          }
+        },
+        {
+          "surface": "que",
+          "gloss": {
+            "fa": "که؛ پیوند یا ضمیر موصولی",
+            "en": "that; conjunction or relative pronoun"
+          }
+        },
+        {
+          "surface": "haya",
+          "gloss": {
+            "fa": "باشد؛ وجود داشته باشد، التزامی",
+            "en": "there is; subjunctive"
+          }
+        },
+        {
+          "surface": "llegado",
+          "gloss": {
+            "fa": "رسیده",
+            "en": "arrived; participle"
+          }
+        },
+        {
+          "surface": "al",
+          "gloss": {
+            "fa": "به؛ ترکیب a و el",
+            "en": "to the; a + el"
+          }
+        },
+        {
+          "surface": "tren.",
+          "gloss": {
+            "fa": "قطار",
+            "en": "train"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "no",
+        "pronunciation": {
+          "faReading": "نُ",
+          "ipa": "/nˈo/"
+        },
+        "meaning": {
+          "fa": "نه؛ منفی‌ساز",
+          "en": "no; not"
+        },
+        "example": {
+          "text": "No encuentro mi billete y el tren está a punto de salir, ¿puede ayudarme?",
+          "translation": {
+            "fa": "بلیتم را پیدا نمی‌کنم و قطار در آستانهٔ حرکت است؛ کمک می‌کنید؟",
+            "en": "I cannot find my ticket and the train is about to leave; can you help?"
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "encuentro",
+        "pronunciation": {
+          "faReading": "اِنکوِنترُ",
+          "ipa": "/enkwˈentɾo/"
+        },
+        "meaning": {
+          "fa": "پیدا می‌کنم",
+          "en": "I find"
+        },
+        "example": {
+          "text": "No encuentro mi billete y el tren está a punto de salir, ¿puede ayudarme?",
+          "translation": {
+            "fa": "بلیتم را پیدا نمی‌کنم و قطار در آستانهٔ حرکت است؛ کمک می‌کنید؟",
+            "en": "I cannot find my ticket and the train is about to leave; can you help?"
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "mi",
+        "pronunciation": {
+          "faReading": "می",
+          "ipa": "/mˈi/"
+        },
+        "meaning": {
+          "fa": "من؛ ملکی",
+          "en": "my"
+        },
+        "example": {
+          "text": "No encuentro mi billete y el tren está a punto de salir, ¿puede ayudarme?",
+          "translation": {
+            "fa": "بلیتم را پیدا نمی‌کنم و قطار در آستانهٔ حرکت است؛ کمک می‌کنید؟",
+            "en": "I cannot find my ticket and the train is about to leave; can you help?"
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "billete",
+        "pronunciation": {
+          "faReading": "بیییِتِ",
+          "ipa": "/bijjˈete/"
+        },
+        "meaning": {
+          "fa": "بلیت",
+          "en": "ticket"
+        },
+        "example": {
+          "text": "No encuentro mi billete y el tren está a punto de salir, ¿puede ayudarme?",
+          "translation": {
+            "fa": "بلیتم را پیدا نمی‌کنم و قطار در آستانهٔ حرکت است؛ کمک می‌کنید؟",
+            "en": "I cannot find my ticket and the train is about to leave; can you help?"
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "y",
+        "pronunciation": {
+          "faReading": "ای",
+          "ipa": "/ˈi/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "and"
+        },
+        "example": {
+          "text": "No encuentro mi billete y el tren está a punto de salir, ¿puede ayudarme?",
+          "translation": {
+            "fa": "بلیتم را پیدا نمی‌کنم و قطار در آستانهٔ حرکت است؛ کمک می‌کنید؟",
+            "en": "I cannot find my ticket and the train is about to leave; can you help?"
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "el",
+        "pronunciation": {
+          "faReading": "اِل",
+          "ipa": "/ˈel/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مذکر مفرد",
+          "en": "the, masculine singular"
+        },
+        "example": {
+          "text": "No encuentro mi billete y el tren está a punto de salir, ¿puede ayudarme?",
+          "translation": {
+            "fa": "بلیتم را پیدا نمی‌کنم و قطار در آستانهٔ حرکت است؛ کمک می‌کنید؟",
+            "en": "I cannot find my ticket and the train is about to leave; can you help?"
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "tren",
+        "pronunciation": {
+          "faReading": "ترِن",
+          "ipa": "/tɾˈen/"
+        },
+        "meaning": {
+          "fa": "قطار",
+          "en": "train"
+        },
+        "example": {
+          "text": "No encuentro mi billete y el tren está a punto de salir, ¿puede ayudarme?",
+          "translation": {
+            "fa": "بلیتم را پیدا نمی‌کنم و قطار در آستانهٔ حرکت است؛ کمک می‌کنید؟",
+            "en": "I cannot find my ticket and the train is about to leave; can you help?"
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "está",
+        "pronunciation": {
+          "faReading": "اِستا",
+          "ipa": "/estˈa/"
+        },
+        "meaning": {
+          "fa": "هست؛ قرار دارد",
+          "en": "is; is located"
+        },
+        "example": {
+          "text": "No encuentro mi billete y el tren está a punto de salir, ¿puede ayudarme?",
+          "translation": {
+            "fa": "بلیتم را پیدا نمی‌کنم و قطار در آستانهٔ حرکت است؛ کمک می‌کنید؟",
+            "en": "I cannot find my ticket and the train is about to leave; can you help?"
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "a",
+        "pronunciation": {
+          "faReading": "اَ",
+          "ipa": "/ˈa/"
+        },
+        "meaning": {
+          "fa": "به؛ نشانگر مفعول شخصی",
+          "en": "to; personal-object marker"
+        },
+        "example": {
+          "text": "No encuentro mi billete y el tren está a punto de salir, ¿puede ayudarme?",
+          "translation": {
+            "fa": "بلیتم را پیدا نمی‌کنم و قطار در آستانهٔ حرکت است؛ کمک می‌کنید؟",
+            "en": "I cannot find my ticket and the train is about to leave; can you help?"
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "punto",
+        "pronunciation": {
+          "faReading": "پونتُ",
+          "ipa": "/pˈunto/"
+        },
+        "meaning": {
+          "fa": "نقطه؛ محل",
+          "en": "point; spot"
+        },
+        "example": {
+          "text": "No encuentro mi billete y el tren está a punto de salir, ¿puede ayudarme?",
+          "translation": {
+            "fa": "بلیتم را پیدا نمی‌کنم و قطار در آستانهٔ حرکت است؛ کمک می‌کنید؟",
+            "en": "I cannot find my ticket and the train is about to leave; can you help?"
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "de",
+        "pronunciation": {
+          "faReading": "دِ",
+          "ipa": "/dˈe/"
+        },
+        "meaning": {
+          "fa": "از؛ متعلق به",
+          "en": "from; of"
+        },
+        "example": {
+          "text": "No encuentro mi billete y el tren está a punto de salir, ¿puede ayudarme?",
+          "translation": {
+            "fa": "بلیتم را پیدا نمی‌کنم و قطار در آستانهٔ حرکت است؛ کمک می‌کنید؟",
+            "en": "I cannot find my ticket and the train is about to leave; can you help?"
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "salir",
+        "pronunciation": {
+          "faReading": "سالیر",
+          "ipa": "/salˈiɾ/"
+        },
+        "meaning": {
+          "fa": "حرکت‌کردن؛ قطار",
+          "en": "to depart; of the train"
+        },
+        "example": {
+          "text": "No encuentro mi billete y el tren está a punto de salir, ¿puede ayudarme?",
+          "translation": {
+            "fa": "بلیتم را پیدا نمی‌کنم و قطار در آستانهٔ حرکت است؛ کمک می‌کنید؟",
+            "en": "I cannot find my ticket and the train is about to leave; can you help?"
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "puede",
+        "pronunciation": {
+          "faReading": "پوِدِ",
+          "ipa": "/pwˈede/"
+        },
+        "meaning": {
+          "fa": "می‌توانید؛ می‌تواند",
+          "en": "can, formal you; can"
+        },
+        "example": {
+          "text": "No encuentro mi billete y el tren está a punto de salir, ¿puede ayudarme?",
+          "translation": {
+            "fa": "بلیتم را پیدا نمی‌کنم و قطار در آستانهٔ حرکت است؛ کمک می‌کنید؟",
+            "en": "I cannot find my ticket and the train is about to leave; can you help?"
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "ayudarme",
+        "pronunciation": {
+          "faReading": "اَیودارمِ",
+          "ipa": "/ˌaʝudˈaɾme/"
+        },
+        "meaning": {
+          "fa": "کمک‌کردن به من",
+          "en": "to help me"
+        },
+        "example": {
+          "text": "No encuentro mi billete y el tren está a punto de salir, ¿puede ayudarme?",
+          "translation": {
+            "fa": "بلیتم را پیدا نمی‌کنم و قطار در آستانهٔ حرکت است؛ کمک می‌کنید؟",
+            "en": "I cannot find my ticket and the train is about to leave; can you help?"
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "podemos",
+        "pronunciation": {
+          "faReading": "پُدِمُس",
+          "ipa": "/podˈemos/"
+        },
+        "meaning": {
+          "fa": "می‌توانیم",
+          "en": "we can"
+        },
+        "example": {
+          "text": "Podemos comprobar la reserva; muestre su documento de identidad y la referencia si la tiene, sin dar claves.",
+          "translation": {
+            "fa": "می‌توانیم رزرو را بررسی کنیم؛ مدرک هویت و اگر دارید کد مرجع را نشان دهید، بدون دادن رمز.",
+            "en": "We can check the booking; show your identity document and reference if you have it, without sharing passwords."
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "comprobar",
+        "pronunciation": {
+          "faReading": "کُمپرُبار",
+          "ipa": "/kˌompɾobˈaɾ/"
+        },
+        "meaning": {
+          "fa": "بررسی‌کردن",
+          "en": "to check"
+        },
+        "example": {
+          "text": "Podemos comprobar la reserva; muestre su documento de identidad y la referencia si la tiene, sin dar claves.",
+          "translation": {
+            "fa": "می‌توانیم رزرو را بررسی کنیم؛ مدرک هویت و اگر دارید کد مرجع را نشان دهید، بدون دادن رمز.",
+            "en": "We can check the booking; show your identity document and reference if you have it, without sharing passwords."
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "la",
+        "pronunciation": {
+          "faReading": "لا",
+          "ipa": "/lˈa/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مؤنث مفرد",
+          "en": "the; feminine singular"
+        },
+        "example": {
+          "text": "Podemos comprobar la reserva; muestre su documento de identidad y la referencia si la tiene, sin dar claves.",
+          "translation": {
+            "fa": "می‌توانیم رزرو را بررسی کنیم؛ مدرک هویت و اگر دارید کد مرجع را نشان دهید، بدون دادن رمز.",
+            "en": "We can check the booking; show your identity document and reference if you have it, without sharing passwords."
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "reserva",
+        "pronunciation": {
+          "faReading": "رِسِربا",
+          "ipa": "/resˈeɾba/"
+        },
+        "meaning": {
+          "fa": "رزرو؛ اسم",
+          "en": "booking; noun"
+        },
+        "example": {
+          "text": "Podemos comprobar la reserva; muestre su documento de identidad y la referencia si la tiene, sin dar claves.",
+          "translation": {
+            "fa": "می‌توانیم رزرو را بررسی کنیم؛ مدرک هویت و اگر دارید کد مرجع را نشان دهید، بدون دادن رمز.",
+            "en": "We can check the booking; show your identity document and reference if you have it, without sharing passwords."
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "muestre",
+        "pronunciation": {
+          "faReading": "موِسترِ",
+          "ipa": "/mwˈestɾe/"
+        },
+        "meaning": {
+          "fa": "نشان دهید؛ امر رسمی",
+          "en": "show; formal command"
+        },
+        "example": {
+          "text": "Podemos comprobar la reserva; muestre su documento de identidad y la referencia si la tiene, sin dar claves.",
+          "translation": {
+            "fa": "می‌توانیم رزرو را بررسی کنیم؛ مدرک هویت و اگر دارید کد مرجع را نشان دهید، بدون دادن رمز.",
+            "en": "We can check the booking; show your identity document and reference if you have it, without sharing passwords."
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "su",
+        "pronunciation": {
+          "faReading": "سو",
+          "ipa": "/sˈu/"
+        },
+        "meaning": {
+          "fa": "شما؛ ملکی رسمی",
+          "en": "your; formal"
+        },
+        "example": {
+          "text": "Podemos comprobar la reserva; muestre su documento de identidad y la referencia si la tiene, sin dar claves.",
+          "translation": {
+            "fa": "می‌توانیم رزرو را بررسی کنیم؛ مدرک هویت و اگر دارید کد مرجع را نشان دهید، بدون دادن رمز.",
+            "en": "We can check the booking; show your identity document and reference if you have it, without sharing passwords."
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "documento",
+        "pronunciation": {
+          "faReading": "دُکومِنتُ",
+          "ipa": "/dˌokumˈento/"
+        },
+        "meaning": {
+          "fa": "مدرک",
+          "en": "document"
+        },
+        "example": {
+          "text": "Podemos comprobar la reserva; muestre su documento de identidad y la referencia si la tiene, sin dar claves.",
+          "translation": {
+            "fa": "می‌توانیم رزرو را بررسی کنیم؛ مدرک هویت و اگر دارید کد مرجع را نشان دهید، بدون دادن رمز.",
+            "en": "We can check the booking; show your identity document and reference if you have it, without sharing passwords."
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "identidad",
+        "pronunciation": {
+          "faReading": "ایدِنتیداد",
+          "ipa": "/ˌidentidˈad/"
+        },
+        "meaning": {
+          "fa": "هویت",
+          "en": "identity"
+        },
+        "example": {
+          "text": "Podemos comprobar la reserva; muestre su documento de identidad y la referencia si la tiene, sin dar claves.",
+          "translation": {
+            "fa": "می‌توانیم رزرو را بررسی کنیم؛ مدرک هویت و اگر دارید کد مرجع را نشان دهید، بدون دادن رمز.",
+            "en": "We can check the booking; show your identity document and reference if you have it, without sharing passwords."
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "referencia",
+        "pronunciation": {
+          "faReading": "رِفِرِنسیا",
+          "ipa": "/rˌefeɾˈensja/"
+        },
+        "meaning": {
+          "fa": "کد مرجع",
+          "en": "reference"
+        },
+        "example": {
+          "text": "Podemos comprobar la reserva; muestre su documento de identidad y la referencia si la tiene, sin dar claves.",
+          "translation": {
+            "fa": "می‌توانیم رزرو را بررسی کنیم؛ مدرک هویت و اگر دارید کد مرجع را نشان دهید، بدون دادن رمز.",
+            "en": "We can check the booking; show your identity document and reference if you have it, without sharing passwords."
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "si",
+        "pronunciation": {
+          "faReading": "سی",
+          "ipa": "/sˈi/"
+        },
+        "meaning": {
+          "fa": "اگر؛ شرط",
+          "en": "if; conditional"
+        },
+        "example": {
+          "text": "Podemos comprobar la reserva; muestre su documento de identidad y la referencia si la tiene, sin dar claves.",
+          "translation": {
+            "fa": "می‌توانیم رزرو را بررسی کنیم؛ مدرک هویت و اگر دارید کد مرجع را نشان دهید، بدون دادن رمز.",
+            "en": "We can check the booking; show your identity document and reference if you have it, without sharing passwords."
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "la",
+        "pronunciation": {
+          "faReading": "لا",
+          "ipa": "/lˈa/"
+        },
+        "meaning": {
+          "fa": "آن را؛ کد مرجع را",
+          "en": "it; the booking reference"
+        },
+        "example": {
+          "text": "Podemos comprobar la reserva; muestre su documento de identidad y la referencia si la tiene, sin dar claves.",
+          "translation": {
+            "fa": "می‌توانیم رزرو را بررسی کنیم؛ مدرک هویت و اگر دارید کد مرجع را نشان دهید، بدون دادن رمز.",
+            "en": "We can check the booking; show your identity document and reference if you have it, without sharing passwords."
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "tiene",
+        "pronunciation": {
+          "faReading": "تیِنِ",
+          "ipa": "/tjˈene/"
+        },
+        "meaning": {
+          "fa": "دارید؛ دارد",
+          "en": "you have, formal; has"
+        },
+        "example": {
+          "text": "Podemos comprobar la reserva; muestre su documento de identidad y la referencia si la tiene, sin dar claves.",
+          "translation": {
+            "fa": "می‌توانیم رزرو را بررسی کنیم؛ مدرک هویت و اگر دارید کد مرجع را نشان دهید، بدون دادن رمز.",
+            "en": "We can check the booking; show your identity document and reference if you have it, without sharing passwords."
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "sin",
+        "pronunciation": {
+          "faReading": "سین",
+          "ipa": "/sˈin/"
+        },
+        "meaning": {
+          "fa": "بدون",
+          "en": "without"
+        },
+        "example": {
+          "text": "Podemos comprobar la reserva; muestre su documento de identidad y la referencia si la tiene, sin dar claves.",
+          "translation": {
+            "fa": "می‌توانیم رزرو را بررسی کنیم؛ مدرک هویت و اگر دارید کد مرجع را نشان دهید، بدون دادن رمز.",
+            "en": "We can check the booking; show your identity document and reference if you have it, without sharing passwords."
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "dar",
+        "pronunciation": {
+          "faReading": "دار",
+          "ipa": "/dˈaɾ/"
+        },
+        "meaning": {
+          "fa": "دادن",
+          "en": "to give"
+        },
+        "example": {
+          "text": "Podemos comprobar la reserva; muestre su documento de identidad y la referencia si la tiene, sin dar claves.",
+          "translation": {
+            "fa": "می‌توانیم رزرو را بررسی کنیم؛ مدرک هویت و اگر دارید کد مرجع را نشان دهید، بدون دادن رمز.",
+            "en": "We can check the booking; show your identity document and reference if you have it, without sharing passwords."
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "claves",
+        "pronunciation": {
+          "faReading": "کلابِس",
+          "ipa": "/klˈabes/"
+        },
+        "meaning": {
+          "fa": "رمزها",
+          "en": "passwords"
+        },
+        "example": {
+          "text": "Podemos comprobar la reserva; muestre su documento de identidad y la referencia si la tiene, sin dar claves.",
+          "translation": {
+            "fa": "می‌توانیم رزرو را بررسی کنیم؛ مدرک هویت و اگر دارید کد مرجع را نشان دهید، بدون دادن رمز.",
+            "en": "We can check the booking; show your identity document and reference if you have it, without sharing passwords."
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "aquí",
+        "pronunciation": {
+          "faReading": "اَکی",
+          "ipa": "/akˈi/"
+        },
+        "meaning": {
+          "fa": "اینجا",
+          "en": "here"
+        },
+        "example": {
+          "text": "Aquí tiene mi pasaporte y la referencia, ¿hay algún cargo por reimprimirlo?",
+          "translation": {
+            "fa": "بفرمایید گذرنامه و کد مرجع؛ چاپ دوباره هزینه‌ای دارد؟",
+            "en": "Here are my passport and reference; is there a fee to reprint it?"
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "pasaporte",
+        "pronunciation": {
+          "faReading": "پاساپُرتِ",
+          "ipa": "/pˌasapˈoɾte/"
+        },
+        "meaning": {
+          "fa": "گذرنامه",
+          "en": "passport"
+        },
+        "example": {
+          "text": "Aquí tiene mi pasaporte y la referencia, ¿hay algún cargo por reimprimirlo?",
+          "translation": {
+            "fa": "بفرمایید گذرنامه و کد مرجع؛ چاپ دوباره هزینه‌ای دارد؟",
+            "en": "Here are my passport and reference; is there a fee to reprint it?"
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "la",
+        "pronunciation": {
+          "faReading": "لا",
+          "ipa": "/lˈa/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مؤنث مفرد",
+          "en": "the, feminine singular"
+        },
+        "example": {
+          "text": "Aquí tiene mi pasaporte y la referencia, ¿hay algún cargo por reimprimirlo?",
+          "translation": {
+            "fa": "بفرمایید گذرنامه و کد مرجع؛ چاپ دوباره هزینه‌ای دارد؟",
+            "en": "Here are my passport and reference; is there a fee to reprint it?"
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "hay",
+        "pronunciation": {
+          "faReading": "اَی",
+          "ipa": "/ˈai/"
+        },
+        "meaning": {
+          "fa": "وجود دارد",
+          "en": "there is; there are"
+        },
+        "example": {
+          "text": "Aquí tiene mi pasaporte y la referencia, ¿hay algún cargo por reimprimirlo?",
+          "translation": {
+            "fa": "بفرمایید گذرنامه و کد مرجع؛ چاپ دوباره هزینه‌ای دارد؟",
+            "en": "Here are my passport and reference; is there a fee to reprint it?"
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "algún",
+        "pronunciation": {
+          "faReading": "اَلگون",
+          "ipa": "/alɡˈun/"
+        },
+        "meaning": {
+          "fa": "یک؛ نوعی",
+          "en": "some; any"
+        },
+        "example": {
+          "text": "Aquí tiene mi pasaporte y la referencia, ¿hay algún cargo por reimprimirlo?",
+          "translation": {
+            "fa": "بفرمایید گذرنامه و کد مرجع؛ چاپ دوباره هزینه‌ای دارد؟",
+            "en": "Here are my passport and reference; is there a fee to reprint it?"
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "cargo",
+        "pronunciation": {
+          "faReading": "کارگُ",
+          "ipa": "/kˈaɾɡo/"
+        },
+        "meaning": {
+          "fa": "هزینه",
+          "en": "charge"
+        },
+        "example": {
+          "text": "Aquí tiene mi pasaporte y la referencia, ¿hay algún cargo por reimprimirlo?",
+          "translation": {
+            "fa": "بفرمایید گذرنامه و کد مرجع؛ چاپ دوباره هزینه‌ای دارد؟",
+            "en": "Here are my passport and reference; is there a fee to reprint it?"
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "por",
+        "pronunciation": {
+          "faReading": "پُر",
+          "ipa": "/pˈoɾ/"
+        },
+        "meaning": {
+          "fa": "برای؛ به‌خاطر",
+          "en": "for; because of"
+        },
+        "example": {
+          "text": "Aquí tiene mi pasaporte y la referencia, ¿hay algún cargo por reimprimirlo?",
+          "translation": {
+            "fa": "بفرمایید گذرنامه و کد مرجع؛ چاپ دوباره هزینه‌ای دارد؟",
+            "en": "Here are my passport and reference; is there a fee to reprint it?"
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "reimprimirlo",
+        "pronunciation": {
+          "faReading": "رِیمپریمیرلُ",
+          "ipa": "/rˌeimpɾimˈiɾlo/"
+        },
+        "meaning": {
+          "fa": "چاپ دوبارهٔ آن؛ بلیت",
+          "en": "to reprint it; the ticket"
+        },
+        "example": {
+          "text": "Aquí tiene mi pasaporte y la referencia, ¿hay algún cargo por reimprimirlo?",
+          "translation": {
+            "fa": "بفرمایید گذرنامه و کد مرجع؛ چاپ دوباره هزینه‌ای دارد؟",
+            "en": "Here are my passport and reference; is there a fee to reprint it?"
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "he",
+        "pronunciation": {
+          "faReading": "اِ",
+          "ipa": "/ˈe/"
+        },
+        "meaning": {
+          "fa": "فعل کمکی گذشتهٔ نقلی، اول‌شخص مفرد",
+          "en": "have; first-person singular perfect auxiliary"
+        },
+        "example": {
+          "text": "He localizado esta reserva y admite reimpresión sin cargo en este caso; no es una regla de todos los billetes.",
+          "translation": {
+            "fa": "این رزرو را پیدا کرده‌ام و در این مورد چاپ دوباره بی‌هزینه مجاز است؛ قاعدهٔ همهٔ بلیت‌ها نیست.",
+            "en": "I have located this booking and it allows a free reprint in this case; that is not a rule for every ticket."
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "localizado",
+        "pronunciation": {
+          "faReading": "لُکالیسادُ",
+          "ipa": "/lˌokalisˈado/"
+        },
+        "meaning": {
+          "fa": "پیداکرده",
+          "en": "located"
+        },
+        "example": {
+          "text": "He localizado esta reserva y admite reimpresión sin cargo en este caso; no es una regla de todos los billetes.",
+          "translation": {
+            "fa": "این رزرو را پیدا کرده‌ام و در این مورد چاپ دوباره بی‌هزینه مجاز است؛ قاعدهٔ همهٔ بلیت‌ها نیست.",
+            "en": "I have located this booking and it allows a free reprint in this case; that is not a rule for every ticket."
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "esta",
+        "pronunciation": {
+          "faReading": "اِستا",
+          "ipa": "/ˈesta/"
+        },
+        "meaning": {
+          "fa": "این، مؤنث",
+          "en": "this, feminine"
+        },
+        "example": {
+          "text": "He localizado esta reserva y admite reimpresión sin cargo en este caso; no es una regla de todos los billetes.",
+          "translation": {
+            "fa": "این رزرو را پیدا کرده‌ام و در این مورد چاپ دوباره بی‌هزینه مجاز است؛ قاعدهٔ همهٔ بلیت‌ها نیست.",
+            "en": "I have located this booking and it allows a free reprint in this case; that is not a rule for every ticket."
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "reserva",
+        "pronunciation": {
+          "faReading": "رِسِربا",
+          "ipa": "/resˈeɾba/"
+        },
+        "meaning": {
+          "fa": "رزرو بلیت",
+          "en": "ticket booking"
+        },
+        "example": {
+          "text": "He localizado esta reserva y admite reimpresión sin cargo en este caso; no es una regla de todos los billetes.",
+          "translation": {
+            "fa": "این رزرو را پیدا کرده‌ام و در این مورد چاپ دوباره بی‌هزینه مجاز است؛ قاعدهٔ همهٔ بلیت‌ها نیست.",
+            "en": "I have located this booking and it allows a free reprint in this case; that is not a rule for every ticket."
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "admite",
+        "pronunciation": {
+          "faReading": "اَدمیتِ",
+          "ipa": "/admˈite/"
+        },
+        "meaning": {
+          "fa": "می‌پذیرد؛ اجازه می‌دهد",
+          "en": "accepts; allows"
+        },
+        "example": {
+          "text": "He localizado esta reserva y admite reimpresión sin cargo en este caso; no es una regla de todos los billetes.",
+          "translation": {
+            "fa": "این رزرو را پیدا کرده‌ام و در این مورد چاپ دوباره بی‌هزینه مجاز است؛ قاعدهٔ همهٔ بلیت‌ها نیست.",
+            "en": "I have located this booking and it allows a free reprint in this case; that is not a rule for every ticket."
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "reimpresión",
+        "pronunciation": {
+          "faReading": "رِیمپرِسیُن",
+          "ipa": "/rˌeimpɾesjˈon/"
+        },
+        "meaning": {
+          "fa": "چاپ دوباره",
+          "en": "reprint"
+        },
+        "example": {
+          "text": "He localizado esta reserva y admite reimpresión sin cargo en este caso; no es una regla de todos los billetes.",
+          "translation": {
+            "fa": "این رزرو را پیدا کرده‌ام و در این مورد چاپ دوباره بی‌هزینه مجاز است؛ قاعدهٔ همهٔ بلیت‌ها نیست.",
+            "en": "I have located this booking and it allows a free reprint in this case; that is not a rule for every ticket."
+          }
+        }
+      },
+      {
+        "id": "w044",
+        "text": "en",
+        "pronunciation": {
+          "faReading": "اِن",
+          "ipa": "/ˈen/"
+        },
+        "meaning": {
+          "fa": "در",
+          "en": "in"
+        },
+        "example": {
+          "text": "He localizado esta reserva y admite reimpresión sin cargo en este caso; no es una regla de todos los billetes.",
+          "translation": {
+            "fa": "این رزرو را پیدا کرده‌ام و در این مورد چاپ دوباره بی‌هزینه مجاز است؛ قاعدهٔ همهٔ بلیت‌ها نیست.",
+            "en": "I have located this booking and it allows a free reprint in this case; that is not a rule for every ticket."
+          }
+        }
+      },
+      {
+        "id": "w045",
+        "text": "este",
+        "pronunciation": {
+          "faReading": "اِستِ",
+          "ipa": "/ˈeste/"
+        },
+        "meaning": {
+          "fa": "این، مذکر",
+          "en": "this, masculine"
+        },
+        "example": {
+          "text": "He localizado esta reserva y admite reimpresión sin cargo en este caso; no es una regla de todos los billetes.",
+          "translation": {
+            "fa": "این رزرو را پیدا کرده‌ام و در این مورد چاپ دوباره بی‌هزینه مجاز است؛ قاعدهٔ همهٔ بلیت‌ها نیست.",
+            "en": "I have located this booking and it allows a free reprint in this case; that is not a rule for every ticket."
+          }
+        }
+      },
+      {
+        "id": "w046",
+        "text": "caso",
+        "pronunciation": {
+          "faReading": "کاسُ",
+          "ipa": "/kˈaso/"
+        },
+        "meaning": {
+          "fa": "حالت؛ در en ese caso: در این صورت",
+          "en": "case; in en ese caso: in that case"
+        },
+        "example": {
+          "text": "He localizado esta reserva y admite reimpresión sin cargo en este caso; no es una regla de todos los billetes.",
+          "translation": {
+            "fa": "این رزرو را پیدا کرده‌ام و در این مورد چاپ دوباره بی‌هزینه مجاز است؛ قاعدهٔ همهٔ بلیت‌ها نیست.",
+            "en": "I have located this booking and it allows a free reprint in this case; that is not a rule for every ticket."
+          }
+        }
+      },
+      {
+        "id": "w047",
+        "text": "es",
+        "pronunciation": {
+          "faReading": "اِس",
+          "ipa": "/ˈes/"
+        },
+        "meaning": {
+          "fa": "است",
+          "en": "is"
+        },
+        "example": {
+          "text": "He localizado esta reserva y admite reimpresión sin cargo en este caso; no es una regla de todos los billetes.",
+          "translation": {
+            "fa": "این رزرو را پیدا کرده‌ام و در این مورد چاپ دوباره بی‌هزینه مجاز است؛ قاعدهٔ همهٔ بلیت‌ها نیست.",
+            "en": "I have located this booking and it allows a free reprint in this case; that is not a rule for every ticket."
+          }
+        }
+      },
+      {
+        "id": "w048",
+        "text": "una",
+        "pronunciation": {
+          "faReading": "اونا",
+          "ipa": "/ˈuna/"
+        },
+        "meaning": {
+          "fa": "یک، مؤنث",
+          "en": "a; one, feminine"
+        },
+        "example": {
+          "text": "He localizado esta reserva y admite reimpresión sin cargo en este caso; no es una regla de todos los billetes.",
+          "translation": {
+            "fa": "این رزرو را پیدا کرده‌ام و در این مورد چاپ دوباره بی‌هزینه مجاز است؛ قاعدهٔ همهٔ بلیت‌ها نیست.",
+            "en": "I have located this booking and it allows a free reprint in this case; that is not a rule for every ticket."
+          }
+        }
+      },
+      {
+        "id": "w049",
+        "text": "regla",
+        "pronunciation": {
+          "faReading": "رِگلا",
+          "ipa": "/rˈeɡla/"
+        },
+        "meaning": {
+          "fa": "قانون",
+          "en": "rule"
+        },
+        "example": {
+          "text": "He localizado esta reserva y admite reimpresión sin cargo en este caso; no es una regla de todos los billetes.",
+          "translation": {
+            "fa": "این رزرو را پیدا کرده‌ام و در این مورد چاپ دوباره بی‌هزینه مجاز است؛ قاعدهٔ همهٔ بلیت‌ها نیست.",
+            "en": "I have located this booking and it allows a free reprint in this case; that is not a rule for every ticket."
+          }
+        }
+      },
+      {
+        "id": "w050",
+        "text": "todos",
+        "pronunciation": {
+          "faReading": "تُدُس",
+          "ipa": "/tˈodos/"
+        },
+        "meaning": {
+          "fa": "همه",
+          "en": "everyone; all"
+        },
+        "example": {
+          "text": "He localizado esta reserva y admite reimpresión sin cargo en este caso; no es una regla de todos los billetes.",
+          "translation": {
+            "fa": "این رزرو را پیدا کرده‌ام و در این مورد چاپ دوباره بی‌هزینه مجاز است؛ قاعدهٔ همهٔ بلیت‌ها نیست.",
+            "en": "I have located this booking and it allows a free reprint in this case; that is not a rule for every ticket."
+          }
+        }
+      },
+      {
+        "id": "w051",
+        "text": "los",
+        "pronunciation": {
+          "faReading": "لُس",
+          "ipa": "/lˈos/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مذکر جمع",
+          "en": "the; masculine plural"
+        },
+        "example": {
+          "text": "He localizado esta reserva y admite reimpresión sin cargo en este caso; no es una regla de todos los billetes.",
+          "translation": {
+            "fa": "این رزرو را پیدا کرده‌ام و در این مورد چاپ دوباره بی‌هزینه مجاز است؛ قاعدهٔ همهٔ بلیت‌ها نیست.",
+            "en": "I have located this booking and it allows a free reprint in this case; that is not a rule for every ticket."
+          }
+        }
+      },
+      {
+        "id": "w052",
+        "text": "billetes",
+        "pronunciation": {
+          "faReading": "بیییِتِس",
+          "ipa": "/bijjˈetes/"
+        },
+        "meaning": {
+          "fa": "بلیت‌ها",
+          "en": "tickets"
+        },
+        "example": {
+          "text": "He localizado esta reserva y admite reimpresión sin cargo en este caso; no es una regla de todos los billetes.",
+          "translation": {
+            "fa": "این رزرو را پیدا کرده‌ام و در این مورد چاپ دوباره بی‌هزینه مجاز است؛ قاعدهٔ همهٔ بلیت‌ها نیست.",
+            "en": "I have located this booking and it allows a free reprint in this case; that is not a rule for every ticket."
+          }
+        }
+      },
+      {
+        "id": "w053",
+        "text": "cuánto",
+        "pronunciation": {
+          "faReading": "کوانتُ",
+          "ipa": "/kwˈanto/"
+        },
+        "meaning": {
+          "fa": "چقدر",
+          "en": "how much; how long"
+        },
+        "example": {
+          "text": "¿Cuánto puede tardar la reimpresión?",
+          "translation": {
+            "fa": "چاپ دوباره ممکن است چقدر طول بکشد؟",
+            "en": "How long might the reprint take?"
+          }
+        }
+      },
+      {
+        "id": "w054",
+        "text": "tardar",
+        "pronunciation": {
+          "faReading": "تاردار",
+          "ipa": "/taɾdˈaɾ/"
+        },
+        "meaning": {
+          "fa": "طول‌کشیدن",
+          "en": "to take time"
+        },
+        "example": {
+          "text": "¿Cuánto puede tardar la reimpresión?",
+          "translation": {
+            "fa": "چاپ دوباره ممکن است چقدر طول بکشد؟",
+            "en": "How long might the reprint take?"
+          }
+        }
+      },
+      {
+        "id": "w055",
+        "text": "estimo",
+        "pronunciation": {
+          "faReading": "اِستیمُ",
+          "ipa": "/estˈimo/"
+        },
+        "meaning": {
+          "fa": "برآورد می‌کنم",
+          "en": "I estimate"
+        },
+        "example": {
+          "text": "Estimo un minuto, espere aquí mientras la preparo; no puedo garantizar que llegue al tren.",
+          "translation": {
+            "fa": "یک دقیقه برآورد می‌کنم؛ اینجا هنگام آماده‌کردن منتظر بمانید؛ رسیدن به قطار را تضمین نمی‌کنم.",
+            "en": "I estimate a minute; wait here while I prepare it; I cannot guarantee you will catch the train."
+          }
+        }
+      },
+      {
+        "id": "w056",
+        "text": "un",
+        "pronunciation": {
+          "faReading": "اون",
+          "ipa": "/ˈun/"
+        },
+        "meaning": {
+          "fa": "یک، مذکر",
+          "en": "a; one, masculine"
+        },
+        "example": {
+          "text": "Estimo un minuto, espere aquí mientras la preparo; no puedo garantizar que llegue al tren.",
+          "translation": {
+            "fa": "یک دقیقه برآورد می‌کنم؛ اینجا هنگام آماده‌کردن منتظر بمانید؛ رسیدن به قطار را تضمین نمی‌کنم.",
+            "en": "I estimate a minute; wait here while I prepare it; I cannot guarantee you will catch the train."
+          }
+        }
+      },
+      {
+        "id": "w057",
+        "text": "minuto",
+        "pronunciation": {
+          "faReading": "مینوتُ",
+          "ipa": "/minˈuto/"
+        },
+        "meaning": {
+          "fa": "دقیقه",
+          "en": "minute"
+        },
+        "example": {
+          "text": "Estimo un minuto, espere aquí mientras la preparo; no puedo garantizar que llegue al tren.",
+          "translation": {
+            "fa": "یک دقیقه برآورد می‌کنم؛ اینجا هنگام آماده‌کردن منتظر بمانید؛ رسیدن به قطار را تضمین نمی‌کنم.",
+            "en": "I estimate a minute; wait here while I prepare it; I cannot guarantee you will catch the train."
+          }
+        }
+      },
+      {
+        "id": "w058",
+        "text": "espere",
+        "pronunciation": {
+          "faReading": "اِسپِرِ",
+          "ipa": "/espˈeɾe/"
+        },
+        "meaning": {
+          "fa": "منتظر بمانید؛ امر رسمی",
+          "en": "wait; formal command"
+        },
+        "example": {
+          "text": "Estimo un minuto, espere aquí mientras la preparo; no puedo garantizar que llegue al tren.",
+          "translation": {
+            "fa": "یک دقیقه برآورد می‌کنم؛ اینجا هنگام آماده‌کردن منتظر بمانید؛ رسیدن به قطار را تضمین نمی‌کنم.",
+            "en": "I estimate a minute; wait here while I prepare it; I cannot guarantee you will catch the train."
+          }
+        }
+      },
+      {
+        "id": "w059",
+        "text": "mientras",
+        "pronunciation": {
+          "faReading": "میِنتراس",
+          "ipa": "/mjˈentɾas/"
+        },
+        "meaning": {
+          "fa": "درحالی‌که؛ هم‌زمانی گذشته",
+          "en": "while; simultaneous past actions"
+        },
+        "example": {
+          "text": "Estimo un minuto, espere aquí mientras la preparo; no puedo garantizar que llegue al tren.",
+          "translation": {
+            "fa": "یک دقیقه برآورد می‌کنم؛ اینجا هنگام آماده‌کردن منتظر بمانید؛ رسیدن به قطار را تضمین نمی‌کنم.",
+            "en": "I estimate a minute; wait here while I prepare it; I cannot guarantee you will catch the train."
+          }
+        }
+      },
+      {
+        "id": "w060",
+        "text": "la",
+        "pronunciation": {
+          "faReading": "لا",
+          "ipa": "/lˈa/"
+        },
+        "meaning": {
+          "fa": "آن را؛ چاپ دوباره را",
+          "en": "it; the reprint"
+        },
+        "example": {
+          "text": "Estimo un minuto, espere aquí mientras la preparo; no puedo garantizar que llegue al tren.",
+          "translation": {
+            "fa": "یک دقیقه برآورد می‌کنم؛ اینجا هنگام آماده‌کردن منتظر بمانید؛ رسیدن به قطار را تضمین نمی‌کنم.",
+            "en": "I estimate a minute; wait here while I prepare it; I cannot guarantee you will catch the train."
+          }
+        }
+      },
+      {
+        "id": "w061",
+        "text": "preparo",
+        "pronunciation": {
+          "faReading": "پرِپارُ",
+          "ipa": "/pɾepˈaɾo/"
+        },
+        "meaning": {
+          "fa": "آماده می‌کنم",
+          "en": "I prepare"
+        },
+        "example": {
+          "text": "Estimo un minuto, espere aquí mientras la preparo; no puedo garantizar que llegue al tren.",
+          "translation": {
+            "fa": "یک دقیقه برآورد می‌کنم؛ اینجا هنگام آماده‌کردن منتظر بمانید؛ رسیدن به قطار را تضمین نمی‌کنم.",
+            "en": "I estimate a minute; wait here while I prepare it; I cannot guarantee you will catch the train."
+          }
+        }
+      },
+      {
+        "id": "w062",
+        "text": "puedo",
+        "pronunciation": {
+          "faReading": "پوِدُ",
+          "ipa": "/pwˈedo/"
+        },
+        "meaning": {
+          "fa": "می‌توانم",
+          "en": "I can"
+        },
+        "example": {
+          "text": "Estimo un minuto, espere aquí mientras la preparo; no puedo garantizar que llegue al tren.",
+          "translation": {
+            "fa": "یک دقیقه برآورد می‌کنم؛ اینجا هنگام آماده‌کردن منتظر بمانید؛ رسیدن به قطار را تضمین نمی‌کنم.",
+            "en": "I estimate a minute; wait here while I prepare it; I cannot guarantee you will catch the train."
+          }
+        }
+      },
+      {
+        "id": "w063",
+        "text": "garantizar",
+        "pronunciation": {
+          "faReading": "گارانتیسار",
+          "ipa": "/ɡˌaɾantisˈaɾ/"
+        },
+        "meaning": {
+          "fa": "تضمین‌کردن",
+          "en": "to guarantee"
+        },
+        "example": {
+          "text": "Estimo un minuto, espere aquí mientras la preparo; no puedo garantizar que llegue al tren.",
+          "translation": {
+            "fa": "یک دقیقه برآورد می‌کنم؛ اینجا هنگام آماده‌کردن منتظر بمانید؛ رسیدن به قطار را تضمین نمی‌کنم.",
+            "en": "I estimate a minute; wait here while I prepare it; I cannot guarantee you will catch the train."
+          }
+        }
+      },
+      {
+        "id": "w064",
+        "text": "que",
+        "pronunciation": {
+          "faReading": "کِ",
+          "ipa": "/kˈe/"
+        },
+        "meaning": {
+          "fa": "که؛ پیوند یا ضمیر موصولی",
+          "en": "that; conjunction or relative pronoun"
+        },
+        "example": {
+          "text": "Estimo un minuto, espere aquí mientras la preparo; no puedo garantizar que llegue al tren.",
+          "translation": {
+            "fa": "یک دقیقه برآورد می‌کنم؛ اینجا هنگام آماده‌کردن منتظر بمانید؛ رسیدن به قطار را تضمین نمی‌کنم.",
+            "en": "I estimate a minute; wait here while I prepare it; I cannot guarantee you will catch the train."
+          }
+        }
+      },
+      {
+        "id": "w065",
+        "text": "llegue",
+        "pronunciation": {
+          "faReading": "یِگِ",
+          "ipa": "/ʝˈeɡe/"
+        },
+        "meaning": {
+          "fa": "برسید؛ التزامی رسمی",
+          "en": "you arrive; formal subjunctive"
+        },
+        "example": {
+          "text": "Estimo un minuto, espere aquí mientras la preparo; no puedo garantizar que llegue al tren.",
+          "translation": {
+            "fa": "یک دقیقه برآورد می‌کنم؛ اینجا هنگام آماده‌کردن منتظر بمانید؛ رسیدن به قطار را تضمین نمی‌کنم.",
+            "en": "I estimate a minute; wait here while I prepare it; I cannot guarantee you will catch the train."
+          }
+        }
+      },
+      {
+        "id": "w066",
+        "text": "al",
+        "pronunciation": {
+          "faReading": "اَل",
+          "ipa": "/ˈal/"
+        },
+        "meaning": {
+          "fa": "به؛ ترکیب a و el",
+          "en": "to the; a + el"
+        },
+        "example": {
+          "text": "Estimo un minuto, espere aquí mientras la preparo; no puedo garantizar que llegue al tren.",
+          "translation": {
+            "fa": "یک دقیقه برآورد می‌کنم؛ اینجا هنگام آماده‌کردن منتظر بمانید؛ رسیدن به قطار را تضمین نمی‌کنم.",
+            "en": "I estimate a minute; wait here while I prepare it; I cannot guarantee you will catch the train."
+          }
+        }
+      },
+      {
+        "id": "w067",
+        "text": "según",
+        "pronunciation": {
+          "faReading": "سِگون",
+          "ipa": "/seɡˈun/"
+        },
+        "meaning": {
+          "fa": "مطابق با",
+          "en": "according to"
+        },
+        "example": {
+          "text": "Según el horario sale en cinco minutos, comprobaré el acceso sin correr riesgos.",
+          "translation": {
+            "fa": "طبق جدول پنج دقیقه دیگر حرکت می‌کند؛ دسترسی را بدون خطرکردن بررسی می‌کنم.",
+            "en": "According to the timetable it leaves in five minutes; I will check access without taking risks."
+          }
+        }
+      },
+      {
+        "id": "w068",
+        "text": "horario",
+        "pronunciation": {
+          "faReading": "اُراریُ",
+          "ipa": "/oɾˈaɾjo/"
+        },
+        "meaning": {
+          "fa": "برنامهٔ زمانی",
+          "en": "schedule"
+        },
+        "example": {
+          "text": "Según el horario sale en cinco minutos, comprobaré el acceso sin correr riesgos.",
+          "translation": {
+            "fa": "طبق جدول پنج دقیقه دیگر حرکت می‌کند؛ دسترسی را بدون خطرکردن بررسی می‌کنم.",
+            "en": "According to the timetable it leaves in five minutes; I will check access without taking risks."
+          }
+        }
+      },
+      {
+        "id": "w069",
+        "text": "sale",
+        "pronunciation": {
+          "faReading": "سالِ",
+          "ipa": "/sˈale/"
+        },
+        "meaning": {
+          "fa": "حرکت می‌کند؛ دربارهٔ قطار یا پرواز",
+          "en": "departs; of a train or flight"
+        },
+        "example": {
+          "text": "Según el horario sale en cinco minutos, comprobaré el acceso sin correr riesgos.",
+          "translation": {
+            "fa": "طبق جدول پنج دقیقه دیگر حرکت می‌کند؛ دسترسی را بدون خطرکردن بررسی می‌کنم.",
+            "en": "According to the timetable it leaves in five minutes; I will check access without taking risks."
+          }
+        }
+      },
+      {
+        "id": "w070",
+        "text": "cinco",
+        "pronunciation": {
+          "faReading": "سینکُ",
+          "ipa": "/sˈinko/"
+        },
+        "meaning": {
+          "fa": "پنج",
+          "en": "five"
+        },
+        "example": {
+          "text": "Según el horario sale en cinco minutos, comprobaré el acceso sin correr riesgos.",
+          "translation": {
+            "fa": "طبق جدول پنج دقیقه دیگر حرکت می‌کند؛ دسترسی را بدون خطرکردن بررسی می‌کنم.",
+            "en": "According to the timetable it leaves in five minutes; I will check access without taking risks."
+          }
+        }
+      },
+      {
+        "id": "w071",
+        "text": "minutos",
+        "pronunciation": {
+          "faReading": "مینوتُس",
+          "ipa": "/minˈutos/"
+        },
+        "meaning": {
+          "fa": "دقیقه‌ها؛ دقیقه",
+          "en": "minutes"
+        },
+        "example": {
+          "text": "Según el horario sale en cinco minutos, comprobaré el acceso sin correr riesgos.",
+          "translation": {
+            "fa": "طبق جدول پنج دقیقه دیگر حرکت می‌کند؛ دسترسی را بدون خطرکردن بررسی می‌کنم.",
+            "en": "According to the timetable it leaves in five minutes; I will check access without taking risks."
+          }
+        }
+      },
+      {
+        "id": "w072",
+        "text": "comprobaré",
+        "pronunciation": {
+          "faReading": "کُمپرُبارِ",
+          "ipa": "/kˌompɾobaɾˈe/"
+        },
+        "meaning": {
+          "fa": "بررسی خواهم کرد",
+          "en": "I will check"
+        },
+        "example": {
+          "text": "Según el horario sale en cinco minutos, comprobaré el acceso sin correr riesgos.",
+          "translation": {
+            "fa": "طبق جدول پنج دقیقه دیگر حرکت می‌کند؛ دسترسی را بدون خطرکردن بررسی می‌کنم.",
+            "en": "According to the timetable it leaves in five minutes; I will check access without taking risks."
+          }
+        }
+      },
+      {
+        "id": "w073",
+        "text": "acceso",
+        "pronunciation": {
+          "faReading": "اَکسِسُ",
+          "ipa": "/aksˈeso/"
+        },
+        "meaning": {
+          "fa": "ورود؛ دسترسی",
+          "en": "access; entry"
+        },
+        "example": {
+          "text": "Según el horario sale en cinco minutos, comprobaré el acceso sin correr riesgos.",
+          "translation": {
+            "fa": "طبق جدول پنج دقیقه دیگر حرکت می‌کند؛ دسترسی را بدون خطرکردن بررسی می‌کنم.",
+            "en": "According to the timetable it leaves in five minutes; I will check access without taking risks."
+          }
+        }
+      },
+      {
+        "id": "w074",
+        "text": "correr",
+        "pronunciation": {
+          "faReading": "کُرِر",
+          "ipa": "/korˈeɾ/"
+        },
+        "meaning": {
+          "fa": "دویدن",
+          "en": "to run"
+        },
+        "example": {
+          "text": "Según el horario sale en cinco minutos, comprobaré el acceso sin correr riesgos.",
+          "translation": {
+            "fa": "طبق جدول پنج دقیقه دیگر حرکت می‌کند؛ دسترسی را بدون خطرکردن بررسی می‌کنم.",
+            "en": "According to the timetable it leaves in five minutes; I will check access without taking risks."
+          }
+        }
+      },
+      {
+        "id": "w075",
+        "text": "riesgos",
+        "pronunciation": {
+          "faReading": "ریِسگُس",
+          "ipa": "/riˈesɡos/"
+        },
+        "meaning": {
+          "fa": "ریسک‌ها",
+          "en": "risks"
+        },
+        "example": {
+          "text": "Según el horario sale en cinco minutos, comprobaré el acceso sin correr riesgos.",
+          "translation": {
+            "fa": "طبق جدول پنج دقیقه دیگر حرکت می‌کند؛ دسترسی را بدون خطرکردن بررسی می‌کنم.",
+            "en": "According to the timetable it leaves in five minutes; I will check access without taking risks."
+          }
+        }
+      },
+      {
+        "id": "w076",
+        "text": "lista",
+        "pronunciation": {
+          "faReading": "لیستا",
+          "ipa": "/lˈista/"
+        },
+        "meaning": {
+          "fa": "آماده؛ مؤنث",
+          "en": "ready; feminine"
+        },
+        "example": {
+          "text": "La reimpresión está lista, aquí tiene el billete; la puerta indicada está a su izquierda, confirme también el panel.",
+          "translation": {
+            "fa": "چاپ دوباره آماده است؛ بفرمایید بلیت؛ درِ درج‌شده سمت چپ شماست، تابلو را هم بررسی کنید.",
+            "en": "The reprint is ready; here is the ticket; the indicated gate is on your left; check the board too."
+          }
+        }
+      },
+      {
+        "id": "w077",
+        "text": "puerta",
+        "pronunciation": {
+          "faReading": "پوِرتا",
+          "ipa": "/pwˈeɾta/"
+        },
+        "meaning": {
+          "fa": "دروازهٔ دسترسی قطار",
+          "en": "train access gate"
+        },
+        "example": {
+          "text": "La reimpresión está lista, aquí tiene el billete; la puerta indicada está a su izquierda, confirme también el panel.",
+          "translation": {
+            "fa": "چاپ دوباره آماده است؛ بفرمایید بلیت؛ درِ درج‌شده سمت چپ شماست، تابلو را هم بررسی کنید.",
+            "en": "The reprint is ready; here is the ticket; the indicated gate is on your left; check the board too."
+          }
+        }
+      },
+      {
+        "id": "w078",
+        "text": "indicada",
+        "pronunciation": {
+          "faReading": "ایندیکادا",
+          "ipa": "/ˌindikˈada/"
+        },
+        "meaning": {
+          "fa": "درج‌شده؛ مؤنث",
+          "en": "stated; feminine"
+        },
+        "example": {
+          "text": "La reimpresión está lista, aquí tiene el billete; la puerta indicada está a su izquierda, confirme también el panel.",
+          "translation": {
+            "fa": "چاپ دوباره آماده است؛ بفرمایید بلیت؛ درِ درج‌شده سمت چپ شماست، تابلو را هم بررسی کنید.",
+            "en": "The reprint is ready; here is the ticket; the indicated gate is on your left; check the board too."
+          }
+        }
+      },
+      {
+        "id": "w079",
+        "text": "izquierda",
+        "pronunciation": {
+          "faReading": "ایسکیِردا",
+          "ipa": "/iskjˈeɾda/"
+        },
+        "meaning": {
+          "fa": "سمت چپ",
+          "en": "left"
+        },
+        "example": {
+          "text": "La reimpresión está lista, aquí tiene el billete; la puerta indicada está a su izquierda, confirme también el panel.",
+          "translation": {
+            "fa": "چاپ دوباره آماده است؛ بفرمایید بلیت؛ درِ درج‌شده سمت چپ شماست، تابلو را هم بررسی کنید.",
+            "en": "The reprint is ready; here is the ticket; the indicated gate is on your left; check the board too."
+          }
+        }
+      },
+      {
+        "id": "w080",
+        "text": "confirme",
+        "pronunciation": {
+          "faReading": "کُنفیرمِ",
+          "ipa": "/konfˈiɾme/"
+        },
+        "meaning": {
+          "fa": "تأیید کند یا کنید؛ التزامی یا امر رسمی",
+          "en": "confirms; subjunctive or formal command"
+        },
+        "example": {
+          "text": "La reimpresión está lista, aquí tiene el billete; la puerta indicada está a su izquierda, confirme también el panel.",
+          "translation": {
+            "fa": "چاپ دوباره آماده است؛ بفرمایید بلیت؛ درِ درج‌شده سمت چپ شماست، تابلو را هم بررسی کنید.",
+            "en": "The reprint is ready; here is the ticket; the indicated gate is on your left; check the board too."
+          }
+        }
+      },
+      {
+        "id": "w081",
+        "text": "también",
+        "pronunciation": {
+          "faReading": "تامبیِن",
+          "ipa": "/tambjˈen/"
+        },
+        "meaning": {
+          "fa": "هم؛ نیز",
+          "en": "also; too"
+        },
+        "example": {
+          "text": "La reimpresión está lista, aquí tiene el billete; la puerta indicada está a su izquierda, confirme también el panel.",
+          "translation": {
+            "fa": "چاپ دوباره آماده است؛ بفرمایید بلیت؛ درِ درج‌شده سمت چپ شماست، تابلو را هم بررسی کنید.",
+            "en": "The reprint is ready; here is the ticket; the indicated gate is on your left; check the board too."
+          }
+        }
+      },
+      {
+        "id": "w082",
+        "text": "panel",
+        "pronunciation": {
+          "faReading": "پانِل",
+          "ipa": "/panˈel/"
+        },
+        "meaning": {
+          "fa": "تابلوی اطلاعات",
+          "en": "information board"
+        },
+        "example": {
+          "text": "La reimpresión está lista, aquí tiene el billete; la puerta indicada está a su izquierda, confirme también el panel.",
+          "translation": {
+            "fa": "چاپ دوباره آماده است؛ بفرمایید بلیت؛ درِ درج‌شده سمت چپ شماست، تابلو را هم بررسی کنید.",
+            "en": "The reprint is ready; here is the ticket; the indicated gate is on your left; check the board too."
+          }
+        }
+      },
+      {
+        "id": "w083",
+        "text": "gracias",
+        "pronunciation": {
+          "faReading": "گراسیاس",
+          "ipa": "/ɡɾˈasjas/"
+        },
+        "meaning": {
+          "fa": "ممنون",
+          "en": "thanks"
+        },
+        "example": {
+          "text": "Gracias, ya tengo el billete, pero todavía no he embarcado.",
+          "translation": {
+            "fa": "ممنون؛ الان بلیت دارم، ولی هنوز سوار نشده‌ام.",
+            "en": "Thank you; I now have the ticket, but have not boarded yet."
+          }
+        }
+      },
+      {
+        "id": "w084",
+        "text": "ya",
+        "pronunciation": {
+          "faReading": "یا",
+          "ipa": "/ʝˈa/"
+        },
+        "meaning": {
+          "fa": "قبلاً؛ تاکنون",
+          "en": "already"
+        },
+        "example": {
+          "text": "Gracias, ya tengo el billete, pero todavía no he embarcado.",
+          "translation": {
+            "fa": "ممنون؛ الان بلیت دارم، ولی هنوز سوار نشده‌ام.",
+            "en": "Thank you; I now have the ticket, but have not boarded yet."
+          }
+        }
+      },
+      {
+        "id": "w085",
+        "text": "tengo",
+        "pronunciation": {
+          "faReading": "تِنگُ",
+          "ipa": "/tˈeŋɡo/"
+        },
+        "meaning": {
+          "fa": "دارم",
+          "en": "I have"
+        },
+        "example": {
+          "text": "Gracias, ya tengo el billete, pero todavía no he embarcado.",
+          "translation": {
+            "fa": "ممنون؛ الان بلیت دارم، ولی هنوز سوار نشده‌ام.",
+            "en": "Thank you; I now have the ticket, but have not boarded yet."
+          }
+        }
+      },
+      {
+        "id": "w086",
+        "text": "pero",
+        "pronunciation": {
+          "faReading": "پِرُ",
+          "ipa": "/pˈeɾo/"
+        },
+        "meaning": {
+          "fa": "اما",
+          "en": "but"
+        },
+        "example": {
+          "text": "Gracias, ya tengo el billete, pero todavía no he embarcado.",
+          "translation": {
+            "fa": "ممنون؛ الان بلیت دارم، ولی هنوز سوار نشده‌ام.",
+            "en": "Thank you; I now have the ticket, but have not boarded yet."
+          }
+        }
+      },
+      {
+        "id": "w087",
+        "text": "todavía",
+        "pronunciation": {
+          "faReading": "تُدابیا",
+          "ipa": "/tˌodabˈia/"
+        },
+        "meaning": {
+          "fa": "هنوز",
+          "en": "yet; still"
+        },
+        "example": {
+          "text": "Gracias, ya tengo el billete, pero todavía no he embarcado.",
+          "translation": {
+            "fa": "ممنون؛ الان بلیت دارم، ولی هنوز سوار نشده‌ام.",
+            "en": "Thank you; I now have the ticket, but have not boarded yet."
+          }
+        }
+      },
+      {
+        "id": "w088",
+        "text": "embarcado",
+        "pronunciation": {
+          "faReading": "اِمبارکادُ",
+          "ipa": "/ˌembaɾkˈado/"
+        },
+        "meaning": {
+          "fa": "سوارشده",
+          "en": "boarded"
+        },
+        "example": {
+          "text": "Gracias, ya tengo el billete, pero todavía no he embarcado.",
+          "translation": {
+            "fa": "ممنون؛ الان بلیت دارم، ولی هنوز سوار نشده‌ام.",
+            "en": "Thank you; I now have the ticket, but have not boarded yet."
+          }
+        }
+      },
+      {
+        "id": "w089",
+        "text": "si",
+        "pronunciation": {
+          "faReading": "سی",
+          "ipa": "/sˈi/"
+        },
+        "meaning": {
+          "fa": "اگر",
+          "en": "if"
+        },
+        "example": {
+          "text": "Si su servicio admite billete digital, puede consultar cómo guardarlo y mostrarlo; no todos aceptan cualquier captura.",
+          "translation": {
+            "fa": "اگر سرویس شما بلیت دیجیتال می‌پذیرد، روش نگهداری و نمایش را بررسی کنید؛ همه هر اسکرین‌شاتی را نمی‌پذیرند.",
+            "en": "If your service accepts digital tickets, check how to store and show one; not every service accepts any screenshot."
+          }
+        }
+      },
+      {
+        "id": "w090",
+        "text": "servicio",
+        "pronunciation": {
+          "faReading": "سِربیسیُ",
+          "ipa": "/seɾbˈisjo/"
+        },
+        "meaning": {
+          "fa": "خدمات",
+          "en": "service"
+        },
+        "example": {
+          "text": "Si su servicio admite billete digital, puede consultar cómo guardarlo y mostrarlo; no todos aceptan cualquier captura.",
+          "translation": {
+            "fa": "اگر سرویس شما بلیت دیجیتال می‌پذیرد، روش نگهداری و نمایش را بررسی کنید؛ همه هر اسکرین‌شاتی را نمی‌پذیرند.",
+            "en": "If your service accepts digital tickets, check how to store and show one; not every service accepts any screenshot."
+          }
+        }
+      },
+      {
+        "id": "w091",
+        "text": "digital",
+        "pronunciation": {
+          "faReading": "دیخیتال",
+          "ipa": "/dˌixitˈal/"
+        },
+        "meaning": {
+          "fa": "دیجیتال",
+          "en": "digital"
+        },
+        "example": {
+          "text": "Si su servicio admite billete digital, puede consultar cómo guardarlo y mostrarlo; no todos aceptan cualquier captura.",
+          "translation": {
+            "fa": "اگر سرویس شما بلیت دیجیتال می‌پذیرد، روش نگهداری و نمایش را بررسی کنید؛ همه هر اسکرین‌شاتی را نمی‌پذیرند.",
+            "en": "If your service accepts digital tickets, check how to store and show one; not every service accepts any screenshot."
+          }
+        }
+      },
+      {
+        "id": "w092",
+        "text": "consultar",
+        "pronunciation": {
+          "faReading": "کُنسولتار",
+          "ipa": "/kˌonsultˈaɾ/"
+        },
+        "meaning": {
+          "fa": "مشورت‌کردن",
+          "en": "to consult"
+        },
+        "example": {
+          "text": "Si su servicio admite billete digital, puede consultar cómo guardarlo y mostrarlo; no todos aceptan cualquier captura.",
+          "translation": {
+            "fa": "اگر سرویس شما بلیت دیجیتال می‌پذیرد، روش نگهداری و نمایش را بررسی کنید؛ همه هر اسکرین‌شاتی را نمی‌پذیرند.",
+            "en": "If your service accepts digital tickets, check how to store and show one; not every service accepts any screenshot."
+          }
+        }
+      },
+      {
+        "id": "w093",
+        "text": "cómo",
+        "pronunciation": {
+          "faReading": "کُمُ",
+          "ipa": "/kˈomo/"
+        },
+        "meaning": {
+          "fa": "چگونه",
+          "en": "how"
+        },
+        "example": {
+          "text": "Si su servicio admite billete digital, puede consultar cómo guardarlo y mostrarlo; no todos aceptan cualquier captura.",
+          "translation": {
+            "fa": "اگر سرویس شما بلیت دیجیتال می‌پذیرد، روش نگهداری و نمایش را بررسی کنید؛ همه هر اسکرین‌شاتی را نمی‌پذیرند.",
+            "en": "If your service accepts digital tickets, check how to store and show one; not every service accepts any screenshot."
+          }
+        }
+      },
+      {
+        "id": "w094",
+        "text": "guardarlo",
+        "pronunciation": {
+          "faReading": "گواردارلُ",
+          "ipa": "/ɡwaɾdˈaɾlo/"
+        },
+        "meaning": {
+          "fa": "نگه‌داشتن آن؛ بلیت",
+          "en": "to store it; the ticket"
+        },
+        "example": {
+          "text": "Si su servicio admite billete digital, puede consultar cómo guardarlo y mostrarlo; no todos aceptan cualquier captura.",
+          "translation": {
+            "fa": "اگر سرویس شما بلیت دیجیتال می‌پذیرد، روش نگهداری و نمایش را بررسی کنید؛ همه هر اسکرین‌شاتی را نمی‌پذیرند.",
+            "en": "If your service accepts digital tickets, check how to store and show one; not every service accepts any screenshot."
+          }
+        }
+      },
+      {
+        "id": "w095",
+        "text": "mostrarlo",
+        "pronunciation": {
+          "faReading": "مُسترارلُ",
+          "ipa": "/mostɾˈaɾlo/"
+        },
+        "meaning": {
+          "fa": "نشان‌دادن آن؛ بلیت",
+          "en": "to show it; the ticket"
+        },
+        "example": {
+          "text": "Si su servicio admite billete digital, puede consultar cómo guardarlo y mostrarlo; no todos aceptan cualquier captura.",
+          "translation": {
+            "fa": "اگر سرویس شما بلیت دیجیتال می‌پذیرد، روش نگهداری و نمایش را بررسی کنید؛ همه هر اسکرین‌شاتی را نمی‌پذیرند.",
+            "en": "If your service accepts digital tickets, check how to store and show one; not every service accepts any screenshot."
+          }
+        }
+      },
+      {
+        "id": "w096",
+        "text": "aceptan",
+        "pronunciation": {
+          "faReading": "اَسِپتان",
+          "ipa": "/asˈeptan/"
+        },
+        "meaning": {
+          "fa": "می‌پذیرند؛ دربارهٔ سرویس‌ها",
+          "en": "accept; of services"
+        },
+        "example": {
+          "text": "Si su servicio admite billete digital, puede consultar cómo guardarlo y mostrarlo; no todos aceptan cualquier captura.",
+          "translation": {
+            "fa": "اگر سرویس شما بلیت دیجیتال می‌پذیرد، روش نگهداری و نمایش را بررسی کنید؛ همه هر اسکرین‌شاتی را نمی‌پذیرند.",
+            "en": "If your service accepts digital tickets, check how to store and show one; not every service accepts any screenshot."
+          }
+        }
+      },
+      {
+        "id": "w097",
+        "text": "cualquier",
+        "pronunciation": {
+          "faReading": "کوالکیِر",
+          "ipa": "/kwalkjˈeɾ/"
+        },
+        "meaning": {
+          "fa": "هر؛ هرگونه",
+          "en": "any"
+        },
+        "example": {
+          "text": "Si su servicio admite billete digital, puede consultar cómo guardarlo y mostrarlo; no todos aceptan cualquier captura.",
+          "translation": {
+            "fa": "اگر سرویس شما بلیت دیجیتال می‌پذیرد، روش نگهداری و نمایش را بررسی کنید؛ همه هر اسکرین‌شاتی را نمی‌پذیرند.",
+            "en": "If your service accepts digital tickets, check how to store and show one; not every service accepts any screenshot."
+          }
+        }
+      },
+      {
+        "id": "w098",
+        "text": "captura",
+        "pronunciation": {
+          "faReading": "کاپتورا",
+          "ipa": "/kaptˈuɾa/"
+        },
+        "meaning": {
+          "fa": "اسکرین‌شات؛ تصویر صفحه",
+          "en": "screenshot"
+        },
+        "example": {
+          "text": "Si su servicio admite billete digital, puede consultar cómo guardarlo y mostrarlo; no todos aceptan cualquier captura.",
+          "translation": {
+            "fa": "اگر سرویس شما بلیت دیجیتال می‌پذیرد، روش نگهداری و نمایش را بررسی کنید؛ همه هر اسکرین‌شاتی را نمی‌پذیرند.",
+            "en": "If your service accepts digital tickets, check how to store and show one; not every service accepts any screenshot."
+          }
+        }
+      },
+      {
+        "id": "w099",
+        "text": "lo",
+        "pronunciation": {
+          "faReading": "لُ",
+          "ipa": "/lˈo/"
+        },
+        "meaning": {
+          "fa": "آن را؛ شرایط بلیت دیجیتال",
+          "en": "it; digital-ticket terms"
+        },
+        "example": {
+          "text": "Lo revisaré para próximos viajes, sin suponer que una foto sustituye siempre al billete.",
+          "translation": {
+            "fa": "برای سفرهای بعد بررسی می‌کنم، بدون فرض اینکه عکس همیشه جای بلیت است.",
+            "en": "I will check for future journeys without assuming a photo always replaces a ticket."
+          }
+        }
+      },
+      {
+        "id": "w100",
+        "text": "revisaré",
+        "pronunciation": {
+          "faReading": "رِبیسارِ",
+          "ipa": "/rˌebisaɾˈe/"
+        },
+        "meaning": {
+          "fa": "بررسی خواهم کرد",
+          "en": "I will review"
+        },
+        "example": {
+          "text": "Lo revisaré para próximos viajes, sin suponer que una foto sustituye siempre al billete.",
+          "translation": {
+            "fa": "برای سفرهای بعد بررسی می‌کنم، بدون فرض اینکه عکس همیشه جای بلیت است.",
+            "en": "I will check for future journeys without assuming a photo always replaces a ticket."
+          }
+        }
+      },
+      {
+        "id": "w101",
+        "text": "para",
+        "pronunciation": {
+          "faReading": "پارا",
+          "ipa": "/pˈaɾa/"
+        },
+        "meaning": {
+          "fa": "برای",
+          "en": "for; in order to"
+        },
+        "example": {
+          "text": "Lo revisaré para próximos viajes, sin suponer que una foto sustituye siempre al billete.",
+          "translation": {
+            "fa": "برای سفرهای بعد بررسی می‌کنم، بدون فرض اینکه عکس همیشه جای بلیت است.",
+            "en": "I will check for future journeys without assuming a photo always replaces a ticket."
+          }
+        }
+      },
+      {
+        "id": "w102",
+        "text": "próximos",
+        "pronunciation": {
+          "faReading": "پرُکسیمُس",
+          "ipa": "/pɾˈoksimos/"
+        },
+        "meaning": {
+          "fa": "بعدی؛ مذکر جمع",
+          "en": "future; next; masculine plural"
+        },
+        "example": {
+          "text": "Lo revisaré para próximos viajes, sin suponer que una foto sustituye siempre al billete.",
+          "translation": {
+            "fa": "برای سفرهای بعد بررسی می‌کنم، بدون فرض اینکه عکس همیشه جای بلیت است.",
+            "en": "I will check for future journeys without assuming a photo always replaces a ticket."
+          }
+        }
+      },
+      {
+        "id": "w103",
+        "text": "viajes",
+        "pronunciation": {
+          "faReading": "بیاخِس",
+          "ipa": "/bjˈaxes/"
+        },
+        "meaning": {
+          "fa": "سفرها",
+          "en": "journeys"
+        },
+        "example": {
+          "text": "Lo revisaré para próximos viajes, sin suponer que una foto sustituye siempre al billete.",
+          "translation": {
+            "fa": "برای سفرهای بعد بررسی می‌کنم، بدون فرض اینکه عکس همیشه جای بلیت است.",
+            "en": "I will check for future journeys without assuming a photo always replaces a ticket."
+          }
+        }
+      },
+      {
+        "id": "w104",
+        "text": "suponer",
+        "pronunciation": {
+          "faReading": "سوپُنِر",
+          "ipa": "/sˌuponˈeɾ/"
+        },
+        "meaning": {
+          "fa": "فرض‌کردن",
+          "en": "to assume"
+        },
+        "example": {
+          "text": "Lo revisaré para próximos viajes, sin suponer que una foto sustituye siempre al billete.",
+          "translation": {
+            "fa": "برای سفرهای بعد بررسی می‌کنم، بدون فرض اینکه عکس همیشه جای بلیت است.",
+            "en": "I will check for future journeys without assuming a photo always replaces a ticket."
+          }
+        }
+      },
+      {
+        "id": "w105",
+        "text": "foto",
+        "pronunciation": {
+          "faReading": "فُتُ",
+          "ipa": "/fˈoto/"
+        },
+        "meaning": {
+          "fa": "عکس",
+          "en": "photo"
+        },
+        "example": {
+          "text": "Lo revisaré para próximos viajes, sin suponer que una foto sustituye siempre al billete.",
+          "translation": {
+            "fa": "برای سفرهای بعد بررسی می‌کنم، بدون فرض اینکه عکس همیشه جای بلیت است.",
+            "en": "I will check for future journeys without assuming a photo always replaces a ticket."
+          }
+        }
+      },
+      {
+        "id": "w106",
+        "text": "sustituye",
+        "pronunciation": {
+          "faReading": "سوستیتویِ",
+          "ipa": "/sˌustitˈuʝe/"
+        },
+        "meaning": {
+          "fa": "جایگزین می‌شود",
+          "en": "replaces"
+        },
+        "example": {
+          "text": "Lo revisaré para próximos viajes, sin suponer que una foto sustituye siempre al billete.",
+          "translation": {
+            "fa": "برای سفرهای بعد بررسی می‌کنم، بدون فرض اینکه عکس همیشه جای بلیت است.",
+            "en": "I will check for future journeys without assuming a photo always replaces a ticket."
+          }
+        }
+      },
+      {
+        "id": "w107",
+        "text": "siempre",
+        "pronunciation": {
+          "faReading": "سیِمپرِ",
+          "ipa": "/sjˈempɾe/"
+        },
+        "meaning": {
+          "fa": "همیشه",
+          "en": "always"
+        },
+        "example": {
+          "text": "Lo revisaré para próximos viajes, sin suponer que una foto sustituye siempre al billete.",
+          "translation": {
+            "fa": "برای سفرهای بعد بررسی می‌کنم، بدون فرض اینکه عکس همیشه جای بلیت است.",
+            "en": "I will check for future journeys without assuming a photo always replaces a ticket."
+          }
+        }
+      },
+      {
+        "id": "w108",
+        "text": "buen",
+        "pronunciation": {
+          "faReading": "بوِن",
+          "ipa": "/bwˈen/"
+        },
+        "meaning": {
+          "fa": "خوب، پیش از اسم مذکر",
+          "en": "good, before masculine noun"
+        },
+        "example": {
+          "text": "Buen viaje, siga las indicaciones del personal; la reimpresión está entregada, pero no puedo confirmar que haya llegado al tren.",
+          "translation": {
+            "fa": "سفر خوبی داشته باشید؛ دستور کارکنان را دنبال کنید؛ چاپ دوباره تحویل شده، نه اینکه رسیدن به قطار تأیید شده باشد.",
+            "en": "Have a good journey; follow staff instructions; the reprint is handed over, but catching the train is not confirmed."
+          }
+        }
+      },
+      {
+        "id": "w109",
+        "text": "viaje",
+        "pronunciation": {
+          "faReading": "بیاخِ",
+          "ipa": "/bjˈaxe/"
+        },
+        "meaning": {
+          "fa": "سفر",
+          "en": "journey"
+        },
+        "example": {
+          "text": "Buen viaje, siga las indicaciones del personal; la reimpresión está entregada, pero no puedo confirmar que haya llegado al tren.",
+          "translation": {
+            "fa": "سفر خوبی داشته باشید؛ دستور کارکنان را دنبال کنید؛ چاپ دوباره تحویل شده، نه اینکه رسیدن به قطار تأیید شده باشد.",
+            "en": "Have a good journey; follow staff instructions; the reprint is handed over, but catching the train is not confirmed."
+          }
+        }
+      },
+      {
+        "id": "w110",
+        "text": "siga",
+        "pronunciation": {
+          "faReading": "سیگا",
+          "ipa": "/sˈiɡa/"
+        },
+        "meaning": {
+          "fa": "رعایت کنید؛ امر رسمی seguir",
+          "en": "follow; formal command"
+        },
+        "example": {
+          "text": "Buen viaje, siga las indicaciones del personal; la reimpresión está entregada, pero no puedo confirmar que haya llegado al tren.",
+          "translation": {
+            "fa": "سفر خوبی داشته باشید؛ دستور کارکنان را دنبال کنید؛ چاپ دوباره تحویل شده، نه اینکه رسیدن به قطار تأیید شده باشد.",
+            "en": "Have a good journey; follow staff instructions; the reprint is handed over, but catching the train is not confirmed."
+          }
+        }
+      },
+      {
+        "id": "w111",
+        "text": "las",
+        "pronunciation": {
+          "faReading": "لاس",
+          "ipa": "/lˈas/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مؤنث جمع",
+          "en": "the, feminine plural"
+        },
+        "example": {
+          "text": "Buen viaje, siga las indicaciones del personal; la reimpresión está entregada, pero no puedo confirmar que haya llegado al tren.",
+          "translation": {
+            "fa": "سفر خوبی داشته باشید؛ دستور کارکنان را دنبال کنید؛ چاپ دوباره تحویل شده، نه اینکه رسیدن به قطار تأیید شده باشد.",
+            "en": "Have a good journey; follow staff instructions; the reprint is handed over, but catching the train is not confirmed."
+          }
+        }
+      },
+      {
+        "id": "w112",
+        "text": "indicaciones",
+        "pronunciation": {
+          "faReading": "ایندیکاسیُنِس",
+          "ipa": "/ˌindikasjˈones/"
+        },
+        "meaning": {
+          "fa": "دستورها",
+          "en": "instructions"
+        },
+        "example": {
+          "text": "Buen viaje, siga las indicaciones del personal; la reimpresión está entregada, pero no puedo confirmar que haya llegado al tren.",
+          "translation": {
+            "fa": "سفر خوبی داشته باشید؛ دستور کارکنان را دنبال کنید؛ چاپ دوباره تحویل شده، نه اینکه رسیدن به قطار تأیید شده باشد.",
+            "en": "Have a good journey; follow staff instructions; the reprint is handed over, but catching the train is not confirmed."
+          }
+        }
+      },
+      {
+        "id": "w113",
+        "text": "del",
+        "pronunciation": {
+          "faReading": "دِل",
+          "ipa": "/dˈel/"
+        },
+        "meaning": {
+          "fa": "ازِ؛ ترکیب de و el",
+          "en": "of the; de + el"
+        },
+        "example": {
+          "text": "Buen viaje, siga las indicaciones del personal; la reimpresión está entregada, pero no puedo confirmar que haya llegado al tren.",
+          "translation": {
+            "fa": "سفر خوبی داشته باشید؛ دستور کارکنان را دنبال کنید؛ چاپ دوباره تحویل شده، نه اینکه رسیدن به قطار تأیید شده باشد.",
+            "en": "Have a good journey; follow staff instructions; the reprint is handed over, but catching the train is not confirmed."
+          }
+        }
+      },
+      {
+        "id": "w114",
+        "text": "personal",
+        "pronunciation": {
+          "faReading": "پِرسُنال",
+          "ipa": "/pˌeɾsonˈal/"
+        },
+        "meaning": {
+          "fa": "کارکنان",
+          "en": "staff"
+        },
+        "example": {
+          "text": "Buen viaje, siga las indicaciones del personal; la reimpresión está entregada, pero no puedo confirmar que haya llegado al tren.",
+          "translation": {
+            "fa": "سفر خوبی داشته باشید؛ دستور کارکنان را دنبال کنید؛ چاپ دوباره تحویل شده، نه اینکه رسیدن به قطار تأیید شده باشد.",
+            "en": "Have a good journey; follow staff instructions; the reprint is handed over, but catching the train is not confirmed."
+          }
+        }
+      },
+      {
+        "id": "w115",
+        "text": "entregada",
+        "pronunciation": {
+          "faReading": "اِنترِگادا",
+          "ipa": "/ˌentɾeɡˈada/"
+        },
+        "meaning": {
+          "fa": "تحویل‌شده؛ مؤنث",
+          "en": "handed over; feminine"
+        },
+        "example": {
+          "text": "Buen viaje, siga las indicaciones del personal; la reimpresión está entregada, pero no puedo confirmar que haya llegado al tren.",
+          "translation": {
+            "fa": "سفر خوبی داشته باشید؛ دستور کارکنان را دنبال کنید؛ چاپ دوباره تحویل شده، نه اینکه رسیدن به قطار تأیید شده باشد.",
+            "en": "Have a good journey; follow staff instructions; the reprint is handed over, but catching the train is not confirmed."
+          }
+        }
+      },
+      {
+        "id": "w116",
+        "text": "confirmar",
+        "pronunciation": {
+          "faReading": "کُنفیرمار",
+          "ipa": "/kˌonfiɾmˈaɾ/"
+        },
+        "meaning": {
+          "fa": "تأییدکردن",
+          "en": "to confirm"
+        },
+        "example": {
+          "text": "Buen viaje, siga las indicaciones del personal; la reimpresión está entregada, pero no puedo confirmar que haya llegado al tren.",
+          "translation": {
+            "fa": "سفر خوبی داشته باشید؛ دستور کارکنان را دنبال کنید؛ چاپ دوباره تحویل شده، نه اینکه رسیدن به قطار تأیید شده باشد.",
+            "en": "Have a good journey; follow staff instructions; the reprint is handed over, but catching the train is not confirmed."
+          }
+        }
+      },
+      {
+        "id": "w117",
+        "text": "haya",
+        "pronunciation": {
+          "faReading": "اَیا",
+          "ipa": "/ˈaʝa/"
+        },
+        "meaning": {
+          "fa": "باشد؛ وجود داشته باشد، التزامی",
+          "en": "there is; subjunctive"
+        },
+        "example": {
+          "text": "Buen viaje, siga las indicaciones del personal; la reimpresión está entregada, pero no puedo confirmar que haya llegado al tren.",
+          "translation": {
+            "fa": "سفر خوبی داشته باشید؛ دستور کارکنان را دنبال کنید؛ چاپ دوباره تحویل شده، نه اینکه رسیدن به قطار تأیید شده باشد.",
+            "en": "Have a good journey; follow staff instructions; the reprint is handed over, but catching the train is not confirmed."
+          }
+        }
+      },
+      {
+        "id": "w118",
+        "text": "llegado",
+        "pronunciation": {
+          "faReading": "یِگادُ",
+          "ipa": "/ʝeɡˈado/"
+        },
+        "meaning": {
+          "fa": "رسیده",
+          "en": "arrived; participle"
+        },
+        "example": {
+          "text": "Buen viaje, siga las indicaciones del personal; la reimpresión está entregada, pero no puedo confirmar que haya llegado al tren.",
+          "translation": {
+            "fa": "سفر خوبی داشته باشید؛ دستور کارکنان را دنبال کنید؛ چاپ دوباره تحویل شده، نه اینکه رسیدن به قطار تأیید شده باشد.",
+            "en": "Have a good journey; follow staff instructions; the reprint is handed over, but catching the train is not confirmed."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "حرکت قریب‌الوقوع",
+          "en": "Imminent departure"
+        },
+        "explanation": {
+          "fa": "estar a punto de با مصدر نزدیک‌بودن زمان است؛ به معنی حرکت انجام‌شده نیست.",
+          "en": "Estar a punto de plus infinitive marks imminence, not a completed departure."
+        },
+        "example": {
+          "text": "No encuentro mi billete y el tren está a punto de salir, ¿puede ayudarme?",
+          "translation": {
+            "fa": "بلیتم را پیدا نمی‌کنم و قطار در آستانهٔ حرکت است؛ کمک می‌کنید؟",
+            "en": "I cannot find my ticket and the train is about to leave; can you help?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: estar a punto de + infinitivo — در آستانهٔ حرکت است",
+          "en": "Pattern: estar a punto de + infinitivo — is about to leave"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "حرکت قریب‌الوقوع",
+              "en": "Imminent departure"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "está a punto de salir"
+                },
+                {
+                  "text": "estar a punto de + infinitivo"
+                },
+                {
+                  "fa": "در آستانهٔ حرکت است",
+                  "en": "is about to leave"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "کد مرجع و ضمیر",
+          "en": "The reference and its pronoun"
+        },
+        "explanation": {
+          "fa": "la دوم کد مرجع مؤنث است؛ مدرک هویت به‌تنهایی چاپ مجدد همهٔ بلیت‌ها را تضمین نمی‌کند.",
+          "en": "The second la is the feminine reference; ID alone does not guarantee every ticket can be reprinted."
+        },
+        "example": {
+          "text": "Podemos comprobar la reserva; muestre su documento de identidad y la referencia si la tiene, sin dar claves.",
+          "translation": {
+            "fa": "می‌توانیم رزرو را بررسی کنیم؛ مدرک هویت و اگر دارید کد مرجع را نشان دهید، بدون دادن رمز.",
+            "en": "We can check the booking; show your identity document and reference if you have it, without sharing passwords."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: si + objeto + tiene — کد مرجع اگر دارید",
+          "en": "Pattern: si + objeto + tiene — the reference if you have it"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "کد مرجع و ضمیر",
+              "en": "The reference and its pronoun"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "la referencia si la tiene"
+                },
+                {
+                  "text": "si + objeto + tiene"
+                },
+                {
+                  "fa": "کد مرجع اگر دارید",
+                  "en": "the reference if you have it"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "دامنهٔ چاپ مجدد رایگان",
+          "en": "The scope of a free reprint"
+        },
+        "explanation": {
+          "fa": "رزرو پیدا و مجازبودن چاپ بررسی شده؛ بی‌هزینه‌بودن فقط این مورد است.",
+          "en": "The booking is located and reprint eligibility checked; no fee applies to this case only."
+        },
+        "example": {
+          "text": "He localizado esta reserva y admite reimpresión sin cargo en este caso; no es una regla de todos los billetes.",
+          "translation": {
+            "fa": "این رزرو را پیدا کرده‌ام و در این مورد چاپ دوباره بی‌هزینه مجاز است؛ قاعدهٔ همهٔ بلیت‌ها نیست.",
+            "en": "I have located this booking and it allows a free reprint in this case; that is not a rule for every ticket."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: en este caso — در این مورد",
+          "en": "Pattern: en este caso — in this case"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "دامنهٔ چاپ مجدد رایگان",
+              "en": "The scope of a free reprint"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "en este caso"
+                },
+                {
+                  "text": "en este caso"
+                },
+                {
+                  "fa": "در این مورد",
+                  "en": "in this case"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "زمان پردازش در برابر رسیدن",
+          "en": "Processing time versus catching a train"
+        },
+        "explanation": {
+          "fa": "یک دقیقه برآورد چاپ است، نه تضمین رسیدن به قطار با حرکت پنج دقیقه بعد.",
+          "en": "One minute estimates printing, not catching a train departing five minutes later."
+        },
+        "example": {
+          "text": "Estimo un minuto, espere aquí mientras la preparo; no puedo garantizar que llegue al tren.",
+          "translation": {
+            "fa": "یک دقیقه برآورد می‌کنم؛ اینجا هنگام آماده‌کردن منتظر بمانید؛ رسیدن به قطار را تضمین نمی‌کنم.",
+            "en": "I estimate a minute; wait here while I prepare it; I cannot guarantee you will catch the train."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: estimo + duración — یک دقیقه برآورد می‌کنم",
+          "en": "Pattern: estimo + duración — I estimate a minute"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "زمان پردازش در برابر رسیدن",
+              "en": "Processing time versus catching a train"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Estimo un minuto"
+                },
+                {
+                  "text": "estimo + duración"
+                },
+                {
+                  "fa": "یک دقیقه برآورد می‌کنم",
+                  "en": "I estimate a minute"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "تحویل واقعی بلیت",
+          "en": "Actual ticket handover"
+        },
+        "explanation": {
+          "fa": "چاپ مجدد کامل و بلیت تحویل شده؛ در سمت چپ درج شده ولی تابلو باید بررسی شود.",
+          "en": "Reprinting and handover are complete; the indicated gate is left, but the board needs checking."
+        },
+        "example": {
+          "text": "La reimpresión está lista, aquí tiene el billete; la puerta indicada está a su izquierda, confirme también el panel.",
+          "translation": {
+            "fa": "چاپ دوباره آماده است؛ بفرمایید بلیت؛ درِ درج‌شده سمت چپ شماست، تابلو را هم بررسی کنید.",
+            "en": "The reprint is ready; here is the ticket; the indicated gate is on your left; check the board too."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: aquí tiene + objeto — بفرمایید بلیت",
+          "en": "Pattern: aquí tiene + objeto — here is the ticket"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "تحویل واقعی بلیت",
+              "en": "Actual ticket handover"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "aquí tiene el billete"
+                },
+                {
+                  "text": "aquí tiene + objeto"
+                },
+                {
+                  "fa": "بفرمایید بلیت",
+                  "en": "here is the ticket"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g06",
+        "title": {
+          "fa": "پذیرش بلیت دیجیتال مشروط",
+          "en": "Conditional digital acceptance"
+        },
+        "explanation": {
+          "fa": "si شرط است؛ هر عکس یا اسکرین‌شات جای بلیت همهٔ سرویس‌ها نیست و سوارشدن گزارش نشده.",
+          "en": "Si is conditional; not every photo or screenshot replaces every ticket, and boarding is not reported."
+        },
+        "example": {
+          "text": "Si su servicio admite billete digital, puede consultar cómo guardarlo y mostrarlo; no todos aceptan cualquier captura.",
+          "translation": {
+            "fa": "اگر سرویس شما بلیت دیجیتال می‌پذیرد، روش نگهداری و نمایش را بررسی کنید؛ همه هر اسکرین‌شاتی را نمی‌پذیرند.",
+            "en": "If your service accepts digital tickets, check how to store and show one; not every service accepts any screenshot."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: si + presente — اگر سرویس شما بلیت دیجیتال می‌پذیرد",
+          "en": "Pattern: si + presente — if your service accepts digital tickets"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "پذیرش بلیت دیجیتال مشروط",
+              "en": "Conditional digital acceptance"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Si su servicio admite billete digital"
+                },
+                {
+                  "text": "si + presente"
+                },
+                {
+                  "fa": "اگر سرویس شما بلیت دیجیتال می‌پذیرد",
+                  "en": "if your service accepts digital tickets"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "está a punto de salir",
+        "pronunciation": {
+          "faReading": "اِستا اَ پونتُ دِ سالیر",
+          "ipa": "/estˈa a pˈunto de salˈiɾ/"
+        },
+        "meaning": {
+          "fa": "در آستانهٔ حرکت است",
+          "en": "is about to leave"
+        },
+        "context": {
+          "fa": "estar a punto de با مصدر نزدیک‌بودن زمان است؛ به معنی حرکت انجام‌شده نیست.",
+          "en": "Estar a punto de plus infinitive marks imminence, not a completed departure."
+        },
+        "example": {
+          "text": "No encuentro mi billete y el tren está a punto de salir, ¿puede ayudarme?",
+          "translation": {
+            "fa": "بلیتم را پیدا نمی‌کنم و قطار در آستانهٔ حرکت است؛ کمک می‌کنید؟",
+            "en": "I cannot find my ticket and the train is about to leave; can you help?"
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "la referencia si la tiene",
+        "pronunciation": {
+          "faReading": "لا رِفِرِنسیا سی لا تیِنِ",
+          "ipa": "/la rˌefeɾˈensja si la tjˈene/"
+        },
+        "meaning": {
+          "fa": "کد مرجع اگر دارید",
+          "en": "the reference if you have it"
+        },
+        "context": {
+          "fa": "la دوم کد مرجع مؤنث است؛ مدرک هویت به‌تنهایی چاپ مجدد همهٔ بلیت‌ها را تضمین نمی‌کند.",
+          "en": "The second la is the feminine reference; ID alone does not guarantee every ticket can be reprinted."
+        },
+        "example": {
+          "text": "Podemos comprobar la reserva; muestre su documento de identidad y la referencia si la tiene, sin dar claves.",
+          "translation": {
+            "fa": "می‌توانیم رزرو را بررسی کنیم؛ مدرک هویت و اگر دارید کد مرجع را نشان دهید، بدون دادن رمز.",
+            "en": "We can check the booking; show your identity document and reference if you have it, without sharing passwords."
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "en este caso",
+        "pronunciation": {
+          "faReading": "اِن اِستِ کاسُ",
+          "ipa": "/en ˈeste kˈaso/"
+        },
+        "meaning": {
+          "fa": "در این مورد",
+          "en": "in this case"
+        },
+        "context": {
+          "fa": "رزرو پیدا و مجازبودن چاپ بررسی شده؛ بی‌هزینه‌بودن فقط این مورد است.",
+          "en": "The booking is located and reprint eligibility checked; no fee applies to this case only."
+        },
+        "example": {
+          "text": "He localizado esta reserva y admite reimpresión sin cargo en este caso; no es una regla de todos los billetes.",
+          "translation": {
+            "fa": "این رزرو را پیدا کرده‌ام و در این مورد چاپ دوباره بی‌هزینه مجاز است؛ قاعدهٔ همهٔ بلیت‌ها نیست.",
+            "en": "I have located this booking and it allows a free reprint in this case; that is not a rule for every ticket."
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "Estimo un minuto",
+        "pronunciation": {
+          "faReading": "اِستیمُ اون مینوتُ",
+          "ipa": "/estˈimo ˈun minˈuto/"
+        },
+        "meaning": {
+          "fa": "یک دقیقه برآورد می‌کنم",
+          "en": "I estimate a minute"
+        },
+        "context": {
+          "fa": "یک دقیقه برآورد چاپ است، نه تضمین رسیدن به قطار با حرکت پنج دقیقه بعد.",
+          "en": "One minute estimates printing, not catching a train departing five minutes later."
+        },
+        "example": {
+          "text": "Estimo un minuto, espere aquí mientras la preparo; no puedo garantizar que llegue al tren.",
+          "translation": {
+            "fa": "یک دقیقه برآورد می‌کنم؛ اینجا هنگام آماده‌کردن منتظر بمانید؛ رسیدن به قطار را تضمین نمی‌کنم.",
+            "en": "I estimate a minute; wait here while I prepare it; I cannot guarantee you will catch the train."
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "aquí tiene el billete",
+        "pronunciation": {
+          "faReading": "اَکی تیِنِ اِل بیییِتِ",
+          "ipa": "/akˈi tjˈene el bijjˈete/"
+        },
+        "meaning": {
+          "fa": "بفرمایید بلیت",
+          "en": "here is the ticket"
+        },
+        "context": {
+          "fa": "چاپ مجدد کامل و بلیت تحویل شده؛ در سمت چپ درج شده ولی تابلو باید بررسی شود.",
+          "en": "Reprinting and handover are complete; the indicated gate is left, but the board needs checking."
+        },
+        "example": {
+          "text": "La reimpresión está lista, aquí tiene el billete; la puerta indicada está a su izquierda, confirme también el panel.",
+          "translation": {
+            "fa": "چاپ دوباره آماده است؛ بفرمایید بلیت؛ درِ درج‌شده سمت چپ شماست، تابلو را هم بررسی کنید.",
+            "en": "The reprint is ready; here is the ticket; the indicated gate is on your left; check the board too."
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "Si su servicio admite billete digital",
+        "pronunciation": {
+          "faReading": "سی سو سِربیسیُ اَدمیتِ بیییِتِ دیخیتال",
+          "ipa": "/si su seɾbˈisjo admˈite bijjˈete dˌixitˈal/"
+        },
+        "meaning": {
+          "fa": "اگر سرویس شما بلیت دیجیتال می‌پذیرد",
+          "en": "if your service accepts digital tickets"
+        },
+        "context": {
+          "fa": "si شرط است؛ هر عکس یا اسکرین‌شات جای بلیت همهٔ سرویس‌ها نیست و سوارشدن گزارش نشده.",
+          "en": "Si is conditional; not every photo or screenshot replaces every ticket, and boarding is not reported."
+        },
+        "example": {
+          "text": "Si su servicio admite billete digital, puede consultar cómo guardarlo y mostrarlo; no todos aceptan cualquier captura.",
+          "translation": {
+            "fa": "اگر سرویس شما بلیت دیجیتال می‌پذیرد، روش نگهداری و نمایش را بررسی کنید؛ همه هر اسکرین‌شاتی را نمی‌پذیرند.",
+            "en": "If your service accepts digital tickets, check how to store and show one; not every service accepts any screenshot."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "حسین چه مشکلی دارد؟",
+          "en": "What is Hossein’s problem?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "کارت مترو گمشده",
+              "en": "Lost metro pass"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "بلیت را پیدا نمی‌کند و قطار نزدیک حرکت است",
+              "en": "Cannot find ticket and train is about to leave"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "کیف در تاکسی",
+              "en": "Bag in taxi"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "no encuentro mi billete و a punto de salir صریح‌اند.",
+          "en": "No encuentro mi billete and a punto de salir are explicit."
+        },
+        "evidenceTurnIds": [
+          "t01",
+          "t02"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "چاپ مجدد چگونه پذیرفته می‌شود؟",
+          "en": "How is reprinting allowed?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "با بررسی رزرو و گذرنامه و کد؛ در همین مورد بی‌هزینه",
+              "en": "Booking, passport and reference checked; free in this case"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "همهٔ بلیت‌ها بدون بررسی",
+              "en": "All tickets without checks"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "همیشه با هر عکس",
+              "en": "Always with any photo"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "he localizado و en este caso دامنه‌اند.",
+          "en": "He localizado and en este caso give the scope."
+        },
+        "evidenceTurnIds": [
+          "t02",
+          "t03",
+          "t04"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "یک و پنج دقیقه چه هستند؟",
+          "en": "What do one and five minutes refer to?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "پنج دقیقه چاپ قطعی",
+              "en": "Certain five-minute printing"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "یک دقیقه تا مقصد",
+              "en": "One minute to destination"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "یک دقیقه برآورد چاپ؛ پنج دقیقه تا حرکت طبق جدول، بدون تضمین رسیدن",
+              "en": "One-minute print estimate; five to scheduled departure, no guarantee of catching it"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "Estimo و Según el horario برآورد و جدول را جدا می‌کنند.",
+          "en": "Estimo and Según el horario distinguish estimate and schedule."
+        },
+        "evidenceTurnIds": [
+          "t05",
+          "t06",
+          "t07"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "در نوبت هشتم و نهم چه تأیید می‌شود؟",
+          "en": "What is confirmed in turns eight and nine?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "لغو قطار",
+              "en": "Train canceled"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "چاپ آماده و بلیت تحویل؛ هنوز سوار نشده",
+              "en": "Reprint ready and ticket handed over; not boarded yet"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "سوارشدن قطعی",
+              "en": "Boarding confirmed"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "aquí tiene و todavía no he embarcado صریح‌اند.",
+          "en": "Aquí tiene and todavía no he embarcado are explicit."
+        },
+        "evidenceTurnIds": [
+          "t08",
+          "t09"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "آیا عکس و رسیدن به قطار قطعی‌اند؟",
+          "en": "Are photo acceptance and catching the train certain?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "نه؛ پذیرش دیجیتال مشروط و سوارشدن تأیید نشده",
+              "en": "No; digital acceptance conditional and boarding unconfirmed"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "بله؛ هر اسکرین‌شات معتبر",
+              "en": "Yes; every screenshot valid"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "بله؛ به قطار رسیده",
+              "en": "Yes; caught train"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "Si su servicio admite و no todos دامنه‌اند؛ تحویل چاپ با رسیدن فرق دارد.",
+          "en": "Si su servicio admite and no todos limit scope; handing a reprint differs from catching a train."
+        },
+        "evidenceTurnIds": [
+          "t10",
+          "t11",
+          "t12"
+        ]
+      }
+    ]
+  }
+}

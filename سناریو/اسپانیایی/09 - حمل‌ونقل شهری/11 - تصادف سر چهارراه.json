@@ -1,0 +1,5379 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "es-t09-s11",
+  "categoryId": "city-transport",
+  "targetLanguage": "es",
+  "locale": "es-419",
+  "level": "B2",
+  "title": {
+    "fa": "تصادف سر چهارراه",
+    "en": "A Collision at the Junction"
+  },
+  "objective": {
+    "fa": "تصادف را از جای امن با مشاهدات و مکان دقیق گزارش و رسیدن امداد را از نتیجه جدا کن.",
+    "en": "Report a collision from safety using observations and exact location and distinguish emergency arrival from outcome."
+  },
+  "speakers": [
+    {
+      "id": "elham",
+      "name": "Elham",
+      "gender": "woman"
+    },
+    {
+      "id": "officer",
+      "name": "Officer",
+      "gender": "man"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "elham",
+      "text": "He visto una colisión en un cruce, ¿puede ayudarme a avisar a emergencias?",
+      "translation": {
+        "fa": "در تقاطعی تصادف دیده‌ام؛ می‌توانید برای خبرکردن امداد کمک کنید؟",
+        "en": "I have seen a collision at a junction; can you help alert emergency services?"
+      },
+      "tokens": [
+        {
+          "surface": "He",
+          "gloss": {
+            "fa": "فعل کمکی گذشتهٔ نقلی، اول‌شخص مفرد",
+            "en": "have; first-person singular perfect auxiliary"
+          }
+        },
+        {
+          "surface": "visto",
+          "gloss": {
+            "fa": "دیده",
+            "en": "seen"
+          }
+        },
+        {
+          "surface": "una",
+          "gloss": {
+            "fa": "یک، مؤنث",
+            "en": "a; one, feminine"
+          }
+        },
+        {
+          "surface": "colisión",
+          "gloss": {
+            "fa": "تصادف؛ برخورد",
+            "en": "collision"
+          }
+        },
+        {
+          "surface": "en",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "un",
+          "gloss": {
+            "fa": "یک، مذکر",
+            "en": "a; one, masculine"
+          }
+        },
+        {
+          "surface": "cruce,",
+          "gloss": {
+            "fa": "تقاطع",
+            "en": "junction"
+          }
+        },
+        {
+          "surface": "¿puede",
+          "gloss": {
+            "fa": "می‌توانید؛ می‌تواند",
+            "en": "can, formal you; can"
+          }
+        },
+        {
+          "surface": "ayudarme",
+          "gloss": {
+            "fa": "کمک‌کردن به من",
+            "en": "to help me"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "به؛ نشانگر مفعول شخصی",
+            "en": "to; personal-object marker"
+          }
+        },
+        {
+          "surface": "avisar",
+          "gloss": {
+            "fa": "خبرکردن",
+            "en": "to alert"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "به؛ نشانگر مفعول شخصی",
+            "en": "to; personal-object marker"
+          }
+        },
+        {
+          "surface": "emergencias?",
+          "gloss": {
+            "fa": "امداد؛ خدمات اضطراری",
+            "en": "emergency services"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "officer",
+      "text": "¿Está usted en un lugar seguro? Indique la ubicación exacta y lo que ve, sin acercarse al tráfico.",
+      "translation": {
+        "fa": "در جای امن هستید؟ مکان دقیق و آنچه می‌بینید را بگویید، بدون نزدیک‌شدن به ترافیک.",
+        "en": "Are you in a safe place? Give the exact location and what you see without approaching traffic."
+      },
+      "tokens": [
+        {
+          "surface": "¿Está",
+          "gloss": {
+            "fa": "هستید؛ رسمی",
+            "en": "you are; formal"
+          }
+        },
+        {
+          "surface": "usted",
+          "gloss": {
+            "fa": "شما، رسمی مفرد",
+            "en": "you, formal singular"
+          }
+        },
+        {
+          "surface": "en",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "un",
+          "gloss": {
+            "fa": "یک، مذکر",
+            "en": "a; one, masculine"
+          }
+        },
+        {
+          "surface": "lugar",
+          "gloss": {
+            "fa": "جا؛ محل",
+            "en": "place"
+          }
+        },
+        {
+          "surface": "seguro?",
+          "gloss": {
+            "fa": "ایمن",
+            "en": "safe"
+          }
+        },
+        {
+          "surface": "Indique",
+          "gloss": {
+            "fa": "ذکر کنید؛ امر رسمی",
+            "en": "state; formal command"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "ubicación",
+          "gloss": {
+            "fa": "موقعیت",
+            "en": "location"
+          }
+        },
+        {
+          "surface": "exacta",
+          "gloss": {
+            "fa": "دقیق؛ مؤنث",
+            "en": "exact; feminine"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "lo",
+          "gloss": {
+            "fa": "در lo que: آنچه",
+            "en": "in lo que: what"
+          }
+        },
+        {
+          "surface": "que",
+          "gloss": {
+            "fa": "که؛ پیوند یا ضمیر موصولی",
+            "en": "that; conjunction or relative pronoun"
+          }
+        },
+        {
+          "surface": "ve,",
+          "gloss": {
+            "fa": "می‌بینید؛ رسمی",
+            "en": "you see; formal"
+          }
+        },
+        {
+          "surface": "sin",
+          "gloss": {
+            "fa": "بدون",
+            "en": "without"
+          }
+        },
+        {
+          "surface": "acercarse",
+          "gloss": {
+            "fa": "نزدیک‌شدن؛ ضمیری",
+            "en": "to approach; pronominal"
+          }
+        },
+        {
+          "surface": "al",
+          "gloss": {
+            "fa": "به؛ ترکیب a و el",
+            "en": "to the; a + el"
+          }
+        },
+        {
+          "surface": "tráfico.",
+          "gloss": {
+            "fa": "ترافیک",
+            "en": "traffic"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "elham",
+      "text": "Estoy en la acera, fuera de la calzada; una persona parece herida, pero no puedo valorar su estado ni si hay alguien atrapado.",
+      "translation": {
+        "fa": "در پیاده‌رو بیرون سواره‌رو هستم؛ کسی مجروح به نظر می‌رسد، ولی حال او یا گیر‌افتادن کسی را نمی‌توانم ارزیابی کنم.",
+        "en": "I am on the sidewalk off the roadway; someone appears injured, but I cannot assess their condition or whether anyone is trapped."
+      },
+      "tokens": [
+        {
+          "surface": "Estoy",
+          "gloss": {
+            "fa": "هستم؛ حالت",
+            "en": "I am; state"
+          }
+        },
+        {
+          "surface": "en",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "acera,",
+          "gloss": {
+            "fa": "پیاده‌رو",
+            "en": "sidewalk"
+          }
+        },
+        {
+          "surface": "fuera",
+          "gloss": {
+            "fa": "بیرون",
+            "en": "outside"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "calzada;",
+          "gloss": {
+            "fa": "سواره‌رو",
+            "en": "roadway"
+          }
+        },
+        {
+          "surface": "una",
+          "gloss": {
+            "fa": "یک، مؤنث",
+            "en": "a; one, feminine"
+          }
+        },
+        {
+          "surface": "persona",
+          "gloss": {
+            "fa": "شخص",
+            "en": "person"
+          }
+        },
+        {
+          "surface": "parece",
+          "gloss": {
+            "fa": "به نظر می‌رسد",
+            "en": "seems"
+          }
+        },
+        {
+          "surface": "herida,",
+          "gloss": {
+            "fa": "مجروح؛ مؤنث",
+            "en": "injured; feminine"
+          }
+        },
+        {
+          "surface": "pero",
+          "gloss": {
+            "fa": "اما",
+            "en": "but"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "puedo",
+          "gloss": {
+            "fa": "می‌توانم",
+            "en": "I can"
+          }
+        },
+        {
+          "surface": "valorar",
+          "gloss": {
+            "fa": "ارزیابی‌کردن",
+            "en": "to assess"
+          }
+        },
+        {
+          "surface": "su",
+          "gloss": {
+            "fa": "او؛ وضعیت فرد مجروح",
+            "en": "their; the injured person’s condition"
+          }
+        },
+        {
+          "surface": "estado",
+          "gloss": {
+            "fa": "وضعیت جسمی",
+            "en": "physical condition"
+          }
+        },
+        {
+          "surface": "ni",
+          "gloss": {
+            "fa": "نه؛ در ni: و نه",
+            "en": "nor"
+          }
+        },
+        {
+          "surface": "si",
+          "gloss": {
+            "fa": "آیا؛ پرسش غیرمستقیم",
+            "en": "whether; indirect question"
+          }
+        },
+        {
+          "surface": "hay",
+          "gloss": {
+            "fa": "وجود دارد",
+            "en": "there is; there are"
+          }
+        },
+        {
+          "surface": "alguien",
+          "gloss": {
+            "fa": "کسی",
+            "en": "someone"
+          }
+        },
+        {
+          "surface": "atrapado.",
+          "gloss": {
+            "fa": "گیر‌افتاده",
+            "en": "trapped"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "officer",
+      "text": "Comunique la ubicación al servicio local de emergencias y siga sus instrucciones; si hay peligro donde está, aléjese sin exponerse.",
+      "translation": {
+        "fa": "مکان را به امداد محلی بگویید و دستورش را دنبال کنید؛ اگر محل شما خطر دارد بدون به‌خطرافتادن دور شوید.",
+        "en": "Tell the local emergency service the location and follow its instructions; if your spot is dangerous, move away without exposing yourself."
+      },
+      "tokens": [
+        {
+          "surface": "Comunique",
+          "gloss": {
+            "fa": "گزارش کنید؛ امر رسمی",
+            "en": "report; formal command"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "ubicación",
+          "gloss": {
+            "fa": "موقعیت",
+            "en": "location"
+          }
+        },
+        {
+          "surface": "al",
+          "gloss": {
+            "fa": "به؛ ترکیب a و el",
+            "en": "to the; a + el"
+          }
+        },
+        {
+          "surface": "servicio",
+          "gloss": {
+            "fa": "خدمات",
+            "en": "service"
+          }
+        },
+        {
+          "surface": "local",
+          "gloss": {
+            "fa": "محلی",
+            "en": "local"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "emergencias",
+          "gloss": {
+            "fa": "امداد؛ خدمات اضطراری",
+            "en": "emergency services"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "siga",
+          "gloss": {
+            "fa": "رعایت کنید؛ امر رسمی seguir",
+            "en": "follow; formal command"
+          }
+        },
+        {
+          "surface": "sus",
+          "gloss": {
+            "fa": "آن؛ دستور امداد محلی",
+            "en": "its; the emergency service’s instructions"
+          }
+        },
+        {
+          "surface": "instrucciones;",
+          "gloss": {
+            "fa": "دستورها",
+            "en": "instructions"
+          }
+        },
+        {
+          "surface": "si",
+          "gloss": {
+            "fa": "اگر",
+            "en": "if"
+          }
+        },
+        {
+          "surface": "hay",
+          "gloss": {
+            "fa": "وجود دارد",
+            "en": "there is; there are"
+          }
+        },
+        {
+          "surface": "peligro",
+          "gloss": {
+            "fa": "خطر",
+            "en": "danger"
+          }
+        },
+        {
+          "surface": "donde",
+          "gloss": {
+            "fa": "جایی که",
+            "en": "where"
+          }
+        },
+        {
+          "surface": "está,",
+          "gloss": {
+            "fa": "هست؛ قرار دارد",
+            "en": "is; is located"
+          }
+        },
+        {
+          "surface": "aléjese",
+          "gloss": {
+            "fa": "دور شوید؛ امر رسمی",
+            "en": "move away; formal command"
+          }
+        },
+        {
+          "surface": "sin",
+          "gloss": {
+            "fa": "بدون",
+            "en": "without"
+          }
+        },
+        {
+          "surface": "exponerse.",
+          "gloss": {
+            "fa": "خود را در معرض خطر قراردادن",
+            "en": "to expose yourself to danger"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "elham",
+      "text": "El tráfico está detenido en ambos sentidos; no voy a entrar en la calzada ni a dirigir los coches.",
+      "translation": {
+        "fa": "ترافیک دو جهت ایستاده؛ وارد سواره‌رو نمی‌شوم و خودروها را هدایت نمی‌کنم.",
+        "en": "Traffic is stopped in both directions; I will not enter the roadway or direct cars."
+      },
+      "tokens": [
+        {
+          "surface": "El",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "tráfico",
+          "gloss": {
+            "fa": "ترافیک",
+            "en": "traffic"
+          }
+        },
+        {
+          "surface": "está",
+          "gloss": {
+            "fa": "هست؛ قرار دارد",
+            "en": "is; is located"
+          }
+        },
+        {
+          "surface": "detenido",
+          "gloss": {
+            "fa": "متوقف؛ مذکر",
+            "en": "stopped; masculine"
+          }
+        },
+        {
+          "surface": "en",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "ambos",
+          "gloss": {
+            "fa": "هر دو",
+            "en": "both"
+          }
+        },
+        {
+          "surface": "sentidos;",
+          "gloss": {
+            "fa": "جهت‌ها",
+            "en": "directions"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "voy",
+          "gloss": {
+            "fa": "می‌روم",
+            "en": "I am going"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "به؛ نشانگر مفعول شخصی",
+            "en": "to; personal-object marker"
+          }
+        },
+        {
+          "surface": "entrar",
+          "gloss": {
+            "fa": "واردشدن",
+            "en": "to enter"
+          }
+        },
+        {
+          "surface": "en",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "calzada",
+          "gloss": {
+            "fa": "سواره‌رو",
+            "en": "roadway"
+          }
+        },
+        {
+          "surface": "ni",
+          "gloss": {
+            "fa": "نه؛ در ni: و نه",
+            "en": "nor"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "به؛ نشانگر مفعول شخصی",
+            "en": "to; personal-object marker"
+          }
+        },
+        {
+          "surface": "dirigir",
+          "gloss": {
+            "fa": "هدایت‌کردن",
+            "en": "to direct"
+          }
+        },
+        {
+          "surface": "los",
+          "gloss": {
+            "fa": "حرف تعریف مذکر جمع",
+            "en": "the; masculine plural"
+          }
+        },
+        {
+          "surface": "coches.",
+          "gloss": {
+            "fa": "خودروها",
+            "en": "cars"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "officer",
+      "text": "Bien, manténgase a salvo, no mueva a personas heridas salvo peligro inmediato y siga las indicaciones del servicio de emergencias.",
+      "translation": {
+        "fa": "خوب؛ ایمن بمانید، مگر خطر فوری مجروحان را جابه‌جا نکنید و دستور امداد را دنبال کنید.",
+        "en": "Good; stay safe, do not move injured people except in immediate danger, and follow emergency-service instructions."
+      },
+      "tokens": [
+        {
+          "surface": "Bien,",
+          "gloss": {
+            "fa": "خوب",
+            "en": "well"
+          }
+        },
+        {
+          "surface": "manténgase",
+          "gloss": {
+            "fa": "بمانید؛ امر رسمی",
+            "en": "stay; formal command"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "به؛ نشانگر مفعول شخصی",
+            "en": "to; personal-object marker"
+          }
+        },
+        {
+          "surface": "salvo,",
+          "gloss": {
+            "fa": "امن؛ در a salvo",
+            "en": "safe; in a salvo"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "mueva",
+          "gloss": {
+            "fa": "جابه‌جا کنید؛ التزامی رسمی در نهی",
+            "en": "move; formal subjunctive in prohibition"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "به؛ نشانگر مفعول شخصی",
+            "en": "to; personal-object marker"
+          }
+        },
+        {
+          "surface": "personas",
+          "gloss": {
+            "fa": "افراد",
+            "en": "people"
+          }
+        },
+        {
+          "surface": "heridas",
+          "gloss": {
+            "fa": "مجروح؛ مؤنث جمع",
+            "en": "injured; feminine plural"
+          }
+        },
+        {
+          "surface": "salvo",
+          "gloss": {
+            "fa": "مگر؛ به‌جز",
+            "en": "except; unless"
+          }
+        },
+        {
+          "surface": "peligro",
+          "gloss": {
+            "fa": "خطر",
+            "en": "danger"
+          }
+        },
+        {
+          "surface": "inmediato",
+          "gloss": {
+            "fa": "فوری؛ دربارهٔ خطر",
+            "en": "immediate; of danger"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "siga",
+          "gloss": {
+            "fa": "رعایت کنید؛ امر رسمی seguir",
+            "en": "follow; formal command"
+          }
+        },
+        {
+          "surface": "las",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث جمع",
+            "en": "the, feminine plural"
+          }
+        },
+        {
+          "surface": "indicaciones",
+          "gloss": {
+            "fa": "دستورها",
+            "en": "instructions"
+          }
+        },
+        {
+          "surface": "del",
+          "gloss": {
+            "fa": "ازِ؛ ترکیب de و el",
+            "en": "of the; de + el"
+          }
+        },
+        {
+          "surface": "servicio",
+          "gloss": {
+            "fa": "خدمات",
+            "en": "service"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "emergencias.",
+          "gloss": {
+            "fa": "امداد؛ خدمات اضطراری",
+            "en": "emergency services"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "elham",
+      "text": "No tocaré los vehículos ni me acercaré para investigar; informaré de lo que pueda ver desde aquí.",
+      "translation": {
+        "fa": "به خودروها دست نمی‌زنم و برای بررسی نزدیک نمی‌شوم؛ آنچه از اینجا ببینم گزارش می‌کنم.",
+        "en": "I will not touch vehicles or approach to investigate; I will report what I can see from here."
+      },
+      "tokens": [
+        {
+          "surface": "No",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "tocaré",
+          "gloss": {
+            "fa": "دست خواهم زد",
+            "en": "I will touch"
+          }
+        },
+        {
+          "surface": "los",
+          "gloss": {
+            "fa": "حرف تعریف مذکر جمع",
+            "en": "the; masculine plural"
+          }
+        },
+        {
+          "surface": "vehículos",
+          "gloss": {
+            "fa": "وسایل نقلیه",
+            "en": "vehicles"
+          }
+        },
+        {
+          "surface": "ni",
+          "gloss": {
+            "fa": "نه؛ در ni: و نه",
+            "en": "nor"
+          }
+        },
+        {
+          "surface": "me",
+          "gloss": {
+            "fa": "من را؛ به من؛ ضمیر بازتابی اول‌شخص",
+            "en": "me; to me; first-person reflexive"
+          }
+        },
+        {
+          "surface": "acercaré",
+          "gloss": {
+            "fa": "نزدیک خواهم شد؛ در me acercaré",
+            "en": "I will approach; in me acercaré"
+          }
+        },
+        {
+          "surface": "para",
+          "gloss": {
+            "fa": "برای",
+            "en": "for; in order to"
+          }
+        },
+        {
+          "surface": "investigar;",
+          "gloss": {
+            "fa": "بررسی‌کردن",
+            "en": "to investigate"
+          }
+        },
+        {
+          "surface": "informaré",
+          "gloss": {
+            "fa": "گزارش خواهم داد",
+            "en": "I will report"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "lo",
+          "gloss": {
+            "fa": "در lo que: آنچه",
+            "en": "in lo que: what"
+          }
+        },
+        {
+          "surface": "que",
+          "gloss": {
+            "fa": "که؛ پیوند یا ضمیر موصولی",
+            "en": "that; conjunction or relative pronoun"
+          }
+        },
+        {
+          "surface": "pueda",
+          "gloss": {
+            "fa": "بتوانم؛ التزامی اول‌شخص",
+            "en": "I can; first-person subjunctive"
+          }
+        },
+        {
+          "surface": "ver",
+          "gloss": {
+            "fa": "دیدن",
+            "en": "to see"
+          }
+        },
+        {
+          "surface": "desde",
+          "gloss": {
+            "fa": "از؛ از زمان",
+            "en": "since; from"
+          }
+        },
+        {
+          "surface": "aquí.",
+          "gloss": {
+            "fa": "اینجا",
+            "en": "here"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "officer",
+      "text": "¿Puede describir los vehículos y sus posiciones desde ese lugar seguro?",
+      "translation": {
+        "fa": "می‌توانید از همان جای امن خودروها و موقعیتشان را توصیف کنید؟",
+        "en": "Can you describe the vehicles and their positions from that safe place?"
+      },
+      "tokens": [
+        {
+          "surface": "¿Puede",
+          "gloss": {
+            "fa": "می‌توانید؛ رسمی",
+            "en": "you can; formal"
+          }
+        },
+        {
+          "surface": "describir",
+          "gloss": {
+            "fa": "توصیف‌کردن",
+            "en": "to describe"
+          }
+        },
+        {
+          "surface": "los",
+          "gloss": {
+            "fa": "حرف تعریف مذکر جمع",
+            "en": "the; masculine plural"
+          }
+        },
+        {
+          "surface": "vehículos",
+          "gloss": {
+            "fa": "وسایل نقلیه",
+            "en": "vehicles"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "sus",
+          "gloss": {
+            "fa": "آنها؛ موقعیت خودروها",
+            "en": "their; the vehicles’ positions"
+          }
+        },
+        {
+          "surface": "posiciones",
+          "gloss": {
+            "fa": "موقعیت‌ها",
+            "en": "positions"
+          }
+        },
+        {
+          "surface": "desde",
+          "gloss": {
+            "fa": "از؛ از زمان",
+            "en": "since; from"
+          }
+        },
+        {
+          "surface": "ese",
+          "gloss": {
+            "fa": "آن، مذکر",
+            "en": "that, masculine"
+          }
+        },
+        {
+          "surface": "lugar",
+          "gloss": {
+            "fa": "جا؛ محل",
+            "en": "place"
+          }
+        },
+        {
+          "surface": "seguro?",
+          "gloss": {
+            "fa": "ایمن",
+            "en": "safe"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "elham",
+      "text": "Veo un coche azul frente a una furgoneta blanca en el cruce; no sé qué causó la colisión.",
+      "translation": {
+        "fa": "خودروی آبی مقابل ون سفید در تقاطع می‌بینم؛ علت تصادف را نمی‌دانم.",
+        "en": "I see a blue car facing a white van at the junction; I do not know what caused the collision."
+      },
+      "tokens": [
+        {
+          "surface": "Veo",
+          "gloss": {
+            "fa": "می‌بینم؛ تماشا می‌کنم",
+            "en": "I watch; I see"
+          }
+        },
+        {
+          "surface": "un",
+          "gloss": {
+            "fa": "یک، مذکر",
+            "en": "a; one, masculine"
+          }
+        },
+        {
+          "surface": "coche",
+          "gloss": {
+            "fa": "ماشین",
+            "en": "car"
+          }
+        },
+        {
+          "surface": "azul",
+          "gloss": {
+            "fa": "آبی",
+            "en": "blue"
+          }
+        },
+        {
+          "surface": "frente",
+          "gloss": {
+            "fa": "در frente a: در برابر",
+            "en": "in frente a: relative to; facing"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "به؛ نشانگر مفعول شخصی",
+            "en": "to; personal-object marker"
+          }
+        },
+        {
+          "surface": "una",
+          "gloss": {
+            "fa": "یک، مؤنث",
+            "en": "a; one, feminine"
+          }
+        },
+        {
+          "surface": "furgoneta",
+          "gloss": {
+            "fa": "ون",
+            "en": "van"
+          }
+        },
+        {
+          "surface": "blanca",
+          "gloss": {
+            "fa": "سفید؛ مؤنث",
+            "en": "white; feminine"
+          }
+        },
+        {
+          "surface": "en",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "cruce;",
+          "gloss": {
+            "fa": "تقاطع",
+            "en": "junction"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "sé",
+          "gloss": {
+            "fa": "می‌دانم",
+            "en": "I know"
+          }
+        },
+        {
+          "surface": "qué",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "causó",
+          "gloss": {
+            "fa": "سبب شد",
+            "en": "caused"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "colisión.",
+          "gloss": {
+            "fa": "تصادف؛ برخورد",
+            "en": "collision"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "officer",
+      "text": "Gracias, comunique esos detalles al servicio de emergencias; no hace falta determinar la culpa para pedir ayuda.",
+      "translation": {
+        "fa": "ممنون؛ آن جزئیات را به امداد بگویید؛ برای درخواست کمک تعیین مقصر لازم نیست.",
+        "en": "Thank you; tell emergency services those details; establishing fault is not needed to request help."
+      },
+      "tokens": [
+        {
+          "surface": "Gracias,",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        },
+        {
+          "surface": "comunique",
+          "gloss": {
+            "fa": "گزارش کنید؛ امر رسمی",
+            "en": "report; formal command"
+          }
+        },
+        {
+          "surface": "esos",
+          "gloss": {
+            "fa": "آن، مذکر جمع",
+            "en": "those, masculine plural"
+          }
+        },
+        {
+          "surface": "detalles",
+          "gloss": {
+            "fa": "جزئیات",
+            "en": "details"
+          }
+        },
+        {
+          "surface": "al",
+          "gloss": {
+            "fa": "به؛ ترکیب a و el",
+            "en": "to the; a + el"
+          }
+        },
+        {
+          "surface": "servicio",
+          "gloss": {
+            "fa": "خدمات",
+            "en": "service"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "emergencias;",
+          "gloss": {
+            "fa": "امداد؛ خدمات اضطراری",
+            "en": "emergency services"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "hace",
+          "gloss": {
+            "fa": "لازم است؛ در hace falta",
+            "en": "is needed; in hace falta"
+          }
+        },
+        {
+          "surface": "falta",
+          "gloss": {
+            "fa": "نیاز؛ در hace falta",
+            "en": "need; in hace falta"
+          }
+        },
+        {
+          "surface": "determinar",
+          "gloss": {
+            "fa": "تعیین‌کردن",
+            "en": "to determine"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "culpa",
+          "gloss": {
+            "fa": "تقصیر؛ مسئولیت حادثه",
+            "en": "fault"
+          }
+        },
+        {
+          "surface": "para",
+          "gloss": {
+            "fa": "برای",
+            "en": "for; in order to"
+          }
+        },
+        {
+          "surface": "pedir",
+          "gloss": {
+            "fa": "درخواست‌کردن",
+            "en": "to ask for"
+          }
+        },
+        {
+          "surface": "ayuda.",
+          "gloss": {
+            "fa": "کمک",
+            "en": "help"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "speakerId": "elham",
+      "text": "Ahora veo llegar a los equipos de emergencia, me mantendré apartada para no dificultar su acceso.",
+      "translation": {
+        "fa": "الان رسیدن گروه‌های امداد را می‌بینم؛ کنار می‌مانم تا راهشان را نبندم.",
+        "en": "I now see emergency teams arriving; I will stay clear so I do not obstruct access."
+      },
+      "tokens": [
+        {
+          "surface": "Ahora",
+          "gloss": {
+            "fa": "اکنون",
+            "en": "now"
+          }
+        },
+        {
+          "surface": "veo",
+          "gloss": {
+            "fa": "می‌بینم؛ تماشا می‌کنم",
+            "en": "I watch; I see"
+          }
+        },
+        {
+          "surface": "llegar",
+          "gloss": {
+            "fa": "رسیدن",
+            "en": "to arrive"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "به؛ نشانگر مفعول شخصی",
+            "en": "to; personal-object marker"
+          }
+        },
+        {
+          "surface": "los",
+          "gloss": {
+            "fa": "حرف تعریف مذکر جمع",
+            "en": "the; masculine plural"
+          }
+        },
+        {
+          "surface": "equipos",
+          "gloss": {
+            "fa": "گروه‌ها؛ تیم‌های امداد",
+            "en": "teams; emergency crews"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "emergencia,",
+          "gloss": {
+            "fa": "اضطراری؛ در گروه امداد",
+            "en": "emergency"
+          }
+        },
+        {
+          "surface": "me",
+          "gloss": {
+            "fa": "من را؛ به من؛ ضمیر بازتابی اول‌شخص",
+            "en": "me; to me; first-person reflexive"
+          }
+        },
+        {
+          "surface": "mantendré",
+          "gloss": {
+            "fa": "نگه خواهم داشت؛ در mantener informada: در جریان می‌گذارم",
+            "en": "I will keep; in mantener informada: keep informed"
+          }
+        },
+        {
+          "surface": "apartada",
+          "gloss": {
+            "fa": "کنار؛ دور از مسیر، مؤنث",
+            "en": "clear; out of the way; feminine"
+          }
+        },
+        {
+          "surface": "para",
+          "gloss": {
+            "fa": "برای",
+            "en": "for; in order to"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "dificultar",
+          "gloss": {
+            "fa": "دشوارکردن؛ مانع‌شدن",
+            "en": "to obstruct"
+          }
+        },
+        {
+          "surface": "su",
+          "gloss": {
+            "fa": "آنها؛ دسترسی گروه‌های امداد",
+            "en": "their; the teams’ access"
+          }
+        },
+        {
+          "surface": "acceso.",
+          "gloss": {
+            "fa": "ورود؛ دسترسی",
+            "en": "access; entry"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "speakerId": "officer",
+      "text": "Siga las instrucciones de los equipos presentes; ellos evaluarán la situación.",
+      "translation": {
+        "fa": "دستور گروه‌های حاضر را دنبال کنید؛ آن‌ها وضعیت را ارزیابی می‌کنند.",
+        "en": "Follow the teams’ instructions at the scene; they will assess the situation."
+      },
+      "tokens": [
+        {
+          "surface": "Siga",
+          "gloss": {
+            "fa": "رعایت کنید؛ امر رسمی seguir",
+            "en": "follow; formal command"
+          }
+        },
+        {
+          "surface": "las",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث جمع",
+            "en": "the, feminine plural"
+          }
+        },
+        {
+          "surface": "instrucciones",
+          "gloss": {
+            "fa": "دستورها",
+            "en": "instructions"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "los",
+          "gloss": {
+            "fa": "حرف تعریف مذکر جمع",
+            "en": "the; masculine plural"
+          }
+        },
+        {
+          "surface": "equipos",
+          "gloss": {
+            "fa": "گروه‌ها؛ تیم‌های امداد",
+            "en": "teams; emergency crews"
+          }
+        },
+        {
+          "surface": "presentes;",
+          "gloss": {
+            "fa": "حاضران",
+            "en": "those present"
+          }
+        },
+        {
+          "surface": "ellos",
+          "gloss": {
+            "fa": "آن‌ها؛ فاعل، گروه‌های امداد",
+            "en": "they; subject, the emergency teams"
+          }
+        },
+        {
+          "surface": "evaluarán",
+          "gloss": {
+            "fa": "ارزیابی خواهند کرد",
+            "en": "will assess"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "situación.",
+          "gloss": {
+            "fa": "وضعیت",
+            "en": "situation"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t13",
+      "speakerId": "elham",
+      "text": "Gracias, espero que puedan atender a la persona; no sé aún cuál será el resultado.",
+      "translation": {
+        "fa": "ممنون؛ امیدوارم بتوانند به آن شخص رسیدگی کنند؛ هنوز نتیجه را نمی‌دانم.",
+        "en": "Thank you; I hope they can attend to the person; I do not yet know the outcome."
+      },
+      "tokens": [
+        {
+          "surface": "Gracias,",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        },
+        {
+          "surface": "espero",
+          "gloss": {
+            "fa": "امیدوارم",
+            "en": "I hope"
+          }
+        },
+        {
+          "surface": "que",
+          "gloss": {
+            "fa": "که؛ پیوند یا ضمیر موصولی",
+            "en": "that; conjunction or relative pronoun"
+          }
+        },
+        {
+          "surface": "puedan",
+          "gloss": {
+            "fa": "بتوانند؛ التزامی",
+            "en": "they can; subjunctive"
+          }
+        },
+        {
+          "surface": "atender",
+          "gloss": {
+            "fa": "پاسخ‌دادن به نیاز؛ رسیدگی‌کردن",
+            "en": "to meet needs; to attend to"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "به؛ نشانگر مفعول شخصی",
+            "en": "to; personal-object marker"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "persona;",
+          "gloss": {
+            "fa": "شخص",
+            "en": "person"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "sé",
+          "gloss": {
+            "fa": "می‌دانم",
+            "en": "I know"
+          }
+        },
+        {
+          "surface": "aún",
+          "gloss": {
+            "fa": "هنوز",
+            "en": "still"
+          }
+        },
+        {
+          "surface": "cuál",
+          "gloss": {
+            "fa": "کدام؛ چه",
+            "en": "which; what"
+          }
+        },
+        {
+          "surface": "será",
+          "gloss": {
+            "fa": "خواهد بود",
+            "en": "will be"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "resultado.",
+          "gloss": {
+            "fa": "نتیجه",
+            "en": "outcome"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t14",
+      "speakerId": "officer",
+      "text": "De acuerdo, la llegada de ayuda no confirma por sí sola la gravedad ni el desenlace; permanezca segura y disponible si le piden información.",
+      "translation": {
+        "fa": "حتماً؛ رسیدن کمک به‌تنهایی شدت یا نتیجه را روشن نمی‌کند؛ امن بمانید و اگر اطلاعات خواستند در دسترس باشید.",
+        "en": "Of course; help arriving does not by itself establish severity or outcome; stay safe and available if asked for information."
+      },
+      "tokens": [
+        {
+          "surface": "De",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "acuerdo,",
+          "gloss": {
+            "fa": "توافق؛ در de acuerdo: موافق",
+            "en": "agreement; in de acuerdo: in agreement"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "llegada",
+          "gloss": {
+            "fa": "رسیدن",
+            "en": "arrival"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "ayuda",
+          "gloss": {
+            "fa": "کمک",
+            "en": "help"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "confirma",
+          "gloss": {
+            "fa": "تأیید کن؛ امر صمیمی",
+            "en": "confirm; informal command"
+          }
+        },
+        {
+          "surface": "por",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "sí",
+          "gloss": {
+            "fa": "خود؛ در por sí sola",
+            "en": "itself; in por sí sola"
+          }
+        },
+        {
+          "surface": "sola",
+          "gloss": {
+            "fa": "تنها، مؤنث",
+            "en": "alone, feminine"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "gravedad",
+          "gloss": {
+            "fa": "شدت آسیب",
+            "en": "severity"
+          }
+        },
+        {
+          "surface": "ni",
+          "gloss": {
+            "fa": "نه؛ در ni: و نه",
+            "en": "nor"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "desenlace;",
+          "gloss": {
+            "fa": "نتیجهٔ نهایی",
+            "en": "outcome"
+          }
+        },
+        {
+          "surface": "permanezca",
+          "gloss": {
+            "fa": "بمانید؛ امر رسمی",
+            "en": "remain; formal command"
+          }
+        },
+        {
+          "surface": "segura",
+          "gloss": {
+            "fa": "ایمن؛ مؤنث خطاب به الهام",
+            "en": "safe; feminine, addressing Elham"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "disponible",
+          "gloss": {
+            "fa": "در دسترس",
+            "en": "available"
+          }
+        },
+        {
+          "surface": "si",
+          "gloss": {
+            "fa": "اگر",
+            "en": "if"
+          }
+        },
+        {
+          "surface": "le",
+          "gloss": {
+            "fa": "از شما؛ الهام، رسمی",
+            "en": "you; Elham, formal"
+          }
+        },
+        {
+          "surface": "piden",
+          "gloss": {
+            "fa": "می‌خواهند؛ درخواست می‌کنند",
+            "en": "they ask for"
+          }
+        },
+        {
+          "surface": "información.",
+          "gloss": {
+            "fa": "اطلاعات",
+            "en": "information"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "he",
+        "pronunciation": {
+          "faReading": "اِ",
+          "ipa": "/ˈe/"
+        },
+        "meaning": {
+          "fa": "فعل کمکی گذشتهٔ نقلی، اول‌شخص مفرد",
+          "en": "have; first-person singular perfect auxiliary"
+        },
+        "example": {
+          "text": "He visto una colisión en un cruce, ¿puede ayudarme a avisar a emergencias?",
+          "translation": {
+            "fa": "در تقاطعی تصادف دیده‌ام؛ می‌توانید برای خبرکردن امداد کمک کنید؟",
+            "en": "I have seen a collision at a junction; can you help alert emergency services?"
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "visto",
+        "pronunciation": {
+          "faReading": "بیستُ",
+          "ipa": "/bˈisto/"
+        },
+        "meaning": {
+          "fa": "دیده",
+          "en": "seen"
+        },
+        "example": {
+          "text": "He visto una colisión en un cruce, ¿puede ayudarme a avisar a emergencias?",
+          "translation": {
+            "fa": "در تقاطعی تصادف دیده‌ام؛ می‌توانید برای خبرکردن امداد کمک کنید؟",
+            "en": "I have seen a collision at a junction; can you help alert emergency services?"
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "una",
+        "pronunciation": {
+          "faReading": "اونا",
+          "ipa": "/ˈuna/"
+        },
+        "meaning": {
+          "fa": "یک، مؤنث",
+          "en": "a; one, feminine"
+        },
+        "example": {
+          "text": "He visto una colisión en un cruce, ¿puede ayudarme a avisar a emergencias?",
+          "translation": {
+            "fa": "در تقاطعی تصادف دیده‌ام؛ می‌توانید برای خبرکردن امداد کمک کنید؟",
+            "en": "I have seen a collision at a junction; can you help alert emergency services?"
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "colisión",
+        "pronunciation": {
+          "faReading": "کُلیسیُن",
+          "ipa": "/kˌolisjˈon/"
+        },
+        "meaning": {
+          "fa": "تصادف؛ برخورد",
+          "en": "collision"
+        },
+        "example": {
+          "text": "He visto una colisión en un cruce, ¿puede ayudarme a avisar a emergencias?",
+          "translation": {
+            "fa": "در تقاطعی تصادف دیده‌ام؛ می‌توانید برای خبرکردن امداد کمک کنید؟",
+            "en": "I have seen a collision at a junction; can you help alert emergency services?"
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "en",
+        "pronunciation": {
+          "faReading": "اِن",
+          "ipa": "/ˈen/"
+        },
+        "meaning": {
+          "fa": "در",
+          "en": "in"
+        },
+        "example": {
+          "text": "He visto una colisión en un cruce, ¿puede ayudarme a avisar a emergencias?",
+          "translation": {
+            "fa": "در تقاطعی تصادف دیده‌ام؛ می‌توانید برای خبرکردن امداد کمک کنید؟",
+            "en": "I have seen a collision at a junction; can you help alert emergency services?"
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "un",
+        "pronunciation": {
+          "faReading": "اون",
+          "ipa": "/ˈun/"
+        },
+        "meaning": {
+          "fa": "یک، مذکر",
+          "en": "a; one, masculine"
+        },
+        "example": {
+          "text": "He visto una colisión en un cruce, ¿puede ayudarme a avisar a emergencias?",
+          "translation": {
+            "fa": "در تقاطعی تصادف دیده‌ام؛ می‌توانید برای خبرکردن امداد کمک کنید؟",
+            "en": "I have seen a collision at a junction; can you help alert emergency services?"
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "cruce",
+        "pronunciation": {
+          "faReading": "کروسِ",
+          "ipa": "/kɾˈuse/"
+        },
+        "meaning": {
+          "fa": "تقاطع",
+          "en": "junction"
+        },
+        "example": {
+          "text": "He visto una colisión en un cruce, ¿puede ayudarme a avisar a emergencias?",
+          "translation": {
+            "fa": "در تقاطعی تصادف دیده‌ام؛ می‌توانید برای خبرکردن امداد کمک کنید؟",
+            "en": "I have seen a collision at a junction; can you help alert emergency services?"
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "puede",
+        "pronunciation": {
+          "faReading": "پوِدِ",
+          "ipa": "/pwˈede/"
+        },
+        "meaning": {
+          "fa": "می‌توانید؛ می‌تواند",
+          "en": "can, formal you; can"
+        },
+        "example": {
+          "text": "He visto una colisión en un cruce, ¿puede ayudarme a avisar a emergencias?",
+          "translation": {
+            "fa": "در تقاطعی تصادف دیده‌ام؛ می‌توانید برای خبرکردن امداد کمک کنید؟",
+            "en": "I have seen a collision at a junction; can you help alert emergency services?"
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "ayudarme",
+        "pronunciation": {
+          "faReading": "اَیودارمِ",
+          "ipa": "/ˌaʝudˈaɾme/"
+        },
+        "meaning": {
+          "fa": "کمک‌کردن به من",
+          "en": "to help me"
+        },
+        "example": {
+          "text": "He visto una colisión en un cruce, ¿puede ayudarme a avisar a emergencias?",
+          "translation": {
+            "fa": "در تقاطعی تصادف دیده‌ام؛ می‌توانید برای خبرکردن امداد کمک کنید؟",
+            "en": "I have seen a collision at a junction; can you help alert emergency services?"
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "a",
+        "pronunciation": {
+          "faReading": "اَ",
+          "ipa": "/ˈa/"
+        },
+        "meaning": {
+          "fa": "به؛ نشانگر مفعول شخصی",
+          "en": "to; personal-object marker"
+        },
+        "example": {
+          "text": "He visto una colisión en un cruce, ¿puede ayudarme a avisar a emergencias?",
+          "translation": {
+            "fa": "در تقاطعی تصادف دیده‌ام؛ می‌توانید برای خبرکردن امداد کمک کنید؟",
+            "en": "I have seen a collision at a junction; can you help alert emergency services?"
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "avisar",
+        "pronunciation": {
+          "faReading": "اَبیسار",
+          "ipa": "/ˌabisˈaɾ/"
+        },
+        "meaning": {
+          "fa": "خبرکردن",
+          "en": "to alert"
+        },
+        "example": {
+          "text": "He visto una colisión en un cruce, ¿puede ayudarme a avisar a emergencias?",
+          "translation": {
+            "fa": "در تقاطعی تصادف دیده‌ام؛ می‌توانید برای خبرکردن امداد کمک کنید؟",
+            "en": "I have seen a collision at a junction; can you help alert emergency services?"
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "emergencias",
+        "pronunciation": {
+          "faReading": "اِمِرخِنسیاس",
+          "ipa": "/ˌemeɾxˈensjas/"
+        },
+        "meaning": {
+          "fa": "امداد؛ خدمات اضطراری",
+          "en": "emergency services"
+        },
+        "example": {
+          "text": "He visto una colisión en un cruce, ¿puede ayudarme a avisar a emergencias?",
+          "translation": {
+            "fa": "در تقاطعی تصادف دیده‌ام؛ می‌توانید برای خبرکردن امداد کمک کنید؟",
+            "en": "I have seen a collision at a junction; can you help alert emergency services?"
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "está",
+        "pronunciation": {
+          "faReading": "اِستا",
+          "ipa": "/estˈa/"
+        },
+        "meaning": {
+          "fa": "هستید؛ رسمی",
+          "en": "you are; formal"
+        },
+        "example": {
+          "text": "¿Está usted en un lugar seguro? Indique la ubicación exacta y lo que ve, sin acercarse al tráfico.",
+          "translation": {
+            "fa": "در جای امن هستید؟ مکان دقیق و آنچه می‌بینید را بگویید، بدون نزدیک‌شدن به ترافیک.",
+            "en": "Are you in a safe place? Give the exact location and what you see without approaching traffic."
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "usted",
+        "pronunciation": {
+          "faReading": "اوستِد",
+          "ipa": "/ustˈed/"
+        },
+        "meaning": {
+          "fa": "شما، رسمی مفرد",
+          "en": "you, formal singular"
+        },
+        "example": {
+          "text": "¿Está usted en un lugar seguro? Indique la ubicación exacta y lo que ve, sin acercarse al tráfico.",
+          "translation": {
+            "fa": "در جای امن هستید؟ مکان دقیق و آنچه می‌بینید را بگویید، بدون نزدیک‌شدن به ترافیک.",
+            "en": "Are you in a safe place? Give the exact location and what you see without approaching traffic."
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "lugar",
+        "pronunciation": {
+          "faReading": "لوگار",
+          "ipa": "/luɡˈaɾ/"
+        },
+        "meaning": {
+          "fa": "جا؛ محل",
+          "en": "place"
+        },
+        "example": {
+          "text": "¿Está usted en un lugar seguro? Indique la ubicación exacta y lo que ve, sin acercarse al tráfico.",
+          "translation": {
+            "fa": "در جای امن هستید؟ مکان دقیق و آنچه می‌بینید را بگویید، بدون نزدیک‌شدن به ترافیک.",
+            "en": "Are you in a safe place? Give the exact location and what you see without approaching traffic."
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "seguro",
+        "pronunciation": {
+          "faReading": "سِگورُ",
+          "ipa": "/seɡˈuɾo/"
+        },
+        "meaning": {
+          "fa": "ایمن",
+          "en": "safe"
+        },
+        "example": {
+          "text": "¿Está usted en un lugar seguro? Indique la ubicación exacta y lo que ve, sin acercarse al tráfico.",
+          "translation": {
+            "fa": "در جای امن هستید؟ مکان دقیق و آنچه می‌بینید را بگویید، بدون نزدیک‌شدن به ترافیک.",
+            "en": "Are you in a safe place? Give the exact location and what you see without approaching traffic."
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "indique",
+        "pronunciation": {
+          "faReading": "ایندیکِ",
+          "ipa": "/indˈike/"
+        },
+        "meaning": {
+          "fa": "ذکر کنید؛ امر رسمی",
+          "en": "state; formal command"
+        },
+        "example": {
+          "text": "¿Está usted en un lugar seguro? Indique la ubicación exacta y lo que ve, sin acercarse al tráfico.",
+          "translation": {
+            "fa": "در جای امن هستید؟ مکان دقیق و آنچه می‌بینید را بگویید، بدون نزدیک‌شدن به ترافیک.",
+            "en": "Are you in a safe place? Give the exact location and what you see without approaching traffic."
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "la",
+        "pronunciation": {
+          "faReading": "لا",
+          "ipa": "/lˈa/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مؤنث مفرد",
+          "en": "the, feminine singular"
+        },
+        "example": {
+          "text": "¿Está usted en un lugar seguro? Indique la ubicación exacta y lo que ve, sin acercarse al tráfico.",
+          "translation": {
+            "fa": "در جای امن هستید؟ مکان دقیق و آنچه می‌بینید را بگویید، بدون نزدیک‌شدن به ترافیک.",
+            "en": "Are you in a safe place? Give the exact location and what you see without approaching traffic."
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "ubicación",
+        "pronunciation": {
+          "faReading": "اوبیکاسیُن",
+          "ipa": "/ˌubikasjˈon/"
+        },
+        "meaning": {
+          "fa": "موقعیت",
+          "en": "location"
+        },
+        "example": {
+          "text": "¿Está usted en un lugar seguro? Indique la ubicación exacta y lo que ve, sin acercarse al tráfico.",
+          "translation": {
+            "fa": "در جای امن هستید؟ مکان دقیق و آنچه می‌بینید را بگویید، بدون نزدیک‌شدن به ترافیک.",
+            "en": "Are you in a safe place? Give the exact location and what you see without approaching traffic."
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "exacta",
+        "pronunciation": {
+          "faReading": "اِکساکتا",
+          "ipa": "/eksˈakta/"
+        },
+        "meaning": {
+          "fa": "دقیق؛ مؤنث",
+          "en": "exact; feminine"
+        },
+        "example": {
+          "text": "¿Está usted en un lugar seguro? Indique la ubicación exacta y lo que ve, sin acercarse al tráfico.",
+          "translation": {
+            "fa": "در جای امن هستید؟ مکان دقیق و آنچه می‌بینید را بگویید، بدون نزدیک‌شدن به ترافیک.",
+            "en": "Are you in a safe place? Give the exact location and what you see without approaching traffic."
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "y",
+        "pronunciation": {
+          "faReading": "ای",
+          "ipa": "/ˈi/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "and"
+        },
+        "example": {
+          "text": "¿Está usted en un lugar seguro? Indique la ubicación exacta y lo que ve, sin acercarse al tráfico.",
+          "translation": {
+            "fa": "در جای امن هستید؟ مکان دقیق و آنچه می‌بینید را بگویید، بدون نزدیک‌شدن به ترافیک.",
+            "en": "Are you in a safe place? Give the exact location and what you see without approaching traffic."
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "lo",
+        "pronunciation": {
+          "faReading": "لُ",
+          "ipa": "/lˈo/"
+        },
+        "meaning": {
+          "fa": "در lo que: آنچه",
+          "en": "in lo que: what"
+        },
+        "example": {
+          "text": "¿Está usted en un lugar seguro? Indique la ubicación exacta y lo que ve, sin acercarse al tráfico.",
+          "translation": {
+            "fa": "در جای امن هستید؟ مکان دقیق و آنچه می‌بینید را بگویید، بدون نزدیک‌شدن به ترافیک.",
+            "en": "Are you in a safe place? Give the exact location and what you see without approaching traffic."
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "que",
+        "pronunciation": {
+          "faReading": "کِ",
+          "ipa": "/kˈe/"
+        },
+        "meaning": {
+          "fa": "که؛ پیوند یا ضمیر موصولی",
+          "en": "that; conjunction or relative pronoun"
+        },
+        "example": {
+          "text": "¿Está usted en un lugar seguro? Indique la ubicación exacta y lo que ve, sin acercarse al tráfico.",
+          "translation": {
+            "fa": "در جای امن هستید؟ مکان دقیق و آنچه می‌بینید را بگویید، بدون نزدیک‌شدن به ترافیک.",
+            "en": "Are you in a safe place? Give the exact location and what you see without approaching traffic."
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "ve",
+        "pronunciation": {
+          "faReading": "بِ",
+          "ipa": "/bˈe/"
+        },
+        "meaning": {
+          "fa": "می‌بینید؛ رسمی",
+          "en": "you see; formal"
+        },
+        "example": {
+          "text": "¿Está usted en un lugar seguro? Indique la ubicación exacta y lo que ve, sin acercarse al tráfico.",
+          "translation": {
+            "fa": "در جای امن هستید؟ مکان دقیق و آنچه می‌بینید را بگویید، بدون نزدیک‌شدن به ترافیک.",
+            "en": "Are you in a safe place? Give the exact location and what you see without approaching traffic."
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "sin",
+        "pronunciation": {
+          "faReading": "سین",
+          "ipa": "/sˈin/"
+        },
+        "meaning": {
+          "fa": "بدون",
+          "en": "without"
+        },
+        "example": {
+          "text": "¿Está usted en un lugar seguro? Indique la ubicación exacta y lo que ve, sin acercarse al tráfico.",
+          "translation": {
+            "fa": "در جای امن هستید؟ مکان دقیق و آنچه می‌بینید را بگویید، بدون نزدیک‌شدن به ترافیک.",
+            "en": "Are you in a safe place? Give the exact location and what you see without approaching traffic."
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "acercarse",
+        "pronunciation": {
+          "faReading": "اَسِرکارسِ",
+          "ipa": "/ˌaseɾkˈaɾse/"
+        },
+        "meaning": {
+          "fa": "نزدیک‌شدن؛ ضمیری",
+          "en": "to approach; pronominal"
+        },
+        "example": {
+          "text": "¿Está usted en un lugar seguro? Indique la ubicación exacta y lo que ve, sin acercarse al tráfico.",
+          "translation": {
+            "fa": "در جای امن هستید؟ مکان دقیق و آنچه می‌بینید را بگویید، بدون نزدیک‌شدن به ترافیک.",
+            "en": "Are you in a safe place? Give the exact location and what you see without approaching traffic."
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "al",
+        "pronunciation": {
+          "faReading": "اَل",
+          "ipa": "/ˈal/"
+        },
+        "meaning": {
+          "fa": "به؛ ترکیب a و el",
+          "en": "to the; a + el"
+        },
+        "example": {
+          "text": "¿Está usted en un lugar seguro? Indique la ubicación exacta y lo que ve, sin acercarse al tráfico.",
+          "translation": {
+            "fa": "در جای امن هستید؟ مکان دقیق و آنچه می‌بینید را بگویید، بدون نزدیک‌شدن به ترافیک.",
+            "en": "Are you in a safe place? Give the exact location and what you see without approaching traffic."
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "tráfico",
+        "pronunciation": {
+          "faReading": "ترافیکُ",
+          "ipa": "/tɾˈafiko/"
+        },
+        "meaning": {
+          "fa": "ترافیک",
+          "en": "traffic"
+        },
+        "example": {
+          "text": "¿Está usted en un lugar seguro? Indique la ubicación exacta y lo que ve, sin acercarse al tráfico.",
+          "translation": {
+            "fa": "در جای امن هستید؟ مکان دقیق و آنچه می‌بینید را بگویید، بدون نزدیک‌شدن به ترافیک.",
+            "en": "Are you in a safe place? Give the exact location and what you see without approaching traffic."
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "estoy",
+        "pronunciation": {
+          "faReading": "اِستُی",
+          "ipa": "/estˈoi/"
+        },
+        "meaning": {
+          "fa": "هستم؛ حالت",
+          "en": "I am; state"
+        },
+        "example": {
+          "text": "Estoy en la acera, fuera de la calzada; una persona parece herida, pero no puedo valorar su estado ni si hay alguien atrapado.",
+          "translation": {
+            "fa": "در پیاده‌رو بیرون سواره‌رو هستم؛ کسی مجروح به نظر می‌رسد، ولی حال او یا گیر‌افتادن کسی را نمی‌توانم ارزیابی کنم.",
+            "en": "I am on the sidewalk off the roadway; someone appears injured, but I cannot assess their condition or whether anyone is trapped."
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "acera",
+        "pronunciation": {
+          "faReading": "اَسِرا",
+          "ipa": "/asˈeɾa/"
+        },
+        "meaning": {
+          "fa": "پیاده‌رو",
+          "en": "sidewalk"
+        },
+        "example": {
+          "text": "Estoy en la acera, fuera de la calzada; una persona parece herida, pero no puedo valorar su estado ni si hay alguien atrapado.",
+          "translation": {
+            "fa": "در پیاده‌رو بیرون سواره‌رو هستم؛ کسی مجروح به نظر می‌رسد، ولی حال او یا گیر‌افتادن کسی را نمی‌توانم ارزیابی کنم.",
+            "en": "I am on the sidewalk off the roadway; someone appears injured, but I cannot assess their condition or whether anyone is trapped."
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "fuera",
+        "pronunciation": {
+          "faReading": "فوِرا",
+          "ipa": "/fwˈeɾa/"
+        },
+        "meaning": {
+          "fa": "بیرون",
+          "en": "outside"
+        },
+        "example": {
+          "text": "Estoy en la acera, fuera de la calzada; una persona parece herida, pero no puedo valorar su estado ni si hay alguien atrapado.",
+          "translation": {
+            "fa": "در پیاده‌رو بیرون سواره‌رو هستم؛ کسی مجروح به نظر می‌رسد، ولی حال او یا گیر‌افتادن کسی را نمی‌توانم ارزیابی کنم.",
+            "en": "I am on the sidewalk off the roadway; someone appears injured, but I cannot assess their condition or whether anyone is trapped."
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "de",
+        "pronunciation": {
+          "faReading": "دِ",
+          "ipa": "/dˈe/"
+        },
+        "meaning": {
+          "fa": "از؛ متعلق به",
+          "en": "from; of"
+        },
+        "example": {
+          "text": "Estoy en la acera, fuera de la calzada; una persona parece herida, pero no puedo valorar su estado ni si hay alguien atrapado.",
+          "translation": {
+            "fa": "در پیاده‌رو بیرون سواره‌رو هستم؛ کسی مجروح به نظر می‌رسد، ولی حال او یا گیر‌افتادن کسی را نمی‌توانم ارزیابی کنم.",
+            "en": "I am on the sidewalk off the roadway; someone appears injured, but I cannot assess their condition or whether anyone is trapped."
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "calzada",
+        "pronunciation": {
+          "faReading": "کالسادا",
+          "ipa": "/kalsˈada/"
+        },
+        "meaning": {
+          "fa": "سواره‌رو",
+          "en": "roadway"
+        },
+        "example": {
+          "text": "Estoy en la acera, fuera de la calzada; una persona parece herida, pero no puedo valorar su estado ni si hay alguien atrapado.",
+          "translation": {
+            "fa": "در پیاده‌رو بیرون سواره‌رو هستم؛ کسی مجروح به نظر می‌رسد، ولی حال او یا گیر‌افتادن کسی را نمی‌توانم ارزیابی کنم.",
+            "en": "I am on the sidewalk off the roadway; someone appears injured, but I cannot assess their condition or whether anyone is trapped."
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "persona",
+        "pronunciation": {
+          "faReading": "پِرسُنا",
+          "ipa": "/peɾsˈona/"
+        },
+        "meaning": {
+          "fa": "شخص",
+          "en": "person"
+        },
+        "example": {
+          "text": "Estoy en la acera, fuera de la calzada; una persona parece herida, pero no puedo valorar su estado ni si hay alguien atrapado.",
+          "translation": {
+            "fa": "در پیاده‌رو بیرون سواره‌رو هستم؛ کسی مجروح به نظر می‌رسد، ولی حال او یا گیر‌افتادن کسی را نمی‌توانم ارزیابی کنم.",
+            "en": "I am on the sidewalk off the roadway; someone appears injured, but I cannot assess their condition or whether anyone is trapped."
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "parece",
+        "pronunciation": {
+          "faReading": "پارِسِ",
+          "ipa": "/paɾˈese/"
+        },
+        "meaning": {
+          "fa": "به نظر می‌رسد",
+          "en": "seems"
+        },
+        "example": {
+          "text": "Estoy en la acera, fuera de la calzada; una persona parece herida, pero no puedo valorar su estado ni si hay alguien atrapado.",
+          "translation": {
+            "fa": "در پیاده‌رو بیرون سواره‌رو هستم؛ کسی مجروح به نظر می‌رسد، ولی حال او یا گیر‌افتادن کسی را نمی‌توانم ارزیابی کنم.",
+            "en": "I am on the sidewalk off the roadway; someone appears injured, but I cannot assess their condition or whether anyone is trapped."
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "herida",
+        "pronunciation": {
+          "faReading": "اِریدا",
+          "ipa": "/eɾˈida/"
+        },
+        "meaning": {
+          "fa": "مجروح؛ مؤنث",
+          "en": "injured; feminine"
+        },
+        "example": {
+          "text": "Estoy en la acera, fuera de la calzada; una persona parece herida, pero no puedo valorar su estado ni si hay alguien atrapado.",
+          "translation": {
+            "fa": "در پیاده‌رو بیرون سواره‌رو هستم؛ کسی مجروح به نظر می‌رسد، ولی حال او یا گیر‌افتادن کسی را نمی‌توانم ارزیابی کنم.",
+            "en": "I am on the sidewalk off the roadway; someone appears injured, but I cannot assess their condition or whether anyone is trapped."
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "pero",
+        "pronunciation": {
+          "faReading": "پِرُ",
+          "ipa": "/pˈeɾo/"
+        },
+        "meaning": {
+          "fa": "اما",
+          "en": "but"
+        },
+        "example": {
+          "text": "Estoy en la acera, fuera de la calzada; una persona parece herida, pero no puedo valorar su estado ni si hay alguien atrapado.",
+          "translation": {
+            "fa": "در پیاده‌رو بیرون سواره‌رو هستم؛ کسی مجروح به نظر می‌رسد، ولی حال او یا گیر‌افتادن کسی را نمی‌توانم ارزیابی کنم.",
+            "en": "I am on the sidewalk off the roadway; someone appears injured, but I cannot assess their condition or whether anyone is trapped."
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "no",
+        "pronunciation": {
+          "faReading": "نُ",
+          "ipa": "/nˈo/"
+        },
+        "meaning": {
+          "fa": "نه؛ منفی‌ساز",
+          "en": "no; not"
+        },
+        "example": {
+          "text": "Estoy en la acera, fuera de la calzada; una persona parece herida, pero no puedo valorar su estado ni si hay alguien atrapado.",
+          "translation": {
+            "fa": "در پیاده‌رو بیرون سواره‌رو هستم؛ کسی مجروح به نظر می‌رسد، ولی حال او یا گیر‌افتادن کسی را نمی‌توانم ارزیابی کنم.",
+            "en": "I am on the sidewalk off the roadway; someone appears injured, but I cannot assess their condition or whether anyone is trapped."
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "puedo",
+        "pronunciation": {
+          "faReading": "پوِدُ",
+          "ipa": "/pwˈedo/"
+        },
+        "meaning": {
+          "fa": "می‌توانم",
+          "en": "I can"
+        },
+        "example": {
+          "text": "Estoy en la acera, fuera de la calzada; una persona parece herida, pero no puedo valorar su estado ni si hay alguien atrapado.",
+          "translation": {
+            "fa": "در پیاده‌رو بیرون سواره‌رو هستم؛ کسی مجروح به نظر می‌رسد، ولی حال او یا گیر‌افتادن کسی را نمی‌توانم ارزیابی کنم.",
+            "en": "I am on the sidewalk off the roadway; someone appears injured, but I cannot assess their condition or whether anyone is trapped."
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "valorar",
+        "pronunciation": {
+          "faReading": "بالُرار",
+          "ipa": "/bˌaloɾˈaɾ/"
+        },
+        "meaning": {
+          "fa": "ارزیابی‌کردن",
+          "en": "to assess"
+        },
+        "example": {
+          "text": "Estoy en la acera, fuera de la calzada; una persona parece herida, pero no puedo valorar su estado ni si hay alguien atrapado.",
+          "translation": {
+            "fa": "در پیاده‌رو بیرون سواره‌رو هستم؛ کسی مجروح به نظر می‌رسد، ولی حال او یا گیر‌افتادن کسی را نمی‌توانم ارزیابی کنم.",
+            "en": "I am on the sidewalk off the roadway; someone appears injured, but I cannot assess their condition or whether anyone is trapped."
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "su",
+        "pronunciation": {
+          "faReading": "سو",
+          "ipa": "/sˈu/"
+        },
+        "meaning": {
+          "fa": "او؛ وضعیت فرد مجروح",
+          "en": "their; the injured person’s condition"
+        },
+        "example": {
+          "text": "Estoy en la acera, fuera de la calzada; una persona parece herida, pero no puedo valorar su estado ni si hay alguien atrapado.",
+          "translation": {
+            "fa": "در پیاده‌رو بیرون سواره‌رو هستم؛ کسی مجروح به نظر می‌رسد، ولی حال او یا گیر‌افتادن کسی را نمی‌توانم ارزیابی کنم.",
+            "en": "I am on the sidewalk off the roadway; someone appears injured, but I cannot assess their condition or whether anyone is trapped."
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "estado",
+        "pronunciation": {
+          "faReading": "اِستادُ",
+          "ipa": "/estˈado/"
+        },
+        "meaning": {
+          "fa": "وضعیت جسمی",
+          "en": "physical condition"
+        },
+        "example": {
+          "text": "Estoy en la acera, fuera de la calzada; una persona parece herida, pero no puedo valorar su estado ni si hay alguien atrapado.",
+          "translation": {
+            "fa": "در پیاده‌رو بیرون سواره‌رو هستم؛ کسی مجروح به نظر می‌رسد، ولی حال او یا گیر‌افتادن کسی را نمی‌توانم ارزیابی کنم.",
+            "en": "I am on the sidewalk off the roadway; someone appears injured, but I cannot assess their condition or whether anyone is trapped."
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "ni",
+        "pronunciation": {
+          "faReading": "نی",
+          "ipa": "/nˈi/"
+        },
+        "meaning": {
+          "fa": "نه؛ در ni: و نه",
+          "en": "nor"
+        },
+        "example": {
+          "text": "Estoy en la acera, fuera de la calzada; una persona parece herida, pero no puedo valorar su estado ni si hay alguien atrapado.",
+          "translation": {
+            "fa": "در پیاده‌رو بیرون سواره‌رو هستم؛ کسی مجروح به نظر می‌رسد، ولی حال او یا گیر‌افتادن کسی را نمی‌توانم ارزیابی کنم.",
+            "en": "I am on the sidewalk off the roadway; someone appears injured, but I cannot assess their condition or whether anyone is trapped."
+          }
+        }
+      },
+      {
+        "id": "w044",
+        "text": "si",
+        "pronunciation": {
+          "faReading": "سی",
+          "ipa": "/sˈi/"
+        },
+        "meaning": {
+          "fa": "آیا؛ پرسش غیرمستقیم",
+          "en": "whether; indirect question"
+        },
+        "example": {
+          "text": "Estoy en la acera, fuera de la calzada; una persona parece herida, pero no puedo valorar su estado ni si hay alguien atrapado.",
+          "translation": {
+            "fa": "در پیاده‌رو بیرون سواره‌رو هستم؛ کسی مجروح به نظر می‌رسد، ولی حال او یا گیر‌افتادن کسی را نمی‌توانم ارزیابی کنم.",
+            "en": "I am on the sidewalk off the roadway; someone appears injured, but I cannot assess their condition or whether anyone is trapped."
+          }
+        }
+      },
+      {
+        "id": "w045",
+        "text": "hay",
+        "pronunciation": {
+          "faReading": "اَی",
+          "ipa": "/ˈai/"
+        },
+        "meaning": {
+          "fa": "وجود دارد",
+          "en": "there is; there are"
+        },
+        "example": {
+          "text": "Estoy en la acera, fuera de la calzada; una persona parece herida, pero no puedo valorar su estado ni si hay alguien atrapado.",
+          "translation": {
+            "fa": "در پیاده‌رو بیرون سواره‌رو هستم؛ کسی مجروح به نظر می‌رسد، ولی حال او یا گیر‌افتادن کسی را نمی‌توانم ارزیابی کنم.",
+            "en": "I am on the sidewalk off the roadway; someone appears injured, but I cannot assess their condition or whether anyone is trapped."
+          }
+        }
+      },
+      {
+        "id": "w046",
+        "text": "alguien",
+        "pronunciation": {
+          "faReading": "اَلگیِن",
+          "ipa": "/ˈalɡjen/"
+        },
+        "meaning": {
+          "fa": "کسی",
+          "en": "someone"
+        },
+        "example": {
+          "text": "Estoy en la acera, fuera de la calzada; una persona parece herida, pero no puedo valorar su estado ni si hay alguien atrapado.",
+          "translation": {
+            "fa": "در پیاده‌رو بیرون سواره‌رو هستم؛ کسی مجروح به نظر می‌رسد، ولی حال او یا گیر‌افتادن کسی را نمی‌توانم ارزیابی کنم.",
+            "en": "I am on the sidewalk off the roadway; someone appears injured, but I cannot assess their condition or whether anyone is trapped."
+          }
+        }
+      },
+      {
+        "id": "w047",
+        "text": "atrapado",
+        "pronunciation": {
+          "faReading": "اَتراپادُ",
+          "ipa": "/ˌatɾapˈado/"
+        },
+        "meaning": {
+          "fa": "گیر‌افتاده",
+          "en": "trapped"
+        },
+        "example": {
+          "text": "Estoy en la acera, fuera de la calzada; una persona parece herida, pero no puedo valorar su estado ni si hay alguien atrapado.",
+          "translation": {
+            "fa": "در پیاده‌رو بیرون سواره‌رو هستم؛ کسی مجروح به نظر می‌رسد، ولی حال او یا گیر‌افتادن کسی را نمی‌توانم ارزیابی کنم.",
+            "en": "I am on the sidewalk off the roadway; someone appears injured, but I cannot assess their condition or whether anyone is trapped."
+          }
+        }
+      },
+      {
+        "id": "w048",
+        "text": "comunique",
+        "pronunciation": {
+          "faReading": "کُمونیکِ",
+          "ipa": "/kˌomunˈike/"
+        },
+        "meaning": {
+          "fa": "گزارش کنید؛ امر رسمی",
+          "en": "report; formal command"
+        },
+        "example": {
+          "text": "Comunique la ubicación al servicio local de emergencias y siga sus instrucciones; si hay peligro donde está, aléjese sin exponerse.",
+          "translation": {
+            "fa": "مکان را به امداد محلی بگویید و دستورش را دنبال کنید؛ اگر محل شما خطر دارد بدون به‌خطرافتادن دور شوید.",
+            "en": "Tell the local emergency service the location and follow its instructions; if your spot is dangerous, move away without exposing yourself."
+          }
+        }
+      },
+      {
+        "id": "w049",
+        "text": "servicio",
+        "pronunciation": {
+          "faReading": "سِربیسیُ",
+          "ipa": "/seɾbˈisjo/"
+        },
+        "meaning": {
+          "fa": "خدمات",
+          "en": "service"
+        },
+        "example": {
+          "text": "Comunique la ubicación al servicio local de emergencias y siga sus instrucciones; si hay peligro donde está, aléjese sin exponerse.",
+          "translation": {
+            "fa": "مکان را به امداد محلی بگویید و دستورش را دنبال کنید؛ اگر محل شما خطر دارد بدون به‌خطرافتادن دور شوید.",
+            "en": "Tell the local emergency service the location and follow its instructions; if your spot is dangerous, move away without exposing yourself."
+          }
+        }
+      },
+      {
+        "id": "w050",
+        "text": "local",
+        "pronunciation": {
+          "faReading": "لُکال",
+          "ipa": "/lokˈal/"
+        },
+        "meaning": {
+          "fa": "محلی",
+          "en": "local"
+        },
+        "example": {
+          "text": "Comunique la ubicación al servicio local de emergencias y siga sus instrucciones; si hay peligro donde está, aléjese sin exponerse.",
+          "translation": {
+            "fa": "مکان را به امداد محلی بگویید و دستورش را دنبال کنید؛ اگر محل شما خطر دارد بدون به‌خطرافتادن دور شوید.",
+            "en": "Tell the local emergency service the location and follow its instructions; if your spot is dangerous, move away without exposing yourself."
+          }
+        }
+      },
+      {
+        "id": "w051",
+        "text": "siga",
+        "pronunciation": {
+          "faReading": "سیگا",
+          "ipa": "/sˈiɡa/"
+        },
+        "meaning": {
+          "fa": "رعایت کنید؛ امر رسمی seguir",
+          "en": "follow; formal command"
+        },
+        "example": {
+          "text": "Comunique la ubicación al servicio local de emergencias y siga sus instrucciones; si hay peligro donde está, aléjese sin exponerse.",
+          "translation": {
+            "fa": "مکان را به امداد محلی بگویید و دستورش را دنبال کنید؛ اگر محل شما خطر دارد بدون به‌خطرافتادن دور شوید.",
+            "en": "Tell the local emergency service the location and follow its instructions; if your spot is dangerous, move away without exposing yourself."
+          }
+        }
+      },
+      {
+        "id": "w052",
+        "text": "sus",
+        "pronunciation": {
+          "faReading": "سوس",
+          "ipa": "/sˈus/"
+        },
+        "meaning": {
+          "fa": "آن؛ دستور امداد محلی",
+          "en": "its; the emergency service’s instructions"
+        },
+        "example": {
+          "text": "Comunique la ubicación al servicio local de emergencias y siga sus instrucciones; si hay peligro donde está, aléjese sin exponerse.",
+          "translation": {
+            "fa": "مکان را به امداد محلی بگویید و دستورش را دنبال کنید؛ اگر محل شما خطر دارد بدون به‌خطرافتادن دور شوید.",
+            "en": "Tell the local emergency service the location and follow its instructions; if your spot is dangerous, move away without exposing yourself."
+          }
+        }
+      },
+      {
+        "id": "w053",
+        "text": "instrucciones",
+        "pronunciation": {
+          "faReading": "اینستروکسیُنِس",
+          "ipa": "/ˌinstɾuksjˈones/"
+        },
+        "meaning": {
+          "fa": "دستورها",
+          "en": "instructions"
+        },
+        "example": {
+          "text": "Comunique la ubicación al servicio local de emergencias y siga sus instrucciones; si hay peligro donde está, aléjese sin exponerse.",
+          "translation": {
+            "fa": "مکان را به امداد محلی بگویید و دستورش را دنبال کنید؛ اگر محل شما خطر دارد بدون به‌خطرافتادن دور شوید.",
+            "en": "Tell the local emergency service the location and follow its instructions; if your spot is dangerous, move away without exposing yourself."
+          }
+        }
+      },
+      {
+        "id": "w054",
+        "text": "si",
+        "pronunciation": {
+          "faReading": "سی",
+          "ipa": "/sˈi/"
+        },
+        "meaning": {
+          "fa": "اگر",
+          "en": "if"
+        },
+        "example": {
+          "text": "Comunique la ubicación al servicio local de emergencias y siga sus instrucciones; si hay peligro donde está, aléjese sin exponerse.",
+          "translation": {
+            "fa": "مکان را به امداد محلی بگویید و دستورش را دنبال کنید؛ اگر محل شما خطر دارد بدون به‌خطرافتادن دور شوید.",
+            "en": "Tell the local emergency service the location and follow its instructions; if your spot is dangerous, move away without exposing yourself."
+          }
+        }
+      },
+      {
+        "id": "w055",
+        "text": "peligro",
+        "pronunciation": {
+          "faReading": "پِلیگرُ",
+          "ipa": "/pelˈiɡɾo/"
+        },
+        "meaning": {
+          "fa": "خطر",
+          "en": "danger"
+        },
+        "example": {
+          "text": "Comunique la ubicación al servicio local de emergencias y siga sus instrucciones; si hay peligro donde está, aléjese sin exponerse.",
+          "translation": {
+            "fa": "مکان را به امداد محلی بگویید و دستورش را دنبال کنید؛ اگر محل شما خطر دارد بدون به‌خطرافتادن دور شوید.",
+            "en": "Tell the local emergency service the location and follow its instructions; if your spot is dangerous, move away without exposing yourself."
+          }
+        }
+      },
+      {
+        "id": "w056",
+        "text": "donde",
+        "pronunciation": {
+          "faReading": "دُندِ",
+          "ipa": "/dˈonde/"
+        },
+        "meaning": {
+          "fa": "جایی که",
+          "en": "where"
+        },
+        "example": {
+          "text": "Comunique la ubicación al servicio local de emergencias y siga sus instrucciones; si hay peligro donde está, aléjese sin exponerse.",
+          "translation": {
+            "fa": "مکان را به امداد محلی بگویید و دستورش را دنبال کنید؛ اگر محل شما خطر دارد بدون به‌خطرافتادن دور شوید.",
+            "en": "Tell the local emergency service the location and follow its instructions; if your spot is dangerous, move away without exposing yourself."
+          }
+        }
+      },
+      {
+        "id": "w057",
+        "text": "está",
+        "pronunciation": {
+          "faReading": "اِستا",
+          "ipa": "/estˈa/"
+        },
+        "meaning": {
+          "fa": "هست؛ قرار دارد",
+          "en": "is; is located"
+        },
+        "example": {
+          "text": "Comunique la ubicación al servicio local de emergencias y siga sus instrucciones; si hay peligro donde está, aléjese sin exponerse.",
+          "translation": {
+            "fa": "مکان را به امداد محلی بگویید و دستورش را دنبال کنید؛ اگر محل شما خطر دارد بدون به‌خطرافتادن دور شوید.",
+            "en": "Tell the local emergency service the location and follow its instructions; if your spot is dangerous, move away without exposing yourself."
+          }
+        }
+      },
+      {
+        "id": "w058",
+        "text": "aléjese",
+        "pronunciation": {
+          "faReading": "اَلِخِسِ",
+          "ipa": "/alˈexese/"
+        },
+        "meaning": {
+          "fa": "دور شوید؛ امر رسمی",
+          "en": "move away; formal command"
+        },
+        "example": {
+          "text": "Comunique la ubicación al servicio local de emergencias y siga sus instrucciones; si hay peligro donde está, aléjese sin exponerse.",
+          "translation": {
+            "fa": "مکان را به امداد محلی بگویید و دستورش را دنبال کنید؛ اگر محل شما خطر دارد بدون به‌خطرافتادن دور شوید.",
+            "en": "Tell the local emergency service the location and follow its instructions; if your spot is dangerous, move away without exposing yourself."
+          }
+        }
+      },
+      {
+        "id": "w059",
+        "text": "exponerse",
+        "pronunciation": {
+          "faReading": "اِکسپُنِرسِ",
+          "ipa": "/ˌeksponˈeɾse/"
+        },
+        "meaning": {
+          "fa": "خود را در معرض خطر قراردادن",
+          "en": "to expose yourself to danger"
+        },
+        "example": {
+          "text": "Comunique la ubicación al servicio local de emergencias y siga sus instrucciones; si hay peligro donde está, aléjese sin exponerse.",
+          "translation": {
+            "fa": "مکان را به امداد محلی بگویید و دستورش را دنبال کنید؛ اگر محل شما خطر دارد بدون به‌خطرافتادن دور شوید.",
+            "en": "Tell the local emergency service the location and follow its instructions; if your spot is dangerous, move away without exposing yourself."
+          }
+        }
+      },
+      {
+        "id": "w060",
+        "text": "el",
+        "pronunciation": {
+          "faReading": "اِل",
+          "ipa": "/ˈel/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مذکر مفرد",
+          "en": "the, masculine singular"
+        },
+        "example": {
+          "text": "El tráfico está detenido en ambos sentidos; no voy a entrar en la calzada ni a dirigir los coches.",
+          "translation": {
+            "fa": "ترافیک دو جهت ایستاده؛ وارد سواره‌رو نمی‌شوم و خودروها را هدایت نمی‌کنم.",
+            "en": "Traffic is stopped in both directions; I will not enter the roadway or direct cars."
+          }
+        }
+      },
+      {
+        "id": "w061",
+        "text": "detenido",
+        "pronunciation": {
+          "faReading": "دِتِنیدُ",
+          "ipa": "/dˌetenˈido/"
+        },
+        "meaning": {
+          "fa": "متوقف؛ مذکر",
+          "en": "stopped; masculine"
+        },
+        "example": {
+          "text": "El tráfico está detenido en ambos sentidos; no voy a entrar en la calzada ni a dirigir los coches.",
+          "translation": {
+            "fa": "ترافیک دو جهت ایستاده؛ وارد سواره‌رو نمی‌شوم و خودروها را هدایت نمی‌کنم.",
+            "en": "Traffic is stopped in both directions; I will not enter the roadway or direct cars."
+          }
+        }
+      },
+      {
+        "id": "w062",
+        "text": "ambos",
+        "pronunciation": {
+          "faReading": "اَمبُس",
+          "ipa": "/ˈambos/"
+        },
+        "meaning": {
+          "fa": "هر دو",
+          "en": "both"
+        },
+        "example": {
+          "text": "El tráfico está detenido en ambos sentidos; no voy a entrar en la calzada ni a dirigir los coches.",
+          "translation": {
+            "fa": "ترافیک دو جهت ایستاده؛ وارد سواره‌رو نمی‌شوم و خودروها را هدایت نمی‌کنم.",
+            "en": "Traffic is stopped in both directions; I will not enter the roadway or direct cars."
+          }
+        }
+      },
+      {
+        "id": "w063",
+        "text": "sentidos",
+        "pronunciation": {
+          "faReading": "سِنتیدُس",
+          "ipa": "/sentˈidos/"
+        },
+        "meaning": {
+          "fa": "جهت‌ها",
+          "en": "directions"
+        },
+        "example": {
+          "text": "El tráfico está detenido en ambos sentidos; no voy a entrar en la calzada ni a dirigir los coches.",
+          "translation": {
+            "fa": "ترافیک دو جهت ایستاده؛ وارد سواره‌رو نمی‌شوم و خودروها را هدایت نمی‌کنم.",
+            "en": "Traffic is stopped in both directions; I will not enter the roadway or direct cars."
+          }
+        }
+      },
+      {
+        "id": "w064",
+        "text": "voy",
+        "pronunciation": {
+          "faReading": "بُی",
+          "ipa": "/bˈoi/"
+        },
+        "meaning": {
+          "fa": "می‌روم",
+          "en": "I am going"
+        },
+        "example": {
+          "text": "El tráfico está detenido en ambos sentidos; no voy a entrar en la calzada ni a dirigir los coches.",
+          "translation": {
+            "fa": "ترافیک دو جهت ایستاده؛ وارد سواره‌رو نمی‌شوم و خودروها را هدایت نمی‌کنم.",
+            "en": "Traffic is stopped in both directions; I will not enter the roadway or direct cars."
+          }
+        }
+      },
+      {
+        "id": "w065",
+        "text": "entrar",
+        "pronunciation": {
+          "faReading": "اِنترار",
+          "ipa": "/entɾˈaɾ/"
+        },
+        "meaning": {
+          "fa": "واردشدن",
+          "en": "to enter"
+        },
+        "example": {
+          "text": "El tráfico está detenido en ambos sentidos; no voy a entrar en la calzada ni a dirigir los coches.",
+          "translation": {
+            "fa": "ترافیک دو جهت ایستاده؛ وارد سواره‌رو نمی‌شوم و خودروها را هدایت نمی‌کنم.",
+            "en": "Traffic is stopped in both directions; I will not enter the roadway or direct cars."
+          }
+        }
+      },
+      {
+        "id": "w066",
+        "text": "dirigir",
+        "pronunciation": {
+          "faReading": "دیریخیر",
+          "ipa": "/dˌiɾixˈiɾ/"
+        },
+        "meaning": {
+          "fa": "هدایت‌کردن",
+          "en": "to direct"
+        },
+        "example": {
+          "text": "El tráfico está detenido en ambos sentidos; no voy a entrar en la calzada ni a dirigir los coches.",
+          "translation": {
+            "fa": "ترافیک دو جهت ایستاده؛ وارد سواره‌رو نمی‌شوم و خودروها را هدایت نمی‌کنم.",
+            "en": "Traffic is stopped in both directions; I will not enter the roadway or direct cars."
+          }
+        }
+      },
+      {
+        "id": "w067",
+        "text": "los",
+        "pronunciation": {
+          "faReading": "لُس",
+          "ipa": "/lˈos/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مذکر جمع",
+          "en": "the; masculine plural"
+        },
+        "example": {
+          "text": "El tráfico está detenido en ambos sentidos; no voy a entrar en la calzada ni a dirigir los coches.",
+          "translation": {
+            "fa": "ترافیک دو جهت ایستاده؛ وارد سواره‌رو نمی‌شوم و خودروها را هدایت نمی‌کنم.",
+            "en": "Traffic is stopped in both directions; I will not enter the roadway or direct cars."
+          }
+        }
+      },
+      {
+        "id": "w068",
+        "text": "coches",
+        "pronunciation": {
+          "faReading": "کُچِس",
+          "ipa": "/kˈotʃes/"
+        },
+        "meaning": {
+          "fa": "خودروها",
+          "en": "cars"
+        },
+        "example": {
+          "text": "El tráfico está detenido en ambos sentidos; no voy a entrar en la calzada ni a dirigir los coches.",
+          "translation": {
+            "fa": "ترافیک دو جهت ایستاده؛ وارد سواره‌رو نمی‌شوم و خودروها را هدایت نمی‌کنم.",
+            "en": "Traffic is stopped in both directions; I will not enter the roadway or direct cars."
+          }
+        }
+      },
+      {
+        "id": "w069",
+        "text": "bien",
+        "pronunciation": {
+          "faReading": "بیِن",
+          "ipa": "/bjˈen/"
+        },
+        "meaning": {
+          "fa": "خوب",
+          "en": "well"
+        },
+        "example": {
+          "text": "Bien, manténgase a salvo, no mueva a personas heridas salvo peligro inmediato y siga las indicaciones del servicio de emergencias.",
+          "translation": {
+            "fa": "خوب؛ ایمن بمانید، مگر خطر فوری مجروحان را جابه‌جا نکنید و دستور امداد را دنبال کنید.",
+            "en": "Good; stay safe, do not move injured people except in immediate danger, and follow emergency-service instructions."
+          }
+        }
+      },
+      {
+        "id": "w070",
+        "text": "manténgase",
+        "pronunciation": {
+          "faReading": "مانتِنگاسِ",
+          "ipa": "/mantˈeŋɡase/"
+        },
+        "meaning": {
+          "fa": "بمانید؛ امر رسمی",
+          "en": "stay; formal command"
+        },
+        "example": {
+          "text": "Bien, manténgase a salvo, no mueva a personas heridas salvo peligro inmediato y siga las indicaciones del servicio de emergencias.",
+          "translation": {
+            "fa": "خوب؛ ایمن بمانید، مگر خطر فوری مجروحان را جابه‌جا نکنید و دستور امداد را دنبال کنید.",
+            "en": "Good; stay safe, do not move injured people except in immediate danger, and follow emergency-service instructions."
+          }
+        }
+      },
+      {
+        "id": "w071",
+        "text": "salvo",
+        "pronunciation": {
+          "faReading": "سالبُ",
+          "ipa": "/sˈalbo/"
+        },
+        "meaning": {
+          "fa": "امن؛ در a salvo",
+          "en": "safe; in a salvo"
+        },
+        "example": {
+          "text": "Bien, manténgase a salvo, no mueva a personas heridas salvo peligro inmediato y siga las indicaciones del servicio de emergencias.",
+          "translation": {
+            "fa": "خوب؛ ایمن بمانید، مگر خطر فوری مجروحان را جابه‌جا نکنید و دستور امداد را دنبال کنید.",
+            "en": "Good; stay safe, do not move injured people except in immediate danger, and follow emergency-service instructions."
+          }
+        }
+      },
+      {
+        "id": "w072",
+        "text": "mueva",
+        "pronunciation": {
+          "faReading": "موِبا",
+          "ipa": "/mwˈeba/"
+        },
+        "meaning": {
+          "fa": "جابه‌جا کنید؛ التزامی رسمی در نهی",
+          "en": "move; formal subjunctive in prohibition"
+        },
+        "example": {
+          "text": "Bien, manténgase a salvo, no mueva a personas heridas salvo peligro inmediato y siga las indicaciones del servicio de emergencias.",
+          "translation": {
+            "fa": "خوب؛ ایمن بمانید، مگر خطر فوری مجروحان را جابه‌جا نکنید و دستور امداد را دنبال کنید.",
+            "en": "Good; stay safe, do not move injured people except in immediate danger, and follow emergency-service instructions."
+          }
+        }
+      },
+      {
+        "id": "w073",
+        "text": "personas",
+        "pronunciation": {
+          "faReading": "پِرسُناس",
+          "ipa": "/peɾsˈonas/"
+        },
+        "meaning": {
+          "fa": "افراد",
+          "en": "people"
+        },
+        "example": {
+          "text": "Bien, manténgase a salvo, no mueva a personas heridas salvo peligro inmediato y siga las indicaciones del servicio de emergencias.",
+          "translation": {
+            "fa": "خوب؛ ایمن بمانید، مگر خطر فوری مجروحان را جابه‌جا نکنید و دستور امداد را دنبال کنید.",
+            "en": "Good; stay safe, do not move injured people except in immediate danger, and follow emergency-service instructions."
+          }
+        }
+      },
+      {
+        "id": "w074",
+        "text": "heridas",
+        "pronunciation": {
+          "faReading": "اِریداس",
+          "ipa": "/eɾˈidas/"
+        },
+        "meaning": {
+          "fa": "مجروح؛ مؤنث جمع",
+          "en": "injured; feminine plural"
+        },
+        "example": {
+          "text": "Bien, manténgase a salvo, no mueva a personas heridas salvo peligro inmediato y siga las indicaciones del servicio de emergencias.",
+          "translation": {
+            "fa": "خوب؛ ایمن بمانید، مگر خطر فوری مجروحان را جابه‌جا نکنید و دستور امداد را دنبال کنید.",
+            "en": "Good; stay safe, do not move injured people except in immediate danger, and follow emergency-service instructions."
+          }
+        }
+      },
+      {
+        "id": "w075",
+        "text": "salvo",
+        "pronunciation": {
+          "faReading": "سالبُ",
+          "ipa": "/sˈalbo/"
+        },
+        "meaning": {
+          "fa": "مگر؛ به‌جز",
+          "en": "except; unless"
+        },
+        "example": {
+          "text": "Bien, manténgase a salvo, no mueva a personas heridas salvo peligro inmediato y siga las indicaciones del servicio de emergencias.",
+          "translation": {
+            "fa": "خوب؛ ایمن بمانید، مگر خطر فوری مجروحان را جابه‌جا نکنید و دستور امداد را دنبال کنید.",
+            "en": "Good; stay safe, do not move injured people except in immediate danger, and follow emergency-service instructions."
+          }
+        }
+      },
+      {
+        "id": "w076",
+        "text": "inmediato",
+        "pronunciation": {
+          "faReading": "اینمِدیاتُ",
+          "ipa": "/ˌinmedjˈato/"
+        },
+        "meaning": {
+          "fa": "فوری؛ دربارهٔ خطر",
+          "en": "immediate; of danger"
+        },
+        "example": {
+          "text": "Bien, manténgase a salvo, no mueva a personas heridas salvo peligro inmediato y siga las indicaciones del servicio de emergencias.",
+          "translation": {
+            "fa": "خوب؛ ایمن بمانید، مگر خطر فوری مجروحان را جابه‌جا نکنید و دستور امداد را دنبال کنید.",
+            "en": "Good; stay safe, do not move injured people except in immediate danger, and follow emergency-service instructions."
+          }
+        }
+      },
+      {
+        "id": "w077",
+        "text": "las",
+        "pronunciation": {
+          "faReading": "لاس",
+          "ipa": "/lˈas/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مؤنث جمع",
+          "en": "the, feminine plural"
+        },
+        "example": {
+          "text": "Bien, manténgase a salvo, no mueva a personas heridas salvo peligro inmediato y siga las indicaciones del servicio de emergencias.",
+          "translation": {
+            "fa": "خوب؛ ایمن بمانید، مگر خطر فوری مجروحان را جابه‌جا نکنید و دستور امداد را دنبال کنید.",
+            "en": "Good; stay safe, do not move injured people except in immediate danger, and follow emergency-service instructions."
+          }
+        }
+      },
+      {
+        "id": "w078",
+        "text": "indicaciones",
+        "pronunciation": {
+          "faReading": "ایندیکاسیُنِس",
+          "ipa": "/ˌindikasjˈones/"
+        },
+        "meaning": {
+          "fa": "دستورها",
+          "en": "instructions"
+        },
+        "example": {
+          "text": "Bien, manténgase a salvo, no mueva a personas heridas salvo peligro inmediato y siga las indicaciones del servicio de emergencias.",
+          "translation": {
+            "fa": "خوب؛ ایمن بمانید، مگر خطر فوری مجروحان را جابه‌جا نکنید و دستور امداد را دنبال کنید.",
+            "en": "Good; stay safe, do not move injured people except in immediate danger, and follow emergency-service instructions."
+          }
+        }
+      },
+      {
+        "id": "w079",
+        "text": "del",
+        "pronunciation": {
+          "faReading": "دِل",
+          "ipa": "/dˈel/"
+        },
+        "meaning": {
+          "fa": "ازِ؛ ترکیب de و el",
+          "en": "of the; de + el"
+        },
+        "example": {
+          "text": "Bien, manténgase a salvo, no mueva a personas heridas salvo peligro inmediato y siga las indicaciones del servicio de emergencias.",
+          "translation": {
+            "fa": "خوب؛ ایمن بمانید، مگر خطر فوری مجروحان را جابه‌جا نکنید و دستور امداد را دنبال کنید.",
+            "en": "Good; stay safe, do not move injured people except in immediate danger, and follow emergency-service instructions."
+          }
+        }
+      },
+      {
+        "id": "w080",
+        "text": "tocaré",
+        "pronunciation": {
+          "faReading": "تُکارِ",
+          "ipa": "/tˌokaɾˈe/"
+        },
+        "meaning": {
+          "fa": "دست خواهم زد",
+          "en": "I will touch"
+        },
+        "example": {
+          "text": "No tocaré los vehículos ni me acercaré para investigar; informaré de lo que pueda ver desde aquí.",
+          "translation": {
+            "fa": "به خودروها دست نمی‌زنم و برای بررسی نزدیک نمی‌شوم؛ آنچه از اینجا ببینم گزارش می‌کنم.",
+            "en": "I will not touch vehicles or approach to investigate; I will report what I can see from here."
+          }
+        }
+      },
+      {
+        "id": "w081",
+        "text": "vehículos",
+        "pronunciation": {
+          "faReading": "بِیکولُس",
+          "ipa": "/beˈikulos/"
+        },
+        "meaning": {
+          "fa": "وسایل نقلیه",
+          "en": "vehicles"
+        },
+        "example": {
+          "text": "No tocaré los vehículos ni me acercaré para investigar; informaré de lo que pueda ver desde aquí.",
+          "translation": {
+            "fa": "به خودروها دست نمی‌زنم و برای بررسی نزدیک نمی‌شوم؛ آنچه از اینجا ببینم گزارش می‌کنم.",
+            "en": "I will not touch vehicles or approach to investigate; I will report what I can see from here."
+          }
+        }
+      },
+      {
+        "id": "w082",
+        "text": "me",
+        "pronunciation": {
+          "faReading": "مِ",
+          "ipa": "/mˈe/"
+        },
+        "meaning": {
+          "fa": "من را؛ به من؛ ضمیر بازتابی اول‌شخص",
+          "en": "me; to me; first-person reflexive"
+        },
+        "example": {
+          "text": "No tocaré los vehículos ni me acercaré para investigar; informaré de lo que pueda ver desde aquí.",
+          "translation": {
+            "fa": "به خودروها دست نمی‌زنم و برای بررسی نزدیک نمی‌شوم؛ آنچه از اینجا ببینم گزارش می‌کنم.",
+            "en": "I will not touch vehicles or approach to investigate; I will report what I can see from here."
+          }
+        }
+      },
+      {
+        "id": "w083",
+        "text": "acercaré",
+        "pronunciation": {
+          "faReading": "اَسِرکارِ",
+          "ipa": "/ˌaseɾkaɾˈe/"
+        },
+        "meaning": {
+          "fa": "نزدیک خواهم شد؛ در me acercaré",
+          "en": "I will approach; in me acercaré"
+        },
+        "example": {
+          "text": "No tocaré los vehículos ni me acercaré para investigar; informaré de lo que pueda ver desde aquí.",
+          "translation": {
+            "fa": "به خودروها دست نمی‌زنم و برای بررسی نزدیک نمی‌شوم؛ آنچه از اینجا ببینم گزارش می‌کنم.",
+            "en": "I will not touch vehicles or approach to investigate; I will report what I can see from here."
+          }
+        }
+      },
+      {
+        "id": "w084",
+        "text": "para",
+        "pronunciation": {
+          "faReading": "پارا",
+          "ipa": "/pˈaɾa/"
+        },
+        "meaning": {
+          "fa": "برای",
+          "en": "for; in order to"
+        },
+        "example": {
+          "text": "No tocaré los vehículos ni me acercaré para investigar; informaré de lo que pueda ver desde aquí.",
+          "translation": {
+            "fa": "به خودروها دست نمی‌زنم و برای بررسی نزدیک نمی‌شوم؛ آنچه از اینجا ببینم گزارش می‌کنم.",
+            "en": "I will not touch vehicles or approach to investigate; I will report what I can see from here."
+          }
+        }
+      },
+      {
+        "id": "w085",
+        "text": "investigar",
+        "pronunciation": {
+          "faReading": "ایمبِستیگار",
+          "ipa": "/ˌimbestiɡˈaɾ/"
+        },
+        "meaning": {
+          "fa": "بررسی‌کردن",
+          "en": "to investigate"
+        },
+        "example": {
+          "text": "No tocaré los vehículos ni me acercaré para investigar; informaré de lo que pueda ver desde aquí.",
+          "translation": {
+            "fa": "به خودروها دست نمی‌زنم و برای بررسی نزدیک نمی‌شوم؛ آنچه از اینجا ببینم گزارش می‌کنم.",
+            "en": "I will not touch vehicles or approach to investigate; I will report what I can see from here."
+          }
+        }
+      },
+      {
+        "id": "w086",
+        "text": "informaré",
+        "pronunciation": {
+          "faReading": "اینفُرمارِ",
+          "ipa": "/ˌinfoɾmaɾˈe/"
+        },
+        "meaning": {
+          "fa": "گزارش خواهم داد",
+          "en": "I will report"
+        },
+        "example": {
+          "text": "No tocaré los vehículos ni me acercaré para investigar; informaré de lo que pueda ver desde aquí.",
+          "translation": {
+            "fa": "به خودروها دست نمی‌زنم و برای بررسی نزدیک نمی‌شوم؛ آنچه از اینجا ببینم گزارش می‌کنم.",
+            "en": "I will not touch vehicles or approach to investigate; I will report what I can see from here."
+          }
+        }
+      },
+      {
+        "id": "w087",
+        "text": "pueda",
+        "pronunciation": {
+          "faReading": "پوِدا",
+          "ipa": "/pwˈeda/"
+        },
+        "meaning": {
+          "fa": "بتوانم؛ التزامی اول‌شخص",
+          "en": "I can; first-person subjunctive"
+        },
+        "example": {
+          "text": "No tocaré los vehículos ni me acercaré para investigar; informaré de lo que pueda ver desde aquí.",
+          "translation": {
+            "fa": "به خودروها دست نمی‌زنم و برای بررسی نزدیک نمی‌شوم؛ آنچه از اینجا ببینم گزارش می‌کنم.",
+            "en": "I will not touch vehicles or approach to investigate; I will report what I can see from here."
+          }
+        }
+      },
+      {
+        "id": "w088",
+        "text": "ver",
+        "pronunciation": {
+          "faReading": "بِر",
+          "ipa": "/bˈeɾ/"
+        },
+        "meaning": {
+          "fa": "دیدن",
+          "en": "to see"
+        },
+        "example": {
+          "text": "No tocaré los vehículos ni me acercaré para investigar; informaré de lo que pueda ver desde aquí.",
+          "translation": {
+            "fa": "به خودروها دست نمی‌زنم و برای بررسی نزدیک نمی‌شوم؛ آنچه از اینجا ببینم گزارش می‌کنم.",
+            "en": "I will not touch vehicles or approach to investigate; I will report what I can see from here."
+          }
+        }
+      },
+      {
+        "id": "w089",
+        "text": "desde",
+        "pronunciation": {
+          "faReading": "دِسدِ",
+          "ipa": "/dˈesde/"
+        },
+        "meaning": {
+          "fa": "از؛ از زمان",
+          "en": "since; from"
+        },
+        "example": {
+          "text": "No tocaré los vehículos ni me acercaré para investigar; informaré de lo que pueda ver desde aquí.",
+          "translation": {
+            "fa": "به خودروها دست نمی‌زنم و برای بررسی نزدیک نمی‌شوم؛ آنچه از اینجا ببینم گزارش می‌کنم.",
+            "en": "I will not touch vehicles or approach to investigate; I will report what I can see from here."
+          }
+        }
+      },
+      {
+        "id": "w090",
+        "text": "aquí",
+        "pronunciation": {
+          "faReading": "اَکی",
+          "ipa": "/akˈi/"
+        },
+        "meaning": {
+          "fa": "اینجا",
+          "en": "here"
+        },
+        "example": {
+          "text": "No tocaré los vehículos ni me acercaré para investigar; informaré de lo que pueda ver desde aquí.",
+          "translation": {
+            "fa": "به خودروها دست نمی‌زنم و برای بررسی نزدیک نمی‌شوم؛ آنچه از اینجا ببینم گزارش می‌کنم.",
+            "en": "I will not touch vehicles or approach to investigate; I will report what I can see from here."
+          }
+        }
+      },
+      {
+        "id": "w091",
+        "text": "puede",
+        "pronunciation": {
+          "faReading": "پوِدِ",
+          "ipa": "/pwˈede/"
+        },
+        "meaning": {
+          "fa": "می‌توانید؛ رسمی",
+          "en": "you can; formal"
+        },
+        "example": {
+          "text": "¿Puede describir los vehículos y sus posiciones desde ese lugar seguro?",
+          "translation": {
+            "fa": "می‌توانید از همان جای امن خودروها و موقعیتشان را توصیف کنید؟",
+            "en": "Can you describe the vehicles and their positions from that safe place?"
+          }
+        }
+      },
+      {
+        "id": "w092",
+        "text": "describir",
+        "pronunciation": {
+          "faReading": "دِسکریبیر",
+          "ipa": "/dˌeskɾibˈiɾ/"
+        },
+        "meaning": {
+          "fa": "توصیف‌کردن",
+          "en": "to describe"
+        },
+        "example": {
+          "text": "¿Puede describir los vehículos y sus posiciones desde ese lugar seguro?",
+          "translation": {
+            "fa": "می‌توانید از همان جای امن خودروها و موقعیتشان را توصیف کنید؟",
+            "en": "Can you describe the vehicles and their positions from that safe place?"
+          }
+        }
+      },
+      {
+        "id": "w093",
+        "text": "sus",
+        "pronunciation": {
+          "faReading": "سوس",
+          "ipa": "/sˈus/"
+        },
+        "meaning": {
+          "fa": "آنها؛ موقعیت خودروها",
+          "en": "their; the vehicles’ positions"
+        },
+        "example": {
+          "text": "¿Puede describir los vehículos y sus posiciones desde ese lugar seguro?",
+          "translation": {
+            "fa": "می‌توانید از همان جای امن خودروها و موقعیتشان را توصیف کنید؟",
+            "en": "Can you describe the vehicles and their positions from that safe place?"
+          }
+        }
+      },
+      {
+        "id": "w094",
+        "text": "posiciones",
+        "pronunciation": {
+          "faReading": "پُسیسیُنِس",
+          "ipa": "/pˌosisjˈones/"
+        },
+        "meaning": {
+          "fa": "موقعیت‌ها",
+          "en": "positions"
+        },
+        "example": {
+          "text": "¿Puede describir los vehículos y sus posiciones desde ese lugar seguro?",
+          "translation": {
+            "fa": "می‌توانید از همان جای امن خودروها و موقعیتشان را توصیف کنید؟",
+            "en": "Can you describe the vehicles and their positions from that safe place?"
+          }
+        }
+      },
+      {
+        "id": "w095",
+        "text": "ese",
+        "pronunciation": {
+          "faReading": "اِسِ",
+          "ipa": "/ˈese/"
+        },
+        "meaning": {
+          "fa": "آن، مذکر",
+          "en": "that, masculine"
+        },
+        "example": {
+          "text": "¿Puede describir los vehículos y sus posiciones desde ese lugar seguro?",
+          "translation": {
+            "fa": "می‌توانید از همان جای امن خودروها و موقعیتشان را توصیف کنید؟",
+            "en": "Can you describe the vehicles and their positions from that safe place?"
+          }
+        }
+      },
+      {
+        "id": "w096",
+        "text": "veo",
+        "pronunciation": {
+          "faReading": "بُِ",
+          "ipa": "/bˈeo/"
+        },
+        "meaning": {
+          "fa": "می‌بینم؛ تماشا می‌کنم",
+          "en": "I watch; I see"
+        },
+        "example": {
+          "text": "Veo un coche azul frente a una furgoneta blanca en el cruce; no sé qué causó la colisión.",
+          "translation": {
+            "fa": "خودروی آبی مقابل ون سفید در تقاطع می‌بینم؛ علت تصادف را نمی‌دانم.",
+            "en": "I see a blue car facing a white van at the junction; I do not know what caused the collision."
+          }
+        }
+      },
+      {
+        "id": "w097",
+        "text": "coche",
+        "pronunciation": {
+          "faReading": "کُچِ",
+          "ipa": "/kˈotʃe/"
+        },
+        "meaning": {
+          "fa": "ماشین",
+          "en": "car"
+        },
+        "example": {
+          "text": "Veo un coche azul frente a una furgoneta blanca en el cruce; no sé qué causó la colisión.",
+          "translation": {
+            "fa": "خودروی آبی مقابل ون سفید در تقاطع می‌بینم؛ علت تصادف را نمی‌دانم.",
+            "en": "I see a blue car facing a white van at the junction; I do not know what caused the collision."
+          }
+        }
+      },
+      {
+        "id": "w098",
+        "text": "azul",
+        "pronunciation": {
+          "faReading": "اَسول",
+          "ipa": "/asˈul/"
+        },
+        "meaning": {
+          "fa": "آبی",
+          "en": "blue"
+        },
+        "example": {
+          "text": "Veo un coche azul frente a una furgoneta blanca en el cruce; no sé qué causó la colisión.",
+          "translation": {
+            "fa": "خودروی آبی مقابل ون سفید در تقاطع می‌بینم؛ علت تصادف را نمی‌دانم.",
+            "en": "I see a blue car facing a white van at the junction; I do not know what caused the collision."
+          }
+        }
+      },
+      {
+        "id": "w099",
+        "text": "frente",
+        "pronunciation": {
+          "faReading": "فرِنتِ",
+          "ipa": "/fɾˈente/"
+        },
+        "meaning": {
+          "fa": "در frente a: در برابر",
+          "en": "in frente a: relative to; facing"
+        },
+        "example": {
+          "text": "Veo un coche azul frente a una furgoneta blanca en el cruce; no sé qué causó la colisión.",
+          "translation": {
+            "fa": "خودروی آبی مقابل ون سفید در تقاطع می‌بینم؛ علت تصادف را نمی‌دانم.",
+            "en": "I see a blue car facing a white van at the junction; I do not know what caused the collision."
+          }
+        }
+      },
+      {
+        "id": "w100",
+        "text": "furgoneta",
+        "pronunciation": {
+          "faReading": "فورگُنِتا",
+          "ipa": "/fˌuɾɡonˈeta/"
+        },
+        "meaning": {
+          "fa": "ون",
+          "en": "van"
+        },
+        "example": {
+          "text": "Veo un coche azul frente a una furgoneta blanca en el cruce; no sé qué causó la colisión.",
+          "translation": {
+            "fa": "خودروی آبی مقابل ون سفید در تقاطع می‌بینم؛ علت تصادف را نمی‌دانم.",
+            "en": "I see a blue car facing a white van at the junction; I do not know what caused the collision."
+          }
+        }
+      },
+      {
+        "id": "w101",
+        "text": "blanca",
+        "pronunciation": {
+          "faReading": "بلانکا",
+          "ipa": "/blˈanka/"
+        },
+        "meaning": {
+          "fa": "سفید؛ مؤنث",
+          "en": "white; feminine"
+        },
+        "example": {
+          "text": "Veo un coche azul frente a una furgoneta blanca en el cruce; no sé qué causó la colisión.",
+          "translation": {
+            "fa": "خودروی آبی مقابل ون سفید در تقاطع می‌بینم؛ علت تصادف را نمی‌دانم.",
+            "en": "I see a blue car facing a white van at the junction; I do not know what caused the collision."
+          }
+        }
+      },
+      {
+        "id": "w102",
+        "text": "sé",
+        "pronunciation": {
+          "faReading": "سِ",
+          "ipa": "/sˈe/"
+        },
+        "meaning": {
+          "fa": "می‌دانم",
+          "en": "I know"
+        },
+        "example": {
+          "text": "Veo un coche azul frente a una furgoneta blanca en el cruce; no sé qué causó la colisión.",
+          "translation": {
+            "fa": "خودروی آبی مقابل ون سفید در تقاطع می‌بینم؛ علت تصادف را نمی‌دانم.",
+            "en": "I see a blue car facing a white van at the junction; I do not know what caused the collision."
+          }
+        }
+      },
+      {
+        "id": "w103",
+        "text": "qué",
+        "pronunciation": {
+          "faReading": "کِ",
+          "ipa": "/kˈe/"
+        },
+        "meaning": {
+          "fa": "چه",
+          "en": "what"
+        },
+        "example": {
+          "text": "Veo un coche azul frente a una furgoneta blanca en el cruce; no sé qué causó la colisión.",
+          "translation": {
+            "fa": "خودروی آبی مقابل ون سفید در تقاطع می‌بینم؛ علت تصادف را نمی‌دانم.",
+            "en": "I see a blue car facing a white van at the junction; I do not know what caused the collision."
+          }
+        }
+      },
+      {
+        "id": "w104",
+        "text": "causó",
+        "pronunciation": {
+          "faReading": "کاوسُ",
+          "ipa": "/kausˈo/"
+        },
+        "meaning": {
+          "fa": "سبب شد",
+          "en": "caused"
+        },
+        "example": {
+          "text": "Veo un coche azul frente a una furgoneta blanca en el cruce; no sé qué causó la colisión.",
+          "translation": {
+            "fa": "خودروی آبی مقابل ون سفید در تقاطع می‌بینم؛ علت تصادف را نمی‌دانم.",
+            "en": "I see a blue car facing a white van at the junction; I do not know what caused the collision."
+          }
+        }
+      },
+      {
+        "id": "w105",
+        "text": "gracias",
+        "pronunciation": {
+          "faReading": "گراسیاس",
+          "ipa": "/ɡɾˈasjas/"
+        },
+        "meaning": {
+          "fa": "ممنون",
+          "en": "thanks"
+        },
+        "example": {
+          "text": "Gracias, comunique esos detalles al servicio de emergencias; no hace falta determinar la culpa para pedir ayuda.",
+          "translation": {
+            "fa": "ممنون؛ آن جزئیات را به امداد بگویید؛ برای درخواست کمک تعیین مقصر لازم نیست.",
+            "en": "Thank you; tell emergency services those details; establishing fault is not needed to request help."
+          }
+        }
+      },
+      {
+        "id": "w106",
+        "text": "esos",
+        "pronunciation": {
+          "faReading": "اِسُس",
+          "ipa": "/ˈesos/"
+        },
+        "meaning": {
+          "fa": "آن، مذکر جمع",
+          "en": "those, masculine plural"
+        },
+        "example": {
+          "text": "Gracias, comunique esos detalles al servicio de emergencias; no hace falta determinar la culpa para pedir ayuda.",
+          "translation": {
+            "fa": "ممنون؛ آن جزئیات را به امداد بگویید؛ برای درخواست کمک تعیین مقصر لازم نیست.",
+            "en": "Thank you; tell emergency services those details; establishing fault is not needed to request help."
+          }
+        }
+      },
+      {
+        "id": "w107",
+        "text": "detalles",
+        "pronunciation": {
+          "faReading": "دِتاییِس",
+          "ipa": "/detˈajjes/"
+        },
+        "meaning": {
+          "fa": "جزئیات",
+          "en": "details"
+        },
+        "example": {
+          "text": "Gracias, comunique esos detalles al servicio de emergencias; no hace falta determinar la culpa para pedir ayuda.",
+          "translation": {
+            "fa": "ممنون؛ آن جزئیات را به امداد بگویید؛ برای درخواست کمک تعیین مقصر لازم نیست.",
+            "en": "Thank you; tell emergency services those details; establishing fault is not needed to request help."
+          }
+        }
+      },
+      {
+        "id": "w108",
+        "text": "hace",
+        "pronunciation": {
+          "faReading": "اَسِ",
+          "ipa": "/ˈase/"
+        },
+        "meaning": {
+          "fa": "لازم است؛ در hace falta",
+          "en": "is needed; in hace falta"
+        },
+        "example": {
+          "text": "Gracias, comunique esos detalles al servicio de emergencias; no hace falta determinar la culpa para pedir ayuda.",
+          "translation": {
+            "fa": "ممنون؛ آن جزئیات را به امداد بگویید؛ برای درخواست کمک تعیین مقصر لازم نیست.",
+            "en": "Thank you; tell emergency services those details; establishing fault is not needed to request help."
+          }
+        }
+      },
+      {
+        "id": "w109",
+        "text": "falta",
+        "pronunciation": {
+          "faReading": "فالتا",
+          "ipa": "/fˈalta/"
+        },
+        "meaning": {
+          "fa": "نیاز؛ در hace falta",
+          "en": "need; in hace falta"
+        },
+        "example": {
+          "text": "Gracias, comunique esos detalles al servicio de emergencias; no hace falta determinar la culpa para pedir ayuda.",
+          "translation": {
+            "fa": "ممنون؛ آن جزئیات را به امداد بگویید؛ برای درخواست کمک تعیین مقصر لازم نیست.",
+            "en": "Thank you; tell emergency services those details; establishing fault is not needed to request help."
+          }
+        }
+      },
+      {
+        "id": "w110",
+        "text": "determinar",
+        "pronunciation": {
+          "faReading": "دِتِرمینار",
+          "ipa": "/dˌeteɾminˈaɾ/"
+        },
+        "meaning": {
+          "fa": "تعیین‌کردن",
+          "en": "to determine"
+        },
+        "example": {
+          "text": "Gracias, comunique esos detalles al servicio de emergencias; no hace falta determinar la culpa para pedir ayuda.",
+          "translation": {
+            "fa": "ممنون؛ آن جزئیات را به امداد بگویید؛ برای درخواست کمک تعیین مقصر لازم نیست.",
+            "en": "Thank you; tell emergency services those details; establishing fault is not needed to request help."
+          }
+        }
+      },
+      {
+        "id": "w111",
+        "text": "culpa",
+        "pronunciation": {
+          "faReading": "کولپا",
+          "ipa": "/kˈulpa/"
+        },
+        "meaning": {
+          "fa": "تقصیر؛ مسئولیت حادثه",
+          "en": "fault"
+        },
+        "example": {
+          "text": "Gracias, comunique esos detalles al servicio de emergencias; no hace falta determinar la culpa para pedir ayuda.",
+          "translation": {
+            "fa": "ممنون؛ آن جزئیات را به امداد بگویید؛ برای درخواست کمک تعیین مقصر لازم نیست.",
+            "en": "Thank you; tell emergency services those details; establishing fault is not needed to request help."
+          }
+        }
+      },
+      {
+        "id": "w112",
+        "text": "pedir",
+        "pronunciation": {
+          "faReading": "پِدیر",
+          "ipa": "/pedˈiɾ/"
+        },
+        "meaning": {
+          "fa": "درخواست‌کردن",
+          "en": "to ask for"
+        },
+        "example": {
+          "text": "Gracias, comunique esos detalles al servicio de emergencias; no hace falta determinar la culpa para pedir ayuda.",
+          "translation": {
+            "fa": "ممنون؛ آن جزئیات را به امداد بگویید؛ برای درخواست کمک تعیین مقصر لازم نیست.",
+            "en": "Thank you; tell emergency services those details; establishing fault is not needed to request help."
+          }
+        }
+      },
+      {
+        "id": "w113",
+        "text": "ayuda",
+        "pronunciation": {
+          "faReading": "اَیودا",
+          "ipa": "/aʝˈuda/"
+        },
+        "meaning": {
+          "fa": "کمک",
+          "en": "help"
+        },
+        "example": {
+          "text": "Gracias, comunique esos detalles al servicio de emergencias; no hace falta determinar la culpa para pedir ayuda.",
+          "translation": {
+            "fa": "ممنون؛ آن جزئیات را به امداد بگویید؛ برای درخواست کمک تعیین مقصر لازم نیست.",
+            "en": "Thank you; tell emergency services those details; establishing fault is not needed to request help."
+          }
+        }
+      },
+      {
+        "id": "w114",
+        "text": "ahora",
+        "pronunciation": {
+          "faReading": "اَُرا",
+          "ipa": "/aˈoɾa/"
+        },
+        "meaning": {
+          "fa": "اکنون",
+          "en": "now"
+        },
+        "example": {
+          "text": "Ahora veo llegar a los equipos de emergencia, me mantendré apartada para no dificultar su acceso.",
+          "translation": {
+            "fa": "الان رسیدن گروه‌های امداد را می‌بینم؛ کنار می‌مانم تا راهشان را نبندم.",
+            "en": "I now see emergency teams arriving; I will stay clear so I do not obstruct access."
+          }
+        }
+      },
+      {
+        "id": "w115",
+        "text": "llegar",
+        "pronunciation": {
+          "faReading": "یِگار",
+          "ipa": "/ʝeɡˈaɾ/"
+        },
+        "meaning": {
+          "fa": "رسیدن",
+          "en": "to arrive"
+        },
+        "example": {
+          "text": "Ahora veo llegar a los equipos de emergencia, me mantendré apartada para no dificultar su acceso.",
+          "translation": {
+            "fa": "الان رسیدن گروه‌های امداد را می‌بینم؛ کنار می‌مانم تا راهشان را نبندم.",
+            "en": "I now see emergency teams arriving; I will stay clear so I do not obstruct access."
+          }
+        }
+      },
+      {
+        "id": "w116",
+        "text": "equipos",
+        "pronunciation": {
+          "faReading": "اِکیپُس",
+          "ipa": "/ekˈipos/"
+        },
+        "meaning": {
+          "fa": "گروه‌ها؛ تیم‌های امداد",
+          "en": "teams; emergency crews"
+        },
+        "example": {
+          "text": "Ahora veo llegar a los equipos de emergencia, me mantendré apartada para no dificultar su acceso.",
+          "translation": {
+            "fa": "الان رسیدن گروه‌های امداد را می‌بینم؛ کنار می‌مانم تا راهشان را نبندم.",
+            "en": "I now see emergency teams arriving; I will stay clear so I do not obstruct access."
+          }
+        }
+      },
+      {
+        "id": "w117",
+        "text": "emergencia",
+        "pronunciation": {
+          "faReading": "اِمِرخِنسیا",
+          "ipa": "/ˌemeɾxˈensja/"
+        },
+        "meaning": {
+          "fa": "اضطراری؛ در گروه امداد",
+          "en": "emergency"
+        },
+        "example": {
+          "text": "Ahora veo llegar a los equipos de emergencia, me mantendré apartada para no dificultar su acceso.",
+          "translation": {
+            "fa": "الان رسیدن گروه‌های امداد را می‌بینم؛ کنار می‌مانم تا راهشان را نبندم.",
+            "en": "I now see emergency teams arriving; I will stay clear so I do not obstruct access."
+          }
+        }
+      },
+      {
+        "id": "w118",
+        "text": "mantendré",
+        "pronunciation": {
+          "faReading": "مانتِندرِ",
+          "ipa": "/mˌantendɾˈe/"
+        },
+        "meaning": {
+          "fa": "نگه خواهم داشت؛ در mantener informada: در جریان می‌گذارم",
+          "en": "I will keep; in mantener informada: keep informed"
+        },
+        "example": {
+          "text": "Ahora veo llegar a los equipos de emergencia, me mantendré apartada para no dificultar su acceso.",
+          "translation": {
+            "fa": "الان رسیدن گروه‌های امداد را می‌بینم؛ کنار می‌مانم تا راهشان را نبندم.",
+            "en": "I now see emergency teams arriving; I will stay clear so I do not obstruct access."
+          }
+        }
+      },
+      {
+        "id": "w119",
+        "text": "apartada",
+        "pronunciation": {
+          "faReading": "اَپارتادا",
+          "ipa": "/ˌapaɾtˈada/"
+        },
+        "meaning": {
+          "fa": "کنار؛ دور از مسیر، مؤنث",
+          "en": "clear; out of the way; feminine"
+        },
+        "example": {
+          "text": "Ahora veo llegar a los equipos de emergencia, me mantendré apartada para no dificultar su acceso.",
+          "translation": {
+            "fa": "الان رسیدن گروه‌های امداد را می‌بینم؛ کنار می‌مانم تا راهشان را نبندم.",
+            "en": "I now see emergency teams arriving; I will stay clear so I do not obstruct access."
+          }
+        }
+      },
+      {
+        "id": "w120",
+        "text": "dificultar",
+        "pronunciation": {
+          "faReading": "دیفیکولتار",
+          "ipa": "/dˌifikultˈaɾ/"
+        },
+        "meaning": {
+          "fa": "دشوارکردن؛ مانع‌شدن",
+          "en": "to obstruct"
+        },
+        "example": {
+          "text": "Ahora veo llegar a los equipos de emergencia, me mantendré apartada para no dificultar su acceso.",
+          "translation": {
+            "fa": "الان رسیدن گروه‌های امداد را می‌بینم؛ کنار می‌مانم تا راهشان را نبندم.",
+            "en": "I now see emergency teams arriving; I will stay clear so I do not obstruct access."
+          }
+        }
+      },
+      {
+        "id": "w121",
+        "text": "su",
+        "pronunciation": {
+          "faReading": "سو",
+          "ipa": "/sˈu/"
+        },
+        "meaning": {
+          "fa": "آنها؛ دسترسی گروه‌های امداد",
+          "en": "their; the teams’ access"
+        },
+        "example": {
+          "text": "Ahora veo llegar a los equipos de emergencia, me mantendré apartada para no dificultar su acceso.",
+          "translation": {
+            "fa": "الان رسیدن گروه‌های امداد را می‌بینم؛ کنار می‌مانم تا راهشان را نبندم.",
+            "en": "I now see emergency teams arriving; I will stay clear so I do not obstruct access."
+          }
+        }
+      },
+      {
+        "id": "w122",
+        "text": "acceso",
+        "pronunciation": {
+          "faReading": "اَکسِسُ",
+          "ipa": "/aksˈeso/"
+        },
+        "meaning": {
+          "fa": "ورود؛ دسترسی",
+          "en": "access; entry"
+        },
+        "example": {
+          "text": "Ahora veo llegar a los equipos de emergencia, me mantendré apartada para no dificultar su acceso.",
+          "translation": {
+            "fa": "الان رسیدن گروه‌های امداد را می‌بینم؛ کنار می‌مانم تا راهشان را نبندم.",
+            "en": "I now see emergency teams arriving; I will stay clear so I do not obstruct access."
+          }
+        }
+      },
+      {
+        "id": "w123",
+        "text": "presentes",
+        "pronunciation": {
+          "faReading": "پرِسِنتِس",
+          "ipa": "/pɾesˈentes/"
+        },
+        "meaning": {
+          "fa": "حاضران",
+          "en": "those present"
+        },
+        "example": {
+          "text": "Siga las instrucciones de los equipos presentes; ellos evaluarán la situación.",
+          "translation": {
+            "fa": "دستور گروه‌های حاضر را دنبال کنید؛ آن‌ها وضعیت را ارزیابی می‌کنند.",
+            "en": "Follow the teams’ instructions at the scene; they will assess the situation."
+          }
+        }
+      },
+      {
+        "id": "w124",
+        "text": "ellos",
+        "pronunciation": {
+          "faReading": "اِییُس",
+          "ipa": "/ˈejjos/"
+        },
+        "meaning": {
+          "fa": "آن‌ها؛ فاعل، گروه‌های امداد",
+          "en": "they; subject, the emergency teams"
+        },
+        "example": {
+          "text": "Siga las instrucciones de los equipos presentes; ellos evaluarán la situación.",
+          "translation": {
+            "fa": "دستور گروه‌های حاضر را دنبال کنید؛ آن‌ها وضعیت را ارزیابی می‌کنند.",
+            "en": "Follow the teams’ instructions at the scene; they will assess the situation."
+          }
+        }
+      },
+      {
+        "id": "w125",
+        "text": "evaluarán",
+        "pronunciation": {
+          "faReading": "اِبالواران",
+          "ipa": "/ˌebaluaɾˈan/"
+        },
+        "meaning": {
+          "fa": "ارزیابی خواهند کرد",
+          "en": "will assess"
+        },
+        "example": {
+          "text": "Siga las instrucciones de los equipos presentes; ellos evaluarán la situación.",
+          "translation": {
+            "fa": "دستور گروه‌های حاضر را دنبال کنید؛ آن‌ها وضعیت را ارزیابی می‌کنند.",
+            "en": "Follow the teams’ instructions at the scene; they will assess the situation."
+          }
+        }
+      },
+      {
+        "id": "w126",
+        "text": "situación",
+        "pronunciation": {
+          "faReading": "سیتواسیُن",
+          "ipa": "/sˌitwasjˈon/"
+        },
+        "meaning": {
+          "fa": "وضعیت",
+          "en": "situation"
+        },
+        "example": {
+          "text": "Siga las instrucciones de los equipos presentes; ellos evaluarán la situación.",
+          "translation": {
+            "fa": "دستور گروه‌های حاضر را دنبال کنید؛ آن‌ها وضعیت را ارزیابی می‌کنند.",
+            "en": "Follow the teams’ instructions at the scene; they will assess the situation."
+          }
+        }
+      },
+      {
+        "id": "w127",
+        "text": "espero",
+        "pronunciation": {
+          "faReading": "اِسپِرُ",
+          "ipa": "/espˈeɾo/"
+        },
+        "meaning": {
+          "fa": "امیدوارم",
+          "en": "I hope"
+        },
+        "example": {
+          "text": "Gracias, espero que puedan atender a la persona; no sé aún cuál será el resultado.",
+          "translation": {
+            "fa": "ممنون؛ امیدوارم بتوانند به آن شخص رسیدگی کنند؛ هنوز نتیجه را نمی‌دانم.",
+            "en": "Thank you; I hope they can attend to the person; I do not yet know the outcome."
+          }
+        }
+      },
+      {
+        "id": "w128",
+        "text": "puedan",
+        "pronunciation": {
+          "faReading": "پوِدان",
+          "ipa": "/pwˈedan/"
+        },
+        "meaning": {
+          "fa": "بتوانند؛ التزامی",
+          "en": "they can; subjunctive"
+        },
+        "example": {
+          "text": "Gracias, espero que puedan atender a la persona; no sé aún cuál será el resultado.",
+          "translation": {
+            "fa": "ممنون؛ امیدوارم بتوانند به آن شخص رسیدگی کنند؛ هنوز نتیجه را نمی‌دانم.",
+            "en": "Thank you; I hope they can attend to the person; I do not yet know the outcome."
+          }
+        }
+      },
+      {
+        "id": "w129",
+        "text": "atender",
+        "pronunciation": {
+          "faReading": "اَتِندِر",
+          "ipa": "/ˌatendˈeɾ/"
+        },
+        "meaning": {
+          "fa": "پاسخ‌دادن به نیاز؛ رسیدگی‌کردن",
+          "en": "to meet needs; to attend to"
+        },
+        "example": {
+          "text": "Gracias, espero que puedan atender a la persona; no sé aún cuál será el resultado.",
+          "translation": {
+            "fa": "ممنون؛ امیدوارم بتوانند به آن شخص رسیدگی کنند؛ هنوز نتیجه را نمی‌دانم.",
+            "en": "Thank you; I hope they can attend to the person; I do not yet know the outcome."
+          }
+        }
+      },
+      {
+        "id": "w130",
+        "text": "aún",
+        "pronunciation": {
+          "faReading": "اَون",
+          "ipa": "/aˈun/"
+        },
+        "meaning": {
+          "fa": "هنوز",
+          "en": "still"
+        },
+        "example": {
+          "text": "Gracias, espero que puedan atender a la persona; no sé aún cuál será el resultado.",
+          "translation": {
+            "fa": "ممنون؛ امیدوارم بتوانند به آن شخص رسیدگی کنند؛ هنوز نتیجه را نمی‌دانم.",
+            "en": "Thank you; I hope they can attend to the person; I do not yet know the outcome."
+          }
+        }
+      },
+      {
+        "id": "w131",
+        "text": "cuál",
+        "pronunciation": {
+          "faReading": "کوال",
+          "ipa": "/kwˈal/"
+        },
+        "meaning": {
+          "fa": "کدام؛ چه",
+          "en": "which; what"
+        },
+        "example": {
+          "text": "Gracias, espero que puedan atender a la persona; no sé aún cuál será el resultado.",
+          "translation": {
+            "fa": "ممنون؛ امیدوارم بتوانند به آن شخص رسیدگی کنند؛ هنوز نتیجه را نمی‌دانم.",
+            "en": "Thank you; I hope they can attend to the person; I do not yet know the outcome."
+          }
+        }
+      },
+      {
+        "id": "w132",
+        "text": "será",
+        "pronunciation": {
+          "faReading": "سِرا",
+          "ipa": "/seɾˈa/"
+        },
+        "meaning": {
+          "fa": "خواهد بود",
+          "en": "will be"
+        },
+        "example": {
+          "text": "Gracias, espero que puedan atender a la persona; no sé aún cuál será el resultado.",
+          "translation": {
+            "fa": "ممنون؛ امیدوارم بتوانند به آن شخص رسیدگی کنند؛ هنوز نتیجه را نمی‌دانم.",
+            "en": "Thank you; I hope they can attend to the person; I do not yet know the outcome."
+          }
+        }
+      },
+      {
+        "id": "w133",
+        "text": "resultado",
+        "pronunciation": {
+          "faReading": "رِسولتادُ",
+          "ipa": "/rˌesultˈado/"
+        },
+        "meaning": {
+          "fa": "نتیجه",
+          "en": "outcome"
+        },
+        "example": {
+          "text": "Gracias, espero que puedan atender a la persona; no sé aún cuál será el resultado.",
+          "translation": {
+            "fa": "ممنون؛ امیدوارم بتوانند به آن شخص رسیدگی کنند؛ هنوز نتیجه را نمی‌دانم.",
+            "en": "Thank you; I hope they can attend to the person; I do not yet know the outcome."
+          }
+        }
+      },
+      {
+        "id": "w134",
+        "text": "acuerdo",
+        "pronunciation": {
+          "faReading": "اَکوِردُ",
+          "ipa": "/akwˈeɾdo/"
+        },
+        "meaning": {
+          "fa": "توافق؛ در de acuerdo: موافق",
+          "en": "agreement; in de acuerdo: in agreement"
+        },
+        "example": {
+          "text": "De acuerdo, la llegada de ayuda no confirma por sí sola la gravedad ni el desenlace; permanezca segura y disponible si le piden información.",
+          "translation": {
+            "fa": "حتماً؛ رسیدن کمک به‌تنهایی شدت یا نتیجه را روشن نمی‌کند؛ امن بمانید و اگر اطلاعات خواستند در دسترس باشید.",
+            "en": "Of course; help arriving does not by itself establish severity or outcome; stay safe and available if asked for information."
+          }
+        }
+      },
+      {
+        "id": "w135",
+        "text": "llegada",
+        "pronunciation": {
+          "faReading": "یِگادا",
+          "ipa": "/ʝeɡˈada/"
+        },
+        "meaning": {
+          "fa": "رسیدن",
+          "en": "arrival"
+        },
+        "example": {
+          "text": "De acuerdo, la llegada de ayuda no confirma por sí sola la gravedad ni el desenlace; permanezca segura y disponible si le piden información.",
+          "translation": {
+            "fa": "حتماً؛ رسیدن کمک به‌تنهایی شدت یا نتیجه را روشن نمی‌کند؛ امن بمانید و اگر اطلاعات خواستند در دسترس باشید.",
+            "en": "Of course; help arriving does not by itself establish severity or outcome; stay safe and available if asked for information."
+          }
+        }
+      },
+      {
+        "id": "w136",
+        "text": "confirma",
+        "pronunciation": {
+          "faReading": "کُنفیرما",
+          "ipa": "/konfˈiɾma/"
+        },
+        "meaning": {
+          "fa": "تأیید کن؛ امر صمیمی",
+          "en": "confirm; informal command"
+        },
+        "example": {
+          "text": "De acuerdo, la llegada de ayuda no confirma por sí sola la gravedad ni el desenlace; permanezca segura y disponible si le piden información.",
+          "translation": {
+            "fa": "حتماً؛ رسیدن کمک به‌تنهایی شدت یا نتیجه را روشن نمی‌کند؛ امن بمانید و اگر اطلاعات خواستند در دسترس باشید.",
+            "en": "Of course; help arriving does not by itself establish severity or outcome; stay safe and available if asked for information."
+          }
+        }
+      },
+      {
+        "id": "w137",
+        "text": "por",
+        "pronunciation": {
+          "faReading": "پُر",
+          "ipa": "/pˈoɾ/"
+        },
+        "meaning": {
+          "fa": "برای؛ به‌خاطر",
+          "en": "for; because of"
+        },
+        "example": {
+          "text": "De acuerdo, la llegada de ayuda no confirma por sí sola la gravedad ni el desenlace; permanezca segura y disponible si le piden información.",
+          "translation": {
+            "fa": "حتماً؛ رسیدن کمک به‌تنهایی شدت یا نتیجه را روشن نمی‌کند؛ امن بمانید و اگر اطلاعات خواستند در دسترس باشید.",
+            "en": "Of course; help arriving does not by itself establish severity or outcome; stay safe and available if asked for information."
+          }
+        }
+      },
+      {
+        "id": "w138",
+        "text": "sí",
+        "pronunciation": {
+          "faReading": "سی",
+          "ipa": "/sˈi/"
+        },
+        "meaning": {
+          "fa": "خود؛ در por sí sola",
+          "en": "itself; in por sí sola"
+        },
+        "example": {
+          "text": "De acuerdo, la llegada de ayuda no confirma por sí sola la gravedad ni el desenlace; permanezca segura y disponible si le piden información.",
+          "translation": {
+            "fa": "حتماً؛ رسیدن کمک به‌تنهایی شدت یا نتیجه را روشن نمی‌کند؛ امن بمانید و اگر اطلاعات خواستند در دسترس باشید.",
+            "en": "Of course; help arriving does not by itself establish severity or outcome; stay safe and available if asked for information."
+          }
+        }
+      },
+      {
+        "id": "w139",
+        "text": "sola",
+        "pronunciation": {
+          "faReading": "سُلا",
+          "ipa": "/sˈola/"
+        },
+        "meaning": {
+          "fa": "تنها، مؤنث",
+          "en": "alone, feminine"
+        },
+        "example": {
+          "text": "De acuerdo, la llegada de ayuda no confirma por sí sola la gravedad ni el desenlace; permanezca segura y disponible si le piden información.",
+          "translation": {
+            "fa": "حتماً؛ رسیدن کمک به‌تنهایی شدت یا نتیجه را روشن نمی‌کند؛ امن بمانید و اگر اطلاعات خواستند در دسترس باشید.",
+            "en": "Of course; help arriving does not by itself establish severity or outcome; stay safe and available if asked for information."
+          }
+        }
+      },
+      {
+        "id": "w140",
+        "text": "gravedad",
+        "pronunciation": {
+          "faReading": "گرابِداد",
+          "ipa": "/ɡɾˌabedˈad/"
+        },
+        "meaning": {
+          "fa": "شدت آسیب",
+          "en": "severity"
+        },
+        "example": {
+          "text": "De acuerdo, la llegada de ayuda no confirma por sí sola la gravedad ni el desenlace; permanezca segura y disponible si le piden información.",
+          "translation": {
+            "fa": "حتماً؛ رسیدن کمک به‌تنهایی شدت یا نتیجه را روشن نمی‌کند؛ امن بمانید و اگر اطلاعات خواستند در دسترس باشید.",
+            "en": "Of course; help arriving does not by itself establish severity or outcome; stay safe and available if asked for information."
+          }
+        }
+      },
+      {
+        "id": "w141",
+        "text": "desenlace",
+        "pronunciation": {
+          "faReading": "دِسِنلاسِ",
+          "ipa": "/dˌesenlˈase/"
+        },
+        "meaning": {
+          "fa": "نتیجهٔ نهایی",
+          "en": "outcome"
+        },
+        "example": {
+          "text": "De acuerdo, la llegada de ayuda no confirma por sí sola la gravedad ni el desenlace; permanezca segura y disponible si le piden información.",
+          "translation": {
+            "fa": "حتماً؛ رسیدن کمک به‌تنهایی شدت یا نتیجه را روشن نمی‌کند؛ امن بمانید و اگر اطلاعات خواستند در دسترس باشید.",
+            "en": "Of course; help arriving does not by itself establish severity or outcome; stay safe and available if asked for information."
+          }
+        }
+      },
+      {
+        "id": "w142",
+        "text": "permanezca",
+        "pronunciation": {
+          "faReading": "پِرمانِسکا",
+          "ipa": "/pˌeɾmanˈeska/"
+        },
+        "meaning": {
+          "fa": "بمانید؛ امر رسمی",
+          "en": "remain; formal command"
+        },
+        "example": {
+          "text": "De acuerdo, la llegada de ayuda no confirma por sí sola la gravedad ni el desenlace; permanezca segura y disponible si le piden información.",
+          "translation": {
+            "fa": "حتماً؛ رسیدن کمک به‌تنهایی شدت یا نتیجه را روشن نمی‌کند؛ امن بمانید و اگر اطلاعات خواستند در دسترس باشید.",
+            "en": "Of course; help arriving does not by itself establish severity or outcome; stay safe and available if asked for information."
+          }
+        }
+      },
+      {
+        "id": "w143",
+        "text": "segura",
+        "pronunciation": {
+          "faReading": "سِگورا",
+          "ipa": "/seɡˈuɾa/"
+        },
+        "meaning": {
+          "fa": "ایمن؛ مؤنث خطاب به الهام",
+          "en": "safe; feminine, addressing Elham"
+        },
+        "example": {
+          "text": "De acuerdo, la llegada de ayuda no confirma por sí sola la gravedad ni el desenlace; permanezca segura y disponible si le piden información.",
+          "translation": {
+            "fa": "حتماً؛ رسیدن کمک به‌تنهایی شدت یا نتیجه را روشن نمی‌کند؛ امن بمانید و اگر اطلاعات خواستند در دسترس باشید.",
+            "en": "Of course; help arriving does not by itself establish severity or outcome; stay safe and available if asked for information."
+          }
+        }
+      },
+      {
+        "id": "w144",
+        "text": "disponible",
+        "pronunciation": {
+          "faReading": "دیسپُنیبلِ",
+          "ipa": "/dˌisponˈible/"
+        },
+        "meaning": {
+          "fa": "در دسترس",
+          "en": "available"
+        },
+        "example": {
+          "text": "De acuerdo, la llegada de ayuda no confirma por sí sola la gravedad ni el desenlace; permanezca segura y disponible si le piden información.",
+          "translation": {
+            "fa": "حتماً؛ رسیدن کمک به‌تنهایی شدت یا نتیجه را روشن نمی‌کند؛ امن بمانید و اگر اطلاعات خواستند در دسترس باشید.",
+            "en": "Of course; help arriving does not by itself establish severity or outcome; stay safe and available if asked for information."
+          }
+        }
+      },
+      {
+        "id": "w145",
+        "text": "le",
+        "pronunciation": {
+          "faReading": "لِ",
+          "ipa": "/lˈe/"
+        },
+        "meaning": {
+          "fa": "از شما؛ الهام، رسمی",
+          "en": "you; Elham, formal"
+        },
+        "example": {
+          "text": "De acuerdo, la llegada de ayuda no confirma por sí sola la gravedad ni el desenlace; permanezca segura y disponible si le piden información.",
+          "translation": {
+            "fa": "حتماً؛ رسیدن کمک به‌تنهایی شدت یا نتیجه را روشن نمی‌کند؛ امن بمانید و اگر اطلاعات خواستند در دسترس باشید.",
+            "en": "Of course; help arriving does not by itself establish severity or outcome; stay safe and available if asked for information."
+          }
+        }
+      },
+      {
+        "id": "w146",
+        "text": "piden",
+        "pronunciation": {
+          "faReading": "پیدِن",
+          "ipa": "/pˈiden/"
+        },
+        "meaning": {
+          "fa": "می‌خواهند؛ درخواست می‌کنند",
+          "en": "they ask for"
+        },
+        "example": {
+          "text": "De acuerdo, la llegada de ayuda no confirma por sí sola la gravedad ni el desenlace; permanezca segura y disponible si le piden información.",
+          "translation": {
+            "fa": "حتماً؛ رسیدن کمک به‌تنهایی شدت یا نتیجه را روشن نمی‌کند؛ امن بمانید و اگر اطلاعات خواستند در دسترس باشید.",
+            "en": "Of course; help arriving does not by itself establish severity or outcome; stay safe and available if asked for information."
+          }
+        }
+      },
+      {
+        "id": "w147",
+        "text": "información",
+        "pronunciation": {
+          "faReading": "اینفُرماسیُن",
+          "ipa": "/ˌinfoɾmasjˈon/"
+        },
+        "meaning": {
+          "fa": "اطلاعات",
+          "en": "information"
+        },
+        "example": {
+          "text": "De acuerdo, la llegada de ayuda no confirma por sí sola la gravedad ni el desenlace; permanezca segura y disponible si le piden información.",
+          "translation": {
+            "fa": "حتماً؛ رسیدن کمک به‌تنهایی شدت یا نتیجه را روشن نمی‌کند؛ امن بمانید و اگر اطلاعات خواستند در دسترس باشید.",
+            "en": "Of course; help arriving does not by itself establish severity or outcome; stay safe and available if asked for information."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "گزارش از جای امن",
+          "en": "Reporting from safety"
+        },
+        "explanation": {
+          "fa": "sin با مصدر ضمیری است؛ مکان دقیق باید به امداد محلی گفته شود، نه ورود به ترافیک.",
+          "en": "Sin takes a pronominal infinitive; exact location goes to local emergency services, not entering traffic."
+        },
+        "example": {
+          "text": "¿Está usted en un lugar seguro? Indique la ubicación exacta y lo que ve, sin acercarse al tráfico.",
+          "translation": {
+            "fa": "در جای امن هستید؟ مکان دقیق و آنچه می‌بینید را بگویید، بدون نزدیک‌شدن به ترافیک.",
+            "en": "Are you in a safe place? Give the exact location and what you see without approaching traffic."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: sin + infinitivo pronominal — بدون نزدیک‌شدن به ترافیک",
+          "en": "Pattern: sin + infinitivo pronominal — without approaching traffic"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "گزارش از جای امن",
+              "en": "Reporting from safety"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "sin acercarse al tráfico"
+                },
+                {
+                  "text": "sin + infinitivo pronominal"
+                },
+                {
+                  "fa": "بدون نزدیک‌شدن به ترافیک",
+                  "en": "without approaching traffic"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "مشاهده در برابر تشخیص",
+          "en": "Observation versus diagnosis"
+        },
+        "explanation": {
+          "fa": "parece عدم قطعیت و herida با persona مؤنث است؛ شدت یا گیرکردن کسی معلوم نیست.",
+          "en": "Parece marks uncertainty and herida agrees with persona; severity or entrapment is unknown."
+        },
+        "example": {
+          "text": "Estoy en la acera, fuera de la calzada; una persona parece herida, pero no puedo valorar su estado ni si hay alguien atrapado.",
+          "translation": {
+            "fa": "در پیاده‌رو بیرون سواره‌رو هستم؛ کسی مجروح به نظر می‌رسد، ولی حال او یا گیر‌افتادن کسی را نمی‌توانم ارزیابی کنم.",
+            "en": "I am on the sidewalk off the roadway; someone appears injured, but I cannot assess their condition or whether anyone is trapped."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: parece + adjetivo — کسی مجروح به نظر می‌رسد",
+          "en": "Pattern: parece + adjetivo — someone appears injured"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "مشاهده در برابر تشخیص",
+              "en": "Observation versus diagnosis"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "una persona parece herida"
+                },
+                {
+                  "text": "parece + adjetivo"
+                },
+                {
+                  "fa": "کسی مجروح به نظر می‌رسد",
+                  "en": "someone appears injured"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "پرهیز از هدایت ترافیک",
+          "en": "Not directing traffic"
+        },
+        "explanation": {
+          "fa": "calzada سواره‌رو و acera پیاده‌رو است؛ شاهد خودروها را هدایت نمی‌کند.",
+          "en": "Calzada is roadway and acera sidewalk; the witness does not direct vehicles."
+        },
+        "example": {
+          "text": "El tráfico está detenido en ambos sentidos; no voy a entrar en la calzada ni a dirigir los coches.",
+          "translation": {
+            "fa": "ترافیک دو جهت ایستاده؛ وارد سواره‌رو نمی‌شوم و خودروها را هدایت نمی‌کنم.",
+            "en": "Traffic is stopped in both directions; I will not enter the roadway or direct cars."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: no voy a + infinitivo — وارد سواره‌رو نمی‌شوم",
+          "en": "Pattern: no voy a + infinitivo — I will not enter the roadway"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "پرهیز از هدایت ترافیک",
+              "en": "Not directing traffic"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "no voy a entrar en la calzada"
+                },
+                {
+                  "text": "no voy a + infinitivo"
+                },
+                {
+                  "fa": "وارد سواره‌رو نمی‌شوم",
+                  "en": "I will not enter the roadway"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "توصیف وسیله و موقعیت",
+          "en": "Describing vehicles and position"
+        },
+        "explanation": {
+          "fa": "azul با coche و blanca با furgoneta است؛ موقعیت مشاهده است نه تعیین مقصر.",
+          "en": "Azul describes coche and blanca agrees with furgoneta; position is observation, not fault attribution."
+        },
+        "example": {
+          "text": "Veo un coche azul frente a una furgoneta blanca en el cruce; no sé qué causó la colisión.",
+          "translation": {
+            "fa": "خودروی آبی مقابل ون سفید در تقاطع می‌بینم؛ علت تصادف را نمی‌دانم.",
+            "en": "I see a blue car facing a white van at the junction; I do not know what caused the collision."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: vehículo + color + posición — خودروی آبی مقابل ون سفید",
+          "en": "Pattern: vehículo + color + posición — a blue car facing a white van"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "توصیف وسیله و موقعیت",
+              "en": "Describing vehicles and position"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "un coche azul frente a una furgoneta blanca"
+                },
+                {
+                  "text": "vehículo + color + posición"
+                },
+                {
+                  "fa": "خودروی آبی مقابل ون سفید",
+                  "en": "a blue car facing a white van"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "تطابق مؤنث شاهد",
+          "en": "Feminine witness agreement"
+        },
+        "explanation": {
+          "fa": "apartada با الهام زن هماهنگ و mantendré آینده است؛ او رسیدن امداد را می‌بیند و کنار می‌ماند.",
+          "en": "Apartada agrees with woman Elham and mantendré is future; she sees teams arrive and stays clear."
+        },
+        "example": {
+          "text": "Ahora veo llegar a los equipos de emergencia, me mantendré apartada para no dificultar su acceso.",
+          "translation": {
+            "fa": "الان رسیدن گروه‌های امداد را می‌بینم؛ کنار می‌مانم تا راهشان را نبندم.",
+            "en": "I now see emergency teams arriving; I will stay clear so I do not obstruct access."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: me mantendré + adjetivo — کنار می‌مانم",
+          "en": "Pattern: me mantendré + adjetivo — I will stay clear"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "تطابق مؤنث شاهد",
+              "en": "Feminine witness agreement"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "me mantendré apartada"
+                },
+                {
+                  "text": "me mantendré + adjetivo"
+                },
+                {
+                  "fa": "کنار می‌مانم",
+                  "en": "I will stay clear"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g06",
+        "title": {
+          "fa": "رسیدن کمک در برابر نتیجه",
+          "en": "Help arriving versus outcome"
+        },
+        "explanation": {
+          "fa": "sola با llegada مؤنث است؛ رسیدن گروه‌ها شدت آسیب یا نتیجهٔ درمان را روشن نمی‌کند.",
+          "en": "Sola agrees with llegada; teams arriving establishes neither injury severity nor treatment outcome."
+        },
+        "example": {
+          "text": "De acuerdo, la llegada de ayuda no confirma por sí sola la gravedad ni el desenlace; permanezca segura y disponible si le piden información.",
+          "translation": {
+            "fa": "حتماً؛ رسیدن کمک به‌تنهایی شدت یا نتیجه را روشن نمی‌کند؛ امن بمانید و اگر اطلاعات خواستند در دسترس باشید.",
+            "en": "Of course; help arriving does not by itself establish severity or outcome; stay safe and available if asked for information."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: no confirma A ni B — شدت یا نتیجه را ثابت نمی‌کند",
+          "en": "Pattern: no confirma A ni B — establishes neither severity nor outcome"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "رسیدن کمک در برابر نتیجه",
+              "en": "Help arriving versus outcome"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "no confirma por sí sola la gravedad ni el desenlace"
+                },
+                {
+                  "text": "no confirma A ni B"
+                },
+                {
+                  "fa": "شدت یا نتیجه را ثابت نمی‌کند",
+                  "en": "establishes neither severity nor outcome"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "sin acercarse al tráfico",
+        "pronunciation": {
+          "faReading": "سین اَسِرکارسِ اَل ترافیکُ",
+          "ipa": "/sin ˌaseɾkˈaɾse al tɾˈafiko/"
+        },
+        "meaning": {
+          "fa": "بدون نزدیک‌شدن به ترافیک",
+          "en": "without approaching traffic"
+        },
+        "context": {
+          "fa": "sin با مصدر ضمیری است؛ مکان دقیق باید به امداد محلی گفته شود، نه ورود به ترافیک.",
+          "en": "Sin takes a pronominal infinitive; exact location goes to local emergency services, not entering traffic."
+        },
+        "example": {
+          "text": "¿Está usted en un lugar seguro? Indique la ubicación exacta y lo que ve, sin acercarse al tráfico.",
+          "translation": {
+            "fa": "در جای امن هستید؟ مکان دقیق و آنچه می‌بینید را بگویید، بدون نزدیک‌شدن به ترافیک.",
+            "en": "Are you in a safe place? Give the exact location and what you see without approaching traffic."
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "una persona parece herida",
+        "pronunciation": {
+          "faReading": "اونا پِرسُنا پارِسِ اِریدا",
+          "ipa": "/ˈuna peɾsˈona paɾˈese eɾˈida/"
+        },
+        "meaning": {
+          "fa": "کسی مجروح به نظر می‌رسد",
+          "en": "someone appears injured"
+        },
+        "context": {
+          "fa": "parece عدم قطعیت و herida با persona مؤنث است؛ شدت یا گیرکردن کسی معلوم نیست.",
+          "en": "Parece marks uncertainty and herida agrees with persona; severity or entrapment is unknown."
+        },
+        "example": {
+          "text": "Estoy en la acera, fuera de la calzada; una persona parece herida, pero no puedo valorar su estado ni si hay alguien atrapado.",
+          "translation": {
+            "fa": "در پیاده‌رو بیرون سواره‌رو هستم؛ کسی مجروح به نظر می‌رسد، ولی حال او یا گیر‌افتادن کسی را نمی‌توانم ارزیابی کنم.",
+            "en": "I am on the sidewalk off the roadway; someone appears injured, but I cannot assess their condition or whether anyone is trapped."
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "no voy a entrar en la calzada",
+        "pronunciation": {
+          "faReading": "نُ بُی اَ اِنترار اِن لا کالسادا",
+          "ipa": "/nˈo bˈoi a entɾˈaɾ en la kalsˈada/"
+        },
+        "meaning": {
+          "fa": "وارد سواره‌رو نمی‌شوم",
+          "en": "I will not enter the roadway"
+        },
+        "context": {
+          "fa": "calzada سواره‌رو و acera پیاده‌رو است؛ شاهد خودروها را هدایت نمی‌کند.",
+          "en": "Calzada is roadway and acera sidewalk; the witness does not direct vehicles."
+        },
+        "example": {
+          "text": "El tráfico está detenido en ambos sentidos; no voy a entrar en la calzada ni a dirigir los coches.",
+          "translation": {
+            "fa": "ترافیک دو جهت ایستاده؛ وارد سواره‌رو نمی‌شوم و خودروها را هدایت نمی‌کنم.",
+            "en": "Traffic is stopped in both directions; I will not enter the roadway or direct cars."
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "un coche azul frente a una furgoneta blanca",
+        "pronunciation": {
+          "faReading": "اون کُچِ اَسول فرِنتِ اَ اونا فورگُنِتا بلانکا",
+          "ipa": "/ˈun kˈotʃe asˈul fɾˈente a ˈuna fˌuɾɡonˈeta blˈanka/"
+        },
+        "meaning": {
+          "fa": "خودروی آبی مقابل ون سفید",
+          "en": "a blue car facing a white van"
+        },
+        "context": {
+          "fa": "azul با coche و blanca با furgoneta است؛ موقعیت مشاهده است نه تعیین مقصر.",
+          "en": "Azul describes coche and blanca agrees with furgoneta; position is observation, not fault attribution."
+        },
+        "example": {
+          "text": "Veo un coche azul frente a una furgoneta blanca en el cruce; no sé qué causó la colisión.",
+          "translation": {
+            "fa": "خودروی آبی مقابل ون سفید در تقاطع می‌بینم؛ علت تصادف را نمی‌دانم.",
+            "en": "I see a blue car facing a white van at the junction; I do not know what caused the collision."
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "me mantendré apartada",
+        "pronunciation": {
+          "faReading": "مِ مانتِندرِ اَپارتادا",
+          "ipa": "/me mˌantendɾˈe ˌapaɾtˈada/"
+        },
+        "meaning": {
+          "fa": "کنار می‌مانم",
+          "en": "I will stay clear"
+        },
+        "context": {
+          "fa": "apartada با الهام زن هماهنگ و mantendré آینده است؛ او رسیدن امداد را می‌بیند و کنار می‌ماند.",
+          "en": "Apartada agrees with woman Elham and mantendré is future; she sees teams arrive and stays clear."
+        },
+        "example": {
+          "text": "Ahora veo llegar a los equipos de emergencia, me mantendré apartada para no dificultar su acceso.",
+          "translation": {
+            "fa": "الان رسیدن گروه‌های امداد را می‌بینم؛ کنار می‌مانم تا راهشان را نبندم.",
+            "en": "I now see emergency teams arriving; I will stay clear so I do not obstruct access."
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "no confirma por sí sola la gravedad ni el desenlace",
+        "pronunciation": {
+          "faReading": "نُ کُنفیرما پُر سی سُلا لا گرابِداد نی اِل دِسِنلاسِ",
+          "ipa": "/nˈo konfˈiɾma poɾ sˈi sˈola la ɡɾˌabedˈad nˈi el dˌesenlˈase/"
+        },
+        "meaning": {
+          "fa": "شدت یا نتیجه را ثابت نمی‌کند",
+          "en": "establishes neither severity nor outcome"
+        },
+        "context": {
+          "fa": "sola با llegada مؤنث است؛ رسیدن گروه‌ها شدت آسیب یا نتیجهٔ درمان را روشن نمی‌کند.",
+          "en": "Sola agrees with llegada; teams arriving establishes neither injury severity nor treatment outcome."
+        },
+        "example": {
+          "text": "De acuerdo, la llegada de ayuda no confirma por sí sola la gravedad ni el desenlace; permanezca segura y disponible si le piden información.",
+          "translation": {
+            "fa": "حتماً؛ رسیدن کمک به‌تنهایی شدت یا نتیجه را روشن نمی‌کند؛ امن بمانید و اگر اطلاعات خواستند در دسترس باشید.",
+            "en": "Of course; help arriving does not by itself establish severity or outcome; stay safe and available if asked for information."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "الهام چه گزارش می‌کند و از کجا؟",
+          "en": "What does Elham report and from where?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "تصادف تقاطع از پیاده‌رو بیرون سواره‌رو",
+              "en": "Junction collision from sidewalk off roadway"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "رانندگی آمبولانس",
+              "en": "Driving an ambulance"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "تشخیص قطعی شدت آسیب",
+              "en": "Confirmed injury diagnosis"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "colisión و acera موقعیت گزارش را مشخص می‌کنند.",
+          "en": "Colisión and acera establish the report’s setting."
+        },
+        "evidenceTurnIds": [
+          "t01",
+          "t02",
+          "t03"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "چه چیزی باید به امداد گفته شود و چه نامعلوم است؟",
+          "en": "What goes to emergency services and what is unknown?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "تعیین قطعی مقصر",
+              "en": "Certain fault attribution"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "شمارهٔ اضطراری یکسان برای همهٔ کشورها",
+              "en": "One emergency number for every country"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "مکان دقیق و مشاهدات؛ حال مجروح و گیر‌افتادن کسی معلوم نیست",
+              "en": "Exact location and observations; injury condition and entrapment unknown"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "ubicación exacta و no puedo valorar محدودیت مشاهده‌اند؛ شمارهٔ عمومی اختراع نشده.",
+          "en": "Ubicación exacta and no puedo valorar limit observation; no universal number is invented."
+        },
+        "evidenceTurnIds": [
+          "t02",
+          "t03",
+          "t04"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "شاهد چه کاری نمی‌کند؟",
+          "en": "What does the witness avoid?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "گزارش از جای امن",
+              "en": "Reporting from safety"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "ورود به سواره‌رو، هدایت خودرو و نزدیک‌شدن برای بررسی",
+              "en": "Entering roadway, directing vehicles or approaching to investigate"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "کنارماندن امن",
+              "en": "Staying safely clear"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "no voy a ... dirigir و no me acercaré صریح‌اند؛ دستور امداد اولویت دارد.",
+          "en": "No voy a ... dirigir and no me acercaré are explicit; emergency instructions take priority."
+        },
+        "evidenceTurnIds": [
+          "t05",
+          "t06",
+          "t07"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "خودروها و علت چه‌اند؟",
+          "en": "What are the vehicles and cause status?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "خودروی آبی مقابل ون سفید؛ علت و مقصر معلوم نیست",
+              "en": "Blue car facing white van; cause and fault unknown"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "ون آبی مقصر قطعی",
+              "en": "Blue van certainly at fault"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "خودروی قرمز و قطار",
+              "en": "Red car and train"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "no sé qué causó و no hace falta determinar la culpa فرق مشاهده و قضاوت‌اند.",
+          "en": "No sé qué causó and no hace falta determinar la culpa distinguish observation from judgment."
+        },
+        "evidenceTurnIds": [
+          "t08",
+          "t09",
+          "t10"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "در پایان چه چیزی تأیید و چه نامعلوم است؟",
+          "en": "What is confirmed and unknown at the end?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "همهٔ مجروحان درمان شده‌اند",
+              "en": "All injured treated"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "هیچ کمکی نیامده",
+              "en": "No help arrived"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "الهام رسیدن امداد را می‌بیند؛ شدت و نتیجه هنوز معلوم نیست",
+              "en": "Elham sees teams arrive; severity and outcome still unknown"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "veo llegar و no confirma ... gravedad ni desenlace مرز نتیجه‌اند.",
+          "en": "Veo llegar and no confirma ... gravedad ni desenlace set the outcome limits."
+        },
+        "evidenceTurnIds": [
+          "t11",
+          "t12",
+          "t13",
+          "t14"
+        ]
+      }
+    ]
+  }
+}

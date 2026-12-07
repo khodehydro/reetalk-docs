@@ -1,0 +1,3930 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "es-t09-s05",
+  "categoryId": "city-transport",
+  "targetLanguage": "es",
+  "locale": "es-419",
+  "level": "A2",
+  "title": {
+    "fa": "کجا خط عوض کنم؟",
+    "en": "Where Do I Change Lines?"
+  },
+  "objective": {
+    "fa": "تعویض خط و جهت و تعداد ایستگاه را بفهم و اعتبار بلیت و زمان را بررسی کن.",
+    "en": "Understand a transfer, direction and stop counts and check ticket validity and timing."
+  },
+  "speakers": [
+    {
+      "id": "sara",
+      "name": "Sara",
+      "gender": "woman"
+    },
+    {
+      "id": "officer",
+      "name": "Officer",
+      "gender": "man"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "sara",
+      "text": "Necesito llegar a la universidad, ¿qué líneas debo tomar desde aquí?",
+      "translation": {
+        "fa": "باید به دانشگاه برسم؛ از اینجا چه خط‌هایی بگیرم؟",
+        "en": "I need to reach the university; which lines should I take from here?"
+      },
+      "tokens": [
+        {
+          "surface": "Necesito",
+          "gloss": {
+            "fa": "نیاز دارم",
+            "en": "I need"
+          }
+        },
+        {
+          "surface": "llegar",
+          "gloss": {
+            "fa": "رسیدن",
+            "en": "to arrive"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "به؛ نشانگر مفعول شخصی",
+            "en": "to; personal-object marker"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "universidad,",
+          "gloss": {
+            "fa": "دانشگاه",
+            "en": "university"
+          }
+        },
+        {
+          "surface": "¿qué",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "líneas",
+          "gloss": {
+            "fa": "خط‌ها",
+            "en": "lines"
+          }
+        },
+        {
+          "surface": "debo",
+          "gloss": {
+            "fa": "باید؛ اول‌شخص",
+            "en": "I must"
+          }
+        },
+        {
+          "surface": "tomar",
+          "gloss": {
+            "fa": "گرفتن؛ سوار خط شدن",
+            "en": "to take; to take a line"
+          }
+        },
+        {
+          "surface": "desde",
+          "gloss": {
+            "fa": "از؛ از زمان",
+            "en": "since; from"
+          }
+        },
+        {
+          "surface": "aquí?",
+          "gloss": {
+            "fa": "اینجا",
+            "en": "here"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "officer",
+      "text": "En este ejemplo, tome la línea roja tres paradas y cambie a la verde.",
+      "translation": {
+        "fa": "در این مثال سه ایستگاه خط قرمز را بروید و به سبز تغییر دهید.",
+        "en": "In this example, take the red line for three stops and change to green."
+      },
+      "tokens": [
+        {
+          "surface": "En",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "este",
+          "gloss": {
+            "fa": "این، مذکر",
+            "en": "this, masculine"
+          }
+        },
+        {
+          "surface": "ejemplo,",
+          "gloss": {
+            "fa": "مثال",
+            "en": "example"
+          }
+        },
+        {
+          "surface": "tome",
+          "gloss": {
+            "fa": "بگیرید؛ امر رسمی",
+            "en": "take; formal command"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "línea",
+          "gloss": {
+            "fa": "خط حمل‌ونقل",
+            "en": "transport line"
+          }
+        },
+        {
+          "surface": "roja",
+          "gloss": {
+            "fa": "قرمز؛ مؤنث",
+            "en": "red; feminine"
+          }
+        },
+        {
+          "surface": "tres",
+          "gloss": {
+            "fa": "سه",
+            "en": "three"
+          }
+        },
+        {
+          "surface": "paradas",
+          "gloss": {
+            "fa": "ایستگاه‌ها",
+            "en": "stops"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "cambie",
+          "gloss": {
+            "fa": "تعویض کنید؛ امر رسمی",
+            "en": "change; formal command"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "به؛ نشانگر مفعول شخصی",
+            "en": "to; personal-object marker"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "verde.",
+          "gloss": {
+            "fa": "سبز",
+            "en": "green"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "sara",
+      "text": "¿Dónde está la conexión y debo cambiar de andén?",
+      "translation": {
+        "fa": "اتصال کجاست و باید سکو عوض کنم؟",
+        "en": "Where is the connection, and must I change platforms?"
+      },
+      "tokens": [
+        {
+          "surface": "¿Dónde",
+          "gloss": {
+            "fa": "کجا",
+            "en": "where"
+          }
+        },
+        {
+          "surface": "está",
+          "gloss": {
+            "fa": "هست؛ قرار دارد",
+            "en": "is; is located"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "conexión",
+          "gloss": {
+            "fa": "اتصال",
+            "en": "connection"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "debo",
+          "gloss": {
+            "fa": "باید؛ اول‌شخص",
+            "en": "I must"
+          }
+        },
+        {
+          "surface": "cambiar",
+          "gloss": {
+            "fa": "تغییردادن",
+            "en": "to change"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "andén?",
+          "gloss": {
+            "fa": "سکوی ایستگاه",
+            "en": "platform"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "officer",
+      "text": "Siga las señales de correspondencia; compruebe el andén y el sentido de la línea verde, no suponga que es el mismo andén.",
+      "translation": {
+        "fa": "تابلوهای تعویض خط را دنبال کنید؛ سکو و جهت خط سبز را بررسی کنید، فرض نکنید همان سکوست.",
+        "en": "Follow transfer signs; check the platform and direction for green, not assuming it is the same platform."
+      },
+      "tokens": [
+        {
+          "surface": "Siga",
+          "gloss": {
+            "fa": "رعایت کنید؛ امر رسمی seguir",
+            "en": "follow; formal command"
+          }
+        },
+        {
+          "surface": "las",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث جمع",
+            "en": "the, feminine plural"
+          }
+        },
+        {
+          "surface": "señales",
+          "gloss": {
+            "fa": "نشانه‌ها",
+            "en": "signs"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "correspondencia;",
+          "gloss": {
+            "fa": "تعویض خط؛ ارتباط خطوط",
+            "en": "transfer; connection"
+          }
+        },
+        {
+          "surface": "compruebe",
+          "gloss": {
+            "fa": "بررسی کنید؛ امر رسمی",
+            "en": "check; formal command"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "andén",
+          "gloss": {
+            "fa": "سکوی ایستگاه",
+            "en": "platform"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "sentido",
+          "gloss": {
+            "fa": "جهت",
+            "en": "direction"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "línea",
+          "gloss": {
+            "fa": "خط حمل‌ونقل",
+            "en": "transport line"
+          }
+        },
+        {
+          "surface": "verde,",
+          "gloss": {
+            "fa": "سبز",
+            "en": "green"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "suponga",
+          "gloss": {
+            "fa": "فرض کنید؛ التزامی رسمی در نهی",
+            "en": "assume; formal subjunctive in prohibition"
+          }
+        },
+        {
+          "surface": "que",
+          "gloss": {
+            "fa": "که؛ پیوند یا ضمیر موصولی",
+            "en": "that; conjunction or relative pronoun"
+          }
+        },
+        {
+          "surface": "es",
+          "gloss": {
+            "fa": "است",
+            "en": "is"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "mismo",
+          "gloss": {
+            "fa": "همین؛ خود",
+            "en": "same; very"
+          }
+        },
+        {
+          "surface": "andén.",
+          "gloss": {
+            "fa": "سکوی ایستگاه",
+            "en": "platform"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "sara",
+      "text": "¿Cuántas paradas recorro en la línea verde?",
+      "translation": {
+        "fa": "در خط سبز چند ایستگاه می‌روم؟",
+        "en": "How many stops do I travel on green?"
+      },
+      "tokens": [
+        {
+          "surface": "¿Cuántas",
+          "gloss": {
+            "fa": "چند؛ مؤنث جمع پرسشی",
+            "en": "how many, feminine"
+          }
+        },
+        {
+          "surface": "paradas",
+          "gloss": {
+            "fa": "ایستگاه‌ها",
+            "en": "stops"
+          }
+        },
+        {
+          "surface": "recorro",
+          "gloss": {
+            "fa": "طی می‌کنم",
+            "en": "I travel"
+          }
+        },
+        {
+          "surface": "en",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "línea",
+          "gloss": {
+            "fa": "خط حمل‌ونقل",
+            "en": "transport line"
+          }
+        },
+        {
+          "surface": "verde?",
+          "gloss": {
+            "fa": "سبز",
+            "en": "green"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "officer",
+      "text": "Cuatro, y después baja en Universidad; confirme el nombre en las señales de este recorrido.",
+      "translation": {
+        "fa": "چهار؛ بعد در دانشگاه پیاده می‌شوید؛ نام را روی تابلوهای همین مسیر تأیید کنید.",
+        "en": "Four, then get off at Universidad; confirm the name on this route’s signs."
+      },
+      "tokens": [
+        {
+          "surface": "Cuatro,",
+          "gloss": {
+            "fa": "چهار",
+            "en": "four"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "después",
+          "gloss": {
+            "fa": "پس از",
+            "en": "after"
+          }
+        },
+        {
+          "surface": "baja",
+          "gloss": {
+            "fa": "پیاده می‌شوید؛ رسمی",
+            "en": "you get off; formal"
+          }
+        },
+        {
+          "surface": "en",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "Universidad;",
+          "gloss": {
+            "fa": "دانشگاه",
+            "en": "university"
+          }
+        },
+        {
+          "surface": "confirme",
+          "gloss": {
+            "fa": "تأیید کند یا کنید؛ التزامی یا امر رسمی",
+            "en": "confirms; subjunctive or formal command"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "nombre",
+          "gloss": {
+            "fa": "نام",
+            "en": "name"
+          }
+        },
+        {
+          "surface": "en",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "las",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث جمع",
+            "en": "the, feminine plural"
+          }
+        },
+        {
+          "surface": "señales",
+          "gloss": {
+            "fa": "نشانه‌ها",
+            "en": "signs"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "este",
+          "gloss": {
+            "fa": "این، مذکر",
+            "en": "this, masculine"
+          }
+        },
+        {
+          "surface": "recorrido.",
+          "gloss": {
+            "fa": "مسیر",
+            "en": "route"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "sara",
+      "text": "¿El billete permite ese cambio o necesito otro?",
+      "translation": {
+        "fa": "بلیت این تعویض را اجازه می‌دهد یا دیگری لازم است؟",
+        "en": "Does the ticket allow that transfer, or do I need another?"
+      },
+      "tokens": [
+        {
+          "surface": "¿El",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "billete",
+          "gloss": {
+            "fa": "بلیت",
+            "en": "ticket"
+          }
+        },
+        {
+          "surface": "permite",
+          "gloss": {
+            "fa": "اجازه می‌دهد",
+            "en": "allows"
+          }
+        },
+        {
+          "surface": "ese",
+          "gloss": {
+            "fa": "آن، مذکر",
+            "en": "that, masculine"
+          }
+        },
+        {
+          "surface": "cambio",
+          "gloss": {
+            "fa": "تغییر",
+            "en": "change"
+          }
+        },
+        {
+          "surface": "o",
+          "gloss": {
+            "fa": "یا",
+            "en": "or"
+          }
+        },
+        {
+          "surface": "necesito",
+          "gloss": {
+            "fa": "نیاز دارم",
+            "en": "I need"
+          }
+        },
+        {
+          "surface": "otro?",
+          "gloss": {
+            "fa": "دیگر، مذکر",
+            "en": "other, masculine"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "officer",
+      "text": "Hay que revisar las condiciones de su billete, el tiempo permitido y si debe validar de nuevo; no todos los títulos son iguales.",
+      "translation": {
+        "fa": "شرایط بلیت و مهلت مجاز و نیاز به اعتبارسنجی دوباره باید بررسی شود؛ همهٔ بلیت‌ها یکسان نیستند.",
+        "en": "Check your ticket’s terms, allowed time and whether revalidation is needed; not all ticket products are the same."
+      },
+      "tokens": [
+        {
+          "surface": "Hay",
+          "gloss": {
+            "fa": "وجود دارد",
+            "en": "there is; there are"
+          }
+        },
+        {
+          "surface": "que",
+          "gloss": {
+            "fa": "که؛ پیوند یا ضمیر موصولی",
+            "en": "that; conjunction or relative pronoun"
+          }
+        },
+        {
+          "surface": "revisar",
+          "gloss": {
+            "fa": "بررسی‌کردن",
+            "en": "to check"
+          }
+        },
+        {
+          "surface": "las",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث جمع",
+            "en": "the, feminine plural"
+          }
+        },
+        {
+          "surface": "condiciones",
+          "gloss": {
+            "fa": "شرایط",
+            "en": "terms; conditions"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "su",
+          "gloss": {
+            "fa": "شما؛ ملکی رسمی",
+            "en": "your; formal"
+          }
+        },
+        {
+          "surface": "billete,",
+          "gloss": {
+            "fa": "بلیت",
+            "en": "ticket"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "tiempo",
+          "gloss": {
+            "fa": "مهلت؛ زمان مجاز تعویض",
+            "en": "time allowance; for transfer"
+          }
+        },
+        {
+          "surface": "permitido",
+          "gloss": {
+            "fa": "مجاز؛ مذکر",
+            "en": "permitted; masculine"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "si",
+          "gloss": {
+            "fa": "آیا؛ پرسش غیرمستقیم",
+            "en": "whether; indirect question"
+          }
+        },
+        {
+          "surface": "debe",
+          "gloss": {
+            "fa": "باید؛ در debe de: حتماً؛ حدس",
+            "en": "must; in debe de: must, deduction"
+          }
+        },
+        {
+          "surface": "validar",
+          "gloss": {
+            "fa": "اعتبارسنجی بلیت؛ ثبت استفاده",
+            "en": "to validate a ticket"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "nuevo;",
+          "gloss": {
+            "fa": "جدید، مذکر",
+            "en": "new, masculine"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "todos",
+          "gloss": {
+            "fa": "همه",
+            "en": "everyone; all"
+          }
+        },
+        {
+          "surface": "los",
+          "gloss": {
+            "fa": "حرف تعریف مذکر جمع",
+            "en": "the; masculine plural"
+          }
+        },
+        {
+          "surface": "títulos",
+          "gloss": {
+            "fa": "محصولات بلیت حمل‌ونقل",
+            "en": "transport ticket products"
+          }
+        },
+        {
+          "surface": "son",
+          "gloss": {
+            "fa": "هستند",
+            "en": "are"
+          }
+        },
+        {
+          "surface": "iguales.",
+          "gloss": {
+            "fa": "یکسان؛ جمع",
+            "en": "the same; plural"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "sara",
+      "text": "¿Cuánto podría tardar el trayecto completo?",
+      "translation": {
+        "fa": "کل مسیر ممکن است چقدر طول بکشد؟",
+        "en": "How long might the whole trip take?"
+      },
+      "tokens": [
+        {
+          "surface": "¿Cuánto",
+          "gloss": {
+            "fa": "چقدر",
+            "en": "how much; how long"
+          }
+        },
+        {
+          "surface": "podría",
+          "gloss": {
+            "fa": "می‌توانید؛ می‌تواند، مؤدبانه",
+            "en": "could you; could, polite"
+          }
+        },
+        {
+          "surface": "tardar",
+          "gloss": {
+            "fa": "طول‌کشیدن",
+            "en": "to take time"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "trayecto",
+          "gloss": {
+            "fa": "مسیر؛ سفر",
+            "en": "journey"
+          }
+        },
+        {
+          "surface": "completo?",
+          "gloss": {
+            "fa": "کامل",
+            "en": "whole; complete"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "officer",
+      "text": "Unos veinticinco minutos como orientación, incluido el cambio; la espera y las incidencias pueden modificarlo.",
+      "translation": {
+        "fa": "حدود بیست‌وپنج دقیقه به‌عنوان راهنما با تعویض؛ انتظار و اختلال ممکن است تغییرش دهند.",
+        "en": "About twenty-five minutes as a guide, including the transfer; waiting and disruptions can change it."
+      },
+      "tokens": [
+        {
+          "surface": "Unos",
+          "gloss": {
+            "fa": "حدود؛ با عدد مذکر",
+            "en": "about; with masculine number"
+          }
+        },
+        {
+          "surface": "veinticinco",
+          "gloss": {
+            "fa": "بیست‌وپنج",
+            "en": "twenty-five"
+          }
+        },
+        {
+          "surface": "minutos",
+          "gloss": {
+            "fa": "دقیقه‌ها؛ دقیقه",
+            "en": "minutes"
+          }
+        },
+        {
+          "surface": "como",
+          "gloss": {
+            "fa": "به‌عنوان",
+            "en": "as"
+          }
+        },
+        {
+          "surface": "orientación,",
+          "gloss": {
+            "fa": "راهنمایی",
+            "en": "guidance"
+          }
+        },
+        {
+          "surface": "incluido",
+          "gloss": {
+            "fa": "شامل؛ حساب‌شده",
+            "en": "included"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "cambio;",
+          "gloss": {
+            "fa": "تغییر",
+            "en": "change"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "espera",
+          "gloss": {
+            "fa": "انتظار؛ اسم",
+            "en": "waiting; noun"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "las",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث جمع",
+            "en": "the, feminine plural"
+          }
+        },
+        {
+          "surface": "incidencias",
+          "gloss": {
+            "fa": "اختلال‌ها",
+            "en": "disruptions"
+          }
+        },
+        {
+          "surface": "pueden",
+          "gloss": {
+            "fa": "می‌توانند",
+            "en": "they can"
+          }
+        },
+        {
+          "surface": "modificarlo.",
+          "gloss": {
+            "fa": "تغییردادن آن؛ مدت مسیر",
+            "en": "to change it; journey duration"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "speakerId": "sara",
+      "text": "Gracias, primero comprobaré el sentido y las condiciones del billete.",
+      "translation": {
+        "fa": "ممنون؛ اول جهت و شرایط بلیت را بررسی می‌کنم.",
+        "en": "Thank you; I will first check direction and ticket terms."
+      },
+      "tokens": [
+        {
+          "surface": "Gracias,",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        },
+        {
+          "surface": "primero",
+          "gloss": {
+            "fa": "اول؛ نخست",
+            "en": "first"
+          }
+        },
+        {
+          "surface": "comprobaré",
+          "gloss": {
+            "fa": "بررسی خواهم کرد",
+            "en": "I will check"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "sentido",
+          "gloss": {
+            "fa": "جهت حرکت خط",
+            "en": "line direction"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "las",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث جمع",
+            "en": "the, feminine plural"
+          }
+        },
+        {
+          "surface": "condiciones",
+          "gloss": {
+            "fa": "شرایط",
+            "en": "terms; conditions"
+          }
+        },
+        {
+          "surface": "del",
+          "gloss": {
+            "fa": "ازِ؛ ترکیب de و el",
+            "en": "of the; de + el"
+          }
+        },
+        {
+          "surface": "billete.",
+          "gloss": {
+            "fa": "بلیت",
+            "en": "ticket"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "speakerId": "officer",
+      "text": "Bien, aún no ha hecho el trayecto; si tiene dudas sobre accesibilidad o el andén, consulte al personal de la estación.",
+      "translation": {
+        "fa": "خوب؛ هنوز مسیر را نرفته‌اید؛ اگر دربارهٔ دسترس‌پذیری یا سکو ابهام دارید از کارکنان ایستگاه بپرسید.",
+        "en": "Good; you have not made the trip yet; ask station staff about accessibility or platform questions."
+      },
+      "tokens": [
+        {
+          "surface": "Bien,",
+          "gloss": {
+            "fa": "خوب",
+            "en": "well"
+          }
+        },
+        {
+          "surface": "aún",
+          "gloss": {
+            "fa": "هنوز",
+            "en": "still"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "ha",
+          "gloss": {
+            "fa": "فعل کمکی گذشتهٔ نقلی سوم‌شخص مفرد",
+            "en": "has; third-person perfect auxiliary"
+          }
+        },
+        {
+          "surface": "hecho",
+          "gloss": {
+            "fa": "کرده؛ یا در dar por hecho: قطعی فرض‌کردن",
+            "en": "done; or in dar por hecho: assumed"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "trayecto;",
+          "gloss": {
+            "fa": "مسیر؛ سفر",
+            "en": "journey"
+          }
+        },
+        {
+          "surface": "si",
+          "gloss": {
+            "fa": "اگر",
+            "en": "if"
+          }
+        },
+        {
+          "surface": "tiene",
+          "gloss": {
+            "fa": "دارید؛ دارد",
+            "en": "you have, formal; has"
+          }
+        },
+        {
+          "surface": "dudas",
+          "gloss": {
+            "fa": "تردیدها",
+            "en": "doubts"
+          }
+        },
+        {
+          "surface": "sobre",
+          "gloss": {
+            "fa": "دربارهٔ",
+            "en": "about"
+          }
+        },
+        {
+          "surface": "accesibilidad",
+          "gloss": {
+            "fa": "دسترس‌پذیری",
+            "en": "accessibility"
+          }
+        },
+        {
+          "surface": "o",
+          "gloss": {
+            "fa": "یا",
+            "en": "or"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "andén,",
+          "gloss": {
+            "fa": "سکوی ایستگاه",
+            "en": "platform"
+          }
+        },
+        {
+          "surface": "consulte",
+          "gloss": {
+            "fa": "مشورت کنید؛ امر رسمی",
+            "en": "consult; formal command"
+          }
+        },
+        {
+          "surface": "al",
+          "gloss": {
+            "fa": "به؛ ترکیب a و el",
+            "en": "to the; a + el"
+          }
+        },
+        {
+          "surface": "personal",
+          "gloss": {
+            "fa": "کارکنان",
+            "en": "staff"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "estación.",
+          "gloss": {
+            "fa": "ایستگاه",
+            "en": "station"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "necesito",
+        "pronunciation": {
+          "faReading": "نِسِسیتُ",
+          "ipa": "/nˌesesˈito/"
+        },
+        "meaning": {
+          "fa": "نیاز دارم",
+          "en": "I need"
+        },
+        "example": {
+          "text": "Necesito llegar a la universidad, ¿qué líneas debo tomar desde aquí?",
+          "translation": {
+            "fa": "باید به دانشگاه برسم؛ از اینجا چه خط‌هایی بگیرم؟",
+            "en": "I need to reach the university; which lines should I take from here?"
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "llegar",
+        "pronunciation": {
+          "faReading": "یِگار",
+          "ipa": "/ʝeɡˈaɾ/"
+        },
+        "meaning": {
+          "fa": "رسیدن",
+          "en": "to arrive"
+        },
+        "example": {
+          "text": "Necesito llegar a la universidad, ¿qué líneas debo tomar desde aquí?",
+          "translation": {
+            "fa": "باید به دانشگاه برسم؛ از اینجا چه خط‌هایی بگیرم؟",
+            "en": "I need to reach the university; which lines should I take from here?"
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "a",
+        "pronunciation": {
+          "faReading": "اَ",
+          "ipa": "/ˈa/"
+        },
+        "meaning": {
+          "fa": "به؛ نشانگر مفعول شخصی",
+          "en": "to; personal-object marker"
+        },
+        "example": {
+          "text": "Necesito llegar a la universidad, ¿qué líneas debo tomar desde aquí?",
+          "translation": {
+            "fa": "باید به دانشگاه برسم؛ از اینجا چه خط‌هایی بگیرم؟",
+            "en": "I need to reach the university; which lines should I take from here?"
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "la",
+        "pronunciation": {
+          "faReading": "لا",
+          "ipa": "/lˈa/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مؤنث مفرد",
+          "en": "the, feminine singular"
+        },
+        "example": {
+          "text": "Necesito llegar a la universidad, ¿qué líneas debo tomar desde aquí?",
+          "translation": {
+            "fa": "باید به دانشگاه برسم؛ از اینجا چه خط‌هایی بگیرم؟",
+            "en": "I need to reach the university; which lines should I take from here?"
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "universidad",
+        "pronunciation": {
+          "faReading": "اونیبِرسیداد",
+          "ipa": "/ˌunibˌeɾsidˈad/"
+        },
+        "meaning": {
+          "fa": "دانشگاه",
+          "en": "university"
+        },
+        "example": {
+          "text": "Necesito llegar a la universidad, ¿qué líneas debo tomar desde aquí?",
+          "translation": {
+            "fa": "باید به دانشگاه برسم؛ از اینجا چه خط‌هایی بگیرم؟",
+            "en": "I need to reach the university; which lines should I take from here?"
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "qué",
+        "pronunciation": {
+          "faReading": "کِ",
+          "ipa": "/kˈe/"
+        },
+        "meaning": {
+          "fa": "چه",
+          "en": "what"
+        },
+        "example": {
+          "text": "Necesito llegar a la universidad, ¿qué líneas debo tomar desde aquí?",
+          "translation": {
+            "fa": "باید به دانشگاه برسم؛ از اینجا چه خط‌هایی بگیرم؟",
+            "en": "I need to reach the university; which lines should I take from here?"
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "líneas",
+        "pronunciation": {
+          "faReading": "لینِاس",
+          "ipa": "/lˈineas/"
+        },
+        "meaning": {
+          "fa": "خط‌ها",
+          "en": "lines"
+        },
+        "example": {
+          "text": "Necesito llegar a la universidad, ¿qué líneas debo tomar desde aquí?",
+          "translation": {
+            "fa": "باید به دانشگاه برسم؛ از اینجا چه خط‌هایی بگیرم؟",
+            "en": "I need to reach the university; which lines should I take from here?"
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "debo",
+        "pronunciation": {
+          "faReading": "دِبُ",
+          "ipa": "/dˈebo/"
+        },
+        "meaning": {
+          "fa": "باید؛ اول‌شخص",
+          "en": "I must"
+        },
+        "example": {
+          "text": "Necesito llegar a la universidad, ¿qué líneas debo tomar desde aquí?",
+          "translation": {
+            "fa": "باید به دانشگاه برسم؛ از اینجا چه خط‌هایی بگیرم؟",
+            "en": "I need to reach the university; which lines should I take from here?"
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "tomar",
+        "pronunciation": {
+          "faReading": "تُمار",
+          "ipa": "/tomˈaɾ/"
+        },
+        "meaning": {
+          "fa": "گرفتن؛ سوار خط شدن",
+          "en": "to take; to take a line"
+        },
+        "example": {
+          "text": "Necesito llegar a la universidad, ¿qué líneas debo tomar desde aquí?",
+          "translation": {
+            "fa": "باید به دانشگاه برسم؛ از اینجا چه خط‌هایی بگیرم؟",
+            "en": "I need to reach the university; which lines should I take from here?"
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "desde",
+        "pronunciation": {
+          "faReading": "دِسدِ",
+          "ipa": "/dˈesde/"
+        },
+        "meaning": {
+          "fa": "از؛ از زمان",
+          "en": "since; from"
+        },
+        "example": {
+          "text": "Necesito llegar a la universidad, ¿qué líneas debo tomar desde aquí?",
+          "translation": {
+            "fa": "باید به دانشگاه برسم؛ از اینجا چه خط‌هایی بگیرم؟",
+            "en": "I need to reach the university; which lines should I take from here?"
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "aquí",
+        "pronunciation": {
+          "faReading": "اَکی",
+          "ipa": "/akˈi/"
+        },
+        "meaning": {
+          "fa": "اینجا",
+          "en": "here"
+        },
+        "example": {
+          "text": "Necesito llegar a la universidad, ¿qué líneas debo tomar desde aquí?",
+          "translation": {
+            "fa": "باید به دانشگاه برسم؛ از اینجا چه خط‌هایی بگیرم؟",
+            "en": "I need to reach the university; which lines should I take from here?"
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "en",
+        "pronunciation": {
+          "faReading": "اِن",
+          "ipa": "/ˈen/"
+        },
+        "meaning": {
+          "fa": "در",
+          "en": "in"
+        },
+        "example": {
+          "text": "En este ejemplo, tome la línea roja tres paradas y cambie a la verde.",
+          "translation": {
+            "fa": "در این مثال سه ایستگاه خط قرمز را بروید و به سبز تغییر دهید.",
+            "en": "In this example, take the red line for three stops and change to green."
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "este",
+        "pronunciation": {
+          "faReading": "اِستِ",
+          "ipa": "/ˈeste/"
+        },
+        "meaning": {
+          "fa": "این، مذکر",
+          "en": "this, masculine"
+        },
+        "example": {
+          "text": "En este ejemplo, tome la línea roja tres paradas y cambie a la verde.",
+          "translation": {
+            "fa": "در این مثال سه ایستگاه خط قرمز را بروید و به سبز تغییر دهید.",
+            "en": "In this example, take the red line for three stops and change to green."
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "ejemplo",
+        "pronunciation": {
+          "faReading": "اِخِمپلُ",
+          "ipa": "/exˈemplo/"
+        },
+        "meaning": {
+          "fa": "مثال",
+          "en": "example"
+        },
+        "example": {
+          "text": "En este ejemplo, tome la línea roja tres paradas y cambie a la verde.",
+          "translation": {
+            "fa": "در این مثال سه ایستگاه خط قرمز را بروید و به سبز تغییر دهید.",
+            "en": "In this example, take the red line for three stops and change to green."
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "tome",
+        "pronunciation": {
+          "faReading": "تُمِ",
+          "ipa": "/tˈome/"
+        },
+        "meaning": {
+          "fa": "بگیرید؛ امر رسمی",
+          "en": "take; formal command"
+        },
+        "example": {
+          "text": "En este ejemplo, tome la línea roja tres paradas y cambie a la verde.",
+          "translation": {
+            "fa": "در این مثال سه ایستگاه خط قرمز را بروید و به سبز تغییر دهید.",
+            "en": "In this example, take the red line for three stops and change to green."
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "línea",
+        "pronunciation": {
+          "faReading": "لینِا",
+          "ipa": "/lˈinea/"
+        },
+        "meaning": {
+          "fa": "خط حمل‌ونقل",
+          "en": "transport line"
+        },
+        "example": {
+          "text": "En este ejemplo, tome la línea roja tres paradas y cambie a la verde.",
+          "translation": {
+            "fa": "در این مثال سه ایستگاه خط قرمز را بروید و به سبز تغییر دهید.",
+            "en": "In this example, take the red line for three stops and change to green."
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "roja",
+        "pronunciation": {
+          "faReading": "رُخا",
+          "ipa": "/rˈoxa/"
+        },
+        "meaning": {
+          "fa": "قرمز؛ مؤنث",
+          "en": "red; feminine"
+        },
+        "example": {
+          "text": "En este ejemplo, tome la línea roja tres paradas y cambie a la verde.",
+          "translation": {
+            "fa": "در این مثال سه ایستگاه خط قرمز را بروید و به سبز تغییر دهید.",
+            "en": "In this example, take the red line for three stops and change to green."
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "tres",
+        "pronunciation": {
+          "faReading": "ترِس",
+          "ipa": "/tɾˈes/"
+        },
+        "meaning": {
+          "fa": "سه",
+          "en": "three"
+        },
+        "example": {
+          "text": "En este ejemplo, tome la línea roja tres paradas y cambie a la verde.",
+          "translation": {
+            "fa": "در این مثال سه ایستگاه خط قرمز را بروید و به سبز تغییر دهید.",
+            "en": "In this example, take the red line for three stops and change to green."
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "paradas",
+        "pronunciation": {
+          "faReading": "پاراداس",
+          "ipa": "/paɾˈadas/"
+        },
+        "meaning": {
+          "fa": "ایستگاه‌ها",
+          "en": "stops"
+        },
+        "example": {
+          "text": "En este ejemplo, tome la línea roja tres paradas y cambie a la verde.",
+          "translation": {
+            "fa": "در این مثال سه ایستگاه خط قرمز را بروید و به سبز تغییر دهید.",
+            "en": "In this example, take the red line for three stops and change to green."
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "y",
+        "pronunciation": {
+          "faReading": "ای",
+          "ipa": "/ˈi/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "and"
+        },
+        "example": {
+          "text": "En este ejemplo, tome la línea roja tres paradas y cambie a la verde.",
+          "translation": {
+            "fa": "در این مثال سه ایستگاه خط قرمز را بروید و به سبز تغییر دهید.",
+            "en": "In this example, take the red line for three stops and change to green."
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "cambie",
+        "pronunciation": {
+          "faReading": "کامبیِ",
+          "ipa": "/kˈambje/"
+        },
+        "meaning": {
+          "fa": "تعویض کنید؛ امر رسمی",
+          "en": "change; formal command"
+        },
+        "example": {
+          "text": "En este ejemplo, tome la línea roja tres paradas y cambie a la verde.",
+          "translation": {
+            "fa": "در این مثال سه ایستگاه خط قرمز را بروید و به سبز تغییر دهید.",
+            "en": "In this example, take the red line for three stops and change to green."
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "verde",
+        "pronunciation": {
+          "faReading": "بِردِ",
+          "ipa": "/bˈeɾde/"
+        },
+        "meaning": {
+          "fa": "سبز",
+          "en": "green"
+        },
+        "example": {
+          "text": "En este ejemplo, tome la línea roja tres paradas y cambie a la verde.",
+          "translation": {
+            "fa": "در این مثال سه ایستگاه خط قرمز را بروید و به سبز تغییر دهید.",
+            "en": "In this example, take the red line for three stops and change to green."
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "dónde",
+        "pronunciation": {
+          "faReading": "دُندِ",
+          "ipa": "/dˈonde/"
+        },
+        "meaning": {
+          "fa": "کجا",
+          "en": "where"
+        },
+        "example": {
+          "text": "¿Dónde está la conexión y debo cambiar de andén?",
+          "translation": {
+            "fa": "اتصال کجاست و باید سکو عوض کنم؟",
+            "en": "Where is the connection, and must I change platforms?"
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "está",
+        "pronunciation": {
+          "faReading": "اِستا",
+          "ipa": "/estˈa/"
+        },
+        "meaning": {
+          "fa": "هست؛ قرار دارد",
+          "en": "is; is located"
+        },
+        "example": {
+          "text": "¿Dónde está la conexión y debo cambiar de andén?",
+          "translation": {
+            "fa": "اتصال کجاست و باید سکو عوض کنم؟",
+            "en": "Where is the connection, and must I change platforms?"
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "conexión",
+        "pronunciation": {
+          "faReading": "کُنِکسیُن",
+          "ipa": "/kˌoneksjˈon/"
+        },
+        "meaning": {
+          "fa": "اتصال",
+          "en": "connection"
+        },
+        "example": {
+          "text": "¿Dónde está la conexión y debo cambiar de andén?",
+          "translation": {
+            "fa": "اتصال کجاست و باید سکو عوض کنم؟",
+            "en": "Where is the connection, and must I change platforms?"
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "cambiar",
+        "pronunciation": {
+          "faReading": "کامبیار",
+          "ipa": "/kambjˈaɾ/"
+        },
+        "meaning": {
+          "fa": "تغییردادن",
+          "en": "to change"
+        },
+        "example": {
+          "text": "¿Dónde está la conexión y debo cambiar de andén?",
+          "translation": {
+            "fa": "اتصال کجاست و باید سکو عوض کنم؟",
+            "en": "Where is the connection, and must I change platforms?"
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "de",
+        "pronunciation": {
+          "faReading": "دِ",
+          "ipa": "/dˈe/"
+        },
+        "meaning": {
+          "fa": "از؛ متعلق به",
+          "en": "from; of"
+        },
+        "example": {
+          "text": "¿Dónde está la conexión y debo cambiar de andén?",
+          "translation": {
+            "fa": "اتصال کجاست و باید سکو عوض کنم؟",
+            "en": "Where is the connection, and must I change platforms?"
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "andén",
+        "pronunciation": {
+          "faReading": "اَندِن",
+          "ipa": "/andˈen/"
+        },
+        "meaning": {
+          "fa": "سکوی ایستگاه",
+          "en": "platform"
+        },
+        "example": {
+          "text": "¿Dónde está la conexión y debo cambiar de andén?",
+          "translation": {
+            "fa": "اتصال کجاست و باید سکو عوض کنم؟",
+            "en": "Where is the connection, and must I change platforms?"
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "siga",
+        "pronunciation": {
+          "faReading": "سیگا",
+          "ipa": "/sˈiɡa/"
+        },
+        "meaning": {
+          "fa": "رعایت کنید؛ امر رسمی seguir",
+          "en": "follow; formal command"
+        },
+        "example": {
+          "text": "Siga las señales de correspondencia; compruebe el andén y el sentido de la línea verde, no suponga que es el mismo andén.",
+          "translation": {
+            "fa": "تابلوهای تعویض خط را دنبال کنید؛ سکو و جهت خط سبز را بررسی کنید، فرض نکنید همان سکوست.",
+            "en": "Follow transfer signs; check the platform and direction for green, not assuming it is the same platform."
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "las",
+        "pronunciation": {
+          "faReading": "لاس",
+          "ipa": "/lˈas/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مؤنث جمع",
+          "en": "the, feminine plural"
+        },
+        "example": {
+          "text": "Siga las señales de correspondencia; compruebe el andén y el sentido de la línea verde, no suponga que es el mismo andén.",
+          "translation": {
+            "fa": "تابلوهای تعویض خط را دنبال کنید؛ سکو و جهت خط سبز را بررسی کنید، فرض نکنید همان سکوست.",
+            "en": "Follow transfer signs; check the platform and direction for green, not assuming it is the same platform."
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "señales",
+        "pronunciation": {
+          "faReading": "سِنیالِس",
+          "ipa": "/seɲˈales/"
+        },
+        "meaning": {
+          "fa": "نشانه‌ها",
+          "en": "signs"
+        },
+        "example": {
+          "text": "Siga las señales de correspondencia; compruebe el andén y el sentido de la línea verde, no suponga que es el mismo andén.",
+          "translation": {
+            "fa": "تابلوهای تعویض خط را دنبال کنید؛ سکو و جهت خط سبز را بررسی کنید، فرض نکنید همان سکوست.",
+            "en": "Follow transfer signs; check the platform and direction for green, not assuming it is the same platform."
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "correspondencia",
+        "pronunciation": {
+          "faReading": "کُرِسپُندِنسیا",
+          "ipa": "/kˌorespondˈensja/"
+        },
+        "meaning": {
+          "fa": "تعویض خط؛ ارتباط خطوط",
+          "en": "transfer; connection"
+        },
+        "example": {
+          "text": "Siga las señales de correspondencia; compruebe el andén y el sentido de la línea verde, no suponga que es el mismo andén.",
+          "translation": {
+            "fa": "تابلوهای تعویض خط را دنبال کنید؛ سکو و جهت خط سبز را بررسی کنید، فرض نکنید همان سکوست.",
+            "en": "Follow transfer signs; check the platform and direction for green, not assuming it is the same platform."
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "compruebe",
+        "pronunciation": {
+          "faReading": "کُمپروِبِ",
+          "ipa": "/kˌompɾuˈebe/"
+        },
+        "meaning": {
+          "fa": "بررسی کنید؛ امر رسمی",
+          "en": "check; formal command"
+        },
+        "example": {
+          "text": "Siga las señales de correspondencia; compruebe el andén y el sentido de la línea verde, no suponga que es el mismo andén.",
+          "translation": {
+            "fa": "تابلوهای تعویض خط را دنبال کنید؛ سکو و جهت خط سبز را بررسی کنید، فرض نکنید همان سکوست.",
+            "en": "Follow transfer signs; check the platform and direction for green, not assuming it is the same platform."
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "el",
+        "pronunciation": {
+          "faReading": "اِل",
+          "ipa": "/ˈel/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مذکر مفرد",
+          "en": "the, masculine singular"
+        },
+        "example": {
+          "text": "Siga las señales de correspondencia; compruebe el andén y el sentido de la línea verde, no suponga que es el mismo andén.",
+          "translation": {
+            "fa": "تابلوهای تعویض خط را دنبال کنید؛ سکو و جهت خط سبز را بررسی کنید، فرض نکنید همان سکوست.",
+            "en": "Follow transfer signs; check the platform and direction for green, not assuming it is the same platform."
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "sentido",
+        "pronunciation": {
+          "faReading": "سِنتیدُ",
+          "ipa": "/sentˈido/"
+        },
+        "meaning": {
+          "fa": "جهت",
+          "en": "direction"
+        },
+        "example": {
+          "text": "Siga las señales de correspondencia; compruebe el andén y el sentido de la línea verde, no suponga que es el mismo andén.",
+          "translation": {
+            "fa": "تابلوهای تعویض خط را دنبال کنید؛ سکو و جهت خط سبز را بررسی کنید، فرض نکنید همان سکوست.",
+            "en": "Follow transfer signs; check the platform and direction for green, not assuming it is the same platform."
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "no",
+        "pronunciation": {
+          "faReading": "نُ",
+          "ipa": "/nˈo/"
+        },
+        "meaning": {
+          "fa": "نه؛ منفی‌ساز",
+          "en": "no; not"
+        },
+        "example": {
+          "text": "Siga las señales de correspondencia; compruebe el andén y el sentido de la línea verde, no suponga que es el mismo andén.",
+          "translation": {
+            "fa": "تابلوهای تعویض خط را دنبال کنید؛ سکو و جهت خط سبز را بررسی کنید، فرض نکنید همان سکوست.",
+            "en": "Follow transfer signs; check the platform and direction for green, not assuming it is the same platform."
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "suponga",
+        "pronunciation": {
+          "faReading": "سوپُنگا",
+          "ipa": "/supˈoŋɡa/"
+        },
+        "meaning": {
+          "fa": "فرض کنید؛ التزامی رسمی در نهی",
+          "en": "assume; formal subjunctive in prohibition"
+        },
+        "example": {
+          "text": "Siga las señales de correspondencia; compruebe el andén y el sentido de la línea verde, no suponga que es el mismo andén.",
+          "translation": {
+            "fa": "تابلوهای تعویض خط را دنبال کنید؛ سکو و جهت خط سبز را بررسی کنید، فرض نکنید همان سکوست.",
+            "en": "Follow transfer signs; check the platform and direction for green, not assuming it is the same platform."
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "que",
+        "pronunciation": {
+          "faReading": "کِ",
+          "ipa": "/kˈe/"
+        },
+        "meaning": {
+          "fa": "که؛ پیوند یا ضمیر موصولی",
+          "en": "that; conjunction or relative pronoun"
+        },
+        "example": {
+          "text": "Siga las señales de correspondencia; compruebe el andén y el sentido de la línea verde, no suponga que es el mismo andén.",
+          "translation": {
+            "fa": "تابلوهای تعویض خط را دنبال کنید؛ سکو و جهت خط سبز را بررسی کنید، فرض نکنید همان سکوست.",
+            "en": "Follow transfer signs; check the platform and direction for green, not assuming it is the same platform."
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "es",
+        "pronunciation": {
+          "faReading": "اِس",
+          "ipa": "/ˈes/"
+        },
+        "meaning": {
+          "fa": "است",
+          "en": "is"
+        },
+        "example": {
+          "text": "Siga las señales de correspondencia; compruebe el andén y el sentido de la línea verde, no suponga que es el mismo andén.",
+          "translation": {
+            "fa": "تابلوهای تعویض خط را دنبال کنید؛ سکو و جهت خط سبز را بررسی کنید، فرض نکنید همان سکوست.",
+            "en": "Follow transfer signs; check the platform and direction for green, not assuming it is the same platform."
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "mismo",
+        "pronunciation": {
+          "faReading": "میسمُ",
+          "ipa": "/mˈismo/"
+        },
+        "meaning": {
+          "fa": "همین؛ خود",
+          "en": "same; very"
+        },
+        "example": {
+          "text": "Siga las señales de correspondencia; compruebe el andén y el sentido de la línea verde, no suponga que es el mismo andén.",
+          "translation": {
+            "fa": "تابلوهای تعویض خط را دنبال کنید؛ سکو و جهت خط سبز را بررسی کنید، فرض نکنید همان سکوست.",
+            "en": "Follow transfer signs; check the platform and direction for green, not assuming it is the same platform."
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "cuántas",
+        "pronunciation": {
+          "faReading": "کوانتاس",
+          "ipa": "/kwˈantas/"
+        },
+        "meaning": {
+          "fa": "چند؛ مؤنث جمع پرسشی",
+          "en": "how many, feminine"
+        },
+        "example": {
+          "text": "¿Cuántas paradas recorro en la línea verde?",
+          "translation": {
+            "fa": "در خط سبز چند ایستگاه می‌روم؟",
+            "en": "How many stops do I travel on green?"
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "recorro",
+        "pronunciation": {
+          "faReading": "رِکُرُ",
+          "ipa": "/rekˈoro/"
+        },
+        "meaning": {
+          "fa": "طی می‌کنم",
+          "en": "I travel"
+        },
+        "example": {
+          "text": "¿Cuántas paradas recorro en la línea verde?",
+          "translation": {
+            "fa": "در خط سبز چند ایستگاه می‌روم؟",
+            "en": "How many stops do I travel on green?"
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "cuatro",
+        "pronunciation": {
+          "faReading": "کواترُ",
+          "ipa": "/kwˈatɾo/"
+        },
+        "meaning": {
+          "fa": "چهار",
+          "en": "four"
+        },
+        "example": {
+          "text": "Cuatro, y después baja en Universidad; confirme el nombre en las señales de este recorrido.",
+          "translation": {
+            "fa": "چهار؛ بعد در دانشگاه پیاده می‌شوید؛ نام را روی تابلوهای همین مسیر تأیید کنید.",
+            "en": "Four, then get off at Universidad; confirm the name on this route’s signs."
+          }
+        }
+      },
+      {
+        "id": "w044",
+        "text": "después",
+        "pronunciation": {
+          "faReading": "دِسپوِس",
+          "ipa": "/despwˈes/"
+        },
+        "meaning": {
+          "fa": "پس از",
+          "en": "after"
+        },
+        "example": {
+          "text": "Cuatro, y después baja en Universidad; confirme el nombre en las señales de este recorrido.",
+          "translation": {
+            "fa": "چهار؛ بعد در دانشگاه پیاده می‌شوید؛ نام را روی تابلوهای همین مسیر تأیید کنید.",
+            "en": "Four, then get off at Universidad; confirm the name on this route’s signs."
+          }
+        }
+      },
+      {
+        "id": "w045",
+        "text": "baja",
+        "pronunciation": {
+          "faReading": "باخا",
+          "ipa": "/bˈaxa/"
+        },
+        "meaning": {
+          "fa": "پیاده می‌شوید؛ رسمی",
+          "en": "you get off; formal"
+        },
+        "example": {
+          "text": "Cuatro, y después baja en Universidad; confirme el nombre en las señales de este recorrido.",
+          "translation": {
+            "fa": "چهار؛ بعد در دانشگاه پیاده می‌شوید؛ نام را روی تابلوهای همین مسیر تأیید کنید.",
+            "en": "Four, then get off at Universidad; confirm the name on this route’s signs."
+          }
+        }
+      },
+      {
+        "id": "w046",
+        "text": "confirme",
+        "pronunciation": {
+          "faReading": "کُنفیرمِ",
+          "ipa": "/konfˈiɾme/"
+        },
+        "meaning": {
+          "fa": "تأیید کند یا کنید؛ التزامی یا امر رسمی",
+          "en": "confirms; subjunctive or formal command"
+        },
+        "example": {
+          "text": "Cuatro, y después baja en Universidad; confirme el nombre en las señales de este recorrido.",
+          "translation": {
+            "fa": "چهار؛ بعد در دانشگاه پیاده می‌شوید؛ نام را روی تابلوهای همین مسیر تأیید کنید.",
+            "en": "Four, then get off at Universidad; confirm the name on this route’s signs."
+          }
+        }
+      },
+      {
+        "id": "w047",
+        "text": "nombre",
+        "pronunciation": {
+          "faReading": "نُمبرِ",
+          "ipa": "/nˈombɾe/"
+        },
+        "meaning": {
+          "fa": "نام",
+          "en": "name"
+        },
+        "example": {
+          "text": "Cuatro, y después baja en Universidad; confirme el nombre en las señales de este recorrido.",
+          "translation": {
+            "fa": "چهار؛ بعد در دانشگاه پیاده می‌شوید؛ نام را روی تابلوهای همین مسیر تأیید کنید.",
+            "en": "Four, then get off at Universidad; confirm the name on this route’s signs."
+          }
+        }
+      },
+      {
+        "id": "w048",
+        "text": "recorrido",
+        "pronunciation": {
+          "faReading": "رِکُریدُ",
+          "ipa": "/rˌekorˈido/"
+        },
+        "meaning": {
+          "fa": "مسیر",
+          "en": "route"
+        },
+        "example": {
+          "text": "Cuatro, y después baja en Universidad; confirme el nombre en las señales de este recorrido.",
+          "translation": {
+            "fa": "چهار؛ بعد در دانشگاه پیاده می‌شوید؛ نام را روی تابلوهای همین مسیر تأیید کنید.",
+            "en": "Four, then get off at Universidad; confirm the name on this route’s signs."
+          }
+        }
+      },
+      {
+        "id": "w049",
+        "text": "billete",
+        "pronunciation": {
+          "faReading": "بیییِتِ",
+          "ipa": "/bijjˈete/"
+        },
+        "meaning": {
+          "fa": "بلیت",
+          "en": "ticket"
+        },
+        "example": {
+          "text": "¿El billete permite ese cambio o necesito otro?",
+          "translation": {
+            "fa": "بلیت این تعویض را اجازه می‌دهد یا دیگری لازم است؟",
+            "en": "Does the ticket allow that transfer, or do I need another?"
+          }
+        }
+      },
+      {
+        "id": "w050",
+        "text": "permite",
+        "pronunciation": {
+          "faReading": "پِرمیتِ",
+          "ipa": "/peɾmˈite/"
+        },
+        "meaning": {
+          "fa": "اجازه می‌دهد",
+          "en": "allows"
+        },
+        "example": {
+          "text": "¿El billete permite ese cambio o necesito otro?",
+          "translation": {
+            "fa": "بلیت این تعویض را اجازه می‌دهد یا دیگری لازم است؟",
+            "en": "Does the ticket allow that transfer, or do I need another?"
+          }
+        }
+      },
+      {
+        "id": "w051",
+        "text": "ese",
+        "pronunciation": {
+          "faReading": "اِسِ",
+          "ipa": "/ˈese/"
+        },
+        "meaning": {
+          "fa": "آن، مذکر",
+          "en": "that, masculine"
+        },
+        "example": {
+          "text": "¿El billete permite ese cambio o necesito otro?",
+          "translation": {
+            "fa": "بلیت این تعویض را اجازه می‌دهد یا دیگری لازم است؟",
+            "en": "Does the ticket allow that transfer, or do I need another?"
+          }
+        }
+      },
+      {
+        "id": "w052",
+        "text": "cambio",
+        "pronunciation": {
+          "faReading": "کامبیُ",
+          "ipa": "/kˈambjo/"
+        },
+        "meaning": {
+          "fa": "تغییر",
+          "en": "change"
+        },
+        "example": {
+          "text": "¿El billete permite ese cambio o necesito otro?",
+          "translation": {
+            "fa": "بلیت این تعویض را اجازه می‌دهد یا دیگری لازم است؟",
+            "en": "Does the ticket allow that transfer, or do I need another?"
+          }
+        }
+      },
+      {
+        "id": "w053",
+        "text": "o",
+        "pronunciation": {
+          "faReading": "اُ",
+          "ipa": "/ˈo/"
+        },
+        "meaning": {
+          "fa": "یا",
+          "en": "or"
+        },
+        "example": {
+          "text": "¿El billete permite ese cambio o necesito otro?",
+          "translation": {
+            "fa": "بلیت این تعویض را اجازه می‌دهد یا دیگری لازم است؟",
+            "en": "Does the ticket allow that transfer, or do I need another?"
+          }
+        }
+      },
+      {
+        "id": "w054",
+        "text": "otro",
+        "pronunciation": {
+          "faReading": "اُترُ",
+          "ipa": "/ˈotɾo/"
+        },
+        "meaning": {
+          "fa": "دیگر، مذکر",
+          "en": "other, masculine"
+        },
+        "example": {
+          "text": "¿El billete permite ese cambio o necesito otro?",
+          "translation": {
+            "fa": "بلیت این تعویض را اجازه می‌دهد یا دیگری لازم است؟",
+            "en": "Does the ticket allow that transfer, or do I need another?"
+          }
+        }
+      },
+      {
+        "id": "w055",
+        "text": "hay",
+        "pronunciation": {
+          "faReading": "اَی",
+          "ipa": "/ˈai/"
+        },
+        "meaning": {
+          "fa": "وجود دارد",
+          "en": "there is; there are"
+        },
+        "example": {
+          "text": "Hay que revisar las condiciones de su billete, el tiempo permitido y si debe validar de nuevo; no todos los títulos son iguales.",
+          "translation": {
+            "fa": "شرایط بلیت و مهلت مجاز و نیاز به اعتبارسنجی دوباره باید بررسی شود؛ همهٔ بلیت‌ها یکسان نیستند.",
+            "en": "Check your ticket’s terms, allowed time and whether revalidation is needed; not all ticket products are the same."
+          }
+        }
+      },
+      {
+        "id": "w056",
+        "text": "revisar",
+        "pronunciation": {
+          "faReading": "رِبیسار",
+          "ipa": "/rˌebisˈaɾ/"
+        },
+        "meaning": {
+          "fa": "بررسی‌کردن",
+          "en": "to check"
+        },
+        "example": {
+          "text": "Hay que revisar las condiciones de su billete, el tiempo permitido y si debe validar de nuevo; no todos los títulos son iguales.",
+          "translation": {
+            "fa": "شرایط بلیت و مهلت مجاز و نیاز به اعتبارسنجی دوباره باید بررسی شود؛ همهٔ بلیت‌ها یکسان نیستند.",
+            "en": "Check your ticket’s terms, allowed time and whether revalidation is needed; not all ticket products are the same."
+          }
+        }
+      },
+      {
+        "id": "w057",
+        "text": "condiciones",
+        "pronunciation": {
+          "faReading": "کُندیسیُنِس",
+          "ipa": "/kˌondisjˈones/"
+        },
+        "meaning": {
+          "fa": "شرایط",
+          "en": "terms; conditions"
+        },
+        "example": {
+          "text": "Hay que revisar las condiciones de su billete, el tiempo permitido y si debe validar de nuevo; no todos los títulos son iguales.",
+          "translation": {
+            "fa": "شرایط بلیت و مهلت مجاز و نیاز به اعتبارسنجی دوباره باید بررسی شود؛ همهٔ بلیت‌ها یکسان نیستند.",
+            "en": "Check your ticket’s terms, allowed time and whether revalidation is needed; not all ticket products are the same."
+          }
+        }
+      },
+      {
+        "id": "w058",
+        "text": "su",
+        "pronunciation": {
+          "faReading": "سو",
+          "ipa": "/sˈu/"
+        },
+        "meaning": {
+          "fa": "شما؛ ملکی رسمی",
+          "en": "your; formal"
+        },
+        "example": {
+          "text": "Hay que revisar las condiciones de su billete, el tiempo permitido y si debe validar de nuevo; no todos los títulos son iguales.",
+          "translation": {
+            "fa": "شرایط بلیت و مهلت مجاز و نیاز به اعتبارسنجی دوباره باید بررسی شود؛ همهٔ بلیت‌ها یکسان نیستند.",
+            "en": "Check your ticket’s terms, allowed time and whether revalidation is needed; not all ticket products are the same."
+          }
+        }
+      },
+      {
+        "id": "w059",
+        "text": "tiempo",
+        "pronunciation": {
+          "faReading": "تیِمپُ",
+          "ipa": "/tjˈempo/"
+        },
+        "meaning": {
+          "fa": "مهلت؛ زمان مجاز تعویض",
+          "en": "time allowance; for transfer"
+        },
+        "example": {
+          "text": "Hay que revisar las condiciones de su billete, el tiempo permitido y si debe validar de nuevo; no todos los títulos son iguales.",
+          "translation": {
+            "fa": "شرایط بلیت و مهلت مجاز و نیاز به اعتبارسنجی دوباره باید بررسی شود؛ همهٔ بلیت‌ها یکسان نیستند.",
+            "en": "Check your ticket’s terms, allowed time and whether revalidation is needed; not all ticket products are the same."
+          }
+        }
+      },
+      {
+        "id": "w060",
+        "text": "permitido",
+        "pronunciation": {
+          "faReading": "پِرمیتیدُ",
+          "ipa": "/pˌeɾmitˈido/"
+        },
+        "meaning": {
+          "fa": "مجاز؛ مذکر",
+          "en": "permitted; masculine"
+        },
+        "example": {
+          "text": "Hay que revisar las condiciones de su billete, el tiempo permitido y si debe validar de nuevo; no todos los títulos son iguales.",
+          "translation": {
+            "fa": "شرایط بلیت و مهلت مجاز و نیاز به اعتبارسنجی دوباره باید بررسی شود؛ همهٔ بلیت‌ها یکسان نیستند.",
+            "en": "Check your ticket’s terms, allowed time and whether revalidation is needed; not all ticket products are the same."
+          }
+        }
+      },
+      {
+        "id": "w061",
+        "text": "si",
+        "pronunciation": {
+          "faReading": "سی",
+          "ipa": "/sˈi/"
+        },
+        "meaning": {
+          "fa": "آیا؛ پرسش غیرمستقیم",
+          "en": "whether; indirect question"
+        },
+        "example": {
+          "text": "Hay que revisar las condiciones de su billete, el tiempo permitido y si debe validar de nuevo; no todos los títulos son iguales.",
+          "translation": {
+            "fa": "شرایط بلیت و مهلت مجاز و نیاز به اعتبارسنجی دوباره باید بررسی شود؛ همهٔ بلیت‌ها یکسان نیستند.",
+            "en": "Check your ticket’s terms, allowed time and whether revalidation is needed; not all ticket products are the same."
+          }
+        }
+      },
+      {
+        "id": "w062",
+        "text": "debe",
+        "pronunciation": {
+          "faReading": "دِبِ",
+          "ipa": "/dˈebe/"
+        },
+        "meaning": {
+          "fa": "باید؛ در debe de: حتماً؛ حدس",
+          "en": "must; in debe de: must, deduction"
+        },
+        "example": {
+          "text": "Hay que revisar las condiciones de su billete, el tiempo permitido y si debe validar de nuevo; no todos los títulos son iguales.",
+          "translation": {
+            "fa": "شرایط بلیت و مهلت مجاز و نیاز به اعتبارسنجی دوباره باید بررسی شود؛ همهٔ بلیت‌ها یکسان نیستند.",
+            "en": "Check your ticket’s terms, allowed time and whether revalidation is needed; not all ticket products are the same."
+          }
+        }
+      },
+      {
+        "id": "w063",
+        "text": "validar",
+        "pronunciation": {
+          "faReading": "بالیدار",
+          "ipa": "/bˌalidˈaɾ/"
+        },
+        "meaning": {
+          "fa": "اعتبارسنجی بلیت؛ ثبت استفاده",
+          "en": "to validate a ticket"
+        },
+        "example": {
+          "text": "Hay que revisar las condiciones de su billete, el tiempo permitido y si debe validar de nuevo; no todos los títulos son iguales.",
+          "translation": {
+            "fa": "شرایط بلیت و مهلت مجاز و نیاز به اعتبارسنجی دوباره باید بررسی شود؛ همهٔ بلیت‌ها یکسان نیستند.",
+            "en": "Check your ticket’s terms, allowed time and whether revalidation is needed; not all ticket products are the same."
+          }
+        }
+      },
+      {
+        "id": "w064",
+        "text": "nuevo",
+        "pronunciation": {
+          "faReading": "نوِبُ",
+          "ipa": "/nwˈebo/"
+        },
+        "meaning": {
+          "fa": "جدید، مذکر",
+          "en": "new, masculine"
+        },
+        "example": {
+          "text": "Hay que revisar las condiciones de su billete, el tiempo permitido y si debe validar de nuevo; no todos los títulos son iguales.",
+          "translation": {
+            "fa": "شرایط بلیت و مهلت مجاز و نیاز به اعتبارسنجی دوباره باید بررسی شود؛ همهٔ بلیت‌ها یکسان نیستند.",
+            "en": "Check your ticket’s terms, allowed time and whether revalidation is needed; not all ticket products are the same."
+          }
+        }
+      },
+      {
+        "id": "w065",
+        "text": "todos",
+        "pronunciation": {
+          "faReading": "تُدُس",
+          "ipa": "/tˈodos/"
+        },
+        "meaning": {
+          "fa": "همه",
+          "en": "everyone; all"
+        },
+        "example": {
+          "text": "Hay que revisar las condiciones de su billete, el tiempo permitido y si debe validar de nuevo; no todos los títulos son iguales.",
+          "translation": {
+            "fa": "شرایط بلیت و مهلت مجاز و نیاز به اعتبارسنجی دوباره باید بررسی شود؛ همهٔ بلیت‌ها یکسان نیستند.",
+            "en": "Check your ticket’s terms, allowed time and whether revalidation is needed; not all ticket products are the same."
+          }
+        }
+      },
+      {
+        "id": "w066",
+        "text": "los",
+        "pronunciation": {
+          "faReading": "لُس",
+          "ipa": "/lˈos/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مذکر جمع",
+          "en": "the; masculine plural"
+        },
+        "example": {
+          "text": "Hay que revisar las condiciones de su billete, el tiempo permitido y si debe validar de nuevo; no todos los títulos son iguales.",
+          "translation": {
+            "fa": "شرایط بلیت و مهلت مجاز و نیاز به اعتبارسنجی دوباره باید بررسی شود؛ همهٔ بلیت‌ها یکسان نیستند.",
+            "en": "Check your ticket’s terms, allowed time and whether revalidation is needed; not all ticket products are the same."
+          }
+        }
+      },
+      {
+        "id": "w067",
+        "text": "títulos",
+        "pronunciation": {
+          "faReading": "تیتولُس",
+          "ipa": "/tˈitulos/"
+        },
+        "meaning": {
+          "fa": "محصولات بلیت حمل‌ونقل",
+          "en": "transport ticket products"
+        },
+        "example": {
+          "text": "Hay que revisar las condiciones de su billete, el tiempo permitido y si debe validar de nuevo; no todos los títulos son iguales.",
+          "translation": {
+            "fa": "شرایط بلیت و مهلت مجاز و نیاز به اعتبارسنجی دوباره باید بررسی شود؛ همهٔ بلیت‌ها یکسان نیستند.",
+            "en": "Check your ticket’s terms, allowed time and whether revalidation is needed; not all ticket products are the same."
+          }
+        }
+      },
+      {
+        "id": "w068",
+        "text": "son",
+        "pronunciation": {
+          "faReading": "سُن",
+          "ipa": "/sˈon/"
+        },
+        "meaning": {
+          "fa": "هستند",
+          "en": "are"
+        },
+        "example": {
+          "text": "Hay que revisar las condiciones de su billete, el tiempo permitido y si debe validar de nuevo; no todos los títulos son iguales.",
+          "translation": {
+            "fa": "شرایط بلیت و مهلت مجاز و نیاز به اعتبارسنجی دوباره باید بررسی شود؛ همهٔ بلیت‌ها یکسان نیستند.",
+            "en": "Check your ticket’s terms, allowed time and whether revalidation is needed; not all ticket products are the same."
+          }
+        }
+      },
+      {
+        "id": "w069",
+        "text": "iguales",
+        "pronunciation": {
+          "faReading": "ایگوالِس",
+          "ipa": "/iɡwˈales/"
+        },
+        "meaning": {
+          "fa": "یکسان؛ جمع",
+          "en": "the same; plural"
+        },
+        "example": {
+          "text": "Hay que revisar las condiciones de su billete, el tiempo permitido y si debe validar de nuevo; no todos los títulos son iguales.",
+          "translation": {
+            "fa": "شرایط بلیت و مهلت مجاز و نیاز به اعتبارسنجی دوباره باید بررسی شود؛ همهٔ بلیت‌ها یکسان نیستند.",
+            "en": "Check your ticket’s terms, allowed time and whether revalidation is needed; not all ticket products are the same."
+          }
+        }
+      },
+      {
+        "id": "w070",
+        "text": "cuánto",
+        "pronunciation": {
+          "faReading": "کوانتُ",
+          "ipa": "/kwˈanto/"
+        },
+        "meaning": {
+          "fa": "چقدر",
+          "en": "how much; how long"
+        },
+        "example": {
+          "text": "¿Cuánto podría tardar el trayecto completo?",
+          "translation": {
+            "fa": "کل مسیر ممکن است چقدر طول بکشد؟",
+            "en": "How long might the whole trip take?"
+          }
+        }
+      },
+      {
+        "id": "w071",
+        "text": "podría",
+        "pronunciation": {
+          "faReading": "پُدریا",
+          "ipa": "/podɾˈia/"
+        },
+        "meaning": {
+          "fa": "می‌توانید؛ می‌تواند، مؤدبانه",
+          "en": "could you; could, polite"
+        },
+        "example": {
+          "text": "¿Cuánto podría tardar el trayecto completo?",
+          "translation": {
+            "fa": "کل مسیر ممکن است چقدر طول بکشد؟",
+            "en": "How long might the whole trip take?"
+          }
+        }
+      },
+      {
+        "id": "w072",
+        "text": "tardar",
+        "pronunciation": {
+          "faReading": "تاردار",
+          "ipa": "/taɾdˈaɾ/"
+        },
+        "meaning": {
+          "fa": "طول‌کشیدن",
+          "en": "to take time"
+        },
+        "example": {
+          "text": "¿Cuánto podría tardar el trayecto completo?",
+          "translation": {
+            "fa": "کل مسیر ممکن است چقدر طول بکشد؟",
+            "en": "How long might the whole trip take?"
+          }
+        }
+      },
+      {
+        "id": "w073",
+        "text": "trayecto",
+        "pronunciation": {
+          "faReading": "ترایِکتُ",
+          "ipa": "/tɾaʝˈekto/"
+        },
+        "meaning": {
+          "fa": "مسیر؛ سفر",
+          "en": "journey"
+        },
+        "example": {
+          "text": "¿Cuánto podría tardar el trayecto completo?",
+          "translation": {
+            "fa": "کل مسیر ممکن است چقدر طول بکشد؟",
+            "en": "How long might the whole trip take?"
+          }
+        }
+      },
+      {
+        "id": "w074",
+        "text": "completo",
+        "pronunciation": {
+          "faReading": "کُمپلِتُ",
+          "ipa": "/komplˈeto/"
+        },
+        "meaning": {
+          "fa": "کامل",
+          "en": "whole; complete"
+        },
+        "example": {
+          "text": "¿Cuánto podría tardar el trayecto completo?",
+          "translation": {
+            "fa": "کل مسیر ممکن است چقدر طول بکشد؟",
+            "en": "How long might the whole trip take?"
+          }
+        }
+      },
+      {
+        "id": "w075",
+        "text": "unos",
+        "pronunciation": {
+          "faReading": "اونُس",
+          "ipa": "/ˈunos/"
+        },
+        "meaning": {
+          "fa": "حدود؛ با عدد مذکر",
+          "en": "about; with masculine number"
+        },
+        "example": {
+          "text": "Unos veinticinco minutos como orientación, incluido el cambio; la espera y las incidencias pueden modificarlo.",
+          "translation": {
+            "fa": "حدود بیست‌وپنج دقیقه به‌عنوان راهنما با تعویض؛ انتظار و اختلال ممکن است تغییرش دهند.",
+            "en": "About twenty-five minutes as a guide, including the transfer; waiting and disruptions can change it."
+          }
+        }
+      },
+      {
+        "id": "w076",
+        "text": "veinticinco",
+        "pronunciation": {
+          "faReading": "بِینتیسینکُ",
+          "ipa": "/bˌeintisˈinko/"
+        },
+        "meaning": {
+          "fa": "بیست‌وپنج",
+          "en": "twenty-five"
+        },
+        "example": {
+          "text": "Unos veinticinco minutos como orientación, incluido el cambio; la espera y las incidencias pueden modificarlo.",
+          "translation": {
+            "fa": "حدود بیست‌وپنج دقیقه به‌عنوان راهنما با تعویض؛ انتظار و اختلال ممکن است تغییرش دهند.",
+            "en": "About twenty-five minutes as a guide, including the transfer; waiting and disruptions can change it."
+          }
+        }
+      },
+      {
+        "id": "w077",
+        "text": "minutos",
+        "pronunciation": {
+          "faReading": "مینوتُس",
+          "ipa": "/minˈutos/"
+        },
+        "meaning": {
+          "fa": "دقیقه‌ها؛ دقیقه",
+          "en": "minutes"
+        },
+        "example": {
+          "text": "Unos veinticinco minutos como orientación, incluido el cambio; la espera y las incidencias pueden modificarlo.",
+          "translation": {
+            "fa": "حدود بیست‌وپنج دقیقه به‌عنوان راهنما با تعویض؛ انتظار و اختلال ممکن است تغییرش دهند.",
+            "en": "About twenty-five minutes as a guide, including the transfer; waiting and disruptions can change it."
+          }
+        }
+      },
+      {
+        "id": "w078",
+        "text": "como",
+        "pronunciation": {
+          "faReading": "کُمُ",
+          "ipa": "/kˈomo/"
+        },
+        "meaning": {
+          "fa": "به‌عنوان",
+          "en": "as"
+        },
+        "example": {
+          "text": "Unos veinticinco minutos como orientación, incluido el cambio; la espera y las incidencias pueden modificarlo.",
+          "translation": {
+            "fa": "حدود بیست‌وپنج دقیقه به‌عنوان راهنما با تعویض؛ انتظار و اختلال ممکن است تغییرش دهند.",
+            "en": "About twenty-five minutes as a guide, including the transfer; waiting and disruptions can change it."
+          }
+        }
+      },
+      {
+        "id": "w079",
+        "text": "orientación",
+        "pronunciation": {
+          "faReading": "اُریِنتاسیُن",
+          "ipa": "/ˌoɾjentasjˈon/"
+        },
+        "meaning": {
+          "fa": "راهنمایی",
+          "en": "guidance"
+        },
+        "example": {
+          "text": "Unos veinticinco minutos como orientación, incluido el cambio; la espera y las incidencias pueden modificarlo.",
+          "translation": {
+            "fa": "حدود بیست‌وپنج دقیقه به‌عنوان راهنما با تعویض؛ انتظار و اختلال ممکن است تغییرش دهند.",
+            "en": "About twenty-five minutes as a guide, including the transfer; waiting and disruptions can change it."
+          }
+        }
+      },
+      {
+        "id": "w080",
+        "text": "incluido",
+        "pronunciation": {
+          "faReading": "اینکلویدُ",
+          "ipa": "/ˌinkluˈido/"
+        },
+        "meaning": {
+          "fa": "شامل؛ حساب‌شده",
+          "en": "included"
+        },
+        "example": {
+          "text": "Unos veinticinco minutos como orientación, incluido el cambio; la espera y las incidencias pueden modificarlo.",
+          "translation": {
+            "fa": "حدود بیست‌وپنج دقیقه به‌عنوان راهنما با تعویض؛ انتظار و اختلال ممکن است تغییرش دهند.",
+            "en": "About twenty-five minutes as a guide, including the transfer; waiting and disruptions can change it."
+          }
+        }
+      },
+      {
+        "id": "w081",
+        "text": "espera",
+        "pronunciation": {
+          "faReading": "اِسپِرا",
+          "ipa": "/espˈeɾa/"
+        },
+        "meaning": {
+          "fa": "انتظار؛ اسم",
+          "en": "waiting; noun"
+        },
+        "example": {
+          "text": "Unos veinticinco minutos como orientación, incluido el cambio; la espera y las incidencias pueden modificarlo.",
+          "translation": {
+            "fa": "حدود بیست‌وپنج دقیقه به‌عنوان راهنما با تعویض؛ انتظار و اختلال ممکن است تغییرش دهند.",
+            "en": "About twenty-five minutes as a guide, including the transfer; waiting and disruptions can change it."
+          }
+        }
+      },
+      {
+        "id": "w082",
+        "text": "incidencias",
+        "pronunciation": {
+          "faReading": "اینسیدِنسیاس",
+          "ipa": "/ˌinsidˈensjas/"
+        },
+        "meaning": {
+          "fa": "اختلال‌ها",
+          "en": "disruptions"
+        },
+        "example": {
+          "text": "Unos veinticinco minutos como orientación, incluido el cambio; la espera y las incidencias pueden modificarlo.",
+          "translation": {
+            "fa": "حدود بیست‌وپنج دقیقه به‌عنوان راهنما با تعویض؛ انتظار و اختلال ممکن است تغییرش دهند.",
+            "en": "About twenty-five minutes as a guide, including the transfer; waiting and disruptions can change it."
+          }
+        }
+      },
+      {
+        "id": "w083",
+        "text": "pueden",
+        "pronunciation": {
+          "faReading": "پوِدِن",
+          "ipa": "/pwˈeden/"
+        },
+        "meaning": {
+          "fa": "می‌توانند",
+          "en": "they can"
+        },
+        "example": {
+          "text": "Unos veinticinco minutos como orientación, incluido el cambio; la espera y las incidencias pueden modificarlo.",
+          "translation": {
+            "fa": "حدود بیست‌وپنج دقیقه به‌عنوان راهنما با تعویض؛ انتظار و اختلال ممکن است تغییرش دهند.",
+            "en": "About twenty-five minutes as a guide, including the transfer; waiting and disruptions can change it."
+          }
+        }
+      },
+      {
+        "id": "w084",
+        "text": "modificarlo",
+        "pronunciation": {
+          "faReading": "مُدیفیکارلُ",
+          "ipa": "/mˌodifikˈaɾlo/"
+        },
+        "meaning": {
+          "fa": "تغییردادن آن؛ مدت مسیر",
+          "en": "to change it; journey duration"
+        },
+        "example": {
+          "text": "Unos veinticinco minutos como orientación, incluido el cambio; la espera y las incidencias pueden modificarlo.",
+          "translation": {
+            "fa": "حدود بیست‌وپنج دقیقه به‌عنوان راهنما با تعویض؛ انتظار و اختلال ممکن است تغییرش دهند.",
+            "en": "About twenty-five minutes as a guide, including the transfer; waiting and disruptions can change it."
+          }
+        }
+      },
+      {
+        "id": "w085",
+        "text": "gracias",
+        "pronunciation": {
+          "faReading": "گراسیاس",
+          "ipa": "/ɡɾˈasjas/"
+        },
+        "meaning": {
+          "fa": "ممنون",
+          "en": "thanks"
+        },
+        "example": {
+          "text": "Gracias, primero comprobaré el sentido y las condiciones del billete.",
+          "translation": {
+            "fa": "ممنون؛ اول جهت و شرایط بلیت را بررسی می‌کنم.",
+            "en": "Thank you; I will first check direction and ticket terms."
+          }
+        }
+      },
+      {
+        "id": "w086",
+        "text": "primero",
+        "pronunciation": {
+          "faReading": "پریمِرُ",
+          "ipa": "/pɾimˈeɾo/"
+        },
+        "meaning": {
+          "fa": "اول؛ نخست",
+          "en": "first"
+        },
+        "example": {
+          "text": "Gracias, primero comprobaré el sentido y las condiciones del billete.",
+          "translation": {
+            "fa": "ممنون؛ اول جهت و شرایط بلیت را بررسی می‌کنم.",
+            "en": "Thank you; I will first check direction and ticket terms."
+          }
+        }
+      },
+      {
+        "id": "w087",
+        "text": "comprobaré",
+        "pronunciation": {
+          "faReading": "کُمپرُبارِ",
+          "ipa": "/kˌompɾobaɾˈe/"
+        },
+        "meaning": {
+          "fa": "بررسی خواهم کرد",
+          "en": "I will check"
+        },
+        "example": {
+          "text": "Gracias, primero comprobaré el sentido y las condiciones del billete.",
+          "translation": {
+            "fa": "ممنون؛ اول جهت و شرایط بلیت را بررسی می‌کنم.",
+            "en": "Thank you; I will first check direction and ticket terms."
+          }
+        }
+      },
+      {
+        "id": "w088",
+        "text": "sentido",
+        "pronunciation": {
+          "faReading": "سِنتیدُ",
+          "ipa": "/sentˈido/"
+        },
+        "meaning": {
+          "fa": "جهت حرکت خط",
+          "en": "line direction"
+        },
+        "example": {
+          "text": "Gracias, primero comprobaré el sentido y las condiciones del billete.",
+          "translation": {
+            "fa": "ممنون؛ اول جهت و شرایط بلیت را بررسی می‌کنم.",
+            "en": "Thank you; I will first check direction and ticket terms."
+          }
+        }
+      },
+      {
+        "id": "w089",
+        "text": "del",
+        "pronunciation": {
+          "faReading": "دِل",
+          "ipa": "/dˈel/"
+        },
+        "meaning": {
+          "fa": "ازِ؛ ترکیب de و el",
+          "en": "of the; de + el"
+        },
+        "example": {
+          "text": "Gracias, primero comprobaré el sentido y las condiciones del billete.",
+          "translation": {
+            "fa": "ممنون؛ اول جهت و شرایط بلیت را بررسی می‌کنم.",
+            "en": "Thank you; I will first check direction and ticket terms."
+          }
+        }
+      },
+      {
+        "id": "w090",
+        "text": "bien",
+        "pronunciation": {
+          "faReading": "بیِن",
+          "ipa": "/bjˈen/"
+        },
+        "meaning": {
+          "fa": "خوب",
+          "en": "well"
+        },
+        "example": {
+          "text": "Bien, aún no ha hecho el trayecto; si tiene dudas sobre accesibilidad o el andén, consulte al personal de la estación.",
+          "translation": {
+            "fa": "خوب؛ هنوز مسیر را نرفته‌اید؛ اگر دربارهٔ دسترس‌پذیری یا سکو ابهام دارید از کارکنان ایستگاه بپرسید.",
+            "en": "Good; you have not made the trip yet; ask station staff about accessibility or platform questions."
+          }
+        }
+      },
+      {
+        "id": "w091",
+        "text": "aún",
+        "pronunciation": {
+          "faReading": "اَون",
+          "ipa": "/aˈun/"
+        },
+        "meaning": {
+          "fa": "هنوز",
+          "en": "still"
+        },
+        "example": {
+          "text": "Bien, aún no ha hecho el trayecto; si tiene dudas sobre accesibilidad o el andén, consulte al personal de la estación.",
+          "translation": {
+            "fa": "خوب؛ هنوز مسیر را نرفته‌اید؛ اگر دربارهٔ دسترس‌پذیری یا سکو ابهام دارید از کارکنان ایستگاه بپرسید.",
+            "en": "Good; you have not made the trip yet; ask station staff about accessibility or platform questions."
+          }
+        }
+      },
+      {
+        "id": "w092",
+        "text": "ha",
+        "pronunciation": {
+          "faReading": "اَ",
+          "ipa": "/ˈa/"
+        },
+        "meaning": {
+          "fa": "فعل کمکی گذشتهٔ نقلی سوم‌شخص مفرد",
+          "en": "has; third-person perfect auxiliary"
+        },
+        "example": {
+          "text": "Bien, aún no ha hecho el trayecto; si tiene dudas sobre accesibilidad o el andén, consulte al personal de la estación.",
+          "translation": {
+            "fa": "خوب؛ هنوز مسیر را نرفته‌اید؛ اگر دربارهٔ دسترس‌پذیری یا سکو ابهام دارید از کارکنان ایستگاه بپرسید.",
+            "en": "Good; you have not made the trip yet; ask station staff about accessibility or platform questions."
+          }
+        }
+      },
+      {
+        "id": "w093",
+        "text": "hecho",
+        "pronunciation": {
+          "faReading": "اِچُ",
+          "ipa": "/ˈetʃo/"
+        },
+        "meaning": {
+          "fa": "کرده؛ یا در dar por hecho: قطعی فرض‌کردن",
+          "en": "done; or in dar por hecho: assumed"
+        },
+        "example": {
+          "text": "Bien, aún no ha hecho el trayecto; si tiene dudas sobre accesibilidad o el andén, consulte al personal de la estación.",
+          "translation": {
+            "fa": "خوب؛ هنوز مسیر را نرفته‌اید؛ اگر دربارهٔ دسترس‌پذیری یا سکو ابهام دارید از کارکنان ایستگاه بپرسید.",
+            "en": "Good; you have not made the trip yet; ask station staff about accessibility or platform questions."
+          }
+        }
+      },
+      {
+        "id": "w094",
+        "text": "si",
+        "pronunciation": {
+          "faReading": "سی",
+          "ipa": "/sˈi/"
+        },
+        "meaning": {
+          "fa": "اگر",
+          "en": "if"
+        },
+        "example": {
+          "text": "Bien, aún no ha hecho el trayecto; si tiene dudas sobre accesibilidad o el andén, consulte al personal de la estación.",
+          "translation": {
+            "fa": "خوب؛ هنوز مسیر را نرفته‌اید؛ اگر دربارهٔ دسترس‌پذیری یا سکو ابهام دارید از کارکنان ایستگاه بپرسید.",
+            "en": "Good; you have not made the trip yet; ask station staff about accessibility or platform questions."
+          }
+        }
+      },
+      {
+        "id": "w095",
+        "text": "tiene",
+        "pronunciation": {
+          "faReading": "تیِنِ",
+          "ipa": "/tjˈene/"
+        },
+        "meaning": {
+          "fa": "دارید؛ دارد",
+          "en": "you have, formal; has"
+        },
+        "example": {
+          "text": "Bien, aún no ha hecho el trayecto; si tiene dudas sobre accesibilidad o el andén, consulte al personal de la estación.",
+          "translation": {
+            "fa": "خوب؛ هنوز مسیر را نرفته‌اید؛ اگر دربارهٔ دسترس‌پذیری یا سکو ابهام دارید از کارکنان ایستگاه بپرسید.",
+            "en": "Good; you have not made the trip yet; ask station staff about accessibility or platform questions."
+          }
+        }
+      },
+      {
+        "id": "w096",
+        "text": "dudas",
+        "pronunciation": {
+          "faReading": "دوداس",
+          "ipa": "/dˈudas/"
+        },
+        "meaning": {
+          "fa": "تردیدها",
+          "en": "doubts"
+        },
+        "example": {
+          "text": "Bien, aún no ha hecho el trayecto; si tiene dudas sobre accesibilidad o el andén, consulte al personal de la estación.",
+          "translation": {
+            "fa": "خوب؛ هنوز مسیر را نرفته‌اید؛ اگر دربارهٔ دسترس‌پذیری یا سکو ابهام دارید از کارکنان ایستگاه بپرسید.",
+            "en": "Good; you have not made the trip yet; ask station staff about accessibility or platform questions."
+          }
+        }
+      },
+      {
+        "id": "w097",
+        "text": "sobre",
+        "pronunciation": {
+          "faReading": "سُبرِ",
+          "ipa": "/sˈobɾe/"
+        },
+        "meaning": {
+          "fa": "دربارهٔ",
+          "en": "about"
+        },
+        "example": {
+          "text": "Bien, aún no ha hecho el trayecto; si tiene dudas sobre accesibilidad o el andén, consulte al personal de la estación.",
+          "translation": {
+            "fa": "خوب؛ هنوز مسیر را نرفته‌اید؛ اگر دربارهٔ دسترس‌پذیری یا سکو ابهام دارید از کارکنان ایستگاه بپرسید.",
+            "en": "Good; you have not made the trip yet; ask station staff about accessibility or platform questions."
+          }
+        }
+      },
+      {
+        "id": "w098",
+        "text": "accesibilidad",
+        "pronunciation": {
+          "faReading": "اَکسِسیبیلیداد",
+          "ipa": "/ˌaksesˌibilidˈad/"
+        },
+        "meaning": {
+          "fa": "دسترس‌پذیری",
+          "en": "accessibility"
+        },
+        "example": {
+          "text": "Bien, aún no ha hecho el trayecto; si tiene dudas sobre accesibilidad o el andén, consulte al personal de la estación.",
+          "translation": {
+            "fa": "خوب؛ هنوز مسیر را نرفته‌اید؛ اگر دربارهٔ دسترس‌پذیری یا سکو ابهام دارید از کارکنان ایستگاه بپرسید.",
+            "en": "Good; you have not made the trip yet; ask station staff about accessibility or platform questions."
+          }
+        }
+      },
+      {
+        "id": "w099",
+        "text": "consulte",
+        "pronunciation": {
+          "faReading": "کُنسولتِ",
+          "ipa": "/konsˈulte/"
+        },
+        "meaning": {
+          "fa": "مشورت کنید؛ امر رسمی",
+          "en": "consult; formal command"
+        },
+        "example": {
+          "text": "Bien, aún no ha hecho el trayecto; si tiene dudas sobre accesibilidad o el andén, consulte al personal de la estación.",
+          "translation": {
+            "fa": "خوب؛ هنوز مسیر را نرفته‌اید؛ اگر دربارهٔ دسترس‌پذیری یا سکو ابهام دارید از کارکنان ایستگاه بپرسید.",
+            "en": "Good; you have not made the trip yet; ask station staff about accessibility or platform questions."
+          }
+        }
+      },
+      {
+        "id": "w100",
+        "text": "al",
+        "pronunciation": {
+          "faReading": "اَل",
+          "ipa": "/ˈal/"
+        },
+        "meaning": {
+          "fa": "به؛ ترکیب a و el",
+          "en": "to the; a + el"
+        },
+        "example": {
+          "text": "Bien, aún no ha hecho el trayecto; si tiene dudas sobre accesibilidad o el andén, consulte al personal de la estación.",
+          "translation": {
+            "fa": "خوب؛ هنوز مسیر را نرفته‌اید؛ اگر دربارهٔ دسترس‌پذیری یا سکو ابهام دارید از کارکنان ایستگاه بپرسید.",
+            "en": "Good; you have not made the trip yet; ask station staff about accessibility or platform questions."
+          }
+        }
+      },
+      {
+        "id": "w101",
+        "text": "personal",
+        "pronunciation": {
+          "faReading": "پِرسُنال",
+          "ipa": "/pˌeɾsonˈal/"
+        },
+        "meaning": {
+          "fa": "کارکنان",
+          "en": "staff"
+        },
+        "example": {
+          "text": "Bien, aún no ha hecho el trayecto; si tiene dudas sobre accesibilidad o el andén, consulte al personal de la estación.",
+          "translation": {
+            "fa": "خوب؛ هنوز مسیر را نرفته‌اید؛ اگر دربارهٔ دسترس‌پذیری یا سکو ابهام دارید از کارکنان ایستگاه بپرسید.",
+            "en": "Good; you have not made the trip yet; ask station staff about accessibility or platform questions."
+          }
+        }
+      },
+      {
+        "id": "w102",
+        "text": "estación",
+        "pronunciation": {
+          "faReading": "اِستاسیُن",
+          "ipa": "/ˌestasjˈon/"
+        },
+        "meaning": {
+          "fa": "ایستگاه",
+          "en": "station"
+        },
+        "example": {
+          "text": "Bien, aún no ha hecho el trayecto; si tiene dudas sobre accesibilidad o el andén, consulte al personal de la estación.",
+          "translation": {
+            "fa": "خوب؛ هنوز مسیر را نرفته‌اید؛ اگر دربارهٔ دسترس‌پذیری یا سکو ابهام دارید از کارکنان ایستگاه بپرسید.",
+            "en": "Good; you have not made the trip yet; ask station staff about accessibility or platform questions."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "امر رسمی مسیر",
+          "en": "A formal route instruction"
+        },
+        "explanation": {
+          "fa": "tome امر usted و سه ایستگاه بخش قرمزِ مسیر مثالی است.",
+          "en": "Tome is an usted command and three stops are the red segment of the example route."
+        },
+        "example": {
+          "text": "En este ejemplo, tome la línea roja tres paradas y cambie a la verde.",
+          "translation": {
+            "fa": "در این مثال سه ایستگاه خط قرمز را بروید و به سبز تغییر دهید.",
+            "en": "In this example, take the red line for three stops and change to green."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: tome + línea + número de paradas — سه ایستگاه خط قرمز بروید",
+          "en": "Pattern: tome + línea + número de paradas — take red for three stops"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "امر رسمی مسیر",
+              "en": "A formal route instruction"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "tome la línea roja tres paradas"
+                },
+                {
+                  "text": "tome + línea + número de paradas"
+                },
+                {
+                  "fa": "سه ایستگاه خط قرمز بروید",
+                  "en": "take red for three stops"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "سکو و جهت",
+          "en": "Platform and direction"
+        },
+        "explanation": {
+          "fa": "andén تکیهٔ نوشتاری دارد؛ انتقال هم‌سکو و دسترس‌پذیری آسان بدون بررسی فرض نشده.",
+          "en": "Andén takes a written accent; same-platform or easy accessible transfer is not assumed."
+        },
+        "example": {
+          "text": "Siga las señales de correspondencia; compruebe el andén y el sentido de la línea verde, no suponga que es el mismo andén.",
+          "translation": {
+            "fa": "تابلوهای تعویض خط را دنبال کنید؛ سکو و جهت خط سبز را بررسی کنید، فرض نکنید همان سکوست.",
+            "en": "Follow transfer signs; check the platform and direction for green, not assuming it is the same platform."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: comprobar + andén y sentido — سکو و جهت",
+          "en": "Pattern: comprobar + andén y sentido — platform and direction"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "سکو و جهت",
+              "en": "Platform and direction"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "el andén y el sentido"
+                },
+                {
+                  "text": "comprobar + andén y sentido"
+                },
+                {
+                  "fa": "سکو و جهت",
+                  "en": "platform and direction"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "بخش دوم مسیر",
+          "en": "The route’s second segment"
+        },
+        "explanation": {
+          "fa": "چهار ایستگاه سبز بعد از سه قرمز است؛ Universidad نام ایستگاه همین مثال است.",
+          "en": "Four green stops follow three red stops; Universidad names the example station."
+        },
+        "example": {
+          "text": "Cuatro, y después baja en Universidad; confirme el nombre en las señales de este recorrido.",
+          "translation": {
+            "fa": "چهار؛ بعد در دانشگاه پیاده می‌شوید؛ نام را روی تابلوهای همین مسیر تأیید کنید.",
+            "en": "Four, then get off at Universidad; confirm the name on this route’s signs."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: bajar en + estación — چهار ایستگاه، بعد در دانشگاه پیاده می‌شوید",
+          "en": "Pattern: bajar en + estación — four stops, then get off at Universidad"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بخش دوم مسیر",
+              "en": "The route’s second segment"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Cuatro, y después baja en Universidad"
+                },
+                {
+                  "text": "bajar en + estación"
+                },
+                {
+                  "fa": "چهار ایستگاه، بعد در دانشگاه پیاده می‌شوید",
+                  "en": "four stops, then get off at Universidad"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "شرایط بلیت و اعتبارسنجی",
+          "en": "Ticket terms and revalidation"
+        },
+        "explanation": {
+          "fa": "si یعنی آیا؛ یک بلیت و تعویض نامحدود همگانی نیست و مهلت باید بررسی شود.",
+          "en": "Si means whether; one ticket and unlimited transfers are not universal and allowed time needs checking."
+        },
+        "example": {
+          "text": "Hay que revisar las condiciones de su billete, el tiempo permitido y si debe validar de nuevo; no todos los títulos son iguales.",
+          "translation": {
+            "fa": "شرایط بلیت و مهلت مجاز و نیاز به اعتبارسنجی دوباره باید بررسی شود؛ همهٔ بلیت‌ها یکسان نیستند.",
+            "en": "Check your ticket’s terms, allowed time and whether revalidation is needed; not all ticket products are the same."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: comprobar si + indicativo — آیا باید دوباره اعتبارسنجی کند",
+          "en": "Pattern: comprobar si + indicativo — whether revalidation is needed"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "شرایط بلیت و اعتبارسنجی",
+              "en": "Ticket terms and revalidation"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "si debe validar de nuevo"
+                },
+                {
+                  "text": "comprobar si + indicativo"
+                },
+                {
+                  "fa": "آیا باید دوباره اعتبارسنجی کند",
+                  "en": "whether revalidation is needed"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "تطابق و مدت برآوردی",
+          "en": "Agreement and estimated duration"
+        },
+        "explanation": {
+          "fa": "unos با minutos مذکر است نه unas؛ ۲۵ دقیقه شامل تعویض ولی وابسته به انتظار و اختلال است.",
+          "en": "Unos agrees with masculine minutos, not unas; 25 minutes includes transfer but depends on waiting and disruptions."
+        },
+        "example": {
+          "text": "Unos veinticinco minutos como orientación, incluido el cambio; la espera y las incidencias pueden modificarlo.",
+          "translation": {
+            "fa": "حدود بیست‌وپنج دقیقه به‌عنوان راهنما با تعویض؛ انتظار و اختلال ممکن است تغییرش دهند.",
+            "en": "About twenty-five minutes as a guide, including the transfer; waiting and disruptions can change it."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: unos + número + minutos — حدود بیست‌وپنج دقیقه",
+          "en": "Pattern: unos + número + minutos — about twenty-five minutes"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "تطابق و مدت برآوردی",
+              "en": "Agreement and estimated duration"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Unos veinticinco minutos"
+                },
+                {
+                  "text": "unos + número + minutos"
+                },
+                {
+                  "fa": "حدود بیست‌وپنج دقیقه",
+                  "en": "about twenty-five minutes"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g06",
+        "title": {
+          "fa": "راهنمایی در برابر سفر انجام‌شده",
+          "en": "Directions versus a completed trip"
+        },
+        "explanation": {
+          "fa": "ha hecho نقلی خطاب usted است؛ هنوز حرکت کامل یا رسیدن به دانشگاه گزارش نشده.",
+          "en": "Ha hecho is formal present perfect; no completed trip or university arrival is reported."
+        },
+        "example": {
+          "text": "Bien, aún no ha hecho el trayecto; si tiene dudas sobre accesibilidad o el andén, consulte al personal de la estación.",
+          "translation": {
+            "fa": "خوب؛ هنوز مسیر را نرفته‌اید؛ اگر دربارهٔ دسترس‌پذیری یا سکو ابهام دارید از کارکنان ایستگاه بپرسید.",
+            "en": "Good; you have not made the trip yet; ask station staff about accessibility or platform questions."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: aún no ha + participio — هنوز مسیر را نرفته‌اید",
+          "en": "Pattern: aún no ha + participio — you have not made the trip yet"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "راهنمایی در برابر سفر انجام‌شده",
+              "en": "Directions versus a completed trip"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "aún no ha hecho el trayecto"
+                },
+                {
+                  "text": "aún no ha + participio"
+                },
+                {
+                  "fa": "هنوز مسیر را نرفته‌اید",
+                  "en": "you have not made the trip yet"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "tome la línea roja tres paradas",
+        "pronunciation": {
+          "faReading": "تُمِ لا لینِا رُخا ترِس پاراداس",
+          "ipa": "/tˈome la lˈinea rˈoxa tɾˈes paɾˈadas/"
+        },
+        "meaning": {
+          "fa": "سه ایستگاه خط قرمز بروید",
+          "en": "take red for three stops"
+        },
+        "context": {
+          "fa": "tome امر usted و سه ایستگاه بخش قرمزِ مسیر مثالی است.",
+          "en": "Tome is an usted command and three stops are the red segment of the example route."
+        },
+        "example": {
+          "text": "En este ejemplo, tome la línea roja tres paradas y cambie a la verde.",
+          "translation": {
+            "fa": "در این مثال سه ایستگاه خط قرمز را بروید و به سبز تغییر دهید.",
+            "en": "In this example, take the red line for three stops and change to green."
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "el andén y el sentido",
+        "pronunciation": {
+          "faReading": "اِل اَندِن ای اِل سِنتیدُ",
+          "ipa": "/el andˈen i el sentˈido/"
+        },
+        "meaning": {
+          "fa": "سکو و جهت",
+          "en": "platform and direction"
+        },
+        "context": {
+          "fa": "andén تکیهٔ نوشتاری دارد؛ انتقال هم‌سکو و دسترس‌پذیری آسان بدون بررسی فرض نشده.",
+          "en": "Andén takes a written accent; same-platform or easy accessible transfer is not assumed."
+        },
+        "example": {
+          "text": "Siga las señales de correspondencia; compruebe el andén y el sentido de la línea verde, no suponga que es el mismo andén.",
+          "translation": {
+            "fa": "تابلوهای تعویض خط را دنبال کنید؛ سکو و جهت خط سبز را بررسی کنید، فرض نکنید همان سکوست.",
+            "en": "Follow transfer signs; check the platform and direction for green, not assuming it is the same platform."
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "Cuatro, y después baja en Universidad",
+        "pronunciation": {
+          "faReading": "کواترُ ای دِسپوِس باخا اِن اونیبِرسیداد",
+          "ipa": "/kwˈatɾo i despwˈes bˈaxa en ˌunibˌeɾsidˈad/"
+        },
+        "meaning": {
+          "fa": "چهار ایستگاه، بعد در دانشگاه پیاده می‌شوید",
+          "en": "four stops, then get off at Universidad"
+        },
+        "context": {
+          "fa": "چهار ایستگاه سبز بعد از سه قرمز است؛ Universidad نام ایستگاه همین مثال است.",
+          "en": "Four green stops follow three red stops; Universidad names the example station."
+        },
+        "example": {
+          "text": "Cuatro, y después baja en Universidad; confirme el nombre en las señales de este recorrido.",
+          "translation": {
+            "fa": "چهار؛ بعد در دانشگاه پیاده می‌شوید؛ نام را روی تابلوهای همین مسیر تأیید کنید.",
+            "en": "Four, then get off at Universidad; confirm the name on this route’s signs."
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "si debe validar de nuevo",
+        "pronunciation": {
+          "faReading": "سی دِبِ بالیدار دِ نوِبُ",
+          "ipa": "/si dˈebe bˌalidˈaɾ de nwˈebo/"
+        },
+        "meaning": {
+          "fa": "آیا باید دوباره اعتبارسنجی کند",
+          "en": "whether revalidation is needed"
+        },
+        "context": {
+          "fa": "si یعنی آیا؛ یک بلیت و تعویض نامحدود همگانی نیست و مهلت باید بررسی شود.",
+          "en": "Si means whether; one ticket and unlimited transfers are not universal and allowed time needs checking."
+        },
+        "example": {
+          "text": "Hay que revisar las condiciones de su billete, el tiempo permitido y si debe validar de nuevo; no todos los títulos son iguales.",
+          "translation": {
+            "fa": "شرایط بلیت و مهلت مجاز و نیاز به اعتبارسنجی دوباره باید بررسی شود؛ همهٔ بلیت‌ها یکسان نیستند.",
+            "en": "Check your ticket’s terms, allowed time and whether revalidation is needed; not all ticket products are the same."
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "Unos veinticinco minutos",
+        "pronunciation": {
+          "faReading": "اونُس بِینتیسینکُ مینوتُس",
+          "ipa": "/ˈunos bˌeintisˈinko minˈutos/"
+        },
+        "meaning": {
+          "fa": "حدود بیست‌وپنج دقیقه",
+          "en": "about twenty-five minutes"
+        },
+        "context": {
+          "fa": "unos با minutos مذکر است نه unas؛ ۲۵ دقیقه شامل تعویض ولی وابسته به انتظار و اختلال است.",
+          "en": "Unos agrees with masculine minutos, not unas; 25 minutes includes transfer but depends on waiting and disruptions."
+        },
+        "example": {
+          "text": "Unos veinticinco minutos como orientación, incluido el cambio; la espera y las incidencias pueden modificarlo.",
+          "translation": {
+            "fa": "حدود بیست‌وپنج دقیقه به‌عنوان راهنما با تعویض؛ انتظار و اختلال ممکن است تغییرش دهند.",
+            "en": "About twenty-five minutes as a guide, including the transfer; waiting and disruptions can change it."
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "aún no ha hecho el trayecto",
+        "pronunciation": {
+          "faReading": "اَون نُ اَ اِچُ اِل ترایِکتُ",
+          "ipa": "/aˈun nˈo ˈa ˈetʃo el tɾaʝˈekto/"
+        },
+        "meaning": {
+          "fa": "هنوز مسیر را نرفته‌اید",
+          "en": "you have not made the trip yet"
+        },
+        "context": {
+          "fa": "ha hecho نقلی خطاب usted است؛ هنوز حرکت کامل یا رسیدن به دانشگاه گزارش نشده.",
+          "en": "Ha hecho is formal present perfect; no completed trip or university arrival is reported."
+        },
+        "example": {
+          "text": "Bien, aún no ha hecho el trayecto; si tiene dudas sobre accesibilidad o el andén, consulte al personal de la estación.",
+          "translation": {
+            "fa": "خوب؛ هنوز مسیر را نرفته‌اید؛ اگر دربارهٔ دسترس‌پذیری یا سکو ابهام دارید از کارکنان ایستگاه بپرسید.",
+            "en": "Good; you have not made the trip yet; ask station staff about accessibility or platform questions."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "مسیر مثالی به دانشگاه از کدام خطوط است؟",
+          "en": "Which example lines lead to university?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "سه ایستگاه قرمز، سپس سبز",
+              "en": "Three stops red, then green"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "سه سبز، سپس آبی",
+              "en": "Three green, then blue"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "تاکسی فرودگاه",
+              "en": "Airport taxi"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "línea roja tres paradas y ... verde ترتیب را می‌گوید.",
+          "en": "Línea roja tres paradas y ... verde gives the order."
+        },
+        "evidenceTurnIds": [
+          "t01",
+          "t02"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "آیا تعویض حتماً هم‌سکوست؟",
+          "en": "Is the transfer necessarily on one platform?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "بله؛ بدون بررسی",
+              "en": "Yes; without checking"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "همهٔ ایستگاه‌ها یکسان‌اند",
+              "en": "All stations are identical"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "نه؛ سکو و جهت و تابلوها بررسی شوند",
+              "en": "No; check platform, direction and signs"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "no suponga que es el mismo andén صریح است.",
+          "en": "No suponga que es el mismo andén is explicit."
+        },
+        "evidenceTurnIds": [
+          "t03",
+          "t04"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "بعد از تعویض چند ایستگاه است؟",
+          "en": "How many stops after changing?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "چهل ایستگاه",
+              "en": "Forty stops"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "چهار ایستگاه سبز تا دانشگاه",
+              "en": "Four green stops to Universidad"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "سه ایستگاه قرمز دیگر",
+              "en": "Three more red stops"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "Cuatro و baja en Universidad مرحلهٔ دوم‌اند.",
+          "en": "Cuatro and baja en Universidad give the second segment."
+        },
+        "evidenceTurnIds": [
+          "t05",
+          "t06"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "بلیت تعویض چه شرایطی دارد؟",
+          "en": "What transfer-ticket conditions matter?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "شرایط، مهلت و نیاز به اعتبارسنجی دوباره باید بررسی شوند",
+              "en": "Terms, time allowance and revalidation need checking"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "همهٔ بلیت‌ها نامحدودند",
+              "en": "Every ticket is unlimited"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "همیشه باید دو بلیت بخرد",
+              "en": "Must always buy two tickets"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "no todos los títulos son iguales رد تعمیم است.",
+          "en": "No todos los títulos son iguales rejects a universal rule."
+        },
+        "evidenceTurnIds": [
+          "t07",
+          "t08"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "مدت و نتیجه چیست؟",
+          "en": "What are the duration and outcome?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "۲۵ دقیقه قطعی و رسیده",
+              "en": "Exactly 25 minutes and arrived"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "تعویض انجام شده",
+              "en": "Transfer completed"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "حدود ۲۵ دقیقه شامل تعویض؛ هنوز مسیر را نرفته",
+              "en": "About 25 minutes including transfer; trip not made yet"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "como orientación و aún no ha hecho برآورد و ناتمامی‌اند.",
+          "en": "Como orientación and aún no ha hecho mark estimate and incompletion."
+        },
+        "evidenceTurnIds": [
+          "t10",
+          "t11",
+          "t12"
+        ]
+      }
+    ]
+  }
+}

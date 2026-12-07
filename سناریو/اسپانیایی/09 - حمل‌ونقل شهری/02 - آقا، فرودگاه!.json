@@ -1,0 +1,3964 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "es-t09-s02",
+  "categoryId": "city-transport",
+  "targetLanguage": "es",
+  "locale": "es-419",
+  "level": "A1",
+  "title": {
+    "fa": "آقا، فرودگاه!",
+    "en": "To the Airport, Please!"
+  },
+  "objective": {
+    "fa": "مسیر فرودگاه و کرایه و بار را هماهنگ و رسیدن به ورودی را از رسیدن به پرواز جدا کن.",
+    "en": "Arrange an airport trip, fare and luggage and distinguish entrance arrival from catching a flight."
+  },
+  "speakers": [
+    {
+      "id": "traveler",
+      "name": "Traveler",
+      "gender": "woman"
+    },
+    {
+      "id": "driver",
+      "name": "Driver",
+      "gender": "man"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "traveler",
+      "text": "Disculpe, ¿podría llevarme al aeropuerto, por favor?",
+      "translation": {
+        "fa": "ببخشید؛ می‌شود لطفاً مرا به فرودگاه ببرید؟",
+        "en": "Excuse me; could you take me to the airport, please?"
+      },
+      "tokens": [
+        {
+          "surface": "Disculpe,",
+          "gloss": {
+            "fa": "ببخشید، رسمی",
+            "en": "excuse me, formal"
+          }
+        },
+        {
+          "surface": "¿podría",
+          "gloss": {
+            "fa": "می‌توانید؛ می‌تواند، مؤدبانه",
+            "en": "could you; could, polite"
+          }
+        },
+        {
+          "surface": "llevarme",
+          "gloss": {
+            "fa": "بردن من",
+            "en": "to take me"
+          }
+        },
+        {
+          "surface": "al",
+          "gloss": {
+            "fa": "به؛ ترکیب a و el",
+            "en": "to the; a + el"
+          }
+        },
+        {
+          "surface": "aeropuerto,",
+          "gloss": {
+            "fa": "فرودگاه",
+            "en": "airport"
+          }
+        },
+        {
+          "surface": "por",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "favor?",
+          "gloss": {
+            "fa": "لطف؛ در por favor: لطفاً",
+            "en": "favor; in por favor: please"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "driver",
+      "text": "Sí, calculo unos cuarenta minutos desde aquí, según el tráfico.",
+      "translation": {
+        "fa": "بله؛ از اینجا حدود چهل دقیقه برآورد می‌کنم، بسته به ترافیک.",
+        "en": "Yes; I estimate about forty minutes from here, depending on traffic."
+      },
+      "tokens": [
+        {
+          "surface": "Sí,",
+          "gloss": {
+            "fa": "بله",
+            "en": "yes"
+          }
+        },
+        {
+          "surface": "calculo",
+          "gloss": {
+            "fa": "برآورد می‌کنم",
+            "en": "I estimate"
+          }
+        },
+        {
+          "surface": "unos",
+          "gloss": {
+            "fa": "حدود؛ با عدد مذکر",
+            "en": "about; with masculine number"
+          }
+        },
+        {
+          "surface": "cuarenta",
+          "gloss": {
+            "fa": "چهل",
+            "en": "forty"
+          }
+        },
+        {
+          "surface": "minutos",
+          "gloss": {
+            "fa": "دقیقه‌ها؛ دقیقه",
+            "en": "minutes"
+          }
+        },
+        {
+          "surface": "desde",
+          "gloss": {
+            "fa": "از؛ از زمان",
+            "en": "since; from"
+          }
+        },
+        {
+          "surface": "aquí,",
+          "gloss": {
+            "fa": "اینجا",
+            "en": "here"
+          }
+        },
+        {
+          "surface": "según",
+          "gloss": {
+            "fa": "مطابق با",
+            "en": "according to"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "tráfico.",
+          "gloss": {
+            "fa": "ترافیک",
+            "en": "traffic"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "traveler",
+      "text": "¿Cuál es la tarifa y hay algún suplemento?",
+      "translation": {
+        "fa": "کرایه چقدر است و هزینهٔ اضافه‌ای دارد؟",
+        "en": "What is the fare, and is there a surcharge?"
+      },
+      "tokens": [
+        {
+          "surface": "¿Cuál",
+          "gloss": {
+            "fa": "کدام؛ چه",
+            "en": "which; what"
+          }
+        },
+        {
+          "surface": "es",
+          "gloss": {
+            "fa": "است",
+            "en": "is"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "tarifa",
+          "gloss": {
+            "fa": "کرایه",
+            "en": "fare"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "hay",
+          "gloss": {
+            "fa": "وجود دارد",
+            "en": "there is; there are"
+          }
+        },
+        {
+          "surface": "algún",
+          "gloss": {
+            "fa": "یک؛ نوعی",
+            "en": "some; any"
+          }
+        },
+        {
+          "surface": "suplemento?",
+          "gloss": {
+            "fa": "هزینهٔ اضافه",
+            "en": "surcharge"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "driver",
+      "text": "Para este trayecto acordamos veinte unidades, sin suplemento en este ejemplo; confirmémoslo antes de salir.",
+      "translation": {
+        "fa": "برای این مسیر در این مثال بیست واحد بدون اضافه توافق می‌کنیم؛ پیش از حرکت تأیید کنیم.",
+        "en": "For this trip we agree on twenty units without a surcharge in this example; let us confirm before leaving."
+      },
+      "tokens": [
+        {
+          "surface": "Para",
+          "gloss": {
+            "fa": "برای",
+            "en": "for; in order to"
+          }
+        },
+        {
+          "surface": "este",
+          "gloss": {
+            "fa": "این، مذکر",
+            "en": "this, masculine"
+          }
+        },
+        {
+          "surface": "trayecto",
+          "gloss": {
+            "fa": "مسیر؛ سفر",
+            "en": "journey"
+          }
+        },
+        {
+          "surface": "acordamos",
+          "gloss": {
+            "fa": "توافق می‌کنیم",
+            "en": "we agree"
+          }
+        },
+        {
+          "surface": "veinte",
+          "gloss": {
+            "fa": "بیست",
+            "en": "twenty"
+          }
+        },
+        {
+          "surface": "unidades,",
+          "gloss": {
+            "fa": "واحدهای تمرینی قیمت",
+            "en": "illustrative price units"
+          }
+        },
+        {
+          "surface": "sin",
+          "gloss": {
+            "fa": "بدون",
+            "en": "without"
+          }
+        },
+        {
+          "surface": "suplemento",
+          "gloss": {
+            "fa": "هزینهٔ اضافه",
+            "en": "surcharge"
+          }
+        },
+        {
+          "surface": "en",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "este",
+          "gloss": {
+            "fa": "این، مذکر",
+            "en": "this, masculine"
+          }
+        },
+        {
+          "surface": "ejemplo;",
+          "gloss": {
+            "fa": "مثال",
+            "en": "example"
+          }
+        },
+        {
+          "surface": "confirmémoslo",
+          "gloss": {
+            "fa": "تأییدش کنیم؛ امر ما",
+            "en": "let us confirm it"
+          }
+        },
+        {
+          "surface": "antes",
+          "gloss": {
+            "fa": "پیش؛ قبلاً",
+            "en": "before"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "salir.",
+          "gloss": {
+            "fa": "حرکت‌کردن",
+            "en": "to leave"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "traveler",
+      "text": "De acuerdo, ¿puede elegir una ruta adecuada sin correr riesgos?",
+      "translation": {
+        "fa": "موافقم؛ می‌توانید مسیر مناسب را بدون خطرکردن انتخاب کنید؟",
+        "en": "Agreed; can you choose a suitable route without taking risks?"
+      },
+      "tokens": [
+        {
+          "surface": "De",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "acuerdo,",
+          "gloss": {
+            "fa": "توافق؛ در de acuerdo: موافق",
+            "en": "agreement; in de acuerdo: in agreement"
+          }
+        },
+        {
+          "surface": "¿puede",
+          "gloss": {
+            "fa": "می‌توانید؛ می‌تواند",
+            "en": "can, formal you; can"
+          }
+        },
+        {
+          "surface": "elegir",
+          "gloss": {
+            "fa": "انتخاب‌کردن",
+            "en": "to choose"
+          }
+        },
+        {
+          "surface": "una",
+          "gloss": {
+            "fa": "یک، مؤنث",
+            "en": "a; one, feminine"
+          }
+        },
+        {
+          "surface": "ruta",
+          "gloss": {
+            "fa": "مسیر",
+            "en": "route"
+          }
+        },
+        {
+          "surface": "adecuada",
+          "gloss": {
+            "fa": "مناسب؛ مؤنث",
+            "en": "suitable; feminine"
+          }
+        },
+        {
+          "surface": "sin",
+          "gloss": {
+            "fa": "بدون",
+            "en": "without"
+          }
+        },
+        {
+          "surface": "correr",
+          "gloss": {
+            "fa": "خطرکردن؛ در correr riesgos",
+            "en": "to take; in correr riesgos: take risks"
+          }
+        },
+        {
+          "surface": "riesgos?",
+          "gloss": {
+            "fa": "ریسک‌ها",
+            "en": "risks"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "driver",
+      "text": "Sí, respetaré las normas; la carretera del aeropuerto puede estar congestionada.",
+      "translation": {
+        "fa": "بله؛ مقررات را رعایت می‌کنم؛ جادهٔ فرودگاه ممکن است پرترافیک باشد.",
+        "en": "Yes; I will follow the rules; the airport road may be congested."
+      },
+      "tokens": [
+        {
+          "surface": "Sí,",
+          "gloss": {
+            "fa": "بله",
+            "en": "yes"
+          }
+        },
+        {
+          "surface": "respetaré",
+          "gloss": {
+            "fa": "رعایت خواهم کرد",
+            "en": "I will respect"
+          }
+        },
+        {
+          "surface": "las",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث جمع",
+            "en": "the, feminine plural"
+          }
+        },
+        {
+          "surface": "normas;",
+          "gloss": {
+            "fa": "قوانین",
+            "en": "rules"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "carretera",
+          "gloss": {
+            "fa": "جاده",
+            "en": "road"
+          }
+        },
+        {
+          "surface": "del",
+          "gloss": {
+            "fa": "ازِ؛ ترکیب de و el",
+            "en": "of the; de + el"
+          }
+        },
+        {
+          "surface": "aeropuerto",
+          "gloss": {
+            "fa": "فرودگاه",
+            "en": "airport"
+          }
+        },
+        {
+          "surface": "puede",
+          "gloss": {
+            "fa": "می‌توانید؛ می‌تواند",
+            "en": "can, formal you; can"
+          }
+        },
+        {
+          "surface": "estar",
+          "gloss": {
+            "fa": "بودن؛ حالت یا مکان",
+            "en": "to be; state or location"
+          }
+        },
+        {
+          "surface": "congestionada.",
+          "gloss": {
+            "fa": "پرترافیک؛ مؤنث",
+            "en": "congested; feminine"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "traveler",
+      "text": "Mi vuelo sale en una hora y media, sé que debo contar también con los trámites del aeropuerto.",
+      "translation": {
+        "fa": "پروازم یک ساعت و نیم دیگر است؛ می‌دانم زمان کارهای فرودگاه را هم باید حساب کنم.",
+        "en": "My flight leaves in an hour and a half; I know I must also allow for airport procedures."
+      },
+      "tokens": [
+        {
+          "surface": "Mi",
+          "gloss": {
+            "fa": "من؛ ملکی",
+            "en": "my"
+          }
+        },
+        {
+          "surface": "vuelo",
+          "gloss": {
+            "fa": "پرواز",
+            "en": "flight"
+          }
+        },
+        {
+          "surface": "sale",
+          "gloss": {
+            "fa": "حرکت می‌کند؛ دربارهٔ قطار یا پرواز",
+            "en": "departs; of a train or flight"
+          }
+        },
+        {
+          "surface": "en",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "una",
+          "gloss": {
+            "fa": "یک، مؤنث",
+            "en": "a; one, feminine"
+          }
+        },
+        {
+          "surface": "hora",
+          "gloss": {
+            "fa": "ساعت؛ زمان",
+            "en": "time; hour"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "media,",
+          "gloss": {
+            "fa": "نیم؛ مؤنث",
+            "en": "half"
+          }
+        },
+        {
+          "surface": "sé",
+          "gloss": {
+            "fa": "می‌دانم",
+            "en": "I know"
+          }
+        },
+        {
+          "surface": "que",
+          "gloss": {
+            "fa": "که؛ پیوند یا ضمیر موصولی",
+            "en": "that; conjunction or relative pronoun"
+          }
+        },
+        {
+          "surface": "debo",
+          "gloss": {
+            "fa": "باید؛ اول‌شخص",
+            "en": "I must"
+          }
+        },
+        {
+          "surface": "contar",
+          "gloss": {
+            "fa": "در نظر گرفتن؛ در contar con",
+            "en": "to allow for; in contar con"
+          }
+        },
+        {
+          "surface": "también",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "con",
+          "gloss": {
+            "fa": "با",
+            "en": "with"
+          }
+        },
+        {
+          "surface": "los",
+          "gloss": {
+            "fa": "حرف تعریف مذکر جمع",
+            "en": "the; masculine plural"
+          }
+        },
+        {
+          "surface": "trámites",
+          "gloss": {
+            "fa": "تشریفات فرودگاه",
+            "en": "airport procedures"
+          }
+        },
+        {
+          "surface": "del",
+          "gloss": {
+            "fa": "ازِ؛ ترکیب de و el",
+            "en": "of the; de + el"
+          }
+        },
+        {
+          "surface": "aeropuerto.",
+          "gloss": {
+            "fa": "فرودگاه",
+            "en": "airport"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "driver",
+      "text": "No puedo garantizar que llegue al vuelo; confirme las indicaciones de su compañía aérea. ¿Lleva equipaje?",
+      "translation": {
+        "fa": "تضمین نمی‌کنم به پرواز برسید؛ دستور شرکت هواپیمایی را بررسی کنید؛ بار دارید؟",
+        "en": "I cannot guarantee you will catch the flight; check your airline’s instructions. Do you have luggage?"
+      },
+      "tokens": [
+        {
+          "surface": "No",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "puedo",
+          "gloss": {
+            "fa": "می‌توانم",
+            "en": "I can"
+          }
+        },
+        {
+          "surface": "garantizar",
+          "gloss": {
+            "fa": "تضمین‌کردن",
+            "en": "to guarantee"
+          }
+        },
+        {
+          "surface": "que",
+          "gloss": {
+            "fa": "که؛ پیوند یا ضمیر موصولی",
+            "en": "that; conjunction or relative pronoun"
+          }
+        },
+        {
+          "surface": "llegue",
+          "gloss": {
+            "fa": "برسید؛ التزامی رسمی",
+            "en": "you arrive; formal subjunctive"
+          }
+        },
+        {
+          "surface": "al",
+          "gloss": {
+            "fa": "به؛ ترکیب a و el",
+            "en": "to the; a + el"
+          }
+        },
+        {
+          "surface": "vuelo;",
+          "gloss": {
+            "fa": "پرواز",
+            "en": "flight"
+          }
+        },
+        {
+          "surface": "confirme",
+          "gloss": {
+            "fa": "بررسی و تأیید کنید؛ امر رسمی",
+            "en": "check; formal command"
+          }
+        },
+        {
+          "surface": "las",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث جمع",
+            "en": "the, feminine plural"
+          }
+        },
+        {
+          "surface": "indicaciones",
+          "gloss": {
+            "fa": "دستورها",
+            "en": "instructions"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "su",
+          "gloss": {
+            "fa": "شما؛ ملکی رسمی",
+            "en": "your; formal"
+          }
+        },
+        {
+          "surface": "compañía",
+          "gloss": {
+            "fa": "شرکت؛ در compañía aérea: شرکت هواپیمایی",
+            "en": "company; in compañía aérea: airline"
+          }
+        },
+        {
+          "surface": "aérea.",
+          "gloss": {
+            "fa": "هوایی؛ در compañía aérea",
+            "en": "air; in compañía aérea: airline"
+          }
+        },
+        {
+          "surface": "¿Lleva",
+          "gloss": {
+            "fa": "همراه دارید؛ رسمی",
+            "en": "you have with you; formal"
+          }
+        },
+        {
+          "surface": "equipaje?",
+          "gloss": {
+            "fa": "بار سفر",
+            "en": "luggage"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "traveler",
+      "text": "Solo esta maleta, ya está en el maletero.",
+      "translation": {
+        "fa": "فقط این چمدان؛ الان در صندوق است.",
+        "en": "Just this suitcase; it is already in the trunk."
+      },
+      "tokens": [
+        {
+          "surface": "Solo",
+          "gloss": {
+            "fa": "فقط",
+            "en": "just; only"
+          }
+        },
+        {
+          "surface": "esta",
+          "gloss": {
+            "fa": "این، مؤنث",
+            "en": "this, feminine"
+          }
+        },
+        {
+          "surface": "maleta,",
+          "gloss": {
+            "fa": "چمدان",
+            "en": "suitcase"
+          }
+        },
+        {
+          "surface": "ya",
+          "gloss": {
+            "fa": "قبلاً؛ تاکنون",
+            "en": "already"
+          }
+        },
+        {
+          "surface": "está",
+          "gloss": {
+            "fa": "هست؛ قرار دارد",
+            "en": "is; is located"
+          }
+        },
+        {
+          "surface": "en",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "maletero.",
+          "gloss": {
+            "fa": "صندوق خودرو",
+            "en": "trunk; boot"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "driver",
+      "text": "Bien, salimos cuando esté todo seguro y lleve puesto el cinturón.",
+      "translation": {
+        "fa": "خوب؛ وقتی همه‌چیز امن بود و کمربندتان بسته بود حرکت می‌کنیم.",
+        "en": "Good; we leave when everything is safe and you have your seat belt on."
+      },
+      "tokens": [
+        {
+          "surface": "Bien,",
+          "gloss": {
+            "fa": "خوب",
+            "en": "well"
+          }
+        },
+        {
+          "surface": "salimos",
+          "gloss": {
+            "fa": "حرکت می‌کنیم",
+            "en": "we leave"
+          }
+        },
+        {
+          "surface": "cuando",
+          "gloss": {
+            "fa": "وقتی",
+            "en": "when"
+          }
+        },
+        {
+          "surface": "esté",
+          "gloss": {
+            "fa": "باشد؛ التزامی estar",
+            "en": "is; subjunctive estar"
+          }
+        },
+        {
+          "surface": "todo",
+          "gloss": {
+            "fa": "همه‌چیز؛ تمام",
+            "en": "everything; all"
+          }
+        },
+        {
+          "surface": "seguro",
+          "gloss": {
+            "fa": "ایمن",
+            "en": "safe"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "lleve",
+          "gloss": {
+            "fa": "داشته باشید؛ کمربند بسته، التزامی رسمی",
+            "en": "you have on; seat belt, formal subjunctive"
+          }
+        },
+        {
+          "surface": "puesto",
+          "gloss": {
+            "fa": "بسته؛ در llevar puesto el cinturón",
+            "en": "on; in llevar puesto el cinturón"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "cinturón.",
+          "gloss": {
+            "fa": "کمربند ایمنی",
+            "en": "seat belt"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "speakerId": "traveler",
+      "text": "Gracias, aprecio que me explique la estimación sin prometer la llegada al vuelo.",
+      "translation": {
+        "fa": "ممنون؛ قدردانم که برآورد را بدون وعدهٔ رسیدن به پرواز توضیح می‌دهید.",
+        "en": "Thank you; I appreciate your explaining the estimate without promising I will catch the flight."
+      },
+      "tokens": [
+        {
+          "surface": "Gracias,",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        },
+        {
+          "surface": "aprecio",
+          "gloss": {
+            "fa": "قدردانی می‌کنم",
+            "en": "I appreciate"
+          }
+        },
+        {
+          "surface": "que",
+          "gloss": {
+            "fa": "که؛ پیوند یا ضمیر موصولی",
+            "en": "that; conjunction or relative pronoun"
+          }
+        },
+        {
+          "surface": "me",
+          "gloss": {
+            "fa": "من را؛ به من؛ ضمیر بازتابی اول‌شخص",
+            "en": "me; to me; first-person reflexive"
+          }
+        },
+        {
+          "surface": "explique",
+          "gloss": {
+            "fa": "توضیح دهید؛ التزامی رسمی",
+            "en": "you explain; formal subjunctive"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "estimación",
+          "gloss": {
+            "fa": "برآورد",
+            "en": "estimate"
+          }
+        },
+        {
+          "surface": "sin",
+          "gloss": {
+            "fa": "بدون",
+            "en": "without"
+          }
+        },
+        {
+          "surface": "prometer",
+          "gloss": {
+            "fa": "قول‌دادن",
+            "en": "to promise"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "llegada",
+          "gloss": {
+            "fa": "رسیدن",
+            "en": "arrival"
+          }
+        },
+        {
+          "surface": "al",
+          "gloss": {
+            "fa": "به؛ ترکیب a و el",
+            "en": "to the; a + el"
+          }
+        },
+        {
+          "surface": "vuelo.",
+          "gloss": {
+            "fa": "پرواز",
+            "en": "flight"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "speakerId": "driver",
+      "text": "Ya hemos llegado a la entrada del aeropuerto; el estado de su vuelo y los trámites aún debe comprobarlos usted.",
+      "translation": {
+        "fa": "اکنون به ورودی فرودگاه رسیده‌ایم؛ وضعیت پرواز و کارهایش را هنوز خودتان باید بررسی کنید.",
+        "en": "We have now reached the airport entrance; you still need to check your flight status and procedures yourself."
+      },
+      "tokens": [
+        {
+          "surface": "Ya",
+          "gloss": {
+            "fa": "قبلاً؛ تاکنون",
+            "en": "already"
+          }
+        },
+        {
+          "surface": "hemos",
+          "gloss": {
+            "fa": "فعل کمکی گذشتهٔ نقلی، اول‌شخص جمع",
+            "en": "have; first-person plural perfect auxiliary"
+          }
+        },
+        {
+          "surface": "llegado",
+          "gloss": {
+            "fa": "رسیده",
+            "en": "arrived; participle"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "به؛ نشانگر مفعول شخصی",
+            "en": "to; personal-object marker"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "entrada",
+          "gloss": {
+            "fa": "ورودی",
+            "en": "entrance"
+          }
+        },
+        {
+          "surface": "del",
+          "gloss": {
+            "fa": "ازِ؛ ترکیب de و el",
+            "en": "of the; de + el"
+          }
+        },
+        {
+          "surface": "aeropuerto;",
+          "gloss": {
+            "fa": "فرودگاه",
+            "en": "airport"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "estado",
+          "gloss": {
+            "fa": "وضعیت",
+            "en": "status"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "su",
+          "gloss": {
+            "fa": "شما؛ ملکی رسمی",
+            "en": "your; formal"
+          }
+        },
+        {
+          "surface": "vuelo",
+          "gloss": {
+            "fa": "پرواز",
+            "en": "flight"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "los",
+          "gloss": {
+            "fa": "حرف تعریف مذکر جمع",
+            "en": "the; masculine plural"
+          }
+        },
+        {
+          "surface": "trámites",
+          "gloss": {
+            "fa": "کارهای اداری",
+            "en": "errands; administrative tasks"
+          }
+        },
+        {
+          "surface": "aún",
+          "gloss": {
+            "fa": "هنوز",
+            "en": "still"
+          }
+        },
+        {
+          "surface": "debe",
+          "gloss": {
+            "fa": "باید؛ خطاب رسمی",
+            "en": "you need to; formal"
+          }
+        },
+        {
+          "surface": "comprobarlos",
+          "gloss": {
+            "fa": "بررسی‌کردن آنها؛ وضعیت پرواز و تشریفات",
+            "en": "to check them; flight status and procedures"
+          }
+        },
+        {
+          "surface": "usted.",
+          "gloss": {
+            "fa": "شما، رسمی مفرد",
+            "en": "you, formal singular"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "disculpe",
+        "pronunciation": {
+          "faReading": "دیسکولپِ",
+          "ipa": "/diskˈulpe/"
+        },
+        "meaning": {
+          "fa": "ببخشید، رسمی",
+          "en": "excuse me, formal"
+        },
+        "example": {
+          "text": "Disculpe, ¿podría llevarme al aeropuerto, por favor?",
+          "translation": {
+            "fa": "ببخشید؛ می‌شود لطفاً مرا به فرودگاه ببرید؟",
+            "en": "Excuse me; could you take me to the airport, please?"
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "podría",
+        "pronunciation": {
+          "faReading": "پُدریا",
+          "ipa": "/podɾˈia/"
+        },
+        "meaning": {
+          "fa": "می‌توانید؛ می‌تواند، مؤدبانه",
+          "en": "could you; could, polite"
+        },
+        "example": {
+          "text": "Disculpe, ¿podría llevarme al aeropuerto, por favor?",
+          "translation": {
+            "fa": "ببخشید؛ می‌شود لطفاً مرا به فرودگاه ببرید؟",
+            "en": "Excuse me; could you take me to the airport, please?"
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "llevarme",
+        "pronunciation": {
+          "faReading": "یِبارمِ",
+          "ipa": "/ʝebˈaɾme/"
+        },
+        "meaning": {
+          "fa": "بردن من",
+          "en": "to take me"
+        },
+        "example": {
+          "text": "Disculpe, ¿podría llevarme al aeropuerto, por favor?",
+          "translation": {
+            "fa": "ببخشید؛ می‌شود لطفاً مرا به فرودگاه ببرید؟",
+            "en": "Excuse me; could you take me to the airport, please?"
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "al",
+        "pronunciation": {
+          "faReading": "اَل",
+          "ipa": "/ˈal/"
+        },
+        "meaning": {
+          "fa": "به؛ ترکیب a و el",
+          "en": "to the; a + el"
+        },
+        "example": {
+          "text": "Disculpe, ¿podría llevarme al aeropuerto, por favor?",
+          "translation": {
+            "fa": "ببخشید؛ می‌شود لطفاً مرا به فرودگاه ببرید؟",
+            "en": "Excuse me; could you take me to the airport, please?"
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "aeropuerto",
+        "pronunciation": {
+          "faReading": "اَِرُپوِرتُ",
+          "ipa": "/ˌaeɾopwˈeɾto/"
+        },
+        "meaning": {
+          "fa": "فرودگاه",
+          "en": "airport"
+        },
+        "example": {
+          "text": "Disculpe, ¿podría llevarme al aeropuerto, por favor?",
+          "translation": {
+            "fa": "ببخشید؛ می‌شود لطفاً مرا به فرودگاه ببرید؟",
+            "en": "Excuse me; could you take me to the airport, please?"
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "por",
+        "pronunciation": {
+          "faReading": "پُر",
+          "ipa": "/pˈoɾ/"
+        },
+        "meaning": {
+          "fa": "برای؛ به‌خاطر",
+          "en": "for; because of"
+        },
+        "example": {
+          "text": "Disculpe, ¿podría llevarme al aeropuerto, por favor?",
+          "translation": {
+            "fa": "ببخشید؛ می‌شود لطفاً مرا به فرودگاه ببرید؟",
+            "en": "Excuse me; could you take me to the airport, please?"
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "favor",
+        "pronunciation": {
+          "faReading": "فابُر",
+          "ipa": "/fabˈoɾ/"
+        },
+        "meaning": {
+          "fa": "لطف؛ در por favor: لطفاً",
+          "en": "favor; in por favor: please"
+        },
+        "example": {
+          "text": "Disculpe, ¿podría llevarme al aeropuerto, por favor?",
+          "translation": {
+            "fa": "ببخشید؛ می‌شود لطفاً مرا به فرودگاه ببرید؟",
+            "en": "Excuse me; could you take me to the airport, please?"
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "sí",
+        "pronunciation": {
+          "faReading": "سی",
+          "ipa": "/sˈi/"
+        },
+        "meaning": {
+          "fa": "بله",
+          "en": "yes"
+        },
+        "example": {
+          "text": "Sí, calculo unos cuarenta minutos desde aquí, según el tráfico.",
+          "translation": {
+            "fa": "بله؛ از اینجا حدود چهل دقیقه برآورد می‌کنم، بسته به ترافیک.",
+            "en": "Yes; I estimate about forty minutes from here, depending on traffic."
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "calculo",
+        "pronunciation": {
+          "faReading": "کالکولُ",
+          "ipa": "/kalkˈulo/"
+        },
+        "meaning": {
+          "fa": "برآورد می‌کنم",
+          "en": "I estimate"
+        },
+        "example": {
+          "text": "Sí, calculo unos cuarenta minutos desde aquí, según el tráfico.",
+          "translation": {
+            "fa": "بله؛ از اینجا حدود چهل دقیقه برآورد می‌کنم، بسته به ترافیک.",
+            "en": "Yes; I estimate about forty minutes from here, depending on traffic."
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "unos",
+        "pronunciation": {
+          "faReading": "اونُس",
+          "ipa": "/ˈunos/"
+        },
+        "meaning": {
+          "fa": "حدود؛ با عدد مذکر",
+          "en": "about; with masculine number"
+        },
+        "example": {
+          "text": "Sí, calculo unos cuarenta minutos desde aquí, según el tráfico.",
+          "translation": {
+            "fa": "بله؛ از اینجا حدود چهل دقیقه برآورد می‌کنم، بسته به ترافیک.",
+            "en": "Yes; I estimate about forty minutes from here, depending on traffic."
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "cuarenta",
+        "pronunciation": {
+          "faReading": "کوارِنتا",
+          "ipa": "/kwaɾˈenta/"
+        },
+        "meaning": {
+          "fa": "چهل",
+          "en": "forty"
+        },
+        "example": {
+          "text": "Sí, calculo unos cuarenta minutos desde aquí, según el tráfico.",
+          "translation": {
+            "fa": "بله؛ از اینجا حدود چهل دقیقه برآورد می‌کنم، بسته به ترافیک.",
+            "en": "Yes; I estimate about forty minutes from here, depending on traffic."
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "minutos",
+        "pronunciation": {
+          "faReading": "مینوتُس",
+          "ipa": "/minˈutos/"
+        },
+        "meaning": {
+          "fa": "دقیقه‌ها؛ دقیقه",
+          "en": "minutes"
+        },
+        "example": {
+          "text": "Sí, calculo unos cuarenta minutos desde aquí, según el tráfico.",
+          "translation": {
+            "fa": "بله؛ از اینجا حدود چهل دقیقه برآورد می‌کنم، بسته به ترافیک.",
+            "en": "Yes; I estimate about forty minutes from here, depending on traffic."
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "desde",
+        "pronunciation": {
+          "faReading": "دِسدِ",
+          "ipa": "/dˈesde/"
+        },
+        "meaning": {
+          "fa": "از؛ از زمان",
+          "en": "since; from"
+        },
+        "example": {
+          "text": "Sí, calculo unos cuarenta minutos desde aquí, según el tráfico.",
+          "translation": {
+            "fa": "بله؛ از اینجا حدود چهل دقیقه برآورد می‌کنم، بسته به ترافیک.",
+            "en": "Yes; I estimate about forty minutes from here, depending on traffic."
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "aquí",
+        "pronunciation": {
+          "faReading": "اَکی",
+          "ipa": "/akˈi/"
+        },
+        "meaning": {
+          "fa": "اینجا",
+          "en": "here"
+        },
+        "example": {
+          "text": "Sí, calculo unos cuarenta minutos desde aquí, según el tráfico.",
+          "translation": {
+            "fa": "بله؛ از اینجا حدود چهل دقیقه برآورد می‌کنم، بسته به ترافیک.",
+            "en": "Yes; I estimate about forty minutes from here, depending on traffic."
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "según",
+        "pronunciation": {
+          "faReading": "سِگون",
+          "ipa": "/seɡˈun/"
+        },
+        "meaning": {
+          "fa": "مطابق با",
+          "en": "according to"
+        },
+        "example": {
+          "text": "Sí, calculo unos cuarenta minutos desde aquí, según el tráfico.",
+          "translation": {
+            "fa": "بله؛ از اینجا حدود چهل دقیقه برآورد می‌کنم، بسته به ترافیک.",
+            "en": "Yes; I estimate about forty minutes from here, depending on traffic."
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "el",
+        "pronunciation": {
+          "faReading": "اِل",
+          "ipa": "/ˈel/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مذکر مفرد",
+          "en": "the, masculine singular"
+        },
+        "example": {
+          "text": "Sí, calculo unos cuarenta minutos desde aquí, según el tráfico.",
+          "translation": {
+            "fa": "بله؛ از اینجا حدود چهل دقیقه برآورد می‌کنم، بسته به ترافیک.",
+            "en": "Yes; I estimate about forty minutes from here, depending on traffic."
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "tráfico",
+        "pronunciation": {
+          "faReading": "ترافیکُ",
+          "ipa": "/tɾˈafiko/"
+        },
+        "meaning": {
+          "fa": "ترافیک",
+          "en": "traffic"
+        },
+        "example": {
+          "text": "Sí, calculo unos cuarenta minutos desde aquí, según el tráfico.",
+          "translation": {
+            "fa": "بله؛ از اینجا حدود چهل دقیقه برآورد می‌کنم، بسته به ترافیک.",
+            "en": "Yes; I estimate about forty minutes from here, depending on traffic."
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "cuál",
+        "pronunciation": {
+          "faReading": "کوال",
+          "ipa": "/kwˈal/"
+        },
+        "meaning": {
+          "fa": "کدام؛ چه",
+          "en": "which; what"
+        },
+        "example": {
+          "text": "¿Cuál es la tarifa y hay algún suplemento?",
+          "translation": {
+            "fa": "کرایه چقدر است و هزینهٔ اضافه‌ای دارد؟",
+            "en": "What is the fare, and is there a surcharge?"
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "es",
+        "pronunciation": {
+          "faReading": "اِس",
+          "ipa": "/ˈes/"
+        },
+        "meaning": {
+          "fa": "است",
+          "en": "is"
+        },
+        "example": {
+          "text": "¿Cuál es la tarifa y hay algún suplemento?",
+          "translation": {
+            "fa": "کرایه چقدر است و هزینهٔ اضافه‌ای دارد؟",
+            "en": "What is the fare, and is there a surcharge?"
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "la",
+        "pronunciation": {
+          "faReading": "لا",
+          "ipa": "/lˈa/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مؤنث مفرد",
+          "en": "the, feminine singular"
+        },
+        "example": {
+          "text": "¿Cuál es la tarifa y hay algún suplemento?",
+          "translation": {
+            "fa": "کرایه چقدر است و هزینهٔ اضافه‌ای دارد؟",
+            "en": "What is the fare, and is there a surcharge?"
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "tarifa",
+        "pronunciation": {
+          "faReading": "تاریفا",
+          "ipa": "/taɾˈifa/"
+        },
+        "meaning": {
+          "fa": "کرایه",
+          "en": "fare"
+        },
+        "example": {
+          "text": "¿Cuál es la tarifa y hay algún suplemento?",
+          "translation": {
+            "fa": "کرایه چقدر است و هزینهٔ اضافه‌ای دارد؟",
+            "en": "What is the fare, and is there a surcharge?"
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "y",
+        "pronunciation": {
+          "faReading": "ای",
+          "ipa": "/ˈi/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "and"
+        },
+        "example": {
+          "text": "¿Cuál es la tarifa y hay algún suplemento?",
+          "translation": {
+            "fa": "کرایه چقدر است و هزینهٔ اضافه‌ای دارد؟",
+            "en": "What is the fare, and is there a surcharge?"
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "hay",
+        "pronunciation": {
+          "faReading": "اَی",
+          "ipa": "/ˈai/"
+        },
+        "meaning": {
+          "fa": "وجود دارد",
+          "en": "there is; there are"
+        },
+        "example": {
+          "text": "¿Cuál es la tarifa y hay algún suplemento?",
+          "translation": {
+            "fa": "کرایه چقدر است و هزینهٔ اضافه‌ای دارد؟",
+            "en": "What is the fare, and is there a surcharge?"
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "algún",
+        "pronunciation": {
+          "faReading": "اَلگون",
+          "ipa": "/alɡˈun/"
+        },
+        "meaning": {
+          "fa": "یک؛ نوعی",
+          "en": "some; any"
+        },
+        "example": {
+          "text": "¿Cuál es la tarifa y hay algún suplemento?",
+          "translation": {
+            "fa": "کرایه چقدر است و هزینهٔ اضافه‌ای دارد؟",
+            "en": "What is the fare, and is there a surcharge?"
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "suplemento",
+        "pronunciation": {
+          "faReading": "سوپلِمِنتُ",
+          "ipa": "/sˌuplemˈento/"
+        },
+        "meaning": {
+          "fa": "هزینهٔ اضافه",
+          "en": "surcharge"
+        },
+        "example": {
+          "text": "¿Cuál es la tarifa y hay algún suplemento?",
+          "translation": {
+            "fa": "کرایه چقدر است و هزینهٔ اضافه‌ای دارد؟",
+            "en": "What is the fare, and is there a surcharge?"
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "para",
+        "pronunciation": {
+          "faReading": "پارا",
+          "ipa": "/pˈaɾa/"
+        },
+        "meaning": {
+          "fa": "برای",
+          "en": "for; in order to"
+        },
+        "example": {
+          "text": "Para este trayecto acordamos veinte unidades, sin suplemento en este ejemplo; confirmémoslo antes de salir.",
+          "translation": {
+            "fa": "برای این مسیر در این مثال بیست واحد بدون اضافه توافق می‌کنیم؛ پیش از حرکت تأیید کنیم.",
+            "en": "For this trip we agree on twenty units without a surcharge in this example; let us confirm before leaving."
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "este",
+        "pronunciation": {
+          "faReading": "اِستِ",
+          "ipa": "/ˈeste/"
+        },
+        "meaning": {
+          "fa": "این، مذکر",
+          "en": "this, masculine"
+        },
+        "example": {
+          "text": "Para este trayecto acordamos veinte unidades, sin suplemento en este ejemplo; confirmémoslo antes de salir.",
+          "translation": {
+            "fa": "برای این مسیر در این مثال بیست واحد بدون اضافه توافق می‌کنیم؛ پیش از حرکت تأیید کنیم.",
+            "en": "For this trip we agree on twenty units without a surcharge in this example; let us confirm before leaving."
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "trayecto",
+        "pronunciation": {
+          "faReading": "ترایِکتُ",
+          "ipa": "/tɾaʝˈekto/"
+        },
+        "meaning": {
+          "fa": "مسیر؛ سفر",
+          "en": "journey"
+        },
+        "example": {
+          "text": "Para este trayecto acordamos veinte unidades, sin suplemento en este ejemplo; confirmémoslo antes de salir.",
+          "translation": {
+            "fa": "برای این مسیر در این مثال بیست واحد بدون اضافه توافق می‌کنیم؛ پیش از حرکت تأیید کنیم.",
+            "en": "For this trip we agree on twenty units without a surcharge in this example; let us confirm before leaving."
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "acordamos",
+        "pronunciation": {
+          "faReading": "اَکُردامُس",
+          "ipa": "/ˌakoɾdˈamos/"
+        },
+        "meaning": {
+          "fa": "توافق می‌کنیم",
+          "en": "we agree"
+        },
+        "example": {
+          "text": "Para este trayecto acordamos veinte unidades, sin suplemento en este ejemplo; confirmémoslo antes de salir.",
+          "translation": {
+            "fa": "برای این مسیر در این مثال بیست واحد بدون اضافه توافق می‌کنیم؛ پیش از حرکت تأیید کنیم.",
+            "en": "For this trip we agree on twenty units without a surcharge in this example; let us confirm before leaving."
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "veinte",
+        "pronunciation": {
+          "faReading": "بِینتِ",
+          "ipa": "/bˈeinte/"
+        },
+        "meaning": {
+          "fa": "بیست",
+          "en": "twenty"
+        },
+        "example": {
+          "text": "Para este trayecto acordamos veinte unidades, sin suplemento en este ejemplo; confirmémoslo antes de salir.",
+          "translation": {
+            "fa": "برای این مسیر در این مثال بیست واحد بدون اضافه توافق می‌کنیم؛ پیش از حرکت تأیید کنیم.",
+            "en": "For this trip we agree on twenty units without a surcharge in this example; let us confirm before leaving."
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "unidades",
+        "pronunciation": {
+          "faReading": "اونیدادِس",
+          "ipa": "/ˌunidˈades/"
+        },
+        "meaning": {
+          "fa": "واحدهای تمرینی قیمت",
+          "en": "illustrative price units"
+        },
+        "example": {
+          "text": "Para este trayecto acordamos veinte unidades, sin suplemento en este ejemplo; confirmémoslo antes de salir.",
+          "translation": {
+            "fa": "برای این مسیر در این مثال بیست واحد بدون اضافه توافق می‌کنیم؛ پیش از حرکت تأیید کنیم.",
+            "en": "For this trip we agree on twenty units without a surcharge in this example; let us confirm before leaving."
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "sin",
+        "pronunciation": {
+          "faReading": "سین",
+          "ipa": "/sˈin/"
+        },
+        "meaning": {
+          "fa": "بدون",
+          "en": "without"
+        },
+        "example": {
+          "text": "Para este trayecto acordamos veinte unidades, sin suplemento en este ejemplo; confirmémoslo antes de salir.",
+          "translation": {
+            "fa": "برای این مسیر در این مثال بیست واحد بدون اضافه توافق می‌کنیم؛ پیش از حرکت تأیید کنیم.",
+            "en": "For this trip we agree on twenty units without a surcharge in this example; let us confirm before leaving."
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "en",
+        "pronunciation": {
+          "faReading": "اِن",
+          "ipa": "/ˈen/"
+        },
+        "meaning": {
+          "fa": "در",
+          "en": "in"
+        },
+        "example": {
+          "text": "Para este trayecto acordamos veinte unidades, sin suplemento en este ejemplo; confirmémoslo antes de salir.",
+          "translation": {
+            "fa": "برای این مسیر در این مثال بیست واحد بدون اضافه توافق می‌کنیم؛ پیش از حرکت تأیید کنیم.",
+            "en": "For this trip we agree on twenty units without a surcharge in this example; let us confirm before leaving."
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "ejemplo",
+        "pronunciation": {
+          "faReading": "اِخِمپلُ",
+          "ipa": "/exˈemplo/"
+        },
+        "meaning": {
+          "fa": "مثال",
+          "en": "example"
+        },
+        "example": {
+          "text": "Para este trayecto acordamos veinte unidades, sin suplemento en este ejemplo; confirmémoslo antes de salir.",
+          "translation": {
+            "fa": "برای این مسیر در این مثال بیست واحد بدون اضافه توافق می‌کنیم؛ پیش از حرکت تأیید کنیم.",
+            "en": "For this trip we agree on twenty units without a surcharge in this example; let us confirm before leaving."
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "confirmémoslo",
+        "pronunciation": {
+          "faReading": "کُنفیرمِمُسلُ",
+          "ipa": "/kˌonfiɾmˈemoslo/"
+        },
+        "meaning": {
+          "fa": "تأییدش کنیم؛ امر ما",
+          "en": "let us confirm it"
+        },
+        "example": {
+          "text": "Para este trayecto acordamos veinte unidades, sin suplemento en este ejemplo; confirmémoslo antes de salir.",
+          "translation": {
+            "fa": "برای این مسیر در این مثال بیست واحد بدون اضافه توافق می‌کنیم؛ پیش از حرکت تأیید کنیم.",
+            "en": "For this trip we agree on twenty units without a surcharge in this example; let us confirm before leaving."
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "antes",
+        "pronunciation": {
+          "faReading": "اَنتِس",
+          "ipa": "/ˈantes/"
+        },
+        "meaning": {
+          "fa": "پیش؛ قبلاً",
+          "en": "before"
+        },
+        "example": {
+          "text": "Para este trayecto acordamos veinte unidades, sin suplemento en este ejemplo; confirmémoslo antes de salir.",
+          "translation": {
+            "fa": "برای این مسیر در این مثال بیست واحد بدون اضافه توافق می‌کنیم؛ پیش از حرکت تأیید کنیم.",
+            "en": "For this trip we agree on twenty units without a surcharge in this example; let us confirm before leaving."
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "de",
+        "pronunciation": {
+          "faReading": "دِ",
+          "ipa": "/dˈe/"
+        },
+        "meaning": {
+          "fa": "از؛ متعلق به",
+          "en": "from; of"
+        },
+        "example": {
+          "text": "Para este trayecto acordamos veinte unidades, sin suplemento en este ejemplo; confirmémoslo antes de salir.",
+          "translation": {
+            "fa": "برای این مسیر در این مثال بیست واحد بدون اضافه توافق می‌کنیم؛ پیش از حرکت تأیید کنیم.",
+            "en": "For this trip we agree on twenty units without a surcharge in this example; let us confirm before leaving."
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "salir",
+        "pronunciation": {
+          "faReading": "سالیر",
+          "ipa": "/salˈiɾ/"
+        },
+        "meaning": {
+          "fa": "حرکت‌کردن",
+          "en": "to leave"
+        },
+        "example": {
+          "text": "Para este trayecto acordamos veinte unidades, sin suplemento en este ejemplo; confirmémoslo antes de salir.",
+          "translation": {
+            "fa": "برای این مسیر در این مثال بیست واحد بدون اضافه توافق می‌کنیم؛ پیش از حرکت تأیید کنیم.",
+            "en": "For this trip we agree on twenty units without a surcharge in this example; let us confirm before leaving."
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "acuerdo",
+        "pronunciation": {
+          "faReading": "اَکوِردُ",
+          "ipa": "/akwˈeɾdo/"
+        },
+        "meaning": {
+          "fa": "توافق؛ در de acuerdo: موافق",
+          "en": "agreement; in de acuerdo: in agreement"
+        },
+        "example": {
+          "text": "De acuerdo, ¿puede elegir una ruta adecuada sin correr riesgos?",
+          "translation": {
+            "fa": "موافقم؛ می‌توانید مسیر مناسب را بدون خطرکردن انتخاب کنید؟",
+            "en": "Agreed; can you choose a suitable route without taking risks?"
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "puede",
+        "pronunciation": {
+          "faReading": "پوِدِ",
+          "ipa": "/pwˈede/"
+        },
+        "meaning": {
+          "fa": "می‌توانید؛ می‌تواند",
+          "en": "can, formal you; can"
+        },
+        "example": {
+          "text": "De acuerdo, ¿puede elegir una ruta adecuada sin correr riesgos?",
+          "translation": {
+            "fa": "موافقم؛ می‌توانید مسیر مناسب را بدون خطرکردن انتخاب کنید؟",
+            "en": "Agreed; can you choose a suitable route without taking risks?"
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "elegir",
+        "pronunciation": {
+          "faReading": "اِلِخیر",
+          "ipa": "/ˌelexˈiɾ/"
+        },
+        "meaning": {
+          "fa": "انتخاب‌کردن",
+          "en": "to choose"
+        },
+        "example": {
+          "text": "De acuerdo, ¿puede elegir una ruta adecuada sin correr riesgos?",
+          "translation": {
+            "fa": "موافقم؛ می‌توانید مسیر مناسب را بدون خطرکردن انتخاب کنید؟",
+            "en": "Agreed; can you choose a suitable route without taking risks?"
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "una",
+        "pronunciation": {
+          "faReading": "اونا",
+          "ipa": "/ˈuna/"
+        },
+        "meaning": {
+          "fa": "یک، مؤنث",
+          "en": "a; one, feminine"
+        },
+        "example": {
+          "text": "De acuerdo, ¿puede elegir una ruta adecuada sin correr riesgos?",
+          "translation": {
+            "fa": "موافقم؛ می‌توانید مسیر مناسب را بدون خطرکردن انتخاب کنید؟",
+            "en": "Agreed; can you choose a suitable route without taking risks?"
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "ruta",
+        "pronunciation": {
+          "faReading": "روتا",
+          "ipa": "/rˈuta/"
+        },
+        "meaning": {
+          "fa": "مسیر",
+          "en": "route"
+        },
+        "example": {
+          "text": "De acuerdo, ¿puede elegir una ruta adecuada sin correr riesgos?",
+          "translation": {
+            "fa": "موافقم؛ می‌توانید مسیر مناسب را بدون خطرکردن انتخاب کنید؟",
+            "en": "Agreed; can you choose a suitable route without taking risks?"
+          }
+        }
+      },
+      {
+        "id": "w044",
+        "text": "adecuada",
+        "pronunciation": {
+          "faReading": "اَدِکوادا",
+          "ipa": "/ˌadekwˈada/"
+        },
+        "meaning": {
+          "fa": "مناسب؛ مؤنث",
+          "en": "suitable; feminine"
+        },
+        "example": {
+          "text": "De acuerdo, ¿puede elegir una ruta adecuada sin correr riesgos?",
+          "translation": {
+            "fa": "موافقم؛ می‌توانید مسیر مناسب را بدون خطرکردن انتخاب کنید؟",
+            "en": "Agreed; can you choose a suitable route without taking risks?"
+          }
+        }
+      },
+      {
+        "id": "w045",
+        "text": "correr",
+        "pronunciation": {
+          "faReading": "کُرِر",
+          "ipa": "/korˈeɾ/"
+        },
+        "meaning": {
+          "fa": "خطرکردن؛ در correr riesgos",
+          "en": "to take; in correr riesgos: take risks"
+        },
+        "example": {
+          "text": "De acuerdo, ¿puede elegir una ruta adecuada sin correr riesgos?",
+          "translation": {
+            "fa": "موافقم؛ می‌توانید مسیر مناسب را بدون خطرکردن انتخاب کنید؟",
+            "en": "Agreed; can you choose a suitable route without taking risks?"
+          }
+        }
+      },
+      {
+        "id": "w046",
+        "text": "riesgos",
+        "pronunciation": {
+          "faReading": "ریِسگُس",
+          "ipa": "/riˈesɡos/"
+        },
+        "meaning": {
+          "fa": "ریسک‌ها",
+          "en": "risks"
+        },
+        "example": {
+          "text": "De acuerdo, ¿puede elegir una ruta adecuada sin correr riesgos?",
+          "translation": {
+            "fa": "موافقم؛ می‌توانید مسیر مناسب را بدون خطرکردن انتخاب کنید؟",
+            "en": "Agreed; can you choose a suitable route without taking risks?"
+          }
+        }
+      },
+      {
+        "id": "w047",
+        "text": "respetaré",
+        "pronunciation": {
+          "faReading": "رِسپِتارِ",
+          "ipa": "/rˌespetaɾˈe/"
+        },
+        "meaning": {
+          "fa": "رعایت خواهم کرد",
+          "en": "I will respect"
+        },
+        "example": {
+          "text": "Sí, respetaré las normas; la carretera del aeropuerto puede estar congestionada.",
+          "translation": {
+            "fa": "بله؛ مقررات را رعایت می‌کنم؛ جادهٔ فرودگاه ممکن است پرترافیک باشد.",
+            "en": "Yes; I will follow the rules; the airport road may be congested."
+          }
+        }
+      },
+      {
+        "id": "w048",
+        "text": "las",
+        "pronunciation": {
+          "faReading": "لاس",
+          "ipa": "/lˈas/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مؤنث جمع",
+          "en": "the, feminine plural"
+        },
+        "example": {
+          "text": "Sí, respetaré las normas; la carretera del aeropuerto puede estar congestionada.",
+          "translation": {
+            "fa": "بله؛ مقررات را رعایت می‌کنم؛ جادهٔ فرودگاه ممکن است پرترافیک باشد.",
+            "en": "Yes; I will follow the rules; the airport road may be congested."
+          }
+        }
+      },
+      {
+        "id": "w049",
+        "text": "normas",
+        "pronunciation": {
+          "faReading": "نُرماس",
+          "ipa": "/nˈoɾmas/"
+        },
+        "meaning": {
+          "fa": "قوانین",
+          "en": "rules"
+        },
+        "example": {
+          "text": "Sí, respetaré las normas; la carretera del aeropuerto puede estar congestionada.",
+          "translation": {
+            "fa": "بله؛ مقررات را رعایت می‌کنم؛ جادهٔ فرودگاه ممکن است پرترافیک باشد.",
+            "en": "Yes; I will follow the rules; the airport road may be congested."
+          }
+        }
+      },
+      {
+        "id": "w050",
+        "text": "carretera",
+        "pronunciation": {
+          "faReading": "کارِتِرا",
+          "ipa": "/kˌaretˈeɾa/"
+        },
+        "meaning": {
+          "fa": "جاده",
+          "en": "road"
+        },
+        "example": {
+          "text": "Sí, respetaré las normas; la carretera del aeropuerto puede estar congestionada.",
+          "translation": {
+            "fa": "بله؛ مقررات را رعایت می‌کنم؛ جادهٔ فرودگاه ممکن است پرترافیک باشد.",
+            "en": "Yes; I will follow the rules; the airport road may be congested."
+          }
+        }
+      },
+      {
+        "id": "w051",
+        "text": "del",
+        "pronunciation": {
+          "faReading": "دِل",
+          "ipa": "/dˈel/"
+        },
+        "meaning": {
+          "fa": "ازِ؛ ترکیب de و el",
+          "en": "of the; de + el"
+        },
+        "example": {
+          "text": "Sí, respetaré las normas; la carretera del aeropuerto puede estar congestionada.",
+          "translation": {
+            "fa": "بله؛ مقررات را رعایت می‌کنم؛ جادهٔ فرودگاه ممکن است پرترافیک باشد.",
+            "en": "Yes; I will follow the rules; the airport road may be congested."
+          }
+        }
+      },
+      {
+        "id": "w052",
+        "text": "estar",
+        "pronunciation": {
+          "faReading": "اِستار",
+          "ipa": "/estˈaɾ/"
+        },
+        "meaning": {
+          "fa": "بودن؛ حالت یا مکان",
+          "en": "to be; state or location"
+        },
+        "example": {
+          "text": "Sí, respetaré las normas; la carretera del aeropuerto puede estar congestionada.",
+          "translation": {
+            "fa": "بله؛ مقررات را رعایت می‌کنم؛ جادهٔ فرودگاه ممکن است پرترافیک باشد.",
+            "en": "Yes; I will follow the rules; the airport road may be congested."
+          }
+        }
+      },
+      {
+        "id": "w053",
+        "text": "congestionada",
+        "pronunciation": {
+          "faReading": "کُنخِستیُنادا",
+          "ipa": "/kˌoŋxestjonˈada/"
+        },
+        "meaning": {
+          "fa": "پرترافیک؛ مؤنث",
+          "en": "congested; feminine"
+        },
+        "example": {
+          "text": "Sí, respetaré las normas; la carretera del aeropuerto puede estar congestionada.",
+          "translation": {
+            "fa": "بله؛ مقررات را رعایت می‌کنم؛ جادهٔ فرودگاه ممکن است پرترافیک باشد.",
+            "en": "Yes; I will follow the rules; the airport road may be congested."
+          }
+        }
+      },
+      {
+        "id": "w054",
+        "text": "mi",
+        "pronunciation": {
+          "faReading": "می",
+          "ipa": "/mˈi/"
+        },
+        "meaning": {
+          "fa": "من؛ ملکی",
+          "en": "my"
+        },
+        "example": {
+          "text": "Mi vuelo sale en una hora y media, sé que debo contar también con los trámites del aeropuerto.",
+          "translation": {
+            "fa": "پروازم یک ساعت و نیم دیگر است؛ می‌دانم زمان کارهای فرودگاه را هم باید حساب کنم.",
+            "en": "My flight leaves in an hour and a half; I know I must also allow for airport procedures."
+          }
+        }
+      },
+      {
+        "id": "w055",
+        "text": "vuelo",
+        "pronunciation": {
+          "faReading": "بوِلُ",
+          "ipa": "/bwˈelo/"
+        },
+        "meaning": {
+          "fa": "پرواز",
+          "en": "flight"
+        },
+        "example": {
+          "text": "Mi vuelo sale en una hora y media, sé que debo contar también con los trámites del aeropuerto.",
+          "translation": {
+            "fa": "پروازم یک ساعت و نیم دیگر است؛ می‌دانم زمان کارهای فرودگاه را هم باید حساب کنم.",
+            "en": "My flight leaves in an hour and a half; I know I must also allow for airport procedures."
+          }
+        }
+      },
+      {
+        "id": "w056",
+        "text": "sale",
+        "pronunciation": {
+          "faReading": "سالِ",
+          "ipa": "/sˈale/"
+        },
+        "meaning": {
+          "fa": "حرکت می‌کند؛ دربارهٔ قطار یا پرواز",
+          "en": "departs; of a train or flight"
+        },
+        "example": {
+          "text": "Mi vuelo sale en una hora y media, sé que debo contar también con los trámites del aeropuerto.",
+          "translation": {
+            "fa": "پروازم یک ساعت و نیم دیگر است؛ می‌دانم زمان کارهای فرودگاه را هم باید حساب کنم.",
+            "en": "My flight leaves in an hour and a half; I know I must also allow for airport procedures."
+          }
+        }
+      },
+      {
+        "id": "w057",
+        "text": "hora",
+        "pronunciation": {
+          "faReading": "اُرا",
+          "ipa": "/ˈoɾa/"
+        },
+        "meaning": {
+          "fa": "ساعت؛ زمان",
+          "en": "time; hour"
+        },
+        "example": {
+          "text": "Mi vuelo sale en una hora y media, sé que debo contar también con los trámites del aeropuerto.",
+          "translation": {
+            "fa": "پروازم یک ساعت و نیم دیگر است؛ می‌دانم زمان کارهای فرودگاه را هم باید حساب کنم.",
+            "en": "My flight leaves in an hour and a half; I know I must also allow for airport procedures."
+          }
+        }
+      },
+      {
+        "id": "w058",
+        "text": "media",
+        "pronunciation": {
+          "faReading": "مِدیا",
+          "ipa": "/mˈedja/"
+        },
+        "meaning": {
+          "fa": "نیم؛ مؤنث",
+          "en": "half"
+        },
+        "example": {
+          "text": "Mi vuelo sale en una hora y media, sé que debo contar también con los trámites del aeropuerto.",
+          "translation": {
+            "fa": "پروازم یک ساعت و نیم دیگر است؛ می‌دانم زمان کارهای فرودگاه را هم باید حساب کنم.",
+            "en": "My flight leaves in an hour and a half; I know I must also allow for airport procedures."
+          }
+        }
+      },
+      {
+        "id": "w059",
+        "text": "sé",
+        "pronunciation": {
+          "faReading": "سِ",
+          "ipa": "/sˈe/"
+        },
+        "meaning": {
+          "fa": "می‌دانم",
+          "en": "I know"
+        },
+        "example": {
+          "text": "Mi vuelo sale en una hora y media, sé que debo contar también con los trámites del aeropuerto.",
+          "translation": {
+            "fa": "پروازم یک ساعت و نیم دیگر است؛ می‌دانم زمان کارهای فرودگاه را هم باید حساب کنم.",
+            "en": "My flight leaves in an hour and a half; I know I must also allow for airport procedures."
+          }
+        }
+      },
+      {
+        "id": "w060",
+        "text": "que",
+        "pronunciation": {
+          "faReading": "کِ",
+          "ipa": "/kˈe/"
+        },
+        "meaning": {
+          "fa": "که؛ پیوند یا ضمیر موصولی",
+          "en": "that; conjunction or relative pronoun"
+        },
+        "example": {
+          "text": "Mi vuelo sale en una hora y media, sé que debo contar también con los trámites del aeropuerto.",
+          "translation": {
+            "fa": "پروازم یک ساعت و نیم دیگر است؛ می‌دانم زمان کارهای فرودگاه را هم باید حساب کنم.",
+            "en": "My flight leaves in an hour and a half; I know I must also allow for airport procedures."
+          }
+        }
+      },
+      {
+        "id": "w061",
+        "text": "debo",
+        "pronunciation": {
+          "faReading": "دِبُ",
+          "ipa": "/dˈebo/"
+        },
+        "meaning": {
+          "fa": "باید؛ اول‌شخص",
+          "en": "I must"
+        },
+        "example": {
+          "text": "Mi vuelo sale en una hora y media, sé que debo contar también con los trámites del aeropuerto.",
+          "translation": {
+            "fa": "پروازم یک ساعت و نیم دیگر است؛ می‌دانم زمان کارهای فرودگاه را هم باید حساب کنم.",
+            "en": "My flight leaves in an hour and a half; I know I must also allow for airport procedures."
+          }
+        }
+      },
+      {
+        "id": "w062",
+        "text": "contar",
+        "pronunciation": {
+          "faReading": "کُنتار",
+          "ipa": "/kontˈaɾ/"
+        },
+        "meaning": {
+          "fa": "در نظر گرفتن؛ در contar con",
+          "en": "to allow for; in contar con"
+        },
+        "example": {
+          "text": "Mi vuelo sale en una hora y media, sé que debo contar también con los trámites del aeropuerto.",
+          "translation": {
+            "fa": "پروازم یک ساعت و نیم دیگر است؛ می‌دانم زمان کارهای فرودگاه را هم باید حساب کنم.",
+            "en": "My flight leaves in an hour and a half; I know I must also allow for airport procedures."
+          }
+        }
+      },
+      {
+        "id": "w063",
+        "text": "también",
+        "pronunciation": {
+          "faReading": "تامبیِن",
+          "ipa": "/tambjˈen/"
+        },
+        "meaning": {
+          "fa": "هم؛ نیز",
+          "en": "also; too"
+        },
+        "example": {
+          "text": "Mi vuelo sale en una hora y media, sé que debo contar también con los trámites del aeropuerto.",
+          "translation": {
+            "fa": "پروازم یک ساعت و نیم دیگر است؛ می‌دانم زمان کارهای فرودگاه را هم باید حساب کنم.",
+            "en": "My flight leaves in an hour and a half; I know I must also allow for airport procedures."
+          }
+        }
+      },
+      {
+        "id": "w064",
+        "text": "con",
+        "pronunciation": {
+          "faReading": "کُن",
+          "ipa": "/kˈon/"
+        },
+        "meaning": {
+          "fa": "با",
+          "en": "with"
+        },
+        "example": {
+          "text": "Mi vuelo sale en una hora y media, sé que debo contar también con los trámites del aeropuerto.",
+          "translation": {
+            "fa": "پروازم یک ساعت و نیم دیگر است؛ می‌دانم زمان کارهای فرودگاه را هم باید حساب کنم.",
+            "en": "My flight leaves in an hour and a half; I know I must also allow for airport procedures."
+          }
+        }
+      },
+      {
+        "id": "w065",
+        "text": "los",
+        "pronunciation": {
+          "faReading": "لُس",
+          "ipa": "/lˈos/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مذکر جمع",
+          "en": "the; masculine plural"
+        },
+        "example": {
+          "text": "Mi vuelo sale en una hora y media, sé que debo contar también con los trámites del aeropuerto.",
+          "translation": {
+            "fa": "پروازم یک ساعت و نیم دیگر است؛ می‌دانم زمان کارهای فرودگاه را هم باید حساب کنم.",
+            "en": "My flight leaves in an hour and a half; I know I must also allow for airport procedures."
+          }
+        }
+      },
+      {
+        "id": "w066",
+        "text": "trámites",
+        "pronunciation": {
+          "faReading": "ترامیتِس",
+          "ipa": "/tɾˈamites/"
+        },
+        "meaning": {
+          "fa": "تشریفات فرودگاه",
+          "en": "airport procedures"
+        },
+        "example": {
+          "text": "Mi vuelo sale en una hora y media, sé que debo contar también con los trámites del aeropuerto.",
+          "translation": {
+            "fa": "پروازم یک ساعت و نیم دیگر است؛ می‌دانم زمان کارهای فرودگاه را هم باید حساب کنم.",
+            "en": "My flight leaves in an hour and a half; I know I must also allow for airport procedures."
+          }
+        }
+      },
+      {
+        "id": "w067",
+        "text": "no",
+        "pronunciation": {
+          "faReading": "نُ",
+          "ipa": "/nˈo/"
+        },
+        "meaning": {
+          "fa": "نه؛ منفی‌ساز",
+          "en": "no; not"
+        },
+        "example": {
+          "text": "No puedo garantizar que llegue al vuelo; confirme las indicaciones de su compañía aérea. ¿Lleva equipaje?",
+          "translation": {
+            "fa": "تضمین نمی‌کنم به پرواز برسید؛ دستور شرکت هواپیمایی را بررسی کنید؛ بار دارید؟",
+            "en": "I cannot guarantee you will catch the flight; check your airline’s instructions. Do you have luggage?"
+          }
+        }
+      },
+      {
+        "id": "w068",
+        "text": "puedo",
+        "pronunciation": {
+          "faReading": "پوِدُ",
+          "ipa": "/pwˈedo/"
+        },
+        "meaning": {
+          "fa": "می‌توانم",
+          "en": "I can"
+        },
+        "example": {
+          "text": "No puedo garantizar que llegue al vuelo; confirme las indicaciones de su compañía aérea. ¿Lleva equipaje?",
+          "translation": {
+            "fa": "تضمین نمی‌کنم به پرواز برسید؛ دستور شرکت هواپیمایی را بررسی کنید؛ بار دارید؟",
+            "en": "I cannot guarantee you will catch the flight; check your airline’s instructions. Do you have luggage?"
+          }
+        }
+      },
+      {
+        "id": "w069",
+        "text": "garantizar",
+        "pronunciation": {
+          "faReading": "گارانتیسار",
+          "ipa": "/ɡˌaɾantisˈaɾ/"
+        },
+        "meaning": {
+          "fa": "تضمین‌کردن",
+          "en": "to guarantee"
+        },
+        "example": {
+          "text": "No puedo garantizar que llegue al vuelo; confirme las indicaciones de su compañía aérea. ¿Lleva equipaje?",
+          "translation": {
+            "fa": "تضمین نمی‌کنم به پرواز برسید؛ دستور شرکت هواپیمایی را بررسی کنید؛ بار دارید؟",
+            "en": "I cannot guarantee you will catch the flight; check your airline’s instructions. Do you have luggage?"
+          }
+        }
+      },
+      {
+        "id": "w070",
+        "text": "llegue",
+        "pronunciation": {
+          "faReading": "یِگِ",
+          "ipa": "/ʝˈeɡe/"
+        },
+        "meaning": {
+          "fa": "برسید؛ التزامی رسمی",
+          "en": "you arrive; formal subjunctive"
+        },
+        "example": {
+          "text": "No puedo garantizar que llegue al vuelo; confirme las indicaciones de su compañía aérea. ¿Lleva equipaje?",
+          "translation": {
+            "fa": "تضمین نمی‌کنم به پرواز برسید؛ دستور شرکت هواپیمایی را بررسی کنید؛ بار دارید؟",
+            "en": "I cannot guarantee you will catch the flight; check your airline’s instructions. Do you have luggage?"
+          }
+        }
+      },
+      {
+        "id": "w071",
+        "text": "confirme",
+        "pronunciation": {
+          "faReading": "کُنفیرمِ",
+          "ipa": "/konfˈiɾme/"
+        },
+        "meaning": {
+          "fa": "بررسی و تأیید کنید؛ امر رسمی",
+          "en": "check; formal command"
+        },
+        "example": {
+          "text": "No puedo garantizar que llegue al vuelo; confirme las indicaciones de su compañía aérea. ¿Lleva equipaje?",
+          "translation": {
+            "fa": "تضمین نمی‌کنم به پرواز برسید؛ دستور شرکت هواپیمایی را بررسی کنید؛ بار دارید؟",
+            "en": "I cannot guarantee you will catch the flight; check your airline’s instructions. Do you have luggage?"
+          }
+        }
+      },
+      {
+        "id": "w072",
+        "text": "indicaciones",
+        "pronunciation": {
+          "faReading": "ایندیکاسیُنِس",
+          "ipa": "/ˌindikasjˈones/"
+        },
+        "meaning": {
+          "fa": "دستورها",
+          "en": "instructions"
+        },
+        "example": {
+          "text": "No puedo garantizar que llegue al vuelo; confirme las indicaciones de su compañía aérea. ¿Lleva equipaje?",
+          "translation": {
+            "fa": "تضمین نمی‌کنم به پرواز برسید؛ دستور شرکت هواپیمایی را بررسی کنید؛ بار دارید؟",
+            "en": "I cannot guarantee you will catch the flight; check your airline’s instructions. Do you have luggage?"
+          }
+        }
+      },
+      {
+        "id": "w073",
+        "text": "su",
+        "pronunciation": {
+          "faReading": "سو",
+          "ipa": "/sˈu/"
+        },
+        "meaning": {
+          "fa": "شما؛ ملکی رسمی",
+          "en": "your; formal"
+        },
+        "example": {
+          "text": "No puedo garantizar que llegue al vuelo; confirme las indicaciones de su compañía aérea. ¿Lleva equipaje?",
+          "translation": {
+            "fa": "تضمین نمی‌کنم به پرواز برسید؛ دستور شرکت هواپیمایی را بررسی کنید؛ بار دارید؟",
+            "en": "I cannot guarantee you will catch the flight; check your airline’s instructions. Do you have luggage?"
+          }
+        }
+      },
+      {
+        "id": "w074",
+        "text": "compañía",
+        "pronunciation": {
+          "faReading": "کُمپانییا",
+          "ipa": "/kˌompaɲˈia/"
+        },
+        "meaning": {
+          "fa": "شرکت؛ در compañía aérea: شرکت هواپیمایی",
+          "en": "company; in compañía aérea: airline"
+        },
+        "example": {
+          "text": "No puedo garantizar que llegue al vuelo; confirme las indicaciones de su compañía aérea. ¿Lleva equipaje?",
+          "translation": {
+            "fa": "تضمین نمی‌کنم به پرواز برسید؛ دستور شرکت هواپیمایی را بررسی کنید؛ بار دارید؟",
+            "en": "I cannot guarantee you will catch the flight; check your airline’s instructions. Do you have luggage?"
+          }
+        }
+      },
+      {
+        "id": "w075",
+        "text": "aérea",
+        "pronunciation": {
+          "faReading": "اَِرِا",
+          "ipa": "/aˈeɾea/"
+        },
+        "meaning": {
+          "fa": "هوایی؛ در compañía aérea",
+          "en": "air; in compañía aérea: airline"
+        },
+        "example": {
+          "text": "No puedo garantizar que llegue al vuelo; confirme las indicaciones de su compañía aérea. ¿Lleva equipaje?",
+          "translation": {
+            "fa": "تضمین نمی‌کنم به پرواز برسید؛ دستور شرکت هواپیمایی را بررسی کنید؛ بار دارید؟",
+            "en": "I cannot guarantee you will catch the flight; check your airline’s instructions. Do you have luggage?"
+          }
+        }
+      },
+      {
+        "id": "w076",
+        "text": "lleva",
+        "pronunciation": {
+          "faReading": "یِبا",
+          "ipa": "/ʝˈeba/"
+        },
+        "meaning": {
+          "fa": "همراه دارید؛ رسمی",
+          "en": "you have with you; formal"
+        },
+        "example": {
+          "text": "No puedo garantizar que llegue al vuelo; confirme las indicaciones de su compañía aérea. ¿Lleva equipaje?",
+          "translation": {
+            "fa": "تضمین نمی‌کنم به پرواز برسید؛ دستور شرکت هواپیمایی را بررسی کنید؛ بار دارید؟",
+            "en": "I cannot guarantee you will catch the flight; check your airline’s instructions. Do you have luggage?"
+          }
+        }
+      },
+      {
+        "id": "w077",
+        "text": "equipaje",
+        "pronunciation": {
+          "faReading": "اِکیپاخِ",
+          "ipa": "/ˌekipˈaxe/"
+        },
+        "meaning": {
+          "fa": "بار سفر",
+          "en": "luggage"
+        },
+        "example": {
+          "text": "No puedo garantizar que llegue al vuelo; confirme las indicaciones de su compañía aérea. ¿Lleva equipaje?",
+          "translation": {
+            "fa": "تضمین نمی‌کنم به پرواز برسید؛ دستور شرکت هواپیمایی را بررسی کنید؛ بار دارید؟",
+            "en": "I cannot guarantee you will catch the flight; check your airline’s instructions. Do you have luggage?"
+          }
+        }
+      },
+      {
+        "id": "w078",
+        "text": "solo",
+        "pronunciation": {
+          "faReading": "سُلُ",
+          "ipa": "/sˈolo/"
+        },
+        "meaning": {
+          "fa": "فقط",
+          "en": "just; only"
+        },
+        "example": {
+          "text": "Solo esta maleta, ya está en el maletero.",
+          "translation": {
+            "fa": "فقط این چمدان؛ الان در صندوق است.",
+            "en": "Just this suitcase; it is already in the trunk."
+          }
+        }
+      },
+      {
+        "id": "w079",
+        "text": "esta",
+        "pronunciation": {
+          "faReading": "اِستا",
+          "ipa": "/ˈesta/"
+        },
+        "meaning": {
+          "fa": "این، مؤنث",
+          "en": "this, feminine"
+        },
+        "example": {
+          "text": "Solo esta maleta, ya está en el maletero.",
+          "translation": {
+            "fa": "فقط این چمدان؛ الان در صندوق است.",
+            "en": "Just this suitcase; it is already in the trunk."
+          }
+        }
+      },
+      {
+        "id": "w080",
+        "text": "maleta",
+        "pronunciation": {
+          "faReading": "مالِتا",
+          "ipa": "/malˈeta/"
+        },
+        "meaning": {
+          "fa": "چمدان",
+          "en": "suitcase"
+        },
+        "example": {
+          "text": "Solo esta maleta, ya está en el maletero.",
+          "translation": {
+            "fa": "فقط این چمدان؛ الان در صندوق است.",
+            "en": "Just this suitcase; it is already in the trunk."
+          }
+        }
+      },
+      {
+        "id": "w081",
+        "text": "ya",
+        "pronunciation": {
+          "faReading": "یا",
+          "ipa": "/ʝˈa/"
+        },
+        "meaning": {
+          "fa": "قبلاً؛ تاکنون",
+          "en": "already"
+        },
+        "example": {
+          "text": "Solo esta maleta, ya está en el maletero.",
+          "translation": {
+            "fa": "فقط این چمدان؛ الان در صندوق است.",
+            "en": "Just this suitcase; it is already in the trunk."
+          }
+        }
+      },
+      {
+        "id": "w082",
+        "text": "está",
+        "pronunciation": {
+          "faReading": "اِستا",
+          "ipa": "/estˈa/"
+        },
+        "meaning": {
+          "fa": "هست؛ قرار دارد",
+          "en": "is; is located"
+        },
+        "example": {
+          "text": "Solo esta maleta, ya está en el maletero.",
+          "translation": {
+            "fa": "فقط این چمدان؛ الان در صندوق است.",
+            "en": "Just this suitcase; it is already in the trunk."
+          }
+        }
+      },
+      {
+        "id": "w083",
+        "text": "maletero",
+        "pronunciation": {
+          "faReading": "مالِتِرُ",
+          "ipa": "/mˌaletˈeɾo/"
+        },
+        "meaning": {
+          "fa": "صندوق خودرو",
+          "en": "trunk; boot"
+        },
+        "example": {
+          "text": "Solo esta maleta, ya está en el maletero.",
+          "translation": {
+            "fa": "فقط این چمدان؛ الان در صندوق است.",
+            "en": "Just this suitcase; it is already in the trunk."
+          }
+        }
+      },
+      {
+        "id": "w084",
+        "text": "bien",
+        "pronunciation": {
+          "faReading": "بیِن",
+          "ipa": "/bjˈen/"
+        },
+        "meaning": {
+          "fa": "خوب",
+          "en": "well"
+        },
+        "example": {
+          "text": "Bien, salimos cuando esté todo seguro y lleve puesto el cinturón.",
+          "translation": {
+            "fa": "خوب؛ وقتی همه‌چیز امن بود و کمربندتان بسته بود حرکت می‌کنیم.",
+            "en": "Good; we leave when everything is safe and you have your seat belt on."
+          }
+        }
+      },
+      {
+        "id": "w085",
+        "text": "salimos",
+        "pronunciation": {
+          "faReading": "سالیمُس",
+          "ipa": "/salˈimos/"
+        },
+        "meaning": {
+          "fa": "حرکت می‌کنیم",
+          "en": "we leave"
+        },
+        "example": {
+          "text": "Bien, salimos cuando esté todo seguro y lleve puesto el cinturón.",
+          "translation": {
+            "fa": "خوب؛ وقتی همه‌چیز امن بود و کمربندتان بسته بود حرکت می‌کنیم.",
+            "en": "Good; we leave when everything is safe and you have your seat belt on."
+          }
+        }
+      },
+      {
+        "id": "w086",
+        "text": "cuando",
+        "pronunciation": {
+          "faReading": "کواندُ",
+          "ipa": "/kwˈando/"
+        },
+        "meaning": {
+          "fa": "وقتی",
+          "en": "when"
+        },
+        "example": {
+          "text": "Bien, salimos cuando esté todo seguro y lleve puesto el cinturón.",
+          "translation": {
+            "fa": "خوب؛ وقتی همه‌چیز امن بود و کمربندتان بسته بود حرکت می‌کنیم.",
+            "en": "Good; we leave when everything is safe and you have your seat belt on."
+          }
+        }
+      },
+      {
+        "id": "w087",
+        "text": "esté",
+        "pronunciation": {
+          "faReading": "اِستِ",
+          "ipa": "/estˈe/"
+        },
+        "meaning": {
+          "fa": "باشد؛ التزامی estar",
+          "en": "is; subjunctive estar"
+        },
+        "example": {
+          "text": "Bien, salimos cuando esté todo seguro y lleve puesto el cinturón.",
+          "translation": {
+            "fa": "خوب؛ وقتی همه‌چیز امن بود و کمربندتان بسته بود حرکت می‌کنیم.",
+            "en": "Good; we leave when everything is safe and you have your seat belt on."
+          }
+        }
+      },
+      {
+        "id": "w088",
+        "text": "todo",
+        "pronunciation": {
+          "faReading": "تُدُ",
+          "ipa": "/tˈodo/"
+        },
+        "meaning": {
+          "fa": "همه‌چیز؛ تمام",
+          "en": "everything; all"
+        },
+        "example": {
+          "text": "Bien, salimos cuando esté todo seguro y lleve puesto el cinturón.",
+          "translation": {
+            "fa": "خوب؛ وقتی همه‌چیز امن بود و کمربندتان بسته بود حرکت می‌کنیم.",
+            "en": "Good; we leave when everything is safe and you have your seat belt on."
+          }
+        }
+      },
+      {
+        "id": "w089",
+        "text": "seguro",
+        "pronunciation": {
+          "faReading": "سِگورُ",
+          "ipa": "/seɡˈuɾo/"
+        },
+        "meaning": {
+          "fa": "ایمن",
+          "en": "safe"
+        },
+        "example": {
+          "text": "Bien, salimos cuando esté todo seguro y lleve puesto el cinturón.",
+          "translation": {
+            "fa": "خوب؛ وقتی همه‌چیز امن بود و کمربندتان بسته بود حرکت می‌کنیم.",
+            "en": "Good; we leave when everything is safe and you have your seat belt on."
+          }
+        }
+      },
+      {
+        "id": "w090",
+        "text": "lleve",
+        "pronunciation": {
+          "faReading": "یِبِ",
+          "ipa": "/ʝˈebe/"
+        },
+        "meaning": {
+          "fa": "داشته باشید؛ کمربند بسته، التزامی رسمی",
+          "en": "you have on; seat belt, formal subjunctive"
+        },
+        "example": {
+          "text": "Bien, salimos cuando esté todo seguro y lleve puesto el cinturón.",
+          "translation": {
+            "fa": "خوب؛ وقتی همه‌چیز امن بود و کمربندتان بسته بود حرکت می‌کنیم.",
+            "en": "Good; we leave when everything is safe and you have your seat belt on."
+          }
+        }
+      },
+      {
+        "id": "w091",
+        "text": "puesto",
+        "pronunciation": {
+          "faReading": "پوِستُ",
+          "ipa": "/pwˈesto/"
+        },
+        "meaning": {
+          "fa": "بسته؛ در llevar puesto el cinturón",
+          "en": "on; in llevar puesto el cinturón"
+        },
+        "example": {
+          "text": "Bien, salimos cuando esté todo seguro y lleve puesto el cinturón.",
+          "translation": {
+            "fa": "خوب؛ وقتی همه‌چیز امن بود و کمربندتان بسته بود حرکت می‌کنیم.",
+            "en": "Good; we leave when everything is safe and you have your seat belt on."
+          }
+        }
+      },
+      {
+        "id": "w092",
+        "text": "cinturón",
+        "pronunciation": {
+          "faReading": "سینتورُن",
+          "ipa": "/sˌintuɾˈon/"
+        },
+        "meaning": {
+          "fa": "کمربند ایمنی",
+          "en": "seat belt"
+        },
+        "example": {
+          "text": "Bien, salimos cuando esté todo seguro y lleve puesto el cinturón.",
+          "translation": {
+            "fa": "خوب؛ وقتی همه‌چیز امن بود و کمربندتان بسته بود حرکت می‌کنیم.",
+            "en": "Good; we leave when everything is safe and you have your seat belt on."
+          }
+        }
+      },
+      {
+        "id": "w093",
+        "text": "gracias",
+        "pronunciation": {
+          "faReading": "گراسیاس",
+          "ipa": "/ɡɾˈasjas/"
+        },
+        "meaning": {
+          "fa": "ممنون",
+          "en": "thanks"
+        },
+        "example": {
+          "text": "Gracias, aprecio que me explique la estimación sin prometer la llegada al vuelo.",
+          "translation": {
+            "fa": "ممنون؛ قدردانم که برآورد را بدون وعدهٔ رسیدن به پرواز توضیح می‌دهید.",
+            "en": "Thank you; I appreciate your explaining the estimate without promising I will catch the flight."
+          }
+        }
+      },
+      {
+        "id": "w094",
+        "text": "aprecio",
+        "pronunciation": {
+          "faReading": "اَپرِسیُ",
+          "ipa": "/apɾˈesjo/"
+        },
+        "meaning": {
+          "fa": "قدردانی می‌کنم",
+          "en": "I appreciate"
+        },
+        "example": {
+          "text": "Gracias, aprecio que me explique la estimación sin prometer la llegada al vuelo.",
+          "translation": {
+            "fa": "ممنون؛ قدردانم که برآورد را بدون وعدهٔ رسیدن به پرواز توضیح می‌دهید.",
+            "en": "Thank you; I appreciate your explaining the estimate without promising I will catch the flight."
+          }
+        }
+      },
+      {
+        "id": "w095",
+        "text": "me",
+        "pronunciation": {
+          "faReading": "مِ",
+          "ipa": "/mˈe/"
+        },
+        "meaning": {
+          "fa": "من را؛ به من؛ ضمیر بازتابی اول‌شخص",
+          "en": "me; to me; first-person reflexive"
+        },
+        "example": {
+          "text": "Gracias, aprecio que me explique la estimación sin prometer la llegada al vuelo.",
+          "translation": {
+            "fa": "ممنون؛ قدردانم که برآورد را بدون وعدهٔ رسیدن به پرواز توضیح می‌دهید.",
+            "en": "Thank you; I appreciate your explaining the estimate without promising I will catch the flight."
+          }
+        }
+      },
+      {
+        "id": "w096",
+        "text": "explique",
+        "pronunciation": {
+          "faReading": "اِکسپلیکِ",
+          "ipa": "/eksplˈike/"
+        },
+        "meaning": {
+          "fa": "توضیح دهید؛ التزامی رسمی",
+          "en": "you explain; formal subjunctive"
+        },
+        "example": {
+          "text": "Gracias, aprecio que me explique la estimación sin prometer la llegada al vuelo.",
+          "translation": {
+            "fa": "ممنون؛ قدردانم که برآورد را بدون وعدهٔ رسیدن به پرواز توضیح می‌دهید.",
+            "en": "Thank you; I appreciate your explaining the estimate without promising I will catch the flight."
+          }
+        }
+      },
+      {
+        "id": "w097",
+        "text": "estimación",
+        "pronunciation": {
+          "faReading": "اِستیماسیُن",
+          "ipa": "/ˌestimasjˈon/"
+        },
+        "meaning": {
+          "fa": "برآورد",
+          "en": "estimate"
+        },
+        "example": {
+          "text": "Gracias, aprecio que me explique la estimación sin prometer la llegada al vuelo.",
+          "translation": {
+            "fa": "ممنون؛ قدردانم که برآورد را بدون وعدهٔ رسیدن به پرواز توضیح می‌دهید.",
+            "en": "Thank you; I appreciate your explaining the estimate without promising I will catch the flight."
+          }
+        }
+      },
+      {
+        "id": "w098",
+        "text": "prometer",
+        "pronunciation": {
+          "faReading": "پرُمِتِر",
+          "ipa": "/pɾˌometˈeɾ/"
+        },
+        "meaning": {
+          "fa": "قول‌دادن",
+          "en": "to promise"
+        },
+        "example": {
+          "text": "Gracias, aprecio que me explique la estimación sin prometer la llegada al vuelo.",
+          "translation": {
+            "fa": "ممنون؛ قدردانم که برآورد را بدون وعدهٔ رسیدن به پرواز توضیح می‌دهید.",
+            "en": "Thank you; I appreciate your explaining the estimate without promising I will catch the flight."
+          }
+        }
+      },
+      {
+        "id": "w099",
+        "text": "llegada",
+        "pronunciation": {
+          "faReading": "یِگادا",
+          "ipa": "/ʝeɡˈada/"
+        },
+        "meaning": {
+          "fa": "رسیدن",
+          "en": "arrival"
+        },
+        "example": {
+          "text": "Gracias, aprecio que me explique la estimación sin prometer la llegada al vuelo.",
+          "translation": {
+            "fa": "ممنون؛ قدردانم که برآورد را بدون وعدهٔ رسیدن به پرواز توضیح می‌دهید.",
+            "en": "Thank you; I appreciate your explaining the estimate without promising I will catch the flight."
+          }
+        }
+      },
+      {
+        "id": "w100",
+        "text": "hemos",
+        "pronunciation": {
+          "faReading": "اِمُس",
+          "ipa": "/ˈemos/"
+        },
+        "meaning": {
+          "fa": "فعل کمکی گذشتهٔ نقلی، اول‌شخص جمع",
+          "en": "have; first-person plural perfect auxiliary"
+        },
+        "example": {
+          "text": "Ya hemos llegado a la entrada del aeropuerto; el estado de su vuelo y los trámites aún debe comprobarlos usted.",
+          "translation": {
+            "fa": "اکنون به ورودی فرودگاه رسیده‌ایم؛ وضعیت پرواز و کارهایش را هنوز خودتان باید بررسی کنید.",
+            "en": "We have now reached the airport entrance; you still need to check your flight status and procedures yourself."
+          }
+        }
+      },
+      {
+        "id": "w101",
+        "text": "llegado",
+        "pronunciation": {
+          "faReading": "یِگادُ",
+          "ipa": "/ʝeɡˈado/"
+        },
+        "meaning": {
+          "fa": "رسیده",
+          "en": "arrived; participle"
+        },
+        "example": {
+          "text": "Ya hemos llegado a la entrada del aeropuerto; el estado de su vuelo y los trámites aún debe comprobarlos usted.",
+          "translation": {
+            "fa": "اکنون به ورودی فرودگاه رسیده‌ایم؛ وضعیت پرواز و کارهایش را هنوز خودتان باید بررسی کنید.",
+            "en": "We have now reached the airport entrance; you still need to check your flight status and procedures yourself."
+          }
+        }
+      },
+      {
+        "id": "w102",
+        "text": "a",
+        "pronunciation": {
+          "faReading": "اَ",
+          "ipa": "/ˈa/"
+        },
+        "meaning": {
+          "fa": "به؛ نشانگر مفعول شخصی",
+          "en": "to; personal-object marker"
+        },
+        "example": {
+          "text": "Ya hemos llegado a la entrada del aeropuerto; el estado de su vuelo y los trámites aún debe comprobarlos usted.",
+          "translation": {
+            "fa": "اکنون به ورودی فرودگاه رسیده‌ایم؛ وضعیت پرواز و کارهایش را هنوز خودتان باید بررسی کنید.",
+            "en": "We have now reached the airport entrance; you still need to check your flight status and procedures yourself."
+          }
+        }
+      },
+      {
+        "id": "w103",
+        "text": "entrada",
+        "pronunciation": {
+          "faReading": "اِنترادا",
+          "ipa": "/entɾˈada/"
+        },
+        "meaning": {
+          "fa": "ورودی",
+          "en": "entrance"
+        },
+        "example": {
+          "text": "Ya hemos llegado a la entrada del aeropuerto; el estado de su vuelo y los trámites aún debe comprobarlos usted.",
+          "translation": {
+            "fa": "اکنون به ورودی فرودگاه رسیده‌ایم؛ وضعیت پرواز و کارهایش را هنوز خودتان باید بررسی کنید.",
+            "en": "We have now reached the airport entrance; you still need to check your flight status and procedures yourself."
+          }
+        }
+      },
+      {
+        "id": "w104",
+        "text": "estado",
+        "pronunciation": {
+          "faReading": "اِستادُ",
+          "ipa": "/estˈado/"
+        },
+        "meaning": {
+          "fa": "وضعیت",
+          "en": "status"
+        },
+        "example": {
+          "text": "Ya hemos llegado a la entrada del aeropuerto; el estado de su vuelo y los trámites aún debe comprobarlos usted.",
+          "translation": {
+            "fa": "اکنون به ورودی فرودگاه رسیده‌ایم؛ وضعیت پرواز و کارهایش را هنوز خودتان باید بررسی کنید.",
+            "en": "We have now reached the airport entrance; you still need to check your flight status and procedures yourself."
+          }
+        }
+      },
+      {
+        "id": "w105",
+        "text": "trámites",
+        "pronunciation": {
+          "faReading": "ترامیتِس",
+          "ipa": "/tɾˈamites/"
+        },
+        "meaning": {
+          "fa": "کارهای اداری",
+          "en": "errands; administrative tasks"
+        },
+        "example": {
+          "text": "Ya hemos llegado a la entrada del aeropuerto; el estado de su vuelo y los trámites aún debe comprobarlos usted.",
+          "translation": {
+            "fa": "اکنون به ورودی فرودگاه رسیده‌ایم؛ وضعیت پرواز و کارهایش را هنوز خودتان باید بررسی کنید.",
+            "en": "We have now reached the airport entrance; you still need to check your flight status and procedures yourself."
+          }
+        }
+      },
+      {
+        "id": "w106",
+        "text": "aún",
+        "pronunciation": {
+          "faReading": "اَون",
+          "ipa": "/aˈun/"
+        },
+        "meaning": {
+          "fa": "هنوز",
+          "en": "still"
+        },
+        "example": {
+          "text": "Ya hemos llegado a la entrada del aeropuerto; el estado de su vuelo y los trámites aún debe comprobarlos usted.",
+          "translation": {
+            "fa": "اکنون به ورودی فرودگاه رسیده‌ایم؛ وضعیت پرواز و کارهایش را هنوز خودتان باید بررسی کنید.",
+            "en": "We have now reached the airport entrance; you still need to check your flight status and procedures yourself."
+          }
+        }
+      },
+      {
+        "id": "w107",
+        "text": "debe",
+        "pronunciation": {
+          "faReading": "دِبِ",
+          "ipa": "/dˈebe/"
+        },
+        "meaning": {
+          "fa": "باید؛ خطاب رسمی",
+          "en": "you need to; formal"
+        },
+        "example": {
+          "text": "Ya hemos llegado a la entrada del aeropuerto; el estado de su vuelo y los trámites aún debe comprobarlos usted.",
+          "translation": {
+            "fa": "اکنون به ورودی فرودگاه رسیده‌ایم؛ وضعیت پرواز و کارهایش را هنوز خودتان باید بررسی کنید.",
+            "en": "We have now reached the airport entrance; you still need to check your flight status and procedures yourself."
+          }
+        }
+      },
+      {
+        "id": "w108",
+        "text": "comprobarlos",
+        "pronunciation": {
+          "faReading": "کُمپرُبارلُس",
+          "ipa": "/kˌompɾobˈaɾlos/"
+        },
+        "meaning": {
+          "fa": "بررسی‌کردن آنها؛ وضعیت پرواز و تشریفات",
+          "en": "to check them; flight status and procedures"
+        },
+        "example": {
+          "text": "Ya hemos llegado a la entrada del aeropuerto; el estado de su vuelo y los trámites aún debe comprobarlos usted.",
+          "translation": {
+            "fa": "اکنون به ورودی فرودگاه رسیده‌ایم؛ وضعیت پرواز و کارهایش را هنوز خودتان باید بررسی کنید.",
+            "en": "We have now reached the airport entrance; you still need to check your flight status and procedures yourself."
+          }
+        }
+      },
+      {
+        "id": "w109",
+        "text": "usted",
+        "pronunciation": {
+          "faReading": "اوستِد",
+          "ipa": "/ustˈed/"
+        },
+        "meaning": {
+          "fa": "شما، رسمی مفرد",
+          "en": "you, formal singular"
+        },
+        "example": {
+          "text": "Ya hemos llegado a la entrada del aeropuerto; el estado de su vuelo y los trámites aún debe comprobarlos usted.",
+          "translation": {
+            "fa": "اکنون به ورودی فرودگاه رسیده‌ایم؛ وضعیت پرواز و کارهایش را هنوز خودتان باید بررسی کنید.",
+            "en": "We have now reached the airport entrance; you still need to check your flight status and procedures yourself."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "درخواست مؤدبانهٔ جابه‌جایی",
+          "en": "A polite transport request"
+        },
+        "explanation": {
+          "fa": "podría شرطی رسمی و me مفعول مسافر است؛ مقصد فرودگاه است.",
+          "en": "Podría is a polite conditional and me the traveler object; the destination is the airport."
+        },
+        "example": {
+          "text": "Disculpe, ¿podría llevarme al aeropuerto, por favor?",
+          "translation": {
+            "fa": "ببخشید؛ می‌شود لطفاً مرا به فرودگاه ببرید؟",
+            "en": "Excuse me; could you take me to the airport, please?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: podría + infinitivo + me — می‌شود مرا به فرودگاه ببرید",
+          "en": "Pattern: podría + infinitivo + me — could you take me to the airport"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "درخواست مؤدبانهٔ جابه‌جایی",
+              "en": "A polite transport request"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "¿podría llevarme al aeropuerto"
+                },
+                {
+                  "text": "podría + infinitivo + me"
+                },
+                {
+                  "fa": "می‌شود مرا به فرودگاه ببرید",
+                  "en": "could you take me to the airport"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "برآورد سفر",
+          "en": "A journey estimate"
+        },
+        "explanation": {
+          "fa": "calculo فعل اول‌شخص است؛ چهل دقیقه پیش‌بینی وابسته به ترافیک است نه موعد تضمین‌شده.",
+          "en": "Calculo is first-person present; forty minutes is traffic-dependent, not a guaranteed deadline."
+        },
+        "example": {
+          "text": "Sí, calculo unos cuarenta minutos desde aquí, según el tráfico.",
+          "translation": {
+            "fa": "بله؛ از اینجا حدود چهل دقیقه برآورد می‌کنم، بسته به ترافیک.",
+            "en": "Yes; I estimate about forty minutes from here, depending on traffic."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: calculo + duración — حدود چهل دقیقه برآورد می‌کنم",
+          "en": "Pattern: calculo + duración — I estimate about forty minutes"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "برآورد سفر",
+              "en": "A journey estimate"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "calculo unos cuarenta minutos"
+                },
+                {
+                  "text": "calculo + duración"
+                },
+                {
+                  "fa": "حدود چهل دقیقه برآورد می‌کنم",
+                  "en": "I estimate about forty minutes"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "کرایهٔ توافقی همین مثال",
+          "en": "This example’s agreed fare"
+        },
+        "explanation": {
+          "fa": "بیست واحد و نبود اضافه مربوط به همین مسیر مثالی است، نه تعرفهٔ همهٔ تاکسی‌ها.",
+          "en": "Twenty units and no surcharge apply to this example trip, not all taxis."
+        },
+        "example": {
+          "text": "Para este trayecto acordamos veinte unidades, sin suplemento en este ejemplo; confirmémoslo antes de salir.",
+          "translation": {
+            "fa": "برای این مسیر در این مثال بیست واحد بدون اضافه توافق می‌کنیم؛ پیش از حرکت تأیید کنیم.",
+            "en": "For this trip we agree on twenty units without a surcharge in this example; let us confirm before leaving."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: para este trayecto + precio — برای این مسیر بیست واحد توافق می‌کنیم",
+          "en": "Pattern: para este trayecto + precio — for this trip we agree on twenty units"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "کرایهٔ توافقی همین مثال",
+              "en": "This example’s agreed fare"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Para este trayecto acordamos veinte unidades"
+                },
+                {
+                  "text": "para este trayecto + precio"
+                },
+                {
+                  "fa": "برای این مسیر بیست واحد توافق می‌کنیم",
+                  "en": "for this trip we agree on twenty units"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "احتمال ترافیک",
+          "en": "Possible congestion"
+        },
+        "explanation": {
+          "fa": "congestionada برای carretera مؤنث طبیعی‌تر از ocupada است؛ سرعت بیشتر یا نقض مقررات توصیه نشده.",
+          "en": "Congestionada naturally describes a busy road; no speeding or rule-breaking is suggested."
+        },
+        "example": {
+          "text": "Sí, respetaré las normas; la carretera del aeropuerto puede estar congestionada.",
+          "translation": {
+            "fa": "بله؛ مقررات را رعایت می‌کنم؛ جادهٔ فرودگاه ممکن است پرترافیک باشد.",
+            "en": "Yes; I will follow the rules; the airport road may be congested."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: puede estar + adjetivo — ممکن است پرترافیک باشد",
+          "en": "Pattern: puede estar + adjetivo — may be congested"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "احتمال ترافیک",
+              "en": "Possible congestion"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "puede estar congestionada"
+                },
+                {
+                  "text": "puede estar + adjetivo"
+                },
+                {
+                  "fa": "ممکن است پرترافیک باشد",
+                  "en": "may be congested"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "فرودگاه در برابر پرواز",
+          "en": "Airport versus flight"
+        },
+        "explanation": {
+          "fa": "llegue التزامی خطاب رسمی است؛ زمان تشریفات و دستور شرکت جدا از رسیدن به ورودی است.",
+          "en": "Llegue is formal subjunctive; procedures and airline instructions are separate from airport-entrance arrival."
+        },
+        "example": {
+          "text": "No puedo garantizar que llegue al vuelo; confirme las indicaciones de su compañía aérea. ¿Lleva equipaje?",
+          "translation": {
+            "fa": "تضمین نمی‌کنم به پرواز برسید؛ دستور شرکت هواپیمایی را بررسی کنید؛ بار دارید؟",
+            "en": "I cannot guarantee you will catch the flight; check your airline’s instructions. Do you have luggage?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: no puedo garantizar que + subjuntivo — رسیدن به پرواز را تضمین نمی‌کنم",
+          "en": "Pattern: no puedo garantizar que + subjuntivo — I cannot guarantee you catch the flight"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "فرودگاه در برابر پرواز",
+              "en": "Airport versus flight"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "No puedo garantizar que llegue al vuelo"
+                },
+                {
+                  "text": "no puedo garantizar que + subjuntivo"
+                },
+                {
+                  "fa": "رسیدن به پرواز را تضمین نمی‌کنم",
+                  "en": "I cannot guarantee you catch the flight"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g06",
+        "title": {
+          "fa": "رسیدن گزارش‌شده",
+          "en": "Reported arrival"
+        },
+        "explanation": {
+          "fa": "ورودی فرودگاه پایان مسیر گزارش‌شده است؛ انجام تشریفات یا سوارشدن به هواپیما تأیید نشده.",
+          "en": "The entrance is the reported trip endpoint; procedures or flight boarding are not confirmed."
+        },
+        "example": {
+          "text": "Ya hemos llegado a la entrada del aeropuerto; el estado de su vuelo y los trámites aún debe comprobarlos usted.",
+          "translation": {
+            "fa": "اکنون به ورودی فرودگاه رسیده‌ایم؛ وضعیت پرواز و کارهایش را هنوز خودتان باید بررسی کنید.",
+            "en": "We have now reached the airport entrance; you still need to check your flight status and procedures yourself."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: hemos llegado a + lugar — به ورودی فرودگاه رسیده‌ایم",
+          "en": "Pattern: hemos llegado a + lugar — we have reached the airport entrance"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "رسیدن گزارش‌شده",
+              "en": "Reported arrival"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Ya hemos llegado a la entrada del aeropuerto"
+                },
+                {
+                  "text": "hemos llegado a + lugar"
+                },
+                {
+                  "fa": "به ورودی فرودگاه رسیده‌ایم",
+                  "en": "we have reached the airport entrance"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "¿podría llevarme al aeropuerto",
+        "pronunciation": {
+          "faReading": "پُدریا یِبارمِ اَل اَِرُپوِرتُ",
+          "ipa": "/podɾˈia ʝebˈaɾme al ˌaeɾopwˈeɾto/"
+        },
+        "meaning": {
+          "fa": "می‌شود مرا به فرودگاه ببرید",
+          "en": "could you take me to the airport"
+        },
+        "context": {
+          "fa": "podría شرطی رسمی و me مفعول مسافر است؛ مقصد فرودگاه است.",
+          "en": "Podría is a polite conditional and me the traveler object; the destination is the airport."
+        },
+        "example": {
+          "text": "Disculpe, ¿podría llevarme al aeropuerto, por favor?",
+          "translation": {
+            "fa": "ببخشید؛ می‌شود لطفاً مرا به فرودگاه ببرید؟",
+            "en": "Excuse me; could you take me to the airport, please?"
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "calculo unos cuarenta minutos",
+        "pronunciation": {
+          "faReading": "کالکولُ اونُس کوارِنتا مینوتُس",
+          "ipa": "/kalkˈulo ˈunos kwaɾˈenta minˈutos/"
+        },
+        "meaning": {
+          "fa": "حدود چهل دقیقه برآورد می‌کنم",
+          "en": "I estimate about forty minutes"
+        },
+        "context": {
+          "fa": "calculo فعل اول‌شخص است؛ چهل دقیقه پیش‌بینی وابسته به ترافیک است نه موعد تضمین‌شده.",
+          "en": "Calculo is first-person present; forty minutes is traffic-dependent, not a guaranteed deadline."
+        },
+        "example": {
+          "text": "Sí, calculo unos cuarenta minutos desde aquí, según el tráfico.",
+          "translation": {
+            "fa": "بله؛ از اینجا حدود چهل دقیقه برآورد می‌کنم، بسته به ترافیک.",
+            "en": "Yes; I estimate about forty minutes from here, depending on traffic."
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "Para este trayecto acordamos veinte unidades",
+        "pronunciation": {
+          "faReading": "پارا اِستِ ترایِکتُ اَکُردامُس بِینتِ اونیدادِس",
+          "ipa": "/pˌaɾa ˈeste tɾaʝˈekto ˌakoɾdˈamos bˈeinte ˌunidˈades/"
+        },
+        "meaning": {
+          "fa": "برای این مسیر بیست واحد توافق می‌کنیم",
+          "en": "for this trip we agree on twenty units"
+        },
+        "context": {
+          "fa": "بیست واحد و نبود اضافه مربوط به همین مسیر مثالی است، نه تعرفهٔ همهٔ تاکسی‌ها.",
+          "en": "Twenty units and no surcharge apply to this example trip, not all taxis."
+        },
+        "example": {
+          "text": "Para este trayecto acordamos veinte unidades, sin suplemento en este ejemplo; confirmémoslo antes de salir.",
+          "translation": {
+            "fa": "برای این مسیر در این مثال بیست واحد بدون اضافه توافق می‌کنیم؛ پیش از حرکت تأیید کنیم.",
+            "en": "For this trip we agree on twenty units without a surcharge in this example; let us confirm before leaving."
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "puede estar congestionada",
+        "pronunciation": {
+          "faReading": "پوِدِ اِستار کُنخِستیُنادا",
+          "ipa": "/pwˈede estˈaɾ kˌoŋxestjonˈada/"
+        },
+        "meaning": {
+          "fa": "ممکن است پرترافیک باشد",
+          "en": "may be congested"
+        },
+        "context": {
+          "fa": "congestionada برای carretera مؤنث طبیعی‌تر از ocupada است؛ سرعت بیشتر یا نقض مقررات توصیه نشده.",
+          "en": "Congestionada naturally describes a busy road; no speeding or rule-breaking is suggested."
+        },
+        "example": {
+          "text": "Sí, respetaré las normas; la carretera del aeropuerto puede estar congestionada.",
+          "translation": {
+            "fa": "بله؛ مقررات را رعایت می‌کنم؛ جادهٔ فرودگاه ممکن است پرترافیک باشد.",
+            "en": "Yes; I will follow the rules; the airport road may be congested."
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "No puedo garantizar que llegue al vuelo",
+        "pronunciation": {
+          "faReading": "نُ پوِدُ گارانتیسار کِ یِگِ اَل بوِلُ",
+          "ipa": "/nˈo pwˈedo ɡˌaɾantisˈaɾ ke ʝˈeɡe al bwˈelo/"
+        },
+        "meaning": {
+          "fa": "رسیدن به پرواز را تضمین نمی‌کنم",
+          "en": "I cannot guarantee you catch the flight"
+        },
+        "context": {
+          "fa": "llegue التزامی خطاب رسمی است؛ زمان تشریفات و دستور شرکت جدا از رسیدن به ورودی است.",
+          "en": "Llegue is formal subjunctive; procedures and airline instructions are separate from airport-entrance arrival."
+        },
+        "example": {
+          "text": "No puedo garantizar que llegue al vuelo; confirme las indicaciones de su compañía aérea. ¿Lleva equipaje?",
+          "translation": {
+            "fa": "تضمین نمی‌کنم به پرواز برسید؛ دستور شرکت هواپیمایی را بررسی کنید؛ بار دارید؟",
+            "en": "I cannot guarantee you will catch the flight; check your airline’s instructions. Do you have luggage?"
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "Ya hemos llegado a la entrada del aeropuerto",
+        "pronunciation": {
+          "faReading": "یا اِمُس یِگادُ اَ لا اِنترادا دِل اَِرُپوِرتُ",
+          "ipa": "/ʝˈa ˈemos ʝeɡˈado a la entɾˈada del ˌaeɾopwˈeɾto/"
+        },
+        "meaning": {
+          "fa": "به ورودی فرودگاه رسیده‌ایم",
+          "en": "we have reached the airport entrance"
+        },
+        "context": {
+          "fa": "ورودی فرودگاه پایان مسیر گزارش‌شده است؛ انجام تشریفات یا سوارشدن به هواپیما تأیید نشده.",
+          "en": "The entrance is the reported trip endpoint; procedures or flight boarding are not confirmed."
+        },
+        "example": {
+          "text": "Ya hemos llegado a la entrada del aeropuerto; el estado de su vuelo y los trámites aún debe comprobarlos usted.",
+          "translation": {
+            "fa": "اکنون به ورودی فرودگاه رسیده‌ایم؛ وضعیت پرواز و کارهایش را هنوز خودتان باید بررسی کنید.",
+            "en": "We have now reached the airport entrance; you still need to check your flight status and procedures yourself."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "مسافر چه می‌خواهد؟",
+          "en": "What does the traveler request?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "رفتن به فرودگاه",
+              "en": "A trip to the airport"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "بلیط قطار اصفهان",
+              "en": "A train ticket to Isfahan"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "خرید دوچرخه",
+              "en": "Buying a bicycle"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "llevarme al aeropuerto درخواست است.",
+          "en": "Llevarme al aeropuerto is the request."
+        },
+        "evidenceTurnIds": [
+          "t01"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "برآورد مسیر و کرایهٔ همین مثال چیست؟",
+          "en": "What are the trip estimate and fare in this example?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "چهل واحد و بیست دقیقه قطعی",
+              "en": "Forty units and certainly twenty minutes"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "همهٔ تاکسی‌ها همیشه بیست واحد",
+              "en": "Every taxi always costs twenty units"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "حدود چهل دقیقه و بیست واحد بدون اضافه",
+              "en": "About forty minutes and twenty units without a surcharge"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "calculo و para este trayecto دامنه و برآوردند.",
+          "en": "Calculo and para este trayecto mark estimate and scope."
+        },
+        "evidenceTurnIds": [
+          "t02",
+          "t03",
+          "t04"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "چرا رسیدن به پرواز قطعی نیست؟",
+          "en": "Why is catching the flight uncertain?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "راننده باید سرعت غیرمجاز برود",
+              "en": "Driver must speed"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "پرواز یک ساعت و نیم دیگر است و ترافیک/تشریفات باید حساب شوند",
+              "en": "Flight in an hour and a half; traffic and procedures matter"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "فرودگاه بسته است",
+              "en": "Airport is closed"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "no puedo garantizar و trámites محدودیت‌اند.",
+          "en": "No puedo garantizar and trámites state the limits."
+        },
+        "evidenceTurnIds": [
+          "t06",
+          "t07",
+          "t08"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "بار و شرط حرکت چیست؟",
+          "en": "What are the luggage and departure condition?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "یک چمدان در صندوق؛ امن‌بودن و کمربند بسته",
+              "en": "One suitcase in the trunk; safety and seat belt on"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "دوچرخه روی سقف",
+              "en": "Bicycle on the roof"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "بدون کمربند حرکت کرده‌اند",
+              "en": "They left without seat belts"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "maleta ... maletero و cinturón داده‌های صریح‌اند.",
+          "en": "Maleta ... maletero and cinturón are explicit details."
+        },
+        "evidenceTurnIds": [
+          "t09",
+          "t10"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "چه رسیدنی رخ داده؟",
+          "en": "Which arrival has occurred?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "صندلی هواپیما",
+              "en": "The airplane seat"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "هنوز در مبدأ هستند",
+              "en": "Still at the starting point"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "ورودی فرودگاه، نه تأیید سوارشدن به پرواز",
+              "en": "Airport entrance, not confirmed flight boarding"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "entrada del aeropuerto پایان مسیر است؛ پرواز و تشریفات مانده‌اند.",
+          "en": "Entrada del aeropuerto is the endpoint; flight checks and procedures remain."
+        },
+        "evidenceTurnIds": [
+          "t12"
+        ]
+      }
+    ]
+  }
+}
