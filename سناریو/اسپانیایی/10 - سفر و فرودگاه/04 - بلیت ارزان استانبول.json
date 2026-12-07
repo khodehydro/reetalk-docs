@@ -1,0 +1,4326 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "es-t10-s04",
+  "categoryId": "travel-and-airport",
+  "targetLanguage": "es",
+  "locale": "es-419",
+  "level": "A2",
+  "title": {
+    "fa": "بلیت ارزان استانبول",
+    "en": "An Affordable Ticket to Istanbul"
+  },
+  "objective": {
+    "fa": "پیشنهاد پرواز استانبول و هزینهٔ کل و بار را پیش از رزرو و پرداخت بررسی کن.",
+    "en": "Review an Istanbul flight offer, total costs and baggage before booking and payment."
+  },
+  "speakers": [
+    {
+      "id": "reza",
+      "name": "Reza",
+      "gender": "man"
+    },
+    {
+      "id": "agent",
+      "name": "Agent",
+      "gender": "woman"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "reza",
+      "text": "Busco un vuelo a Estambul y quiero comparar el precio total, ¿puede orientarme?",
+      "translation": {
+        "fa": "دنبال پرواز استانبولم و می‌خواهم هزینهٔ کل را مقایسه کنم؛ راهنمایی می‌کنید؟",
+        "en": "I am looking for a flight to Istanbul and want to compare total prices; can you guide me?"
+      },
+      "tokens": [
+        {
+          "surface": "Busco",
+          "gloss": {
+            "fa": "دنبال چیزی هستم",
+            "en": "I am looking for"
+          }
+        },
+        {
+          "surface": "un",
+          "gloss": {
+            "fa": "یک، مذکر",
+            "en": "a; one, masculine"
+          }
+        },
+        {
+          "surface": "vuelo",
+          "gloss": {
+            "fa": "پرواز",
+            "en": "flight"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "به؛ نشانگر مفعول شخصی",
+            "en": "to; personal-object marker"
+          }
+        },
+        {
+          "surface": "Estambul",
+          "gloss": {
+            "fa": "استانبول؛ نام شهر",
+            "en": "Istanbul; city name"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "quiero",
+          "gloss": {
+            "fa": "می‌خواهم",
+            "en": "I want"
+          }
+        },
+        {
+          "surface": "comparar",
+          "gloss": {
+            "fa": "مقایسه‌کردن",
+            "en": "to compare"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "precio",
+          "gloss": {
+            "fa": "قیمت",
+            "en": "price"
+          }
+        },
+        {
+          "surface": "total,",
+          "gloss": {
+            "fa": "کل",
+            "en": "total"
+          }
+        },
+        {
+          "surface": "¿puede",
+          "gloss": {
+            "fa": "می‌توانید؛ می‌تواند",
+            "en": "can, formal you; can"
+          }
+        },
+        {
+          "surface": "orientarme?",
+          "gloss": {
+            "fa": "راهنمایی‌کردن من",
+            "en": "to guide me"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "agent",
+      "text": "Podemos comparar fechas y condiciones, sin suponer que viajar entre semana siempre sea más barato.",
+      "translation": {
+        "fa": "می‌توانیم تاریخ و شرایط را مقایسه کنیم، بدون فرض اینکه وسط هفته همیشه ارزان‌تر است.",
+        "en": "We can compare dates and terms without assuming weekdays are always cheaper."
+      },
+      "tokens": [
+        {
+          "surface": "Podemos",
+          "gloss": {
+            "fa": "می‌توانیم",
+            "en": "we can"
+          }
+        },
+        {
+          "surface": "comparar",
+          "gloss": {
+            "fa": "مقایسه‌کردن",
+            "en": "to compare"
+          }
+        },
+        {
+          "surface": "fechas",
+          "gloss": {
+            "fa": "تاریخ‌ها",
+            "en": "dates"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "condiciones,",
+          "gloss": {
+            "fa": "شرایط",
+            "en": "terms; conditions"
+          }
+        },
+        {
+          "surface": "sin",
+          "gloss": {
+            "fa": "بدون",
+            "en": "without"
+          }
+        },
+        {
+          "surface": "suponer",
+          "gloss": {
+            "fa": "فرض‌کردن",
+            "en": "to assume"
+          }
+        },
+        {
+          "surface": "que",
+          "gloss": {
+            "fa": "که؛ پیوند یا ضمیر موصولی",
+            "en": "that; conjunction or relative pronoun"
+          }
+        },
+        {
+          "surface": "viajar",
+          "gloss": {
+            "fa": "سفرکردن",
+            "en": "to travel"
+          }
+        },
+        {
+          "surface": "entre",
+          "gloss": {
+            "fa": "میان",
+            "en": "between"
+          }
+        },
+        {
+          "surface": "semana",
+          "gloss": {
+            "fa": "هفته",
+            "en": "week"
+          }
+        },
+        {
+          "surface": "siempre",
+          "gloss": {
+            "fa": "همیشه",
+            "en": "always"
+          }
+        },
+        {
+          "surface": "sea",
+          "gloss": {
+            "fa": "باشد؛ التزامی ser",
+            "en": "is; subjunctive of ser"
+          }
+        },
+        {
+          "surface": "más",
+          "gloss": {
+            "fa": "بیشتر",
+            "en": "more"
+          }
+        },
+        {
+          "surface": "barato.",
+          "gloss": {
+            "fa": "ارزان",
+            "en": "cheap"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "reza",
+      "text": "Puedo viajar el martes, ¿qué opción figura para ese día?",
+      "translation": {
+        "fa": "سه‌شنبه می‌توانم سفر کنم؛ چه گزینه‌ای برای آن روز درج شده؟",
+        "en": "I can travel Tuesday; what option is listed for that day?"
+      },
+      "tokens": [
+        {
+          "surface": "Puedo",
+          "gloss": {
+            "fa": "می‌توانم",
+            "en": "I can"
+          }
+        },
+        {
+          "surface": "viajar",
+          "gloss": {
+            "fa": "سفرکردن",
+            "en": "to travel"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "martes,",
+          "gloss": {
+            "fa": "سه‌شنبه",
+            "en": "Tuesday"
+          }
+        },
+        {
+          "surface": "¿qué",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "opción",
+          "gloss": {
+            "fa": "گزینه",
+            "en": "option"
+          }
+        },
+        {
+          "surface": "figura",
+          "gloss": {
+            "fa": "درج شده",
+            "en": "is listed"
+          }
+        },
+        {
+          "surface": "para",
+          "gloss": {
+            "fa": "برای",
+            "en": "for; in order to"
+          }
+        },
+        {
+          "surface": "ese",
+          "gloss": {
+            "fa": "آن، مذکر",
+            "en": "that, masculine"
+          }
+        },
+        {
+          "surface": "día?",
+          "gloss": {
+            "fa": "روز",
+            "en": "day"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "agent",
+      "text": "En esta oferta de ejemplo figura un vuelo del martes por la noche; comprobaremos disponibilidad y precio antes de reservar.",
+      "translation": {
+        "fa": "در این پیشنهاد مثالی پرواز سه‌شنبه شب درج شده؛ پیش از رزرو موجودی و قیمت را بررسی می‌کنیم.",
+        "en": "This example offer lists a Tuesday-night flight; we will check availability and price before booking."
+      },
+      "tokens": [
+        {
+          "surface": "En",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "esta",
+          "gloss": {
+            "fa": "این، مؤنث",
+            "en": "this, feminine"
+          }
+        },
+        {
+          "surface": "oferta",
+          "gloss": {
+            "fa": "پیشنهاد",
+            "en": "offer"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "ejemplo",
+          "gloss": {
+            "fa": "مثال",
+            "en": "example"
+          }
+        },
+        {
+          "surface": "figura",
+          "gloss": {
+            "fa": "درج شده",
+            "en": "is listed"
+          }
+        },
+        {
+          "surface": "un",
+          "gloss": {
+            "fa": "یک، مذکر",
+            "en": "a; one, masculine"
+          }
+        },
+        {
+          "surface": "vuelo",
+          "gloss": {
+            "fa": "پرواز",
+            "en": "flight"
+          }
+        },
+        {
+          "surface": "del",
+          "gloss": {
+            "fa": "ازِ؛ ترکیب de و el",
+            "en": "of the; de + el"
+          }
+        },
+        {
+          "surface": "martes",
+          "gloss": {
+            "fa": "سه‌شنبه",
+            "en": "Tuesday"
+          }
+        },
+        {
+          "surface": "por",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "noche;",
+          "gloss": {
+            "fa": "شب",
+            "en": "night"
+          }
+        },
+        {
+          "surface": "comprobaremos",
+          "gloss": {
+            "fa": "بررسی خواهیم کرد",
+            "en": "we will check"
+          }
+        },
+        {
+          "surface": "disponibilidad",
+          "gloss": {
+            "fa": "ظرفیت؛ دسترسی",
+            "en": "availability"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "precio",
+          "gloss": {
+            "fa": "قیمت",
+            "en": "price"
+          }
+        },
+        {
+          "surface": "antes",
+          "gloss": {
+            "fa": "پیش؛ قبلاً",
+            "en": "before"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "reservar.",
+          "gloss": {
+            "fa": "رزروکردن",
+            "en": "to book"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "reza",
+      "text": "¿A qué hora sale y qué duración indica?",
+      "translation": {
+        "fa": "چه ساعتی حرکت و چه مدتی درج شده؟",
+        "en": "What departure time and duration are shown?"
+      },
+      "tokens": [
+        {
+          "surface": "¿A",
+          "gloss": {
+            "fa": "به؛ نشانگر مفعول شخصی",
+            "en": "to; personal-object marker"
+          }
+        },
+        {
+          "surface": "qué",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "hora",
+          "gloss": {
+            "fa": "ساعت؛ زمان",
+            "en": "time; hour"
+          }
+        },
+        {
+          "surface": "sale",
+          "gloss": {
+            "fa": "حرکت می‌کند؛ پرواز",
+            "en": "departs; of a flight"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "qué",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "duración",
+          "gloss": {
+            "fa": "دوام؛ مدت",
+            "en": "duration; durability"
+          }
+        },
+        {
+          "surface": "indica?",
+          "gloss": {
+            "fa": "نشان می‌دهد",
+            "en": "indicates"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "agent",
+      "text": "Indica las ocho de la noche y unas dos horas y media de vuelo; confirme también las horas locales y posibles cambios.",
+      "translation": {
+        "fa": "هشت شب و حدود دو ساعت و نیم پرواز؛ ساعت‌های محلی و تغییرهای ممکن را هم بررسی کنید.",
+        "en": "It shows eight p.m. and about two and a half hours flying; also confirm local times and possible changes."
+      },
+      "tokens": [
+        {
+          "surface": "Indica",
+          "gloss": {
+            "fa": "نشان می‌دهد",
+            "en": "indicates"
+          }
+        },
+        {
+          "surface": "las",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث جمع",
+            "en": "the, feminine plural"
+          }
+        },
+        {
+          "surface": "ocho",
+          "gloss": {
+            "fa": "هشت",
+            "en": "eight"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "noche",
+          "gloss": {
+            "fa": "شب",
+            "en": "night"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "unas",
+          "gloss": {
+            "fa": "حدود؛ با عدد مؤنث",
+            "en": "about; with a feminine number"
+          }
+        },
+        {
+          "surface": "dos",
+          "gloss": {
+            "fa": "دو",
+            "en": "two"
+          }
+        },
+        {
+          "surface": "horas",
+          "gloss": {
+            "fa": "ساعت‌ها؛ ساعت",
+            "en": "hours"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "media",
+          "gloss": {
+            "fa": "نیم؛ مؤنث",
+            "en": "half"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "vuelo;",
+          "gloss": {
+            "fa": "پرواز",
+            "en": "flight"
+          }
+        },
+        {
+          "surface": "confirme",
+          "gloss": {
+            "fa": "تأیید کند یا کنید؛ التزامی یا امر رسمی",
+            "en": "confirms; subjunctive or formal command"
+          }
+        },
+        {
+          "surface": "también",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "las",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث جمع",
+            "en": "the, feminine plural"
+          }
+        },
+        {
+          "surface": "horas",
+          "gloss": {
+            "fa": "ساعت‌ها؛ ساعت",
+            "en": "hours"
+          }
+        },
+        {
+          "surface": "locales",
+          "gloss": {
+            "fa": "محلی؛ دربارهٔ ساعت‌ها",
+            "en": "local; of clock times"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "posibles",
+          "gloss": {
+            "fa": "ممکن، جمع",
+            "en": "possible, plural"
+          }
+        },
+        {
+          "surface": "cambios.",
+          "gloss": {
+            "fa": "تغییرها",
+            "en": "changes"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "reza",
+      "text": "¿Cuál es el precio total y qué equipaje incluye esta oferta?",
+      "translation": {
+        "fa": "هزینهٔ کل چقدر و این پیشنهاد شامل چه باری است؟",
+        "en": "What is the total price, and which luggage does this offer include?"
+      },
+      "tokens": [
+        {
+          "surface": "¿Cuál",
+          "gloss": {
+            "fa": "کدام؛ چه",
+            "en": "which; what"
+          }
+        },
+        {
+          "surface": "es",
+          "gloss": {
+            "fa": "است",
+            "en": "is"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "precio",
+          "gloss": {
+            "fa": "قیمت",
+            "en": "price"
+          }
+        },
+        {
+          "surface": "total",
+          "gloss": {
+            "fa": "کل",
+            "en": "total"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "qué",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "equipaje",
+          "gloss": {
+            "fa": "بار سفر",
+            "en": "luggage"
+          }
+        },
+        {
+          "surface": "incluye",
+          "gloss": {
+            "fa": "شامل می‌شود",
+            "en": "includes"
+          }
+        },
+        {
+          "surface": "esta",
+          "gloss": {
+            "fa": "این، مؤنث",
+            "en": "this, feminine"
+          }
+        },
+        {
+          "surface": "oferta?",
+          "gloss": {
+            "fa": "پیشنهاد",
+            "en": "offer"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "agent",
+      "text": "El ejemplo anuncia treinta unidades y una pieza facturada de hasta veinte kilos; hay que revisar medidas, equipaje de mano, tasas y condiciones finales.",
+      "translation": {
+        "fa": "مثال سی واحد و یک بار پذیرش‌شده تا بیست کیلو می‌گوید؛ ابعاد و بار دستی و مالیات و شرایط نهایی باید بررسی شوند.",
+        "en": "The example advertises thirty units and one checked item up to twenty kilos; dimensions, hand luggage, taxes and final terms need checking."
+      },
+      "tokens": [
+        {
+          "surface": "El",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "ejemplo",
+          "gloss": {
+            "fa": "مثال",
+            "en": "example"
+          }
+        },
+        {
+          "surface": "anuncia",
+          "gloss": {
+            "fa": "اعلام می‌کند",
+            "en": "announces"
+          }
+        },
+        {
+          "surface": "treinta",
+          "gloss": {
+            "fa": "سی",
+            "en": "thirty"
+          }
+        },
+        {
+          "surface": "unidades",
+          "gloss": {
+            "fa": "واحدهای تمرینی قیمت",
+            "en": "illustrative price units"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "una",
+          "gloss": {
+            "fa": "یک، مؤنث",
+            "en": "a; one, feminine"
+          }
+        },
+        {
+          "surface": "pieza",
+          "gloss": {
+            "fa": "یک قلم بار",
+            "en": "item of baggage"
+          }
+        },
+        {
+          "surface": "facturada",
+          "gloss": {
+            "fa": "پذیرش‌شده در قسمت بار؛ صفت پیشنهاد",
+            "en": "checked; describing the baggage offer"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "hasta",
+          "gloss": {
+            "fa": "تا",
+            "en": "until"
+          }
+        },
+        {
+          "surface": "veinte",
+          "gloss": {
+            "fa": "بیست",
+            "en": "twenty"
+          }
+        },
+        {
+          "surface": "kilos;",
+          "gloss": {
+            "fa": "کیلوگرم‌ها",
+            "en": "kilos"
+          }
+        },
+        {
+          "surface": "hay",
+          "gloss": {
+            "fa": "وجود دارد",
+            "en": "there is; there are"
+          }
+        },
+        {
+          "surface": "que",
+          "gloss": {
+            "fa": "که؛ پیوند یا ضمیر موصولی",
+            "en": "that; conjunction or relative pronoun"
+          }
+        },
+        {
+          "surface": "revisar",
+          "gloss": {
+            "fa": "بررسی‌کردن",
+            "en": "to check"
+          }
+        },
+        {
+          "surface": "medidas,",
+          "gloss": {
+            "fa": "ابعاد بار",
+            "en": "baggage dimensions"
+          }
+        },
+        {
+          "surface": "equipaje",
+          "gloss": {
+            "fa": "بار سفر",
+            "en": "luggage"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "mano,",
+          "gloss": {
+            "fa": "دست؛ در equipaje de mano: بار دستی",
+            "en": "hand; in equipaje de mano: carry-on"
+          }
+        },
+        {
+          "surface": "tasas",
+          "gloss": {
+            "fa": "مالیات‌ها؛ عوارض",
+            "en": "taxes; charges"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "condiciones",
+          "gloss": {
+            "fa": "شرایط",
+            "en": "terms; conditions"
+          }
+        },
+        {
+          "surface": "finales.",
+          "gloss": {
+            "fa": "نهایی؛ جمع",
+            "en": "final; plural"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "reza",
+      "text": "Me interesa, pero quiero leer las condiciones de cambios y cancelación antes de aceptar.",
+      "translation": {
+        "fa": "علاقه‌مندم، ولی پیش از پذیرش می‌خواهم شرایط تغییر و لغو را بخوانم.",
+        "en": "I am interested, but want to read change and cancellation terms before accepting."
+      },
+      "tokens": [
+        {
+          "surface": "Me",
+          "gloss": {
+            "fa": "من را؛ به من؛ ضمیر بازتابی اول‌شخص",
+            "en": "me; to me; first-person reflexive"
+          }
+        },
+        {
+          "surface": "interesa,",
+          "gloss": {
+            "fa": "علاقه‌مند می‌کند",
+            "en": "interests"
+          }
+        },
+        {
+          "surface": "pero",
+          "gloss": {
+            "fa": "اما",
+            "en": "but"
+          }
+        },
+        {
+          "surface": "quiero",
+          "gloss": {
+            "fa": "می‌خواهم",
+            "en": "I want"
+          }
+        },
+        {
+          "surface": "leer",
+          "gloss": {
+            "fa": "خواندن",
+            "en": "to read"
+          }
+        },
+        {
+          "surface": "las",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث جمع",
+            "en": "the, feminine plural"
+          }
+        },
+        {
+          "surface": "condiciones",
+          "gloss": {
+            "fa": "شرایط",
+            "en": "terms; conditions"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "cambios",
+          "gloss": {
+            "fa": "تغییرها",
+            "en": "changes"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "cancelación",
+          "gloss": {
+            "fa": "لغو",
+            "en": "cancellation"
+          }
+        },
+        {
+          "surface": "antes",
+          "gloss": {
+            "fa": "پیش؛ قبلاً",
+            "en": "before"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "aceptar.",
+          "gloss": {
+            "fa": "پذیرفتن",
+            "en": "to accept"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "agent",
+      "text": "De acuerdo, le mostraré el desglose; no pediré datos sensibles por un canal no verificado.",
+      "translation": {
+        "fa": "حتماً؛ ریز هزینه را نشان می‌دهم؛ اطلاعات حساس را از کانال تأییدنشده نمی‌خواهم.",
+        "en": "Of course; I will show the breakdown; I will not request sensitive details through an unverified channel."
+      },
+      "tokens": [
+        {
+          "surface": "De",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "acuerdo,",
+          "gloss": {
+            "fa": "توافق؛ در de acuerdo: موافق",
+            "en": "agreement; in de acuerdo: in agreement"
+          }
+        },
+        {
+          "surface": "le",
+          "gloss": {
+            "fa": "به شما؛ رسمی",
+            "en": "to you; formal"
+          }
+        },
+        {
+          "surface": "mostraré",
+          "gloss": {
+            "fa": "نشان خواهم داد",
+            "en": "I will show"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "desglose;",
+          "gloss": {
+            "fa": "صورت تفصیلی",
+            "en": "breakdown"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "pediré",
+          "gloss": {
+            "fa": "درخواست خواهم کرد",
+            "en": "I will ask for"
+          }
+        },
+        {
+          "surface": "datos",
+          "gloss": {
+            "fa": "اطلاعات",
+            "en": "details; data"
+          }
+        },
+        {
+          "surface": "sensibles",
+          "gloss": {
+            "fa": "حساس؛ دربارهٔ داده‌ها",
+            "en": "sensitive; of data"
+          }
+        },
+        {
+          "surface": "por",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "un",
+          "gloss": {
+            "fa": "یک، مذکر",
+            "en": "a; one, masculine"
+          }
+        },
+        {
+          "surface": "canal",
+          "gloss": {
+            "fa": "کانال",
+            "en": "channel"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "verificado.",
+          "gloss": {
+            "fa": "تأییدشده؛ مذکر",
+            "en": "verified; masculine"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "speakerId": "reza",
+      "text": "Revisaré esos datos y el canal de entrega antes de autorizar la compra.",
+      "translation": {
+        "fa": "آن اطلاعات و راه تحویل را پیش از مجوز خرید بررسی می‌کنم.",
+        "en": "I will check those details and the delivery channel before authorizing the purchase."
+      },
+      "tokens": [
+        {
+          "surface": "Revisaré",
+          "gloss": {
+            "fa": "بررسی خواهم کرد",
+            "en": "I will review"
+          }
+        },
+        {
+          "surface": "esos",
+          "gloss": {
+            "fa": "آن، مذکر جمع",
+            "en": "those, masculine plural"
+          }
+        },
+        {
+          "surface": "datos",
+          "gloss": {
+            "fa": "اطلاعات",
+            "en": "details; data"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "canal",
+          "gloss": {
+            "fa": "کانال",
+            "en": "channel"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "entrega",
+          "gloss": {
+            "fa": "تحویل",
+            "en": "delivery"
+          }
+        },
+        {
+          "surface": "antes",
+          "gloss": {
+            "fa": "پیش؛ قبلاً",
+            "en": "before"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "autorizar",
+          "gloss": {
+            "fa": "اجازه‌دادن",
+            "en": "to authorize"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "compra.",
+          "gloss": {
+            "fa": "خرید",
+            "en": "shopping; purchase"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "speakerId": "agent",
+      "text": "Bien, todavía no hemos reservado, cobrado ni emitido un billete; tampoco hemos confirmado su envío por correo.",
+      "translation": {
+        "fa": "خوب؛ هنوز رزرو، دریافت پول یا صدور بلیت نکرده‌ایم؛ ارسال ایمیلی هم تأیید نشده.",
+        "en": "Good; we have not booked, charged or issued a ticket; email delivery is not confirmed either."
+      },
+      "tokens": [
+        {
+          "surface": "Bien,",
+          "gloss": {
+            "fa": "خوب",
+            "en": "well"
+          }
+        },
+        {
+          "surface": "todavía",
+          "gloss": {
+            "fa": "هنوز",
+            "en": "yet; still"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "hemos",
+          "gloss": {
+            "fa": "فعل کمکی گذشتهٔ نقلی، اول‌شخص جمع",
+            "en": "have; first-person plural perfect auxiliary"
+          }
+        },
+        {
+          "surface": "reservado,",
+          "gloss": {
+            "fa": "رزروکرده",
+            "en": "booked; past participle"
+          }
+        },
+        {
+          "surface": "cobrado",
+          "gloss": {
+            "fa": "پول دریافت‌کرده",
+            "en": "charged; taken payment"
+          }
+        },
+        {
+          "surface": "ni",
+          "gloss": {
+            "fa": "نه؛ در ni: و نه",
+            "en": "nor"
+          }
+        },
+        {
+          "surface": "emitido",
+          "gloss": {
+            "fa": "صادرکرده",
+            "en": "issued"
+          }
+        },
+        {
+          "surface": "un",
+          "gloss": {
+            "fa": "یک، مذکر",
+            "en": "a; one, masculine"
+          }
+        },
+        {
+          "surface": "billete;",
+          "gloss": {
+            "fa": "بلیت",
+            "en": "ticket"
+          }
+        },
+        {
+          "surface": "tampoco",
+          "gloss": {
+            "fa": "هم نه؛ نیز کافی نیست",
+            "en": "neither; not either"
+          }
+        },
+        {
+          "surface": "hemos",
+          "gloss": {
+            "fa": "فعل کمکی گذشتهٔ نقلی، اول‌شخص جمع",
+            "en": "have; first-person plural perfect auxiliary"
+          }
+        },
+        {
+          "surface": "confirmado",
+          "gloss": {
+            "fa": "تأییدشده",
+            "en": "confirmed"
+          }
+        },
+        {
+          "surface": "su",
+          "gloss": {
+            "fa": "شما؛ ملکی رسمی",
+            "en": "your; formal"
+          }
+        },
+        {
+          "surface": "envío",
+          "gloss": {
+            "fa": "ارسال",
+            "en": "dispatch; shipment"
+          }
+        },
+        {
+          "surface": "por",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "correo.",
+          "gloss": {
+            "fa": "پست؛ در correo electrónico: ایمیل",
+            "en": "mail; in correo electrónico: email"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "busco",
+        "pronunciation": {
+          "faReading": "بوسکُ",
+          "ipa": "/bˈusko/"
+        },
+        "meaning": {
+          "fa": "دنبال چیزی هستم",
+          "en": "I am looking for"
+        },
+        "example": {
+          "text": "Busco un vuelo a Estambul y quiero comparar el precio total, ¿puede orientarme?",
+          "translation": {
+            "fa": "دنبال پرواز استانبولم و می‌خواهم هزینهٔ کل را مقایسه کنم؛ راهنمایی می‌کنید؟",
+            "en": "I am looking for a flight to Istanbul and want to compare total prices; can you guide me?"
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "un",
+        "pronunciation": {
+          "faReading": "اون",
+          "ipa": "/ˈun/"
+        },
+        "meaning": {
+          "fa": "یک، مذکر",
+          "en": "a; one, masculine"
+        },
+        "example": {
+          "text": "Busco un vuelo a Estambul y quiero comparar el precio total, ¿puede orientarme?",
+          "translation": {
+            "fa": "دنبال پرواز استانبولم و می‌خواهم هزینهٔ کل را مقایسه کنم؛ راهنمایی می‌کنید؟",
+            "en": "I am looking for a flight to Istanbul and want to compare total prices; can you guide me?"
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "vuelo",
+        "pronunciation": {
+          "faReading": "بوِلُ",
+          "ipa": "/bwˈelo/"
+        },
+        "meaning": {
+          "fa": "پرواز",
+          "en": "flight"
+        },
+        "example": {
+          "text": "Busco un vuelo a Estambul y quiero comparar el precio total, ¿puede orientarme?",
+          "translation": {
+            "fa": "دنبال پرواز استانبولم و می‌خواهم هزینهٔ کل را مقایسه کنم؛ راهنمایی می‌کنید؟",
+            "en": "I am looking for a flight to Istanbul and want to compare total prices; can you guide me?"
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "a",
+        "pronunciation": {
+          "faReading": "اَ",
+          "ipa": "/ˈa/"
+        },
+        "meaning": {
+          "fa": "به؛ نشانگر مفعول شخصی",
+          "en": "to; personal-object marker"
+        },
+        "example": {
+          "text": "Busco un vuelo a Estambul y quiero comparar el precio total, ¿puede orientarme?",
+          "translation": {
+            "fa": "دنبال پرواز استانبولم و می‌خواهم هزینهٔ کل را مقایسه کنم؛ راهنمایی می‌کنید؟",
+            "en": "I am looking for a flight to Istanbul and want to compare total prices; can you guide me?"
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "estambul",
+        "pronunciation": {
+          "faReading": "اِستامبول",
+          "ipa": "/ˌestambˈul/"
+        },
+        "meaning": {
+          "fa": "استانبول؛ نام شهر",
+          "en": "Istanbul; city name"
+        },
+        "example": {
+          "text": "Busco un vuelo a Estambul y quiero comparar el precio total, ¿puede orientarme?",
+          "translation": {
+            "fa": "دنبال پرواز استانبولم و می‌خواهم هزینهٔ کل را مقایسه کنم؛ راهنمایی می‌کنید؟",
+            "en": "I am looking for a flight to Istanbul and want to compare total prices; can you guide me?"
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "y",
+        "pronunciation": {
+          "faReading": "ای",
+          "ipa": "/ˈi/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "and"
+        },
+        "example": {
+          "text": "Busco un vuelo a Estambul y quiero comparar el precio total, ¿puede orientarme?",
+          "translation": {
+            "fa": "دنبال پرواز استانبولم و می‌خواهم هزینهٔ کل را مقایسه کنم؛ راهنمایی می‌کنید؟",
+            "en": "I am looking for a flight to Istanbul and want to compare total prices; can you guide me?"
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "quiero",
+        "pronunciation": {
+          "faReading": "کیِرُ",
+          "ipa": "/kjˈeɾo/"
+        },
+        "meaning": {
+          "fa": "می‌خواهم",
+          "en": "I want"
+        },
+        "example": {
+          "text": "Busco un vuelo a Estambul y quiero comparar el precio total, ¿puede orientarme?",
+          "translation": {
+            "fa": "دنبال پرواز استانبولم و می‌خواهم هزینهٔ کل را مقایسه کنم؛ راهنمایی می‌کنید؟",
+            "en": "I am looking for a flight to Istanbul and want to compare total prices; can you guide me?"
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "comparar",
+        "pronunciation": {
+          "faReading": "کُمپارار",
+          "ipa": "/kˌompaɾˈaɾ/"
+        },
+        "meaning": {
+          "fa": "مقایسه‌کردن",
+          "en": "to compare"
+        },
+        "example": {
+          "text": "Busco un vuelo a Estambul y quiero comparar el precio total, ¿puede orientarme?",
+          "translation": {
+            "fa": "دنبال پرواز استانبولم و می‌خواهم هزینهٔ کل را مقایسه کنم؛ راهنمایی می‌کنید؟",
+            "en": "I am looking for a flight to Istanbul and want to compare total prices; can you guide me?"
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "el",
+        "pronunciation": {
+          "faReading": "اِل",
+          "ipa": "/ˈel/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مذکر مفرد",
+          "en": "the, masculine singular"
+        },
+        "example": {
+          "text": "Busco un vuelo a Estambul y quiero comparar el precio total, ¿puede orientarme?",
+          "translation": {
+            "fa": "دنبال پرواز استانبولم و می‌خواهم هزینهٔ کل را مقایسه کنم؛ راهنمایی می‌کنید؟",
+            "en": "I am looking for a flight to Istanbul and want to compare total prices; can you guide me?"
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "precio",
+        "pronunciation": {
+          "faReading": "پرِسیُ",
+          "ipa": "/pɾˈesjo/"
+        },
+        "meaning": {
+          "fa": "قیمت",
+          "en": "price"
+        },
+        "example": {
+          "text": "Busco un vuelo a Estambul y quiero comparar el precio total, ¿puede orientarme?",
+          "translation": {
+            "fa": "دنبال پرواز استانبولم و می‌خواهم هزینهٔ کل را مقایسه کنم؛ راهنمایی می‌کنید؟",
+            "en": "I am looking for a flight to Istanbul and want to compare total prices; can you guide me?"
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "total",
+        "pronunciation": {
+          "faReading": "تُتال",
+          "ipa": "/totˈal/"
+        },
+        "meaning": {
+          "fa": "کل",
+          "en": "total"
+        },
+        "example": {
+          "text": "Busco un vuelo a Estambul y quiero comparar el precio total, ¿puede orientarme?",
+          "translation": {
+            "fa": "دنبال پرواز استانبولم و می‌خواهم هزینهٔ کل را مقایسه کنم؛ راهنمایی می‌کنید؟",
+            "en": "I am looking for a flight to Istanbul and want to compare total prices; can you guide me?"
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "puede",
+        "pronunciation": {
+          "faReading": "پوِدِ",
+          "ipa": "/pwˈede/"
+        },
+        "meaning": {
+          "fa": "می‌توانید؛ می‌تواند",
+          "en": "can, formal you; can"
+        },
+        "example": {
+          "text": "Busco un vuelo a Estambul y quiero comparar el precio total, ¿puede orientarme?",
+          "translation": {
+            "fa": "دنبال پرواز استانبولم و می‌خواهم هزینهٔ کل را مقایسه کنم؛ راهنمایی می‌کنید؟",
+            "en": "I am looking for a flight to Istanbul and want to compare total prices; can you guide me?"
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "orientarme",
+        "pronunciation": {
+          "faReading": "اُریِنتارمِ",
+          "ipa": "/ˌoɾjentˈaɾme/"
+        },
+        "meaning": {
+          "fa": "راهنمایی‌کردن من",
+          "en": "to guide me"
+        },
+        "example": {
+          "text": "Busco un vuelo a Estambul y quiero comparar el precio total, ¿puede orientarme?",
+          "translation": {
+            "fa": "دنبال پرواز استانبولم و می‌خواهم هزینهٔ کل را مقایسه کنم؛ راهنمایی می‌کنید؟",
+            "en": "I am looking for a flight to Istanbul and want to compare total prices; can you guide me?"
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "podemos",
+        "pronunciation": {
+          "faReading": "پُدِمُس",
+          "ipa": "/podˈemos/"
+        },
+        "meaning": {
+          "fa": "می‌توانیم",
+          "en": "we can"
+        },
+        "example": {
+          "text": "Podemos comparar fechas y condiciones, sin suponer que viajar entre semana siempre sea más barato.",
+          "translation": {
+            "fa": "می‌توانیم تاریخ و شرایط را مقایسه کنیم، بدون فرض اینکه وسط هفته همیشه ارزان‌تر است.",
+            "en": "We can compare dates and terms without assuming weekdays are always cheaper."
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "fechas",
+        "pronunciation": {
+          "faReading": "فِچاس",
+          "ipa": "/fˈetʃas/"
+        },
+        "meaning": {
+          "fa": "تاریخ‌ها",
+          "en": "dates"
+        },
+        "example": {
+          "text": "Podemos comparar fechas y condiciones, sin suponer que viajar entre semana siempre sea más barato.",
+          "translation": {
+            "fa": "می‌توانیم تاریخ و شرایط را مقایسه کنیم، بدون فرض اینکه وسط هفته همیشه ارزان‌تر است.",
+            "en": "We can compare dates and terms without assuming weekdays are always cheaper."
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "condiciones",
+        "pronunciation": {
+          "faReading": "کُندیسیُنِس",
+          "ipa": "/kˌondisjˈones/"
+        },
+        "meaning": {
+          "fa": "شرایط",
+          "en": "terms; conditions"
+        },
+        "example": {
+          "text": "Podemos comparar fechas y condiciones, sin suponer que viajar entre semana siempre sea más barato.",
+          "translation": {
+            "fa": "می‌توانیم تاریخ و شرایط را مقایسه کنیم، بدون فرض اینکه وسط هفته همیشه ارزان‌تر است.",
+            "en": "We can compare dates and terms without assuming weekdays are always cheaper."
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "sin",
+        "pronunciation": {
+          "faReading": "سین",
+          "ipa": "/sˈin/"
+        },
+        "meaning": {
+          "fa": "بدون",
+          "en": "without"
+        },
+        "example": {
+          "text": "Podemos comparar fechas y condiciones, sin suponer que viajar entre semana siempre sea más barato.",
+          "translation": {
+            "fa": "می‌توانیم تاریخ و شرایط را مقایسه کنیم، بدون فرض اینکه وسط هفته همیشه ارزان‌تر است.",
+            "en": "We can compare dates and terms without assuming weekdays are always cheaper."
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "suponer",
+        "pronunciation": {
+          "faReading": "سوپُنِر",
+          "ipa": "/sˌuponˈeɾ/"
+        },
+        "meaning": {
+          "fa": "فرض‌کردن",
+          "en": "to assume"
+        },
+        "example": {
+          "text": "Podemos comparar fechas y condiciones, sin suponer que viajar entre semana siempre sea más barato.",
+          "translation": {
+            "fa": "می‌توانیم تاریخ و شرایط را مقایسه کنیم، بدون فرض اینکه وسط هفته همیشه ارزان‌تر است.",
+            "en": "We can compare dates and terms without assuming weekdays are always cheaper."
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "que",
+        "pronunciation": {
+          "faReading": "کِ",
+          "ipa": "/kˈe/"
+        },
+        "meaning": {
+          "fa": "که؛ پیوند یا ضمیر موصولی",
+          "en": "that; conjunction or relative pronoun"
+        },
+        "example": {
+          "text": "Podemos comparar fechas y condiciones, sin suponer que viajar entre semana siempre sea más barato.",
+          "translation": {
+            "fa": "می‌توانیم تاریخ و شرایط را مقایسه کنیم، بدون فرض اینکه وسط هفته همیشه ارزان‌تر است.",
+            "en": "We can compare dates and terms without assuming weekdays are always cheaper."
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "viajar",
+        "pronunciation": {
+          "faReading": "بیاخار",
+          "ipa": "/bjaxˈaɾ/"
+        },
+        "meaning": {
+          "fa": "سفرکردن",
+          "en": "to travel"
+        },
+        "example": {
+          "text": "Podemos comparar fechas y condiciones, sin suponer que viajar entre semana siempre sea más barato.",
+          "translation": {
+            "fa": "می‌توانیم تاریخ و شرایط را مقایسه کنیم، بدون فرض اینکه وسط هفته همیشه ارزان‌تر است.",
+            "en": "We can compare dates and terms without assuming weekdays are always cheaper."
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "entre",
+        "pronunciation": {
+          "faReading": "اِنترِ",
+          "ipa": "/ˈentɾe/"
+        },
+        "meaning": {
+          "fa": "میان",
+          "en": "between"
+        },
+        "example": {
+          "text": "Podemos comparar fechas y condiciones, sin suponer que viajar entre semana siempre sea más barato.",
+          "translation": {
+            "fa": "می‌توانیم تاریخ و شرایط را مقایسه کنیم، بدون فرض اینکه وسط هفته همیشه ارزان‌تر است.",
+            "en": "We can compare dates and terms without assuming weekdays are always cheaper."
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "semana",
+        "pronunciation": {
+          "faReading": "سِمانا",
+          "ipa": "/semˈana/"
+        },
+        "meaning": {
+          "fa": "هفته",
+          "en": "week"
+        },
+        "example": {
+          "text": "Podemos comparar fechas y condiciones, sin suponer que viajar entre semana siempre sea más barato.",
+          "translation": {
+            "fa": "می‌توانیم تاریخ و شرایط را مقایسه کنیم، بدون فرض اینکه وسط هفته همیشه ارزان‌تر است.",
+            "en": "We can compare dates and terms without assuming weekdays are always cheaper."
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "siempre",
+        "pronunciation": {
+          "faReading": "سیِمپرِ",
+          "ipa": "/sjˈempɾe/"
+        },
+        "meaning": {
+          "fa": "همیشه",
+          "en": "always"
+        },
+        "example": {
+          "text": "Podemos comparar fechas y condiciones, sin suponer que viajar entre semana siempre sea más barato.",
+          "translation": {
+            "fa": "می‌توانیم تاریخ و شرایط را مقایسه کنیم، بدون فرض اینکه وسط هفته همیشه ارزان‌تر است.",
+            "en": "We can compare dates and terms without assuming weekdays are always cheaper."
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "sea",
+        "pronunciation": {
+          "faReading": "سِا",
+          "ipa": "/sˈea/"
+        },
+        "meaning": {
+          "fa": "باشد؛ التزامی ser",
+          "en": "is; subjunctive of ser"
+        },
+        "example": {
+          "text": "Podemos comparar fechas y condiciones, sin suponer que viajar entre semana siempre sea más barato.",
+          "translation": {
+            "fa": "می‌توانیم تاریخ و شرایط را مقایسه کنیم، بدون فرض اینکه وسط هفته همیشه ارزان‌تر است.",
+            "en": "We can compare dates and terms without assuming weekdays are always cheaper."
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "más",
+        "pronunciation": {
+          "faReading": "ماس",
+          "ipa": "/mˈas/"
+        },
+        "meaning": {
+          "fa": "بیشتر",
+          "en": "more"
+        },
+        "example": {
+          "text": "Podemos comparar fechas y condiciones, sin suponer que viajar entre semana siempre sea más barato.",
+          "translation": {
+            "fa": "می‌توانیم تاریخ و شرایط را مقایسه کنیم، بدون فرض اینکه وسط هفته همیشه ارزان‌تر است.",
+            "en": "We can compare dates and terms without assuming weekdays are always cheaper."
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "barato",
+        "pronunciation": {
+          "faReading": "باراتُ",
+          "ipa": "/baɾˈato/"
+        },
+        "meaning": {
+          "fa": "ارزان",
+          "en": "cheap"
+        },
+        "example": {
+          "text": "Podemos comparar fechas y condiciones, sin suponer que viajar entre semana siempre sea más barato.",
+          "translation": {
+            "fa": "می‌توانیم تاریخ و شرایط را مقایسه کنیم، بدون فرض اینکه وسط هفته همیشه ارزان‌تر است.",
+            "en": "We can compare dates and terms without assuming weekdays are always cheaper."
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "puedo",
+        "pronunciation": {
+          "faReading": "پوِدُ",
+          "ipa": "/pwˈedo/"
+        },
+        "meaning": {
+          "fa": "می‌توانم",
+          "en": "I can"
+        },
+        "example": {
+          "text": "Puedo viajar el martes, ¿qué opción figura para ese día?",
+          "translation": {
+            "fa": "سه‌شنبه می‌توانم سفر کنم؛ چه گزینه‌ای برای آن روز درج شده؟",
+            "en": "I can travel Tuesday; what option is listed for that day?"
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "martes",
+        "pronunciation": {
+          "faReading": "مارتِس",
+          "ipa": "/mˈaɾtes/"
+        },
+        "meaning": {
+          "fa": "سه‌شنبه",
+          "en": "Tuesday"
+        },
+        "example": {
+          "text": "Puedo viajar el martes, ¿qué opción figura para ese día?",
+          "translation": {
+            "fa": "سه‌شنبه می‌توانم سفر کنم؛ چه گزینه‌ای برای آن روز درج شده؟",
+            "en": "I can travel Tuesday; what option is listed for that day?"
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "qué",
+        "pronunciation": {
+          "faReading": "کِ",
+          "ipa": "/kˈe/"
+        },
+        "meaning": {
+          "fa": "چه",
+          "en": "what"
+        },
+        "example": {
+          "text": "Puedo viajar el martes, ¿qué opción figura para ese día?",
+          "translation": {
+            "fa": "سه‌شنبه می‌توانم سفر کنم؛ چه گزینه‌ای برای آن روز درج شده؟",
+            "en": "I can travel Tuesday; what option is listed for that day?"
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "opción",
+        "pronunciation": {
+          "faReading": "اُپسیُن",
+          "ipa": "/opsjˈon/"
+        },
+        "meaning": {
+          "fa": "گزینه",
+          "en": "option"
+        },
+        "example": {
+          "text": "Puedo viajar el martes, ¿qué opción figura para ese día?",
+          "translation": {
+            "fa": "سه‌شنبه می‌توانم سفر کنم؛ چه گزینه‌ای برای آن روز درج شده؟",
+            "en": "I can travel Tuesday; what option is listed for that day?"
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "figura",
+        "pronunciation": {
+          "faReading": "فیگورا",
+          "ipa": "/fiɡˈuɾa/"
+        },
+        "meaning": {
+          "fa": "درج شده",
+          "en": "is listed"
+        },
+        "example": {
+          "text": "Puedo viajar el martes, ¿qué opción figura para ese día?",
+          "translation": {
+            "fa": "سه‌شنبه می‌توانم سفر کنم؛ چه گزینه‌ای برای آن روز درج شده؟",
+            "en": "I can travel Tuesday; what option is listed for that day?"
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "para",
+        "pronunciation": {
+          "faReading": "پارا",
+          "ipa": "/pˈaɾa/"
+        },
+        "meaning": {
+          "fa": "برای",
+          "en": "for; in order to"
+        },
+        "example": {
+          "text": "Puedo viajar el martes, ¿qué opción figura para ese día?",
+          "translation": {
+            "fa": "سه‌شنبه می‌توانم سفر کنم؛ چه گزینه‌ای برای آن روز درج شده؟",
+            "en": "I can travel Tuesday; what option is listed for that day?"
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "ese",
+        "pronunciation": {
+          "faReading": "اِسِ",
+          "ipa": "/ˈese/"
+        },
+        "meaning": {
+          "fa": "آن، مذکر",
+          "en": "that, masculine"
+        },
+        "example": {
+          "text": "Puedo viajar el martes, ¿qué opción figura para ese día?",
+          "translation": {
+            "fa": "سه‌شنبه می‌توانم سفر کنم؛ چه گزینه‌ای برای آن روز درج شده؟",
+            "en": "I can travel Tuesday; what option is listed for that day?"
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "día",
+        "pronunciation": {
+          "faReading": "دیا",
+          "ipa": "/dˈia/"
+        },
+        "meaning": {
+          "fa": "روز",
+          "en": "day"
+        },
+        "example": {
+          "text": "Puedo viajar el martes, ¿qué opción figura para ese día?",
+          "translation": {
+            "fa": "سه‌شنبه می‌توانم سفر کنم؛ چه گزینه‌ای برای آن روز درج شده؟",
+            "en": "I can travel Tuesday; what option is listed for that day?"
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "en",
+        "pronunciation": {
+          "faReading": "اِن",
+          "ipa": "/ˈen/"
+        },
+        "meaning": {
+          "fa": "در",
+          "en": "in"
+        },
+        "example": {
+          "text": "En esta oferta de ejemplo figura un vuelo del martes por la noche; comprobaremos disponibilidad y precio antes de reservar.",
+          "translation": {
+            "fa": "در این پیشنهاد مثالی پرواز سه‌شنبه شب درج شده؛ پیش از رزرو موجودی و قیمت را بررسی می‌کنیم.",
+            "en": "This example offer lists a Tuesday-night flight; we will check availability and price before booking."
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "esta",
+        "pronunciation": {
+          "faReading": "اِستا",
+          "ipa": "/ˈesta/"
+        },
+        "meaning": {
+          "fa": "این، مؤنث",
+          "en": "this, feminine"
+        },
+        "example": {
+          "text": "En esta oferta de ejemplo figura un vuelo del martes por la noche; comprobaremos disponibilidad y precio antes de reservar.",
+          "translation": {
+            "fa": "در این پیشنهاد مثالی پرواز سه‌شنبه شب درج شده؛ پیش از رزرو موجودی و قیمت را بررسی می‌کنیم.",
+            "en": "This example offer lists a Tuesday-night flight; we will check availability and price before booking."
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "oferta",
+        "pronunciation": {
+          "faReading": "اُفِرتا",
+          "ipa": "/ofˈeɾta/"
+        },
+        "meaning": {
+          "fa": "پیشنهاد",
+          "en": "offer"
+        },
+        "example": {
+          "text": "En esta oferta de ejemplo figura un vuelo del martes por la noche; comprobaremos disponibilidad y precio antes de reservar.",
+          "translation": {
+            "fa": "در این پیشنهاد مثالی پرواز سه‌شنبه شب درج شده؛ پیش از رزرو موجودی و قیمت را بررسی می‌کنیم.",
+            "en": "This example offer lists a Tuesday-night flight; we will check availability and price before booking."
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "de",
+        "pronunciation": {
+          "faReading": "دِ",
+          "ipa": "/dˈe/"
+        },
+        "meaning": {
+          "fa": "از؛ متعلق به",
+          "en": "from; of"
+        },
+        "example": {
+          "text": "En esta oferta de ejemplo figura un vuelo del martes por la noche; comprobaremos disponibilidad y precio antes de reservar.",
+          "translation": {
+            "fa": "در این پیشنهاد مثالی پرواز سه‌شنبه شب درج شده؛ پیش از رزرو موجودی و قیمت را بررسی می‌کنیم.",
+            "en": "This example offer lists a Tuesday-night flight; we will check availability and price before booking."
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "ejemplo",
+        "pronunciation": {
+          "faReading": "اِخِمپلُ",
+          "ipa": "/exˈemplo/"
+        },
+        "meaning": {
+          "fa": "مثال",
+          "en": "example"
+        },
+        "example": {
+          "text": "En esta oferta de ejemplo figura un vuelo del martes por la noche; comprobaremos disponibilidad y precio antes de reservar.",
+          "translation": {
+            "fa": "در این پیشنهاد مثالی پرواز سه‌شنبه شب درج شده؛ پیش از رزرو موجودی و قیمت را بررسی می‌کنیم.",
+            "en": "This example offer lists a Tuesday-night flight; we will check availability and price before booking."
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "del",
+        "pronunciation": {
+          "faReading": "دِل",
+          "ipa": "/dˈel/"
+        },
+        "meaning": {
+          "fa": "ازِ؛ ترکیب de و el",
+          "en": "of the; de + el"
+        },
+        "example": {
+          "text": "En esta oferta de ejemplo figura un vuelo del martes por la noche; comprobaremos disponibilidad y precio antes de reservar.",
+          "translation": {
+            "fa": "در این پیشنهاد مثالی پرواز سه‌شنبه شب درج شده؛ پیش از رزرو موجودی و قیمت را بررسی می‌کنیم.",
+            "en": "This example offer lists a Tuesday-night flight; we will check availability and price before booking."
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "por",
+        "pronunciation": {
+          "faReading": "پُر",
+          "ipa": "/pˈoɾ/"
+        },
+        "meaning": {
+          "fa": "برای؛ به‌خاطر",
+          "en": "for; because of"
+        },
+        "example": {
+          "text": "En esta oferta de ejemplo figura un vuelo del martes por la noche; comprobaremos disponibilidad y precio antes de reservar.",
+          "translation": {
+            "fa": "در این پیشنهاد مثالی پرواز سه‌شنبه شب درج شده؛ پیش از رزرو موجودی و قیمت را بررسی می‌کنیم.",
+            "en": "This example offer lists a Tuesday-night flight; we will check availability and price before booking."
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "la",
+        "pronunciation": {
+          "faReading": "لا",
+          "ipa": "/lˈa/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مؤنث مفرد",
+          "en": "the, feminine singular"
+        },
+        "example": {
+          "text": "En esta oferta de ejemplo figura un vuelo del martes por la noche; comprobaremos disponibilidad y precio antes de reservar.",
+          "translation": {
+            "fa": "در این پیشنهاد مثالی پرواز سه‌شنبه شب درج شده؛ پیش از رزرو موجودی و قیمت را بررسی می‌کنیم.",
+            "en": "This example offer lists a Tuesday-night flight; we will check availability and price before booking."
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "noche",
+        "pronunciation": {
+          "faReading": "نُچِ",
+          "ipa": "/nˈotʃe/"
+        },
+        "meaning": {
+          "fa": "شب",
+          "en": "night"
+        },
+        "example": {
+          "text": "En esta oferta de ejemplo figura un vuelo del martes por la noche; comprobaremos disponibilidad y precio antes de reservar.",
+          "translation": {
+            "fa": "در این پیشنهاد مثالی پرواز سه‌شنبه شب درج شده؛ پیش از رزرو موجودی و قیمت را بررسی می‌کنیم.",
+            "en": "This example offer lists a Tuesday-night flight; we will check availability and price before booking."
+          }
+        }
+      },
+      {
+        "id": "w044",
+        "text": "comprobaremos",
+        "pronunciation": {
+          "faReading": "کُمپرُبارِمُس",
+          "ipa": "/kˌompɾobaɾˈemos/"
+        },
+        "meaning": {
+          "fa": "بررسی خواهیم کرد",
+          "en": "we will check"
+        },
+        "example": {
+          "text": "En esta oferta de ejemplo figura un vuelo del martes por la noche; comprobaremos disponibilidad y precio antes de reservar.",
+          "translation": {
+            "fa": "در این پیشنهاد مثالی پرواز سه‌شنبه شب درج شده؛ پیش از رزرو موجودی و قیمت را بررسی می‌کنیم.",
+            "en": "This example offer lists a Tuesday-night flight; we will check availability and price before booking."
+          }
+        }
+      },
+      {
+        "id": "w045",
+        "text": "disponibilidad",
+        "pronunciation": {
+          "faReading": "دیسپُنیبیلیداد",
+          "ipa": "/dˌisponˌibilidˈad/"
+        },
+        "meaning": {
+          "fa": "ظرفیت؛ دسترسی",
+          "en": "availability"
+        },
+        "example": {
+          "text": "En esta oferta de ejemplo figura un vuelo del martes por la noche; comprobaremos disponibilidad y precio antes de reservar.",
+          "translation": {
+            "fa": "در این پیشنهاد مثالی پرواز سه‌شنبه شب درج شده؛ پیش از رزرو موجودی و قیمت را بررسی می‌کنیم.",
+            "en": "This example offer lists a Tuesday-night flight; we will check availability and price before booking."
+          }
+        }
+      },
+      {
+        "id": "w046",
+        "text": "antes",
+        "pronunciation": {
+          "faReading": "اَنتِس",
+          "ipa": "/ˈantes/"
+        },
+        "meaning": {
+          "fa": "پیش؛ قبلاً",
+          "en": "before"
+        },
+        "example": {
+          "text": "En esta oferta de ejemplo figura un vuelo del martes por la noche; comprobaremos disponibilidad y precio antes de reservar.",
+          "translation": {
+            "fa": "در این پیشنهاد مثالی پرواز سه‌شنبه شب درج شده؛ پیش از رزرو موجودی و قیمت را بررسی می‌کنیم.",
+            "en": "This example offer lists a Tuesday-night flight; we will check availability and price before booking."
+          }
+        }
+      },
+      {
+        "id": "w047",
+        "text": "reservar",
+        "pronunciation": {
+          "faReading": "رِسِربار",
+          "ipa": "/rˌeseɾbˈaɾ/"
+        },
+        "meaning": {
+          "fa": "رزروکردن",
+          "en": "to book"
+        },
+        "example": {
+          "text": "En esta oferta de ejemplo figura un vuelo del martes por la noche; comprobaremos disponibilidad y precio antes de reservar.",
+          "translation": {
+            "fa": "در این پیشنهاد مثالی پرواز سه‌شنبه شب درج شده؛ پیش از رزرو موجودی و قیمت را بررسی می‌کنیم.",
+            "en": "This example offer lists a Tuesday-night flight; we will check availability and price before booking."
+          }
+        }
+      },
+      {
+        "id": "w048",
+        "text": "hora",
+        "pronunciation": {
+          "faReading": "اُرا",
+          "ipa": "/ˈoɾa/"
+        },
+        "meaning": {
+          "fa": "ساعت؛ زمان",
+          "en": "time; hour"
+        },
+        "example": {
+          "text": "¿A qué hora sale y qué duración indica?",
+          "translation": {
+            "fa": "چه ساعتی حرکت و چه مدتی درج شده؟",
+            "en": "What departure time and duration are shown?"
+          }
+        }
+      },
+      {
+        "id": "w049",
+        "text": "sale",
+        "pronunciation": {
+          "faReading": "سالِ",
+          "ipa": "/sˈale/"
+        },
+        "meaning": {
+          "fa": "حرکت می‌کند؛ پرواز",
+          "en": "departs; of a flight"
+        },
+        "example": {
+          "text": "¿A qué hora sale y qué duración indica?",
+          "translation": {
+            "fa": "چه ساعتی حرکت و چه مدتی درج شده؟",
+            "en": "What departure time and duration are shown?"
+          }
+        }
+      },
+      {
+        "id": "w050",
+        "text": "duración",
+        "pronunciation": {
+          "faReading": "دوراسیُن",
+          "ipa": "/dˌuɾasjˈon/"
+        },
+        "meaning": {
+          "fa": "دوام؛ مدت",
+          "en": "duration; durability"
+        },
+        "example": {
+          "text": "¿A qué hora sale y qué duración indica?",
+          "translation": {
+            "fa": "چه ساعتی حرکت و چه مدتی درج شده؟",
+            "en": "What departure time and duration are shown?"
+          }
+        }
+      },
+      {
+        "id": "w051",
+        "text": "indica",
+        "pronunciation": {
+          "faReading": "ایندیکا",
+          "ipa": "/indˈika/"
+        },
+        "meaning": {
+          "fa": "نشان می‌دهد",
+          "en": "indicates"
+        },
+        "example": {
+          "text": "¿A qué hora sale y qué duración indica?",
+          "translation": {
+            "fa": "چه ساعتی حرکت و چه مدتی درج شده؟",
+            "en": "What departure time and duration are shown?"
+          }
+        }
+      },
+      {
+        "id": "w052",
+        "text": "las",
+        "pronunciation": {
+          "faReading": "لاس",
+          "ipa": "/lˈas/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مؤنث جمع",
+          "en": "the, feminine plural"
+        },
+        "example": {
+          "text": "Indica las ocho de la noche y unas dos horas y media de vuelo; confirme también las horas locales y posibles cambios.",
+          "translation": {
+            "fa": "هشت شب و حدود دو ساعت و نیم پرواز؛ ساعت‌های محلی و تغییرهای ممکن را هم بررسی کنید.",
+            "en": "It shows eight p.m. and about two and a half hours flying; also confirm local times and possible changes."
+          }
+        }
+      },
+      {
+        "id": "w053",
+        "text": "ocho",
+        "pronunciation": {
+          "faReading": "اُچُ",
+          "ipa": "/ˈotʃo/"
+        },
+        "meaning": {
+          "fa": "هشت",
+          "en": "eight"
+        },
+        "example": {
+          "text": "Indica las ocho de la noche y unas dos horas y media de vuelo; confirme también las horas locales y posibles cambios.",
+          "translation": {
+            "fa": "هشت شب و حدود دو ساعت و نیم پرواز؛ ساعت‌های محلی و تغییرهای ممکن را هم بررسی کنید.",
+            "en": "It shows eight p.m. and about two and a half hours flying; also confirm local times and possible changes."
+          }
+        }
+      },
+      {
+        "id": "w054",
+        "text": "unas",
+        "pronunciation": {
+          "faReading": "اوناس",
+          "ipa": "/ˈunas/"
+        },
+        "meaning": {
+          "fa": "حدود؛ با عدد مؤنث",
+          "en": "about; with a feminine number"
+        },
+        "example": {
+          "text": "Indica las ocho de la noche y unas dos horas y media de vuelo; confirme también las horas locales y posibles cambios.",
+          "translation": {
+            "fa": "هشت شب و حدود دو ساعت و نیم پرواز؛ ساعت‌های محلی و تغییرهای ممکن را هم بررسی کنید.",
+            "en": "It shows eight p.m. and about two and a half hours flying; also confirm local times and possible changes."
+          }
+        }
+      },
+      {
+        "id": "w055",
+        "text": "dos",
+        "pronunciation": {
+          "faReading": "دُس",
+          "ipa": "/dˈos/"
+        },
+        "meaning": {
+          "fa": "دو",
+          "en": "two"
+        },
+        "example": {
+          "text": "Indica las ocho de la noche y unas dos horas y media de vuelo; confirme también las horas locales y posibles cambios.",
+          "translation": {
+            "fa": "هشت شب و حدود دو ساعت و نیم پرواز؛ ساعت‌های محلی و تغییرهای ممکن را هم بررسی کنید.",
+            "en": "It shows eight p.m. and about two and a half hours flying; also confirm local times and possible changes."
+          }
+        }
+      },
+      {
+        "id": "w056",
+        "text": "horas",
+        "pronunciation": {
+          "faReading": "اُراس",
+          "ipa": "/ˈoɾas/"
+        },
+        "meaning": {
+          "fa": "ساعت‌ها؛ ساعت",
+          "en": "hours"
+        },
+        "example": {
+          "text": "Indica las ocho de la noche y unas dos horas y media de vuelo; confirme también las horas locales y posibles cambios.",
+          "translation": {
+            "fa": "هشت شب و حدود دو ساعت و نیم پرواز؛ ساعت‌های محلی و تغییرهای ممکن را هم بررسی کنید.",
+            "en": "It shows eight p.m. and about two and a half hours flying; also confirm local times and possible changes."
+          }
+        }
+      },
+      {
+        "id": "w057",
+        "text": "media",
+        "pronunciation": {
+          "faReading": "مِدیا",
+          "ipa": "/mˈedja/"
+        },
+        "meaning": {
+          "fa": "نیم؛ مؤنث",
+          "en": "half"
+        },
+        "example": {
+          "text": "Indica las ocho de la noche y unas dos horas y media de vuelo; confirme también las horas locales y posibles cambios.",
+          "translation": {
+            "fa": "هشت شب و حدود دو ساعت و نیم پرواز؛ ساعت‌های محلی و تغییرهای ممکن را هم بررسی کنید.",
+            "en": "It shows eight p.m. and about two and a half hours flying; also confirm local times and possible changes."
+          }
+        }
+      },
+      {
+        "id": "w058",
+        "text": "confirme",
+        "pronunciation": {
+          "faReading": "کُنفیرمِ",
+          "ipa": "/konfˈiɾme/"
+        },
+        "meaning": {
+          "fa": "تأیید کند یا کنید؛ التزامی یا امر رسمی",
+          "en": "confirms; subjunctive or formal command"
+        },
+        "example": {
+          "text": "Indica las ocho de la noche y unas dos horas y media de vuelo; confirme también las horas locales y posibles cambios.",
+          "translation": {
+            "fa": "هشت شب و حدود دو ساعت و نیم پرواز؛ ساعت‌های محلی و تغییرهای ممکن را هم بررسی کنید.",
+            "en": "It shows eight p.m. and about two and a half hours flying; also confirm local times and possible changes."
+          }
+        }
+      },
+      {
+        "id": "w059",
+        "text": "también",
+        "pronunciation": {
+          "faReading": "تامبیِن",
+          "ipa": "/tambjˈen/"
+        },
+        "meaning": {
+          "fa": "هم؛ نیز",
+          "en": "also; too"
+        },
+        "example": {
+          "text": "Indica las ocho de la noche y unas dos horas y media de vuelo; confirme también las horas locales y posibles cambios.",
+          "translation": {
+            "fa": "هشت شب و حدود دو ساعت و نیم پرواز؛ ساعت‌های محلی و تغییرهای ممکن را هم بررسی کنید.",
+            "en": "It shows eight p.m. and about two and a half hours flying; also confirm local times and possible changes."
+          }
+        }
+      },
+      {
+        "id": "w060",
+        "text": "locales",
+        "pronunciation": {
+          "faReading": "لُکالِس",
+          "ipa": "/lokˈales/"
+        },
+        "meaning": {
+          "fa": "محلی؛ دربارهٔ ساعت‌ها",
+          "en": "local; of clock times"
+        },
+        "example": {
+          "text": "Indica las ocho de la noche y unas dos horas y media de vuelo; confirme también las horas locales y posibles cambios.",
+          "translation": {
+            "fa": "هشت شب و حدود دو ساعت و نیم پرواز؛ ساعت‌های محلی و تغییرهای ممکن را هم بررسی کنید.",
+            "en": "It shows eight p.m. and about two and a half hours flying; also confirm local times and possible changes."
+          }
+        }
+      },
+      {
+        "id": "w061",
+        "text": "posibles",
+        "pronunciation": {
+          "faReading": "پُسیبلِس",
+          "ipa": "/posˈibles/"
+        },
+        "meaning": {
+          "fa": "ممکن، جمع",
+          "en": "possible, plural"
+        },
+        "example": {
+          "text": "Indica las ocho de la noche y unas dos horas y media de vuelo; confirme también las horas locales y posibles cambios.",
+          "translation": {
+            "fa": "هشت شب و حدود دو ساعت و نیم پرواز؛ ساعت‌های محلی و تغییرهای ممکن را هم بررسی کنید.",
+            "en": "It shows eight p.m. and about two and a half hours flying; also confirm local times and possible changes."
+          }
+        }
+      },
+      {
+        "id": "w062",
+        "text": "cambios",
+        "pronunciation": {
+          "faReading": "کامبیُس",
+          "ipa": "/kˈambjos/"
+        },
+        "meaning": {
+          "fa": "تغییرها",
+          "en": "changes"
+        },
+        "example": {
+          "text": "Indica las ocho de la noche y unas dos horas y media de vuelo; confirme también las horas locales y posibles cambios.",
+          "translation": {
+            "fa": "هشت شب و حدود دو ساعت و نیم پرواز؛ ساعت‌های محلی و تغییرهای ممکن را هم بررسی کنید.",
+            "en": "It shows eight p.m. and about two and a half hours flying; also confirm local times and possible changes."
+          }
+        }
+      },
+      {
+        "id": "w063",
+        "text": "cuál",
+        "pronunciation": {
+          "faReading": "کوال",
+          "ipa": "/kwˈal/"
+        },
+        "meaning": {
+          "fa": "کدام؛ چه",
+          "en": "which; what"
+        },
+        "example": {
+          "text": "¿Cuál es el precio total y qué equipaje incluye esta oferta?",
+          "translation": {
+            "fa": "هزینهٔ کل چقدر و این پیشنهاد شامل چه باری است؟",
+            "en": "What is the total price, and which luggage does this offer include?"
+          }
+        }
+      },
+      {
+        "id": "w064",
+        "text": "es",
+        "pronunciation": {
+          "faReading": "اِس",
+          "ipa": "/ˈes/"
+        },
+        "meaning": {
+          "fa": "است",
+          "en": "is"
+        },
+        "example": {
+          "text": "¿Cuál es el precio total y qué equipaje incluye esta oferta?",
+          "translation": {
+            "fa": "هزینهٔ کل چقدر و این پیشنهاد شامل چه باری است؟",
+            "en": "What is the total price, and which luggage does this offer include?"
+          }
+        }
+      },
+      {
+        "id": "w065",
+        "text": "equipaje",
+        "pronunciation": {
+          "faReading": "اِکیپاخِ",
+          "ipa": "/ˌekipˈaxe/"
+        },
+        "meaning": {
+          "fa": "بار سفر",
+          "en": "luggage"
+        },
+        "example": {
+          "text": "¿Cuál es el precio total y qué equipaje incluye esta oferta?",
+          "translation": {
+            "fa": "هزینهٔ کل چقدر و این پیشنهاد شامل چه باری است؟",
+            "en": "What is the total price, and which luggage does this offer include?"
+          }
+        }
+      },
+      {
+        "id": "w066",
+        "text": "incluye",
+        "pronunciation": {
+          "faReading": "اینکلویِ",
+          "ipa": "/inklˈuʝe/"
+        },
+        "meaning": {
+          "fa": "شامل می‌شود",
+          "en": "includes"
+        },
+        "example": {
+          "text": "¿Cuál es el precio total y qué equipaje incluye esta oferta?",
+          "translation": {
+            "fa": "هزینهٔ کل چقدر و این پیشنهاد شامل چه باری است؟",
+            "en": "What is the total price, and which luggage does this offer include?"
+          }
+        }
+      },
+      {
+        "id": "w067",
+        "text": "anuncia",
+        "pronunciation": {
+          "faReading": "اَنونسیا",
+          "ipa": "/anˈunsja/"
+        },
+        "meaning": {
+          "fa": "اعلام می‌کند",
+          "en": "announces"
+        },
+        "example": {
+          "text": "El ejemplo anuncia treinta unidades y una pieza facturada de hasta veinte kilos; hay que revisar medidas, equipaje de mano, tasas y condiciones finales.",
+          "translation": {
+            "fa": "مثال سی واحد و یک بار پذیرش‌شده تا بیست کیلو می‌گوید؛ ابعاد و بار دستی و مالیات و شرایط نهایی باید بررسی شوند.",
+            "en": "The example advertises thirty units and one checked item up to twenty kilos; dimensions, hand luggage, taxes and final terms need checking."
+          }
+        }
+      },
+      {
+        "id": "w068",
+        "text": "treinta",
+        "pronunciation": {
+          "faReading": "ترِینتا",
+          "ipa": "/tɾˈeinta/"
+        },
+        "meaning": {
+          "fa": "سی",
+          "en": "thirty"
+        },
+        "example": {
+          "text": "El ejemplo anuncia treinta unidades y una pieza facturada de hasta veinte kilos; hay que revisar medidas, equipaje de mano, tasas y condiciones finales.",
+          "translation": {
+            "fa": "مثال سی واحد و یک بار پذیرش‌شده تا بیست کیلو می‌گوید؛ ابعاد و بار دستی و مالیات و شرایط نهایی باید بررسی شوند.",
+            "en": "The example advertises thirty units and one checked item up to twenty kilos; dimensions, hand luggage, taxes and final terms need checking."
+          }
+        }
+      },
+      {
+        "id": "w069",
+        "text": "unidades",
+        "pronunciation": {
+          "faReading": "اونیدادِس",
+          "ipa": "/ˌunidˈades/"
+        },
+        "meaning": {
+          "fa": "واحدهای تمرینی قیمت",
+          "en": "illustrative price units"
+        },
+        "example": {
+          "text": "El ejemplo anuncia treinta unidades y una pieza facturada de hasta veinte kilos; hay que revisar medidas, equipaje de mano, tasas y condiciones finales.",
+          "translation": {
+            "fa": "مثال سی واحد و یک بار پذیرش‌شده تا بیست کیلو می‌گوید؛ ابعاد و بار دستی و مالیات و شرایط نهایی باید بررسی شوند.",
+            "en": "The example advertises thirty units and one checked item up to twenty kilos; dimensions, hand luggage, taxes and final terms need checking."
+          }
+        }
+      },
+      {
+        "id": "w070",
+        "text": "una",
+        "pronunciation": {
+          "faReading": "اونا",
+          "ipa": "/ˈuna/"
+        },
+        "meaning": {
+          "fa": "یک، مؤنث",
+          "en": "a; one, feminine"
+        },
+        "example": {
+          "text": "El ejemplo anuncia treinta unidades y una pieza facturada de hasta veinte kilos; hay que revisar medidas, equipaje de mano, tasas y condiciones finales.",
+          "translation": {
+            "fa": "مثال سی واحد و یک بار پذیرش‌شده تا بیست کیلو می‌گوید؛ ابعاد و بار دستی و مالیات و شرایط نهایی باید بررسی شوند.",
+            "en": "The example advertises thirty units and one checked item up to twenty kilos; dimensions, hand luggage, taxes and final terms need checking."
+          }
+        }
+      },
+      {
+        "id": "w071",
+        "text": "pieza",
+        "pronunciation": {
+          "faReading": "پیِسا",
+          "ipa": "/pjˈesa/"
+        },
+        "meaning": {
+          "fa": "یک قلم بار",
+          "en": "item of baggage"
+        },
+        "example": {
+          "text": "El ejemplo anuncia treinta unidades y una pieza facturada de hasta veinte kilos; hay que revisar medidas, equipaje de mano, tasas y condiciones finales.",
+          "translation": {
+            "fa": "مثال سی واحد و یک بار پذیرش‌شده تا بیست کیلو می‌گوید؛ ابعاد و بار دستی و مالیات و شرایط نهایی باید بررسی شوند.",
+            "en": "The example advertises thirty units and one checked item up to twenty kilos; dimensions, hand luggage, taxes and final terms need checking."
+          }
+        }
+      },
+      {
+        "id": "w072",
+        "text": "facturada",
+        "pronunciation": {
+          "faReading": "فاکتورادا",
+          "ipa": "/fˌaktuɾˈada/"
+        },
+        "meaning": {
+          "fa": "پذیرش‌شده در قسمت بار؛ صفت پیشنهاد",
+          "en": "checked; describing the baggage offer"
+        },
+        "example": {
+          "text": "El ejemplo anuncia treinta unidades y una pieza facturada de hasta veinte kilos; hay que revisar medidas, equipaje de mano, tasas y condiciones finales.",
+          "translation": {
+            "fa": "مثال سی واحد و یک بار پذیرش‌شده تا بیست کیلو می‌گوید؛ ابعاد و بار دستی و مالیات و شرایط نهایی باید بررسی شوند.",
+            "en": "The example advertises thirty units and one checked item up to twenty kilos; dimensions, hand luggage, taxes and final terms need checking."
+          }
+        }
+      },
+      {
+        "id": "w073",
+        "text": "hasta",
+        "pronunciation": {
+          "faReading": "اَستا",
+          "ipa": "/ˈasta/"
+        },
+        "meaning": {
+          "fa": "تا",
+          "en": "until"
+        },
+        "example": {
+          "text": "El ejemplo anuncia treinta unidades y una pieza facturada de hasta veinte kilos; hay que revisar medidas, equipaje de mano, tasas y condiciones finales.",
+          "translation": {
+            "fa": "مثال سی واحد و یک بار پذیرش‌شده تا بیست کیلو می‌گوید؛ ابعاد و بار دستی و مالیات و شرایط نهایی باید بررسی شوند.",
+            "en": "The example advertises thirty units and one checked item up to twenty kilos; dimensions, hand luggage, taxes and final terms need checking."
+          }
+        }
+      },
+      {
+        "id": "w074",
+        "text": "veinte",
+        "pronunciation": {
+          "faReading": "بِینتِ",
+          "ipa": "/bˈeinte/"
+        },
+        "meaning": {
+          "fa": "بیست",
+          "en": "twenty"
+        },
+        "example": {
+          "text": "El ejemplo anuncia treinta unidades y una pieza facturada de hasta veinte kilos; hay que revisar medidas, equipaje de mano, tasas y condiciones finales.",
+          "translation": {
+            "fa": "مثال سی واحد و یک بار پذیرش‌شده تا بیست کیلو می‌گوید؛ ابعاد و بار دستی و مالیات و شرایط نهایی باید بررسی شوند.",
+            "en": "The example advertises thirty units and one checked item up to twenty kilos; dimensions, hand luggage, taxes and final terms need checking."
+          }
+        }
+      },
+      {
+        "id": "w075",
+        "text": "kilos",
+        "pronunciation": {
+          "faReading": "کیلُس",
+          "ipa": "/kˈilos/"
+        },
+        "meaning": {
+          "fa": "کیلوگرم‌ها",
+          "en": "kilos"
+        },
+        "example": {
+          "text": "El ejemplo anuncia treinta unidades y una pieza facturada de hasta veinte kilos; hay que revisar medidas, equipaje de mano, tasas y condiciones finales.",
+          "translation": {
+            "fa": "مثال سی واحد و یک بار پذیرش‌شده تا بیست کیلو می‌گوید؛ ابعاد و بار دستی و مالیات و شرایط نهایی باید بررسی شوند.",
+            "en": "The example advertises thirty units and one checked item up to twenty kilos; dimensions, hand luggage, taxes and final terms need checking."
+          }
+        }
+      },
+      {
+        "id": "w076",
+        "text": "hay",
+        "pronunciation": {
+          "faReading": "اَی",
+          "ipa": "/ˈai/"
+        },
+        "meaning": {
+          "fa": "وجود دارد",
+          "en": "there is; there are"
+        },
+        "example": {
+          "text": "El ejemplo anuncia treinta unidades y una pieza facturada de hasta veinte kilos; hay que revisar medidas, equipaje de mano, tasas y condiciones finales.",
+          "translation": {
+            "fa": "مثال سی واحد و یک بار پذیرش‌شده تا بیست کیلو می‌گوید؛ ابعاد و بار دستی و مالیات و شرایط نهایی باید بررسی شوند.",
+            "en": "The example advertises thirty units and one checked item up to twenty kilos; dimensions, hand luggage, taxes and final terms need checking."
+          }
+        }
+      },
+      {
+        "id": "w077",
+        "text": "revisar",
+        "pronunciation": {
+          "faReading": "رِبیسار",
+          "ipa": "/rˌebisˈaɾ/"
+        },
+        "meaning": {
+          "fa": "بررسی‌کردن",
+          "en": "to check"
+        },
+        "example": {
+          "text": "El ejemplo anuncia treinta unidades y una pieza facturada de hasta veinte kilos; hay que revisar medidas, equipaje de mano, tasas y condiciones finales.",
+          "translation": {
+            "fa": "مثال سی واحد و یک بار پذیرش‌شده تا بیست کیلو می‌گوید؛ ابعاد و بار دستی و مالیات و شرایط نهایی باید بررسی شوند.",
+            "en": "The example advertises thirty units and one checked item up to twenty kilos; dimensions, hand luggage, taxes and final terms need checking."
+          }
+        }
+      },
+      {
+        "id": "w078",
+        "text": "medidas",
+        "pronunciation": {
+          "faReading": "مِدیداس",
+          "ipa": "/medˈidas/"
+        },
+        "meaning": {
+          "fa": "ابعاد بار",
+          "en": "baggage dimensions"
+        },
+        "example": {
+          "text": "El ejemplo anuncia treinta unidades y una pieza facturada de hasta veinte kilos; hay que revisar medidas, equipaje de mano, tasas y condiciones finales.",
+          "translation": {
+            "fa": "مثال سی واحد و یک بار پذیرش‌شده تا بیست کیلو می‌گوید؛ ابعاد و بار دستی و مالیات و شرایط نهایی باید بررسی شوند.",
+            "en": "The example advertises thirty units and one checked item up to twenty kilos; dimensions, hand luggage, taxes and final terms need checking."
+          }
+        }
+      },
+      {
+        "id": "w079",
+        "text": "mano",
+        "pronunciation": {
+          "faReading": "مانُ",
+          "ipa": "/mˈano/"
+        },
+        "meaning": {
+          "fa": "دست؛ در equipaje de mano: بار دستی",
+          "en": "hand; in equipaje de mano: carry-on"
+        },
+        "example": {
+          "text": "El ejemplo anuncia treinta unidades y una pieza facturada de hasta veinte kilos; hay que revisar medidas, equipaje de mano, tasas y condiciones finales.",
+          "translation": {
+            "fa": "مثال سی واحد و یک بار پذیرش‌شده تا بیست کیلو می‌گوید؛ ابعاد و بار دستی و مالیات و شرایط نهایی باید بررسی شوند.",
+            "en": "The example advertises thirty units and one checked item up to twenty kilos; dimensions, hand luggage, taxes and final terms need checking."
+          }
+        }
+      },
+      {
+        "id": "w080",
+        "text": "tasas",
+        "pronunciation": {
+          "faReading": "تاساس",
+          "ipa": "/tˈasas/"
+        },
+        "meaning": {
+          "fa": "مالیات‌ها؛ عوارض",
+          "en": "taxes; charges"
+        },
+        "example": {
+          "text": "El ejemplo anuncia treinta unidades y una pieza facturada de hasta veinte kilos; hay que revisar medidas, equipaje de mano, tasas y condiciones finales.",
+          "translation": {
+            "fa": "مثال سی واحد و یک بار پذیرش‌شده تا بیست کیلو می‌گوید؛ ابعاد و بار دستی و مالیات و شرایط نهایی باید بررسی شوند.",
+            "en": "The example advertises thirty units and one checked item up to twenty kilos; dimensions, hand luggage, taxes and final terms need checking."
+          }
+        }
+      },
+      {
+        "id": "w081",
+        "text": "finales",
+        "pronunciation": {
+          "faReading": "فینالِس",
+          "ipa": "/finˈales/"
+        },
+        "meaning": {
+          "fa": "نهایی؛ جمع",
+          "en": "final; plural"
+        },
+        "example": {
+          "text": "El ejemplo anuncia treinta unidades y una pieza facturada de hasta veinte kilos; hay que revisar medidas, equipaje de mano, tasas y condiciones finales.",
+          "translation": {
+            "fa": "مثال سی واحد و یک بار پذیرش‌شده تا بیست کیلو می‌گوید؛ ابعاد و بار دستی و مالیات و شرایط نهایی باید بررسی شوند.",
+            "en": "The example advertises thirty units and one checked item up to twenty kilos; dimensions, hand luggage, taxes and final terms need checking."
+          }
+        }
+      },
+      {
+        "id": "w082",
+        "text": "me",
+        "pronunciation": {
+          "faReading": "مِ",
+          "ipa": "/mˈe/"
+        },
+        "meaning": {
+          "fa": "من را؛ به من؛ ضمیر بازتابی اول‌شخص",
+          "en": "me; to me; first-person reflexive"
+        },
+        "example": {
+          "text": "Me interesa, pero quiero leer las condiciones de cambios y cancelación antes de aceptar.",
+          "translation": {
+            "fa": "علاقه‌مندم، ولی پیش از پذیرش می‌خواهم شرایط تغییر و لغو را بخوانم.",
+            "en": "I am interested, but want to read change and cancellation terms before accepting."
+          }
+        }
+      },
+      {
+        "id": "w083",
+        "text": "interesa",
+        "pronunciation": {
+          "faReading": "اینتِرِسا",
+          "ipa": "/ˌinteɾˈesa/"
+        },
+        "meaning": {
+          "fa": "علاقه‌مند می‌کند",
+          "en": "interests"
+        },
+        "example": {
+          "text": "Me interesa, pero quiero leer las condiciones de cambios y cancelación antes de aceptar.",
+          "translation": {
+            "fa": "علاقه‌مندم، ولی پیش از پذیرش می‌خواهم شرایط تغییر و لغو را بخوانم.",
+            "en": "I am interested, but want to read change and cancellation terms before accepting."
+          }
+        }
+      },
+      {
+        "id": "w084",
+        "text": "pero",
+        "pronunciation": {
+          "faReading": "پِرُ",
+          "ipa": "/pˈeɾo/"
+        },
+        "meaning": {
+          "fa": "اما",
+          "en": "but"
+        },
+        "example": {
+          "text": "Me interesa, pero quiero leer las condiciones de cambios y cancelación antes de aceptar.",
+          "translation": {
+            "fa": "علاقه‌مندم، ولی پیش از پذیرش می‌خواهم شرایط تغییر و لغو را بخوانم.",
+            "en": "I am interested, but want to read change and cancellation terms before accepting."
+          }
+        }
+      },
+      {
+        "id": "w085",
+        "text": "leer",
+        "pronunciation": {
+          "faReading": "لِِر",
+          "ipa": "/leˈeɾ/"
+        },
+        "meaning": {
+          "fa": "خواندن",
+          "en": "to read"
+        },
+        "example": {
+          "text": "Me interesa, pero quiero leer las condiciones de cambios y cancelación antes de aceptar.",
+          "translation": {
+            "fa": "علاقه‌مندم، ولی پیش از پذیرش می‌خواهم شرایط تغییر و لغو را بخوانم.",
+            "en": "I am interested, but want to read change and cancellation terms before accepting."
+          }
+        }
+      },
+      {
+        "id": "w086",
+        "text": "cancelación",
+        "pronunciation": {
+          "faReading": "کانسِلاسیُن",
+          "ipa": "/kˌanselasjˈon/"
+        },
+        "meaning": {
+          "fa": "لغو",
+          "en": "cancellation"
+        },
+        "example": {
+          "text": "Me interesa, pero quiero leer las condiciones de cambios y cancelación antes de aceptar.",
+          "translation": {
+            "fa": "علاقه‌مندم، ولی پیش از پذیرش می‌خواهم شرایط تغییر و لغو را بخوانم.",
+            "en": "I am interested, but want to read change and cancellation terms before accepting."
+          }
+        }
+      },
+      {
+        "id": "w087",
+        "text": "aceptar",
+        "pronunciation": {
+          "faReading": "اَسِپتار",
+          "ipa": "/ˌaseptˈaɾ/"
+        },
+        "meaning": {
+          "fa": "پذیرفتن",
+          "en": "to accept"
+        },
+        "example": {
+          "text": "Me interesa, pero quiero leer las condiciones de cambios y cancelación antes de aceptar.",
+          "translation": {
+            "fa": "علاقه‌مندم، ولی پیش از پذیرش می‌خواهم شرایط تغییر و لغو را بخوانم.",
+            "en": "I am interested, but want to read change and cancellation terms before accepting."
+          }
+        }
+      },
+      {
+        "id": "w088",
+        "text": "acuerdo",
+        "pronunciation": {
+          "faReading": "اَکوِردُ",
+          "ipa": "/akwˈeɾdo/"
+        },
+        "meaning": {
+          "fa": "توافق؛ در de acuerdo: موافق",
+          "en": "agreement; in de acuerdo: in agreement"
+        },
+        "example": {
+          "text": "De acuerdo, le mostraré el desglose; no pediré datos sensibles por un canal no verificado.",
+          "translation": {
+            "fa": "حتماً؛ ریز هزینه را نشان می‌دهم؛ اطلاعات حساس را از کانال تأییدنشده نمی‌خواهم.",
+            "en": "Of course; I will show the breakdown; I will not request sensitive details through an unverified channel."
+          }
+        }
+      },
+      {
+        "id": "w089",
+        "text": "le",
+        "pronunciation": {
+          "faReading": "لِ",
+          "ipa": "/lˈe/"
+        },
+        "meaning": {
+          "fa": "به شما؛ رسمی",
+          "en": "to you; formal"
+        },
+        "example": {
+          "text": "De acuerdo, le mostraré el desglose; no pediré datos sensibles por un canal no verificado.",
+          "translation": {
+            "fa": "حتماً؛ ریز هزینه را نشان می‌دهم؛ اطلاعات حساس را از کانال تأییدنشده نمی‌خواهم.",
+            "en": "Of course; I will show the breakdown; I will not request sensitive details through an unverified channel."
+          }
+        }
+      },
+      {
+        "id": "w090",
+        "text": "mostraré",
+        "pronunciation": {
+          "faReading": "مُسترارِ",
+          "ipa": "/mˌostɾaɾˈe/"
+        },
+        "meaning": {
+          "fa": "نشان خواهم داد",
+          "en": "I will show"
+        },
+        "example": {
+          "text": "De acuerdo, le mostraré el desglose; no pediré datos sensibles por un canal no verificado.",
+          "translation": {
+            "fa": "حتماً؛ ریز هزینه را نشان می‌دهم؛ اطلاعات حساس را از کانال تأییدنشده نمی‌خواهم.",
+            "en": "Of course; I will show the breakdown; I will not request sensitive details through an unverified channel."
+          }
+        }
+      },
+      {
+        "id": "w091",
+        "text": "desglose",
+        "pronunciation": {
+          "faReading": "دِسگلُسِ",
+          "ipa": "/desɡlˈose/"
+        },
+        "meaning": {
+          "fa": "صورت تفصیلی",
+          "en": "breakdown"
+        },
+        "example": {
+          "text": "De acuerdo, le mostraré el desglose; no pediré datos sensibles por un canal no verificado.",
+          "translation": {
+            "fa": "حتماً؛ ریز هزینه را نشان می‌دهم؛ اطلاعات حساس را از کانال تأییدنشده نمی‌خواهم.",
+            "en": "Of course; I will show the breakdown; I will not request sensitive details through an unverified channel."
+          }
+        }
+      },
+      {
+        "id": "w092",
+        "text": "no",
+        "pronunciation": {
+          "faReading": "نُ",
+          "ipa": "/nˈo/"
+        },
+        "meaning": {
+          "fa": "نه؛ منفی‌ساز",
+          "en": "no; not"
+        },
+        "example": {
+          "text": "De acuerdo, le mostraré el desglose; no pediré datos sensibles por un canal no verificado.",
+          "translation": {
+            "fa": "حتماً؛ ریز هزینه را نشان می‌دهم؛ اطلاعات حساس را از کانال تأییدنشده نمی‌خواهم.",
+            "en": "Of course; I will show the breakdown; I will not request sensitive details through an unverified channel."
+          }
+        }
+      },
+      {
+        "id": "w093",
+        "text": "pediré",
+        "pronunciation": {
+          "faReading": "پِدیرِ",
+          "ipa": "/pˌediɾˈe/"
+        },
+        "meaning": {
+          "fa": "درخواست خواهم کرد",
+          "en": "I will ask for"
+        },
+        "example": {
+          "text": "De acuerdo, le mostraré el desglose; no pediré datos sensibles por un canal no verificado.",
+          "translation": {
+            "fa": "حتماً؛ ریز هزینه را نشان می‌دهم؛ اطلاعات حساس را از کانال تأییدنشده نمی‌خواهم.",
+            "en": "Of course; I will show the breakdown; I will not request sensitive details through an unverified channel."
+          }
+        }
+      },
+      {
+        "id": "w094",
+        "text": "datos",
+        "pronunciation": {
+          "faReading": "داتُس",
+          "ipa": "/dˈatos/"
+        },
+        "meaning": {
+          "fa": "اطلاعات",
+          "en": "details; data"
+        },
+        "example": {
+          "text": "De acuerdo, le mostraré el desglose; no pediré datos sensibles por un canal no verificado.",
+          "translation": {
+            "fa": "حتماً؛ ریز هزینه را نشان می‌دهم؛ اطلاعات حساس را از کانال تأییدنشده نمی‌خواهم.",
+            "en": "Of course; I will show the breakdown; I will not request sensitive details through an unverified channel."
+          }
+        }
+      },
+      {
+        "id": "w095",
+        "text": "sensibles",
+        "pronunciation": {
+          "faReading": "سِنسیبلِس",
+          "ipa": "/sensˈibles/"
+        },
+        "meaning": {
+          "fa": "حساس؛ دربارهٔ داده‌ها",
+          "en": "sensitive; of data"
+        },
+        "example": {
+          "text": "De acuerdo, le mostraré el desglose; no pediré datos sensibles por un canal no verificado.",
+          "translation": {
+            "fa": "حتماً؛ ریز هزینه را نشان می‌دهم؛ اطلاعات حساس را از کانال تأییدنشده نمی‌خواهم.",
+            "en": "Of course; I will show the breakdown; I will not request sensitive details through an unverified channel."
+          }
+        }
+      },
+      {
+        "id": "w096",
+        "text": "canal",
+        "pronunciation": {
+          "faReading": "کانال",
+          "ipa": "/kanˈal/"
+        },
+        "meaning": {
+          "fa": "کانال",
+          "en": "channel"
+        },
+        "example": {
+          "text": "De acuerdo, le mostraré el desglose; no pediré datos sensibles por un canal no verificado.",
+          "translation": {
+            "fa": "حتماً؛ ریز هزینه را نشان می‌دهم؛ اطلاعات حساس را از کانال تأییدنشده نمی‌خواهم.",
+            "en": "Of course; I will show the breakdown; I will not request sensitive details through an unverified channel."
+          }
+        }
+      },
+      {
+        "id": "w097",
+        "text": "verificado",
+        "pronunciation": {
+          "faReading": "بِریفیکادُ",
+          "ipa": "/bˌeɾifikˈado/"
+        },
+        "meaning": {
+          "fa": "تأییدشده؛ مذکر",
+          "en": "verified; masculine"
+        },
+        "example": {
+          "text": "De acuerdo, le mostraré el desglose; no pediré datos sensibles por un canal no verificado.",
+          "translation": {
+            "fa": "حتماً؛ ریز هزینه را نشان می‌دهم؛ اطلاعات حساس را از کانال تأییدنشده نمی‌خواهم.",
+            "en": "Of course; I will show the breakdown; I will not request sensitive details through an unverified channel."
+          }
+        }
+      },
+      {
+        "id": "w098",
+        "text": "revisaré",
+        "pronunciation": {
+          "faReading": "رِبیسارِ",
+          "ipa": "/rˌebisaɾˈe/"
+        },
+        "meaning": {
+          "fa": "بررسی خواهم کرد",
+          "en": "I will review"
+        },
+        "example": {
+          "text": "Revisaré esos datos y el canal de entrega antes de autorizar la compra.",
+          "translation": {
+            "fa": "آن اطلاعات و راه تحویل را پیش از مجوز خرید بررسی می‌کنم.",
+            "en": "I will check those details and the delivery channel before authorizing the purchase."
+          }
+        }
+      },
+      {
+        "id": "w099",
+        "text": "esos",
+        "pronunciation": {
+          "faReading": "اِسُس",
+          "ipa": "/ˈesos/"
+        },
+        "meaning": {
+          "fa": "آن، مذکر جمع",
+          "en": "those, masculine plural"
+        },
+        "example": {
+          "text": "Revisaré esos datos y el canal de entrega antes de autorizar la compra.",
+          "translation": {
+            "fa": "آن اطلاعات و راه تحویل را پیش از مجوز خرید بررسی می‌کنم.",
+            "en": "I will check those details and the delivery channel before authorizing the purchase."
+          }
+        }
+      },
+      {
+        "id": "w100",
+        "text": "entrega",
+        "pronunciation": {
+          "faReading": "اِنترِگا",
+          "ipa": "/entɾˈeɡa/"
+        },
+        "meaning": {
+          "fa": "تحویل",
+          "en": "delivery"
+        },
+        "example": {
+          "text": "Revisaré esos datos y el canal de entrega antes de autorizar la compra.",
+          "translation": {
+            "fa": "آن اطلاعات و راه تحویل را پیش از مجوز خرید بررسی می‌کنم.",
+            "en": "I will check those details and the delivery channel before authorizing the purchase."
+          }
+        }
+      },
+      {
+        "id": "w101",
+        "text": "autorizar",
+        "pronunciation": {
+          "faReading": "اَوتُریسار",
+          "ipa": "/ˌautoɾisˈaɾ/"
+        },
+        "meaning": {
+          "fa": "اجازه‌دادن",
+          "en": "to authorize"
+        },
+        "example": {
+          "text": "Revisaré esos datos y el canal de entrega antes de autorizar la compra.",
+          "translation": {
+            "fa": "آن اطلاعات و راه تحویل را پیش از مجوز خرید بررسی می‌کنم.",
+            "en": "I will check those details and the delivery channel before authorizing the purchase."
+          }
+        }
+      },
+      {
+        "id": "w102",
+        "text": "compra",
+        "pronunciation": {
+          "faReading": "کُمپرا",
+          "ipa": "/kˈompɾa/"
+        },
+        "meaning": {
+          "fa": "خرید",
+          "en": "shopping; purchase"
+        },
+        "example": {
+          "text": "Revisaré esos datos y el canal de entrega antes de autorizar la compra.",
+          "translation": {
+            "fa": "آن اطلاعات و راه تحویل را پیش از مجوز خرید بررسی می‌کنم.",
+            "en": "I will check those details and the delivery channel before authorizing the purchase."
+          }
+        }
+      },
+      {
+        "id": "w103",
+        "text": "bien",
+        "pronunciation": {
+          "faReading": "بیِن",
+          "ipa": "/bjˈen/"
+        },
+        "meaning": {
+          "fa": "خوب",
+          "en": "well"
+        },
+        "example": {
+          "text": "Bien, todavía no hemos reservado, cobrado ni emitido un billete; tampoco hemos confirmado su envío por correo.",
+          "translation": {
+            "fa": "خوب؛ هنوز رزرو، دریافت پول یا صدور بلیت نکرده‌ایم؛ ارسال ایمیلی هم تأیید نشده.",
+            "en": "Good; we have not booked, charged or issued a ticket; email delivery is not confirmed either."
+          }
+        }
+      },
+      {
+        "id": "w104",
+        "text": "todavía",
+        "pronunciation": {
+          "faReading": "تُدابیا",
+          "ipa": "/tˌodabˈia/"
+        },
+        "meaning": {
+          "fa": "هنوز",
+          "en": "yet; still"
+        },
+        "example": {
+          "text": "Bien, todavía no hemos reservado, cobrado ni emitido un billete; tampoco hemos confirmado su envío por correo.",
+          "translation": {
+            "fa": "خوب؛ هنوز رزرو، دریافت پول یا صدور بلیت نکرده‌ایم؛ ارسال ایمیلی هم تأیید نشده.",
+            "en": "Good; we have not booked, charged or issued a ticket; email delivery is not confirmed either."
+          }
+        }
+      },
+      {
+        "id": "w105",
+        "text": "hemos",
+        "pronunciation": {
+          "faReading": "اِمُس",
+          "ipa": "/ˈemos/"
+        },
+        "meaning": {
+          "fa": "فعل کمکی گذشتهٔ نقلی، اول‌شخص جمع",
+          "en": "have; first-person plural perfect auxiliary"
+        },
+        "example": {
+          "text": "Bien, todavía no hemos reservado, cobrado ni emitido un billete; tampoco hemos confirmado su envío por correo.",
+          "translation": {
+            "fa": "خوب؛ هنوز رزرو، دریافت پول یا صدور بلیت نکرده‌ایم؛ ارسال ایمیلی هم تأیید نشده.",
+            "en": "Good; we have not booked, charged or issued a ticket; email delivery is not confirmed either."
+          }
+        }
+      },
+      {
+        "id": "w106",
+        "text": "reservado",
+        "pronunciation": {
+          "faReading": "رِسِربادُ",
+          "ipa": "/rˌeseɾbˈado/"
+        },
+        "meaning": {
+          "fa": "رزروکرده",
+          "en": "booked; past participle"
+        },
+        "example": {
+          "text": "Bien, todavía no hemos reservado, cobrado ni emitido un billete; tampoco hemos confirmado su envío por correo.",
+          "translation": {
+            "fa": "خوب؛ هنوز رزرو، دریافت پول یا صدور بلیت نکرده‌ایم؛ ارسال ایمیلی هم تأیید نشده.",
+            "en": "Good; we have not booked, charged or issued a ticket; email delivery is not confirmed either."
+          }
+        }
+      },
+      {
+        "id": "w107",
+        "text": "cobrado",
+        "pronunciation": {
+          "faReading": "کُبرادُ",
+          "ipa": "/kobɾˈado/"
+        },
+        "meaning": {
+          "fa": "پول دریافت‌کرده",
+          "en": "charged; taken payment"
+        },
+        "example": {
+          "text": "Bien, todavía no hemos reservado, cobrado ni emitido un billete; tampoco hemos confirmado su envío por correo.",
+          "translation": {
+            "fa": "خوب؛ هنوز رزرو، دریافت پول یا صدور بلیت نکرده‌ایم؛ ارسال ایمیلی هم تأیید نشده.",
+            "en": "Good; we have not booked, charged or issued a ticket; email delivery is not confirmed either."
+          }
+        }
+      },
+      {
+        "id": "w108",
+        "text": "ni",
+        "pronunciation": {
+          "faReading": "نی",
+          "ipa": "/nˈi/"
+        },
+        "meaning": {
+          "fa": "نه؛ در ni: و نه",
+          "en": "nor"
+        },
+        "example": {
+          "text": "Bien, todavía no hemos reservado, cobrado ni emitido un billete; tampoco hemos confirmado su envío por correo.",
+          "translation": {
+            "fa": "خوب؛ هنوز رزرو، دریافت پول یا صدور بلیت نکرده‌ایم؛ ارسال ایمیلی هم تأیید نشده.",
+            "en": "Good; we have not booked, charged or issued a ticket; email delivery is not confirmed either."
+          }
+        }
+      },
+      {
+        "id": "w109",
+        "text": "emitido",
+        "pronunciation": {
+          "faReading": "اِمیتیدُ",
+          "ipa": "/ˌemitˈido/"
+        },
+        "meaning": {
+          "fa": "صادرکرده",
+          "en": "issued"
+        },
+        "example": {
+          "text": "Bien, todavía no hemos reservado, cobrado ni emitido un billete; tampoco hemos confirmado su envío por correo.",
+          "translation": {
+            "fa": "خوب؛ هنوز رزرو، دریافت پول یا صدور بلیت نکرده‌ایم؛ ارسال ایمیلی هم تأیید نشده.",
+            "en": "Good; we have not booked, charged or issued a ticket; email delivery is not confirmed either."
+          }
+        }
+      },
+      {
+        "id": "w110",
+        "text": "billete",
+        "pronunciation": {
+          "faReading": "بیییِتِ",
+          "ipa": "/bijjˈete/"
+        },
+        "meaning": {
+          "fa": "بلیت",
+          "en": "ticket"
+        },
+        "example": {
+          "text": "Bien, todavía no hemos reservado, cobrado ni emitido un billete; tampoco hemos confirmado su envío por correo.",
+          "translation": {
+            "fa": "خوب؛ هنوز رزرو، دریافت پول یا صدور بلیت نکرده‌ایم؛ ارسال ایمیلی هم تأیید نشده.",
+            "en": "Good; we have not booked, charged or issued a ticket; email delivery is not confirmed either."
+          }
+        }
+      },
+      {
+        "id": "w111",
+        "text": "tampoco",
+        "pronunciation": {
+          "faReading": "تامپُکُ",
+          "ipa": "/tampˈoko/"
+        },
+        "meaning": {
+          "fa": "هم نه؛ نیز کافی نیست",
+          "en": "neither; not either"
+        },
+        "example": {
+          "text": "Bien, todavía no hemos reservado, cobrado ni emitido un billete; tampoco hemos confirmado su envío por correo.",
+          "translation": {
+            "fa": "خوب؛ هنوز رزرو، دریافت پول یا صدور بلیت نکرده‌ایم؛ ارسال ایمیلی هم تأیید نشده.",
+            "en": "Good; we have not booked, charged or issued a ticket; email delivery is not confirmed either."
+          }
+        }
+      },
+      {
+        "id": "w112",
+        "text": "confirmado",
+        "pronunciation": {
+          "faReading": "کُنفیرمادُ",
+          "ipa": "/kˌonfiɾmˈado/"
+        },
+        "meaning": {
+          "fa": "تأییدشده",
+          "en": "confirmed"
+        },
+        "example": {
+          "text": "Bien, todavía no hemos reservado, cobrado ni emitido un billete; tampoco hemos confirmado su envío por correo.",
+          "translation": {
+            "fa": "خوب؛ هنوز رزرو، دریافت پول یا صدور بلیت نکرده‌ایم؛ ارسال ایمیلی هم تأیید نشده.",
+            "en": "Good; we have not booked, charged or issued a ticket; email delivery is not confirmed either."
+          }
+        }
+      },
+      {
+        "id": "w113",
+        "text": "su",
+        "pronunciation": {
+          "faReading": "سو",
+          "ipa": "/sˈu/"
+        },
+        "meaning": {
+          "fa": "شما؛ ملکی رسمی",
+          "en": "your; formal"
+        },
+        "example": {
+          "text": "Bien, todavía no hemos reservado, cobrado ni emitido un billete; tampoco hemos confirmado su envío por correo.",
+          "translation": {
+            "fa": "خوب؛ هنوز رزرو، دریافت پول یا صدور بلیت نکرده‌ایم؛ ارسال ایمیلی هم تأیید نشده.",
+            "en": "Good; we have not booked, charged or issued a ticket; email delivery is not confirmed either."
+          }
+        }
+      },
+      {
+        "id": "w114",
+        "text": "envío",
+        "pronunciation": {
+          "faReading": "اِمبیُ",
+          "ipa": "/embˈio/"
+        },
+        "meaning": {
+          "fa": "ارسال",
+          "en": "dispatch; shipment"
+        },
+        "example": {
+          "text": "Bien, todavía no hemos reservado, cobrado ni emitido un billete; tampoco hemos confirmado su envío por correo.",
+          "translation": {
+            "fa": "خوب؛ هنوز رزرو، دریافت پول یا صدور بلیت نکرده‌ایم؛ ارسال ایمیلی هم تأیید نشده.",
+            "en": "Good; we have not booked, charged or issued a ticket; email delivery is not confirmed either."
+          }
+        }
+      },
+      {
+        "id": "w115",
+        "text": "correo",
+        "pronunciation": {
+          "faReading": "کُرُِ",
+          "ipa": "/korˈeo/"
+        },
+        "meaning": {
+          "fa": "پست؛ در correo electrónico: ایمیل",
+          "en": "mail; in correo electrónico: email"
+        },
+        "example": {
+          "text": "Bien, todavía no hemos reservado, cobrado ni emitido un billete; tampoco hemos confirmado su envío por correo.",
+          "translation": {
+            "fa": "خوب؛ هنوز رزرو، دریافت پول یا صدور بلیت نکرده‌ایم؛ ارسال ایمیلی هم تأیید نشده.",
+            "en": "Good; we have not booked, charged or issued a ticket; email delivery is not confirmed either."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "پرهیز از قاعدهٔ قیمت",
+          "en": "Avoiding a price rule"
+        },
+        "explanation": {
+          "fa": "sea التزامی در فرض است؛ وسط هفته همیشه ارزان‌تر معرفی نشده.",
+          "en": "Sea is subjunctive under an assumption; weekdays are not always cheaper."
+        },
+        "example": {
+          "text": "Podemos comparar fechas y condiciones, sin suponer que viajar entre semana siempre sea más barato.",
+          "translation": {
+            "fa": "می‌توانیم تاریخ و شرایط را مقایسه کنیم، بدون فرض اینکه وسط هفته همیشه ارزان‌تر است.",
+            "en": "We can compare dates and terms without assuming weekdays are always cheaper."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: sin suponer que + subjuntivo — بدون فرض ارزان‌تربودن همیشگی وسط هفته",
+          "en": "Pattern: sin suponer que + subjuntivo — without assuming weekdays are always cheaper"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "پرهیز از قاعدهٔ قیمت",
+              "en": "Avoiding a price rule"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "sin suponer que viajar entre semana siempre sea más barato"
+                },
+                {
+                  "text": "sin suponer que + subjuntivo"
+                },
+                {
+                  "fa": "بدون فرض ارزان‌تربودن همیشگی وسط هفته",
+                  "en": "without assuming weekdays are always cheaper"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "موجودی پیش از رزرو",
+          "en": "Availability before booking"
+        },
+        "explanation": {
+          "fa": "پرواز سه‌شنبه شب گزینهٔ مثال است؛ موجودی و قیمت هنوز بررسی می‌شوند.",
+          "en": "Tuesday night is an example option; availability and price still need checking."
+        },
+        "example": {
+          "text": "En esta oferta de ejemplo figura un vuelo del martes por la noche; comprobaremos disponibilidad y precio antes de reservar.",
+          "translation": {
+            "fa": "در این پیشنهاد مثالی پرواز سه‌شنبه شب درج شده؛ پیش از رزرو موجودی و قیمت را بررسی می‌کنیم.",
+            "en": "This example offer lists a Tuesday-night flight; we will check availability and price before booking."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: antes de + infinitivo — پیش از رزرو",
+          "en": "Pattern: antes de + infinitivo — before booking"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "موجودی پیش از رزرو",
+              "en": "Availability before booking"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "antes de reservar"
+                },
+                {
+                  "text": "antes de + infinitivo"
+                },
+                {
+                  "fa": "پیش از رزرو",
+                  "en": "before booking"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "ساعت در برابر مدت",
+          "en": "Time versus duration"
+        },
+        "explanation": {
+          "fa": "هشت شب ساعت حرکت و دو ساعت و نیم مدت مثالی‌اند؛ ساعت محلی باید تأیید شود.",
+          "en": "Eight p.m. is departure time and two and a half hours duration; local times need confirmation."
+        },
+        "example": {
+          "text": "Indica las ocho de la noche y unas dos horas y media de vuelo; confirme también las horas locales y posibles cambios.",
+          "translation": {
+            "fa": "هشت شب و حدود دو ساعت و نیم پرواز؛ ساعت‌های محلی و تغییرهای ممکن را هم بررسی کنید.",
+            "en": "It shows eight p.m. and about two and a half hours flying; also confirm local times and possible changes."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: hora de salida / duración — هشت شب",
+          "en": "Pattern: hora de salida / duración — eight p.m."
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ساعت در برابر مدت",
+              "en": "Time versus duration"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "las ocho de la noche"
+                },
+                {
+                  "text": "hora de salida / duración"
+                },
+                {
+                  "fa": "هشت شب",
+                  "en": "eight p.m."
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "دامنهٔ بار پیشنهادی",
+          "en": "The offer’s baggage scope"
+        },
+        "explanation": {
+          "fa": "hasta سقف بیست کیلو برای یک قلم بار این پیشنهاد است؛ دستی و ابعاد و مالیات جدا بررسی می‌شوند.",
+          "en": "Hasta caps one checked item at twenty kilos in this offer; carry-on, dimensions and taxes need checking."
+        },
+        "example": {
+          "text": "El ejemplo anuncia treinta unidades y una pieza facturada de hasta veinte kilos; hay que revisar medidas, equipaje de mano, tasas y condiciones finales.",
+          "translation": {
+            "fa": "مثال سی واحد و یک بار پذیرش‌شده تا بیست کیلو می‌گوید؛ ابعاد و بار دستی و مالیات و شرایط نهایی باید بررسی شوند.",
+            "en": "The example advertises thirty units and one checked item up to twenty kilos; dimensions, hand luggage, taxes and final terms need checking."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: una pieza de hasta + peso — یک بار پذیرش‌شده تا بیست کیلو",
+          "en": "Pattern: una pieza de hasta + peso — one checked item up to twenty kilos"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "دامنهٔ بار پیشنهادی",
+              "en": "The offer’s baggage scope"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "una pieza facturada de hasta veinte kilos"
+                },
+                {
+                  "text": "una pieza de hasta + peso"
+                },
+                {
+                  "fa": "یک بار پذیرش‌شده تا بیست کیلو",
+                  "en": "one checked item up to twenty kilos"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "پذیرش پس از خواندن شرایط",
+          "en": "Acceptance after reading terms"
+        },
+        "explanation": {
+          "fa": "قیمت سی واحد تبلیغ مثال است و کل نهایی/تغییر/لغو باید پیش از قبول بررسی شود.",
+          "en": "Thirty units is the example’s advertised amount; final total, changes and cancellation need review before acceptance."
+        },
+        "example": {
+          "text": "Me interesa, pero quiero leer las condiciones de cambios y cancelación antes de aceptar.",
+          "translation": {
+            "fa": "علاقه‌مندم، ولی پیش از پذیرش می‌خواهم شرایط تغییر و لغو را بخوانم.",
+            "en": "I am interested, but want to read change and cancellation terms before accepting."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: antes de + infinitivo — پیش از پذیرش",
+          "en": "Pattern: antes de + infinitivo — before accepting"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "پذیرش پس از خواندن شرایط",
+              "en": "Acceptance after reading terms"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "antes de aceptar"
+                },
+                {
+                  "text": "antes de + infinitivo"
+                },
+                {
+                  "fa": "پیش از پذیرش",
+                  "en": "before accepting"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g06",
+        "title": {
+          "fa": "رزرو و پرداخت و صدور جدا",
+          "en": "Booking, charging and issuance are separate"
+        },
+        "explanation": {
+          "fa": "هیچ‌یک انجام نشده؛ درخواست ارسال ایمیل یا تحویل فوری از متن منبع به نتیجهٔ ساختگی تبدیل نشده.",
+          "en": "None has occurred; email or immediate delivery is not treated as an accomplished result."
+        },
+        "example": {
+          "text": "Bien, todavía no hemos reservado, cobrado ni emitido un billete; tampoco hemos confirmado su envío por correo.",
+          "translation": {
+            "fa": "خوب؛ هنوز رزرو، دریافت پول یا صدور بلیت نکرده‌ایم؛ ارسال ایمیلی هم تأیید نشده.",
+            "en": "Good; we have not booked, charged or issued a ticket; email delivery is not confirmed either."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: no hemos + participios — رزرو، دریافت پول یا صدور بلیت نکرده‌ایم",
+          "en": "Pattern: no hemos + participios — we have not booked, charged or issued a ticket"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "رزرو و پرداخت و صدور جدا",
+              "en": "Booking, charging and issuance are separate"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "no hemos reservado, cobrado ni emitido un billete"
+                },
+                {
+                  "text": "no hemos + participios"
+                },
+                {
+                  "fa": "رزرو، دریافت پول یا صدور بلیت نکرده‌ایم",
+                  "en": "we have not booked, charged or issued a ticket"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "sin suponer que viajar entre semana siempre sea más barato",
+        "pronunciation": {
+          "faReading": "سین سوپُنِر کِ بیاخار اِنترِ سِمانا سیِمپرِ سِا ماس باراتُ",
+          "ipa": "/sin sˌuponˈeɾ ke bjaxˈaɾ ˌentɾe semˈana sjˈempɾe sˈea mˈas baɾˈato/"
+        },
+        "meaning": {
+          "fa": "بدون فرض ارزان‌تربودن همیشگی وسط هفته",
+          "en": "without assuming weekdays are always cheaper"
+        },
+        "context": {
+          "fa": "sea التزامی در فرض است؛ وسط هفته همیشه ارزان‌تر معرفی نشده.",
+          "en": "Sea is subjunctive under an assumption; weekdays are not always cheaper."
+        },
+        "example": {
+          "text": "Podemos comparar fechas y condiciones, sin suponer que viajar entre semana siempre sea más barato.",
+          "translation": {
+            "fa": "می‌توانیم تاریخ و شرایط را مقایسه کنیم، بدون فرض اینکه وسط هفته همیشه ارزان‌تر است.",
+            "en": "We can compare dates and terms without assuming weekdays are always cheaper."
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "antes de reservar",
+        "pronunciation": {
+          "faReading": "اَنتِس دِ رِسِربار",
+          "ipa": "/ˈantes de rˌeseɾbˈaɾ/"
+        },
+        "meaning": {
+          "fa": "پیش از رزرو",
+          "en": "before booking"
+        },
+        "context": {
+          "fa": "پرواز سه‌شنبه شب گزینهٔ مثال است؛ موجودی و قیمت هنوز بررسی می‌شوند.",
+          "en": "Tuesday night is an example option; availability and price still need checking."
+        },
+        "example": {
+          "text": "En esta oferta de ejemplo figura un vuelo del martes por la noche; comprobaremos disponibilidad y precio antes de reservar.",
+          "translation": {
+            "fa": "در این پیشنهاد مثالی پرواز سه‌شنبه شب درج شده؛ پیش از رزرو موجودی و قیمت را بررسی می‌کنیم.",
+            "en": "This example offer lists a Tuesday-night flight; we will check availability and price before booking."
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "las ocho de la noche",
+        "pronunciation": {
+          "faReading": "لاس اُچُ دِ لا نُچِ",
+          "ipa": "/las ˈotʃo de la nˈotʃe/"
+        },
+        "meaning": {
+          "fa": "هشت شب",
+          "en": "eight p.m."
+        },
+        "context": {
+          "fa": "هشت شب ساعت حرکت و دو ساعت و نیم مدت مثالی‌اند؛ ساعت محلی باید تأیید شود.",
+          "en": "Eight p.m. is departure time and two and a half hours duration; local times need confirmation."
+        },
+        "example": {
+          "text": "Indica las ocho de la noche y unas dos horas y media de vuelo; confirme también las horas locales y posibles cambios.",
+          "translation": {
+            "fa": "هشت شب و حدود دو ساعت و نیم پرواز؛ ساعت‌های محلی و تغییرهای ممکن را هم بررسی کنید.",
+            "en": "It shows eight p.m. and about two and a half hours flying; also confirm local times and possible changes."
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "una pieza facturada de hasta veinte kilos",
+        "pronunciation": {
+          "faReading": "اونا پیِسا فاکتورادا دِ اَستا بِینتِ کیلُس",
+          "ipa": "/ˈuna pjˈesa fˌaktuɾˈada de ˌasta bˈeinte kˈilos/"
+        },
+        "meaning": {
+          "fa": "یک بار پذیرش‌شده تا بیست کیلو",
+          "en": "one checked item up to twenty kilos"
+        },
+        "context": {
+          "fa": "hasta سقف بیست کیلو برای یک قلم بار این پیشنهاد است؛ دستی و ابعاد و مالیات جدا بررسی می‌شوند.",
+          "en": "Hasta caps one checked item at twenty kilos in this offer; carry-on, dimensions and taxes need checking."
+        },
+        "example": {
+          "text": "El ejemplo anuncia treinta unidades y una pieza facturada de hasta veinte kilos; hay que revisar medidas, equipaje de mano, tasas y condiciones finales.",
+          "translation": {
+            "fa": "مثال سی واحد و یک بار پذیرش‌شده تا بیست کیلو می‌گوید؛ ابعاد و بار دستی و مالیات و شرایط نهایی باید بررسی شوند.",
+            "en": "The example advertises thirty units and one checked item up to twenty kilos; dimensions, hand luggage, taxes and final terms need checking."
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "antes de aceptar",
+        "pronunciation": {
+          "faReading": "اَنتِس دِ اَسِپتار",
+          "ipa": "/ˈantes de ˌaseptˈaɾ/"
+        },
+        "meaning": {
+          "fa": "پیش از پذیرش",
+          "en": "before accepting"
+        },
+        "context": {
+          "fa": "قیمت سی واحد تبلیغ مثال است و کل نهایی/تغییر/لغو باید پیش از قبول بررسی شود.",
+          "en": "Thirty units is the example’s advertised amount; final total, changes and cancellation need review before acceptance."
+        },
+        "example": {
+          "text": "Me interesa, pero quiero leer las condiciones de cambios y cancelación antes de aceptar.",
+          "translation": {
+            "fa": "علاقه‌مندم، ولی پیش از پذیرش می‌خواهم شرایط تغییر و لغو را بخوانم.",
+            "en": "I am interested, but want to read change and cancellation terms before accepting."
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "no hemos reservado, cobrado ni emitido un billete",
+        "pronunciation": {
+          "faReading": "نُ اِمُس رِسِربادُ کُبرادُ نی اِمیتیدُ اوم بیییِتِ",
+          "ipa": "/nˈo ˈemos rˌeseɾbˈado kobɾˈado nˈi ˌemitˈido ˈum bijjˈete/"
+        },
+        "meaning": {
+          "fa": "رزرو، دریافت پول یا صدور بلیت نکرده‌ایم",
+          "en": "we have not booked, charged or issued a ticket"
+        },
+        "context": {
+          "fa": "هیچ‌یک انجام نشده؛ درخواست ارسال ایمیل یا تحویل فوری از متن منبع به نتیجهٔ ساختگی تبدیل نشده.",
+          "en": "None has occurred; email or immediate delivery is not treated as an accomplished result."
+        },
+        "example": {
+          "text": "Bien, todavía no hemos reservado, cobrado ni emitido un billete; tampoco hemos confirmado su envío por correo.",
+          "translation": {
+            "fa": "خوب؛ هنوز رزرو، دریافت پول یا صدور بلیت نکرده‌ایم؛ ارسال ایمیلی هم تأیید نشده.",
+            "en": "Good; we have not booked, charged or issued a ticket; email delivery is not confirmed either."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "هدف رضا چیست؟",
+          "en": "What is Reza’s goal?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "گرفتن ویزای قطعی",
+              "en": "Obtain guaranteed visa"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "مقایسهٔ هزینهٔ کل پرواز استانبول",
+              "en": "Compare total flight prices to Istanbul"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "پیداکردن چمدان",
+              "en": "Find luggage"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "Estambul و precio total هدف‌اند.",
+          "en": "Estambul and precio total identify the goal."
+        },
+        "evidenceTurnIds": [
+          "t01",
+          "t02"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "گزینهٔ جدول مثال چیست؟",
+          "en": "What option does the example list?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "سه‌شنبه ساعت ۲۰ و حدود دو ساعت و نیم؛ ساعت محلی بررسی شود",
+              "en": "Tuesday 20:00 and about two and a half hours; check local times"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "دوشنبه ساعت هشت صبح قطعی",
+              "en": "Certainly Monday eight a.m."
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "جمعه پرواز چهارساعته",
+              "en": "Friday four-hour flight"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "martes por la noche و ocho و dos horas y media داده‌های مثال‌اند.",
+          "en": "Martes por la noche, ocho and dos horas y media are example details."
+        },
+        "evidenceTurnIds": [
+          "t03",
+          "t04",
+          "t05",
+          "t06"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "قیمت و بار چگونه اعلام شده‌اند؟",
+          "en": "How are fare and baggage advertised?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "همهٔ بارها نامحدود",
+              "en": "All baggage unlimited"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "قیمت قطعی جهانی",
+              "en": "A universal fixed price"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "سی واحد و یک بار تا بیست کیلو؛ ابعاد/دستی/مالیات/جمع باید بررسی شوند",
+              "en": "Thirty units and one item up to twenty kilos; dimensions/carry-on/taxes/total need checking"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "El ejemplo anuncia و hay que revisar دامنه و بررسی‌اند.",
+          "en": "El ejemplo anuncia and hay que revisar give scope and checks."
+        },
+        "evidenceTurnIds": [
+          "t07",
+          "t08"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "چه فرضی رد و چه شرایطی لازم است؟",
+          "en": "What assumption is rejected and what terms matter?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "دادن اطلاعات حساس به هر کانال",
+              "en": "Sensitive data via any channel"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "وسط هفته همیشه ارزان نیست؛ تغییر/لغو و ریز هزینه و کانال امن بررسی شوند",
+              "en": "Weekdays not always cheaper; review change/cancellation, breakdown and verified channel"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "همیشه وسط هفته ارزان‌تر",
+              "en": "Weekdays always cheaper"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "sin suponer و no pediré ... no verificado محدودیت‌اند.",
+          "en": "Sin suponer and no pediré ... no verificado set limits."
+        },
+        "evidenceTurnIds": [
+          "t02",
+          "t09",
+          "t10"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "آیا رزرو، پول یا بلیت انجام شده؟",
+          "en": "Are booking, charge or ticket issuance complete?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "نه؛ هیچ‌کدام و ارسال ایمیل تأیید نشده",
+              "en": "No; none completed and email delivery unconfirmed"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "بله؛ بلیت رسیده",
+              "en": "Yes; ticket arrived"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "بله؛ پول گرفته‌اند",
+              "en": "Yes; payment taken"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "todavía no hemos reservado, cobrado ni emitido صریح است.",
+          "en": "Todavía no hemos reservado, cobrado ni emitido is explicit."
+        },
+        "evidenceTurnIds": [
+          "t11",
+          "t12"
+        ]
+      }
+    ]
+  }
+}

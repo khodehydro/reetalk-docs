@@ -1,0 +1,4772 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "es-t10-s09",
+  "categoryId": "travel-and-airport",
+  "targetLanguage": "es",
+  "locale": "es-419",
+  "level": "B2",
+  "title": {
+    "fa": "پروازم لغو شد!",
+    "en": "My Flight Was Canceled!"
+  },
+  "objective": {
+    "fa": "پس از لغو گزینه‌ها و حقوق و بار را بررسی و پرس‌وجو را از رزرو/هتل/صدور جدا کن.",
+    "en": "Review cancellation options, rights and baggage and separate inquiries from booking, hotel approval or issuance."
+  },
+  "speakers": [
+    {
+      "id": "elham",
+      "name": "Elham",
+      "gender": "woman"
+    },
+    {
+      "id": "agent",
+      "name": "Agent",
+      "gender": "man"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "elham",
+      "text": "Mi vuelo está cancelado y necesito consultar una alternativa, ¿qué debo hacer?",
+      "translation": {
+        "fa": "پروازم لغو شده و باید جایگزین را بررسی کنم؛ چه کنم؟",
+        "en": "My flight is canceled and I need to ask about an alternative; what should I do?"
+      },
+      "tokens": [
+        {
+          "surface": "Mi",
+          "gloss": {
+            "fa": "من؛ ملکی",
+            "en": "my"
+          }
+        },
+        {
+          "surface": "vuelo",
+          "gloss": {
+            "fa": "پرواز",
+            "en": "flight"
+          }
+        },
+        {
+          "surface": "está",
+          "gloss": {
+            "fa": "هست؛ قرار دارد",
+            "en": "is; is located"
+          }
+        },
+        {
+          "surface": "cancelado",
+          "gloss": {
+            "fa": "لغوشده",
+            "en": "canceled"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "necesito",
+          "gloss": {
+            "fa": "نیاز دارم",
+            "en": "I need"
+          }
+        },
+        {
+          "surface": "consultar",
+          "gloss": {
+            "fa": "مشورت‌کردن",
+            "en": "to consult"
+          }
+        },
+        {
+          "surface": "una",
+          "gloss": {
+            "fa": "یک، مؤنث",
+            "en": "a; one, feminine"
+          }
+        },
+        {
+          "surface": "alternativa,",
+          "gloss": {
+            "fa": "جایگزین",
+            "en": "alternative"
+          }
+        },
+        {
+          "surface": "¿qué",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "debo",
+          "gloss": {
+            "fa": "باید؛ اول‌شخص",
+            "en": "I must"
+          }
+        },
+        {
+          "surface": "hacer?",
+          "gloss": {
+            "fa": "انجام‌دادن",
+            "en": "to do"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "agent",
+      "text": "Revisemos su reserva y el aviso oficial de cancelación antes de confirmar las opciones.",
+      "translation": {
+        "fa": "پیش از تأیید گزینه‌ها رزرو و اطلاع رسمی لغو را بررسی کنیم.",
+        "en": "Let us review your booking and official cancellation notice before confirming options."
+      },
+      "tokens": [
+        {
+          "surface": "Revisemos",
+          "gloss": {
+            "fa": "بررسی کنیم؛ امر ما",
+            "en": "let us check"
+          }
+        },
+        {
+          "surface": "su",
+          "gloss": {
+            "fa": "شما؛ ملکی رسمی",
+            "en": "your; formal"
+          }
+        },
+        {
+          "surface": "reserva",
+          "gloss": {
+            "fa": "رزرو؛ اسم",
+            "en": "booking; noun"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "aviso",
+          "gloss": {
+            "fa": "اطلاع؛ اخطار",
+            "en": "notice"
+          }
+        },
+        {
+          "surface": "oficial",
+          "gloss": {
+            "fa": "رسمی",
+            "en": "official"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "cancelación",
+          "gloss": {
+            "fa": "لغو",
+            "en": "cancellation"
+          }
+        },
+        {
+          "surface": "antes",
+          "gloss": {
+            "fa": "پیش؛ قبلاً",
+            "en": "before"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "confirmar",
+          "gloss": {
+            "fa": "تأییدکردن",
+            "en": "to confirm"
+          }
+        },
+        {
+          "surface": "las",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث جمع",
+            "en": "the, feminine plural"
+          }
+        },
+        {
+          "surface": "opciones.",
+          "gloss": {
+            "fa": "امکان‌ها؛ گزینه‌ها",
+            "en": "options"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "elham",
+      "text": "Quisiera llegar hoy, ¿figura algún vuelo disponible esta noche?",
+      "translation": {
+        "fa": "دوست دارم امروز برسم؛ امشب پروازی موجود درج شده؟",
+        "en": "I would like to arrive today; is any flight listed as available tonight?"
+      },
+      "tokens": [
+        {
+          "surface": "Quisiera",
+          "gloss": {
+            "fa": "می‌خواهم؛ مؤدبانه",
+            "en": "I would like"
+          }
+        },
+        {
+          "surface": "llegar",
+          "gloss": {
+            "fa": "رسیدن",
+            "en": "to arrive"
+          }
+        },
+        {
+          "surface": "hoy,",
+          "gloss": {
+            "fa": "امروز",
+            "en": "today"
+          }
+        },
+        {
+          "surface": "¿figura",
+          "gloss": {
+            "fa": "درج شده",
+            "en": "is listed"
+          }
+        },
+        {
+          "surface": "algún",
+          "gloss": {
+            "fa": "یک؛ نوعی",
+            "en": "some; any"
+          }
+        },
+        {
+          "surface": "vuelo",
+          "gloss": {
+            "fa": "پرواز",
+            "en": "flight"
+          }
+        },
+        {
+          "surface": "disponible",
+          "gloss": {
+            "fa": "در دسترس",
+            "en": "available"
+          }
+        },
+        {
+          "surface": "esta",
+          "gloss": {
+            "fa": "این، مؤنث",
+            "en": "this, feminine"
+          }
+        },
+        {
+          "surface": "noche?",
+          "gloss": {
+            "fa": "شب",
+            "en": "night"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "agent",
+      "text": "Figura uno a las nueve, pero hay que comprobar plazas y condiciones antes de confirmar una nueva reserva.",
+      "translation": {
+        "fa": "یکی ساعت نه درج شده، ولی پیش از تأیید رزرو نو جا و شرایط باید بررسی شوند.",
+        "en": "One is listed at nine, but seats and terms need checking before a new booking is confirmed."
+      },
+      "tokens": [
+        {
+          "surface": "Figura",
+          "gloss": {
+            "fa": "درج شده",
+            "en": "is listed"
+          }
+        },
+        {
+          "surface": "uno",
+          "gloss": {
+            "fa": "یکی؛ جانشین vuelo",
+            "en": "one; stands for vuelo"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "به؛ نشانگر مفعول شخصی",
+            "en": "to; personal-object marker"
+          }
+        },
+        {
+          "surface": "las",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث جمع",
+            "en": "the, feminine plural"
+          }
+        },
+        {
+          "surface": "nueve,",
+          "gloss": {
+            "fa": "نه، عدد",
+            "en": "nine"
+          }
+        },
+        {
+          "surface": "pero",
+          "gloss": {
+            "fa": "اما",
+            "en": "but"
+          }
+        },
+        {
+          "surface": "hay",
+          "gloss": {
+            "fa": "وجود دارد",
+            "en": "there is; there are"
+          }
+        },
+        {
+          "surface": "que",
+          "gloss": {
+            "fa": "که؛ پیوند یا ضمیر موصولی",
+            "en": "that; conjunction or relative pronoun"
+          }
+        },
+        {
+          "surface": "comprobar",
+          "gloss": {
+            "fa": "بررسی‌کردن",
+            "en": "to check"
+          }
+        },
+        {
+          "surface": "plazas",
+          "gloss": {
+            "fa": "جا؛ ظرفیت نشستن",
+            "en": "seats; seating capacity"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "condiciones",
+          "gloss": {
+            "fa": "شرایط",
+            "en": "terms; conditions"
+          }
+        },
+        {
+          "surface": "antes",
+          "gloss": {
+            "fa": "پیش؛ قبلاً",
+            "en": "before"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "confirmar",
+          "gloss": {
+            "fa": "تأییدکردن",
+            "en": "to confirm"
+          }
+        },
+        {
+          "surface": "una",
+          "gloss": {
+            "fa": "یک، مؤنث",
+            "en": "a; one, feminine"
+          }
+        },
+        {
+          "surface": "nueva",
+          "gloss": {
+            "fa": "جدید، مؤنث",
+            "en": "new, feminine"
+          }
+        },
+        {
+          "surface": "reserva.",
+          "gloss": {
+            "fa": "رزرو؛ اسم",
+            "en": "booking; noun"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "elham",
+      "text": "¿El cambio sería gratuito y qué otras opciones o derechos debo consultar?",
+      "translation": {
+        "fa": "تغییر رایگان خواهد بود و چه گزینه یا حقوق دیگری را بررسی کنم؟",
+        "en": "Would the change be free, and what other options or rights should I check?"
+      },
+      "tokens": [
+        {
+          "surface": "¿El",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "cambio",
+          "gloss": {
+            "fa": "تغییر",
+            "en": "change"
+          }
+        },
+        {
+          "surface": "sería",
+          "gloss": {
+            "fa": "می‌بود؛ می‌شود در بیان مؤدبانه",
+            "en": "would be"
+          }
+        },
+        {
+          "surface": "gratuito",
+          "gloss": {
+            "fa": "رایگان",
+            "en": "free of charge"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "qué",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "otras",
+          "gloss": {
+            "fa": "دیگران؛ مؤنث جمع با personas",
+            "en": "others, feminine plural with personas"
+          }
+        },
+        {
+          "surface": "opciones",
+          "gloss": {
+            "fa": "امکان‌ها؛ گزینه‌ها",
+            "en": "options"
+          }
+        },
+        {
+          "surface": "o",
+          "gloss": {
+            "fa": "یا",
+            "en": "or"
+          }
+        },
+        {
+          "surface": "derechos",
+          "gloss": {
+            "fa": "حقوق",
+            "en": "rights"
+          }
+        },
+        {
+          "surface": "debo",
+          "gloss": {
+            "fa": "باید؛ اول‌شخص",
+            "en": "I must"
+          }
+        },
+        {
+          "surface": "consultar?",
+          "gloss": {
+            "fa": "مشورت‌کردن",
+            "en": "to consult"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "agent",
+      "text": "Revisaremos las opciones de transporte o reembolso y las condiciones y derechos aplicables; no puedo asegurar un cambio gratuito en todos los casos.",
+      "translation": {
+        "fa": "گزینه‌های حمل‌ونقل یا بازپرداخت و شرایط و حقوق مرتبط را بررسی می‌کنیم؛ تغییر رایگان در همهٔ موارد را تضمین نمی‌کنم.",
+        "en": "We will review transport or refund options and applicable terms and rights; I cannot guarantee a free change in every case."
+      },
+      "tokens": [
+        {
+          "surface": "Revisaremos",
+          "gloss": {
+            "fa": "بررسی خواهیم کرد",
+            "en": "we will review"
+          }
+        },
+        {
+          "surface": "las",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث جمع",
+            "en": "the, feminine plural"
+          }
+        },
+        {
+          "surface": "opciones",
+          "gloss": {
+            "fa": "امکان‌ها؛ گزینه‌ها",
+            "en": "options"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "transporte",
+          "gloss": {
+            "fa": "حمل‌ونقل",
+            "en": "transport"
+          }
+        },
+        {
+          "surface": "o",
+          "gloss": {
+            "fa": "یا",
+            "en": "or"
+          }
+        },
+        {
+          "surface": "reembolso",
+          "gloss": {
+            "fa": "بازپرداخت",
+            "en": "refund"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "las",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث جمع",
+            "en": "the, feminine plural"
+          }
+        },
+        {
+          "surface": "condiciones",
+          "gloss": {
+            "fa": "شرایط",
+            "en": "terms; conditions"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "derechos",
+          "gloss": {
+            "fa": "حقوق",
+            "en": "rights"
+          }
+        },
+        {
+          "surface": "aplicables;",
+          "gloss": {
+            "fa": "قابل‌اجرا؛ مربوط",
+            "en": "applicable"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "puedo",
+          "gloss": {
+            "fa": "می‌توانم",
+            "en": "I can"
+          }
+        },
+        {
+          "surface": "asegurar",
+          "gloss": {
+            "fa": "تضمین‌کردن",
+            "en": "to assure; to guarantee"
+          }
+        },
+        {
+          "surface": "un",
+          "gloss": {
+            "fa": "یک، مذکر",
+            "en": "a; one, masculine"
+          }
+        },
+        {
+          "surface": "cambio",
+          "gloss": {
+            "fa": "تغییر",
+            "en": "change"
+          }
+        },
+        {
+          "surface": "gratuito",
+          "gloss": {
+            "fa": "رایگان",
+            "en": "free of charge"
+          }
+        },
+        {
+          "surface": "en",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "todos",
+          "gloss": {
+            "fa": "همه",
+            "en": "everyone; all"
+          }
+        },
+        {
+          "surface": "los",
+          "gloss": {
+            "fa": "حرف تعریف مذکر جمع",
+            "en": "the; masculine plural"
+          }
+        },
+        {
+          "surface": "casos.",
+          "gloss": {
+            "fa": "موارد",
+            "en": "cases"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "elham",
+      "text": "Si tengo que esperar hasta mañana, ¿cómo consulto alojamiento o asistencia?",
+      "translation": {
+        "fa": "اگر تا فردا منتظر بمانم، اسکان یا کمک را چطور بررسی کنم؟",
+        "en": "If I must wait until tomorrow, how do I ask about accommodation or assistance?"
+      },
+      "tokens": [
+        {
+          "surface": "Si",
+          "gloss": {
+            "fa": "اگر",
+            "en": "if"
+          }
+        },
+        {
+          "surface": "tengo",
+          "gloss": {
+            "fa": "دارم",
+            "en": "I have"
+          }
+        },
+        {
+          "surface": "que",
+          "gloss": {
+            "fa": "که؛ پیوند یا ضمیر موصولی",
+            "en": "that; conjunction or relative pronoun"
+          }
+        },
+        {
+          "surface": "esperar",
+          "gloss": {
+            "fa": "منتظرماندن",
+            "en": "to wait"
+          }
+        },
+        {
+          "surface": "hasta",
+          "gloss": {
+            "fa": "تا",
+            "en": "until"
+          }
+        },
+        {
+          "surface": "mañana,",
+          "gloss": {
+            "fa": "فردا",
+            "en": "tomorrow"
+          }
+        },
+        {
+          "surface": "¿cómo",
+          "gloss": {
+            "fa": "چگونه",
+            "en": "how"
+          }
+        },
+        {
+          "surface": "consulto",
+          "gloss": {
+            "fa": "بررسی می‌کنم؛ می‌پرسم",
+            "en": "I check; ask"
+          }
+        },
+        {
+          "surface": "alojamiento",
+          "gloss": {
+            "fa": "اسکان",
+            "en": "accommodation"
+          }
+        },
+        {
+          "surface": "o",
+          "gloss": {
+            "fa": "یا",
+            "en": "or"
+          }
+        },
+        {
+          "surface": "asistencia?",
+          "gloss": {
+            "fa": "کمک",
+            "en": "assistance"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "agent",
+      "text": "Solicite la información que corresponda a su situación y conserve justificantes; todavía no hemos autorizado un hotel ni emitido un vale.",
+      "translation": {
+        "fa": "اطلاعات متناسب با وضعیت را درخواست و مدارک را نگه دارید؛ هنوز هتل مجاز یا کوپن صادر نکرده‌ایم.",
+        "en": "Request information appropriate to your situation and keep receipts; we have not authorized a hotel or issued a voucher."
+      },
+      "tokens": [
+        {
+          "surface": "Solicite",
+          "gloss": {
+            "fa": "درخواست کنید؛ یا درخواست کند، التزامی",
+            "en": "request; formal command or subjunctive"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "información",
+          "gloss": {
+            "fa": "اطلاعات",
+            "en": "information"
+          }
+        },
+        {
+          "surface": "que",
+          "gloss": {
+            "fa": "که؛ پیوند یا ضمیر موصولی",
+            "en": "that; conjunction or relative pronoun"
+          }
+        },
+        {
+          "surface": "corresponda",
+          "gloss": {
+            "fa": "مربوط باشد؛ التزامی",
+            "en": "applies; subjunctive"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "به؛ نشانگر مفعول شخصی",
+            "en": "to; personal-object marker"
+          }
+        },
+        {
+          "surface": "su",
+          "gloss": {
+            "fa": "شما؛ ملکی رسمی",
+            "en": "your; formal"
+          }
+        },
+        {
+          "surface": "situación",
+          "gloss": {
+            "fa": "وضعیت",
+            "en": "situation"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "conserve",
+          "gloss": {
+            "fa": "نگه دارید؛ امر رسمی",
+            "en": "keep; formal command"
+          }
+        },
+        {
+          "surface": "justificantes;",
+          "gloss": {
+            "fa": "مدارک؛ رسیدهای هزینه",
+            "en": "supporting documents; receipts"
+          }
+        },
+        {
+          "surface": "todavía",
+          "gloss": {
+            "fa": "هنوز",
+            "en": "yet; still"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "hemos",
+          "gloss": {
+            "fa": "فعل کمکی گذشتهٔ نقلی، اول‌شخص جمع",
+            "en": "have; first-person plural perfect auxiliary"
+          }
+        },
+        {
+          "surface": "autorizado",
+          "gloss": {
+            "fa": "مجاز؛ اجازه‌داده",
+            "en": "authorized"
+          }
+        },
+        {
+          "surface": "un",
+          "gloss": {
+            "fa": "یک، مذکر",
+            "en": "a; one, masculine"
+          }
+        },
+        {
+          "surface": "hotel",
+          "gloss": {
+            "fa": "هتل",
+            "en": "hotel"
+          }
+        },
+        {
+          "surface": "ni",
+          "gloss": {
+            "fa": "نه؛ در ni: و نه",
+            "en": "nor"
+          }
+        },
+        {
+          "surface": "emitido",
+          "gloss": {
+            "fa": "صادرکرده",
+            "en": "issued"
+          }
+        },
+        {
+          "surface": "un",
+          "gloss": {
+            "fa": "یک، مذکر",
+            "en": "a; one, masculine"
+          }
+        },
+        {
+          "surface": "vale.",
+          "gloss": {
+            "fa": "کوپن",
+            "en": "voucher"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "elham",
+      "text": "¿Y qué ocurre con mi equipaje si acepto otro vuelo?",
+      "translation": {
+        "fa": "اگر پرواز دیگری قبول کنم بارم چه می‌شود؟",
+        "en": "What happens to my luggage if I accept another flight?"
+      },
+      "tokens": [
+        {
+          "surface": "¿Y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "qué",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "ocurre",
+          "gloss": {
+            "fa": "اتفاق می‌افتد",
+            "en": "happens"
+          }
+        },
+        {
+          "surface": "con",
+          "gloss": {
+            "fa": "با",
+            "en": "with"
+          }
+        },
+        {
+          "surface": "mi",
+          "gloss": {
+            "fa": "من؛ ملکی",
+            "en": "my"
+          }
+        },
+        {
+          "surface": "equipaje",
+          "gloss": {
+            "fa": "بار سفر",
+            "en": "luggage"
+          }
+        },
+        {
+          "surface": "si",
+          "gloss": {
+            "fa": "اگر",
+            "en": "if"
+          }
+        },
+        {
+          "surface": "acepto",
+          "gloss": {
+            "fa": "می‌پذیرم",
+            "en": "I accept"
+          }
+        },
+        {
+          "surface": "otro",
+          "gloss": {
+            "fa": "دیگر، مذکر",
+            "en": "other, masculine"
+          }
+        },
+        {
+          "surface": "vuelo?",
+          "gloss": {
+            "fa": "پرواز",
+            "en": "flight"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speakerId": "agent",
+      "text": "Hay que comprobar dónde está y si necesita recogida o una nueva etiqueta; no suponga que ya está transferido.",
+      "translation": {
+        "fa": "باید محل و نیاز به تحویل‌گرفتن یا برچسب نو را بررسی کنیم؛ فرض نکنید منتقل شده.",
+        "en": "We must check its location and whether collection or retagging is needed; do not assume it is already transferred."
+      },
+      "tokens": [
+        {
+          "surface": "Hay",
+          "gloss": {
+            "fa": "وجود دارد",
+            "en": "there is; there are"
+          }
+        },
+        {
+          "surface": "que",
+          "gloss": {
+            "fa": "که؛ پیوند یا ضمیر موصولی",
+            "en": "that; conjunction or relative pronoun"
+          }
+        },
+        {
+          "surface": "comprobar",
+          "gloss": {
+            "fa": "بررسی‌کردن",
+            "en": "to check"
+          }
+        },
+        {
+          "surface": "dónde",
+          "gloss": {
+            "fa": "کجا",
+            "en": "where"
+          }
+        },
+        {
+          "surface": "está",
+          "gloss": {
+            "fa": "هست؛ قرار دارد",
+            "en": "is; is located"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "si",
+          "gloss": {
+            "fa": "آیا؛ پرسش غیرمستقیم",
+            "en": "whether; indirect question"
+          }
+        },
+        {
+          "surface": "necesita",
+          "gloss": {
+            "fa": "نیاز دارد",
+            "en": "needs"
+          }
+        },
+        {
+          "surface": "recogida",
+          "gloss": {
+            "fa": "تحویل‌گرفتن بار",
+            "en": "baggage collection"
+          }
+        },
+        {
+          "surface": "o",
+          "gloss": {
+            "fa": "یا",
+            "en": "or"
+          }
+        },
+        {
+          "surface": "una",
+          "gloss": {
+            "fa": "یک، مؤنث",
+            "en": "a; one, feminine"
+          }
+        },
+        {
+          "surface": "nueva",
+          "gloss": {
+            "fa": "جدید، مؤنث",
+            "en": "new, feminine"
+          }
+        },
+        {
+          "surface": "etiqueta;",
+          "gloss": {
+            "fa": "برچسب",
+            "en": "label"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "suponga",
+          "gloss": {
+            "fa": "فرض کنید؛ التزامی رسمی در نهی",
+            "en": "assume; formal subjunctive in prohibition"
+          }
+        },
+        {
+          "surface": "que",
+          "gloss": {
+            "fa": "که؛ پیوند یا ضمیر موصولی",
+            "en": "that; conjunction or relative pronoun"
+          }
+        },
+        {
+          "surface": "ya",
+          "gloss": {
+            "fa": "قبلاً؛ تاکنون",
+            "en": "already"
+          }
+        },
+        {
+          "surface": "está",
+          "gloss": {
+            "fa": "هست؛ قرار دارد",
+            "en": "is; is located"
+          }
+        },
+        {
+          "surface": "transferido.",
+          "gloss": {
+            "fa": "منتقل‌شده",
+            "en": "transferred"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "speakerId": "elham",
+      "text": "Entiendo, quiero comparar las opciones antes de aceptar y confirmar el coste total.",
+      "translation": {
+        "fa": "می‌فهمم؛ پیش از قبول می‌خواهم گزینه‌ها و هزینهٔ کل را بررسی کنم.",
+        "en": "I understand; I want to compare options and confirm total cost before accepting."
+      },
+      "tokens": [
+        {
+          "surface": "Entiendo,",
+          "gloss": {
+            "fa": "می‌فهمم",
+            "en": "I understand"
+          }
+        },
+        {
+          "surface": "quiero",
+          "gloss": {
+            "fa": "می‌خواهم",
+            "en": "I want"
+          }
+        },
+        {
+          "surface": "comparar",
+          "gloss": {
+            "fa": "مقایسه‌کردن",
+            "en": "to compare"
+          }
+        },
+        {
+          "surface": "las",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث جمع",
+            "en": "the, feminine plural"
+          }
+        },
+        {
+          "surface": "opciones",
+          "gloss": {
+            "fa": "امکان‌ها؛ گزینه‌ها",
+            "en": "options"
+          }
+        },
+        {
+          "surface": "antes",
+          "gloss": {
+            "fa": "پیش؛ قبلاً",
+            "en": "before"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "aceptar",
+          "gloss": {
+            "fa": "پذیرفتن",
+            "en": "to accept"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "confirmar",
+          "gloss": {
+            "fa": "تأییدکردن",
+            "en": "to confirm"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "coste",
+          "gloss": {
+            "fa": "هزینه",
+            "en": "cost"
+          }
+        },
+        {
+          "surface": "total.",
+          "gloss": {
+            "fa": "کل",
+            "en": "total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "speakerId": "agent",
+      "text": "De acuerdo, le explicaré los pasos y el canal de entrega cuando elija; aún no hemos emitido otro billete.",
+      "translation": {
+        "fa": "حتماً؛ وقتی انتخاب کردید مراحل و کانال تحویل را توضیح می‌دهم؛ هنوز بلیت دیگری صادر نکرده‌ایم.",
+        "en": "Of course; I will explain steps and delivery channel when you choose; we have not issued another ticket yet."
+      },
+      "tokens": [
+        {
+          "surface": "De",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "acuerdo,",
+          "gloss": {
+            "fa": "توافق؛ در de acuerdo: موافق",
+            "en": "agreement; in de acuerdo: in agreement"
+          }
+        },
+        {
+          "surface": "le",
+          "gloss": {
+            "fa": "به شما؛ رسمی",
+            "en": "to you; formal"
+          }
+        },
+        {
+          "surface": "explicaré",
+          "gloss": {
+            "fa": "توضیح خواهم داد",
+            "en": "I will explain"
+          }
+        },
+        {
+          "surface": "los",
+          "gloss": {
+            "fa": "حرف تعریف مذکر جمع",
+            "en": "the; masculine plural"
+          }
+        },
+        {
+          "surface": "pasos",
+          "gloss": {
+            "fa": "قدم‌ها",
+            "en": "steps"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "canal",
+          "gloss": {
+            "fa": "کانال",
+            "en": "channel"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "entrega",
+          "gloss": {
+            "fa": "تحویل",
+            "en": "delivery"
+          }
+        },
+        {
+          "surface": "cuando",
+          "gloss": {
+            "fa": "وقتی",
+            "en": "when"
+          }
+        },
+        {
+          "surface": "elija;",
+          "gloss": {
+            "fa": "انتخاب کنید؛ التزامی رسمی",
+            "en": "you choose; formal subjunctive"
+          }
+        },
+        {
+          "surface": "aún",
+          "gloss": {
+            "fa": "هنوز",
+            "en": "still"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "hemos",
+          "gloss": {
+            "fa": "فعل کمکی گذشتهٔ نقلی، اول‌شخص جمع",
+            "en": "have; first-person plural perfect auxiliary"
+          }
+        },
+        {
+          "surface": "emitido",
+          "gloss": {
+            "fa": "صادرکرده",
+            "en": "issued"
+          }
+        },
+        {
+          "surface": "otro",
+          "gloss": {
+            "fa": "دیگر، مذکر",
+            "en": "other, masculine"
+          }
+        },
+        {
+          "surface": "billete.",
+          "gloss": {
+            "fa": "بلیت",
+            "en": "ticket"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t13",
+      "speakerId": "elham",
+      "text": "Gracias, sé que el vuelo de las nueve y mi llegada hoy todavía no están confirmados.",
+      "translation": {
+        "fa": "ممنون؛ می‌دانم پرواز ساعت نه و رسیدن امروزم هنوز تأیید نشده‌اند.",
+        "en": "Thank you; I know the nine o’clock flight and my arrival today are not confirmed yet."
+      },
+      "tokens": [
+        {
+          "surface": "Gracias,",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        },
+        {
+          "surface": "sé",
+          "gloss": {
+            "fa": "می‌دانم",
+            "en": "I know"
+          }
+        },
+        {
+          "surface": "que",
+          "gloss": {
+            "fa": "که؛ پیوند یا ضمیر موصولی",
+            "en": "that; conjunction or relative pronoun"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "vuelo",
+          "gloss": {
+            "fa": "پرواز",
+            "en": "flight"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "las",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث جمع",
+            "en": "the, feminine plural"
+          }
+        },
+        {
+          "surface": "nueve",
+          "gloss": {
+            "fa": "نه، عدد",
+            "en": "nine"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "mi",
+          "gloss": {
+            "fa": "من؛ ملکی",
+            "en": "my"
+          }
+        },
+        {
+          "surface": "llegada",
+          "gloss": {
+            "fa": "رسیدن",
+            "en": "arrival"
+          }
+        },
+        {
+          "surface": "hoy",
+          "gloss": {
+            "fa": "امروز",
+            "en": "today"
+          }
+        },
+        {
+          "surface": "todavía",
+          "gloss": {
+            "fa": "هنوز",
+            "en": "yet; still"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "están",
+          "gloss": {
+            "fa": "هستند",
+            "en": "are"
+          }
+        },
+        {
+          "surface": "confirmados.",
+          "gloss": {
+            "fa": "تأییدشده؛ مذکر جمع",
+            "en": "confirmed; masculine plural"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t14",
+      "speakerId": "agent",
+      "text": "Exacto, seguiremos la gestión por el canal oficial, sin dar por confirmadas ni la nueva reserva ni la entrega de equipaje.",
+      "translation": {
+        "fa": "دقیقاً؛ از کانال رسمی پیگیری می‌کنیم، بدون قطعی فرض‌کردن رزرو نو یا تحویل بار.",
+        "en": "Exactly; we will continue through the official channel without assuming a new booking or baggage delivery."
+      },
+      "tokens": [
+        {
+          "surface": "Exacto,",
+          "gloss": {
+            "fa": "دقیقاً؛ درست است",
+            "en": "exactly; right"
+          }
+        },
+        {
+          "surface": "seguiremos",
+          "gloss": {
+            "fa": "پیگیری خواهیم کرد؛ ادامه خواهیم داد",
+            "en": "we will follow; we will continue"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "gestión",
+          "gloss": {
+            "fa": "درخواست؛ اقدام",
+            "en": "request; procedure"
+          }
+        },
+        {
+          "surface": "por",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "canal",
+          "gloss": {
+            "fa": "کانال",
+            "en": "channel"
+          }
+        },
+        {
+          "surface": "oficial,",
+          "gloss": {
+            "fa": "رسمی",
+            "en": "official"
+          }
+        },
+        {
+          "surface": "sin",
+          "gloss": {
+            "fa": "بدون",
+            "en": "without"
+          }
+        },
+        {
+          "surface": "dar",
+          "gloss": {
+            "fa": "دادن",
+            "en": "to give"
+          }
+        },
+        {
+          "surface": "por",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "confirmadas",
+          "gloss": {
+            "fa": "تأییدشده؛ رزرو و تحویل بار",
+            "en": "confirmed; of booking and baggage delivery"
+          }
+        },
+        {
+          "surface": "ni",
+          "gloss": {
+            "fa": "نه؛ در ni: و نه",
+            "en": "nor"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "nueva",
+          "gloss": {
+            "fa": "جدید، مؤنث",
+            "en": "new, feminine"
+          }
+        },
+        {
+          "surface": "reserva",
+          "gloss": {
+            "fa": "رزرو؛ اسم",
+            "en": "booking; noun"
+          }
+        },
+        {
+          "surface": "ni",
+          "gloss": {
+            "fa": "نه؛ در ni: و نه",
+            "en": "nor"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "entrega",
+          "gloss": {
+            "fa": "تحویل",
+            "en": "delivery"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "equipaje.",
+          "gloss": {
+            "fa": "بار سفر",
+            "en": "luggage"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "mi",
+        "pronunciation": {
+          "faReading": "می",
+          "ipa": "/mˈi/"
+        },
+        "meaning": {
+          "fa": "من؛ ملکی",
+          "en": "my"
+        },
+        "example": {
+          "text": "Mi vuelo está cancelado y necesito consultar una alternativa, ¿qué debo hacer?",
+          "translation": {
+            "fa": "پروازم لغو شده و باید جایگزین را بررسی کنم؛ چه کنم؟",
+            "en": "My flight is canceled and I need to ask about an alternative; what should I do?"
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "vuelo",
+        "pronunciation": {
+          "faReading": "بوِلُ",
+          "ipa": "/bwˈelo/"
+        },
+        "meaning": {
+          "fa": "پرواز",
+          "en": "flight"
+        },
+        "example": {
+          "text": "Mi vuelo está cancelado y necesito consultar una alternativa, ¿qué debo hacer?",
+          "translation": {
+            "fa": "پروازم لغو شده و باید جایگزین را بررسی کنم؛ چه کنم؟",
+            "en": "My flight is canceled and I need to ask about an alternative; what should I do?"
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "está",
+        "pronunciation": {
+          "faReading": "اِستا",
+          "ipa": "/estˈa/"
+        },
+        "meaning": {
+          "fa": "هست؛ قرار دارد",
+          "en": "is; is located"
+        },
+        "example": {
+          "text": "Mi vuelo está cancelado y necesito consultar una alternativa, ¿qué debo hacer?",
+          "translation": {
+            "fa": "پروازم لغو شده و باید جایگزین را بررسی کنم؛ چه کنم؟",
+            "en": "My flight is canceled and I need to ask about an alternative; what should I do?"
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "cancelado",
+        "pronunciation": {
+          "faReading": "کانسِلادُ",
+          "ipa": "/kˌanselˈado/"
+        },
+        "meaning": {
+          "fa": "لغوشده",
+          "en": "canceled"
+        },
+        "example": {
+          "text": "Mi vuelo está cancelado y necesito consultar una alternativa, ¿qué debo hacer?",
+          "translation": {
+            "fa": "پروازم لغو شده و باید جایگزین را بررسی کنم؛ چه کنم؟",
+            "en": "My flight is canceled and I need to ask about an alternative; what should I do?"
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "y",
+        "pronunciation": {
+          "faReading": "ای",
+          "ipa": "/ˈi/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "and"
+        },
+        "example": {
+          "text": "Mi vuelo está cancelado y necesito consultar una alternativa, ¿qué debo hacer?",
+          "translation": {
+            "fa": "پروازم لغو شده و باید جایگزین را بررسی کنم؛ چه کنم؟",
+            "en": "My flight is canceled and I need to ask about an alternative; what should I do?"
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "necesito",
+        "pronunciation": {
+          "faReading": "نِسِسیتُ",
+          "ipa": "/nˌesesˈito/"
+        },
+        "meaning": {
+          "fa": "نیاز دارم",
+          "en": "I need"
+        },
+        "example": {
+          "text": "Mi vuelo está cancelado y necesito consultar una alternativa, ¿qué debo hacer?",
+          "translation": {
+            "fa": "پروازم لغو شده و باید جایگزین را بررسی کنم؛ چه کنم؟",
+            "en": "My flight is canceled and I need to ask about an alternative; what should I do?"
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "consultar",
+        "pronunciation": {
+          "faReading": "کُنسولتار",
+          "ipa": "/kˌonsultˈaɾ/"
+        },
+        "meaning": {
+          "fa": "مشورت‌کردن",
+          "en": "to consult"
+        },
+        "example": {
+          "text": "Mi vuelo está cancelado y necesito consultar una alternativa, ¿qué debo hacer?",
+          "translation": {
+            "fa": "پروازم لغو شده و باید جایگزین را بررسی کنم؛ چه کنم؟",
+            "en": "My flight is canceled and I need to ask about an alternative; what should I do?"
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "una",
+        "pronunciation": {
+          "faReading": "اونا",
+          "ipa": "/ˈuna/"
+        },
+        "meaning": {
+          "fa": "یک، مؤنث",
+          "en": "a; one, feminine"
+        },
+        "example": {
+          "text": "Mi vuelo está cancelado y necesito consultar una alternativa, ¿qué debo hacer?",
+          "translation": {
+            "fa": "پروازم لغو شده و باید جایگزین را بررسی کنم؛ چه کنم؟",
+            "en": "My flight is canceled and I need to ask about an alternative; what should I do?"
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "alternativa",
+        "pronunciation": {
+          "faReading": "اَلتِرناتیبا",
+          "ipa": "/ˌalteɾnatˈiba/"
+        },
+        "meaning": {
+          "fa": "جایگزین",
+          "en": "alternative"
+        },
+        "example": {
+          "text": "Mi vuelo está cancelado y necesito consultar una alternativa, ¿qué debo hacer?",
+          "translation": {
+            "fa": "پروازم لغو شده و باید جایگزین را بررسی کنم؛ چه کنم؟",
+            "en": "My flight is canceled and I need to ask about an alternative; what should I do?"
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "qué",
+        "pronunciation": {
+          "faReading": "کِ",
+          "ipa": "/kˈe/"
+        },
+        "meaning": {
+          "fa": "چه",
+          "en": "what"
+        },
+        "example": {
+          "text": "Mi vuelo está cancelado y necesito consultar una alternativa, ¿qué debo hacer?",
+          "translation": {
+            "fa": "پروازم لغو شده و باید جایگزین را بررسی کنم؛ چه کنم؟",
+            "en": "My flight is canceled and I need to ask about an alternative; what should I do?"
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "debo",
+        "pronunciation": {
+          "faReading": "دِبُ",
+          "ipa": "/dˈebo/"
+        },
+        "meaning": {
+          "fa": "باید؛ اول‌شخص",
+          "en": "I must"
+        },
+        "example": {
+          "text": "Mi vuelo está cancelado y necesito consultar una alternativa, ¿qué debo hacer?",
+          "translation": {
+            "fa": "پروازم لغو شده و باید جایگزین را بررسی کنم؛ چه کنم؟",
+            "en": "My flight is canceled and I need to ask about an alternative; what should I do?"
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "hacer",
+        "pronunciation": {
+          "faReading": "اَسِر",
+          "ipa": "/asˈeɾ/"
+        },
+        "meaning": {
+          "fa": "انجام‌دادن",
+          "en": "to do"
+        },
+        "example": {
+          "text": "Mi vuelo está cancelado y necesito consultar una alternativa, ¿qué debo hacer?",
+          "translation": {
+            "fa": "پروازم لغو شده و باید جایگزین را بررسی کنم؛ چه کنم؟",
+            "en": "My flight is canceled and I need to ask about an alternative; what should I do?"
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "revisemos",
+        "pronunciation": {
+          "faReading": "رِبیسِمُس",
+          "ipa": "/rˌebisˈemos/"
+        },
+        "meaning": {
+          "fa": "بررسی کنیم؛ امر ما",
+          "en": "let us check"
+        },
+        "example": {
+          "text": "Revisemos su reserva y el aviso oficial de cancelación antes de confirmar las opciones.",
+          "translation": {
+            "fa": "پیش از تأیید گزینه‌ها رزرو و اطلاع رسمی لغو را بررسی کنیم.",
+            "en": "Let us review your booking and official cancellation notice before confirming options."
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "su",
+        "pronunciation": {
+          "faReading": "سو",
+          "ipa": "/sˈu/"
+        },
+        "meaning": {
+          "fa": "شما؛ ملکی رسمی",
+          "en": "your; formal"
+        },
+        "example": {
+          "text": "Revisemos su reserva y el aviso oficial de cancelación antes de confirmar las opciones.",
+          "translation": {
+            "fa": "پیش از تأیید گزینه‌ها رزرو و اطلاع رسمی لغو را بررسی کنیم.",
+            "en": "Let us review your booking and official cancellation notice before confirming options."
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "reserva",
+        "pronunciation": {
+          "faReading": "رِسِربا",
+          "ipa": "/resˈeɾba/"
+        },
+        "meaning": {
+          "fa": "رزرو؛ اسم",
+          "en": "booking; noun"
+        },
+        "example": {
+          "text": "Revisemos su reserva y el aviso oficial de cancelación antes de confirmar las opciones.",
+          "translation": {
+            "fa": "پیش از تأیید گزینه‌ها رزرو و اطلاع رسمی لغو را بررسی کنیم.",
+            "en": "Let us review your booking and official cancellation notice before confirming options."
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "el",
+        "pronunciation": {
+          "faReading": "اِل",
+          "ipa": "/ˈel/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مذکر مفرد",
+          "en": "the, masculine singular"
+        },
+        "example": {
+          "text": "Revisemos su reserva y el aviso oficial de cancelación antes de confirmar las opciones.",
+          "translation": {
+            "fa": "پیش از تأیید گزینه‌ها رزرو و اطلاع رسمی لغو را بررسی کنیم.",
+            "en": "Let us review your booking and official cancellation notice before confirming options."
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "aviso",
+        "pronunciation": {
+          "faReading": "اَبیسُ",
+          "ipa": "/abˈiso/"
+        },
+        "meaning": {
+          "fa": "اطلاع؛ اخطار",
+          "en": "notice"
+        },
+        "example": {
+          "text": "Revisemos su reserva y el aviso oficial de cancelación antes de confirmar las opciones.",
+          "translation": {
+            "fa": "پیش از تأیید گزینه‌ها رزرو و اطلاع رسمی لغو را بررسی کنیم.",
+            "en": "Let us review your booking and official cancellation notice before confirming options."
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "oficial",
+        "pronunciation": {
+          "faReading": "اُفیسیال",
+          "ipa": "/ˌofisjˈal/"
+        },
+        "meaning": {
+          "fa": "رسمی",
+          "en": "official"
+        },
+        "example": {
+          "text": "Revisemos su reserva y el aviso oficial de cancelación antes de confirmar las opciones.",
+          "translation": {
+            "fa": "پیش از تأیید گزینه‌ها رزرو و اطلاع رسمی لغو را بررسی کنیم.",
+            "en": "Let us review your booking and official cancellation notice before confirming options."
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "de",
+        "pronunciation": {
+          "faReading": "دِ",
+          "ipa": "/dˈe/"
+        },
+        "meaning": {
+          "fa": "از؛ متعلق به",
+          "en": "from; of"
+        },
+        "example": {
+          "text": "Revisemos su reserva y el aviso oficial de cancelación antes de confirmar las opciones.",
+          "translation": {
+            "fa": "پیش از تأیید گزینه‌ها رزرو و اطلاع رسمی لغو را بررسی کنیم.",
+            "en": "Let us review your booking and official cancellation notice before confirming options."
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "cancelación",
+        "pronunciation": {
+          "faReading": "کانسِلاسیُن",
+          "ipa": "/kˌanselasjˈon/"
+        },
+        "meaning": {
+          "fa": "لغو",
+          "en": "cancellation"
+        },
+        "example": {
+          "text": "Revisemos su reserva y el aviso oficial de cancelación antes de confirmar las opciones.",
+          "translation": {
+            "fa": "پیش از تأیید گزینه‌ها رزرو و اطلاع رسمی لغو را بررسی کنیم.",
+            "en": "Let us review your booking and official cancellation notice before confirming options."
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "antes",
+        "pronunciation": {
+          "faReading": "اَنتِس",
+          "ipa": "/ˈantes/"
+        },
+        "meaning": {
+          "fa": "پیش؛ قبلاً",
+          "en": "before"
+        },
+        "example": {
+          "text": "Revisemos su reserva y el aviso oficial de cancelación antes de confirmar las opciones.",
+          "translation": {
+            "fa": "پیش از تأیید گزینه‌ها رزرو و اطلاع رسمی لغو را بررسی کنیم.",
+            "en": "Let us review your booking and official cancellation notice before confirming options."
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "confirmar",
+        "pronunciation": {
+          "faReading": "کُنفیرمار",
+          "ipa": "/kˌonfiɾmˈaɾ/"
+        },
+        "meaning": {
+          "fa": "تأییدکردن",
+          "en": "to confirm"
+        },
+        "example": {
+          "text": "Revisemos su reserva y el aviso oficial de cancelación antes de confirmar las opciones.",
+          "translation": {
+            "fa": "پیش از تأیید گزینه‌ها رزرو و اطلاع رسمی لغو را بررسی کنیم.",
+            "en": "Let us review your booking and official cancellation notice before confirming options."
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "las",
+        "pronunciation": {
+          "faReading": "لاس",
+          "ipa": "/lˈas/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مؤنث جمع",
+          "en": "the, feminine plural"
+        },
+        "example": {
+          "text": "Revisemos su reserva y el aviso oficial de cancelación antes de confirmar las opciones.",
+          "translation": {
+            "fa": "پیش از تأیید گزینه‌ها رزرو و اطلاع رسمی لغو را بررسی کنیم.",
+            "en": "Let us review your booking and official cancellation notice before confirming options."
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "opciones",
+        "pronunciation": {
+          "faReading": "اُپسیُنِس",
+          "ipa": "/opsjˈones/"
+        },
+        "meaning": {
+          "fa": "امکان‌ها؛ گزینه‌ها",
+          "en": "options"
+        },
+        "example": {
+          "text": "Revisemos su reserva y el aviso oficial de cancelación antes de confirmar las opciones.",
+          "translation": {
+            "fa": "پیش از تأیید گزینه‌ها رزرو و اطلاع رسمی لغو را بررسی کنیم.",
+            "en": "Let us review your booking and official cancellation notice before confirming options."
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "quisiera",
+        "pronunciation": {
+          "faReading": "کیسیِرا",
+          "ipa": "/kisjˈeɾa/"
+        },
+        "meaning": {
+          "fa": "می‌خواهم؛ مؤدبانه",
+          "en": "I would like"
+        },
+        "example": {
+          "text": "Quisiera llegar hoy, ¿figura algún vuelo disponible esta noche?",
+          "translation": {
+            "fa": "دوست دارم امروز برسم؛ امشب پروازی موجود درج شده؟",
+            "en": "I would like to arrive today; is any flight listed as available tonight?"
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "llegar",
+        "pronunciation": {
+          "faReading": "یِگار",
+          "ipa": "/ʝeɡˈaɾ/"
+        },
+        "meaning": {
+          "fa": "رسیدن",
+          "en": "to arrive"
+        },
+        "example": {
+          "text": "Quisiera llegar hoy, ¿figura algún vuelo disponible esta noche?",
+          "translation": {
+            "fa": "دوست دارم امروز برسم؛ امشب پروازی موجود درج شده؟",
+            "en": "I would like to arrive today; is any flight listed as available tonight?"
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "hoy",
+        "pronunciation": {
+          "faReading": "اُی",
+          "ipa": "/ˈoi/"
+        },
+        "meaning": {
+          "fa": "امروز",
+          "en": "today"
+        },
+        "example": {
+          "text": "Quisiera llegar hoy, ¿figura algún vuelo disponible esta noche?",
+          "translation": {
+            "fa": "دوست دارم امروز برسم؛ امشب پروازی موجود درج شده؟",
+            "en": "I would like to arrive today; is any flight listed as available tonight?"
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "figura",
+        "pronunciation": {
+          "faReading": "فیگورا",
+          "ipa": "/fiɡˈuɾa/"
+        },
+        "meaning": {
+          "fa": "درج شده",
+          "en": "is listed"
+        },
+        "example": {
+          "text": "Quisiera llegar hoy, ¿figura algún vuelo disponible esta noche?",
+          "translation": {
+            "fa": "دوست دارم امروز برسم؛ امشب پروازی موجود درج شده؟",
+            "en": "I would like to arrive today; is any flight listed as available tonight?"
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "algún",
+        "pronunciation": {
+          "faReading": "اَلگون",
+          "ipa": "/alɡˈun/"
+        },
+        "meaning": {
+          "fa": "یک؛ نوعی",
+          "en": "some; any"
+        },
+        "example": {
+          "text": "Quisiera llegar hoy, ¿figura algún vuelo disponible esta noche?",
+          "translation": {
+            "fa": "دوست دارم امروز برسم؛ امشب پروازی موجود درج شده؟",
+            "en": "I would like to arrive today; is any flight listed as available tonight?"
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "disponible",
+        "pronunciation": {
+          "faReading": "دیسپُنیبلِ",
+          "ipa": "/dˌisponˈible/"
+        },
+        "meaning": {
+          "fa": "در دسترس",
+          "en": "available"
+        },
+        "example": {
+          "text": "Quisiera llegar hoy, ¿figura algún vuelo disponible esta noche?",
+          "translation": {
+            "fa": "دوست دارم امروز برسم؛ امشب پروازی موجود درج شده؟",
+            "en": "I would like to arrive today; is any flight listed as available tonight?"
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "esta",
+        "pronunciation": {
+          "faReading": "اِستا",
+          "ipa": "/ˈesta/"
+        },
+        "meaning": {
+          "fa": "این، مؤنث",
+          "en": "this, feminine"
+        },
+        "example": {
+          "text": "Quisiera llegar hoy, ¿figura algún vuelo disponible esta noche?",
+          "translation": {
+            "fa": "دوست دارم امروز برسم؛ امشب پروازی موجود درج شده؟",
+            "en": "I would like to arrive today; is any flight listed as available tonight?"
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "noche",
+        "pronunciation": {
+          "faReading": "نُچِ",
+          "ipa": "/nˈotʃe/"
+        },
+        "meaning": {
+          "fa": "شب",
+          "en": "night"
+        },
+        "example": {
+          "text": "Quisiera llegar hoy, ¿figura algún vuelo disponible esta noche?",
+          "translation": {
+            "fa": "دوست دارم امروز برسم؛ امشب پروازی موجود درج شده؟",
+            "en": "I would like to arrive today; is any flight listed as available tonight?"
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "uno",
+        "pronunciation": {
+          "faReading": "اونُ",
+          "ipa": "/ˈuno/"
+        },
+        "meaning": {
+          "fa": "یکی؛ جانشین vuelo",
+          "en": "one; stands for vuelo"
+        },
+        "example": {
+          "text": "Figura uno a las nueve, pero hay que comprobar plazas y condiciones antes de confirmar una nueva reserva.",
+          "translation": {
+            "fa": "یکی ساعت نه درج شده، ولی پیش از تأیید رزرو نو جا و شرایط باید بررسی شوند.",
+            "en": "One is listed at nine, but seats and terms need checking before a new booking is confirmed."
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "a",
+        "pronunciation": {
+          "faReading": "اَ",
+          "ipa": "/ˈa/"
+        },
+        "meaning": {
+          "fa": "به؛ نشانگر مفعول شخصی",
+          "en": "to; personal-object marker"
+        },
+        "example": {
+          "text": "Figura uno a las nueve, pero hay que comprobar plazas y condiciones antes de confirmar una nueva reserva.",
+          "translation": {
+            "fa": "یکی ساعت نه درج شده، ولی پیش از تأیید رزرو نو جا و شرایط باید بررسی شوند.",
+            "en": "One is listed at nine, but seats and terms need checking before a new booking is confirmed."
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "nueve",
+        "pronunciation": {
+          "faReading": "نوِبِ",
+          "ipa": "/nwˈebe/"
+        },
+        "meaning": {
+          "fa": "نه، عدد",
+          "en": "nine"
+        },
+        "example": {
+          "text": "Figura uno a las nueve, pero hay que comprobar plazas y condiciones antes de confirmar una nueva reserva.",
+          "translation": {
+            "fa": "یکی ساعت نه درج شده، ولی پیش از تأیید رزرو نو جا و شرایط باید بررسی شوند.",
+            "en": "One is listed at nine, but seats and terms need checking before a new booking is confirmed."
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "pero",
+        "pronunciation": {
+          "faReading": "پِرُ",
+          "ipa": "/pˈeɾo/"
+        },
+        "meaning": {
+          "fa": "اما",
+          "en": "but"
+        },
+        "example": {
+          "text": "Figura uno a las nueve, pero hay que comprobar plazas y condiciones antes de confirmar una nueva reserva.",
+          "translation": {
+            "fa": "یکی ساعت نه درج شده، ولی پیش از تأیید رزرو نو جا و شرایط باید بررسی شوند.",
+            "en": "One is listed at nine, but seats and terms need checking before a new booking is confirmed."
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "hay",
+        "pronunciation": {
+          "faReading": "اَی",
+          "ipa": "/ˈai/"
+        },
+        "meaning": {
+          "fa": "وجود دارد",
+          "en": "there is; there are"
+        },
+        "example": {
+          "text": "Figura uno a las nueve, pero hay que comprobar plazas y condiciones antes de confirmar una nueva reserva.",
+          "translation": {
+            "fa": "یکی ساعت نه درج شده، ولی پیش از تأیید رزرو نو جا و شرایط باید بررسی شوند.",
+            "en": "One is listed at nine, but seats and terms need checking before a new booking is confirmed."
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "que",
+        "pronunciation": {
+          "faReading": "کِ",
+          "ipa": "/kˈe/"
+        },
+        "meaning": {
+          "fa": "که؛ پیوند یا ضمیر موصولی",
+          "en": "that; conjunction or relative pronoun"
+        },
+        "example": {
+          "text": "Figura uno a las nueve, pero hay que comprobar plazas y condiciones antes de confirmar una nueva reserva.",
+          "translation": {
+            "fa": "یکی ساعت نه درج شده، ولی پیش از تأیید رزرو نو جا و شرایط باید بررسی شوند.",
+            "en": "One is listed at nine, but seats and terms need checking before a new booking is confirmed."
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "comprobar",
+        "pronunciation": {
+          "faReading": "کُمپرُبار",
+          "ipa": "/kˌompɾobˈaɾ/"
+        },
+        "meaning": {
+          "fa": "بررسی‌کردن",
+          "en": "to check"
+        },
+        "example": {
+          "text": "Figura uno a las nueve, pero hay que comprobar plazas y condiciones antes de confirmar una nueva reserva.",
+          "translation": {
+            "fa": "یکی ساعت نه درج شده، ولی پیش از تأیید رزرو نو جا و شرایط باید بررسی شوند.",
+            "en": "One is listed at nine, but seats and terms need checking before a new booking is confirmed."
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "plazas",
+        "pronunciation": {
+          "faReading": "پلاساس",
+          "ipa": "/plˈasas/"
+        },
+        "meaning": {
+          "fa": "جا؛ ظرفیت نشستن",
+          "en": "seats; seating capacity"
+        },
+        "example": {
+          "text": "Figura uno a las nueve, pero hay que comprobar plazas y condiciones antes de confirmar una nueva reserva.",
+          "translation": {
+            "fa": "یکی ساعت نه درج شده، ولی پیش از تأیید رزرو نو جا و شرایط باید بررسی شوند.",
+            "en": "One is listed at nine, but seats and terms need checking before a new booking is confirmed."
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "condiciones",
+        "pronunciation": {
+          "faReading": "کُندیسیُنِس",
+          "ipa": "/kˌondisjˈones/"
+        },
+        "meaning": {
+          "fa": "شرایط",
+          "en": "terms; conditions"
+        },
+        "example": {
+          "text": "Figura uno a las nueve, pero hay que comprobar plazas y condiciones antes de confirmar una nueva reserva.",
+          "translation": {
+            "fa": "یکی ساعت نه درج شده، ولی پیش از تأیید رزرو نو جا و شرایط باید بررسی شوند.",
+            "en": "One is listed at nine, but seats and terms need checking before a new booking is confirmed."
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "nueva",
+        "pronunciation": {
+          "faReading": "نوِبا",
+          "ipa": "/nwˈeba/"
+        },
+        "meaning": {
+          "fa": "جدید، مؤنث",
+          "en": "new, feminine"
+        },
+        "example": {
+          "text": "Figura uno a las nueve, pero hay que comprobar plazas y condiciones antes de confirmar una nueva reserva.",
+          "translation": {
+            "fa": "یکی ساعت نه درج شده، ولی پیش از تأیید رزرو نو جا و شرایط باید بررسی شوند.",
+            "en": "One is listed at nine, but seats and terms need checking before a new booking is confirmed."
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "cambio",
+        "pronunciation": {
+          "faReading": "کامبیُ",
+          "ipa": "/kˈambjo/"
+        },
+        "meaning": {
+          "fa": "تغییر",
+          "en": "change"
+        },
+        "example": {
+          "text": "¿El cambio sería gratuito y qué otras opciones o derechos debo consultar?",
+          "translation": {
+            "fa": "تغییر رایگان خواهد بود و چه گزینه یا حقوق دیگری را بررسی کنم؟",
+            "en": "Would the change be free, and what other options or rights should I check?"
+          }
+        }
+      },
+      {
+        "id": "w044",
+        "text": "sería",
+        "pronunciation": {
+          "faReading": "سِریا",
+          "ipa": "/seɾˈia/"
+        },
+        "meaning": {
+          "fa": "می‌بود؛ می‌شود در بیان مؤدبانه",
+          "en": "would be"
+        },
+        "example": {
+          "text": "¿El cambio sería gratuito y qué otras opciones o derechos debo consultar?",
+          "translation": {
+            "fa": "تغییر رایگان خواهد بود و چه گزینه یا حقوق دیگری را بررسی کنم؟",
+            "en": "Would the change be free, and what other options or rights should I check?"
+          }
+        }
+      },
+      {
+        "id": "w045",
+        "text": "gratuito",
+        "pronunciation": {
+          "faReading": "گراتویتُ",
+          "ipa": "/ɡɾatwˈito/"
+        },
+        "meaning": {
+          "fa": "رایگان",
+          "en": "free of charge"
+        },
+        "example": {
+          "text": "¿El cambio sería gratuito y qué otras opciones o derechos debo consultar?",
+          "translation": {
+            "fa": "تغییر رایگان خواهد بود و چه گزینه یا حقوق دیگری را بررسی کنم؟",
+            "en": "Would the change be free, and what other options or rights should I check?"
+          }
+        }
+      },
+      {
+        "id": "w046",
+        "text": "otras",
+        "pronunciation": {
+          "faReading": "اُتراس",
+          "ipa": "/ˈotɾas/"
+        },
+        "meaning": {
+          "fa": "دیگران؛ مؤنث جمع با personas",
+          "en": "others, feminine plural with personas"
+        },
+        "example": {
+          "text": "¿El cambio sería gratuito y qué otras opciones o derechos debo consultar?",
+          "translation": {
+            "fa": "تغییر رایگان خواهد بود و چه گزینه یا حقوق دیگری را بررسی کنم؟",
+            "en": "Would the change be free, and what other options or rights should I check?"
+          }
+        }
+      },
+      {
+        "id": "w047",
+        "text": "o",
+        "pronunciation": {
+          "faReading": "اُ",
+          "ipa": "/ˈo/"
+        },
+        "meaning": {
+          "fa": "یا",
+          "en": "or"
+        },
+        "example": {
+          "text": "¿El cambio sería gratuito y qué otras opciones o derechos debo consultar?",
+          "translation": {
+            "fa": "تغییر رایگان خواهد بود و چه گزینه یا حقوق دیگری را بررسی کنم؟",
+            "en": "Would the change be free, and what other options or rights should I check?"
+          }
+        }
+      },
+      {
+        "id": "w048",
+        "text": "derechos",
+        "pronunciation": {
+          "faReading": "دِرِچُس",
+          "ipa": "/deɾˈetʃos/"
+        },
+        "meaning": {
+          "fa": "حقوق",
+          "en": "rights"
+        },
+        "example": {
+          "text": "¿El cambio sería gratuito y qué otras opciones o derechos debo consultar?",
+          "translation": {
+            "fa": "تغییر رایگان خواهد بود و چه گزینه یا حقوق دیگری را بررسی کنم؟",
+            "en": "Would the change be free, and what other options or rights should I check?"
+          }
+        }
+      },
+      {
+        "id": "w049",
+        "text": "revisaremos",
+        "pronunciation": {
+          "faReading": "رِبیسارِمُس",
+          "ipa": "/rˌebisaɾˈemos/"
+        },
+        "meaning": {
+          "fa": "بررسی خواهیم کرد",
+          "en": "we will review"
+        },
+        "example": {
+          "text": "Revisaremos las opciones de transporte o reembolso y las condiciones y derechos aplicables; no puedo asegurar un cambio gratuito en todos los casos.",
+          "translation": {
+            "fa": "گزینه‌های حمل‌ونقل یا بازپرداخت و شرایط و حقوق مرتبط را بررسی می‌کنیم؛ تغییر رایگان در همهٔ موارد را تضمین نمی‌کنم.",
+            "en": "We will review transport or refund options and applicable terms and rights; I cannot guarantee a free change in every case."
+          }
+        }
+      },
+      {
+        "id": "w050",
+        "text": "transporte",
+        "pronunciation": {
+          "faReading": "ترانسپُرتِ",
+          "ipa": "/tɾanspˈoɾte/"
+        },
+        "meaning": {
+          "fa": "حمل‌ونقل",
+          "en": "transport"
+        },
+        "example": {
+          "text": "Revisaremos las opciones de transporte o reembolso y las condiciones y derechos aplicables; no puedo asegurar un cambio gratuito en todos los casos.",
+          "translation": {
+            "fa": "گزینه‌های حمل‌ونقل یا بازپرداخت و شرایط و حقوق مرتبط را بررسی می‌کنیم؛ تغییر رایگان در همهٔ موارد را تضمین نمی‌کنم.",
+            "en": "We will review transport or refund options and applicable terms and rights; I cannot guarantee a free change in every case."
+          }
+        }
+      },
+      {
+        "id": "w051",
+        "text": "reembolso",
+        "pronunciation": {
+          "faReading": "رِِمبُلسُ",
+          "ipa": "/rˌeembˈolso/"
+        },
+        "meaning": {
+          "fa": "بازپرداخت",
+          "en": "refund"
+        },
+        "example": {
+          "text": "Revisaremos las opciones de transporte o reembolso y las condiciones y derechos aplicables; no puedo asegurar un cambio gratuito en todos los casos.",
+          "translation": {
+            "fa": "گزینه‌های حمل‌ونقل یا بازپرداخت و شرایط و حقوق مرتبط را بررسی می‌کنیم؛ تغییر رایگان در همهٔ موارد را تضمین نمی‌کنم.",
+            "en": "We will review transport or refund options and applicable terms and rights; I cannot guarantee a free change in every case."
+          }
+        }
+      },
+      {
+        "id": "w052",
+        "text": "aplicables",
+        "pronunciation": {
+          "faReading": "اَپلیکابلِس",
+          "ipa": "/ˌaplikˈables/"
+        },
+        "meaning": {
+          "fa": "قابل‌اجرا؛ مربوط",
+          "en": "applicable"
+        },
+        "example": {
+          "text": "Revisaremos las opciones de transporte o reembolso y las condiciones y derechos aplicables; no puedo asegurar un cambio gratuito en todos los casos.",
+          "translation": {
+            "fa": "گزینه‌های حمل‌ونقل یا بازپرداخت و شرایط و حقوق مرتبط را بررسی می‌کنیم؛ تغییر رایگان در همهٔ موارد را تضمین نمی‌کنم.",
+            "en": "We will review transport or refund options and applicable terms and rights; I cannot guarantee a free change in every case."
+          }
+        }
+      },
+      {
+        "id": "w053",
+        "text": "no",
+        "pronunciation": {
+          "faReading": "نُ",
+          "ipa": "/nˈo/"
+        },
+        "meaning": {
+          "fa": "نه؛ منفی‌ساز",
+          "en": "no; not"
+        },
+        "example": {
+          "text": "Revisaremos las opciones de transporte o reembolso y las condiciones y derechos aplicables; no puedo asegurar un cambio gratuito en todos los casos.",
+          "translation": {
+            "fa": "گزینه‌های حمل‌ونقل یا بازپرداخت و شرایط و حقوق مرتبط را بررسی می‌کنیم؛ تغییر رایگان در همهٔ موارد را تضمین نمی‌کنم.",
+            "en": "We will review transport or refund options and applicable terms and rights; I cannot guarantee a free change in every case."
+          }
+        }
+      },
+      {
+        "id": "w054",
+        "text": "puedo",
+        "pronunciation": {
+          "faReading": "پوِدُ",
+          "ipa": "/pwˈedo/"
+        },
+        "meaning": {
+          "fa": "می‌توانم",
+          "en": "I can"
+        },
+        "example": {
+          "text": "Revisaremos las opciones de transporte o reembolso y las condiciones y derechos aplicables; no puedo asegurar un cambio gratuito en todos los casos.",
+          "translation": {
+            "fa": "گزینه‌های حمل‌ونقل یا بازپرداخت و شرایط و حقوق مرتبط را بررسی می‌کنیم؛ تغییر رایگان در همهٔ موارد را تضمین نمی‌کنم.",
+            "en": "We will review transport or refund options and applicable terms and rights; I cannot guarantee a free change in every case."
+          }
+        }
+      },
+      {
+        "id": "w055",
+        "text": "asegurar",
+        "pronunciation": {
+          "faReading": "اَسِگورار",
+          "ipa": "/ˌaseɡuɾˈaɾ/"
+        },
+        "meaning": {
+          "fa": "تضمین‌کردن",
+          "en": "to assure; to guarantee"
+        },
+        "example": {
+          "text": "Revisaremos las opciones de transporte o reembolso y las condiciones y derechos aplicables; no puedo asegurar un cambio gratuito en todos los casos.",
+          "translation": {
+            "fa": "گزینه‌های حمل‌ونقل یا بازپرداخت و شرایط و حقوق مرتبط را بررسی می‌کنیم؛ تغییر رایگان در همهٔ موارد را تضمین نمی‌کنم.",
+            "en": "We will review transport or refund options and applicable terms and rights; I cannot guarantee a free change in every case."
+          }
+        }
+      },
+      {
+        "id": "w056",
+        "text": "un",
+        "pronunciation": {
+          "faReading": "اون",
+          "ipa": "/ˈun/"
+        },
+        "meaning": {
+          "fa": "یک، مذکر",
+          "en": "a; one, masculine"
+        },
+        "example": {
+          "text": "Revisaremos las opciones de transporte o reembolso y las condiciones y derechos aplicables; no puedo asegurar un cambio gratuito en todos los casos.",
+          "translation": {
+            "fa": "گزینه‌های حمل‌ونقل یا بازپرداخت و شرایط و حقوق مرتبط را بررسی می‌کنیم؛ تغییر رایگان در همهٔ موارد را تضمین نمی‌کنم.",
+            "en": "We will review transport or refund options and applicable terms and rights; I cannot guarantee a free change in every case."
+          }
+        }
+      },
+      {
+        "id": "w057",
+        "text": "en",
+        "pronunciation": {
+          "faReading": "اِن",
+          "ipa": "/ˈen/"
+        },
+        "meaning": {
+          "fa": "در",
+          "en": "in"
+        },
+        "example": {
+          "text": "Revisaremos las opciones de transporte o reembolso y las condiciones y derechos aplicables; no puedo asegurar un cambio gratuito en todos los casos.",
+          "translation": {
+            "fa": "گزینه‌های حمل‌ونقل یا بازپرداخت و شرایط و حقوق مرتبط را بررسی می‌کنیم؛ تغییر رایگان در همهٔ موارد را تضمین نمی‌کنم.",
+            "en": "We will review transport or refund options and applicable terms and rights; I cannot guarantee a free change in every case."
+          }
+        }
+      },
+      {
+        "id": "w058",
+        "text": "todos",
+        "pronunciation": {
+          "faReading": "تُدُس",
+          "ipa": "/tˈodos/"
+        },
+        "meaning": {
+          "fa": "همه",
+          "en": "everyone; all"
+        },
+        "example": {
+          "text": "Revisaremos las opciones de transporte o reembolso y las condiciones y derechos aplicables; no puedo asegurar un cambio gratuito en todos los casos.",
+          "translation": {
+            "fa": "گزینه‌های حمل‌ونقل یا بازپرداخت و شرایط و حقوق مرتبط را بررسی می‌کنیم؛ تغییر رایگان در همهٔ موارد را تضمین نمی‌کنم.",
+            "en": "We will review transport or refund options and applicable terms and rights; I cannot guarantee a free change in every case."
+          }
+        }
+      },
+      {
+        "id": "w059",
+        "text": "los",
+        "pronunciation": {
+          "faReading": "لُس",
+          "ipa": "/lˈos/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مذکر جمع",
+          "en": "the; masculine plural"
+        },
+        "example": {
+          "text": "Revisaremos las opciones de transporte o reembolso y las condiciones y derechos aplicables; no puedo asegurar un cambio gratuito en todos los casos.",
+          "translation": {
+            "fa": "گزینه‌های حمل‌ونقل یا بازپرداخت و شرایط و حقوق مرتبط را بررسی می‌کنیم؛ تغییر رایگان در همهٔ موارد را تضمین نمی‌کنم.",
+            "en": "We will review transport or refund options and applicable terms and rights; I cannot guarantee a free change in every case."
+          }
+        }
+      },
+      {
+        "id": "w060",
+        "text": "casos",
+        "pronunciation": {
+          "faReading": "کاسُس",
+          "ipa": "/kˈasos/"
+        },
+        "meaning": {
+          "fa": "موارد",
+          "en": "cases"
+        },
+        "example": {
+          "text": "Revisaremos las opciones de transporte o reembolso y las condiciones y derechos aplicables; no puedo asegurar un cambio gratuito en todos los casos.",
+          "translation": {
+            "fa": "گزینه‌های حمل‌ونقل یا بازپرداخت و شرایط و حقوق مرتبط را بررسی می‌کنیم؛ تغییر رایگان در همهٔ موارد را تضمین نمی‌کنم.",
+            "en": "We will review transport or refund options and applicable terms and rights; I cannot guarantee a free change in every case."
+          }
+        }
+      },
+      {
+        "id": "w061",
+        "text": "si",
+        "pronunciation": {
+          "faReading": "سی",
+          "ipa": "/sˈi/"
+        },
+        "meaning": {
+          "fa": "اگر",
+          "en": "if"
+        },
+        "example": {
+          "text": "Si tengo que esperar hasta mañana, ¿cómo consulto alojamiento o asistencia?",
+          "translation": {
+            "fa": "اگر تا فردا منتظر بمانم، اسکان یا کمک را چطور بررسی کنم؟",
+            "en": "If I must wait until tomorrow, how do I ask about accommodation or assistance?"
+          }
+        }
+      },
+      {
+        "id": "w062",
+        "text": "tengo",
+        "pronunciation": {
+          "faReading": "تِنگُ",
+          "ipa": "/tˈeŋɡo/"
+        },
+        "meaning": {
+          "fa": "دارم",
+          "en": "I have"
+        },
+        "example": {
+          "text": "Si tengo que esperar hasta mañana, ¿cómo consulto alojamiento o asistencia?",
+          "translation": {
+            "fa": "اگر تا فردا منتظر بمانم، اسکان یا کمک را چطور بررسی کنم؟",
+            "en": "If I must wait until tomorrow, how do I ask about accommodation or assistance?"
+          }
+        }
+      },
+      {
+        "id": "w063",
+        "text": "esperar",
+        "pronunciation": {
+          "faReading": "اِسپِرار",
+          "ipa": "/ˌespeɾˈaɾ/"
+        },
+        "meaning": {
+          "fa": "منتظرماندن",
+          "en": "to wait"
+        },
+        "example": {
+          "text": "Si tengo que esperar hasta mañana, ¿cómo consulto alojamiento o asistencia?",
+          "translation": {
+            "fa": "اگر تا فردا منتظر بمانم، اسکان یا کمک را چطور بررسی کنم؟",
+            "en": "If I must wait until tomorrow, how do I ask about accommodation or assistance?"
+          }
+        }
+      },
+      {
+        "id": "w064",
+        "text": "hasta",
+        "pronunciation": {
+          "faReading": "اَستا",
+          "ipa": "/ˈasta/"
+        },
+        "meaning": {
+          "fa": "تا",
+          "en": "until"
+        },
+        "example": {
+          "text": "Si tengo que esperar hasta mañana, ¿cómo consulto alojamiento o asistencia?",
+          "translation": {
+            "fa": "اگر تا فردا منتظر بمانم، اسکان یا کمک را چطور بررسی کنم؟",
+            "en": "If I must wait until tomorrow, how do I ask about accommodation or assistance?"
+          }
+        }
+      },
+      {
+        "id": "w065",
+        "text": "mañana",
+        "pronunciation": {
+          "faReading": "مانیانا",
+          "ipa": "/maɲˈana/"
+        },
+        "meaning": {
+          "fa": "فردا",
+          "en": "tomorrow"
+        },
+        "example": {
+          "text": "Si tengo que esperar hasta mañana, ¿cómo consulto alojamiento o asistencia?",
+          "translation": {
+            "fa": "اگر تا فردا منتظر بمانم، اسکان یا کمک را چطور بررسی کنم؟",
+            "en": "If I must wait until tomorrow, how do I ask about accommodation or assistance?"
+          }
+        }
+      },
+      {
+        "id": "w066",
+        "text": "cómo",
+        "pronunciation": {
+          "faReading": "کُمُ",
+          "ipa": "/kˈomo/"
+        },
+        "meaning": {
+          "fa": "چگونه",
+          "en": "how"
+        },
+        "example": {
+          "text": "Si tengo que esperar hasta mañana, ¿cómo consulto alojamiento o asistencia?",
+          "translation": {
+            "fa": "اگر تا فردا منتظر بمانم، اسکان یا کمک را چطور بررسی کنم؟",
+            "en": "If I must wait until tomorrow, how do I ask about accommodation or assistance?"
+          }
+        }
+      },
+      {
+        "id": "w067",
+        "text": "consulto",
+        "pronunciation": {
+          "faReading": "کُنسولتُ",
+          "ipa": "/konsˈulto/"
+        },
+        "meaning": {
+          "fa": "بررسی می‌کنم؛ می‌پرسم",
+          "en": "I check; ask"
+        },
+        "example": {
+          "text": "Si tengo que esperar hasta mañana, ¿cómo consulto alojamiento o asistencia?",
+          "translation": {
+            "fa": "اگر تا فردا منتظر بمانم، اسکان یا کمک را چطور بررسی کنم؟",
+            "en": "If I must wait until tomorrow, how do I ask about accommodation or assistance?"
+          }
+        }
+      },
+      {
+        "id": "w068",
+        "text": "alojamiento",
+        "pronunciation": {
+          "faReading": "اَلُخامیِنتُ",
+          "ipa": "/ˌaloxamjˈento/"
+        },
+        "meaning": {
+          "fa": "اسکان",
+          "en": "accommodation"
+        },
+        "example": {
+          "text": "Si tengo que esperar hasta mañana, ¿cómo consulto alojamiento o asistencia?",
+          "translation": {
+            "fa": "اگر تا فردا منتظر بمانم، اسکان یا کمک را چطور بررسی کنم؟",
+            "en": "If I must wait until tomorrow, how do I ask about accommodation or assistance?"
+          }
+        }
+      },
+      {
+        "id": "w069",
+        "text": "asistencia",
+        "pronunciation": {
+          "faReading": "اَسیستِنسیا",
+          "ipa": "/ˌasistˈensja/"
+        },
+        "meaning": {
+          "fa": "کمک",
+          "en": "assistance"
+        },
+        "example": {
+          "text": "Si tengo que esperar hasta mañana, ¿cómo consulto alojamiento o asistencia?",
+          "translation": {
+            "fa": "اگر تا فردا منتظر بمانم، اسکان یا کمک را چطور بررسی کنم؟",
+            "en": "If I must wait until tomorrow, how do I ask about accommodation or assistance?"
+          }
+        }
+      },
+      {
+        "id": "w070",
+        "text": "solicite",
+        "pronunciation": {
+          "faReading": "سُلیسیتِ",
+          "ipa": "/sˌolisˈite/"
+        },
+        "meaning": {
+          "fa": "درخواست کنید؛ یا درخواست کند، التزامی",
+          "en": "request; formal command or subjunctive"
+        },
+        "example": {
+          "text": "Solicite la información que corresponda a su situación y conserve justificantes; todavía no hemos autorizado un hotel ni emitido un vale.",
+          "translation": {
+            "fa": "اطلاعات متناسب با وضعیت را درخواست و مدارک را نگه دارید؛ هنوز هتل مجاز یا کوپن صادر نکرده‌ایم.",
+            "en": "Request information appropriate to your situation and keep receipts; we have not authorized a hotel or issued a voucher."
+          }
+        }
+      },
+      {
+        "id": "w071",
+        "text": "la",
+        "pronunciation": {
+          "faReading": "لا",
+          "ipa": "/lˈa/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مؤنث مفرد",
+          "en": "the, feminine singular"
+        },
+        "example": {
+          "text": "Solicite la información que corresponda a su situación y conserve justificantes; todavía no hemos autorizado un hotel ni emitido un vale.",
+          "translation": {
+            "fa": "اطلاعات متناسب با وضعیت را درخواست و مدارک را نگه دارید؛ هنوز هتل مجاز یا کوپن صادر نکرده‌ایم.",
+            "en": "Request information appropriate to your situation and keep receipts; we have not authorized a hotel or issued a voucher."
+          }
+        }
+      },
+      {
+        "id": "w072",
+        "text": "información",
+        "pronunciation": {
+          "faReading": "اینفُرماسیُن",
+          "ipa": "/ˌinfoɾmasjˈon/"
+        },
+        "meaning": {
+          "fa": "اطلاعات",
+          "en": "information"
+        },
+        "example": {
+          "text": "Solicite la información que corresponda a su situación y conserve justificantes; todavía no hemos autorizado un hotel ni emitido un vale.",
+          "translation": {
+            "fa": "اطلاعات متناسب با وضعیت را درخواست و مدارک را نگه دارید؛ هنوز هتل مجاز یا کوپن صادر نکرده‌ایم.",
+            "en": "Request information appropriate to your situation and keep receipts; we have not authorized a hotel or issued a voucher."
+          }
+        }
+      },
+      {
+        "id": "w073",
+        "text": "corresponda",
+        "pronunciation": {
+          "faReading": "کُرِسپُندا",
+          "ipa": "/kˌorespˈonda/"
+        },
+        "meaning": {
+          "fa": "مربوط باشد؛ التزامی",
+          "en": "applies; subjunctive"
+        },
+        "example": {
+          "text": "Solicite la información que corresponda a su situación y conserve justificantes; todavía no hemos autorizado un hotel ni emitido un vale.",
+          "translation": {
+            "fa": "اطلاعات متناسب با وضعیت را درخواست و مدارک را نگه دارید؛ هنوز هتل مجاز یا کوپن صادر نکرده‌ایم.",
+            "en": "Request information appropriate to your situation and keep receipts; we have not authorized a hotel or issued a voucher."
+          }
+        }
+      },
+      {
+        "id": "w074",
+        "text": "situación",
+        "pronunciation": {
+          "faReading": "سیتواسیُن",
+          "ipa": "/sˌitwasjˈon/"
+        },
+        "meaning": {
+          "fa": "وضعیت",
+          "en": "situation"
+        },
+        "example": {
+          "text": "Solicite la información que corresponda a su situación y conserve justificantes; todavía no hemos autorizado un hotel ni emitido un vale.",
+          "translation": {
+            "fa": "اطلاعات متناسب با وضعیت را درخواست و مدارک را نگه دارید؛ هنوز هتل مجاز یا کوپن صادر نکرده‌ایم.",
+            "en": "Request information appropriate to your situation and keep receipts; we have not authorized a hotel or issued a voucher."
+          }
+        }
+      },
+      {
+        "id": "w075",
+        "text": "conserve",
+        "pronunciation": {
+          "faReading": "کُنسِربِ",
+          "ipa": "/konsˈeɾbe/"
+        },
+        "meaning": {
+          "fa": "نگه دارید؛ امر رسمی",
+          "en": "keep; formal command"
+        },
+        "example": {
+          "text": "Solicite la información que corresponda a su situación y conserve justificantes; todavía no hemos autorizado un hotel ni emitido un vale.",
+          "translation": {
+            "fa": "اطلاعات متناسب با وضعیت را درخواست و مدارک را نگه دارید؛ هنوز هتل مجاز یا کوپن صادر نکرده‌ایم.",
+            "en": "Request information appropriate to your situation and keep receipts; we have not authorized a hotel or issued a voucher."
+          }
+        }
+      },
+      {
+        "id": "w076",
+        "text": "justificantes",
+        "pronunciation": {
+          "faReading": "خوستیفیکانتِس",
+          "ipa": "/xˌustifikˈantes/"
+        },
+        "meaning": {
+          "fa": "مدارک؛ رسیدهای هزینه",
+          "en": "supporting documents; receipts"
+        },
+        "example": {
+          "text": "Solicite la información que corresponda a su situación y conserve justificantes; todavía no hemos autorizado un hotel ni emitido un vale.",
+          "translation": {
+            "fa": "اطلاعات متناسب با وضعیت را درخواست و مدارک را نگه دارید؛ هنوز هتل مجاز یا کوپن صادر نکرده‌ایم.",
+            "en": "Request information appropriate to your situation and keep receipts; we have not authorized a hotel or issued a voucher."
+          }
+        }
+      },
+      {
+        "id": "w077",
+        "text": "todavía",
+        "pronunciation": {
+          "faReading": "تُدابیا",
+          "ipa": "/tˌodabˈia/"
+        },
+        "meaning": {
+          "fa": "هنوز",
+          "en": "yet; still"
+        },
+        "example": {
+          "text": "Solicite la información que corresponda a su situación y conserve justificantes; todavía no hemos autorizado un hotel ni emitido un vale.",
+          "translation": {
+            "fa": "اطلاعات متناسب با وضعیت را درخواست و مدارک را نگه دارید؛ هنوز هتل مجاز یا کوپن صادر نکرده‌ایم.",
+            "en": "Request information appropriate to your situation and keep receipts; we have not authorized a hotel or issued a voucher."
+          }
+        }
+      },
+      {
+        "id": "w078",
+        "text": "hemos",
+        "pronunciation": {
+          "faReading": "اِمُس",
+          "ipa": "/ˈemos/"
+        },
+        "meaning": {
+          "fa": "فعل کمکی گذشتهٔ نقلی، اول‌شخص جمع",
+          "en": "have; first-person plural perfect auxiliary"
+        },
+        "example": {
+          "text": "Solicite la información que corresponda a su situación y conserve justificantes; todavía no hemos autorizado un hotel ni emitido un vale.",
+          "translation": {
+            "fa": "اطلاعات متناسب با وضعیت را درخواست و مدارک را نگه دارید؛ هنوز هتل مجاز یا کوپن صادر نکرده‌ایم.",
+            "en": "Request information appropriate to your situation and keep receipts; we have not authorized a hotel or issued a voucher."
+          }
+        }
+      },
+      {
+        "id": "w079",
+        "text": "autorizado",
+        "pronunciation": {
+          "faReading": "اَوتُریسادُ",
+          "ipa": "/ˌautoɾisˈado/"
+        },
+        "meaning": {
+          "fa": "مجاز؛ اجازه‌داده",
+          "en": "authorized"
+        },
+        "example": {
+          "text": "Solicite la información que corresponda a su situación y conserve justificantes; todavía no hemos autorizado un hotel ni emitido un vale.",
+          "translation": {
+            "fa": "اطلاعات متناسب با وضعیت را درخواست و مدارک را نگه دارید؛ هنوز هتل مجاز یا کوپن صادر نکرده‌ایم.",
+            "en": "Request information appropriate to your situation and keep receipts; we have not authorized a hotel or issued a voucher."
+          }
+        }
+      },
+      {
+        "id": "w080",
+        "text": "hotel",
+        "pronunciation": {
+          "faReading": "اُتِل",
+          "ipa": "/otˈel/"
+        },
+        "meaning": {
+          "fa": "هتل",
+          "en": "hotel"
+        },
+        "example": {
+          "text": "Solicite la información que corresponda a su situación y conserve justificantes; todavía no hemos autorizado un hotel ni emitido un vale.",
+          "translation": {
+            "fa": "اطلاعات متناسب با وضعیت را درخواست و مدارک را نگه دارید؛ هنوز هتل مجاز یا کوپن صادر نکرده‌ایم.",
+            "en": "Request information appropriate to your situation and keep receipts; we have not authorized a hotel or issued a voucher."
+          }
+        }
+      },
+      {
+        "id": "w081",
+        "text": "ni",
+        "pronunciation": {
+          "faReading": "نی",
+          "ipa": "/nˈi/"
+        },
+        "meaning": {
+          "fa": "نه؛ در ni: و نه",
+          "en": "nor"
+        },
+        "example": {
+          "text": "Solicite la información que corresponda a su situación y conserve justificantes; todavía no hemos autorizado un hotel ni emitido un vale.",
+          "translation": {
+            "fa": "اطلاعات متناسب با وضعیت را درخواست و مدارک را نگه دارید؛ هنوز هتل مجاز یا کوپن صادر نکرده‌ایم.",
+            "en": "Request information appropriate to your situation and keep receipts; we have not authorized a hotel or issued a voucher."
+          }
+        }
+      },
+      {
+        "id": "w082",
+        "text": "emitido",
+        "pronunciation": {
+          "faReading": "اِمیتیدُ",
+          "ipa": "/ˌemitˈido/"
+        },
+        "meaning": {
+          "fa": "صادرکرده",
+          "en": "issued"
+        },
+        "example": {
+          "text": "Solicite la información que corresponda a su situación y conserve justificantes; todavía no hemos autorizado un hotel ni emitido un vale.",
+          "translation": {
+            "fa": "اطلاعات متناسب با وضعیت را درخواست و مدارک را نگه دارید؛ هنوز هتل مجاز یا کوپن صادر نکرده‌ایم.",
+            "en": "Request information appropriate to your situation and keep receipts; we have not authorized a hotel or issued a voucher."
+          }
+        }
+      },
+      {
+        "id": "w083",
+        "text": "vale",
+        "pronunciation": {
+          "faReading": "بالِ",
+          "ipa": "/bˈale/"
+        },
+        "meaning": {
+          "fa": "کوپن",
+          "en": "voucher"
+        },
+        "example": {
+          "text": "Solicite la información que corresponda a su situación y conserve justificantes; todavía no hemos autorizado un hotel ni emitido un vale.",
+          "translation": {
+            "fa": "اطلاعات متناسب با وضعیت را درخواست و مدارک را نگه دارید؛ هنوز هتل مجاز یا کوپن صادر نکرده‌ایم.",
+            "en": "Request information appropriate to your situation and keep receipts; we have not authorized a hotel or issued a voucher."
+          }
+        }
+      },
+      {
+        "id": "w084",
+        "text": "ocurre",
+        "pronunciation": {
+          "faReading": "اُکورِ",
+          "ipa": "/okˈure/"
+        },
+        "meaning": {
+          "fa": "اتفاق می‌افتد",
+          "en": "happens"
+        },
+        "example": {
+          "text": "¿Y qué ocurre con mi equipaje si acepto otro vuelo?",
+          "translation": {
+            "fa": "اگر پرواز دیگری قبول کنم بارم چه می‌شود؟",
+            "en": "What happens to my luggage if I accept another flight?"
+          }
+        }
+      },
+      {
+        "id": "w085",
+        "text": "con",
+        "pronunciation": {
+          "faReading": "کُن",
+          "ipa": "/kˈon/"
+        },
+        "meaning": {
+          "fa": "با",
+          "en": "with"
+        },
+        "example": {
+          "text": "¿Y qué ocurre con mi equipaje si acepto otro vuelo?",
+          "translation": {
+            "fa": "اگر پرواز دیگری قبول کنم بارم چه می‌شود؟",
+            "en": "What happens to my luggage if I accept another flight?"
+          }
+        }
+      },
+      {
+        "id": "w086",
+        "text": "equipaje",
+        "pronunciation": {
+          "faReading": "اِکیپاخِ",
+          "ipa": "/ˌekipˈaxe/"
+        },
+        "meaning": {
+          "fa": "بار سفر",
+          "en": "luggage"
+        },
+        "example": {
+          "text": "¿Y qué ocurre con mi equipaje si acepto otro vuelo?",
+          "translation": {
+            "fa": "اگر پرواز دیگری قبول کنم بارم چه می‌شود؟",
+            "en": "What happens to my luggage if I accept another flight?"
+          }
+        }
+      },
+      {
+        "id": "w087",
+        "text": "acepto",
+        "pronunciation": {
+          "faReading": "اَسِپتُ",
+          "ipa": "/asˈepto/"
+        },
+        "meaning": {
+          "fa": "می‌پذیرم",
+          "en": "I accept"
+        },
+        "example": {
+          "text": "¿Y qué ocurre con mi equipaje si acepto otro vuelo?",
+          "translation": {
+            "fa": "اگر پرواز دیگری قبول کنم بارم چه می‌شود؟",
+            "en": "What happens to my luggage if I accept another flight?"
+          }
+        }
+      },
+      {
+        "id": "w088",
+        "text": "otro",
+        "pronunciation": {
+          "faReading": "اُترُ",
+          "ipa": "/ˈotɾo/"
+        },
+        "meaning": {
+          "fa": "دیگر، مذکر",
+          "en": "other, masculine"
+        },
+        "example": {
+          "text": "¿Y qué ocurre con mi equipaje si acepto otro vuelo?",
+          "translation": {
+            "fa": "اگر پرواز دیگری قبول کنم بارم چه می‌شود؟",
+            "en": "What happens to my luggage if I accept another flight?"
+          }
+        }
+      },
+      {
+        "id": "w089",
+        "text": "dónde",
+        "pronunciation": {
+          "faReading": "دُندِ",
+          "ipa": "/dˈonde/"
+        },
+        "meaning": {
+          "fa": "کجا",
+          "en": "where"
+        },
+        "example": {
+          "text": "Hay que comprobar dónde está y si necesita recogida o una nueva etiqueta; no suponga que ya está transferido.",
+          "translation": {
+            "fa": "باید محل و نیاز به تحویل‌گرفتن یا برچسب نو را بررسی کنیم؛ فرض نکنید منتقل شده.",
+            "en": "We must check its location and whether collection or retagging is needed; do not assume it is already transferred."
+          }
+        }
+      },
+      {
+        "id": "w090",
+        "text": "si",
+        "pronunciation": {
+          "faReading": "سی",
+          "ipa": "/sˈi/"
+        },
+        "meaning": {
+          "fa": "آیا؛ پرسش غیرمستقیم",
+          "en": "whether; indirect question"
+        },
+        "example": {
+          "text": "Hay que comprobar dónde está y si necesita recogida o una nueva etiqueta; no suponga que ya está transferido.",
+          "translation": {
+            "fa": "باید محل و نیاز به تحویل‌گرفتن یا برچسب نو را بررسی کنیم؛ فرض نکنید منتقل شده.",
+            "en": "We must check its location and whether collection or retagging is needed; do not assume it is already transferred."
+          }
+        }
+      },
+      {
+        "id": "w091",
+        "text": "necesita",
+        "pronunciation": {
+          "faReading": "نِسِسیتا",
+          "ipa": "/nˌesesˈita/"
+        },
+        "meaning": {
+          "fa": "نیاز دارد",
+          "en": "needs"
+        },
+        "example": {
+          "text": "Hay que comprobar dónde está y si necesita recogida o una nueva etiqueta; no suponga que ya está transferido.",
+          "translation": {
+            "fa": "باید محل و نیاز به تحویل‌گرفتن یا برچسب نو را بررسی کنیم؛ فرض نکنید منتقل شده.",
+            "en": "We must check its location and whether collection or retagging is needed; do not assume it is already transferred."
+          }
+        }
+      },
+      {
+        "id": "w092",
+        "text": "recogida",
+        "pronunciation": {
+          "faReading": "رِکُخیدا",
+          "ipa": "/rˌekoxˈida/"
+        },
+        "meaning": {
+          "fa": "تحویل‌گرفتن بار",
+          "en": "baggage collection"
+        },
+        "example": {
+          "text": "Hay que comprobar dónde está y si necesita recogida o una nueva etiqueta; no suponga que ya está transferido.",
+          "translation": {
+            "fa": "باید محل و نیاز به تحویل‌گرفتن یا برچسب نو را بررسی کنیم؛ فرض نکنید منتقل شده.",
+            "en": "We must check its location and whether collection or retagging is needed; do not assume it is already transferred."
+          }
+        }
+      },
+      {
+        "id": "w093",
+        "text": "etiqueta",
+        "pronunciation": {
+          "faReading": "اِتیکِتا",
+          "ipa": "/ˌetikˈeta/"
+        },
+        "meaning": {
+          "fa": "برچسب",
+          "en": "label"
+        },
+        "example": {
+          "text": "Hay que comprobar dónde está y si necesita recogida o una nueva etiqueta; no suponga que ya está transferido.",
+          "translation": {
+            "fa": "باید محل و نیاز به تحویل‌گرفتن یا برچسب نو را بررسی کنیم؛ فرض نکنید منتقل شده.",
+            "en": "We must check its location and whether collection or retagging is needed; do not assume it is already transferred."
+          }
+        }
+      },
+      {
+        "id": "w094",
+        "text": "suponga",
+        "pronunciation": {
+          "faReading": "سوپُنگا",
+          "ipa": "/supˈoŋɡa/"
+        },
+        "meaning": {
+          "fa": "فرض کنید؛ التزامی رسمی در نهی",
+          "en": "assume; formal subjunctive in prohibition"
+        },
+        "example": {
+          "text": "Hay que comprobar dónde está y si necesita recogida o una nueva etiqueta; no suponga que ya está transferido.",
+          "translation": {
+            "fa": "باید محل و نیاز به تحویل‌گرفتن یا برچسب نو را بررسی کنیم؛ فرض نکنید منتقل شده.",
+            "en": "We must check its location and whether collection or retagging is needed; do not assume it is already transferred."
+          }
+        }
+      },
+      {
+        "id": "w095",
+        "text": "ya",
+        "pronunciation": {
+          "faReading": "یا",
+          "ipa": "/ʝˈa/"
+        },
+        "meaning": {
+          "fa": "قبلاً؛ تاکنون",
+          "en": "already"
+        },
+        "example": {
+          "text": "Hay que comprobar dónde está y si necesita recogida o una nueva etiqueta; no suponga que ya está transferido.",
+          "translation": {
+            "fa": "باید محل و نیاز به تحویل‌گرفتن یا برچسب نو را بررسی کنیم؛ فرض نکنید منتقل شده.",
+            "en": "We must check its location and whether collection or retagging is needed; do not assume it is already transferred."
+          }
+        }
+      },
+      {
+        "id": "w096",
+        "text": "transferido",
+        "pronunciation": {
+          "faReading": "ترانسفِریدُ",
+          "ipa": "/tɾˌansfeɾˈido/"
+        },
+        "meaning": {
+          "fa": "منتقل‌شده",
+          "en": "transferred"
+        },
+        "example": {
+          "text": "Hay que comprobar dónde está y si necesita recogida o una nueva etiqueta; no suponga que ya está transferido.",
+          "translation": {
+            "fa": "باید محل و نیاز به تحویل‌گرفتن یا برچسب نو را بررسی کنیم؛ فرض نکنید منتقل شده.",
+            "en": "We must check its location and whether collection or retagging is needed; do not assume it is already transferred."
+          }
+        }
+      },
+      {
+        "id": "w097",
+        "text": "entiendo",
+        "pronunciation": {
+          "faReading": "اِنتیِندُ",
+          "ipa": "/entjˈendo/"
+        },
+        "meaning": {
+          "fa": "می‌فهمم",
+          "en": "I understand"
+        },
+        "example": {
+          "text": "Entiendo, quiero comparar las opciones antes de aceptar y confirmar el coste total.",
+          "translation": {
+            "fa": "می‌فهمم؛ پیش از قبول می‌خواهم گزینه‌ها و هزینهٔ کل را بررسی کنم.",
+            "en": "I understand; I want to compare options and confirm total cost before accepting."
+          }
+        }
+      },
+      {
+        "id": "w098",
+        "text": "quiero",
+        "pronunciation": {
+          "faReading": "کیِرُ",
+          "ipa": "/kjˈeɾo/"
+        },
+        "meaning": {
+          "fa": "می‌خواهم",
+          "en": "I want"
+        },
+        "example": {
+          "text": "Entiendo, quiero comparar las opciones antes de aceptar y confirmar el coste total.",
+          "translation": {
+            "fa": "می‌فهمم؛ پیش از قبول می‌خواهم گزینه‌ها و هزینهٔ کل را بررسی کنم.",
+            "en": "I understand; I want to compare options and confirm total cost before accepting."
+          }
+        }
+      },
+      {
+        "id": "w099",
+        "text": "comparar",
+        "pronunciation": {
+          "faReading": "کُمپارار",
+          "ipa": "/kˌompaɾˈaɾ/"
+        },
+        "meaning": {
+          "fa": "مقایسه‌کردن",
+          "en": "to compare"
+        },
+        "example": {
+          "text": "Entiendo, quiero comparar las opciones antes de aceptar y confirmar el coste total.",
+          "translation": {
+            "fa": "می‌فهمم؛ پیش از قبول می‌خواهم گزینه‌ها و هزینهٔ کل را بررسی کنم.",
+            "en": "I understand; I want to compare options and confirm total cost before accepting."
+          }
+        }
+      },
+      {
+        "id": "w100",
+        "text": "aceptar",
+        "pronunciation": {
+          "faReading": "اَسِپتار",
+          "ipa": "/ˌaseptˈaɾ/"
+        },
+        "meaning": {
+          "fa": "پذیرفتن",
+          "en": "to accept"
+        },
+        "example": {
+          "text": "Entiendo, quiero comparar las opciones antes de aceptar y confirmar el coste total.",
+          "translation": {
+            "fa": "می‌فهمم؛ پیش از قبول می‌خواهم گزینه‌ها و هزینهٔ کل را بررسی کنم.",
+            "en": "I understand; I want to compare options and confirm total cost before accepting."
+          }
+        }
+      },
+      {
+        "id": "w101",
+        "text": "coste",
+        "pronunciation": {
+          "faReading": "کُستِ",
+          "ipa": "/kˈoste/"
+        },
+        "meaning": {
+          "fa": "هزینه",
+          "en": "cost"
+        },
+        "example": {
+          "text": "Entiendo, quiero comparar las opciones antes de aceptar y confirmar el coste total.",
+          "translation": {
+            "fa": "می‌فهمم؛ پیش از قبول می‌خواهم گزینه‌ها و هزینهٔ کل را بررسی کنم.",
+            "en": "I understand; I want to compare options and confirm total cost before accepting."
+          }
+        }
+      },
+      {
+        "id": "w102",
+        "text": "total",
+        "pronunciation": {
+          "faReading": "تُتال",
+          "ipa": "/totˈal/"
+        },
+        "meaning": {
+          "fa": "کل",
+          "en": "total"
+        },
+        "example": {
+          "text": "Entiendo, quiero comparar las opciones antes de aceptar y confirmar el coste total.",
+          "translation": {
+            "fa": "می‌فهمم؛ پیش از قبول می‌خواهم گزینه‌ها و هزینهٔ کل را بررسی کنم.",
+            "en": "I understand; I want to compare options and confirm total cost before accepting."
+          }
+        }
+      },
+      {
+        "id": "w103",
+        "text": "acuerdo",
+        "pronunciation": {
+          "faReading": "اَکوِردُ",
+          "ipa": "/akwˈeɾdo/"
+        },
+        "meaning": {
+          "fa": "توافق؛ در de acuerdo: موافق",
+          "en": "agreement; in de acuerdo: in agreement"
+        },
+        "example": {
+          "text": "De acuerdo, le explicaré los pasos y el canal de entrega cuando elija; aún no hemos emitido otro billete.",
+          "translation": {
+            "fa": "حتماً؛ وقتی انتخاب کردید مراحل و کانال تحویل را توضیح می‌دهم؛ هنوز بلیت دیگری صادر نکرده‌ایم.",
+            "en": "Of course; I will explain steps and delivery channel when you choose; we have not issued another ticket yet."
+          }
+        }
+      },
+      {
+        "id": "w104",
+        "text": "le",
+        "pronunciation": {
+          "faReading": "لِ",
+          "ipa": "/lˈe/"
+        },
+        "meaning": {
+          "fa": "به شما؛ رسمی",
+          "en": "to you; formal"
+        },
+        "example": {
+          "text": "De acuerdo, le explicaré los pasos y el canal de entrega cuando elija; aún no hemos emitido otro billete.",
+          "translation": {
+            "fa": "حتماً؛ وقتی انتخاب کردید مراحل و کانال تحویل را توضیح می‌دهم؛ هنوز بلیت دیگری صادر نکرده‌ایم.",
+            "en": "Of course; I will explain steps and delivery channel when you choose; we have not issued another ticket yet."
+          }
+        }
+      },
+      {
+        "id": "w105",
+        "text": "explicaré",
+        "pronunciation": {
+          "faReading": "اِکسپلیکارِ",
+          "ipa": "/ˌeksplikaɾˈe/"
+        },
+        "meaning": {
+          "fa": "توضیح خواهم داد",
+          "en": "I will explain"
+        },
+        "example": {
+          "text": "De acuerdo, le explicaré los pasos y el canal de entrega cuando elija; aún no hemos emitido otro billete.",
+          "translation": {
+            "fa": "حتماً؛ وقتی انتخاب کردید مراحل و کانال تحویل را توضیح می‌دهم؛ هنوز بلیت دیگری صادر نکرده‌ایم.",
+            "en": "Of course; I will explain steps and delivery channel when you choose; we have not issued another ticket yet."
+          }
+        }
+      },
+      {
+        "id": "w106",
+        "text": "pasos",
+        "pronunciation": {
+          "faReading": "پاسُس",
+          "ipa": "/pˈasos/"
+        },
+        "meaning": {
+          "fa": "قدم‌ها",
+          "en": "steps"
+        },
+        "example": {
+          "text": "De acuerdo, le explicaré los pasos y el canal de entrega cuando elija; aún no hemos emitido otro billete.",
+          "translation": {
+            "fa": "حتماً؛ وقتی انتخاب کردید مراحل و کانال تحویل را توضیح می‌دهم؛ هنوز بلیت دیگری صادر نکرده‌ایم.",
+            "en": "Of course; I will explain steps and delivery channel when you choose; we have not issued another ticket yet."
+          }
+        }
+      },
+      {
+        "id": "w107",
+        "text": "canal",
+        "pronunciation": {
+          "faReading": "کانال",
+          "ipa": "/kanˈal/"
+        },
+        "meaning": {
+          "fa": "کانال",
+          "en": "channel"
+        },
+        "example": {
+          "text": "De acuerdo, le explicaré los pasos y el canal de entrega cuando elija; aún no hemos emitido otro billete.",
+          "translation": {
+            "fa": "حتماً؛ وقتی انتخاب کردید مراحل و کانال تحویل را توضیح می‌دهم؛ هنوز بلیت دیگری صادر نکرده‌ایم.",
+            "en": "Of course; I will explain steps and delivery channel when you choose; we have not issued another ticket yet."
+          }
+        }
+      },
+      {
+        "id": "w108",
+        "text": "entrega",
+        "pronunciation": {
+          "faReading": "اِنترِگا",
+          "ipa": "/entɾˈeɡa/"
+        },
+        "meaning": {
+          "fa": "تحویل",
+          "en": "delivery"
+        },
+        "example": {
+          "text": "De acuerdo, le explicaré los pasos y el canal de entrega cuando elija; aún no hemos emitido otro billete.",
+          "translation": {
+            "fa": "حتماً؛ وقتی انتخاب کردید مراحل و کانال تحویل را توضیح می‌دهم؛ هنوز بلیت دیگری صادر نکرده‌ایم.",
+            "en": "Of course; I will explain steps and delivery channel when you choose; we have not issued another ticket yet."
+          }
+        }
+      },
+      {
+        "id": "w109",
+        "text": "cuando",
+        "pronunciation": {
+          "faReading": "کواندُ",
+          "ipa": "/kwˈando/"
+        },
+        "meaning": {
+          "fa": "وقتی",
+          "en": "when"
+        },
+        "example": {
+          "text": "De acuerdo, le explicaré los pasos y el canal de entrega cuando elija; aún no hemos emitido otro billete.",
+          "translation": {
+            "fa": "حتماً؛ وقتی انتخاب کردید مراحل و کانال تحویل را توضیح می‌دهم؛ هنوز بلیت دیگری صادر نکرده‌ایم.",
+            "en": "Of course; I will explain steps and delivery channel when you choose; we have not issued another ticket yet."
+          }
+        }
+      },
+      {
+        "id": "w110",
+        "text": "elija",
+        "pronunciation": {
+          "faReading": "اِلیخا",
+          "ipa": "/elˈixa/"
+        },
+        "meaning": {
+          "fa": "انتخاب کنید؛ التزامی رسمی",
+          "en": "you choose; formal subjunctive"
+        },
+        "example": {
+          "text": "De acuerdo, le explicaré los pasos y el canal de entrega cuando elija; aún no hemos emitido otro billete.",
+          "translation": {
+            "fa": "حتماً؛ وقتی انتخاب کردید مراحل و کانال تحویل را توضیح می‌دهم؛ هنوز بلیت دیگری صادر نکرده‌ایم.",
+            "en": "Of course; I will explain steps and delivery channel when you choose; we have not issued another ticket yet."
+          }
+        }
+      },
+      {
+        "id": "w111",
+        "text": "aún",
+        "pronunciation": {
+          "faReading": "اَون",
+          "ipa": "/aˈun/"
+        },
+        "meaning": {
+          "fa": "هنوز",
+          "en": "still"
+        },
+        "example": {
+          "text": "De acuerdo, le explicaré los pasos y el canal de entrega cuando elija; aún no hemos emitido otro billete.",
+          "translation": {
+            "fa": "حتماً؛ وقتی انتخاب کردید مراحل و کانال تحویل را توضیح می‌دهم؛ هنوز بلیت دیگری صادر نکرده‌ایم.",
+            "en": "Of course; I will explain steps and delivery channel when you choose; we have not issued another ticket yet."
+          }
+        }
+      },
+      {
+        "id": "w112",
+        "text": "billete",
+        "pronunciation": {
+          "faReading": "بیییِتِ",
+          "ipa": "/bijjˈete/"
+        },
+        "meaning": {
+          "fa": "بلیت",
+          "en": "ticket"
+        },
+        "example": {
+          "text": "De acuerdo, le explicaré los pasos y el canal de entrega cuando elija; aún no hemos emitido otro billete.",
+          "translation": {
+            "fa": "حتماً؛ وقتی انتخاب کردید مراحل و کانال تحویل را توضیح می‌دهم؛ هنوز بلیت دیگری صادر نکرده‌ایم.",
+            "en": "Of course; I will explain steps and delivery channel when you choose; we have not issued another ticket yet."
+          }
+        }
+      },
+      {
+        "id": "w113",
+        "text": "gracias",
+        "pronunciation": {
+          "faReading": "گراسیاس",
+          "ipa": "/ɡɾˈasjas/"
+        },
+        "meaning": {
+          "fa": "ممنون",
+          "en": "thanks"
+        },
+        "example": {
+          "text": "Gracias, sé que el vuelo de las nueve y mi llegada hoy todavía no están confirmados.",
+          "translation": {
+            "fa": "ممنون؛ می‌دانم پرواز ساعت نه و رسیدن امروزم هنوز تأیید نشده‌اند.",
+            "en": "Thank you; I know the nine o’clock flight and my arrival today are not confirmed yet."
+          }
+        }
+      },
+      {
+        "id": "w114",
+        "text": "sé",
+        "pronunciation": {
+          "faReading": "سِ",
+          "ipa": "/sˈe/"
+        },
+        "meaning": {
+          "fa": "می‌دانم",
+          "en": "I know"
+        },
+        "example": {
+          "text": "Gracias, sé que el vuelo de las nueve y mi llegada hoy todavía no están confirmados.",
+          "translation": {
+            "fa": "ممنون؛ می‌دانم پرواز ساعت نه و رسیدن امروزم هنوز تأیید نشده‌اند.",
+            "en": "Thank you; I know the nine o’clock flight and my arrival today are not confirmed yet."
+          }
+        }
+      },
+      {
+        "id": "w115",
+        "text": "llegada",
+        "pronunciation": {
+          "faReading": "یِگادا",
+          "ipa": "/ʝeɡˈada/"
+        },
+        "meaning": {
+          "fa": "رسیدن",
+          "en": "arrival"
+        },
+        "example": {
+          "text": "Gracias, sé que el vuelo de las nueve y mi llegada hoy todavía no están confirmados.",
+          "translation": {
+            "fa": "ممنون؛ می‌دانم پرواز ساعت نه و رسیدن امروزم هنوز تأیید نشده‌اند.",
+            "en": "Thank you; I know the nine o’clock flight and my arrival today are not confirmed yet."
+          }
+        }
+      },
+      {
+        "id": "w116",
+        "text": "están",
+        "pronunciation": {
+          "faReading": "اِستان",
+          "ipa": "/estˈan/"
+        },
+        "meaning": {
+          "fa": "هستند",
+          "en": "are"
+        },
+        "example": {
+          "text": "Gracias, sé que el vuelo de las nueve y mi llegada hoy todavía no están confirmados.",
+          "translation": {
+            "fa": "ممنون؛ می‌دانم پرواز ساعت نه و رسیدن امروزم هنوز تأیید نشده‌اند.",
+            "en": "Thank you; I know the nine o’clock flight and my arrival today are not confirmed yet."
+          }
+        }
+      },
+      {
+        "id": "w117",
+        "text": "confirmados",
+        "pronunciation": {
+          "faReading": "کُنفیرمادُس",
+          "ipa": "/kˌonfiɾmˈados/"
+        },
+        "meaning": {
+          "fa": "تأییدشده؛ مذکر جمع",
+          "en": "confirmed; masculine plural"
+        },
+        "example": {
+          "text": "Gracias, sé que el vuelo de las nueve y mi llegada hoy todavía no están confirmados.",
+          "translation": {
+            "fa": "ممنون؛ می‌دانم پرواز ساعت نه و رسیدن امروزم هنوز تأیید نشده‌اند.",
+            "en": "Thank you; I know the nine o’clock flight and my arrival today are not confirmed yet."
+          }
+        }
+      },
+      {
+        "id": "w118",
+        "text": "exacto",
+        "pronunciation": {
+          "faReading": "اِکساکتُ",
+          "ipa": "/eksˈakto/"
+        },
+        "meaning": {
+          "fa": "دقیقاً؛ درست است",
+          "en": "exactly; right"
+        },
+        "example": {
+          "text": "Exacto, seguiremos la gestión por el canal oficial, sin dar por confirmadas ni la nueva reserva ni la entrega de equipaje.",
+          "translation": {
+            "fa": "دقیقاً؛ از کانال رسمی پیگیری می‌کنیم، بدون قطعی فرض‌کردن رزرو نو یا تحویل بار.",
+            "en": "Exactly; we will continue through the official channel without assuming a new booking or baggage delivery."
+          }
+        }
+      },
+      {
+        "id": "w119",
+        "text": "seguiremos",
+        "pronunciation": {
+          "faReading": "سِگیرِمُس",
+          "ipa": "/sˌeɡiɾˈemos/"
+        },
+        "meaning": {
+          "fa": "پیگیری خواهیم کرد؛ ادامه خواهیم داد",
+          "en": "we will follow; we will continue"
+        },
+        "example": {
+          "text": "Exacto, seguiremos la gestión por el canal oficial, sin dar por confirmadas ni la nueva reserva ni la entrega de equipaje.",
+          "translation": {
+            "fa": "دقیقاً؛ از کانال رسمی پیگیری می‌کنیم، بدون قطعی فرض‌کردن رزرو نو یا تحویل بار.",
+            "en": "Exactly; we will continue through the official channel without assuming a new booking or baggage delivery."
+          }
+        }
+      },
+      {
+        "id": "w120",
+        "text": "gestión",
+        "pronunciation": {
+          "faReading": "خِستیُن",
+          "ipa": "/xestjˈon/"
+        },
+        "meaning": {
+          "fa": "درخواست؛ اقدام",
+          "en": "request; procedure"
+        },
+        "example": {
+          "text": "Exacto, seguiremos la gestión por el canal oficial, sin dar por confirmadas ni la nueva reserva ni la entrega de equipaje.",
+          "translation": {
+            "fa": "دقیقاً؛ از کانال رسمی پیگیری می‌کنیم، بدون قطعی فرض‌کردن رزرو نو یا تحویل بار.",
+            "en": "Exactly; we will continue through the official channel without assuming a new booking or baggage delivery."
+          }
+        }
+      },
+      {
+        "id": "w121",
+        "text": "por",
+        "pronunciation": {
+          "faReading": "پُر",
+          "ipa": "/pˈoɾ/"
+        },
+        "meaning": {
+          "fa": "برای؛ به‌خاطر",
+          "en": "for; because of"
+        },
+        "example": {
+          "text": "Exacto, seguiremos la gestión por el canal oficial, sin dar por confirmadas ni la nueva reserva ni la entrega de equipaje.",
+          "translation": {
+            "fa": "دقیقاً؛ از کانال رسمی پیگیری می‌کنیم، بدون قطعی فرض‌کردن رزرو نو یا تحویل بار.",
+            "en": "Exactly; we will continue through the official channel without assuming a new booking or baggage delivery."
+          }
+        }
+      },
+      {
+        "id": "w122",
+        "text": "sin",
+        "pronunciation": {
+          "faReading": "سین",
+          "ipa": "/sˈin/"
+        },
+        "meaning": {
+          "fa": "بدون",
+          "en": "without"
+        },
+        "example": {
+          "text": "Exacto, seguiremos la gestión por el canal oficial, sin dar por confirmadas ni la nueva reserva ni la entrega de equipaje.",
+          "translation": {
+            "fa": "دقیقاً؛ از کانال رسمی پیگیری می‌کنیم، بدون قطعی فرض‌کردن رزرو نو یا تحویل بار.",
+            "en": "Exactly; we will continue through the official channel without assuming a new booking or baggage delivery."
+          }
+        }
+      },
+      {
+        "id": "w123",
+        "text": "dar",
+        "pronunciation": {
+          "faReading": "دار",
+          "ipa": "/dˈaɾ/"
+        },
+        "meaning": {
+          "fa": "دادن",
+          "en": "to give"
+        },
+        "example": {
+          "text": "Exacto, seguiremos la gestión por el canal oficial, sin dar por confirmadas ni la nueva reserva ni la entrega de equipaje.",
+          "translation": {
+            "fa": "دقیقاً؛ از کانال رسمی پیگیری می‌کنیم، بدون قطعی فرض‌کردن رزرو نو یا تحویل بار.",
+            "en": "Exactly; we will continue through the official channel without assuming a new booking or baggage delivery."
+          }
+        }
+      },
+      {
+        "id": "w124",
+        "text": "confirmadas",
+        "pronunciation": {
+          "faReading": "کُنفیرماداس",
+          "ipa": "/kˌonfiɾmˈadas/"
+        },
+        "meaning": {
+          "fa": "تأییدشده؛ رزرو و تحویل بار",
+          "en": "confirmed; of booking and baggage delivery"
+        },
+        "example": {
+          "text": "Exacto, seguiremos la gestión por el canal oficial, sin dar por confirmadas ni la nueva reserva ni la entrega de equipaje.",
+          "translation": {
+            "fa": "دقیقاً؛ از کانال رسمی پیگیری می‌کنیم، بدون قطعی فرض‌کردن رزرو نو یا تحویل بار.",
+            "en": "Exactly; we will continue through the official channel without assuming a new booking or baggage delivery."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "وضعیت لغوشده",
+          "en": "Canceled-flight status"
+        },
+        "explanation": {
+          "fa": "cancelado با vuelo مذکر هماهنگ است؛ دلیل قطعی عملیاتی اعلام نشده.",
+          "en": "Cancelado agrees with vuelo; no operational cause is established."
+        },
+        "example": {
+          "text": "Mi vuelo está cancelado y necesito consultar una alternativa, ¿qué debo hacer?",
+          "translation": {
+            "fa": "پروازم لغو شده و باید جایگزین را بررسی کنم؛ چه کنم؟",
+            "en": "My flight is canceled and I need to ask about an alternative; what should I do?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: estar + participio — پروازم لغو شده",
+          "en": "Pattern: estar + participio — my flight is canceled"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "وضعیت لغوشده",
+              "en": "Canceled-flight status"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Mi vuelo está cancelado"
+                },
+                {
+                  "text": "estar + participio"
+                },
+                {
+                  "fa": "پروازم لغو شده",
+                  "en": "my flight is canceled"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "موجودی قبل از رزرو نو",
+          "en": "Availability before a new booking"
+        },
+        "explanation": {
+          "fa": "ساعت نه گزینهٔ درج‌شده است نه رزرو قطعی یا رسیدن امروز.",
+          "en": "Nine o’clock is a listed option, not a confirmed booking or arrival today."
+        },
+        "example": {
+          "text": "Figura uno a las nueve, pero hay que comprobar plazas y condiciones antes de confirmar una nueva reserva.",
+          "translation": {
+            "fa": "یکی ساعت نه درج شده، ولی پیش از تأیید رزرو نو جا و شرایط باید بررسی شوند.",
+            "en": "One is listed at nine, but seats and terms need checking before a new booking is confirmed."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: antes de + infinitivo — پیش از تأیید رزرو نو",
+          "en": "Pattern: antes de + infinitivo — before confirming a new booking"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "موجودی قبل از رزرو نو",
+              "en": "Availability before a new booking"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "antes de confirmar una nueva reserva"
+                },
+                {
+                  "text": "antes de + infinitivo"
+                },
+                {
+                  "fa": "پیش از تأیید رزرو نو",
+                  "en": "before confirming a new booking"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "حقوق وابسته به مورد",
+          "en": "Applicable rights"
+        },
+        "explanation": {
+          "fa": "حمل‌ونقل/بازپرداخت باید با شرایط و حقوق بررسی شوند؛ علت ادعایی به حکم عمومی تغییر رایگان تبدیل نشده.",
+          "en": "Transport/refund options require terms and rights review; an alleged cause is not a universal free-change rule."
+        },
+        "example": {
+          "text": "Revisaremos las opciones de transporte o reembolso y las condiciones y derechos aplicables; no puedo asegurar un cambio gratuito en todos los casos.",
+          "translation": {
+            "fa": "گزینه‌های حمل‌ونقل یا بازپرداخت و شرایط و حقوق مرتبط را بررسی می‌کنیم؛ تغییر رایگان در همهٔ موارد را تضمین نمی‌کنم.",
+            "en": "We will review transport or refund options and applicable terms and rights; I cannot guarantee a free change in every case."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: nombre + aplicables — حقوق مربوط",
+          "en": "Pattern: nombre + aplicables — applicable rights"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "حقوق وابسته به مورد",
+              "en": "Applicable rights"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "derechos aplicables"
+                },
+                {
+                  "text": "nombre + aplicables"
+                },
+                {
+                  "fa": "حقوق مربوط",
+                  "en": "applicable rights"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "کمک اسکان هنوز تأیید نشده",
+          "en": "Accommodation assistance unapproved"
+        },
+        "explanation": {
+          "fa": "پرسش اسکان با مجوز هتل یا کوپن صادرشده فرق دارد؛ مدارک نگه داشته می‌شوند.",
+          "en": "Asking about accommodation differs from hotel authorization or an issued voucher; receipts are kept."
+        },
+        "example": {
+          "text": "Solicite la información que corresponda a su situación y conserve justificantes; todavía no hemos autorizado un hotel ni emitido un vale.",
+          "translation": {
+            "fa": "اطلاعات متناسب با وضعیت را درخواست و مدارک را نگه دارید؛ هنوز هتل مجاز یا کوپن صادر نکرده‌ایم.",
+            "en": "Request information appropriate to your situation and keep receipts; we have not authorized a hotel or issued a voucher."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: no hemos + participio ni participio — هنوز هتل مجاز یا کوپن صادر نکرده‌ایم",
+          "en": "Pattern: no hemos + participio ni participio — we have not authorized a hotel or issued a voucher"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "کمک اسکان هنوز تأیید نشده",
+              "en": "Accommodation assistance unapproved"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "todavía no hemos autorizado un hotel ni emitido un vale"
+                },
+                {
+                  "text": "no hemos + participio ni participio"
+                },
+                {
+                  "fa": "هنوز هتل مجاز یا کوپن صادر نکرده‌ایم",
+                  "en": "we have not authorized a hotel or issued a voucher"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "بار منتقل‌شده فرض نمی‌شود",
+          "en": "No assumed baggage transfer"
+        },
+        "explanation": {
+          "fa": "مکان، نیاز به تحویل‌گرفتن و برچسب نو باید بررسی شوند؛ transferido مذکر با equipaje است.",
+          "en": "Location, collection and retagging need checking; transferido agrees with equipaje."
+        },
+        "example": {
+          "text": "Hay que comprobar dónde está y si necesita recogida o una nueva etiqueta; no suponga que ya está transferido.",
+          "translation": {
+            "fa": "باید محل و نیاز به تحویل‌گرفتن یا برچسب نو را بررسی کنیم؛ فرض نکنید منتقل شده.",
+            "en": "We must check its location and whether collection or retagging is needed; do not assume it is already transferred."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: no suponga que + indicativo — فرض نکنید منتقل شده",
+          "en": "Pattern: no suponga que + indicativo — do not assume it is transferred"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بار منتقل‌شده فرض نمی‌شود",
+              "en": "No assumed baggage transfer"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "no suponga que ya está transferido"
+                },
+                {
+                  "text": "no suponga que + indicativo"
+                },
+                {
+                  "fa": "فرض نکنید منتقل شده",
+                  "en": "do not assume it is transferred"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g06",
+        "title": {
+          "fa": "صدور بلیت هنوز ناتمام",
+          "en": "No replacement ticket issued"
+        },
+        "explanation": {
+          "fa": "انتخاب، هزینه و کانال تحویل هنوز بررسی می‌شوند؛ رزرو و رسیدن و تحویل بار قطعی نیستند.",
+          "en": "Choice, cost and delivery channel need review; booking, arrival and baggage delivery are unconfirmed."
+        },
+        "example": {
+          "text": "De acuerdo, le explicaré los pasos y el canal de entrega cuando elija; aún no hemos emitido otro billete.",
+          "translation": {
+            "fa": "حتماً؛ وقتی انتخاب کردید مراحل و کانال تحویل را توضیح می‌دهم؛ هنوز بلیت دیگری صادر نکرده‌ایم.",
+            "en": "Of course; I will explain steps and delivery channel when you choose; we have not issued another ticket yet."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: aún no hemos + participio — هنوز بلیت دیگری صادر نکرده‌ایم",
+          "en": "Pattern: aún no hemos + participio — we have not issued another ticket yet"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "صدور بلیت هنوز ناتمام",
+              "en": "No replacement ticket issued"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "aún no hemos emitido otro billete"
+                },
+                {
+                  "text": "aún no hemos + participio"
+                },
+                {
+                  "fa": "هنوز بلیت دیگری صادر نکرده‌ایم",
+                  "en": "we have not issued another ticket yet"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "Mi vuelo está cancelado",
+        "pronunciation": {
+          "faReading": "می بوِلُ اِستا کانسِلادُ",
+          "ipa": "/mi bwˈelo estˈa kˌanselˈado/"
+        },
+        "meaning": {
+          "fa": "پروازم لغو شده",
+          "en": "my flight is canceled"
+        },
+        "context": {
+          "fa": "cancelado با vuelo مذکر هماهنگ است؛ دلیل قطعی عملیاتی اعلام نشده.",
+          "en": "Cancelado agrees with vuelo; no operational cause is established."
+        },
+        "example": {
+          "text": "Mi vuelo está cancelado y necesito consultar una alternativa, ¿qué debo hacer?",
+          "translation": {
+            "fa": "پروازم لغو شده و باید جایگزین را بررسی کنم؛ چه کنم؟",
+            "en": "My flight is canceled and I need to ask about an alternative; what should I do?"
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "antes de confirmar una nueva reserva",
+        "pronunciation": {
+          "faReading": "اَنتِس دِ کُنفیرمار اونا نوِبا رِسِربا",
+          "ipa": "/ˈantes de kˌonfiɾmˈaɾ ˈuna nwˈeba resˈeɾba/"
+        },
+        "meaning": {
+          "fa": "پیش از تأیید رزرو نو",
+          "en": "before confirming a new booking"
+        },
+        "context": {
+          "fa": "ساعت نه گزینهٔ درج‌شده است نه رزرو قطعی یا رسیدن امروز.",
+          "en": "Nine o’clock is a listed option, not a confirmed booking or arrival today."
+        },
+        "example": {
+          "text": "Figura uno a las nueve, pero hay que comprobar plazas y condiciones antes de confirmar una nueva reserva.",
+          "translation": {
+            "fa": "یکی ساعت نه درج شده، ولی پیش از تأیید رزرو نو جا و شرایط باید بررسی شوند.",
+            "en": "One is listed at nine, but seats and terms need checking before a new booking is confirmed."
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "derechos aplicables",
+        "pronunciation": {
+          "faReading": "دِرِچُس اَپلیکابلِس",
+          "ipa": "/deɾˈetʃos ˌaplikˈables/"
+        },
+        "meaning": {
+          "fa": "حقوق مربوط",
+          "en": "applicable rights"
+        },
+        "context": {
+          "fa": "حمل‌ونقل/بازپرداخت باید با شرایط و حقوق بررسی شوند؛ علت ادعایی به حکم عمومی تغییر رایگان تبدیل نشده.",
+          "en": "Transport/refund options require terms and rights review; an alleged cause is not a universal free-change rule."
+        },
+        "example": {
+          "text": "Revisaremos las opciones de transporte o reembolso y las condiciones y derechos aplicables; no puedo asegurar un cambio gratuito en todos los casos.",
+          "translation": {
+            "fa": "گزینه‌های حمل‌ونقل یا بازپرداخت و شرایط و حقوق مرتبط را بررسی می‌کنیم؛ تغییر رایگان در همهٔ موارد را تضمین نمی‌کنم.",
+            "en": "We will review transport or refund options and applicable terms and rights; I cannot guarantee a free change in every case."
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "todavía no hemos autorizado un hotel ni emitido un vale",
+        "pronunciation": {
+          "faReading": "تُدابیا نُ اِمُس اَوتُریسادُ اون اُتِل نی اِمیتیدُ اوم بالِ",
+          "ipa": "/tˌodabˈia nˈo ˈemos ˌautoɾisˈado ˈun otˈel nˈi ˌemitˈido ˈum bˈale/"
+        },
+        "meaning": {
+          "fa": "هنوز هتل مجاز یا کوپن صادر نکرده‌ایم",
+          "en": "we have not authorized a hotel or issued a voucher"
+        },
+        "context": {
+          "fa": "پرسش اسکان با مجوز هتل یا کوپن صادرشده فرق دارد؛ مدارک نگه داشته می‌شوند.",
+          "en": "Asking about accommodation differs from hotel authorization or an issued voucher; receipts are kept."
+        },
+        "example": {
+          "text": "Solicite la información que corresponda a su situación y conserve justificantes; todavía no hemos autorizado un hotel ni emitido un vale.",
+          "translation": {
+            "fa": "اطلاعات متناسب با وضعیت را درخواست و مدارک را نگه دارید؛ هنوز هتل مجاز یا کوپن صادر نکرده‌ایم.",
+            "en": "Request information appropriate to your situation and keep receipts; we have not authorized a hotel or issued a voucher."
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "no suponga que ya está transferido",
+        "pronunciation": {
+          "faReading": "نُ سوپُنگا کِ یا اِستا ترانسفِریدُ",
+          "ipa": "/nˈo supˈoŋɡa ke ʝˈa estˈa tɾˌansfeɾˈido/"
+        },
+        "meaning": {
+          "fa": "فرض نکنید منتقل شده",
+          "en": "do not assume it is transferred"
+        },
+        "context": {
+          "fa": "مکان، نیاز به تحویل‌گرفتن و برچسب نو باید بررسی شوند؛ transferido مذکر با equipaje است.",
+          "en": "Location, collection and retagging need checking; transferido agrees with equipaje."
+        },
+        "example": {
+          "text": "Hay que comprobar dónde está y si necesita recogida o una nueva etiqueta; no suponga que ya está transferido.",
+          "translation": {
+            "fa": "باید محل و نیاز به تحویل‌گرفتن یا برچسب نو را بررسی کنیم؛ فرض نکنید منتقل شده.",
+            "en": "We must check its location and whether collection or retagging is needed; do not assume it is already transferred."
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "aún no hemos emitido otro billete",
+        "pronunciation": {
+          "faReading": "اَون نُ اِمُس اِمیتیدُ اُترُ بیییِتِ",
+          "ipa": "/aˈun nˈo ˈemos ˌemitˈido ˈotɾo bijjˈete/"
+        },
+        "meaning": {
+          "fa": "هنوز بلیت دیگری صادر نکرده‌ایم",
+          "en": "we have not issued another ticket yet"
+        },
+        "context": {
+          "fa": "انتخاب، هزینه و کانال تحویل هنوز بررسی می‌شوند؛ رزرو و رسیدن و تحویل بار قطعی نیستند.",
+          "en": "Choice, cost and delivery channel need review; booking, arrival and baggage delivery are unconfirmed."
+        },
+        "example": {
+          "text": "De acuerdo, le explicaré los pasos y el canal de entrega cuando elija; aún no hemos emitido otro billete.",
+          "translation": {
+            "fa": "حتماً؛ وقتی انتخاب کردید مراحل و کانال تحویل را توضیح می‌دهم؛ هنوز بلیت دیگری صادر نکرده‌ایم.",
+            "en": "Of course; I will explain steps and delivery channel when you choose; we have not issued another ticket yet."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "الهام چه می‌خواهد؟",
+          "en": "What does Elham need?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "لغو قطار",
+              "en": "Train cancellation"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "مصاحبهٔ ویزا",
+              "en": "Visa interview"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "بررسی جایگزین پس از لغو پرواز",
+              "en": "Review an alternative after cancellation"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "cancelado و consultar una alternativa موضوع‌اند.",
+          "en": "Cancelado and consultar una alternativa state the topic."
+        },
+        "evidenceTurnIds": [
+          "t01",
+          "t02"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "پرواز نه و رسیدن امروز چه وضعی دارند؟",
+          "en": "What are the nine-o’clock flight and today’s arrival status?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "هیچ گزینه‌ای درج نیست",
+              "en": "No option listed"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "گزینهٔ درج‌شده، هنوز تأیید نشده‌اند",
+              "en": "Listed option, neither confirmed yet"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "قطعاً رزرو و سوار شده",
+              "en": "Certainly booked and boarded"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "hay que comprobar و todavía no están confirmados صریح‌اند.",
+          "en": "Hay que comprobar and todavía no están confirmados are explicit."
+        },
+        "evidenceTurnIds": [
+          "t03",
+          "t04",
+          "t13"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "تغییر رایگان و هتل چگونه‌اند؟",
+          "en": "What about free changes and a hotel?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "حقوق/شرایط باید بررسی شوند؛ هتل/کوپن هنوز مجاز یا صادر نشده",
+              "en": "Review rights/terms; no hotel authorization or voucher issued"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "همهٔ لغوها خودکار هتل می‌دهند",
+              "en": "Every cancellation automatically gets a hotel"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "هزینهٔ ثابت جهانی",
+              "en": "Fixed worldwide fee"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "no puedo asegurar ... todos و todavía no hemos autorizado دامنه‌اند.",
+          "en": "No puedo asegurar ... todos and todavía no hemos autorizado limit scope."
+        },
+        "evidenceTurnIds": [
+          "t05",
+          "t06",
+          "t07",
+          "t08"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "بار خودکار منتقل شده؟",
+          "en": "Has baggage automatically transferred?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "بله؛ قطعاً برچسب نو دارد",
+              "en": "Yes; certainly retagged"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "بار مهم نیست",
+              "en": "Baggage does not matter"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "نه؛ محل و تحویل‌گرفتن/برچسب نو باید بررسی شوند",
+              "en": "No; location and collection/retagging need checking"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "no suponga que ya está transferido صریح است.",
+          "en": "No suponga que ya está transferido is explicit."
+        },
+        "evidenceTurnIds": [
+          "t09",
+          "t10"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "چه نتیجه‌ای رخ نداده؟",
+          "en": "Which outcome has not occurred?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "بازپرداخت انجام شده",
+              "en": "Refund completed"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "قبول نهایی و رزرو نو/صدور/تحویل بار هنوز تأیید نیست",
+              "en": "Final acceptance and new booking/issuance/bag delivery unconfirmed"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "بلیت به تلفن رسیده",
+              "en": "Ticket reached phone"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "aún no hemos emitido و sin dar por confirmadas پایان باز را می‌گویند.",
+          "en": "Aún no hemos emitido and sin dar por confirmadas keep the outcome open."
+        },
+        "evidenceTurnIds": [
+          "t11",
+          "t12",
+          "t14"
+        ]
+      }
+    ]
+  }
+}

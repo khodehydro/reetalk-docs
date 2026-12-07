@@ -1,0 +1,3187 @@
+{
+  "draftSchemaVersion": 1,
+  "contentType": "reetalk",
+  "dialogueId": "es-t10-s01",
+  "categoryId": "travel-and-airport",
+  "targetLanguage": "es",
+  "locale": "es-419",
+  "level": "A1",
+  "title": {
+    "fa": "پاسپورت، لطفاً",
+    "en": "Passport, Please"
+  },
+  "objective": {
+    "fa": "گذرنامه و کارت پرواز ارائه و بررسی تمام‌شده را از گیت و سوارشدن جدا کن.",
+    "en": "Offer passport and boarding pass and distinguish a completed check from gate arrival and boarding."
+  },
+  "speakers": [
+    {
+      "id": "officer",
+      "name": "Officer",
+      "gender": "man"
+    },
+    {
+      "id": "traveler",
+      "name": "Traveler",
+      "gender": "woman"
+    }
+  ],
+  "turns": [
+    {
+      "id": "t01",
+      "speakerId": "officer",
+      "text": "Buenos días, ¿me muestra su pasaporte, por favor?",
+      "translation": {
+        "fa": "صبح بخیر؛ گذرنامه‌تان را نشان می‌دهید لطفاً؟",
+        "en": "Good morning; would you show me your passport, please?"
+      },
+      "tokens": [
+        {
+          "surface": "Buenos",
+          "gloss": {
+            "fa": "خوب، مذکر جمع؛ در سلام صبح",
+            "en": "good, masculine plural, in greeting"
+          }
+        },
+        {
+          "surface": "días,",
+          "gloss": {
+            "fa": "روزها؛ در buenos días: صبح بخیر",
+            "en": "days; in buenos días: morning greeting"
+          }
+        },
+        {
+          "surface": "¿me",
+          "gloss": {
+            "fa": "من را؛ به من؛ ضمیر بازتابی اول‌شخص",
+            "en": "me; to me; first-person reflexive"
+          }
+        },
+        {
+          "surface": "muestra",
+          "gloss": {
+            "fa": "نشان می‌دهید؛ رسمی",
+            "en": "you show; formal"
+          }
+        },
+        {
+          "surface": "su",
+          "gloss": {
+            "fa": "شما؛ ملکی رسمی",
+            "en": "your; formal"
+          }
+        },
+        {
+          "surface": "pasaporte,",
+          "gloss": {
+            "fa": "گذرنامه",
+            "en": "passport"
+          }
+        },
+        {
+          "surface": "por",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "favor?",
+          "gloss": {
+            "fa": "لطف؛ در por favor: لطفاً",
+            "en": "favor; in por favor: please"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speakerId": "traveler",
+      "text": "Por supuesto, aquí lo tiene, y también mi tarjeta de embarque.",
+      "translation": {
+        "fa": "حتماً؛ بفرمایید، و کارت پروازم هم هست.",
+        "en": "Of course; here it is, and my boarding pass too."
+      },
+      "tokens": [
+        {
+          "surface": "Por",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "supuesto,",
+          "gloss": {
+            "fa": "فرض‌شده؛ یا در por supuesto: حتماً",
+            "en": "assumed; or in por supuesto: of course"
+          }
+        },
+        {
+          "surface": "aquí",
+          "gloss": {
+            "fa": "اینجا",
+            "en": "here"
+          }
+        },
+        {
+          "surface": "lo",
+          "gloss": {
+            "fa": "آن را؛ گذرنامه را",
+            "en": "it; the passport"
+          }
+        },
+        {
+          "surface": "tiene,",
+          "gloss": {
+            "fa": "دارید؛ دارد",
+            "en": "you have, formal; has"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "también",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "mi",
+          "gloss": {
+            "fa": "من؛ ملکی",
+            "en": "my"
+          }
+        },
+        {
+          "surface": "tarjeta",
+          "gloss": {
+            "fa": "کارت",
+            "en": "card"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "embarque.",
+          "gloss": {
+            "fa": "سوارشدن؛ بخش boarding",
+            "en": "boarding"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speakerId": "officer",
+      "text": "Gracias, comprobaré estos documentos, espere un momento, por favor.",
+      "translation": {
+        "fa": "ممنون؛ این مدارک را بررسی می‌کنم؛ لطفاً کمی صبر کنید.",
+        "en": "Thank you; I will check these documents; please wait a moment."
+      },
+      "tokens": [
+        {
+          "surface": "Gracias,",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        },
+        {
+          "surface": "comprobaré",
+          "gloss": {
+            "fa": "بررسی خواهم کرد",
+            "en": "I will check"
+          }
+        },
+        {
+          "surface": "estos",
+          "gloss": {
+            "fa": "این؛ مذکر جمع",
+            "en": "these; masculine plural"
+          }
+        },
+        {
+          "surface": "documentos,",
+          "gloss": {
+            "fa": "مدارک",
+            "en": "documents"
+          }
+        },
+        {
+          "surface": "espere",
+          "gloss": {
+            "fa": "منتظر بمانید؛ امر رسمی",
+            "en": "wait; formal command"
+          }
+        },
+        {
+          "surface": "un",
+          "gloss": {
+            "fa": "یک، مذکر",
+            "en": "a; one, masculine"
+          }
+        },
+        {
+          "surface": "momento,",
+          "gloss": {
+            "fa": "لحظه",
+            "en": "moment"
+          }
+        },
+        {
+          "surface": "por",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "favor.",
+          "gloss": {
+            "fa": "لطف؛ در por favor: لطفاً",
+            "en": "favor; in por favor: please"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speakerId": "traveler",
+      "text": "¿Necesita algo más? Según el horario, mi vuelo sale en una hora.",
+      "translation": {
+        "fa": "چیز دیگری لازم دارید؟ طبق جدول پروازم یک ساعت دیگر حرکت می‌کند.",
+        "en": "Do you need anything else? According to the timetable, my flight leaves in an hour."
+      },
+      "tokens": [
+        {
+          "surface": "¿Necesita",
+          "gloss": {
+            "fa": "نیاز دارد",
+            "en": "needs"
+          }
+        },
+        {
+          "surface": "algo",
+          "gloss": {
+            "fa": "چیزی",
+            "en": "something"
+          }
+        },
+        {
+          "surface": "más?",
+          "gloss": {
+            "fa": "بیشتر",
+            "en": "more"
+          }
+        },
+        {
+          "surface": "Según",
+          "gloss": {
+            "fa": "مطابق با",
+            "en": "according to"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "horario,",
+          "gloss": {
+            "fa": "برنامهٔ زمانی",
+            "en": "schedule"
+          }
+        },
+        {
+          "surface": "mi",
+          "gloss": {
+            "fa": "من؛ ملکی",
+            "en": "my"
+          }
+        },
+        {
+          "surface": "vuelo",
+          "gloss": {
+            "fa": "پرواز",
+            "en": "flight"
+          }
+        },
+        {
+          "surface": "sale",
+          "gloss": {
+            "fa": "حرکت می‌کند؛ پرواز",
+            "en": "departs; of a flight"
+          }
+        },
+        {
+          "surface": "en",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "una",
+          "gloss": {
+            "fa": "یک، مؤنث",
+            "en": "a; one, feminine"
+          }
+        },
+        {
+          "surface": "hora.",
+          "gloss": {
+            "fa": "ساعت؛ زمان",
+            "en": "time; hour"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speakerId": "officer",
+      "text": "Esta comprobación está terminada y puede continuar hacia la puerta; siga también las indicaciones de los demás controles.",
+      "translation": {
+        "fa": "این بررسی تمام شده و می‌توانید به سمت گیت ادامه دهید؛ دستور کنترل‌های دیگر را هم دنبال کنید.",
+        "en": "This check is complete and you may continue toward the gate; follow instructions at other checks too."
+      },
+      "tokens": [
+        {
+          "surface": "Esta",
+          "gloss": {
+            "fa": "این، مؤنث",
+            "en": "this, feminine"
+          }
+        },
+        {
+          "surface": "comprobación",
+          "gloss": {
+            "fa": "بررسی",
+            "en": "check"
+          }
+        },
+        {
+          "surface": "está",
+          "gloss": {
+            "fa": "هست؛ قرار دارد",
+            "en": "is; is located"
+          }
+        },
+        {
+          "surface": "terminada",
+          "gloss": {
+            "fa": "تمام‌شده؛ مؤنث",
+            "en": "complete; feminine"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "puede",
+          "gloss": {
+            "fa": "می‌توانید؛ می‌تواند",
+            "en": "can, formal you; can"
+          }
+        },
+        {
+          "surface": "continuar",
+          "gloss": {
+            "fa": "ادامه‌دادن",
+            "en": "to continue"
+          }
+        },
+        {
+          "surface": "hacia",
+          "gloss": {
+            "fa": "به‌سوی",
+            "en": "toward"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "puerta;",
+          "gloss": {
+            "fa": "گیت پرواز",
+            "en": "gate"
+          }
+        },
+        {
+          "surface": "siga",
+          "gloss": {
+            "fa": "رعایت کنید؛ امر رسمی seguir",
+            "en": "follow; formal command"
+          }
+        },
+        {
+          "surface": "también",
+          "gloss": {
+            "fa": "هم؛ نیز",
+            "en": "also; too"
+          }
+        },
+        {
+          "surface": "las",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث جمع",
+            "en": "the, feminine plural"
+          }
+        },
+        {
+          "surface": "indicaciones",
+          "gloss": {
+            "fa": "دستورها",
+            "en": "instructions"
+          }
+        },
+        {
+          "surface": "de",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "los",
+          "gloss": {
+            "fa": "حرف تعریف مذکر جمع",
+            "en": "the; masculine plural"
+          }
+        },
+        {
+          "surface": "demás",
+          "gloss": {
+            "fa": "دیگران؛ باقی",
+            "en": "others"
+          }
+        },
+        {
+          "surface": "controles.",
+          "gloss": {
+            "fa": "کنترل‌ها",
+            "en": "checks; checkpoints"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speakerId": "traveler",
+      "text": "Gracias, ¿qué puerta indica ahora el panel para mi vuelo?",
+      "translation": {
+        "fa": "ممنون؛ تابلو اکنون کدام گیت را برای پروازم نشان می‌دهد؟",
+        "en": "Thank you; which gate does the board currently show for my flight?"
+      },
+      "tokens": [
+        {
+          "surface": "Gracias,",
+          "gloss": {
+            "fa": "ممنون",
+            "en": "thanks"
+          }
+        },
+        {
+          "surface": "¿qué",
+          "gloss": {
+            "fa": "چه",
+            "en": "what"
+          }
+        },
+        {
+          "surface": "puerta",
+          "gloss": {
+            "fa": "گیت پرواز",
+            "en": "gate"
+          }
+        },
+        {
+          "surface": "indica",
+          "gloss": {
+            "fa": "نشان می‌دهد",
+            "en": "indicates"
+          }
+        },
+        {
+          "surface": "ahora",
+          "gloss": {
+            "fa": "اکنون",
+            "en": "now"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "panel",
+          "gloss": {
+            "fa": "تابلوی اطلاعات",
+            "en": "information board"
+          }
+        },
+        {
+          "surface": "para",
+          "gloss": {
+            "fa": "برای",
+            "en": "for; in order to"
+          }
+        },
+        {
+          "surface": "mi",
+          "gloss": {
+            "fa": "من؛ ملکی",
+            "en": "my"
+          }
+        },
+        {
+          "surface": "vuelo?",
+          "gloss": {
+            "fa": "پرواز",
+            "en": "flight"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speakerId": "officer",
+      "text": "Indica la catorce, en el segundo piso; siga las señales y vuelva a comprobar el panel por si cambia.",
+      "translation": {
+        "fa": "چهارده در طبقهٔ دوم را نشان می‌دهد؛ تابلوها را دنبال و در صورت تغییر دوباره نمایشگر را بررسی کنید.",
+        "en": "It shows fourteen on the second floor; follow the signs and check the board again in case it changes."
+      },
+      "tokens": [
+        {
+          "surface": "Indica",
+          "gloss": {
+            "fa": "نشان می‌دهد",
+            "en": "indicates"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف جانشین puerta",
+            "en": "the one; stands for puerta"
+          }
+        },
+        {
+          "surface": "catorce,",
+          "gloss": {
+            "fa": "چهارده",
+            "en": "fourteen"
+          }
+        },
+        {
+          "surface": "en",
+          "gloss": {
+            "fa": "در",
+            "en": "in"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "segundo",
+          "gloss": {
+            "fa": "دوم",
+            "en": "second"
+          }
+        },
+        {
+          "surface": "piso;",
+          "gloss": {
+            "fa": "طبقه",
+            "en": "floor"
+          }
+        },
+        {
+          "surface": "siga",
+          "gloss": {
+            "fa": "رعایت کنید؛ امر رسمی seguir",
+            "en": "follow; formal command"
+          }
+        },
+        {
+          "surface": "las",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث جمع",
+            "en": "the, feminine plural"
+          }
+        },
+        {
+          "surface": "señales",
+          "gloss": {
+            "fa": "نشانه‌ها",
+            "en": "signs"
+          }
+        },
+        {
+          "surface": "y",
+          "gloss": {
+            "fa": "و",
+            "en": "and"
+          }
+        },
+        {
+          "surface": "vuelva",
+          "gloss": {
+            "fa": "دوباره انجام دهید؛ امر رسمی در vuelva a",
+            "en": "do again; formal command in vuelva a"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "به؛ نشانگر مفعول شخصی",
+            "en": "to; personal-object marker"
+          }
+        },
+        {
+          "surface": "comprobar",
+          "gloss": {
+            "fa": "بررسی‌کردن",
+            "en": "to check"
+          }
+        },
+        {
+          "surface": "el",
+          "gloss": {
+            "fa": "حرف تعریف مذکر مفرد",
+            "en": "the, masculine singular"
+          }
+        },
+        {
+          "surface": "panel",
+          "gloss": {
+            "fa": "تابلوی اطلاعات",
+            "en": "information board"
+          }
+        },
+        {
+          "surface": "por",
+          "gloss": {
+            "fa": "برای؛ به‌خاطر",
+            "en": "for; because of"
+          }
+        },
+        {
+          "surface": "si",
+          "gloss": {
+            "fa": "اگر",
+            "en": "if"
+          }
+        },
+        {
+          "surface": "cambia.",
+          "gloss": {
+            "fa": "تغییر می‌کند؛ یا می‌دهید",
+            "en": "changes; or you change"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speakerId": "traveler",
+      "text": "Entiendo, todavía no he llegado a la puerta ni he embarcado; comprobaré las indicaciones.",
+      "translation": {
+        "fa": "می‌فهمم؛ هنوز به گیت نرسیده‌ام یا سوار نشده‌ام؛ راهنماها را بررسی می‌کنم.",
+        "en": "I understand; I have not reached the gate or boarded yet; I will check the instructions."
+      },
+      "tokens": [
+        {
+          "surface": "Entiendo,",
+          "gloss": {
+            "fa": "می‌فهمم",
+            "en": "I understand"
+          }
+        },
+        {
+          "surface": "todavía",
+          "gloss": {
+            "fa": "هنوز",
+            "en": "yet; still"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "he",
+          "gloss": {
+            "fa": "فعل کمکی گذشتهٔ نقلی، اول‌شخص مفرد",
+            "en": "have; first-person singular perfect auxiliary"
+          }
+        },
+        {
+          "surface": "llegado",
+          "gloss": {
+            "fa": "رسیده",
+            "en": "arrived; participle"
+          }
+        },
+        {
+          "surface": "a",
+          "gloss": {
+            "fa": "به؛ نشانگر مفعول شخصی",
+            "en": "to; personal-object marker"
+          }
+        },
+        {
+          "surface": "la",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث مفرد",
+            "en": "the, feminine singular"
+          }
+        },
+        {
+          "surface": "puerta",
+          "gloss": {
+            "fa": "گیت پرواز",
+            "en": "gate"
+          }
+        },
+        {
+          "surface": "ni",
+          "gloss": {
+            "fa": "نه؛ در ni: و نه",
+            "en": "nor"
+          }
+        },
+        {
+          "surface": "he",
+          "gloss": {
+            "fa": "فعل کمکی گذشتهٔ نقلی، اول‌شخص مفرد",
+            "en": "have; first-person singular perfect auxiliary"
+          }
+        },
+        {
+          "surface": "embarcado;",
+          "gloss": {
+            "fa": "سوارشده",
+            "en": "boarded"
+          }
+        },
+        {
+          "surface": "comprobaré",
+          "gloss": {
+            "fa": "بررسی خواهم کرد",
+            "en": "I will check"
+          }
+        },
+        {
+          "surface": "las",
+          "gloss": {
+            "fa": "حرف تعریف مؤنث جمع",
+            "en": "the, feminine plural"
+          }
+        },
+        {
+          "surface": "indicaciones.",
+          "gloss": {
+            "fa": "دستورها",
+            "en": "instructions"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speakerId": "officer",
+      "text": "De acuerdo, que tenga un buen vuelo; esta comprobación no sustituye los demás requisitos del viaje.",
+      "translation": {
+        "fa": "حتماً؛ پرواز خوبی داشته باشید؛ این بررسی جای سایر شرایط سفر را نمی‌گیرد.",
+        "en": "Of course; have a good flight; this check does not replace other travel requirements."
+      },
+      "tokens": [
+        {
+          "surface": "De",
+          "gloss": {
+            "fa": "از؛ متعلق به",
+            "en": "from; of"
+          }
+        },
+        {
+          "surface": "acuerdo,",
+          "gloss": {
+            "fa": "توافق؛ در de acuerdo: موافق",
+            "en": "agreement; in de acuerdo: in agreement"
+          }
+        },
+        {
+          "surface": "que",
+          "gloss": {
+            "fa": "که؛ پیوند یا ضمیر موصولی",
+            "en": "that; conjunction or relative pronoun"
+          }
+        },
+        {
+          "surface": "tenga",
+          "gloss": {
+            "fa": "داشته باشید؛ رسمی التزامی",
+            "en": "you have; formal subjunctive"
+          }
+        },
+        {
+          "surface": "un",
+          "gloss": {
+            "fa": "یک، مذکر",
+            "en": "a; one, masculine"
+          }
+        },
+        {
+          "surface": "buen",
+          "gloss": {
+            "fa": "خوب، پیش از اسم مذکر",
+            "en": "good, before masculine noun"
+          }
+        },
+        {
+          "surface": "vuelo;",
+          "gloss": {
+            "fa": "پرواز",
+            "en": "flight"
+          }
+        },
+        {
+          "surface": "esta",
+          "gloss": {
+            "fa": "این، مؤنث",
+            "en": "this, feminine"
+          }
+        },
+        {
+          "surface": "comprobación",
+          "gloss": {
+            "fa": "بررسی",
+            "en": "check"
+          }
+        },
+        {
+          "surface": "no",
+          "gloss": {
+            "fa": "نه؛ منفی‌ساز",
+            "en": "no; not"
+          }
+        },
+        {
+          "surface": "sustituye",
+          "gloss": {
+            "fa": "جایگزین می‌شود",
+            "en": "replaces"
+          }
+        },
+        {
+          "surface": "los",
+          "gloss": {
+            "fa": "حرف تعریف مذکر جمع",
+            "en": "the; masculine plural"
+          }
+        },
+        {
+          "surface": "demás",
+          "gloss": {
+            "fa": "دیگران؛ باقی",
+            "en": "others"
+          }
+        },
+        {
+          "surface": "requisitos",
+          "gloss": {
+            "fa": "شرایط لازم",
+            "en": "requirements"
+          }
+        },
+        {
+          "surface": "del",
+          "gloss": {
+            "fa": "ازِ؛ ترکیب de و el",
+            "en": "of the; de + el"
+          }
+        },
+        {
+          "surface": "viaje.",
+          "gloss": {
+            "fa": "سفر",
+            "en": "journey"
+          }
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "w001",
+        "text": "buenos",
+        "pronunciation": {
+          "faReading": "بوِنُس",
+          "ipa": "/bwˈenos/"
+        },
+        "meaning": {
+          "fa": "خوب، مذکر جمع؛ در سلام صبح",
+          "en": "good, masculine plural, in greeting"
+        },
+        "example": {
+          "text": "Buenos días, ¿me muestra su pasaporte, por favor?",
+          "translation": {
+            "fa": "صبح بخیر؛ گذرنامه‌تان را نشان می‌دهید لطفاً؟",
+            "en": "Good morning; would you show me your passport, please?"
+          }
+        }
+      },
+      {
+        "id": "w002",
+        "text": "días",
+        "pronunciation": {
+          "faReading": "دیاس",
+          "ipa": "/dˈias/"
+        },
+        "meaning": {
+          "fa": "روزها؛ در buenos días: صبح بخیر",
+          "en": "days; in buenos días: morning greeting"
+        },
+        "example": {
+          "text": "Buenos días, ¿me muestra su pasaporte, por favor?",
+          "translation": {
+            "fa": "صبح بخیر؛ گذرنامه‌تان را نشان می‌دهید لطفاً؟",
+            "en": "Good morning; would you show me your passport, please?"
+          }
+        }
+      },
+      {
+        "id": "w003",
+        "text": "me",
+        "pronunciation": {
+          "faReading": "مِ",
+          "ipa": "/mˈe/"
+        },
+        "meaning": {
+          "fa": "من را؛ به من؛ ضمیر بازتابی اول‌شخص",
+          "en": "me; to me; first-person reflexive"
+        },
+        "example": {
+          "text": "Buenos días, ¿me muestra su pasaporte, por favor?",
+          "translation": {
+            "fa": "صبح بخیر؛ گذرنامه‌تان را نشان می‌دهید لطفاً؟",
+            "en": "Good morning; would you show me your passport, please?"
+          }
+        }
+      },
+      {
+        "id": "w004",
+        "text": "muestra",
+        "pronunciation": {
+          "faReading": "موِسترا",
+          "ipa": "/mwˈestɾa/"
+        },
+        "meaning": {
+          "fa": "نشان می‌دهید؛ رسمی",
+          "en": "you show; formal"
+        },
+        "example": {
+          "text": "Buenos días, ¿me muestra su pasaporte, por favor?",
+          "translation": {
+            "fa": "صبح بخیر؛ گذرنامه‌تان را نشان می‌دهید لطفاً؟",
+            "en": "Good morning; would you show me your passport, please?"
+          }
+        }
+      },
+      {
+        "id": "w005",
+        "text": "su",
+        "pronunciation": {
+          "faReading": "سو",
+          "ipa": "/sˈu/"
+        },
+        "meaning": {
+          "fa": "شما؛ ملکی رسمی",
+          "en": "your; formal"
+        },
+        "example": {
+          "text": "Buenos días, ¿me muestra su pasaporte, por favor?",
+          "translation": {
+            "fa": "صبح بخیر؛ گذرنامه‌تان را نشان می‌دهید لطفاً؟",
+            "en": "Good morning; would you show me your passport, please?"
+          }
+        }
+      },
+      {
+        "id": "w006",
+        "text": "pasaporte",
+        "pronunciation": {
+          "faReading": "پاساپُرتِ",
+          "ipa": "/pˌasapˈoɾte/"
+        },
+        "meaning": {
+          "fa": "گذرنامه",
+          "en": "passport"
+        },
+        "example": {
+          "text": "Buenos días, ¿me muestra su pasaporte, por favor?",
+          "translation": {
+            "fa": "صبح بخیر؛ گذرنامه‌تان را نشان می‌دهید لطفاً؟",
+            "en": "Good morning; would you show me your passport, please?"
+          }
+        }
+      },
+      {
+        "id": "w007",
+        "text": "por",
+        "pronunciation": {
+          "faReading": "پُر",
+          "ipa": "/pˈoɾ/"
+        },
+        "meaning": {
+          "fa": "برای؛ به‌خاطر",
+          "en": "for; because of"
+        },
+        "example": {
+          "text": "Buenos días, ¿me muestra su pasaporte, por favor?",
+          "translation": {
+            "fa": "صبح بخیر؛ گذرنامه‌تان را نشان می‌دهید لطفاً؟",
+            "en": "Good morning; would you show me your passport, please?"
+          }
+        }
+      },
+      {
+        "id": "w008",
+        "text": "favor",
+        "pronunciation": {
+          "faReading": "فابُر",
+          "ipa": "/fabˈoɾ/"
+        },
+        "meaning": {
+          "fa": "لطف؛ در por favor: لطفاً",
+          "en": "favor; in por favor: please"
+        },
+        "example": {
+          "text": "Buenos días, ¿me muestra su pasaporte, por favor?",
+          "translation": {
+            "fa": "صبح بخیر؛ گذرنامه‌تان را نشان می‌دهید لطفاً؟",
+            "en": "Good morning; would you show me your passport, please?"
+          }
+        }
+      },
+      {
+        "id": "w009",
+        "text": "supuesto",
+        "pronunciation": {
+          "faReading": "سوپوِستُ",
+          "ipa": "/supwˈesto/"
+        },
+        "meaning": {
+          "fa": "فرض‌شده؛ یا در por supuesto: حتماً",
+          "en": "assumed; or in por supuesto: of course"
+        },
+        "example": {
+          "text": "Por supuesto, aquí lo tiene, y también mi tarjeta de embarque.",
+          "translation": {
+            "fa": "حتماً؛ بفرمایید، و کارت پروازم هم هست.",
+            "en": "Of course; here it is, and my boarding pass too."
+          }
+        }
+      },
+      {
+        "id": "w010",
+        "text": "aquí",
+        "pronunciation": {
+          "faReading": "اَکی",
+          "ipa": "/akˈi/"
+        },
+        "meaning": {
+          "fa": "اینجا",
+          "en": "here"
+        },
+        "example": {
+          "text": "Por supuesto, aquí lo tiene, y también mi tarjeta de embarque.",
+          "translation": {
+            "fa": "حتماً؛ بفرمایید، و کارت پروازم هم هست.",
+            "en": "Of course; here it is, and my boarding pass too."
+          }
+        }
+      },
+      {
+        "id": "w011",
+        "text": "lo",
+        "pronunciation": {
+          "faReading": "لُ",
+          "ipa": "/lˈo/"
+        },
+        "meaning": {
+          "fa": "آن را؛ گذرنامه را",
+          "en": "it; the passport"
+        },
+        "example": {
+          "text": "Por supuesto, aquí lo tiene, y también mi tarjeta de embarque.",
+          "translation": {
+            "fa": "حتماً؛ بفرمایید، و کارت پروازم هم هست.",
+            "en": "Of course; here it is, and my boarding pass too."
+          }
+        }
+      },
+      {
+        "id": "w012",
+        "text": "tiene",
+        "pronunciation": {
+          "faReading": "تیِنِ",
+          "ipa": "/tjˈene/"
+        },
+        "meaning": {
+          "fa": "دارید؛ دارد",
+          "en": "you have, formal; has"
+        },
+        "example": {
+          "text": "Por supuesto, aquí lo tiene, y también mi tarjeta de embarque.",
+          "translation": {
+            "fa": "حتماً؛ بفرمایید، و کارت پروازم هم هست.",
+            "en": "Of course; here it is, and my boarding pass too."
+          }
+        }
+      },
+      {
+        "id": "w013",
+        "text": "y",
+        "pronunciation": {
+          "faReading": "ای",
+          "ipa": "/ˈi/"
+        },
+        "meaning": {
+          "fa": "و",
+          "en": "and"
+        },
+        "example": {
+          "text": "Por supuesto, aquí lo tiene, y también mi tarjeta de embarque.",
+          "translation": {
+            "fa": "حتماً؛ بفرمایید، و کارت پروازم هم هست.",
+            "en": "Of course; here it is, and my boarding pass too."
+          }
+        }
+      },
+      {
+        "id": "w014",
+        "text": "también",
+        "pronunciation": {
+          "faReading": "تامبیِن",
+          "ipa": "/tambjˈen/"
+        },
+        "meaning": {
+          "fa": "هم؛ نیز",
+          "en": "also; too"
+        },
+        "example": {
+          "text": "Por supuesto, aquí lo tiene, y también mi tarjeta de embarque.",
+          "translation": {
+            "fa": "حتماً؛ بفرمایید، و کارت پروازم هم هست.",
+            "en": "Of course; here it is, and my boarding pass too."
+          }
+        }
+      },
+      {
+        "id": "w015",
+        "text": "mi",
+        "pronunciation": {
+          "faReading": "می",
+          "ipa": "/mˈi/"
+        },
+        "meaning": {
+          "fa": "من؛ ملکی",
+          "en": "my"
+        },
+        "example": {
+          "text": "Por supuesto, aquí lo tiene, y también mi tarjeta de embarque.",
+          "translation": {
+            "fa": "حتماً؛ بفرمایید، و کارت پروازم هم هست.",
+            "en": "Of course; here it is, and my boarding pass too."
+          }
+        }
+      },
+      {
+        "id": "w016",
+        "text": "tarjeta",
+        "pronunciation": {
+          "faReading": "تارخِتا",
+          "ipa": "/taɾxˈeta/"
+        },
+        "meaning": {
+          "fa": "کارت",
+          "en": "card"
+        },
+        "example": {
+          "text": "Por supuesto, aquí lo tiene, y también mi tarjeta de embarque.",
+          "translation": {
+            "fa": "حتماً؛ بفرمایید، و کارت پروازم هم هست.",
+            "en": "Of course; here it is, and my boarding pass too."
+          }
+        }
+      },
+      {
+        "id": "w017",
+        "text": "de",
+        "pronunciation": {
+          "faReading": "دِ",
+          "ipa": "/dˈe/"
+        },
+        "meaning": {
+          "fa": "از؛ متعلق به",
+          "en": "from; of"
+        },
+        "example": {
+          "text": "Por supuesto, aquí lo tiene, y también mi tarjeta de embarque.",
+          "translation": {
+            "fa": "حتماً؛ بفرمایید، و کارت پروازم هم هست.",
+            "en": "Of course; here it is, and my boarding pass too."
+          }
+        }
+      },
+      {
+        "id": "w018",
+        "text": "embarque",
+        "pronunciation": {
+          "faReading": "اِمبارکِ",
+          "ipa": "/embˈaɾke/"
+        },
+        "meaning": {
+          "fa": "سوارشدن؛ بخش boarding",
+          "en": "boarding"
+        },
+        "example": {
+          "text": "Por supuesto, aquí lo tiene, y también mi tarjeta de embarque.",
+          "translation": {
+            "fa": "حتماً؛ بفرمایید، و کارت پروازم هم هست.",
+            "en": "Of course; here it is, and my boarding pass too."
+          }
+        }
+      },
+      {
+        "id": "w019",
+        "text": "gracias",
+        "pronunciation": {
+          "faReading": "گراسیاس",
+          "ipa": "/ɡɾˈasjas/"
+        },
+        "meaning": {
+          "fa": "ممنون",
+          "en": "thanks"
+        },
+        "example": {
+          "text": "Gracias, comprobaré estos documentos, espere un momento, por favor.",
+          "translation": {
+            "fa": "ممنون؛ این مدارک را بررسی می‌کنم؛ لطفاً کمی صبر کنید.",
+            "en": "Thank you; I will check these documents; please wait a moment."
+          }
+        }
+      },
+      {
+        "id": "w020",
+        "text": "comprobaré",
+        "pronunciation": {
+          "faReading": "کُمپرُبارِ",
+          "ipa": "/kˌompɾobaɾˈe/"
+        },
+        "meaning": {
+          "fa": "بررسی خواهم کرد",
+          "en": "I will check"
+        },
+        "example": {
+          "text": "Gracias, comprobaré estos documentos, espere un momento, por favor.",
+          "translation": {
+            "fa": "ممنون؛ این مدارک را بررسی می‌کنم؛ لطفاً کمی صبر کنید.",
+            "en": "Thank you; I will check these documents; please wait a moment."
+          }
+        }
+      },
+      {
+        "id": "w021",
+        "text": "estos",
+        "pronunciation": {
+          "faReading": "اِستُس",
+          "ipa": "/ˈestos/"
+        },
+        "meaning": {
+          "fa": "این؛ مذکر جمع",
+          "en": "these; masculine plural"
+        },
+        "example": {
+          "text": "Gracias, comprobaré estos documentos, espere un momento, por favor.",
+          "translation": {
+            "fa": "ممنون؛ این مدارک را بررسی می‌کنم؛ لطفاً کمی صبر کنید.",
+            "en": "Thank you; I will check these documents; please wait a moment."
+          }
+        }
+      },
+      {
+        "id": "w022",
+        "text": "documentos",
+        "pronunciation": {
+          "faReading": "دُکومِنتُس",
+          "ipa": "/dˌokumˈentos/"
+        },
+        "meaning": {
+          "fa": "مدارک",
+          "en": "documents"
+        },
+        "example": {
+          "text": "Gracias, comprobaré estos documentos, espere un momento, por favor.",
+          "translation": {
+            "fa": "ممنون؛ این مدارک را بررسی می‌کنم؛ لطفاً کمی صبر کنید.",
+            "en": "Thank you; I will check these documents; please wait a moment."
+          }
+        }
+      },
+      {
+        "id": "w023",
+        "text": "espere",
+        "pronunciation": {
+          "faReading": "اِسپِرِ",
+          "ipa": "/espˈeɾe/"
+        },
+        "meaning": {
+          "fa": "منتظر بمانید؛ امر رسمی",
+          "en": "wait; formal command"
+        },
+        "example": {
+          "text": "Gracias, comprobaré estos documentos, espere un momento, por favor.",
+          "translation": {
+            "fa": "ممنون؛ این مدارک را بررسی می‌کنم؛ لطفاً کمی صبر کنید.",
+            "en": "Thank you; I will check these documents; please wait a moment."
+          }
+        }
+      },
+      {
+        "id": "w024",
+        "text": "un",
+        "pronunciation": {
+          "faReading": "اون",
+          "ipa": "/ˈun/"
+        },
+        "meaning": {
+          "fa": "یک، مذکر",
+          "en": "a; one, masculine"
+        },
+        "example": {
+          "text": "Gracias, comprobaré estos documentos, espere un momento, por favor.",
+          "translation": {
+            "fa": "ممنون؛ این مدارک را بررسی می‌کنم؛ لطفاً کمی صبر کنید.",
+            "en": "Thank you; I will check these documents; please wait a moment."
+          }
+        }
+      },
+      {
+        "id": "w025",
+        "text": "momento",
+        "pronunciation": {
+          "faReading": "مُمِنتُ",
+          "ipa": "/momˈento/"
+        },
+        "meaning": {
+          "fa": "لحظه",
+          "en": "moment"
+        },
+        "example": {
+          "text": "Gracias, comprobaré estos documentos, espere un momento, por favor.",
+          "translation": {
+            "fa": "ممنون؛ این مدارک را بررسی می‌کنم؛ لطفاً کمی صبر کنید.",
+            "en": "Thank you; I will check these documents; please wait a moment."
+          }
+        }
+      },
+      {
+        "id": "w026",
+        "text": "necesita",
+        "pronunciation": {
+          "faReading": "نِسِسیتا",
+          "ipa": "/nˌesesˈita/"
+        },
+        "meaning": {
+          "fa": "نیاز دارد",
+          "en": "needs"
+        },
+        "example": {
+          "text": "¿Necesita algo más? Según el horario, mi vuelo sale en una hora.",
+          "translation": {
+            "fa": "چیز دیگری لازم دارید؟ طبق جدول پروازم یک ساعت دیگر حرکت می‌کند.",
+            "en": "Do you need anything else? According to the timetable, my flight leaves in an hour."
+          }
+        }
+      },
+      {
+        "id": "w027",
+        "text": "algo",
+        "pronunciation": {
+          "faReading": "اَلگُ",
+          "ipa": "/ˈalɡo/"
+        },
+        "meaning": {
+          "fa": "چیزی",
+          "en": "something"
+        },
+        "example": {
+          "text": "¿Necesita algo más? Según el horario, mi vuelo sale en una hora.",
+          "translation": {
+            "fa": "چیز دیگری لازم دارید؟ طبق جدول پروازم یک ساعت دیگر حرکت می‌کند.",
+            "en": "Do you need anything else? According to the timetable, my flight leaves in an hour."
+          }
+        }
+      },
+      {
+        "id": "w028",
+        "text": "más",
+        "pronunciation": {
+          "faReading": "ماس",
+          "ipa": "/mˈas/"
+        },
+        "meaning": {
+          "fa": "بیشتر",
+          "en": "more"
+        },
+        "example": {
+          "text": "¿Necesita algo más? Según el horario, mi vuelo sale en una hora.",
+          "translation": {
+            "fa": "چیز دیگری لازم دارید؟ طبق جدول پروازم یک ساعت دیگر حرکت می‌کند.",
+            "en": "Do you need anything else? According to the timetable, my flight leaves in an hour."
+          }
+        }
+      },
+      {
+        "id": "w029",
+        "text": "según",
+        "pronunciation": {
+          "faReading": "سِگون",
+          "ipa": "/seɡˈun/"
+        },
+        "meaning": {
+          "fa": "مطابق با",
+          "en": "according to"
+        },
+        "example": {
+          "text": "¿Necesita algo más? Según el horario, mi vuelo sale en una hora.",
+          "translation": {
+            "fa": "چیز دیگری لازم دارید؟ طبق جدول پروازم یک ساعت دیگر حرکت می‌کند.",
+            "en": "Do you need anything else? According to the timetable, my flight leaves in an hour."
+          }
+        }
+      },
+      {
+        "id": "w030",
+        "text": "el",
+        "pronunciation": {
+          "faReading": "اِل",
+          "ipa": "/ˈel/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مذکر مفرد",
+          "en": "the, masculine singular"
+        },
+        "example": {
+          "text": "¿Necesita algo más? Según el horario, mi vuelo sale en una hora.",
+          "translation": {
+            "fa": "چیز دیگری لازم دارید؟ طبق جدول پروازم یک ساعت دیگر حرکت می‌کند.",
+            "en": "Do you need anything else? According to the timetable, my flight leaves in an hour."
+          }
+        }
+      },
+      {
+        "id": "w031",
+        "text": "horario",
+        "pronunciation": {
+          "faReading": "اُراریُ",
+          "ipa": "/oɾˈaɾjo/"
+        },
+        "meaning": {
+          "fa": "برنامهٔ زمانی",
+          "en": "schedule"
+        },
+        "example": {
+          "text": "¿Necesita algo más? Según el horario, mi vuelo sale en una hora.",
+          "translation": {
+            "fa": "چیز دیگری لازم دارید؟ طبق جدول پروازم یک ساعت دیگر حرکت می‌کند.",
+            "en": "Do you need anything else? According to the timetable, my flight leaves in an hour."
+          }
+        }
+      },
+      {
+        "id": "w032",
+        "text": "vuelo",
+        "pronunciation": {
+          "faReading": "بوِلُ",
+          "ipa": "/bwˈelo/"
+        },
+        "meaning": {
+          "fa": "پرواز",
+          "en": "flight"
+        },
+        "example": {
+          "text": "¿Necesita algo más? Según el horario, mi vuelo sale en una hora.",
+          "translation": {
+            "fa": "چیز دیگری لازم دارید؟ طبق جدول پروازم یک ساعت دیگر حرکت می‌کند.",
+            "en": "Do you need anything else? According to the timetable, my flight leaves in an hour."
+          }
+        }
+      },
+      {
+        "id": "w033",
+        "text": "sale",
+        "pronunciation": {
+          "faReading": "سالِ",
+          "ipa": "/sˈale/"
+        },
+        "meaning": {
+          "fa": "حرکت می‌کند؛ پرواز",
+          "en": "departs; of a flight"
+        },
+        "example": {
+          "text": "¿Necesita algo más? Según el horario, mi vuelo sale en una hora.",
+          "translation": {
+            "fa": "چیز دیگری لازم دارید؟ طبق جدول پروازم یک ساعت دیگر حرکت می‌کند.",
+            "en": "Do you need anything else? According to the timetable, my flight leaves in an hour."
+          }
+        }
+      },
+      {
+        "id": "w034",
+        "text": "en",
+        "pronunciation": {
+          "faReading": "اِن",
+          "ipa": "/ˈen/"
+        },
+        "meaning": {
+          "fa": "در",
+          "en": "in"
+        },
+        "example": {
+          "text": "¿Necesita algo más? Según el horario, mi vuelo sale en una hora.",
+          "translation": {
+            "fa": "چیز دیگری لازم دارید؟ طبق جدول پروازم یک ساعت دیگر حرکت می‌کند.",
+            "en": "Do you need anything else? According to the timetable, my flight leaves in an hour."
+          }
+        }
+      },
+      {
+        "id": "w035",
+        "text": "una",
+        "pronunciation": {
+          "faReading": "اونا",
+          "ipa": "/ˈuna/"
+        },
+        "meaning": {
+          "fa": "یک، مؤنث",
+          "en": "a; one, feminine"
+        },
+        "example": {
+          "text": "¿Necesita algo más? Según el horario, mi vuelo sale en una hora.",
+          "translation": {
+            "fa": "چیز دیگری لازم دارید؟ طبق جدول پروازم یک ساعت دیگر حرکت می‌کند.",
+            "en": "Do you need anything else? According to the timetable, my flight leaves in an hour."
+          }
+        }
+      },
+      {
+        "id": "w036",
+        "text": "hora",
+        "pronunciation": {
+          "faReading": "اُرا",
+          "ipa": "/ˈoɾa/"
+        },
+        "meaning": {
+          "fa": "ساعت؛ زمان",
+          "en": "time; hour"
+        },
+        "example": {
+          "text": "¿Necesita algo más? Según el horario, mi vuelo sale en una hora.",
+          "translation": {
+            "fa": "چیز دیگری لازم دارید؟ طبق جدول پروازم یک ساعت دیگر حرکت می‌کند.",
+            "en": "Do you need anything else? According to the timetable, my flight leaves in an hour."
+          }
+        }
+      },
+      {
+        "id": "w037",
+        "text": "esta",
+        "pronunciation": {
+          "faReading": "اِستا",
+          "ipa": "/ˈesta/"
+        },
+        "meaning": {
+          "fa": "این، مؤنث",
+          "en": "this, feminine"
+        },
+        "example": {
+          "text": "Esta comprobación está terminada y puede continuar hacia la puerta; siga también las indicaciones de los demás controles.",
+          "translation": {
+            "fa": "این بررسی تمام شده و می‌توانید به سمت گیت ادامه دهید؛ دستور کنترل‌های دیگر را هم دنبال کنید.",
+            "en": "This check is complete and you may continue toward the gate; follow instructions at other checks too."
+          }
+        }
+      },
+      {
+        "id": "w038",
+        "text": "comprobación",
+        "pronunciation": {
+          "faReading": "کُمپرُباسیُن",
+          "ipa": "/kˌompɾobasjˈon/"
+        },
+        "meaning": {
+          "fa": "بررسی",
+          "en": "check"
+        },
+        "example": {
+          "text": "Esta comprobación está terminada y puede continuar hacia la puerta; siga también las indicaciones de los demás controles.",
+          "translation": {
+            "fa": "این بررسی تمام شده و می‌توانید به سمت گیت ادامه دهید؛ دستور کنترل‌های دیگر را هم دنبال کنید.",
+            "en": "This check is complete and you may continue toward the gate; follow instructions at other checks too."
+          }
+        }
+      },
+      {
+        "id": "w039",
+        "text": "está",
+        "pronunciation": {
+          "faReading": "اِستا",
+          "ipa": "/estˈa/"
+        },
+        "meaning": {
+          "fa": "هست؛ قرار دارد",
+          "en": "is; is located"
+        },
+        "example": {
+          "text": "Esta comprobación está terminada y puede continuar hacia la puerta; siga también las indicaciones de los demás controles.",
+          "translation": {
+            "fa": "این بررسی تمام شده و می‌توانید به سمت گیت ادامه دهید؛ دستور کنترل‌های دیگر را هم دنبال کنید.",
+            "en": "This check is complete and you may continue toward the gate; follow instructions at other checks too."
+          }
+        }
+      },
+      {
+        "id": "w040",
+        "text": "terminada",
+        "pronunciation": {
+          "faReading": "تِرمینادا",
+          "ipa": "/tˌeɾminˈada/"
+        },
+        "meaning": {
+          "fa": "تمام‌شده؛ مؤنث",
+          "en": "complete; feminine"
+        },
+        "example": {
+          "text": "Esta comprobación está terminada y puede continuar hacia la puerta; siga también las indicaciones de los demás controles.",
+          "translation": {
+            "fa": "این بررسی تمام شده و می‌توانید به سمت گیت ادامه دهید؛ دستور کنترل‌های دیگر را هم دنبال کنید.",
+            "en": "This check is complete and you may continue toward the gate; follow instructions at other checks too."
+          }
+        }
+      },
+      {
+        "id": "w041",
+        "text": "puede",
+        "pronunciation": {
+          "faReading": "پوِدِ",
+          "ipa": "/pwˈede/"
+        },
+        "meaning": {
+          "fa": "می‌توانید؛ می‌تواند",
+          "en": "can, formal you; can"
+        },
+        "example": {
+          "text": "Esta comprobación está terminada y puede continuar hacia la puerta; siga también las indicaciones de los demás controles.",
+          "translation": {
+            "fa": "این بررسی تمام شده و می‌توانید به سمت گیت ادامه دهید؛ دستور کنترل‌های دیگر را هم دنبال کنید.",
+            "en": "This check is complete and you may continue toward the gate; follow instructions at other checks too."
+          }
+        }
+      },
+      {
+        "id": "w042",
+        "text": "continuar",
+        "pronunciation": {
+          "faReading": "کُنتینوار",
+          "ipa": "/kˌontinwˈaɾ/"
+        },
+        "meaning": {
+          "fa": "ادامه‌دادن",
+          "en": "to continue"
+        },
+        "example": {
+          "text": "Esta comprobación está terminada y puede continuar hacia la puerta; siga también las indicaciones de los demás controles.",
+          "translation": {
+            "fa": "این بررسی تمام شده و می‌توانید به سمت گیت ادامه دهید؛ دستور کنترل‌های دیگر را هم دنبال کنید.",
+            "en": "This check is complete and you may continue toward the gate; follow instructions at other checks too."
+          }
+        }
+      },
+      {
+        "id": "w043",
+        "text": "hacia",
+        "pronunciation": {
+          "faReading": "اَسیا",
+          "ipa": "/ˈasja/"
+        },
+        "meaning": {
+          "fa": "به‌سوی",
+          "en": "toward"
+        },
+        "example": {
+          "text": "Esta comprobación está terminada y puede continuar hacia la puerta; siga también las indicaciones de los demás controles.",
+          "translation": {
+            "fa": "این بررسی تمام شده و می‌توانید به سمت گیت ادامه دهید؛ دستور کنترل‌های دیگر را هم دنبال کنید.",
+            "en": "This check is complete and you may continue toward the gate; follow instructions at other checks too."
+          }
+        }
+      },
+      {
+        "id": "w044",
+        "text": "la",
+        "pronunciation": {
+          "faReading": "لا",
+          "ipa": "/lˈa/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مؤنث مفرد",
+          "en": "the, feminine singular"
+        },
+        "example": {
+          "text": "Esta comprobación está terminada y puede continuar hacia la puerta; siga también las indicaciones de los demás controles.",
+          "translation": {
+            "fa": "این بررسی تمام شده و می‌توانید به سمت گیت ادامه دهید؛ دستور کنترل‌های دیگر را هم دنبال کنید.",
+            "en": "This check is complete and you may continue toward the gate; follow instructions at other checks too."
+          }
+        }
+      },
+      {
+        "id": "w045",
+        "text": "puerta",
+        "pronunciation": {
+          "faReading": "پوِرتا",
+          "ipa": "/pwˈeɾta/"
+        },
+        "meaning": {
+          "fa": "گیت پرواز",
+          "en": "gate"
+        },
+        "example": {
+          "text": "Esta comprobación está terminada y puede continuar hacia la puerta; siga también las indicaciones de los demás controles.",
+          "translation": {
+            "fa": "این بررسی تمام شده و می‌توانید به سمت گیت ادامه دهید؛ دستور کنترل‌های دیگر را هم دنبال کنید.",
+            "en": "This check is complete and you may continue toward the gate; follow instructions at other checks too."
+          }
+        }
+      },
+      {
+        "id": "w046",
+        "text": "siga",
+        "pronunciation": {
+          "faReading": "سیگا",
+          "ipa": "/sˈiɡa/"
+        },
+        "meaning": {
+          "fa": "رعایت کنید؛ امر رسمی seguir",
+          "en": "follow; formal command"
+        },
+        "example": {
+          "text": "Esta comprobación está terminada y puede continuar hacia la puerta; siga también las indicaciones de los demás controles.",
+          "translation": {
+            "fa": "این بررسی تمام شده و می‌توانید به سمت گیت ادامه دهید؛ دستور کنترل‌های دیگر را هم دنبال کنید.",
+            "en": "This check is complete and you may continue toward the gate; follow instructions at other checks too."
+          }
+        }
+      },
+      {
+        "id": "w047",
+        "text": "las",
+        "pronunciation": {
+          "faReading": "لاس",
+          "ipa": "/lˈas/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مؤنث جمع",
+          "en": "the, feminine plural"
+        },
+        "example": {
+          "text": "Esta comprobación está terminada y puede continuar hacia la puerta; siga también las indicaciones de los demás controles.",
+          "translation": {
+            "fa": "این بررسی تمام شده و می‌توانید به سمت گیت ادامه دهید؛ دستور کنترل‌های دیگر را هم دنبال کنید.",
+            "en": "This check is complete and you may continue toward the gate; follow instructions at other checks too."
+          }
+        }
+      },
+      {
+        "id": "w048",
+        "text": "indicaciones",
+        "pronunciation": {
+          "faReading": "ایندیکاسیُنِس",
+          "ipa": "/ˌindikasjˈones/"
+        },
+        "meaning": {
+          "fa": "دستورها",
+          "en": "instructions"
+        },
+        "example": {
+          "text": "Esta comprobación está terminada y puede continuar hacia la puerta; siga también las indicaciones de los demás controles.",
+          "translation": {
+            "fa": "این بررسی تمام شده و می‌توانید به سمت گیت ادامه دهید؛ دستور کنترل‌های دیگر را هم دنبال کنید.",
+            "en": "This check is complete and you may continue toward the gate; follow instructions at other checks too."
+          }
+        }
+      },
+      {
+        "id": "w049",
+        "text": "los",
+        "pronunciation": {
+          "faReading": "لُس",
+          "ipa": "/lˈos/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف مذکر جمع",
+          "en": "the; masculine plural"
+        },
+        "example": {
+          "text": "Esta comprobación está terminada y puede continuar hacia la puerta; siga también las indicaciones de los demás controles.",
+          "translation": {
+            "fa": "این بررسی تمام شده و می‌توانید به سمت گیت ادامه دهید؛ دستور کنترل‌های دیگر را هم دنبال کنید.",
+            "en": "This check is complete and you may continue toward the gate; follow instructions at other checks too."
+          }
+        }
+      },
+      {
+        "id": "w050",
+        "text": "demás",
+        "pronunciation": {
+          "faReading": "دِماس",
+          "ipa": "/demˈas/"
+        },
+        "meaning": {
+          "fa": "دیگران؛ باقی",
+          "en": "others"
+        },
+        "example": {
+          "text": "Esta comprobación está terminada y puede continuar hacia la puerta; siga también las indicaciones de los demás controles.",
+          "translation": {
+            "fa": "این بررسی تمام شده و می‌توانید به سمت گیت ادامه دهید؛ دستور کنترل‌های دیگر را هم دنبال کنید.",
+            "en": "This check is complete and you may continue toward the gate; follow instructions at other checks too."
+          }
+        }
+      },
+      {
+        "id": "w051",
+        "text": "controles",
+        "pronunciation": {
+          "faReading": "کُنترُلِس",
+          "ipa": "/kontɾˈoles/"
+        },
+        "meaning": {
+          "fa": "کنترل‌ها",
+          "en": "checks; checkpoints"
+        },
+        "example": {
+          "text": "Esta comprobación está terminada y puede continuar hacia la puerta; siga también las indicaciones de los demás controles.",
+          "translation": {
+            "fa": "این بررسی تمام شده و می‌توانید به سمت گیت ادامه دهید؛ دستور کنترل‌های دیگر را هم دنبال کنید.",
+            "en": "This check is complete and you may continue toward the gate; follow instructions at other checks too."
+          }
+        }
+      },
+      {
+        "id": "w052",
+        "text": "qué",
+        "pronunciation": {
+          "faReading": "کِ",
+          "ipa": "/kˈe/"
+        },
+        "meaning": {
+          "fa": "چه",
+          "en": "what"
+        },
+        "example": {
+          "text": "Gracias, ¿qué puerta indica ahora el panel para mi vuelo?",
+          "translation": {
+            "fa": "ممنون؛ تابلو اکنون کدام گیت را برای پروازم نشان می‌دهد؟",
+            "en": "Thank you; which gate does the board currently show for my flight?"
+          }
+        }
+      },
+      {
+        "id": "w053",
+        "text": "indica",
+        "pronunciation": {
+          "faReading": "ایندیکا",
+          "ipa": "/indˈika/"
+        },
+        "meaning": {
+          "fa": "نشان می‌دهد",
+          "en": "indicates"
+        },
+        "example": {
+          "text": "Gracias, ¿qué puerta indica ahora el panel para mi vuelo?",
+          "translation": {
+            "fa": "ممنون؛ تابلو اکنون کدام گیت را برای پروازم نشان می‌دهد؟",
+            "en": "Thank you; which gate does the board currently show for my flight?"
+          }
+        }
+      },
+      {
+        "id": "w054",
+        "text": "ahora",
+        "pronunciation": {
+          "faReading": "اَُرا",
+          "ipa": "/aˈoɾa/"
+        },
+        "meaning": {
+          "fa": "اکنون",
+          "en": "now"
+        },
+        "example": {
+          "text": "Gracias, ¿qué puerta indica ahora el panel para mi vuelo?",
+          "translation": {
+            "fa": "ممنون؛ تابلو اکنون کدام گیت را برای پروازم نشان می‌دهد؟",
+            "en": "Thank you; which gate does the board currently show for my flight?"
+          }
+        }
+      },
+      {
+        "id": "w055",
+        "text": "panel",
+        "pronunciation": {
+          "faReading": "پانِل",
+          "ipa": "/panˈel/"
+        },
+        "meaning": {
+          "fa": "تابلوی اطلاعات",
+          "en": "information board"
+        },
+        "example": {
+          "text": "Gracias, ¿qué puerta indica ahora el panel para mi vuelo?",
+          "translation": {
+            "fa": "ممنون؛ تابلو اکنون کدام گیت را برای پروازم نشان می‌دهد؟",
+            "en": "Thank you; which gate does the board currently show for my flight?"
+          }
+        }
+      },
+      {
+        "id": "w056",
+        "text": "para",
+        "pronunciation": {
+          "faReading": "پارا",
+          "ipa": "/pˈaɾa/"
+        },
+        "meaning": {
+          "fa": "برای",
+          "en": "for; in order to"
+        },
+        "example": {
+          "text": "Gracias, ¿qué puerta indica ahora el panel para mi vuelo?",
+          "translation": {
+            "fa": "ممنون؛ تابلو اکنون کدام گیت را برای پروازم نشان می‌دهد؟",
+            "en": "Thank you; which gate does the board currently show for my flight?"
+          }
+        }
+      },
+      {
+        "id": "w057",
+        "text": "la",
+        "pronunciation": {
+          "faReading": "لا",
+          "ipa": "/lˈa/"
+        },
+        "meaning": {
+          "fa": "حرف تعریف جانشین puerta",
+          "en": "the one; stands for puerta"
+        },
+        "example": {
+          "text": "Indica la catorce, en el segundo piso; siga las señales y vuelva a comprobar el panel por si cambia.",
+          "translation": {
+            "fa": "چهارده در طبقهٔ دوم را نشان می‌دهد؛ تابلوها را دنبال و در صورت تغییر دوباره نمایشگر را بررسی کنید.",
+            "en": "It shows fourteen on the second floor; follow the signs and check the board again in case it changes."
+          }
+        }
+      },
+      {
+        "id": "w058",
+        "text": "catorce",
+        "pronunciation": {
+          "faReading": "کاتُرسِ",
+          "ipa": "/katˈoɾse/"
+        },
+        "meaning": {
+          "fa": "چهارده",
+          "en": "fourteen"
+        },
+        "example": {
+          "text": "Indica la catorce, en el segundo piso; siga las señales y vuelva a comprobar el panel por si cambia.",
+          "translation": {
+            "fa": "چهارده در طبقهٔ دوم را نشان می‌دهد؛ تابلوها را دنبال و در صورت تغییر دوباره نمایشگر را بررسی کنید.",
+            "en": "It shows fourteen on the second floor; follow the signs and check the board again in case it changes."
+          }
+        }
+      },
+      {
+        "id": "w059",
+        "text": "segundo",
+        "pronunciation": {
+          "faReading": "سِگوندُ",
+          "ipa": "/seɡˈundo/"
+        },
+        "meaning": {
+          "fa": "دوم",
+          "en": "second"
+        },
+        "example": {
+          "text": "Indica la catorce, en el segundo piso; siga las señales y vuelva a comprobar el panel por si cambia.",
+          "translation": {
+            "fa": "چهارده در طبقهٔ دوم را نشان می‌دهد؛ تابلوها را دنبال و در صورت تغییر دوباره نمایشگر را بررسی کنید.",
+            "en": "It shows fourteen on the second floor; follow the signs and check the board again in case it changes."
+          }
+        }
+      },
+      {
+        "id": "w060",
+        "text": "piso",
+        "pronunciation": {
+          "faReading": "پیسُ",
+          "ipa": "/pˈiso/"
+        },
+        "meaning": {
+          "fa": "طبقه",
+          "en": "floor"
+        },
+        "example": {
+          "text": "Indica la catorce, en el segundo piso; siga las señales y vuelva a comprobar el panel por si cambia.",
+          "translation": {
+            "fa": "چهارده در طبقهٔ دوم را نشان می‌دهد؛ تابلوها را دنبال و در صورت تغییر دوباره نمایشگر را بررسی کنید.",
+            "en": "It shows fourteen on the second floor; follow the signs and check the board again in case it changes."
+          }
+        }
+      },
+      {
+        "id": "w061",
+        "text": "señales",
+        "pronunciation": {
+          "faReading": "سِنیالِس",
+          "ipa": "/seɲˈales/"
+        },
+        "meaning": {
+          "fa": "نشانه‌ها",
+          "en": "signs"
+        },
+        "example": {
+          "text": "Indica la catorce, en el segundo piso; siga las señales y vuelva a comprobar el panel por si cambia.",
+          "translation": {
+            "fa": "چهارده در طبقهٔ دوم را نشان می‌دهد؛ تابلوها را دنبال و در صورت تغییر دوباره نمایشگر را بررسی کنید.",
+            "en": "It shows fourteen on the second floor; follow the signs and check the board again in case it changes."
+          }
+        }
+      },
+      {
+        "id": "w062",
+        "text": "vuelva",
+        "pronunciation": {
+          "faReading": "بوِلبا",
+          "ipa": "/bwˈelba/"
+        },
+        "meaning": {
+          "fa": "دوباره انجام دهید؛ امر رسمی در vuelva a",
+          "en": "do again; formal command in vuelva a"
+        },
+        "example": {
+          "text": "Indica la catorce, en el segundo piso; siga las señales y vuelva a comprobar el panel por si cambia.",
+          "translation": {
+            "fa": "چهارده در طبقهٔ دوم را نشان می‌دهد؛ تابلوها را دنبال و در صورت تغییر دوباره نمایشگر را بررسی کنید.",
+            "en": "It shows fourteen on the second floor; follow the signs and check the board again in case it changes."
+          }
+        }
+      },
+      {
+        "id": "w063",
+        "text": "a",
+        "pronunciation": {
+          "faReading": "اَ",
+          "ipa": "/ˈa/"
+        },
+        "meaning": {
+          "fa": "به؛ نشانگر مفعول شخصی",
+          "en": "to; personal-object marker"
+        },
+        "example": {
+          "text": "Indica la catorce, en el segundo piso; siga las señales y vuelva a comprobar el panel por si cambia.",
+          "translation": {
+            "fa": "چهارده در طبقهٔ دوم را نشان می‌دهد؛ تابلوها را دنبال و در صورت تغییر دوباره نمایشگر را بررسی کنید.",
+            "en": "It shows fourteen on the second floor; follow the signs and check the board again in case it changes."
+          }
+        }
+      },
+      {
+        "id": "w064",
+        "text": "comprobar",
+        "pronunciation": {
+          "faReading": "کُمپرُبار",
+          "ipa": "/kˌompɾobˈaɾ/"
+        },
+        "meaning": {
+          "fa": "بررسی‌کردن",
+          "en": "to check"
+        },
+        "example": {
+          "text": "Indica la catorce, en el segundo piso; siga las señales y vuelva a comprobar el panel por si cambia.",
+          "translation": {
+            "fa": "چهارده در طبقهٔ دوم را نشان می‌دهد؛ تابلوها را دنبال و در صورت تغییر دوباره نمایشگر را بررسی کنید.",
+            "en": "It shows fourteen on the second floor; follow the signs and check the board again in case it changes."
+          }
+        }
+      },
+      {
+        "id": "w065",
+        "text": "si",
+        "pronunciation": {
+          "faReading": "سی",
+          "ipa": "/sˈi/"
+        },
+        "meaning": {
+          "fa": "اگر",
+          "en": "if"
+        },
+        "example": {
+          "text": "Indica la catorce, en el segundo piso; siga las señales y vuelva a comprobar el panel por si cambia.",
+          "translation": {
+            "fa": "چهارده در طبقهٔ دوم را نشان می‌دهد؛ تابلوها را دنبال و در صورت تغییر دوباره نمایشگر را بررسی کنید.",
+            "en": "It shows fourteen on the second floor; follow the signs and check the board again in case it changes."
+          }
+        }
+      },
+      {
+        "id": "w066",
+        "text": "cambia",
+        "pronunciation": {
+          "faReading": "کامبیا",
+          "ipa": "/kˈambja/"
+        },
+        "meaning": {
+          "fa": "تغییر می‌کند؛ یا می‌دهید",
+          "en": "changes; or you change"
+        },
+        "example": {
+          "text": "Indica la catorce, en el segundo piso; siga las señales y vuelva a comprobar el panel por si cambia.",
+          "translation": {
+            "fa": "چهارده در طبقهٔ دوم را نشان می‌دهد؛ تابلوها را دنبال و در صورت تغییر دوباره نمایشگر را بررسی کنید.",
+            "en": "It shows fourteen on the second floor; follow the signs and check the board again in case it changes."
+          }
+        }
+      },
+      {
+        "id": "w067",
+        "text": "entiendo",
+        "pronunciation": {
+          "faReading": "اِنتیِندُ",
+          "ipa": "/entjˈendo/"
+        },
+        "meaning": {
+          "fa": "می‌فهمم",
+          "en": "I understand"
+        },
+        "example": {
+          "text": "Entiendo, todavía no he llegado a la puerta ni he embarcado; comprobaré las indicaciones.",
+          "translation": {
+            "fa": "می‌فهمم؛ هنوز به گیت نرسیده‌ام یا سوار نشده‌ام؛ راهنماها را بررسی می‌کنم.",
+            "en": "I understand; I have not reached the gate or boarded yet; I will check the instructions."
+          }
+        }
+      },
+      {
+        "id": "w068",
+        "text": "todavía",
+        "pronunciation": {
+          "faReading": "تُدابیا",
+          "ipa": "/tˌodabˈia/"
+        },
+        "meaning": {
+          "fa": "هنوز",
+          "en": "yet; still"
+        },
+        "example": {
+          "text": "Entiendo, todavía no he llegado a la puerta ni he embarcado; comprobaré las indicaciones.",
+          "translation": {
+            "fa": "می‌فهمم؛ هنوز به گیت نرسیده‌ام یا سوار نشده‌ام؛ راهنماها را بررسی می‌کنم.",
+            "en": "I understand; I have not reached the gate or boarded yet; I will check the instructions."
+          }
+        }
+      },
+      {
+        "id": "w069",
+        "text": "no",
+        "pronunciation": {
+          "faReading": "نُ",
+          "ipa": "/nˈo/"
+        },
+        "meaning": {
+          "fa": "نه؛ منفی‌ساز",
+          "en": "no; not"
+        },
+        "example": {
+          "text": "Entiendo, todavía no he llegado a la puerta ni he embarcado; comprobaré las indicaciones.",
+          "translation": {
+            "fa": "می‌فهمم؛ هنوز به گیت نرسیده‌ام یا سوار نشده‌ام؛ راهنماها را بررسی می‌کنم.",
+            "en": "I understand; I have not reached the gate or boarded yet; I will check the instructions."
+          }
+        }
+      },
+      {
+        "id": "w070",
+        "text": "he",
+        "pronunciation": {
+          "faReading": "اِ",
+          "ipa": "/ˈe/"
+        },
+        "meaning": {
+          "fa": "فعل کمکی گذشتهٔ نقلی، اول‌شخص مفرد",
+          "en": "have; first-person singular perfect auxiliary"
+        },
+        "example": {
+          "text": "Entiendo, todavía no he llegado a la puerta ni he embarcado; comprobaré las indicaciones.",
+          "translation": {
+            "fa": "می‌فهمم؛ هنوز به گیت نرسیده‌ام یا سوار نشده‌ام؛ راهنماها را بررسی می‌کنم.",
+            "en": "I understand; I have not reached the gate or boarded yet; I will check the instructions."
+          }
+        }
+      },
+      {
+        "id": "w071",
+        "text": "llegado",
+        "pronunciation": {
+          "faReading": "یِگادُ",
+          "ipa": "/ʝeɡˈado/"
+        },
+        "meaning": {
+          "fa": "رسیده",
+          "en": "arrived; participle"
+        },
+        "example": {
+          "text": "Entiendo, todavía no he llegado a la puerta ni he embarcado; comprobaré las indicaciones.",
+          "translation": {
+            "fa": "می‌فهمم؛ هنوز به گیت نرسیده‌ام یا سوار نشده‌ام؛ راهنماها را بررسی می‌کنم.",
+            "en": "I understand; I have not reached the gate or boarded yet; I will check the instructions."
+          }
+        }
+      },
+      {
+        "id": "w072",
+        "text": "ni",
+        "pronunciation": {
+          "faReading": "نی",
+          "ipa": "/nˈi/"
+        },
+        "meaning": {
+          "fa": "نه؛ در ni: و نه",
+          "en": "nor"
+        },
+        "example": {
+          "text": "Entiendo, todavía no he llegado a la puerta ni he embarcado; comprobaré las indicaciones.",
+          "translation": {
+            "fa": "می‌فهمم؛ هنوز به گیت نرسیده‌ام یا سوار نشده‌ام؛ راهنماها را بررسی می‌کنم.",
+            "en": "I understand; I have not reached the gate or boarded yet; I will check the instructions."
+          }
+        }
+      },
+      {
+        "id": "w073",
+        "text": "embarcado",
+        "pronunciation": {
+          "faReading": "اِمبارکادُ",
+          "ipa": "/ˌembaɾkˈado/"
+        },
+        "meaning": {
+          "fa": "سوارشده",
+          "en": "boarded"
+        },
+        "example": {
+          "text": "Entiendo, todavía no he llegado a la puerta ni he embarcado; comprobaré las indicaciones.",
+          "translation": {
+            "fa": "می‌فهمم؛ هنوز به گیت نرسیده‌ام یا سوار نشده‌ام؛ راهنماها را بررسی می‌کنم.",
+            "en": "I understand; I have not reached the gate or boarded yet; I will check the instructions."
+          }
+        }
+      },
+      {
+        "id": "w074",
+        "text": "acuerdo",
+        "pronunciation": {
+          "faReading": "اَکوِردُ",
+          "ipa": "/akwˈeɾdo/"
+        },
+        "meaning": {
+          "fa": "توافق؛ در de acuerdo: موافق",
+          "en": "agreement; in de acuerdo: in agreement"
+        },
+        "example": {
+          "text": "De acuerdo, que tenga un buen vuelo; esta comprobación no sustituye los demás requisitos del viaje.",
+          "translation": {
+            "fa": "حتماً؛ پرواز خوبی داشته باشید؛ این بررسی جای سایر شرایط سفر را نمی‌گیرد.",
+            "en": "Of course; have a good flight; this check does not replace other travel requirements."
+          }
+        }
+      },
+      {
+        "id": "w075",
+        "text": "que",
+        "pronunciation": {
+          "faReading": "کِ",
+          "ipa": "/kˈe/"
+        },
+        "meaning": {
+          "fa": "که؛ پیوند یا ضمیر موصولی",
+          "en": "that; conjunction or relative pronoun"
+        },
+        "example": {
+          "text": "De acuerdo, que tenga un buen vuelo; esta comprobación no sustituye los demás requisitos del viaje.",
+          "translation": {
+            "fa": "حتماً؛ پرواز خوبی داشته باشید؛ این بررسی جای سایر شرایط سفر را نمی‌گیرد.",
+            "en": "Of course; have a good flight; this check does not replace other travel requirements."
+          }
+        }
+      },
+      {
+        "id": "w076",
+        "text": "tenga",
+        "pronunciation": {
+          "faReading": "تِنگا",
+          "ipa": "/tˈeŋɡa/"
+        },
+        "meaning": {
+          "fa": "داشته باشید؛ رسمی التزامی",
+          "en": "you have; formal subjunctive"
+        },
+        "example": {
+          "text": "De acuerdo, que tenga un buen vuelo; esta comprobación no sustituye los demás requisitos del viaje.",
+          "translation": {
+            "fa": "حتماً؛ پرواز خوبی داشته باشید؛ این بررسی جای سایر شرایط سفر را نمی‌گیرد.",
+            "en": "Of course; have a good flight; this check does not replace other travel requirements."
+          }
+        }
+      },
+      {
+        "id": "w077",
+        "text": "buen",
+        "pronunciation": {
+          "faReading": "بوِن",
+          "ipa": "/bwˈen/"
+        },
+        "meaning": {
+          "fa": "خوب، پیش از اسم مذکر",
+          "en": "good, before masculine noun"
+        },
+        "example": {
+          "text": "De acuerdo, que tenga un buen vuelo; esta comprobación no sustituye los demás requisitos del viaje.",
+          "translation": {
+            "fa": "حتماً؛ پرواز خوبی داشته باشید؛ این بررسی جای سایر شرایط سفر را نمی‌گیرد.",
+            "en": "Of course; have a good flight; this check does not replace other travel requirements."
+          }
+        }
+      },
+      {
+        "id": "w078",
+        "text": "sustituye",
+        "pronunciation": {
+          "faReading": "سوستیتویِ",
+          "ipa": "/sˌustitˈuʝe/"
+        },
+        "meaning": {
+          "fa": "جایگزین می‌شود",
+          "en": "replaces"
+        },
+        "example": {
+          "text": "De acuerdo, que tenga un buen vuelo; esta comprobación no sustituye los demás requisitos del viaje.",
+          "translation": {
+            "fa": "حتماً؛ پرواز خوبی داشته باشید؛ این بررسی جای سایر شرایط سفر را نمی‌گیرد.",
+            "en": "Of course; have a good flight; this check does not replace other travel requirements."
+          }
+        }
+      },
+      {
+        "id": "w079",
+        "text": "requisitos",
+        "pronunciation": {
+          "faReading": "رِکیسیتُس",
+          "ipa": "/rˌekisˈitos/"
+        },
+        "meaning": {
+          "fa": "شرایط لازم",
+          "en": "requirements"
+        },
+        "example": {
+          "text": "De acuerdo, que tenga un buen vuelo; esta comprobación no sustituye los demás requisitos del viaje.",
+          "translation": {
+            "fa": "حتماً؛ پرواز خوبی داشته باشید؛ این بررسی جای سایر شرایط سفر را نمی‌گیرد.",
+            "en": "Of course; have a good flight; this check does not replace other travel requirements."
+          }
+        }
+      },
+      {
+        "id": "w080",
+        "text": "del",
+        "pronunciation": {
+          "faReading": "دِل",
+          "ipa": "/dˈel/"
+        },
+        "meaning": {
+          "fa": "ازِ؛ ترکیب de و el",
+          "en": "of the; de + el"
+        },
+        "example": {
+          "text": "De acuerdo, que tenga un buen vuelo; esta comprobación no sustituye los demás requisitos del viaje.",
+          "translation": {
+            "fa": "حتماً؛ پرواز خوبی داشته باشید؛ این بررسی جای سایر شرایط سفر را نمی‌گیرد.",
+            "en": "Of course; have a good flight; this check does not replace other travel requirements."
+          }
+        }
+      },
+      {
+        "id": "w081",
+        "text": "viaje",
+        "pronunciation": {
+          "faReading": "بیاخِ",
+          "ipa": "/bjˈaxe/"
+        },
+        "meaning": {
+          "fa": "سفر",
+          "en": "journey"
+        },
+        "example": {
+          "text": "De acuerdo, que tenga un buen vuelo; esta comprobación no sustituye los demás requisitos del viaje.",
+          "translation": {
+            "fa": "حتماً؛ پرواز خوبی داشته باشید؛ این بررسی جای سایر شرایط سفر را نمی‌گیرد.",
+            "en": "Of course; have a good flight; this check does not replace other travel requirements."
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g01",
+        "title": {
+          "fa": "درخواست رسمی مدرک",
+          "en": "A formal document request"
+        },
+        "explanation": {
+          "fa": "muestra خطاب usted در سؤال مؤدبانه و me گیرندهٔ نشان‌دادن است.",
+          "en": "Muestra addresses usted in a polite question and me identifies the recipient."
+        },
+        "example": {
+          "text": "Buenos días, ¿me muestra su pasaporte, por favor?",
+          "translation": {
+            "fa": "صبح بخیر؛ گذرنامه‌تان را نشان می‌دهید لطفاً؟",
+            "en": "Good morning; would you show me your passport, please?"
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: ¿me + verbo formal + objeto? — گذرنامه‌تان را نشان می‌دهید",
+          "en": "Pattern: ¿me + verbo formal + objeto? — would you show me your passport"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "درخواست رسمی مدرک",
+              "en": "A formal document request"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "¿me muestra su pasaporte"
+                },
+                {
+                  "text": "¿me + verbo formal + objeto?"
+                },
+                {
+                  "fa": "گذرنامه‌تان را نشان می‌دهید",
+                  "en": "would you show me your passport"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g02",
+        "title": {
+          "fa": "ضمیر گذرنامه",
+          "en": "The passport pronoun"
+        },
+        "explanation": {
+          "fa": "lo به pasaporte مذکر اشاره دارد؛ کارت پرواز هم ارائه می‌شود.",
+          "en": "Lo refers to masculine pasaporte; a boarding pass is also offered."
+        },
+        "example": {
+          "text": "Por supuesto, aquí lo tiene, y también mi tarjeta de embarque.",
+          "translation": {
+            "fa": "حتماً؛ بفرمایید، و کارت پروازم هم هست.",
+            "en": "Of course; here it is, and my boarding pass too."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: aquí lo tiene — بفرمایید",
+          "en": "Pattern: aquí lo tiene — here it is"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "ضمیر گذرنامه",
+              "en": "The passport pronoun"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "aquí lo tiene"
+                },
+                {
+                  "text": "aquí lo tiene"
+                },
+                {
+                  "fa": "بفرمایید",
+                  "en": "here it is"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g03",
+        "title": {
+          "fa": "زمان تا حرکت",
+          "en": "Time until departure"
+        },
+        "explanation": {
+          "fa": "یک ساعت دیگر طبق جدول است، نه مدت پرواز یا مهلت تضمین‌شدهٔ سوارشدن.",
+          "en": "An hour until scheduled departure is not flight duration or guaranteed boarding time."
+        },
+        "example": {
+          "text": "¿Necesita algo más? Según el horario, mi vuelo sale en una hora.",
+          "translation": {
+            "fa": "چیز دیگری لازم دارید؟ طبق جدول پروازم یک ساعت دیگر حرکت می‌کند.",
+            "en": "Do you need anything else? According to the timetable, my flight leaves in an hour."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: en + duración — یک ساعت دیگر",
+          "en": "Pattern: en + duración — in an hour"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "زمان تا حرکت",
+              "en": "Time until departure"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "en una hora"
+                },
+                {
+                  "text": "en + duración"
+                },
+                {
+                  "fa": "یک ساعت دیگر",
+                  "en": "in an hour"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g04",
+        "title": {
+          "fa": "بررسی محدود تکمیل‌شده",
+          "en": "A completed limited check"
+        },
+        "explanation": {
+          "fa": "این بررسی تمام است نه همهٔ کنترل‌های سفر یا اجازهٔ ورود به مقصد.",
+          "en": "This check is complete, not all travel checks or permission to enter a destination."
+        },
+        "example": {
+          "text": "Esta comprobación está terminada y puede continuar hacia la puerta; siga también las indicaciones de los demás controles.",
+          "translation": {
+            "fa": "این بررسی تمام شده و می‌توانید به سمت گیت ادامه دهید؛ دستور کنترل‌های دیگر را هم دنبال کنید.",
+            "en": "This check is complete and you may continue toward the gate; follow instructions at other checks too."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: estar + participio — این بررسی تمام شده",
+          "en": "Pattern: estar + participio — this check is complete"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "بررسی محدود تکمیل‌شده",
+              "en": "A completed limited check"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Esta comprobación está terminada"
+                },
+                {
+                  "text": "estar + participio"
+                },
+                {
+                  "fa": "این بررسی تمام شده",
+                  "en": "this check is complete"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g05",
+        "title": {
+          "fa": "امر رسمی درست",
+          "en": "A correct formal command"
+        },
+        "explanation": {
+          "fa": "siga امر usted است؛ sigua نادرست منبع اصلاح شده و گیت باید دوباره بررسی شود.",
+          "en": "Siga is the usted command, correcting source sigua; the gate needs rechecking."
+        },
+        "example": {
+          "text": "Indica la catorce, en el segundo piso; siga las señales y vuelva a comprobar el panel por si cambia.",
+          "translation": {
+            "fa": "چهارده در طبقهٔ دوم را نشان می‌دهد؛ تابلوها را دنبال و در صورت تغییر دوباره نمایشگر را بررسی کنید.",
+            "en": "It shows fourteen on the second floor; follow the signs and check the board again in case it changes."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: seguir → siga — تابلوها را دنبال کنید",
+          "en": "Pattern: seguir → siga — follow the signs"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "امر رسمی درست",
+              "en": "A correct formal command"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "siga las señales"
+                },
+                {
+                  "text": "seguir → siga"
+                },
+                {
+                  "fa": "تابلوها را دنبال کنید",
+                  "en": "follow the signs"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "g06",
+        "title": {
+          "fa": "گیت و سوارشدن ناتمام",
+          "en": "No gate arrival or boarding yet"
+        },
+        "explanation": {
+          "fa": "نقلی منفی رسیدن و سوارشدن را نفی می‌کند؛ گیت فعلی ۱۴ در طبقهٔ دوم است.",
+          "en": "Negative present perfect denies gate arrival and boarding; current gate is 14 on floor two."
+        },
+        "example": {
+          "text": "Entiendo, todavía no he llegado a la puerta ni he embarcado; comprobaré las indicaciones.",
+          "translation": {
+            "fa": "می‌فهمم؛ هنوز به گیت نرسیده‌ام یا سوار نشده‌ام؛ راهنماها را بررسی می‌کنم.",
+            "en": "I understand; I have not reached the gate or boarded yet; I will check the instructions."
+          }
+        },
+        "takeaway": {
+          "fa": "الگو: todavía no he + participio — هنوز به گیت نرسیده‌ام",
+          "en": "Pattern: todavía no he + participio — I have not reached the gate yet"
+        },
+        "tables": [
+          {
+            "title": {
+              "fa": "گیت و سوارشدن ناتمام",
+              "en": "No gate arrival or boarding yet"
+            },
+            "columns": [
+              {
+                "fa": "در متن",
+                "en": "In the dialogue"
+              },
+              {
+                "fa": "الگوی کاربردی",
+                "en": "Usage pattern"
+              },
+              {
+                "fa": "معنی",
+                "en": "Meaning"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "text": "todavía no he llegado a la puerta"
+                },
+                {
+                  "text": "todavía no he + participio"
+                },
+                {
+                  "fa": "هنوز به گیت نرسیده‌ام",
+                  "en": "I have not reached the gate yet"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p01",
+        "text": "¿me muestra su pasaporte",
+        "pronunciation": {
+          "faReading": "مِ موِسترا سو پاساپُرتِ",
+          "ipa": "/me mwˈestɾa su pˌasapˈoɾte/"
+        },
+        "meaning": {
+          "fa": "گذرنامه‌تان را نشان می‌دهید",
+          "en": "would you show me your passport"
+        },
+        "context": {
+          "fa": "muestra خطاب usted در سؤال مؤدبانه و me گیرندهٔ نشان‌دادن است.",
+          "en": "Muestra addresses usted in a polite question and me identifies the recipient."
+        },
+        "example": {
+          "text": "Buenos días, ¿me muestra su pasaporte, por favor?",
+          "translation": {
+            "fa": "صبح بخیر؛ گذرنامه‌تان را نشان می‌دهید لطفاً؟",
+            "en": "Good morning; would you show me your passport, please?"
+          }
+        }
+      },
+      {
+        "id": "p02",
+        "text": "aquí lo tiene",
+        "pronunciation": {
+          "faReading": "اَکی لُ تیِنِ",
+          "ipa": "/akˈi lo tjˈene/"
+        },
+        "meaning": {
+          "fa": "بفرمایید",
+          "en": "here it is"
+        },
+        "context": {
+          "fa": "lo به pasaporte مذکر اشاره دارد؛ کارت پرواز هم ارائه می‌شود.",
+          "en": "Lo refers to masculine pasaporte; a boarding pass is also offered."
+        },
+        "example": {
+          "text": "Por supuesto, aquí lo tiene, y también mi tarjeta de embarque.",
+          "translation": {
+            "fa": "حتماً؛ بفرمایید، و کارت پروازم هم هست.",
+            "en": "Of course; here it is, and my boarding pass too."
+          }
+        }
+      },
+      {
+        "id": "p03",
+        "text": "en una hora",
+        "pronunciation": {
+          "faReading": "اِن اونا اُرا",
+          "ipa": "/en ˈuna ˈoɾa/"
+        },
+        "meaning": {
+          "fa": "یک ساعت دیگر",
+          "en": "in an hour"
+        },
+        "context": {
+          "fa": "یک ساعت دیگر طبق جدول است، نه مدت پرواز یا مهلت تضمین‌شدهٔ سوارشدن.",
+          "en": "An hour until scheduled departure is not flight duration or guaranteed boarding time."
+        },
+        "example": {
+          "text": "¿Necesita algo más? Según el horario, mi vuelo sale en una hora.",
+          "translation": {
+            "fa": "چیز دیگری لازم دارید؟ طبق جدول پروازم یک ساعت دیگر حرکت می‌کند.",
+            "en": "Do you need anything else? According to the timetable, my flight leaves in an hour."
+          }
+        }
+      },
+      {
+        "id": "p04",
+        "text": "Esta comprobación está terminada",
+        "pronunciation": {
+          "faReading": "اِستا کُمپرُباسیُن اِستا تِرمینادا",
+          "ipa": "/ˈesta kˌompɾobasjˈon estˈa tˌeɾminˈada/"
+        },
+        "meaning": {
+          "fa": "این بررسی تمام شده",
+          "en": "this check is complete"
+        },
+        "context": {
+          "fa": "این بررسی تمام است نه همهٔ کنترل‌های سفر یا اجازهٔ ورود به مقصد.",
+          "en": "This check is complete, not all travel checks or permission to enter a destination."
+        },
+        "example": {
+          "text": "Esta comprobación está terminada y puede continuar hacia la puerta; siga también las indicaciones de los demás controles.",
+          "translation": {
+            "fa": "این بررسی تمام شده و می‌توانید به سمت گیت ادامه دهید؛ دستور کنترل‌های دیگر را هم دنبال کنید.",
+            "en": "This check is complete and you may continue toward the gate; follow instructions at other checks too."
+          }
+        }
+      },
+      {
+        "id": "p05",
+        "text": "siga las señales",
+        "pronunciation": {
+          "faReading": "سیگا لاس سِنیالِس",
+          "ipa": "/sˈiɡa las seɲˈales/"
+        },
+        "meaning": {
+          "fa": "تابلوها را دنبال کنید",
+          "en": "follow the signs"
+        },
+        "context": {
+          "fa": "siga امر usted است؛ sigua نادرست منبع اصلاح شده و گیت باید دوباره بررسی شود.",
+          "en": "Siga is the usted command, correcting source sigua; the gate needs rechecking."
+        },
+        "example": {
+          "text": "Indica la catorce, en el segundo piso; siga las señales y vuelva a comprobar el panel por si cambia.",
+          "translation": {
+            "fa": "چهارده در طبقهٔ دوم را نشان می‌دهد؛ تابلوها را دنبال و در صورت تغییر دوباره نمایشگر را بررسی کنید.",
+            "en": "It shows fourteen on the second floor; follow the signs and check the board again in case it changes."
+          }
+        }
+      },
+      {
+        "id": "p06",
+        "text": "todavía no he llegado a la puerta",
+        "pronunciation": {
+          "faReading": "تُدابیا نُ اِ یِگادُ اَ لا پوِرتا",
+          "ipa": "/tˌodabˈia nˈo ˈe ʝeɡˈado a la pwˈeɾta/"
+        },
+        "meaning": {
+          "fa": "هنوز به گیت نرسیده‌ام",
+          "en": "I have not reached the gate yet"
+        },
+        "context": {
+          "fa": "نقلی منفی رسیدن و سوارشدن را نفی می‌کند؛ گیت فعلی ۱۴ در طبقهٔ دوم است.",
+          "en": "Negative present perfect denies gate arrival and boarding; current gate is 14 on floor two."
+        },
+        "example": {
+          "text": "Entiendo, todavía no he llegado a la puerta ni he embarcado; comprobaré las indicaciones.",
+          "translation": {
+            "fa": "می‌فهمم؛ هنوز به گیت نرسیده‌ام یا سوار نشده‌ام؛ راهنماها را بررسی می‌کنم.",
+            "en": "I understand; I have not reached the gate or boarded yet; I will check the instructions."
+          }
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "q01",
+        "stage": "gist",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "چه مدارکی ارائه می‌شوند؟",
+          "en": "Which documents are offered?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "ویزای تصویب‌شده",
+              "en": "An approved visa"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "گذرنامه و کارت پرواز",
+              "en": "Passport and boarding pass"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "فقط رسید تاکسی",
+              "en": "Only a taxi receipt"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "pasaporte و tarjeta de embarque صریح‌اند.",
+          "en": "Pasaporte and tarjeta de embarque are explicit."
+        },
+        "evidenceTurnIds": [
+          "t01",
+          "t02"
+        ]
+      },
+      {
+        "id": "q02",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "یک ساعت به چه چیزی اشاره دارد؟",
+          "en": "What does one hour refer to?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "تا حرکت طبق جدول، نه مدت پرواز",
+              "en": "Until scheduled departure, not flight duration"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "مدت مصاحبه",
+              "en": "Interview duration"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "تحویل بار قطعی",
+              "en": "Certain baggage delivery"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "Según el horario و sale en una hora زمان حرکت‌اند.",
+          "en": "Según el horario and sale en una hora indicate departure timing."
+        },
+        "evidenceTurnIds": [
+          "t04"
+        ]
+      },
+      {
+        "id": "q03",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "چه بررسی‌ای تکمیل شده؟",
+          "en": "Which check is complete?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "همهٔ کنترل‌ها و ورود مقصد",
+              "en": "All checks and destination entry"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "هیچ بررسی‌ای انجام نشده",
+              "en": "No check completed"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "همین بررسی مدارک، نه همهٔ شرایط سفر",
+              "en": "This document check, not all travel requirements"
+            }
+          }
+        ],
+        "correctOptionId": "o3",
+        "explanation": {
+          "fa": "esta comprobación و no sustituye دامنه را محدود می‌کنند.",
+          "en": "Esta comprobación and no sustituye limit scope."
+        },
+        "evidenceTurnIds": [
+          "t05",
+          "t09"
+        ]
+      },
+      {
+        "id": "q04",
+        "stage": "detail",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "گیت فعلی و محل آن چیست؟",
+          "en": "What are the current gate and location?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "۱۴ برای همهٔ فرودگاه‌ها",
+              "en": "14 for every airport"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "۱۴ در طبقهٔ دوم؛ تابلو دوباره بررسی شود",
+              "en": "14 on floor two; recheck the board"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "۵ در همکف قطعی",
+              "en": "Certainly 5 on ground floor"
+            }
+          }
+        ],
+        "correctOptionId": "o2",
+        "explanation": {
+          "fa": "catorce و segundo piso همین مثال‌اند؛ por si cambia تغییر را ممکن می‌گذارد.",
+          "en": "Catorce and segundo piso belong to this example; por si cambia allows changes."
+        },
+        "evidenceTurnIds": [
+          "t06",
+          "t07"
+        ]
+      },
+      {
+        "id": "q05",
+        "stage": "review",
+        "type": "multiple_choice",
+        "prompt": {
+          "fa": "آیا مسافر به گیت رسیده یا سوار شده؟",
+          "en": "Has the traveler reached the gate or boarded?"
+        },
+        "options": [
+          {
+            "id": "o1",
+            "text": {
+              "fa": "نه؛ هر دو هنوز انجام نشده",
+              "en": "No; neither has happened yet"
+            }
+          },
+          {
+            "id": "o2",
+            "text": {
+              "fa": "بله؛ پرواز تمام شده",
+              "en": "Yes; flight finished"
+            }
+          },
+          {
+            "id": "o3",
+            "text": {
+              "fa": "بله؛ هر دو قطعی‌اند",
+              "en": "Yes; both confirmed"
+            }
+          }
+        ],
+        "correctOptionId": "o1",
+        "explanation": {
+          "fa": "todavía no he llegado ... ni he embarcado صریح است.",
+          "en": "Todavía no he llegado ... ni he embarcado is explicit."
+        },
+        "evidenceTurnIds": [
+          "t08"
+        ]
+      }
+    ]
+  }
+}
